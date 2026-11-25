@@ -1,0 +1,108 @@
+{
+  "module": "collocations",
+  "topic_id": "work_and_careers",
+  "topic_name": "Work and Careers",
+  "authorization": "authorized_original",
+  "item_count": 4,
+  "collocations": [
+    {
+      "collocation_id": "COL-AUTH-WRK-001",
+      "expression": "hold a high-powered job",
+      "components": [
+        "hold (v)",
+        "a high-powered (adj)",
+        "job (n)"
+      ],
+      "collocation_type": "verb + adjective + noun",
+      "meaning_vi": "nắm giữ một công việc vị thế cao / nhiều quyền hạn",
+      "context_sentence": "She chose to hold a high-powered job in corporate strategy for five years before founding a nonprofit.",
+      "usage_warning": "Use 'hold a job' (formal) or 'have a job'; hyphenate 'high-powered'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-WRK-002",
+      "expression": "embark on a career",
+      "components": [
+        "embark (v)",
+        "on (prep)",
+        "a career (n)"
+      ],
+      "collocation_type": "verb + preposition + noun",
+      "meaning_vi": "bắt đầu dấn thân vào một con đường sự nghiệp",
+      "context_sentence": "Many engineering graduates embark on a career in renewable energy systems.",
+      "usage_warning": "Always pair 'embark' with 'on', not 'in' or 'at'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-WRK-003",
+      "expression": "climb the career ladder",
+      "components": [
+        "climb (v)",
+        "the career ladder (n)"
+      ],
+      "collocation_type": "verb + noun phrase",
+      "meaning_vi": "thăng tiến từng bước trên nấc thang sự nghiệp",
+      "context_sentence": "Mentorship programmes help early-career staff climb the career ladder more effectively.",
+      "usage_warning": "Fixed idiomatic collocation: use 'climb' or 'move up', not 'walk up'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-WRK-004",
+      "expression": "derive job satisfaction from",
+      "components": [
+        "derive (v)",
+        "job satisfaction (n)",
+        "from (prep)"
+      ],
+      "collocation_type": "verb + noun + preposition",
+      "meaning_vi": "tìm thấy sự hài lòng trong công việc từ điều gì đó",
+      "context_sentence": "Teachers often derive considerable job satisfaction from seeing students gain confidence.",
+      "usage_warning": "'Job satisfaction' takes 'derive ... from' or 'get ... from' in formal/neutral prose.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

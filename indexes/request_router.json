@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "intents": {
+    "START_PRACTICE": {
+      "reading": "indexes/skills_index.json",
+      "writing": "indexes/skills_index.json",
+      "speaking": "indexes/skills_index.json",
+      "listening": "indexes/skills_index.json",
+      "principles_index": "principles/INDEX.md"
+    },
+    "LEARN_VOCABULARY": {
+      "vocabulary_index": "indexes/vocabulary_index.json",
+      "topics": "curriculum/topics.json",
+      "progress_journal": "progress/vocabulary.jsonl",
+      "progress_curriculum": "progress/curriculum.json"
+    },
+    "LEARN_COLLOCATION": {
+      "collocations_index": "indexes/collocations_index.json",
+      "topics": "curriculum/topics.json"
+    },
+    "LEARN_PARAPHRASE": {
+      "paraphrases_index": "indexes/paraphrases_index.json",
+      "topics": "curriculum/topics.json"
+    },
+    "VIEW_PROGRESS": {
+      "curriculum_state": "progress/curriculum.json",
+      "vocabulary_journal": "progress/vocabulary.jsonl",
+      "sessions_dir": "progress/sessions/README.md",
+      "errors_dir": "progress/errors/README.md"
+    },
+    "VIEW_ROADMAP": {
+      "roadmap": "ROADMAP.md",
+      "tracks": "curriculum/tracks.json",
+      "availability": "indexes/availability.json"
+    },
+    "REVIEW_ERRORS": {
+      "principles_index": "principles/INDEX.md",
+      "rules": "rules/pedagogy-and-srs.md"
+    },
+    "SAVE_PROGRESS": {
+      "protocol": "rules/github-progress-sync.md",
+      "templates": {
+        "session": "progress/templates/session.md",
+        "error": "progress/templates/error.md",
+        "weekly_review": "progress/templates/weekly-review.md"
+      }
+    }
+  }
+}

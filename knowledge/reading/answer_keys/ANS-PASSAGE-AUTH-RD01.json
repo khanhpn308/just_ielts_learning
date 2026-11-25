@@ -1,0 +1,104 @@
+{
+  "question_set_id": "QSET-AUTH-RD01",
+  "passage_id": "PASSAGE-AUTH-RD01",
+  "verification_status": "tutor_verified",
+  "answers": {
+    "Q-AUTH-RD01-001": {
+      "number": 1,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "A",
+      "verbatim_quote": "While this approach prevented minor street puddles during routine showers... intense cloudbursts frequently overwhelmed drainage pipes, causing sudden flash floods in densely built districts.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Bài đọc nêu rõ hệ thống cũ chỉ ngăn được vũng nước nhỏ trong mưa thường, còn khi mưa lớn đột ngột thì ống thoát nước bị quá tải gây ngập quét ('flash floods'). Câu hỏi nói 'ngăn được mọi hình thức ngập lụt' ('all forms') là trái ngược hoàn toàn -> FALSE."
+    },
+    "Q-AUTH-RD01-002": {
+      "number": 2,
+      "question_type": "true-false-not-given",
+      "target_value": "FALSE",
+      "evidence_paragraph": "B",
+      "verbatim_quote": "researchers measured nocturnal surface temperatures up to 4.8 degrees Celsius warmer in concrete commercial corridors than in adjacent vegetated parks.",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Đoạn B chỉ ra nhiệt độ bề mặt ban đêm ở tuyến phố bê tông NÓNG HƠN tới 4.8°C so với công viên ('warmer... than'), ngược với 'cooler' trong câu hỏi -> FALSE."
+    },
+    "Q-AUTH-RD01-003": {
+      "number": 3,
+      "question_type": "true-false-not-given",
+      "target_value": "TRUE",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Water captured in subsurface cisterns during monsoon months can later irrigate street trees during dry spells, cooling nearby air through evapotranspiration",
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Paraphrase khớp hoàn toàn: 'captured... during monsoon months' = 'stored... during wet seasons'; 'dry spells' = 'dry periods'; 'cooling nearby air' = 'help cool urban air' -> TRUE."
+    },
+    "Q-AUTH-RD01-004": {
+      "number": 4,
+      "question_type": "true-false-not-given",
+      "target_value": "NOT GIVEN",
+      "evidence_paragraph": "B",
+      "verbatim_quote": null,
+      "principle_ids": [
+        "RD-CORE-001",
+        "RD-TFNG-001"
+      ],
+      "explanation_vi": "Đoạn B có nhắc đến nghiên cứu ở 4 thành phố Đông Á về nhiệt độ ban đêm, nhưng hoàn toàn không đề cập đến bệnh hen suyễn ('asthma rates') hay sức khỏe hô hấp của cư dân -> NOT GIVEN."
+    },
+    "Q-AUTH-RD01-005": {
+      "number": 5,
+      "question_type": "matching-information",
+      "target_value": "D",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "Retrofitting historic city centres with permeable alleys often requires relocating utility cables and gas lines, pushing upfront capital expenditure well above conventional resurfacing.",
+      "principle_ids": [
+        "RD-MI-001",
+        "RD-MI-002",
+        "RD-MI-003"
+      ],
+      "explanation_vi": "Đoạn D giải thích cụ thể lý do chi phí đầu tư ban đầu cao khi cải tạo trung tâm phố cổ ('historic city centres' = 'older urban districts'; 'pushing upfront capital expenditure well above' = 'unexpectedly expensive')."
+    },
+    "Q-AUTH-RD01-006": {
+      "number": 6,
+      "question_type": "matching-information",
+      "target_value": "E",
+      "evidence_paragraph": "E",
+      "verbatim_quote": "Porous concrete and gravel infiltration trenches gradually clog with fine dust, tyre particles, and leaf litter if street-sweeping schedules are neglected. Cities that budget solely for initial construction... observe infiltration rates falling by more than half within five years.",
+      "principle_ids": [
+        "RD-MI-001",
+        "RD-MI-003",
+        "RD-MI-004"
+      ],
+      "explanation_vi": "Đoạn E nói trực tiếp về tắc nghẽn do bụi mịn, mảnh lốp xe, lá rụng khi thiếu bảo trì quét dọn khiến tốc độ thấm giảm hơn một nửa sau 5 năm."
+    },
+    "Q-AUTH-RD01-007": {
+      "number": 7,
+      "question_type": "matching-information",
+      "target_value": "D",
+      "evidence_paragraph": "D",
+      "verbatim_quote": "during extreme typhoons that dump more than 200 millimetres of rain within six hours, saturated soil and shallow retention basins reach capacity quickly. Consequently, hydrologists emphasize that sponge-city features perform best as a complementary first line of defence paired with upgraded deep-drainage engineering.",
+      "principle_ids": [
+        "RD-MI-003",
+        "RD-MI-005"
+      ],
+      "explanation_vi": "Lưu ý nguyên tắc RD-MI-005 (NB: You may use any letter more than once): Đoạn D vừa chứa thông tin câu 5 vừa chứa lý do vì sao mô hình thành phố bọt biển chỉ đóng vai trò bổ trợ cho hệ thống thoát nước ngầm sâu khi bão cực đoan."
+    },
+    "Q-AUTH-RD01-008": {
+      "number": 8,
+      "question_type": "sentence-completion",
+      "target_value": "evapotranspiration",
+      "evidence_paragraph": "C",
+      "verbatim_quote": "Water captured in subsurface cisterns during monsoon months can later irrigate street trees during dry spells, cooling nearby air through evapotranspiration",
+      "principle_ids": [
+        "RD-CORE-001"
+      ],
+      "explanation_vi": "Đoạn C dùng đúng cụm 'cooling nearby air through evapotranspiration' (1 từ, thỏa giới hạn NO MORE THAN TWO WORDS)."
+    }
+  }
+}

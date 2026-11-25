@@ -1,0 +1,23 @@
+{
+  "module": "collocations",
+  "topic_id": "work_and_careers",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-COL-WRK-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "embark on a career",
+        "2": "derive job satisfaction from",
+        "3": "climb the career ladder",
+        "4": "hold a high-powered job"
+      },
+      "explanations": {
+        "1": "'embark on a career in journalism'.",
+        "2": "'derive [considerable] job satisfaction from [doing sth]'.",
+        "3": "'climb the career ladder'.",
+        "4": "'hold a high-powered job'."
+      }
+    }
+  ]
+}

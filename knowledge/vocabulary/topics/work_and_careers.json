@@ -1,0 +1,240 @@
+{
+  "module": "vocabulary",
+  "topic_id": "work_and_careers",
+  "topic_name": "Work and Careers",
+  "authorization": "authorized_original",
+  "item_count": 4,
+  "items": [
+    {
+      "item_id": "VOC-AUTH-WRK-001",
+      "expression": "high-powered job",
+      "lemma": "high-powered job",
+      "pos": "phrase",
+      "sense_key": "an important and influential job",
+      "us_ipa": "/ˌhaɪˈpaʊ.ɚd dʒɑːb/",
+      "uk_ipa": "/ˌhaɪˈpaʊ.əd dʒɒb/",
+      "meaning_en": "a senior, influential position involving major responsibility and decision-making",
+      "meaning_vi": "công việc có vị thế cao / vị trí quản lý cấp cao nhiều trách nhiệm",
+      "contextual_meaning": "Many professionals leave a high-powered job in finance to seek better work-life balance.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "hold a high-powered job",
+        "give up a high-powered job"
+      ],
+      "countability": "countable",
+      "register": "neutral / formal",
+      "connotation": "prestigious yet demanding",
+      "common_mistakes": "Always hyphenate 'high-powered' when placed before a noun.",
+      "word_family": {
+        "adjective": "high-powered"
+      },
+      "collocations": [
+        "hold a high-powered job",
+        "quit a high-powered job",
+        "high-powered career"
+      ],
+      "synonyms": [
+        "senior executive role",
+        "demanding leadership position"
+      ],
+      "contextual_paraphrases": [
+        "an influential executive position",
+        "a top-tier corporate role"
+      ],
+      "example_en": "Many professionals leave a high-powered job in finance to seek better work-life balance.",
+      "example_vi": "Nhiều chuyên gia rời bỏ vị trí cấp cao trong ngành tài chính để tìm kiếm sự cân bằng giữa công việc và cuộc sống.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "unit_title": "Work Jobs, career and work",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "language_functions": [
+        "evaluation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-WRK-002",
+      "expression": "embark on a career",
+      "lemma": "embark on a career",
+      "pos": "phrase",
+      "sense_key": "start a new career",
+      "us_ipa": "/ɪmˈbɑːrk ɑːn ə kəˈrɪr/",
+      "uk_ipa": "/ɪmˈbɑːk ɒn ə kəˈrɪər/",
+      "meaning_en": "to begin a long-term profession or career path in a particular field",
+      "meaning_vi": "bắt đầu dấn thân vào một con đường sự nghiệp",
+      "contextual_meaning": "Graduates often undertake internships before they embark on a career in public policy.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "embark on a career in [field]",
+        "embark on an academic career"
+      ],
+      "countability": null,
+      "register": "formal / academic",
+      "connotation": "positive / purposeful",
+      "common_mistakes": "Use the preposition 'on' ('embark on a career'), not 'embark in' or 'embark to'.",
+      "word_family": {
+        "verb": "embark"
+      },
+      "collocations": [
+        "embark on a career in journalism",
+        "embark on a new career",
+        "embark on an academic career"
+      ],
+      "synonyms": [
+        "launch a career",
+        "enter a profession"
+      ],
+      "contextual_paraphrases": [
+        "commence professional life in a sector",
+        "begin working in a chosen field"
+      ],
+      "example_en": "Graduates often undertake internships before they embark on a career in public policy.",
+      "example_vi": "Sinh viên tốt nghiệp thường tham gia thực tập trước khi bắt đầu sự nghiệp trong lĩnh vực chính sách công.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "unit_title": "Work Jobs, career and work",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "language_functions": [
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-WRK-003",
+      "expression": "climb the career ladder",
+      "lemma": "climb the career ladder",
+      "pos": "phrase",
+      "sense_key": "advance professionally through promotions",
+      "us_ipa": "/klaɪm ðə kəˈrɪr ˈlæd.ɚ/",
+      "uk_ipa": "/klaɪm ðə kəˈrɪər ˈlæd.ər/",
+      "meaning_en": "to advance steadily to more senior positions within an organisation or profession",
+      "meaning_vi": "từng bước thăng tiến trên nấc thang sự nghiệp",
+      "contextual_meaning": "Transparent promotion criteria give junior analysts a clear path to climb the career ladder.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "opportunities to climb the career ladder",
+        "quickly climb the career ladder"
+      ],
+      "countability": null,
+      "register": "neutral / semi-formal",
+      "connotation": "positive / ambitious",
+      "common_mistakes": "Avoid mixing metaphors (say 'climb the career ladder', not 'jump the career ladder').",
+      "word_family": {
+        "noun": "career ladder"
+      },
+      "collocations": [
+        "climb the career ladder",
+        "move up the career ladder",
+        "reach the top of the career ladder"
+      ],
+      "synonyms": [
+        "advance professionally",
+        "gain promotion"
+      ],
+      "contextual_paraphrases": [
+        "progress to senior roles",
+        "achieve upward professional mobility"
+      ],
+      "example_en": "Transparent promotion criteria give junior analysts a clear path to climb the career ladder.",
+      "example_vi": "Tiêu chí thăng tiến minh bạch mang lại cho các chuyên viên mới lộ trình rõ ràng để phát triển sự nghiệp.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "unit_title": "Work Jobs, career and work",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "language_functions": [
+        "evaluation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-WRK-004",
+      "expression": "job satisfaction",
+      "lemma": "job satisfaction",
+      "pos": "noun",
+      "sense_key": "fulfilment from work",
+      "us_ipa": "/ˈdʒɑːb ˌsæt.ɪsˈfæk.ʃən/",
+      "uk_ipa": "/ˈdʒɒb ˌsæt.ɪsˈfæk.ʃən/",
+      "meaning_en": "the feeling of pleasure and fulfilment that a person derives from their work",
+      "meaning_vi": "sự hài lòng với công việc",
+      "contextual_meaning": "Meaningful autonomy often contributes more to long-term job satisfaction than a marginal pay rise.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "derive job satisfaction from sth",
+        "high levels of job satisfaction"
+      ],
+      "countability": "uncountable",
+      "register": "academic / formal",
+      "connotation": "positive",
+      "common_mistakes": "'Satisfaction' is uncountable here: do not say 'many job satisfactions'.",
+      "word_family": {
+        "verb": "satisfy",
+        "adjective": "satisfying",
+        "noun": "satisfaction"
+      },
+      "collocations": [
+        "high job satisfaction",
+        "increase job satisfaction",
+        "derive job satisfaction from"
+      ],
+      "synonyms": [
+        "workplace fulfilment",
+        "occupational contentment"
+      ],
+      "contextual_paraphrases": [
+        "fulfilment gained from employment",
+        "sense of reward in one's role"
+      ],
+      "example_en": "Meaningful autonomy often contributes more to long-term job satisfaction than a marginal pay rise.",
+      "example_vi": "Quyền tự chủ thực chất thường đóng góp vào sự hài lòng lâu dài trong công việc nhiều hơn một mức tăng lương nhỏ.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-INT",
+          "unit_key": "ECI-INT-U030",
+          "unit_title": "Work Jobs, career and work",
+          "physical_page": 68
+        }
+      ],
+      "topics": [
+        "work_and_careers"
+      ],
+      "language_functions": [
+        "comparison_and_contrast",
+        "evaluation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

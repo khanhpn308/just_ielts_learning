@@ -1,0 +1,51 @@
+{
+  "module": "paraphrases",
+  "topic_id": "crime_and_law",
+  "topic_name": "Crime and Law",
+  "authorization": "authorized_original",
+  "item_count": 2,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-CRM-001",
+      "topic": "crime_and_law",
+      "original_expression": "reduce crime rates",
+      "paraphrase_variants": [
+        "curb criminal activity",
+        "deter potential offenders",
+        "lower the incidence of offending"
+      ],
+      "meaning_vi": "giảm tỷ lệ tội phạm / ngăn chặn hành vi phạm tội",
+      "nuances": "'curb criminal activity' focuses on restraining ongoing crime; 'deter potential offenders' focuses on prevention through consequences.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-CRIME",
+          "physical_page": 39
+        }
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "paraphrase_id": "PARA-AUTH-CRM-002",
+      "topic": "crime_and_law",
+      "original_expression": "send criminals to prison",
+      "paraphrase_variants": [
+        "impose custodial sentences",
+        "incarcerate convicted offenders",
+        "administer prison terms"
+      ],
+      "meaning_vi": "tống tội phạm vào tù / áp dụng án phạt tù giam",
+      "nuances": "'impose custodial sentences' is formal legal register ideal for IELTS Task 2 essays discussing rehabilitation vs punishment.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-CRIME",
+          "physical_page": 39
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

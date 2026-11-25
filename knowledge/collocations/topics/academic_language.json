@@ -1,0 +1,61 @@
+{
+  "module": "collocations",
+  "topic_id": "academic_language",
+  "topic_name": "Academic Language",
+  "authorization": "authorized_original",
+  "item_count": 2,
+  "collocations": [
+    {
+      "collocation_id": "COL-AUTH-ACA-001",
+      "expression": "exacerbate existing inequalities",
+      "components": [
+        "exacerbate (v)",
+        "existing (adj)",
+        "inequalities (n)"
+      ],
+      "collocation_type": "verb + adjective + noun",
+      "meaning_vi": "làm trầm trọng thêm những bất bình đẳng sẵn có",
+      "context_sentence": "Unequal access to high-speed internet can exacerbate existing inequalities in remote schooling.",
+      "usage_warning": "Academic formal register; do not use 'make worse' repeatedly when 'exacerbate' fits.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "AVU",
+          "unit_key": "AVU-U037",
+          "physical_page": 82
+        }
+      ],
+      "topics": [
+        "academic_language",
+        "society_and_global_issues"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-ACA-002",
+      "expression": "bridge the disparity between",
+      "components": [
+        "bridge (v)",
+        "the disparity (n)",
+        "between (prep)"
+      ],
+      "collocation_type": "verb + noun + preposition",
+      "meaning_vi": "thu hẹp khoảng cách chênh lệch giữa hai nhóm/vùng",
+      "context_sentence": "Targeted public investment is essential to bridge the disparity between urban and rural clinics.",
+      "usage_warning": "'Disparity' collocates naturally with 'bridge', 'narrow', or 'highlight', followed by 'between A and B'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "AVU",
+          "unit_key": "AVU-U046",
+          "physical_page": 100
+        }
+      ],
+      "topics": [
+        "academic_language",
+        "society_and_global_issues"
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

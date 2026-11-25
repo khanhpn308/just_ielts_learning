@@ -1,0 +1,70 @@
+{
+  "task_id": "WR-AUTH-T1-001",
+  "skill": "writing",
+  "part": "task-1",
+  "title": "Academic Writing Task 1 — Municipal Electricity Generation Mix (2010 vs 2025)",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "recommended_minutes": 20,
+  "minimum_words": 150,
+  "prompt": "The table below compares the percentage share of electricity generated from five energy sources in two coastal cities (Portview and Bayside) in 2010 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "data_table": {
+    "columns": [
+      "Energy Source",
+      "Portview 2010 (%)",
+      "Portview 2025 (%)",
+      "Bayside 2010 (%)",
+      "Bayside 2025 (%)"
+    ],
+    "rows": [
+      [
+        "Coal",
+        54,
+        18,
+        42,
+        12
+      ],
+      [
+        "Natural Gas",
+        28,
+        30,
+        35,
+        24
+      ],
+      [
+        "Solar",
+        4,
+        24,
+        6,
+        34
+      ],
+      [
+        "Offshore Wind",
+        6,
+        22,
+        9,
+        25
+      ],
+      [
+        "Hydropower",
+        8,
+        6,
+        8,
+        5
+      ]
+    ]
+  },
+  "target_vocabulary_topics": [
+    "environment_and_climate",
+    "academic_language"
+  ],
+  "target_paraphrases": [
+    "PARA-AUTH-T1-001"
+  ],
+  "evaluation_criteria": [
+    "Task Achievement: Clear overview summarizing overall fossil-fuel decline vs renewable surge without inventing causes.",
+    "Coherence and Cohesion: Logical grouping by energy category or city rather than mechanical row-by-row listing.",
+    "Lexical Resource: Accurate trend verbs/nouns and proportion expressions without forced rare words.",
+    "Grammatical Range and Accuracy: Accurate past simple (2010 vs 2025), comparatives, and complex clauses."
+  ]
+}

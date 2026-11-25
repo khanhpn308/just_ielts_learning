@@ -1,0 +1,35 @@
+{
+  "module": "vocabulary",
+  "topic_id": "environment_and_climate",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-VOC-ENV-01",
+      "category": "vocabulary",
+      "topic": "environment_and_climate",
+      "exercise_type": "contextual_cloze",
+      "target_items": [
+        "mitigate",
+        "carbon footprint",
+        "finite resources"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Complete each sentence with the appropriate Environment expression from the taught batch.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Transitioning to local rail freight helps manufacturers reduce their ______."
+        },
+        {
+          "num": 2,
+          "prompt": "Because fossil fuels are ______, long-term energy security requires renewable alternatives."
+        },
+        {
+          "num": 3,
+          "prompt": "Flood barriers and urban parks work together to ______ the damage caused by extreme rainfall."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

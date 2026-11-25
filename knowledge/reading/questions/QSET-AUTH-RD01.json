@@ -1,0 +1,81 @@
+{
+  "question_set_id": "QSET-AUTH-RD01",
+  "passage_id": "PASSAGE-AUTH-RD01",
+  "skill": "reading",
+  "title": "Urban Microclimates and the Sponge-City Paradigm — Practice Questions",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "hidden_key": true,
+  "recommended_principles": [
+    "RD-CORE-001",
+    "RD-TFNG-001",
+    "RD-MI-001",
+    "RD-MI-002",
+    "RD-MI-003",
+    "RD-MI-004",
+    "RD-MI-005"
+  ],
+  "groups": [
+    {
+      "group_id": "QG-AUTH-RD01-G01",
+      "question_type": "true-false-not-given",
+      "instructions": "Questions 1–4: Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD01-001",
+          "number": 1,
+          "prompt": "Twentieth-century urban drainage designs successfully prevented all forms of street flooding during heavy rainstorms."
+        },
+        {
+          "question_id": "Q-AUTH-RD01-002",
+          "number": 2,
+          "prompt": "A study in four East Asian cities found that concrete commercial streets were cooler at night than nearby parks."
+        },
+        {
+          "question_id": "Q-AUTH-RD01-003",
+          "number": 3,
+          "prompt": "Water stored in sponge-city cisterns during wet seasons can help cool urban air during dry periods."
+        },
+        {
+          "question_id": "Q-AUTH-RD01-004",
+          "number": 4,
+          "prompt": "The East Asian municipal study also recorded higher asthma rates among residents living along concrete corridors."
+        }
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD01-G02",
+      "question_type": "matching-information",
+      "instructions": "Questions 5–7: Reading Passage 1 has five paragraphs, A–E. Which paragraph contains the following information? Write the correct letter, A–E. NB: You may use any letter more than once.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD01-005",
+          "number": 5,
+          "prompt": "An explanation of why installing permeable surfaces in older urban districts can be unexpectedly expensive."
+        },
+        {
+          "question_id": "Q-AUTH-RD01-006",
+          "number": 6,
+          "prompt": "A warning about how neglected debris can sharply reduce the water-absorbing performance of porous surfaces over time."
+        },
+        {
+          "question_id": "Q-AUTH-RD01-007",
+          "number": 7,
+          "prompt": "A reason why sponge-city infrastructure cannot completely replace deep underground drainage systems during severe storms."
+        }
+      ]
+    },
+    {
+      "group_id": "QG-AUTH-RD01-G03",
+      "question_type": "sentence-completion",
+      "instructions": "Question 8: Complete the sentence below. Choose NO MORE THAN TWO WORDS from the passage for the answer.",
+      "questions": [
+        {
+          "question_id": "Q-AUTH-RD01-008",
+          "number": 8,
+          "prompt": "Using stored rainwater to water street trees cools the surrounding air through a process known as ______."
+        }
+      ]
+    }
+  ]
+}

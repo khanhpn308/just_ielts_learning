@@ -1,0 +1,601 @@
+{
+  "module": "vocabulary",
+  "topic_id": "education_and_learning",
+  "topic_name": "Education and Learning",
+  "authorization": "authorized_original",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "VOC-AUTH-EDU-001",
+      "expression": "cram",
+      "lemma": "cram",
+      "pos": "verb",
+      "sense_key": "study intensively before exam",
+      "us_ipa": "/kræm/",
+      "uk_ipa": "/kræm/",
+      "meaning_en": "to study very hard and intensively over a short period just before an examination",
+      "meaning_vi": "học nhồi nhét (học dồn dập trong thời gian ngắn trước kỳ thi)",
+      "contextual_meaning": "Attempting to cram the entire syllabus the night before an exam rarely builds lasting comprehension.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "cram for an exam",
+        "cram sth into sth"
+      ],
+      "countability": null,
+      "register": "informal / academic informal",
+      "connotation": "slightly negative",
+      "common_mistakes": "Do not say 'cram an exam'; always use 'cram for an exam'.",
+      "word_family": {
+        "noun": "cramming",
+        "verb": "cram"
+      },
+      "collocations": [
+        "cram for an exam",
+        "cram for a test",
+        "last-minute cramming"
+      ],
+      "synonyms": [
+        "swot"
+      ],
+      "contextual_paraphrases": [
+        "revise intensively at the last minute",
+        "study under extreme time pressure"
+      ],
+      "example_en": "Attempting to cram the entire syllabus the night before an exam rarely builds lasting comprehension.",
+      "example_vi": "Cố gắng học nhồi nhét toàn bộ đề cương vào đêm trước kỳ thi hiếm khi giúp hiểu sâu lâu dài.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U001",
+          "unit_title": "Cramming for success: study and academic work",
+          "physical_page": 10
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-002",
+      "expression": "rote learning",
+      "lemma": "rote learning",
+      "pos": "noun",
+      "sense_key": "mechanical memorisation",
+      "us_ipa": "/ˈroʊt ˌlɝː.nɪŋ/",
+      "uk_ipa": "/ˈrəʊt ˌlɜː.nɪŋ/",
+      "meaning_en": "learning something in order to repeat it from memory rather than to understand it",
+      "meaning_vi": "học vẹt (học thuộc lòng máy móc mà không hiểu bản chất)",
+      "contextual_meaning": "Modern universities are shifting away from rote learning toward analytical problem-solving.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "learn by rote",
+        "rely on rote learning"
+      ],
+      "countability": "uncountable",
+      "register": "academic",
+      "connotation": "negative in academic contexts",
+      "common_mistakes": "Say 'learn by rote' or 'rote learning', not 'by rote learning'.",
+      "word_family": {
+        "phrase": "by rote"
+      },
+      "collocations": [
+        "rely on rote learning",
+        "discourage rote learning",
+        "traditional rote learning"
+      ],
+      "synonyms": [
+        "mechanical memorisation"
+      ],
+      "contextual_paraphrases": [
+        "memorising without deep comprehension",
+        "learning mechanically off by heart"
+      ],
+      "example_en": "Modern universities are shifting away from rote learning toward analytical problem-solving.",
+      "example_vi": "Các trường đại học hiện đại đang chuyển dần từ cách học vẹt sang giải quyết vấn đề có phân tích.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U001",
+          "unit_title": "Cramming for success: study and academic work",
+          "physical_page": 10
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "evaluation",
+        "comparison_and_contrast"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-003",
+      "expression": "acquire knowledge",
+      "lemma": "acquire knowledge",
+      "pos": "phrase",
+      "sense_key": "gain knowledge through learning",
+      "us_ipa": "/əˈkwaɪr ˈnɑː.lɪdʒ/",
+      "uk_ipa": "/əˈkwaɪər ˈnɒl.ɪdʒ/",
+      "meaning_en": "to gain or develop understanding and skills through experience or study",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức qua học tập và trải nghiệm",
+      "contextual_meaning": "Postgraduate researchers must acquire knowledge of rigorous experimental design early in their degree.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "acquire knowledge of sth",
+        "acquire in-depth knowledge"
+      ],
+      "countability": "uncountable",
+      "register": "academic formal",
+      "connotation": "positive / formal",
+      "common_mistakes": "Use 'acquire knowledge of [academic subject]', NOT 'get the knowledge' or 'knowledge for [a discipline]'.",
+      "word_family": {
+        "verb": "acquire",
+        "noun": "acquisition",
+        "adjective": "acquired"
+      },
+      "collocations": [
+        "acquire extensive knowledge",
+        "acquire specialist knowledge",
+        "acquire firsthand knowledge"
+      ],
+      "synonyms": [
+        "gain knowledge",
+        "obtain knowledge"
+      ],
+      "contextual_paraphrases": [
+        "broaden one's knowledge base",
+        "develop expertise in a discipline"
+      ],
+      "example_en": "Postgraduate researchers must acquire knowledge of rigorous experimental design early in their degree.",
+      "example_vi": "Nghiên cứu sinh cần tích lũy kiến thức về thiết kế thực nghiệm chặt chẽ ngay từ đầu chương trình.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "IVU-65",
+          "unit_key": "IVU-65-U005",
+          "unit_title": "Striving to achieve",
+          "physical_page": 29
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "register",
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-004",
+      "expression": "prior knowledge",
+      "lemma": "prior knowledge",
+      "pos": "noun",
+      "sense_key": "knowledge before new learning",
+      "us_ipa": "/ˈpraɪ.ɚ ˈnɑː.lɪdʒ/",
+      "uk_ipa": "/ˈpraɪ.ər ˈnɒl.ɪdʒ/",
+      "meaning_en": "information or understanding that you already possess before starting a course",
+      "meaning_vi": "kiến thức có trước / kiến thức nền tảng đã tích lũy",
+      "contextual_meaning": "The introductory data science module assumes no prior knowledge of statistical coding.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "no prior knowledge is required",
+        "build on prior knowledge"
+      ],
+      "countability": "uncountable",
+      "register": "academic",
+      "connotation": "neutral",
+      "common_mistakes": "Knowledge is uncountable: never write 'a prior knowledge' or 'prior knowledges'.",
+      "word_family": {
+        "adjective": "prior"
+      },
+      "collocations": [
+        "require prior knowledge",
+        "assume prior knowledge",
+        "activate prior knowledge"
+      ],
+      "synonyms": [
+        "background knowledge",
+        "pre-existing knowledge"
+      ],
+      "contextual_paraphrases": [
+        "existing familiarity with the subject",
+        "prerequisite understanding"
+      ],
+      "example_en": "The introductory data science module assumes no prior knowledge of statistical coding.",
+      "example_vi": "Học phần khoa học dữ liệu nhập môn không yêu cầu kiến thức nền tảng trước về lập trình thống kê.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "IVU-65",
+          "unit_key": "IVU-65-U005",
+          "unit_title": "Striving to achieve",
+          "physical_page": 29
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-005",
+      "expression": "curriculum",
+      "lemma": "curriculum",
+      "pos": "noun",
+      "sense_key": "educational course of study",
+      "us_ipa": "/kəˈrɪk.jə.ləm/",
+      "uk_ipa": "/kəˈrɪk.jə.ləm/",
+      "meaning_en": "the subjects comprising a course of study in a school or university",
+      "meaning_vi": "chương trình giảng dạy / khung chương trình học",
+      "contextual_meaning": "Secondary schools are revising the national curriculum to integrate climate literacy.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "on the curriculum",
+        "in the curriculum"
+      ],
+      "countability": "countable (plural: curricula)",
+      "register": "academic / institutional",
+      "connotation": "neutral",
+      "common_mistakes": "In formal academic writing, prefer the plural 'curricula' rather than 'curriculums'.",
+      "word_family": {
+        "adjective": "extracurricular",
+        "noun": "curriculum"
+      },
+      "collocations": [
+        "national curriculum",
+        "core curriculum",
+        "broad curriculum",
+        "extracurricular activities"
+      ],
+      "synonyms": [
+        "syllabus",
+        "course of study"
+      ],
+      "contextual_paraphrases": [
+        "academic programme",
+        "educational syllabus"
+      ],
+      "example_en": "Secondary schools are revising the national curriculum to integrate climate literacy.",
+      "example_vi": "Các trường trung học đang điều chỉnh chương trình giảng dạy quốc gia để tích hợp hiểu biết về khí hậu.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U014",
+          "unit_title": "Education",
+          "physical_page": 35
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "classification"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-006",
+      "expression": "compulsory",
+      "lemma": "compulsory",
+      "pos": "adjective",
+      "sense_key": "mandatory by regulation",
+      "us_ipa": "/kəmˈpʌl.sɚ.i/",
+      "uk_ipa": "/kəmˈpʌl.sər.i/",
+      "meaning_en": "required by law or an official rule; obligatory",
+      "meaning_vi": "bắt buộc (theo luật định hoặc quy định)",
+      "contextual_meaning": "School attendance remains compulsory until age sixteen in many jurisdictions.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "compulsory for sb",
+        "compulsory education"
+      ],
+      "countability": null,
+      "register": "formal / legal / academic",
+      "connotation": "neutral",
+      "common_mistakes": "Do not confuse 'compulsory' (required by rule) with 'compulsive' (uncontrollable psychological urge).",
+      "word_family": {
+        "noun": "compulsion",
+        "adjective": "compulsory",
+        "adverb": "compulsorily"
+      },
+      "collocations": [
+        "compulsory education",
+        "compulsory subject",
+        "compulsory attendance",
+        "make sth compulsory"
+      ],
+      "synonyms": [
+        "mandatory",
+        "obligatory"
+      ],
+      "contextual_paraphrases": [
+        "statutorily required",
+        "non-optional"
+      ],
+      "example_en": "School attendance remains compulsory until age sixteen in many jurisdictions.",
+      "example_vi": "Việc đi học vẫn là bắt buộc cho đến năm mười sáu tuổi tại nhiều quốc gia.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U014",
+          "unit_title": "Education",
+          "physical_page": 35
+        }
+      ],
+      "topics": [
+        "education_and_learning",
+        "crime_and_law"
+      ],
+      "language_functions": [
+        "evaluation",
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-007",
+      "expression": "vocational",
+      "lemma": "vocational",
+      "pos": "adjective",
+      "sense_key": "relating to career practical skills",
+      "us_ipa": "/voʊˈkeɪ.ʃən.əl/",
+      "uk_ipa": "/vəʊˈkeɪ.ʃən.əl/",
+      "meaning_en": "providing practical skills and training that prepare learners for a specific trade or career",
+      "meaning_vi": "thuộc về học nghề / đào tạo kỹ năng nghề thực hành",
+      "contextual_meaning": "Expanding accredited vocational programmes can reduce youth unemployment more effectively than theoretical degrees alone.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "vocational training",
+        "vocational qualification"
+      ],
+      "countability": null,
+      "register": "academic / policy",
+      "connotation": "positive / practical",
+      "common_mistakes": "Contrast 'vocational' (practical job-oriented) with 'academic' (theoretical/scholarly).",
+      "word_family": {
+        "noun": "vocation",
+        "adjective": "vocational"
+      },
+      "collocations": [
+        "vocational training",
+        "vocational course",
+        "vocational education",
+        "vocational skills"
+      ],
+      "synonyms": [
+        "career-oriented",
+        "job-specific"
+      ],
+      "contextual_paraphrases": [
+        "hands-on skills training",
+        "non-academic career preparation"
+      ],
+      "example_en": "Expanding accredited vocational programmes can reduce youth unemployment more effectively than theoretical degrees alone.",
+      "example_vi": "Việc mở rộng các chương trình đào tạo nghề được kiểm định có thể giảm thất nghiệp ở người trẻ hiệu quả hơn so với chỉ tập trung vào bằng cấp lý thuyết.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "IVU-65",
+          "unit_key": "IVU-65-U005",
+          "unit_title": "Striving to achieve",
+          "physical_page": 31
+        }
+      ],
+      "topics": [
+        "education_and_learning",
+        "work_and_careers"
+      ],
+      "language_functions": [
+        "comparison_and_contrast",
+        "classification"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-008",
+      "expression": "continuous assessment",
+      "lemma": "continuous assessment",
+      "pos": "noun",
+      "sense_key": "periodic progressive evaluation",
+      "us_ipa": "/kənˈtɪn.ju.əs əˈses.mənt/",
+      "uk_ipa": "/kənˈtɪn.ju.əs əˈses.mənt/",
+      "meaning_en": "evaluating learners via coursework and assignments throughout a term rather than a single final exam",
+      "meaning_vi": "đánh giá quá trình (chấm điểm liên tục qua bài tập suốt khóa học)",
+      "contextual_meaning": "Combining continuous assessment with a final project reduces exam anxiety and rewards steady effort.",
+      "cefr_level": "B2",
+      "grammar_patterns": [
+        "based on continuous assessment",
+        "system of continuous assessment"
+      ],
+      "countability": "uncountable",
+      "register": "academic",
+      "connotation": "positive",
+      "common_mistakes": "Do not confuse 'continuous' (unbroken over time) with 'continual' (repeatedly interrupting).",
+      "word_family": {
+        "verb": "assess",
+        "noun": "assessment",
+        "adjective": "continuous"
+      },
+      "collocations": [
+        "system of continuous assessment",
+        "combine continuous assessment with exams"
+      ],
+      "synonyms": [
+        "formative assessment",
+        "ongoing evaluation"
+      ],
+      "contextual_paraphrases": [
+        "coursework-based evaluation",
+        "ongoing performance tracking"
+      ],
+      "example_en": "Combining continuous assessment with a final project reduces exam anxiety and rewards steady effort.",
+      "example_vi": "Việc kết hợp đánh giá quá trình với đồ án cuối kỳ giúp giảm áp lực thi cử và ghi nhận nỗ lực đều đặn.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U014",
+          "unit_title": "Education",
+          "physical_page": 35
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "evaluation",
+        "comparison_and_contrast"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-009",
+      "expression": "secure a place",
+      "lemma": "secure a place",
+      "pos": "phrase",
+      "sense_key": "win admission to university",
+      "us_ipa": "/səˈkjʊr ə pleɪs/",
+      "uk_ipa": "/sɪˈkjʊər ə pleɪs/",
+      "meaning_en": "to obtain competitive admission or an offer to study at a university or programme",
+      "meaning_vi": "giành được một suất trúng tuyển (vào đại học/chương trình học)",
+      "contextual_meaning": "Strong research experience helped her secure a place in a competitive engineering faculty.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "secure a place at university",
+        "secure a place on a course"
+      ],
+      "countability": null,
+      "register": "academic formal",
+      "connotation": "achievement / positive",
+      "common_mistakes": "Use 'secure a place at [university]' or 'on [a course]', not 'secure a seat into'.",
+      "word_family": {
+        "adjective": "secure",
+        "verb": "secure",
+        "noun": "security"
+      },
+      "collocations": [
+        "secure a university place",
+        "secure a place at university",
+        "secure a funded place"
+      ],
+      "synonyms": [
+        "gain admission",
+        "win a place"
+      ],
+      "contextual_paraphrases": [
+        "be accepted into university",
+        "earn an offer of admission"
+      ],
+      "example_en": "Strong research experience helped her secure a place in a competitive engineering faculty.",
+      "example_vi": "Kinh nghiệm nghiên cứu vững vàng đã giúp cô ấy giành được suất vào khoa kỹ thuật có tính cạnh tranh cao.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-ADV",
+          "unit_key": "ECI-ADV-U017",
+          "unit_title": "Student life",
+          "physical_page": 42
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "evaluation",
+        "academic_reporting"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-EDU-010",
+      "expression": "higher education",
+      "lemma": "higher education",
+      "pos": "noun",
+      "sense_key": "tertiary level education",
+      "us_ipa": "/ˌhaɪ.ɚ edʒ.əˈkeɪ.ʃən/",
+      "uk_ipa": "/ˌhaɪ.ər edʒ.ʊˈkeɪ.ʃən/",
+      "meaning_en": "education at colleges or universities beyond secondary school",
+      "meaning_vi": "giáo dục đại học và sau đại học (bậc cao đẳng, đại học)",
+      "contextual_meaning": "Public subsidies can widen access to higher education for students from low-income households.",
+      "cefr_level": "B1",
+      "grammar_patterns": [
+        "in higher education",
+        "enter higher education",
+        "pursue higher education"
+      ],
+      "countability": "uncountable",
+      "register": "academic",
+      "connotation": "neutral",
+      "common_mistakes": "Always say 'higher education' or 'tertiary education', never 'high education'.",
+      "word_family": {
+        "adjective": "educational",
+        "noun": "education"
+      },
+      "collocations": [
+        "enter higher education",
+        "higher education institution",
+        "access to higher education"
+      ],
+      "synonyms": [
+        "tertiary education",
+        "university education"
+      ],
+      "contextual_paraphrases": [
+        "college-level study",
+        "post-secondary education"
+      ],
+      "example_en": "Public subsidies can widen access to higher education for students from low-income households.",
+      "example_vi": "Trợ cấp công có thể mở rộng cơ hội tiếp cận giáo dục đại học cho sinh viên từ các gia đình thu nhập thấp.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-EDU",
+          "unit_title": "Practice: Education Paraphrasing",
+          "physical_page": 30
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "language_functions": [
+        "comparison_and_contrast",
+        "definition_and_explanation"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

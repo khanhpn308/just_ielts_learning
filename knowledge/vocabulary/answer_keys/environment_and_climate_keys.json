@@ -1,0 +1,21 @@
+{
+  "module": "vocabulary",
+  "topic_id": "environment_and_climate",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-VOC-ENV-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "carbon footprint",
+        "2": "finite resources",
+        "3": "mitigate"
+      },
+      "explanations": {
+        "1": "'reduce their carbon footprint' means lower total emissions.",
+        "2": "'finite resources' means limited, exhaustible supplies.",
+        "3": "'mitigate' means make damage less severe."
+      }
+    }
+  ]
+}

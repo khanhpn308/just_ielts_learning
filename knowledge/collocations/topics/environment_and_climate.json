@@ -1,0 +1,58 @@
+{
+  "module": "collocations",
+  "topic_id": "environment_and_climate",
+  "topic_name": "Environment and Climate",
+  "authorization": "authorized_original",
+  "item_count": 2,
+  "collocations": [
+    {
+      "collocation_id": "COL-AUTH-ENV-001",
+      "expression": "mitigate the effects of",
+      "components": [
+        "mitigate (v)",
+        "the effects (n)",
+        "of (prep)"
+      ],
+      "collocation_type": "verb + noun + preposition",
+      "meaning_vi": "giảm nhẹ tác động của (hiện tượng bất lợi)",
+      "context_sentence": "Coastal wetlands play a vital role in mitigating the effects of storm surges.",
+      "usage_warning": "Do not pair 'mitigate' with positive things; it only collocates with harm, risks, or negative effects.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "IVU-65",
+          "unit_key": "IVU-65-U015",
+          "physical_page": 78
+        }
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-ENV-002",
+      "expression": "shrink one's carbon footprint",
+      "components": [
+        "shrink (v)",
+        "one's carbon footprint (n)"
+      ],
+      "collocation_type": "verb + noun phrase",
+      "meaning_vi": "thu hẹp / cắt giảm dấu chân carbon",
+      "context_sentence": "Improving building insulation is a cost-effective way to shrink a household's carbon footprint.",
+      "usage_warning": "Natural verbs with 'carbon footprint': 'reduce', 'lower', 'shrink', 'offset'; avoid 'kill' or 'erase'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U033",
+          "physical_page": 74
+        }
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

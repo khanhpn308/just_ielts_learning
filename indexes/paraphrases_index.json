@@ -1,0 +1,69 @@
+{
+  "authorization": "authorized_original",
+  "topics": {
+    "crime_and_law": {
+      "topic_id": "crime_and_law",
+      "material_file": "knowledge/paraphrases/topics/crime_and_law.json",
+      "exercise_file": "knowledge/paraphrases/exercises/crime_and_law_practice.json",
+      "answer_key_file": "knowledge/paraphrases/answer_keys/crime_and_law_keys.json",
+      "item_ids": [
+        "PARA-AUTH-CRM-001",
+        "PARA-AUTH-CRM-002"
+      ],
+      "item_count": 2
+    },
+    "education_and_learning": {
+      "topic_id": "education_and_learning",
+      "material_file": "knowledge/paraphrases/topics/education_and_learning.json",
+      "exercise_file": "knowledge/paraphrases/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/paraphrases/answer_keys/education_and_learning_keys.json",
+      "item_ids": [
+        "PARA-AUTH-EDU-001",
+        "PARA-AUTH-EDU-002",
+        "PARA-AUTH-EDU-003"
+      ],
+      "item_count": 3
+    },
+    "environment_and_climate": {
+      "topic_id": "environment_and_climate",
+      "material_file": "knowledge/paraphrases/topics/environment_and_climate.json",
+      "exercise_file": "knowledge/paraphrases/exercises/environment_and_climate_practice.json",
+      "answer_key_file": "knowledge/paraphrases/answer_keys/environment_and_climate_keys.json",
+      "item_ids": [
+        "PARA-AUTH-ENV-001"
+      ],
+      "item_count": 1
+    },
+    "work_and_careers": {
+      "topic_id": "work_and_careers",
+      "material_file": "knowledge/paraphrases/topics/work_and_careers.json",
+      "exercise_file": null,
+      "answer_key_file": null,
+      "item_ids": [
+        "PARA-AUTH-WRK-001",
+        "PARA-AUTH-WRK-002"
+      ],
+      "item_count": 2
+    },
+    "writing_task1_trends": {
+      "topic_id": "writing_task1_trends",
+      "material_file": "knowledge/paraphrases/topics/writing_task1_trends.json",
+      "exercise_file": null,
+      "answer_key_file": null,
+      "item_ids": [
+        "PARA-AUTH-T1-001"
+      ],
+      "item_count": 1
+    },
+    "writing_task2_arguments": {
+      "topic_id": "writing_task2_arguments",
+      "material_file": "knowledge/paraphrases/topics/writing_task2_arguments.json",
+      "exercise_file": null,
+      "answer_key_file": null,
+      "item_ids": [
+        "PARA-AUTH-T2-001"
+      ],
+      "item_count": 1
+    }
+  }
+}

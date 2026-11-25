@@ -1,0 +1,40 @@
+{
+  "module": "collocations",
+  "topic_id": "education_and_learning",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-COL-EDU-01",
+      "category": "collocation",
+      "topic": "education_and_learning",
+      "exercise_type": "error_correction_and_completion",
+      "target_items": [
+        "acquire knowledge of",
+        "secure a place at university",
+        "continuous assessment",
+        "cram for an exam"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Fix the collocation error in sentences 1–2 and complete sentences 3–4 using the taught Education collocations.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Correction: 'Many candidates fail because they cram the exam at the last minute.'"
+        },
+        {
+          "num": 2,
+          "prompt": "Correction: 'Students should get the knowledge about classical economics before writing the thesis.'"
+        },
+        {
+          "num": 3,
+          "prompt": "Completion: 'High grades and a clear research proposal helped him ______.'"
+        },
+        {
+          "num": 4,
+          "prompt": "Completion: 'Weekly lab reports form part of the course's ______.'"
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

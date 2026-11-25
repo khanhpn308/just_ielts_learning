@@ -1,0 +1,39 @@
+{
+  "module": "paraphrases",
+  "topic_id": "education_and_learning",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-PARA-EDU-01",
+      "category": "paraphrase",
+      "topic": "education_and_learning",
+      "exercise_type": "paraphrase_transformation",
+      "target_items": [
+        "attend university",
+        "tuition fees",
+        "students who have graduated"
+      ],
+      "origin_type": "tutor_transfer_exercise_grounded_in_source",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-EDU",
+          "physical_page": 30
+        }
+      ],
+      "instructions": "Paraphrase both sentences into formal academic IELTS Task 2 style using the taught Education paraphrase pairs, paying attention to precision between tuition fees and broader education costs.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "More students are attending university these days, even though tuition fees are very high."
+        },
+        {
+          "num": 2,
+          "prompt": "Students who have graduated often earn higher salaries than those without degrees."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

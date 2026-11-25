@@ -1,0 +1,25 @@
+{
+  "module": "paraphrases",
+  "topic_id": "environment_and_climate",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-PARA-ENV-01",
+      "category": "paraphrase",
+      "topic": "environment_and_climate",
+      "exercise_type": "paraphrase_transformation",
+      "target_items": [
+        "protect the environment"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Rewrite the sentence using a more precise academic paraphrase from the Environment module.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Strict industrial regulations are necessary if governments want to protect the environment."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

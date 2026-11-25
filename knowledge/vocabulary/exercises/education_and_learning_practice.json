@@ -1,0 +1,50 @@
+{
+  "module": "vocabulary",
+  "topic_id": "education_and_learning",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-VOC-EDU-01",
+      "category": "vocabulary",
+      "topic": "education_and_learning",
+      "exercise_type": "contextual_cloze",
+      "target_items": [
+        "cram",
+        "rote learning",
+        "acquire knowledge",
+        "prior knowledge",
+        "compulsory",
+        "continuous assessment"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Complete each sentence using ONE taught Education expression from the current batch in its correct grammatical form. Do not use a word bank.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Because the beginners' workshop starts from first principles, no ______ of coding is required."
+        },
+        {
+          "num": 2,
+          "prompt": "Critics argue that relying on ______ encourages memorisation without conceptual understanding."
+        },
+        {
+          "num": 3,
+          "prompt": "Students who ______ for an exam overnight often forget key concepts within a week."
+        },
+        {
+          "num": 4,
+          "prompt": "In many countries, schooling is ______ up to the age of sixteen by law."
+        },
+        {
+          "num": 5,
+          "prompt": "Instead of grading only a single final paper, the faculty uses ______ across the semester."
+        },
+        {
+          "num": 6,
+          "prompt": "Laboratory courses help undergraduates ______ of experimental safety through hands-on practice."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

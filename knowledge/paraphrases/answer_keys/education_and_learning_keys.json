@@ -1,0 +1,19 @@
+{
+  "module": "paraphrases",
+  "topic_id": "education_and_learning",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-PARA-EDU-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "An increasing proportion of young people are pursuing higher education, despite substantial tertiary instruction charges / university tuition fees.",
+        "2": "University graduates / Degree holders frequently command higher salaries than individuals without formal tertiary qualifications."
+      },
+      "explanations": {
+        "1": "Replaces 'attending university' with 'pursuing higher education' and keeps 'tuition fees' / 'instruction charges' accurate without conflating living expenses.",
+        "2": "Uses 'university graduates' or 'degree holders' concisely."
+      }
+    }
+  ]
+}

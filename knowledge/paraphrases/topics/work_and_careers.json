@@ -1,0 +1,50 @@
+{
+  "module": "paraphrases",
+  "topic_id": "work_and_careers",
+  "topic_name": "Work and Careers",
+  "authorization": "authorized_original",
+  "item_count": 2,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-WRK-001",
+      "topic": "work_and_careers",
+      "original_expression": "well-paid jobs",
+      "paraphrase_variants": [
+        "lucrative employment",
+        "high-earning roles",
+        "financially rewarding careers"
+      ],
+      "meaning_vi": "công việc lương cao / thu nhập hấp dẫn",
+      "nuances": "'lucrative' implies substantial profit or income; 'financially rewarding' pairs cleanly with 'yet demanding' in Task 2 contrast clauses.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-WORK",
+          "physical_page": 35
+        }
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "paraphrase_id": "PARA-AUTH-WRK-002",
+      "topic": "work_and_careers",
+      "original_expression": "work-life balance",
+      "paraphrase_variants": [
+        "equilibrium between professional and personal life",
+        "healthy separation between work and leisure"
+      ],
+      "meaning_vi": "sự cân bằng giữa công việc và cuộc sống cá nhân",
+      "nuances": "Use 'equilibrium between...' in formal Writing Task 2 when avoiding repetition of the compound noun 'work-life balance'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-WORK",
+          "physical_page": 35
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

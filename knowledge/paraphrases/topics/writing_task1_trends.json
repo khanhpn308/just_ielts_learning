@@ -1,0 +1,30 @@
+{
+  "module": "paraphrases",
+  "topic_id": "writing_task1_trends",
+  "topic_name": "writing_task1_trends",
+  "authorization": "authorized_original",
+  "item_count": 1,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-T1-001",
+      "topic": "writing_task1_trends",
+      "original_expression": "the number of X increased sharply",
+      "paraphrase_variants": [
+        "X experienced a steep upward trajectory",
+        "figures for X climbed substantially",
+        "there was a pronounced surge in X"
+      ],
+      "meaning_vi": "số lượng X tăng mạnh (dùng trong Writing Task 1)",
+      "nuances": "Only use 'surge' for very rapid, large increases; use 'climbed substantially' for strong sustained growth.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-T1-GEN",
+          "physical_page": 5
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

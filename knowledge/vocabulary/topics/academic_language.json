@@ -1,0 +1,190 @@
+{
+  "module": "vocabulary",
+  "topic_id": "academic_language",
+  "topic_name": "Academic Language",
+  "authorization": "authorized_original",
+  "item_count": 3,
+  "items": [
+    {
+      "item_id": "VOC-AUTH-ACA-001",
+      "expression": "empirically",
+      "lemma": "empirically",
+      "pos": "adverb",
+      "sense_key": "based on observation or experiment",
+      "us_ipa": "/ɪmˈpɪr.ɪ.kəl.i/",
+      "uk_ipa": "/ɪmˈpɪr.ɪ.kəl.i/",
+      "meaning_en": "in a way that is based on verifiable observation, measurement, or experiment rather than pure theory",
+      "meaning_vi": "một cách thực nghiệm / dựa trên quan sát và bằng chứng thực tế",
+      "contextual_meaning": "Whether smaller class sizes improve test scores must be tested empirically across diverse regions.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "test empirically",
+        "demonstrate empirically"
+      ],
+      "countability": null,
+      "register": "academic formal",
+      "connotation": "objective / rigorous",
+      "common_mistakes": "Do not confuse 'empirical' (evidence-based) with 'imperial' (relating to an empire).",
+      "word_family": {
+        "adjective": "empirical",
+        "adverb": "empirically",
+        "noun": "empiricism"
+      },
+      "collocations": [
+        "empirically proven",
+        "empirically grounded",
+        "test empirically"
+      ],
+      "synonyms": [
+        "experimentally",
+        "observationally"
+      ],
+      "contextual_paraphrases": [
+        "through verifiable evidence",
+        "via systematic observation"
+      ],
+      "example_en": "Whether smaller class sizes improve test scores must be tested empirically across diverse regions.",
+      "example_vi": "Liệu sĩ số lớp nhỏ hơn có cải thiện điểm số hay không cần được kiểm chứng bằng thực nghiệm trên nhiều khu vực.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "AVU",
+          "unit_key": "AVU-U042",
+          "unit_title": "Evidence and reasoning",
+          "physical_page": 92
+        }
+      ],
+      "topics": [
+        "academic_language",
+        "science_and_technology"
+      ],
+      "language_functions": [
+        "evidence_and_reasoning"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-002",
+      "expression": "disparity",
+      "lemma": "disparity",
+      "pos": "noun",
+      "sense_key": "unfair or significant difference",
+      "us_ipa": "/dɪˈspær.ə.ti/",
+      "uk_ipa": "/dɪˈspær.ə.ti/",
+      "meaning_en": "a noticeable and often unfair difference between two groups, levels, or conditions",
+      "meaning_vi": "sự chênh lệch, bất bình đẳng rõ rệt",
+      "contextual_meaning": "The report highlighted a stark disparity in digital infrastructure between rural and metropolitan schools.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "disparity between A and B",
+        "widening disparity in sth"
+      ],
+      "countability": "countable / uncountable",
+      "register": "academic formal",
+      "connotation": "often critical (inequity)",
+      "common_mistakes": "Use 'disparity between X and Y' or 'disparity in [noun]', not 'disparity with'.",
+      "word_family": {
+        "noun": "disparity",
+        "adjective": "disparate"
+      },
+      "collocations": [
+        "stark disparity",
+        "regional disparity",
+        "income disparity",
+        "bridge the disparity"
+      ],
+      "synonyms": [
+        "inequality",
+        "gap",
+        "imbalance"
+      ],
+      "contextual_paraphrases": [
+        "marked divergence",
+        "unequal distribution"
+      ],
+      "example_en": "The report highlighted a stark disparity in digital infrastructure between rural and metropolitan schools.",
+      "example_vi": "Báo cáo đã chỉ ra sự chênh lệch rõ rệt về hạ tầng số giữa trường học nông thôn và đô thị lớn.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "AVU",
+          "unit_key": "AVU-U046",
+          "unit_title": "Comparison and contrast",
+          "physical_page": 100
+        }
+      ],
+      "topics": [
+        "academic_language",
+        "society_and_global_issues"
+      ],
+      "language_functions": [
+        "comparison_and_contrast"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-003",
+      "expression": "exacerbate",
+      "lemma": "exacerbate",
+      "pos": "verb",
+      "sense_key": "worsen an existing problem",
+      "us_ipa": "/ɪɡˈzæs.ɚ.beɪt/",
+      "uk_ipa": "/ɪɡˈzæs.ə.beɪt/",
+      "meaning_en": "to make an existing problem, bad situation, or negative feeling worse",
+      "meaning_vi": "làm trầm trọng thêm (một vấn đề vốn đã xấu)",
+      "contextual_meaning": "Unregulated coastal construction can exacerbate seasonal flooding during intense storms.",
+      "cefr_level": "C1",
+      "grammar_patterns": [
+        "exacerbate a problem",
+        "exacerbate inequalities"
+      ],
+      "countability": null,
+      "register": "academic formal",
+      "connotation": "negative",
+      "common_mistakes": "Only use 'exacerbate' for problems/negative conditions — never say 'exacerbate improvements'.",
+      "word_family": {
+        "verb": "exacerbate",
+        "noun": "exacerbation"
+      },
+      "collocations": [
+        "exacerbate the crisis",
+        "exacerbate inequalities",
+        "exacerbate tensions"
+      ],
+      "synonyms": [
+        "aggravate",
+        "intensify",
+        "worsen"
+      ],
+      "contextual_paraphrases": [
+        "compound an existing difficulty",
+        "make a situation more acute"
+      ],
+      "example_en": "Unregulated coastal construction can exacerbate seasonal flooding during intense storms.",
+      "example_vi": "Việc xây dựng ven biển thiếu kiểm soát có thể làm trầm trọng thêm tình trạng ngập lụt theo mùa khi có bão lớn.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "AVU",
+          "unit_key": "AVU-U037",
+          "unit_title": "Cause and effect",
+          "physical_page": 82
+        }
+      ],
+      "topics": [
+        "academic_language",
+        "environment_and_climate"
+      ],
+      "language_functions": [
+        "cause_and_effect"
+      ],
+      "learning_priority": "high",
+      "productive_target": true,
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

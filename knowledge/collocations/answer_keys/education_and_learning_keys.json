@@ -1,0 +1,23 @@
+{
+  "module": "collocations",
+  "topic_id": "education_and_learning",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-COL-EDU-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "cram for the exam",
+        "2": "acquire knowledge of classical economics",
+        "3": "secure a place at university",
+        "4": "continuous assessment"
+      },
+      "explanations": {
+        "1": "'cram' is intransitive here and requires 'for'.",
+        "2": "Use 'acquire/gain knowledge of [subject]', not 'get the knowledge about'.",
+        "3": "'secure a place at university' is the natural formal collocation.",
+        "4": "'continuous assessment' matches weekly coursework."
+      }
+    }
+  ]
+}

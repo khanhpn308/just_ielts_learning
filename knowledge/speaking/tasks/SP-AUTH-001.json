@@ -1,0 +1,40 @@
+{
+  "speaking_set_id": "SP-AUTH-001",
+  "skill": "speaking",
+  "title": "Speaking Practice Set 1 — Study, Practical Skills, and Lifelong Learning",
+  "publication_permission": "authorized_original",
+  "origin_type": "tutor_created",
+  "target_vocabulary_topics": [
+    "education_and_learning",
+    "work_and_careers"
+  ],
+  "part_1": {
+    "topic": "Study and Daily Learning Habits",
+    "questions": [
+      "What subject or skill are you focusing on most at the moment?",
+      "Do you prefer studying regularly in short sessions or preparing intensively right before a deadline? Why?",
+      "Is there a practical skill you wish you had learned earlier at school?",
+      "How has technology changed the way you review new information?"
+    ]
+  },
+  "part_2": {
+    "cue_card_title": "Describe a practical skill you learned outside a traditional classroom.",
+    "prompts": [
+      "what the skill was",
+      "how and where you learned it",
+      "what challenges you faced while practising it",
+      "and explain how this skill has been useful in your study or work."
+    ],
+    "prep_minutes": 1,
+    "speaking_minutes": 2
+  },
+  "part_3": {
+    "topic": "Vocational Training, Higher Education, and Workforce Readiness",
+    "questions": [
+      "Why do some societies still value university degrees more highly than vocational qualifications?",
+      "To what extent should employers share responsibility for training young staff rather than expecting schools to teach everything?",
+      "How might rapid technological change alter the balance between theoretical knowledge and hands-on skills over the next decade?"
+    ]
+  },
+  "feedback_boundaries": "Provide criterion-grounded feedback on Fluency/Coherence (discourse organization), Lexical Resource, and Grammatical Range/Accuracy. Do NOT evaluate pronunciation from text alone."
+}

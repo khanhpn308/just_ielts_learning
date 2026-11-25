@@ -1,0 +1,40 @@
+{
+  "module": "collocations",
+  "topic_id": "work_and_careers",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-COL-WRK-01",
+      "category": "collocation",
+      "topic": "work_and_careers",
+      "exercise_type": "collocation_choice",
+      "target_items": [
+        "hold a high-powered job",
+        "embark on a career",
+        "climb the career ladder",
+        "derive job satisfaction from"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Choose or supply the exact natural collocation to complete each sentence.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Before you ______ in journalism, try contributing articles to a campus newspaper."
+        },
+        {
+          "num": 2,
+          "prompt": "Many teachers ______ helping struggling learners overcome early obstacles."
+        },
+        {
+          "num": 3,
+          "prompt": "Annual appraisals and skills training make it easier for staff to ______."
+        },
+        {
+          "num": 4,
+          "prompt": "Few people can ______ in international finance without sacrificing some personal time."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "authorization": "authorized_original",
+  "topics": {
+    "academic_language": {
+      "topic_id": "academic_language",
+      "material_file": "knowledge/collocations/topics/academic_language.json",
+      "exercise_file": null,
+      "answer_key_file": null,
+      "item_ids": [
+        "COL-AUTH-ACA-001",
+        "COL-AUTH-ACA-002"
+      ],
+      "item_count": 2
+    },
+    "education_and_learning": {
+      "topic_id": "education_and_learning",
+      "material_file": "knowledge/collocations/topics/education_and_learning.json",
+      "exercise_file": "knowledge/collocations/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/collocations/answer_keys/education_and_learning_keys.json",
+      "item_ids": [
+        "COL-AUTH-EDU-001",
+        "COL-AUTH-EDU-002",
+        "COL-AUTH-EDU-003",
+        "COL-AUTH-EDU-004"
+      ],
+      "item_count": 4
+    },
+    "environment_and_climate": {
+      "topic_id": "environment_and_climate",
+      "material_file": "knowledge/collocations/topics/environment_and_climate.json",
+      "exercise_file": null,
+      "answer_key_file": null,
+      "item_ids": [
+        "COL-AUTH-ENV-001",
+        "COL-AUTH-ENV-002"
+      ],
+      "item_count": 2
+    },
+    "work_and_careers": {
+      "topic_id": "work_and_careers",
+      "material_file": "knowledge/collocations/topics/work_and_careers.json",
+      "exercise_file": "knowledge/collocations/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/collocations/answer_keys/work_and_careers_keys.json",
+      "item_ids": [
+        "COL-AUTH-WRK-001",
+        "COL-AUTH-WRK-002",
+        "COL-AUTH-WRK-003",
+        "COL-AUTH-WRK-004"
+      ],
+      "item_count": 4
+    }
+  }
+}

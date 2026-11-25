@@ -1,0 +1,109 @@
+{
+  "module": "collocations",
+  "topic_id": "education_and_learning",
+  "topic_name": "Education and Learning",
+  "authorization": "authorized_original",
+  "item_count": 4,
+  "collocations": [
+    {
+      "collocation_id": "COL-AUTH-EDU-001",
+      "expression": "acquire knowledge of",
+      "components": [
+        "acquire (v)",
+        "knowledge (n)",
+        "of (prep)"
+      ],
+      "collocation_type": "verb + noun + preposition",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức về một lĩnh vực cụ thể",
+      "context_sentence": "University students must acquire knowledge of rigorous research methodologies.",
+      "usage_warning": "Say 'knowledge OF [an academic discipline]' (e.g. knowledge of classical music), NOT 'knowledge about/for [a discipline]' and NOT 'get the knowledge'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "IVU-65",
+          "unit_key": "IVU-65-U005",
+          "physical_page": 29
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-EDU-002",
+      "expression": "secure a place at university",
+      "components": [
+        "secure (v)",
+        "a place (n)",
+        "at (prep)",
+        "university (n)"
+      ],
+      "collocation_type": "verb + noun + preposition",
+      "meaning_vi": "giành được một suất trúng tuyển vào đại học",
+      "context_sentence": "Outstanding academic performance helped her secure a place at a leading research university.",
+      "usage_warning": "Use 'secure a place AT [institution]' or 'ON [a degree programme]'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "ECI-ADV",
+          "unit_key": "ECI-ADV-U017",
+          "physical_page": 42
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-EDU-003",
+      "expression": "continuous assessment",
+      "components": [
+        "continuous (adj)",
+        "assessment (n)"
+      ],
+      "collocation_type": "adjective + noun",
+      "meaning_vi": "đánh giá quá trình liên tục",
+      "context_sentence": "Many educators argue that continuous assessment reflects student progress more accurately than one-off exams.",
+      "usage_warning": "Use 'continuous' (unbroken), not 'continual'. 'Assessment' in this sense is uncountable.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U014",
+          "physical_page": 35
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "collocation_id": "COL-AUTH-EDU-004",
+      "expression": "cram for an exam",
+      "components": [
+        "cram (v)",
+        "for (prep)",
+        "an exam (n)"
+      ],
+      "collocation_type": "verb + preposition + noun",
+      "meaning_vi": "học nhồi nhét trước kỳ thi",
+      "context_sentence": "Cramming for an exam rarely leads to durable memory consolidation.",
+      "usage_warning": "Always include 'for': 'cram for an exam', not 'cram an exam'.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U001",
+          "physical_page": 10
+        }
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

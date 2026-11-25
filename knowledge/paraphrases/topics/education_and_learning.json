@@ -1,0 +1,72 @@
+{
+  "module": "paraphrases",
+  "topic_id": "education_and_learning",
+  "topic_name": "Education and Learning",
+  "authorization": "authorized_original",
+  "item_count": 3,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-EDU-001",
+      "topic": "education_and_learning",
+      "original_expression": "attend university",
+      "paraphrase_variants": [
+        "pursue higher education",
+        "enter tertiary education",
+        "enrol in a degree programme"
+      ],
+      "meaning_vi": "học đại học / theo đuổi giáo dục bậc cao",
+      "nuances": "'enter tertiary education' is highly formal/academic; 'pursue higher education' emphasizes sustained academic commitment; 'enrol in a degree programme' emphasizes formal registration.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-EDU",
+          "physical_page": 30
+        }
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "paraphrase_id": "PARA-AUTH-EDU-002",
+      "topic": "education_and_learning",
+      "original_expression": "tuition fees",
+      "paraphrase_variants": [
+        "the cost of university study",
+        "tertiary education costs",
+        "academic instruction charges"
+      ],
+      "meaning_vi": "học phí / chi phí đào tạo đại học",
+      "nuances": "'tuition fees' refers strictly to instruction fees, whereas 'education costs' is broader and can include living expenses and study materials.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-EDU",
+          "physical_page": 30
+        }
+      ],
+      "verification_status": "tutor_verified"
+    },
+    {
+      "paraphrase_id": "PARA-AUTH-EDU-003",
+      "topic": "education_and_learning",
+      "original_expression": "students who have graduated",
+      "paraphrase_variants": [
+        "university graduates",
+        "degree holders",
+        "tertiary-educated adults"
+      ],
+      "meaning_vi": "sinh viên tốt nghiệp / người có bằng đại học",
+      "nuances": "'degree holders' emphasizes the credential held; 'university graduates' emphasizes completion of an undergraduate/postgraduate course.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-EDU",
+          "physical_page": 31
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

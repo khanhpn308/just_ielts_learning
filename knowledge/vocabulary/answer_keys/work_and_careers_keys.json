@@ -1,0 +1,23 @@
+{
+  "module": "vocabulary",
+  "topic_id": "work_and_careers",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-VOC-WRK-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "embark on a career",
+        "2": "high-powered job",
+        "3": "climb the career ladder",
+        "4": "job satisfaction"
+      },
+      "explanations": {
+        "1": "'embark on a career in [field]' means start a profession.",
+        "2": "'high-powered job' fits a demanding senior role in banking.",
+        "3": "'climb the career ladder' expresses upward progression.",
+        "4": "'job satisfaction' refers to fulfilment at work."
+      }
+    }
+  ]
+}

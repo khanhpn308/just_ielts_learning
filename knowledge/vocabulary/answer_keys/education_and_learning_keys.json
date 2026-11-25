@@ -1,0 +1,27 @@
+{
+  "module": "vocabulary",
+  "topic_id": "education_and_learning",
+  "concealed_during_practice": true,
+  "answer_keys": [
+    {
+      "exercise_id": "EX-AUTH-VOC-EDU-01",
+      "verification_status": "tutor_verified",
+      "answers": {
+        "1": "prior knowledge",
+        "2": "rote learning",
+        "3": "cram",
+        "4": "compulsory",
+        "5": "continuous assessment",
+        "6": "acquire knowledge"
+      },
+      "explanations": {
+        "1": "'prior knowledge' is uncountable and pairs with 'no ... of'.",
+        "2": "'rote learning' refers to mechanical memorisation without understanding.",
+        "3": "'cram' pairs with 'for an exam'.",
+        "4": "'compulsory' means required by law.",
+        "5": "'continuous assessment' contrasts with a single final paper.",
+        "6": "'acquire knowledge' pairs with 'of experimental safety'."
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "skills": {
+    "reading": {
+      "status": "AVAILABLE",
+      "items": [
+        {
+          "passage_id": "PASSAGE-AUTH-RD01",
+          "title": "Urban Microclimates and the Sponge-City Paradigm",
+          "passage_file": "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
+          "question_file": "knowledge/reading/questions/QSET-AUTH-RD01.json",
+          "answer_key_file": "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json",
+          "recommended_principles": [
+            "RD-CORE-001",
+            "RD-TFNG-001",
+            "RD-MI-001",
+            "RD-MI-002",
+            "RD-MI-003",
+            "RD-MI-004",
+            "RD-MI-005"
+          ],
+          "authorization": "authorized_original"
+        }
+      ],
+      "unavailable_notice": "knowledge/reading/unavailable_catalog.md"
+    },
+    "listening": {
+      "status": "STRATEGY_ONLY_AUDIO_UNAVAILABLE",
+      "items": [
+        {
+          "guide_id": "LS-AUTH-001",
+          "title": "Active Listening & Distractor Awareness Guide",
+          "material_file": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+          "authorization": "authorized_original"
+        }
+      ],
+      "unavailable_notice": "knowledge/listening/README.md"
+    },
+    "writing": {
+      "status": "AVAILABLE",
+      "items": [
+        {
+          "task_id": "WR-AUTH-T1-001",
+          "part": "task-1",
+          "title": "Academic Writing Task 1 — Municipal Electricity Generation Mix (2010 vs 2025)",
+          "material_file": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
+          "authorization": "authorized_original"
+        },
+        {
+          "task_id": "WR-AUTH-T2-001",
+          "part": "task-2",
+          "title": "Academic Writing Task 2 — Vocational Training vs University Degrees",
+          "material_file": "knowledge/writing/tasks/WR-AUTH-T2-001.json",
+          "authorization": "authorized_original"
+        }
+      ],
+      "rubric_file": "knowledge/writing/rubrics/writing-band-checklists.md"
+    },
+    "speaking": {
+      "status": "AVAILABLE",
+      "items": [
+        {
+          "speaking_set_id": "SP-AUTH-001",
+          "title": "Speaking Practice Set 1 — Study, Practical Skills, and Lifelong Learning",
+          "material_file": "knowledge/speaking/tasks/SP-AUTH-001.json",
+          "authorization": "authorized_original"
+        }
+      ],
+      "rubric_file": "knowledge/speaking/rubrics/speaking-band-checklists.md"
+    }
+  }
+}

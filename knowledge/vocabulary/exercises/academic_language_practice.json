@@ -1,0 +1,35 @@
+{
+  "module": "vocabulary",
+  "topic_id": "academic_language",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-VOC-ACA-01",
+      "category": "vocabulary",
+      "topic": "academic_language",
+      "exercise_type": "contextual_cloze",
+      "target_items": [
+        "empirically",
+        "disparity",
+        "exacerbate"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Complete each sentence with the appropriate Academic Language item from the taught batch.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Rising housing prices could ______ existing socio-economic pressures in major cities."
+        },
+        {
+          "num": 2,
+          "prompt": "The longitudinal study found a persistent ______ in graduation rates between the two districts."
+        },
+        {
+          "num": 3,
+          "prompt": "Policy claims about classroom technology should be tested ______ before nationwide adoption."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

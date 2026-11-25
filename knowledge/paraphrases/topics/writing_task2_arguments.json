@@ -1,0 +1,30 @@
+{
+  "module": "paraphrases",
+  "topic_id": "writing_task2_arguments",
+  "topic_name": "writing_task2_arguments",
+  "authorization": "authorized_original",
+  "item_count": 1,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-T2-001",
+      "topic": "writing_task2_arguments",
+      "original_expression": "many people think that",
+      "paraphrase_variants": [
+        "it is widely contended that",
+        "a substantial body of opinion holds that",
+        "proponents frequently argue that"
+      ],
+      "meaning_vi": "nhiều người cho rằng (mở đầu luận điểm Writing Task 2)",
+      "nuances": "Use 'it is widely contended that' for neutral academic framing; use 'proponents argue that' when attributing a specific side of a debate.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-T2-GEN",
+          "physical_page": 16
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

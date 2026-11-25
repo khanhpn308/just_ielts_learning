@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0.0",
+  "authorization": "authorized_original",
+  "topics": {
+    "academic_language": {
+      "topic_id": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json",
+      "item_ids": [
+        "VOC-AUTH-ACA-001",
+        "VOC-AUTH-ACA-002",
+        "VOC-AUTH-ACA-003"
+      ],
+      "item_count": 3
+    },
+    "education_and_learning": {
+      "topic_id": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json",
+      "item_ids": [
+        "VOC-AUTH-EDU-001",
+        "VOC-AUTH-EDU-002",
+        "VOC-AUTH-EDU-003",
+        "VOC-AUTH-EDU-004",
+        "VOC-AUTH-EDU-005",
+        "VOC-AUTH-EDU-006",
+        "VOC-AUTH-EDU-007",
+        "VOC-AUTH-EDU-008",
+        "VOC-AUTH-EDU-009",
+        "VOC-AUTH-EDU-010"
+      ],
+      "item_count": 10
+    },
+    "environment_and_climate": {
+      "topic_id": "environment_and_climate",
+      "material_file": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "exercise_file": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json",
+      "item_ids": [
+        "VOC-AUTH-ENV-001",
+        "VOC-AUTH-ENV-002",
+        "VOC-AUTH-ENV-003"
+      ],
+      "item_count": 3
+    },
+    "work_and_careers": {
+      "topic_id": "work_and_careers",
+      "material_file": "knowledge/vocabulary/topics/work_and_careers.json",
+      "exercise_file": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json",
+      "item_ids": [
+        "VOC-AUTH-WRK-001",
+        "VOC-AUTH-WRK-002",
+        "VOC-AUTH-WRK-003",
+        "VOC-AUTH-WRK-004"
+      ],
+      "item_count": 4
+    }
+  },
+  "entries": {
+    "VOC-AUTH-EDU-001": {
+      "expression": "cram",
+      "pos": "verb",
+      "sense_key": "study intensively before exam",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-002": {
+      "expression": "rote learning",
+      "pos": "noun",
+      "sense_key": "mechanical memorisation",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-003": {
+      "expression": "acquire knowledge",
+      "pos": "phrase",
+      "sense_key": "gain knowledge through learning",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-004": {
+      "expression": "prior knowledge",
+      "pos": "noun",
+      "sense_key": "knowledge before new learning",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-005": {
+      "expression": "curriculum",
+      "pos": "noun",
+      "sense_key": "educational course of study",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-006": {
+      "expression": "compulsory",
+      "pos": "adjective",
+      "sense_key": "mandatory by regulation",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-007": {
+      "expression": "vocational",
+      "pos": "adjective",
+      "sense_key": "relating to career practical skills",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-008": {
+      "expression": "continuous assessment",
+      "pos": "noun",
+      "sense_key": "periodic progressive evaluation",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-009": {
+      "expression": "secure a place",
+      "pos": "phrase",
+      "sense_key": "win admission to university",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-EDU-010": {
+      "expression": "higher education",
+      "pos": "noun",
+      "sense_key": "tertiary level education",
+      "topic": "education_and_learning",
+      "material_file": "knowledge/vocabulary/topics/education_and_learning.json",
+      "exercise_file": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json"
+    },
+    "VOC-AUTH-WRK-001": {
+      "expression": "high-powered job",
+      "pos": "phrase",
+      "sense_key": "an important and influential job",
+      "topic": "work_and_careers",
+      "material_file": "knowledge/vocabulary/topics/work_and_careers.json",
+      "exercise_file": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json"
+    },
+    "VOC-AUTH-WRK-002": {
+      "expression": "embark on a career",
+      "pos": "phrase",
+      "sense_key": "start a new career",
+      "topic": "work_and_careers",
+      "material_file": "knowledge/vocabulary/topics/work_and_careers.json",
+      "exercise_file": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json"
+    },
+    "VOC-AUTH-WRK-003": {
+      "expression": "climb the career ladder",
+      "pos": "phrase",
+      "sense_key": "advance professionally through promotions",
+      "topic": "work_and_careers",
+      "material_file": "knowledge/vocabulary/topics/work_and_careers.json",
+      "exercise_file": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json"
+    },
+    "VOC-AUTH-WRK-004": {
+      "expression": "job satisfaction",
+      "pos": "noun",
+      "sense_key": "fulfilment from work",
+      "topic": "work_and_careers",
+      "material_file": "knowledge/vocabulary/topics/work_and_careers.json",
+      "exercise_file": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json"
+    },
+    "VOC-AUTH-ENV-001": {
+      "expression": "mitigate",
+      "pos": "verb",
+      "sense_key": "make less severe",
+      "topic": "environment_and_climate",
+      "material_file": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "exercise_file": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json"
+    },
+    "VOC-AUTH-ENV-002": {
+      "expression": "carbon footprint",
+      "pos": "noun",
+      "sense_key": "total greenhouse gas emissions",
+      "topic": "environment_and_climate",
+      "material_file": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "exercise_file": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json"
+    },
+    "VOC-AUTH-ENV-003": {
+      "expression": "finite resources",
+      "pos": "noun",
+      "sense_key": "limited non-renewable supplies",
+      "topic": "environment_and_climate",
+      "material_file": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "exercise_file": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json"
+    },
+    "VOC-AUTH-ACA-001": {
+      "expression": "empirically",
+      "pos": "adverb",
+      "sense_key": "based on observation or experiment",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-002": {
+      "expression": "disparity",
+      "pos": "noun",
+      "sense_key": "unfair or significant difference",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-003": {
+      "expression": "exacerbate",
+      "pos": "verb",
+      "sense_key": "worsen an existing problem",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    }
+  }
+}

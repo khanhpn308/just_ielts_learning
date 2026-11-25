@@ -1,0 +1,30 @@
+{
+  "module": "paraphrases",
+  "topic_id": "environment_and_climate",
+  "topic_name": "Environment and Climate",
+  "authorization": "authorized_original",
+  "item_count": 1,
+  "paraphrases": [
+    {
+      "paraphrase_id": "PARA-AUTH-ENV-001",
+      "topic": "environment_and_climate",
+      "original_expression": "protect the environment",
+      "paraphrase_variants": [
+        "safeguard ecological systems",
+        "preserve natural habitats",
+        "promote environmental stewardship"
+      ],
+      "meaning_vi": "bảo vệ môi trường / gìn giữ hệ sinh thái",
+      "nuances": "'preserve natural habitats' is specific to ecosystems/wildlife, whereas 'safeguard ecological systems' works well in policy arguments.",
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "NB-PARA",
+          "unit_key": "NB-PARA-PRAC-ENV",
+          "physical_page": 43
+        }
+      ],
+      "verification_status": "tutor_verified"
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.0.0",
+  "release_version": "1.0.0",
+  "generated_at": "2026-11-25T15:19:29.057849+00:00",
+  "target_repository": "khanhpn308/just_ielts_learning",
+  "included_modules": [
+    "collocations",
+    "listening",
+    "paraphrases",
+    "principles",
+    "reading",
+    "speaking",
+    "vocabulary",
+    "writing"
+  ],
+  "availability_summary": {
+    "READY_FOR_EXPORT": 8,
+    "PARTIAL": 1,
+    "INDEX_ONLY": 1,
+    "BLOCKED": 2,
+    "EXCLUDED": 3
+  },
+  "file_count": 81,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "65ea2c2917d7aed9196b10abd1512b96ac1cebb06ed232d1d7b59ba09119e117",
+      "size_bytes": 2242
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "bf4e8a8a9d1a729409898b7a9ba56efca4f9937314821294bc1632dfb6314a7c",
+      "size_bytes": 5014
+    },
+    {
+      "path": "TUTOR.md",
+      "sha256": "4cd2eaf55cb2c1ef02f38240b98d890036c778688a1484155f958d332fad4011",
+      "size_bytes": 9172
+    },
+    {
+      "path": "curriculum/catalog_units.json",
+      "sha256": "4883ddc068a68ed1bc90c169411eac21464555fcf3d9db32f9320bf6f4506de0",
+      "size_bytes": 220572
+    },
+    {
+      "path": "curriculum/language_functions.json",
+      "sha256": "344d25569e2b6268150f76b6e6924200f28d9f72d18ea3403cdddc9050659a93",
+      "size_bytes": 2674
+    },
+    {
+      "path": "curriculum/topics.json",
+      "sha256": "2806f2d6797d015119244c1e805380bf264a70474d50ff7ba21845839e86900f",
+      "size_bytes": 24109
+    },
+    {
+      "path": "curriculum/tracks.json",
+      "sha256": "253fc9535148c3bce1470d95f8ef2fb31900e4a14879c8836cd5c90619b68508",
+      "size_bytes": 14643
+    },
+    {
+      "path": "indexes/availability.json",
+      "sha256": "863d0693343b5b33cf5b865390fac4708b3597b94c97f36f179ef4ef86871f3a",
+      "size_bytes": 15065
+    },
+    {
+      "path": "indexes/collocations_index.json",
+      "sha256": "505268aa4f76767122136c7f276658559af4a42b6dfd9a03c14aab5065156346",
+      "size_bytes": 1729
+    },
+    {
+      "path": "indexes/paraphrases_index.json",
+      "sha256": "129db0045564b20ed739aa862c33b423086eb77d51b1a6f24b3102bbe606ae31",
+      "size_bytes": 2336
+    },
+    {
+      "path": "indexes/request_router.json",
+      "sha256": "01a12d1df1e8cd06dbc4d5f85495c7c0e41b6ed8cbf2e2b494fd669f126ca7c8",
+      "size_bytes": 1624
+    },
+    {
+      "path": "indexes/skills_index.json",
+      "sha256": "8ccd4732d7a6c7cbe868d794daaa0c0f0162b5c7a6d0dfc4b4ee42155bb89924",
+      "size_bytes": 2506
+    },
+    {
+      "path": "indexes/vocabulary_index.json",
+      "sha256": "39ed8168aab8560885dc9871a66c42a4f6ec14268f8936ed4115edd61552f6c5",
+      "size_bytes": 11163
+    },
+    {
+      "path": "knowledge/collocations/answer_keys/education_and_learning_keys.json",
+      "sha256": "83472e010b8eba37ff7a80538dde9bc7974ba7c317f0ae970f3adb32b601c67b",
+      "size_bytes": 769
+    },
+    {
+      "path": "knowledge/collocations/answer_keys/work_and_careers_keys.json",
+      "sha256": "facafbd519e72265e39728140172dff31676bf6ec6907dffb676fd0ecd737b8d",
+      "size_bytes": 659
+    },
+    {
+      "path": "knowledge/collocations/exercises/education_and_learning_practice.json",
+      "sha256": "ffe6df21e10521405c03cc2fd74ba861b5f9c7c90407e4bf68ce95acba5c0031",
+      "size_bytes": 1272
+    },
+    {
+      "path": "knowledge/collocations/exercises/work_and_careers_practice.json",
+      "sha256": "3c25f58c53e3ef7024c8705217c2205b3abda2bdbd9929e69953154c6a4fcd70",
+      "size_bytes": 1206
+    },
+    {
+      "path": "knowledge/collocations/topics/academic_language.json",
+      "sha256": "7e1fa8adf2535ab1e06ad8c60e831e37375e68200690d235dc28db11e8d57a12",
+      "size_bytes": 2063
+    },
+    {
+      "path": "knowledge/collocations/topics/education_and_learning.json",
+      "sha256": "c3acb7bcf1864d28c56a56fb499963c4ad7a1cdc8f42d1b2fd65eeb91ca7c3ea",
+      "size_bytes": 3680
+    },
+    {
+      "path": "knowledge/collocations/topics/environment_and_climate.json",
+      "sha256": "1be1ee3fb3aceafdac28d993dff69efba71049c76aa56e08f659cafead29f437",
+      "size_bytes": 1965
+    },
+    {
+      "path": "knowledge/collocations/topics/work_and_careers.json",
+      "sha256": "2f928f9198da1a86fe7bebcfcaff15cc35b0d3e90288f9c3e55e752acbc5f12d",
+      "size_bytes": 3613
+    },
+    {
+      "path": "knowledge/listening/README.md",
+      "sha256": "df79116655564ee18171f983208109110eade4a84d538f36683c351be01fd44b",
+      "size_bytes": 764
+    },
+    {
+      "path": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+      "sha256": "c8606acf5201c1ffdc9300ed83e3e6b4d52a76b1dbbdac28e08d01e8904f8ac9",
+      "size_bytes": 1056
+    },
+    {
+      "path": "knowledge/paraphrases/answer_keys/crime_and_law_keys.json",
+      "sha256": "46025077cd7971b19914788130a78cf8769602428794ec9a26a810898bb9cc42",
+      "size_bytes": 572
+    },
+    {
+      "path": "knowledge/paraphrases/answer_keys/education_and_learning_keys.json",
+      "sha256": "86f8cf37bafb206cb234af53d91239d011a1db8db12ee34649bbad7c99035e6c",
+      "size_bytes": 852
+    },
+    {
+      "path": "knowledge/paraphrases/answer_keys/environment_and_climate_keys.json",
+      "sha256": "12cb5d716a18ff531947a72a92613ccc6970271c5af3f1adc6f0b189ece37777",
+      "size_bytes": 558
+    },
+    {
+      "path": "knowledge/paraphrases/exercises/crime_and_law_practice.json",
+      "sha256": "483f4a8f1926e49f7f9637fda2429267ce85811dfdec7a8286df42cab7721e85",
+      "size_bytes": 736
+    },
+    {
+      "path": "knowledge/paraphrases/exercises/education_and_learning_practice.json",
+      "sha256": "bcc33a609eca2145c74e49f3b55a48414694a778e30a13a164beea9db7be115d",
+      "size_bytes": 1257
+    },
+    {
+      "path": "knowledge/paraphrases/exercises/environment_and_climate_practice.json",
+      "sha256": "83a8e41c2e5af7c62fd4f97799347da87ee07aee36c7519229cada80fa272bd3",
+      "size_bytes": 723
+    },
+    {
+      "path": "knowledge/paraphrases/topics/crime_and_law.json",
+      "sha256": "dda21b93a5fad26c5b02ffba4622ea39a0230e5e05529b62aec559d9e0e3cdef",
+      "size_bytes": 1754
+    },
+    {
+      "path": "knowledge/paraphrases/topics/education_and_learning.json",
+      "sha256": "f6fcf8a7a44c40be597b0d7f00c94ae2585c73e198563849373f5ab13dacde03",
+      "size_bytes": 2589
+    },
+    {
+      "path": "knowledge/paraphrases/topics/environment_and_climate.json",
+      "sha256": "d6e53d6db16b271ff2d567d6a41f88d96841b36acc357380b24f7ea62249a0f9",
+      "size_bytes": 998
+    },
+    {
+      "path": "knowledge/paraphrases/topics/work_and_careers.json",
+      "sha256": "3ab40c383e68bff1f666074210a7bf0a0cc60a4b725d8d67e212b7e812ebcb32",
+      "size_bytes": 1726
+    },
+    {
+      "path": "knowledge/paraphrases/topics/writing_task1_trends.json",
+      "sha256": "48fb1cb989ef870ae493ad31cfe4227837f1db809ebcbd737e85af392349a24c",
+      "size_bytes": 991
+    },
+    {
+      "path": "knowledge/paraphrases/topics/writing_task2_arguments.json",
+      "sha256": "b8ceb00d66709bb228180e2386d047b99f5b1ff552d6cb36f2905f96f70989c3",
+      "size_bytes": 1027
+    },
+    {
+      "path": "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json",
+      "sha256": "5965df4f59834005bb348a3b92b7166a7665d56442bdb5b972f0f04c44a42eea",
+      "size_bytes": 5752
+    },
+    {
+      "path": "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
+      "sha256": "d7a9e3bb3638600bf8c56108ae9e1ffff093c02438b26660c580a32e2440c1d4",
+      "size_bytes": 3606
+    },
+    {
+      "path": "knowledge/reading/questions/QSET-AUTH-RD01.json",
+      "sha256": "6125c4307bc9b358f8e8e67df1ccf48b3e87eecf098947991c93fe8f7d866d30",
+      "size_bytes": 3255
+    },
+    {
+      "path": "knowledge/reading/unavailable_catalog.md",
+      "sha256": "162ce484a9ce465f69f2a160be7e679645ad96332254e4795771f76771b2da12",
+      "size_bytes": 616
+    },
+    {
+      "path": "knowledge/speaking/rubrics/speaking-band-checklists.md",
+      "sha256": "561dca1b021f4d57b234d835ccb14fafbcd34f2b1b1d1e58e5de3a62974d75a3",
+      "size_bytes": 496
+    },
+    {
+      "path": "knowledge/speaking/tasks/SP-AUTH-001.json",
+      "sha256": "4047bb57fe9f4414d8f42350a4137a08c8c57940c9f432f772c00647259c9a09",
+      "size_bytes": 1849
+    },
+    {
+      "path": "knowledge/vocabulary/answer_keys/academic_language_keys.json",
+      "sha256": "3f8a5bffc2213777b00374a6e0c88c4612a27f9c4e98ccc4c48fdb913546250f",
+      "size_bytes": 601
+    },
+    {
+      "path": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json",
+      "sha256": "96fe95ffacf6cd7c3c597a3ae3949ea92f95055531b8b9b69a89f986da412d0a",
+      "size_bytes": 889
+    },
+    {
+      "path": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json",
+      "sha256": "226d94e65e17d8ab4877512f1efa5aa424d3ef28d97747556e0e112ffe400591",
+      "size_bytes": 589
+    },
+    {
+      "path": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json",
+      "sha256": "4ed0adcd02a37a5cc75f63836a7dfd62c4014e253a671505195197fd863a571e",
+      "size_bytes": 712
+    },
+    {
+      "path": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "sha256": "1acd315f3ee5859bb9c7f437ec2f178d8789893f4aa6166f70b848362a094e5a",
+      "size_bytes": 1039
+    },
+    {
+      "path": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "sha256": "1e9eae075958621e6206328b8924d3e58be9baa5b5d3307b7f027261bfe3af42",
+      "size_bytes": 1632
+    },
+    {
+      "path": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "sha256": "2fa82d98ce7c2eb42476a2ff4b6f55f1249f26c4aaaa4ec795f9d9fab5a122ba",
+      "size_bytes": 1049
+    },
+    {
+      "path": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "sha256": "e8bf0278c12967a1af7534f7f6db045ae074f9f30666a6debc8905120f8086ef",
+      "size_bytes": 1187
+    },
+    {
+      "path": "knowledge/vocabulary/topics/academic_language.json",
+      "sha256": "34d8a0cde76ea90c7fc5a9fe797556a194d2b8dd29bef9524c4fef7d12d211e4",
+      "size_bytes": 6768
+    },
+    {
+      "path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "sha256": "afd73daec0360945627e0d126f5fde984e1c6a7d695ecb85b18d3bd164016844",
+      "size_bytes": 22171
+    },
+    {
+      "path": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "sha256": "f3bb8d3e79ad04808d0d041d4f0b60d287e1c6d63b63f62df53c3561b9719ffa",
+      "size_bytes": 6936
+    },
+    {
+      "path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "sha256": "7d101e3aab6fa792add84e67b0412a01bcbefd680f6e9944c96f4f6e0d53dd79",
+      "size_bytes": 8971
+    },
+    {
+      "path": "knowledge/writing/rubrics/writing-band-checklists.md",
+      "sha256": "3abe77bdb79a7630e19692f650f3e69491c7151afbb973c994df18dd21b2bf31",
+      "size_bytes": 866
+    },
+    {
+      "path": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
+      "sha256": "7369cf90e3503a09ddcc9f3ee6a65e1c08bdcb003c8585bbe31f2fc4b1f40b32",
+      "size_bytes": 1869
+    },
+    {
+      "path": "knowledge/writing/tasks/WR-AUTH-T2-001.json",
+      "sha256": "66cd1efe5f455df7fbf5034733bdb687c8b684b0ccd1911199625aa9afa89d52",
+      "size_bytes": 1459
+    },
+    {
+      "path": "principles/INDEX.md",
+      "sha256": "b5b16827ec98a1202c97ccb9f06edc768183eed1267f0635628d6f327c69a34f",
+      "size_bytes": 1915
+    },
+    {
+      "path": "principles/README.md",
+      "sha256": "21720e9f577c47841ae83dea29b4d3bcdd5aecd58da6d4cd0c6e8037b7b24af8",
+      "size_bytes": 1089
+    },
+    {
+      "path": "principles/general/8_golden_principles",
+      "sha256": "bdb016ff1a63433adeb61da5699c3657b2e1e03be17f95833bb1b864ea2ccc77",
+      "size_bytes": 10688
+    },
+    {
+      "path": "principles/general/README.md",
+      "sha256": "3a9e7d470de9a27f39d1349bf9b46f846ecf29175c26a3d9c952ab1fbaf6b84a",
+      "size_bytes": 364
+    },
+    {
+      "path": "principles/listening/README.md",
+      "sha256": "43dff94075090cbbdc683494ca6efecb5e50e7cef13a67e88cf3cc9f41d41684",
+      "size_bytes": 262
+    },
+    {
+      "path": "principles/listening/parts/README.md",
+      "sha256": "46b8f7f7a87fd53f9388e45e0caa728c0ff5a6910dc05ce3399957a5ebefd6ce",
+      "size_bytes": 170
+    },
+    {
+      "path": "principles/reading/README.md",
+      "sha256": "3851fea304064dd006a2ee72a7f2efadf174d566db47a9345437a0c6afe79047",
+      "size_bytes": 361
+    },
+    {
+      "path": "principles/reading/core/evidence-based-answering.md",
+      "sha256": "f2f94bea1e67ba3dc7312e26c2009254d33a7560ff1224808cd4ffa16830be42",
+      "size_bytes": 1169
+    },
+    {
+      "path": "principles/reading/question-types/matching-headings/README.md",
+      "sha256": "343bc02b38e960122f7e49c316ce74b6e54fa9fa4ac612fdb3faa9dd94804bf2",
+      "size_bytes": 261
+    },
+    {
+      "path": "principles/reading/question-types/matching-information/distractor-elimination.md",
+      "sha256": "729f5c8fa1b8779c6ed1381dacdb9581a9ad1c9f955a1ea72d91aa4b723f3e78",
+      "size_bytes": 2718
+    },
+    {
+      "path": "principles/reading/question-types/matching-information/evidence-verification.md",
+      "sha256": "fa3cf0767090ec4ebf57ab934e933b665f6af0f75850a3f09eeea4b275b48e05",
+      "size_bytes": 2842
+    },
+    {
+      "path": "principles/reading/question-types/matching-information/paragraph-reuse-and-instructions.md",
+      "sha256": "958c8574dd5943122b8b190495c10c57b3a950b215d02bde201d5512f23dd910",
+      "size_bytes": 2554
+    },
+    {
+      "path": "principles/reading/question-types/matching-information/question-decomposition.md",
+      "sha256": "2597569b5267462e3c192cd00b90da705a2983408eb19cf5f17b71355d68fd37",
+      "size_bytes": 2527
+    },
+    {
+      "path": "principles/reading/question-types/matching-information/semantic-anchor-identification.md",
+      "sha256": "0f82a8e7e4e345389f0b5595ebc78fa29f26ba41e44161daea954f0f2d3c1fb8",
+      "size_bytes": 2789
+    },
+    {
+      "path": "principles/reading/question-types/true-false-not-given/false-vs-not-given.md",
+      "sha256": "d4aada796963c7a8717b69c1883da17d340181740694a9f52fec9d4f883ead91",
+      "size_bytes": 1279
+    },
+    {
+      "path": "principles/speaking/README.md",
+      "sha256": "add82060c6ac15ba7012bd849bc64ad379c8bd7df5e80e3f16fec1abe94273d9",
+      "size_bytes": 197
+    },
+    {
+      "path": "principles/speaking/part-1/README.md",
+      "sha256": "d26251891b58bf5b3b4a4bee38b37378e549bd36507e99e2c56fe017aa54ae99",
+      "size_bytes": 128
+    },
+    {
+      "path": "principles/speaking/part-2/README.md",
+      "sha256": "bbf50d5f3d78174ab686650ecc7f31416c4ec01badb9d7271051af2294100272",
+      "size_bytes": 133
+    },
+    {
+      "path": "principles/speaking/part-3/README.md",
+      "sha256": "789e6f659d58d7b4f2027d3059e3433764a80c33a80cf4f0f7c1c72466b36d43",
+      "size_bytes": 159
+    },
+    {
+      "path": "principles/writing/README.md",
+      "sha256": "94491deb42830fd4dda6015f9bafc2174a25a3091e536abae92240ac2e1c2b1f",
+      "size_bytes": 212
+    },
+    {
+      "path": "principles/writing/task-1/README.md",
+      "sha256": "440d7c34956c5c96fbcb4f7e5a41b3bd1a2026d846a084305017bbfb2224d2cd",
+      "size_bytes": 185
+    },
+    {
+      "path": "principles/writing/task-2/README.md",
+      "sha256": "cc9dbb66a4c7a9d931e1c7831227914d9d969a7642ad2d5c4e05b9fb5c1946c8",
+      "size_bytes": 142
+    },
+    {
+      "path": "rules/github-progress-sync.md",
+      "sha256": "520ab64bc3facad061a3cb1c261e3d1a1ef1ff5ea3d1d1acec3ef7a11389de77",
+      "size_bytes": 2977
+    },
+    {
+      "path": "rules/intent-routing.md",
+      "sha256": "af7679193edbe35079261513e069ab9954e2023352fc4dd57feb77f529eec381",
+      "size_bytes": 3027
+    },
+    {
+      "path": "rules/pedagogy-and-srs.md",
+      "sha256": "70ba9c75184e7a49b192e13dce05d02c2d5f59c9d44a063390bd2034bb945efa",
+      "size_bytes": 3791
+    }
+  ],
+  "privacy_and_copyright_policy": {
+    "private_copyrighted_excluded": true,
+    "private_learner_logs_excluded": true,
+    "secrets_checked": true,
+    "answer_keys_separated": true,
+    "progress_non_destructive": true
+  }
+}

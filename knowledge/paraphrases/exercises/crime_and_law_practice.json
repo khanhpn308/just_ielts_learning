@@ -1,0 +1,26 @@
+{
+  "module": "paraphrases",
+  "topic_id": "crime_and_law",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-PARA-CRM-01",
+      "category": "paraphrase",
+      "topic": "crime_and_law",
+      "exercise_type": "paraphrase_transformation",
+      "target_items": [
+        "reduce crime rates",
+        "send criminals to prison"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Rewrite the sentence in formal academic register using the taught Crime & Law paraphrase expressions.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sending criminals to prison for minor offences does not always reduce crime rates."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "module": "vocabulary",
+  "topic_id": "work_and_careers",
+  "hidden_key": true,
+  "exercises": [
+    {
+      "exercise_id": "EX-AUTH-VOC-WRK-01",
+      "category": "vocabulary",
+      "topic": "work_and_careers",
+      "exercise_type": "contextual_cloze",
+      "target_items": [
+        "high-powered job",
+        "embark on a career",
+        "climb the career ladder",
+        "job satisfaction"
+      ],
+      "origin_type": "tutor_created",
+      "instructions": "Complete each sentence with the appropriate Work & Careers expression from the taught batch.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "After completing her fellowship, she decided to ______ in environmental law."
+        },
+        {
+          "num": 2,
+          "prompt": "Although he held a ______ in investment banking, the long hours left him exhausted."
+        },
+        {
+          "num": 3,
+          "prompt": "Clear mentorship schemes enable junior engineers to ______ steadily."
+        },
+        {
+          "num": 4,
+          "prompt": "Autonomy and supportive colleagues are major drivers of long-term ______."
+        }
+      ],
+      "hidden_key": true
+    }
+  ]
+}
