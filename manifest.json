@@ -15,7 +15,7 @@
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175769919,
+  "total_checksummed_bytes": 175771420,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "4e53665abf4e067ff06e68f7fdf0f5b924df9b95bbcc40344bd6005ef6efb498",
-      "size_bytes": 2212
+      "sha256": "d0e5927d61c23cbe20132e800c6acf3b69e3294ced177435648cc5b239993af1",
+      "size_bytes": 3713
     },
     {
       "path": "ROADMAP.md",

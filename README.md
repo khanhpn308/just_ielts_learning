@@ -2,6 +2,24 @@
 
 Dùng thư viện IELTS Academic trong một ChatGPT Project riêng tư. Sau khi nhánh phát hành có trên GitHub, gia sư đọc trực tiếp từng bài, đoạn hoặc tệp dữ liệu nhỏ theo đường dẫn. Việc học chạy trong Project qua GitHub hoặc web.
 
+## Giáo trình đã tích hợp
+
+Thư viện gồm 444 mục học liệu từ 8 nguồn giáo trình, hỗ trợ học từ vựng theo Unit, collocation, paraphrase và tiếng Anh học thuật.
+
+| Mã | Giáo trình | Phạm vi | Số mục |
+|---|---|---|---:|
+| IVU-60 | Cambridge Vocabulary for IELTS (Band 6.0) | Từ vựng IELTS nền tảng | 25 |
+| IVU-65 | Cambridge Vocabulary for IELTS Advanced (Band 6.5+) | Từ vựng IELTS nâng cao | 25 |
+| EVU-B2 | English Vocabulary in Use Upper-intermediate (4th ed.) | Từ vựng B2 | 101 |
+| EVU-ADV | English Vocabulary in Use Advanced (3rd ed.) | Từ vựng nâng cao | 101 |
+| ECI-INT | English Collocations in Use Intermediate (2nd ed.) | Collocations trung cấp | 60 |
+| ECI-ADV | English Collocations in Use Advanced (2nd ed.) | Collocations nâng cao | 60 |
+| AVU | Academic Vocabulary in Use (2nd ed.) | Từ vựng học thuật, bài học và mục tham khảo | 62 |
+| NB-PARA | How to Paraphrase in the IELTS Test — Ngoc Bach | Kỹ thuật diễn đạt lại | 10 |
+| | **Tổng cộng** | | **444** |
+
+Ngoài ra, thư viện tích hợp Reading và Listening theo bộ VOL, học liệu Writing và Speaking của Ngoc Bach, cùng ngân hàng từ vựng, cụm từ, paraphrase, mẫu ngữ pháp và các nguyên tắc học IELTS. Xem [danh mục giáo trình](curriculum/catalog_units.json) và [phạm vi khả dụng](indexes/availability.json) để biết chi tiết và các giới hạn của từng nguồn.
+
 ## Bắt đầu trong ChatGPT Project
 
 1. Trong **Project settings**, thêm chỉ dẫn sau vào **Instructions**.
