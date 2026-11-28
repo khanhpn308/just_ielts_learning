@@ -69,3 +69,6 @@
 /.env.*
 *.pem
 *.key
+
+# Private local learner state (never stage or publish).
+/.learner/

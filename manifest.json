@@ -10,12 +10,12 @@
   "publication_rights": "operator_confirmation_required_for_selected_source_materials",
   "academic_verification": "separate_per_module_and_item",
   "release_paths": "deployment-paths.txt",
-  "file_count": 5762,
-  "checksummed_file_count": 5761,
+  "file_count": 5764,
+  "checksummed_file_count": 5763,
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175771420,
+  "total_checksummed_bytes": 175786130,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -39,13 +39,18 @@
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "c047e4855e9c63a62f89df7dc87f9abdba09c175b38558630c60a83206083d50",
-      "size_bytes": 3382
+      "sha256": "3587173818814c0eb0ce25863d776ccdcebf53d21b0b1fa834e255f1d489ee77",
+      "size_bytes": 3450
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "005a2c8b38ccba588fae06d0f075648431e46f0bc5894fb21cf114562a9901fa",
+      "size_bytes": 5980
     },
     {
       "path": "README.md",
-      "sha256": "d0e5927d61c23cbe20132e800c6acf3b69e3294ced177435648cc5b239993af1",
-      "size_bytes": 3713
+      "sha256": "70476bda95d2448a0283aeb90f6d6557634b12ac9c57e9697c0a4f6a8e4fa2d2",
+      "size_bytes": 2985
     },
     {
       "path": "ROADMAP.md",
@@ -53,9 +58,14 @@
       "size_bytes": 2964
     },
     {
+      "path": "SETUP.md",
+      "sha256": "1a03718336acbd72c1cce83bcfb3738cdaa00efe46403d0457877167922461df",
+      "size_bytes": 8931
+    },
+    {
       "path": "TUTOR.md",
-      "sha256": "0b2afc798c760b0f87e7b0f5c655c8136a889efe9112537f0a85807d54ff963f",
-      "size_bytes": 6057
+      "sha256": "6a9bc2e63927ae17aa915512cdaf608cf1baea9650a4d703c002276d291b5fcf",
+      "size_bytes": 6641
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -119,8 +129,8 @@
     },
     {
       "path": "deployment-paths.txt",
-      "sha256": "961878b27937ecf63952a6fd4d7adc2a69ec68a053b1cba52cdbb72938fbeec2",
-      "size_bytes": 451945
+      "sha256": "3ed7accd696e9ba247f3b8efa5eae80caaa9427a134400856c20cce219b36559",
+      "size_bytes": 451964
     },
     {
       "path": "indexes/availability.json",

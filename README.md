@@ -1,6 +1,6 @@
 # IELTS cloud learning v1.2.0
 
-Dùng thư viện IELTS Academic trong một ChatGPT Project riêng tư. Sau khi nhánh phát hành có trên GitHub, gia sư đọc trực tiếp từng bài, đoạn hoặc tệp dữ liệu nhỏ theo đường dẫn. Việc học chạy trong Project qua GitHub hoặc web.
+Thư viện IELTS Academic dùng cho hai hình thức học: Chat qua GitHub/web hoặc agent local đọc trực tiếp file trong repository đã clone. Cả hai sử dụng chung học liệu, lộ trình và quy tắc Tutor.
 
 ## Giáo trình đã tích hợp
 
@@ -20,16 +20,16 @@ Thư viện gồm 444 mục học liệu từ 8 nguồn giáo trình, hỗ trợ
 
 Ngoài ra, thư viện tích hợp Reading và Listening theo bộ VOL, học liệu Writing và Speaking của Ngoc Bach, cùng ngân hàng từ vựng, cụm từ, paraphrase, mẫu ngữ pháp và các nguyên tắc học IELTS. Xem [danh mục giáo trình](curriculum/catalog_units.json) và [phạm vi khả dụng](indexes/availability.json) để biết chi tiết và các giới hạn của từng nguồn.
 
-## Bắt đầu trong ChatGPT Project
+## Bắt đầu học
 
-1. Trong **Project settings**, thêm chỉ dẫn sau vào **Instructions**.
+Đọc [SETUP.md — Hướng dẫn thiết lập](SETUP.md) và chọn cách học phù hợp:
 
-   > Bạn là gia sư IELTS Academic của tôi. Đọc TUTOR.md trong repo khanhpn308/just_ielts_learning tại ref main trước khi xử lý yêu cầu. Dùng GitHub nếu có hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md qua web. Giữ cùng ref cho toàn bộ lượt, mở đúng tài liệu học và lưu tiến độ trong Project riêng tư.
+| Hình thức | Bắt đầu | Tiến độ |
+|---|---|---|
+| ChatGPT Project / Chat | Sao chép Instructions trong SETUP.md, truy xuất GitHub hoặc web | Checkpoint riêng tư |
+| Agent local | Clone repository, mở workspace và đọc [AGENTS.md](AGENTS.md) | Thư mục `.learner/` local (Git ignore) |
 
-2. Thử **Học IVU-60 Unit 1**, **Học chủ đề Environment** hoặc **Reading VOL 6 Test 6 Passage 1**. Nếu GitHub không trả về file theo đường dẫn, gia sư thử URL raw rồi nêu đường dẫn cụ thể còn thiếu nếu cần.
-3. Khi nói **Lưu kết quả buổi học**, gia sư tạo bản ghi trong chat. Để dùng trong chat khác thuộc cùng Project, chọn **Add to project sources** trong menu của câu trả lời.
-
-Khả năng dùng ứng dụng GitHub phụ thuộc gói và giao diện ChatGPT. [GitHub trong ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Projects trong ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+Cả hai dùng chung [TUTOR.md](TUTOR.md). Thử **Xem lộ trình**, **Học IVU-60 Unit 1** hoặc **Reading VOL 6 Test 6 Passage 1**.
 
 ## Tài liệu phát hành
 
