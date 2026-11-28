@@ -27,7 +27,7 @@ Danh sách tệp và kiểm tra SHA-256 dành cho người triển khai. Tutor d
 
 ## Triển khai thủ công
 
-Đích công khai là `khanhpn308/just_ielts_learning`. Nhánh phát hành là `expand-learning-corpus`. Quyền phân phối công khai của tài liệu nguồn chờ người vận hành xác nhận. Khả năng mở được tệp và trạng thái kiểm chứng học thuật được ghi trong các chỉ mục độc lập với quyền phân phối.
+Đích công khai là `khanhpn308/just_ielts_learning`. Nhánh phát hành là `main`. Quyền phân phối công khai của tài liệu nguồn chờ người vận hành xác nhận. Khả năng mở được tệp và trạng thái kiểm chứng học thuật được ghi trong các chỉ mục độc lập với quyền phân phối.
 
 Sau khi xác nhận quyền, chạy các lệnh sau trong thư mục repo. Kiểm tra danh sách đã stage trước khi commit. Kiểm tra khoảng trắng áp dụng cho chỉ mục và tài liệu triển khai. Các bản trích xuất giữ định dạng nguồn. `comm -23` phải trả về rỗng. Nếu xuất hiện dòng, kiểm tra các tệp đang được stage từ trước.
 
@@ -40,7 +40,7 @@ git diff --cached --check -- . ':!library/private/**'
 git -c core.quotePath=false diff --cached --name-only | LC_ALL=C sort | LC_ALL=C comm -23 - deployment-paths.txt
 git diff --cached --shortstat
 git commit -m "Enable full IELTS library retrieval from GitHub"
-git push -u origin expand-learning-corpus
+git push -u origin main
 ```
 
 Có thể kiểm tra hash trước khi stage bằng lệnh sau nếu máy triển khai có `jq` và `sha256sum`. `manifest.json` có mặt trong danh sách stage và bỏ hash tự tham chiếu của chính nó. Các mẫu và trạng thái tiến độ có sẵn trong Git được giữ nguyên. Tiến độ mới lưu trong Project riêng tư.
@@ -49,4 +49,4 @@ Có thể kiểm tra hash trước khi stage bằng lệnh sau nếu máy triể
 jq -r '.files[] | "\(.sha256)  \(.path)"' manifest.json | sha256sum --check --quiet
 ```
 
-Sau khi push, dùng ref `expand-learning-corpus` trong chỉ dẫn Project. Nếu đổi ref phát hành, cập nhật chỉ dẫn Project cùng lúc. [Thiết lập Project](../README.md)
+Sau khi push, dùng ref `main` trong chỉ dẫn Project. Nếu đổi ref phát hành, cập nhật chỉ dẫn Project cùng lúc. [Thiết lập Project](../README.md)

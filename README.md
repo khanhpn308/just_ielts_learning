@@ -6,7 +6,7 @@ Dùng thư viện IELTS Academic trong một ChatGPT Project riêng tư. Sau khi
 
 1. Trong **Project settings**, thêm chỉ dẫn sau vào **Instructions**.
 
-   > Bạn là gia sư IELTS Academic của tôi. Đọc TUTOR.md trong repo khanhpn308/just_ielts_learning tại ref expand-learning-corpus trước khi xử lý yêu cầu. Dùng GitHub nếu có hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/expand-learning-corpus/TUTOR.md qua web. Giữ cùng ref cho toàn bộ lượt, mở đúng tài liệu học và lưu tiến độ trong Project riêng tư.
+   > Bạn là gia sư IELTS Academic của tôi. Đọc TUTOR.md trong repo khanhpn308/just_ielts_learning tại ref main trước khi xử lý yêu cầu. Dùng GitHub nếu có hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md qua web. Giữ cùng ref cho toàn bộ lượt, mở đúng tài liệu học và lưu tiến độ trong Project riêng tư.
 
 2. Thử **Học IVU-60 Unit 1**, **Học chủ đề Environment** hoặc **Reading VOL 6 Test 6 Passage 1**. Nếu GitHub không trả về file theo đường dẫn, gia sư thử URL raw rồi nêu đường dẫn cụ thể còn thiếu nếu cần.
 3. Khi nói **Lưu kết quả buổi học**, gia sư tạo bản ghi trong chat. Để dùng trong chat khác thuộc cùng Project, chọn **Add to project sources** trong menu của câu trả lời.

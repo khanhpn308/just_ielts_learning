@@ -213,7 +213,7 @@
   "library_retrieval": {
     "availability": "indexes/availability.json",
     "dependency_report": "sources/library-integration.md",
-    "deployment_ref": "expand-learning-corpus",
+    "deployment_ref": "main",
     "repository": "khanhpn308/just_ielts_learning",
     "path_base": "repository_root",
     "feedback_read": "after_relevant_submission_or_explicit_solution_request",

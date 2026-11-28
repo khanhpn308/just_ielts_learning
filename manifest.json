@@ -3,7 +3,7 @@
   "release_version": "1.2.0",
   "generated_at": "2026-11-28T16:00:43+00:00",
   "target_repository": "khanhpn308/just_ielts_learning",
-  "target_ref": "expand-learning-corpus",
+  "target_ref": "main",
   "target_visibility": "public",
   "deployment_status": "prepared_for_operator_commit_and_push",
   "availability_index": "indexes/availability.json",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "29f9d308f1be8efc6333a314ce0836c549d73fe29e96de2488d8b0333624f422",
-      "size_bytes": 2248
+      "sha256": "4e53665abf4e067ff06e68f7fdf0f5b924df9b95bbcc40344bd6005ef6efb498",
+      "size_bytes": 2212
     },
     {
       "path": "ROADMAP.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "6ca9ce05bbaa7f29d1ab50a9e693542bea68490a9f7734177d2b7bd512664be3",
-      "size_bytes": 6075
+      "sha256": "0b2afc798c760b0f87e7b0f5c655c8136a889efe9112537f0a85807d54ff963f",
+      "size_bytes": 6057
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -124,8 +124,8 @@
     },
     {
       "path": "indexes/availability.json",
-      "sha256": "09d03e098163aab34633054a9ce1eedfe416a89c2b7ded79c0083d67ec7eb773",
-      "size_bytes": 4082
+      "sha256": "4bd87f7c3cc1096800777ab7be0995c5ff1febde2cb9236cae252e319755127a",
+      "size_bytes": 4064
     },
     {
       "path": "indexes/collocations_index.json",
@@ -2029,8 +2029,8 @@
     },
     {
       "path": "indexes/request_router.json",
-      "sha256": "fd5543405ab56ac3d86414bbaad43080244baa91724591f1df4ba77e2a8911f4",
-      "size_bytes": 6770
+      "sha256": "0805868e2119ae46e18c82e0d32eb2bdda1fcb25e842924387d9a08d0f24a373",
+      "size_bytes": 6752
     },
     {
       "path": "indexes/skills_index.json",
@@ -28839,8 +28839,8 @@
     },
     {
       "path": "sources/library-integration.md",
-      "sha256": "1bbab1d1943169a8d43d682622b453a2e01712f55b7eb1107522c883f1043899",
-      "size_bytes": 5392
+      "sha256": "a038508d6a0a7362b2d008354651a0a4c29499d5ae4db491d78782949e89fc8d",
+      "size_bytes": 5338
     }
   ]
 }

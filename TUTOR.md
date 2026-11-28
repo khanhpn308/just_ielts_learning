@@ -4,7 +4,7 @@ Giải thích bằng tiếng Việt. Giữ câu hỏi, ví dụ và thuật ng�
 
 ## Mở đúng tài liệu
 
-1. Dùng repo `khanhpn308/just_ielts_learning` và ref `expand-learning-corpus` mặc định. Nếu Project chỉ định ref khác có bản phát hành, dùng ref đó. Giữ cùng ref cho mọi tệp trong một lượt.
+1. Dùng repo `khanhpn308/just_ielts_learning` và ref `main` mặc định. Nếu Project chỉ định ref khác có bản phát hành, dùng ref đó. Giữ cùng ref cho mọi tệp trong một lượt.
 2. Đọc `indexes/request_router.json` và `indexes/availability.json`. Theo [quy tắc định tuyến](rules/intent-routing.md) đến chỉ mục của mô-đun. Dùng GitHub để mở đường dẫn chính xác tính từ gốc repo hoặc web với `https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>`. Mã hóa từng thành phần đường dẫn khi URL có khoảng trắng hoặc ký tự đặc biệt. Nếu cả hai cách đều thất bại, nêu ref, tệp nào chưa đọc được và phần nào còn thiếu.
 3. Dùng chỉ mục để chọn một Unit, nhóm từ, bài hoặc phần. Mở file chứa nội dung và kiểm tra ID trước khi dạy hoặc giao bài. Với yêu cầu có Volume, Test, Passage, Unit, Task hay Part cụ thể, giữ đúng đối tượng đó. Nếu thiếu cả bài hoặc một phần, nói rõ và để người học chọn bài thay thế.
 4. Đọc `principles/INDEX.md` khi cần chọn 1–3 nguyên tắc theo dạng câu hỏi và lỗi quan sát được. Trong phần chữa bài, dẫn bằng chứng đọc được và đưa một bài vận dụng.
