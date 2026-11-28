@@ -1,0 +1,2411 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U039.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Society and institutions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-001",
+      "collocation_type": "noun + noun / compound",
+      "expression": "alleviate poverty",
+      "grammar_pattern": "n + n",
+      "headword": "alleviate",
+      "index_pdf_page": 162,
+      "normalized_expression": "alleviate poverty",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-002",
+      "collocation_type": "noun + noun / compound",
+      "expression": "asylum seeker",
+      "grammar_pattern": "n + n",
+      "headword": "asylum",
+      "index_pdf_page": 163,
+      "normalized_expression": "asylum seeker",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Most are genuine asylum seekers, but some are economic migrants looking for a better life."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-003",
+      "collocation_type": "adjective + noun",
+      "expression": "political asylum",
+      "grammar_pattern": "adj + n",
+      "headword": "asylum",
+      "index_pdf_page": 163,
+      "normalized_expression": "political asylum",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Thousands of people seek political asylum in other countries every year."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-004",
+      "collocation_type": "verb + noun",
+      "expression": "seek political asylum",
+      "grammar_pattern": "v + np",
+      "headword": "asylum",
+      "index_pdf_page": 163,
+      "normalized_expression": "seek political asylum",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Thousands of people seek political asylum in other countries every year."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-005",
+      "collocation_type": "verb + noun",
+      "expression": "disturb the ecological balance",
+      "grammar_pattern": "v + np",
+      "headword": "balance",
+      "index_pdf_page": 164,
+      "normalized_expression": "disturb the ecological balance",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-006",
+      "collocation_type": "verb + noun",
+      "expression": "breed crime",
+      "grammar_pattern": "v + np",
+      "headword": "breed",
+      "index_pdf_page": 165,
+      "normalized_expression": "breed crime",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Delrio:   I agree, and I accept that children and adults who live on the streets are in desperate need, and that these social conditions breed crime."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-007",
+      "collocation_type": "noun + verb",
+      "expression": "climate change",
+      "grammar_pattern": "n + v",
+      "headword": "change",
+      "index_pdf_page": 166,
+      "normalized_expression": "climate change",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Your article on climate change was   It is clear that we must tackle pollution"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-008",
+      "collocation_type": "noun + noun / compound",
+      "expression": "child labour",
+      "grammar_pattern": "n + n",
+      "headword": "child",
+      "index_pdf_page": 166,
+      "normalized_expression": "child labour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "The sexual exploitation of children is a world-wide problem, as is child labour."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-009",
+      "collocation_type": "noun + noun / compound",
+      "expression": "street children",
+      "grammar_pattern": "n + n",
+      "headword": "children",
+      "index_pdf_page": 166,
+      "normalized_expression": "street children",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "We have thousands sleeping rough^2 every night in cities like London and New York, and street children in a lot of big cities around the world."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] the number of fish in the open, without shelter"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-010",
+      "collocation_type": "noun + noun / compound",
+      "expression": "combat poverty",
+      "grammar_pattern": "n + n",
+      "headword": "combat",
+      "index_pdf_page": 167,
+      "normalized_expression": "combat poverty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Right now, we have a golden opportunity to combat poverty."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-011",
+      "collocation_type": "adjective + noun",
+      "expression": "developing country",
+      "grammar_pattern": "adj + n",
+      "headword": "country",
+      "index_pdf_page": 168,
+      "normalized_expression": "developing country",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-012",
+      "collocation_type": "noun + verb",
+      "expression": "crop fails",
+      "grammar_pattern": "n + v",
+      "headword": "crop",
+      "index_pdf_page": 168,
+      "normalized_expression": "crop fails",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-013",
+      "collocation_type": "noun + verb",
+      "expression": "irreparable damage",
+      "grammar_pattern": "n + v",
+      "headword": "damage",
+      "index_pdf_page": 169,
+      "normalized_expression": "irreparable damage",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-014",
+      "collocation_type": "noun + noun / compound",
+      "expression": "death toll",
+      "grammar_pattern": "n + n",
+      "headword": "death",
+      "index_pdf_page": 169,
+      "normalized_expression": "death toll",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "The death toll was massive."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "debt repayment",
+      "grammar_pattern": "n + n",
+      "headword": "debt",
+      "index_pdf_page": 169,
+      "normalized_expression": "debt repayment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Hundreds of people took to the streets to demonstrate about third-world debt repayments."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-016",
+      "collocation_type": "collocational phrase",
+      "expression": "deplete the ozone layer",
+      "grammar_pattern": "multiword phrase",
+      "headword": "deplete",
+      "index_pdf_page": 169,
+      "normalized_expression": "deplete the ozone layer",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-017",
+      "collocation_type": "adjective + noun",
+      "expression": "deprived region",
+      "grammar_pattern": "adj + n",
+      "headword": "deprived",
+      "index_pdf_page": 169,
+      "normalized_expression": "deprived region",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Some of the most deprived regions have large populations living on the margins of society, and it is for these specific groups that we can do most."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-018",
+      "collocation_type": "noun + verb",
+      "expression": "desperate need",
+      "grammar_pattern": "n + v",
+      "headword": "desperate",
+      "index_pdf_page": 169,
+      "normalized_expression": "desperate need",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Delrio:   I agree, and I accept that children and adults who live on the streets are in desperate need, and that these social conditions breed crime."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-019",
+      "collocation_type": "adjective + noun",
+      "expression": "devastating famine",
+      "grammar_pattern": "adj + n",
+      "headword": "devastating",
+      "index_pdf_page": 169,
+      "normalized_expression": "devastating famine",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U039-39.4",
+          "origin": "original_textbook_exercise",
+          "physical_page": 87,
+          "printed_page": 83,
+          "text": "5 What could governments do in response to a devastating famine?"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-020",
+      "collocation_type": "adjective + noun",
+      "expression": "devastating flood",
+      "grammar_pattern": "adj + n",
+      "headword": "devastating",
+      "index_pdf_page": 169,
+      "normalized_expression": "devastating flood",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Embracing green politics may be   equally devastating floods to others."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-021",
+      "collocation_type": "adjective + noun",
+      "expression": "natural disaster",
+      "grammar_pattern": "adj + n",
+      "headword": "disaster",
+      "index_pdf_page": 170,
+      "normalized_expression": "natural disaster",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "our best hope in the long term, but we need   call these natural disasters, but it is"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-022",
+      "collocation_type": "adjective + noun",
+      "expression": "economic migrant",
+      "grammar_pattern": "adj + n",
+      "headword": "economic",
+      "index_pdf_page": 171,
+      "normalized_expression": "economic migrant",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Most are genuine asylum seekers, but some are economic migrants looking for a better life."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-023",
+      "collocation_type": "adjective + noun",
+      "expression": "global economy",
+      "grammar_pattern": "adj + n",
+      "headword": "economy",
+      "index_pdf_page": 171,
+      "normalized_expression": "global economy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "But so much depends on the global economy."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-024",
+      "collocation_type": "verb + noun",
+      "expression": "eradicate poverty",
+      "grammar_pattern": "v + np",
+      "headword": "eradicate",
+      "index_pdf_page": 171,
+      "normalized_expression": "eradicate poverty",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-025",
+      "collocation_type": "verb + noun",
+      "expression": "escape poverty",
+      "grammar_pattern": "v + np",
+      "headword": "escape",
+      "index_pdf_page": 171,
+      "normalized_expression": "escape poverty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Millions of people have succeeded in escaping poverty in the last decade, but it is also true that in some regions, more people than ever are living below the poverty line, and we must help these people to lift them out of poverty."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-026",
+      "collocation_type": "verb + noun",
+      "expression": "exhaust fumes",
+      "grammar_pattern": "v + np",
+      "headword": "exhaust",
+      "index_pdf_page": 172,
+      "normalized_expression": "exhaust fumes",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Exhaust fumes from"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-027",
+      "collocation_type": "noun + noun / compound",
+      "expression": "sexual exploitation",
+      "grammar_pattern": "n + n",
+      "headword": "explanation",
+      "index_pdf_page": 172,
+      "normalized_expression": "sexual exploitation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "The sexual exploitation of children is a world-wide problem, as is child labour."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-028",
+      "collocation_type": "noun + noun / compound",
+      "expression": "fish stocks",
+      "grammar_pattern": "n + n",
+      "headword": "fish",
+      "index_pdf_page": 173,
+      "normalized_expression": "fish stocks",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "decrease in fish stocks^2 in the oceans."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] the number of fish in the open, without shelter"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-029",
+      "collocation_type": "noun + noun / compound",
+      "expression": "fossil fuels",
+      "grammar_pattern": "n + n",
+      "headword": "fossil",
+      "index_pdf_page": 174,
+      "normalized_expression": "fossil fuels",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U039-39.4",
+          "origin": "original_textbook_exercise",
+          "physical_page": 87,
+          "printed_page": 83,
+          "text": "2 Name two fossil fuels."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-030",
+      "collocation_type": "noun + noun / compound",
+      "expression": "greenhouse gases",
+      "grammar_pattern": "n + n",
+      "headword": "game",
+      "index_pdf_page": 174,
+      "normalized_expression": "greenhouse gases",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "in greenhouse gases^1 are the result of our   millions of vehicles and the burning of fossil"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] gases which cause the greenhouse effect, an important difference between the ideas, opinions, or situations of two groups of people"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-031",
+      "collocation_type": "adjective + noun",
+      "expression": "golden opportunity",
+      "grammar_pattern": "adj + n",
+      "headword": "golden",
+      "index_pdf_page": 175,
+      "normalized_expression": "golden opportunity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Right now, we have a golden opportunity to combat poverty."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-032",
+      "collocation_type": "adjective + noun",
+      "expression": "green politics",
+      "grammar_pattern": "adj + n",
+      "headword": "green",
+      "index_pdf_page": 175,
+      "normalized_expression": "green politics",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Embracing green politics may be   equally devastating floods to others."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-033",
+      "collocation_type": "noun + noun / compound",
+      "expression": "widening gulf",
+      "grammar_pattern": "n + n",
+      "headword": "guitar",
+      "index_pdf_page": 176,
+      "normalized_expression": "widening gulf",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "The widening gulf^1 between rich and poor in some countries is oft en due to external forces beyond their control."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] gases which cause the greenhouse effect, an important difference between the ideas, opinions, or situations of two groups of people"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-034",
+      "collocation_type": "noun + verb",
+      "expression": "earthquake hits",
+      "grammar_pattern": "n + v",
+      "headword": "hit",
+      "index_pdf_page": 177,
+      "normalized_expression": "earthquake hits",
+      "original_examples": [],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-035",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "rising sea levels",
+      "grammar_pattern": "adj + np",
+      "headword": "level",
+      "index_pdf_page": 179,
+      "normalized_expression": "rising sea levels",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Rising sea levels and the increase   before it is too late."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-036",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "lift someone out of poverty",
+      "grammar_pattern": "v + np + prep",
+      "headword": "lift",
+      "index_pdf_page": 179,
+      "normalized_expression": "lift someone out of poverty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Millions of people have succeeded in escaping poverty in the last decade, but it is also true that in some regions, more people than ever are living below the poverty line, and we must help these people to lift them out of poverty."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-037",
+      "collocation_type": "prepositional phrase",
+      "expression": "below the poverty line",
+      "grammar_pattern": "prep + np",
+      "headword": "liking",
+      "index_pdf_page": 179,
+      "normalized_expression": "below the poverty line",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Millions of people have succeeded in escaping poverty in the last decade, but it is also true that in some regions, more people than ever are living below the poverty line, and we must help these people to lift them out of poverty."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-038",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "live on the streets",
+      "grammar_pattern": "v + prep + np",
+      "headword": "live",
+      "index_pdf_page": 180,
+      "normalized_expression": "live on the streets",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Delrio:   I agree, and I accept that children and adults who live on the streets are in desperate need, and that these social conditions breed crime."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-039",
+      "collocation_type": "noun + of + noun",
+      "expression": "margins of society",
+      "grammar_pattern": "n + of + n",
+      "headword": "margins",
+      "index_pdf_page": 180,
+      "normalized_expression": "margins of society",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Some of the most deprived regions have large populations living on the margins of society, and it is for these specific groups that we can do most."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-040",
+      "collocation_type": "verb + noun",
+      "expression": "tackle pollution",
+      "grammar_pattern": "v + np",
+      "headword": "political",
+      "index_pdf_page": 184,
+      "normalized_expression": "tackle pollution",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "Your article on climate change was   It is clear that we must tackle pollution"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-041",
+      "collocation_type": "adjective + noun",
+      "expression": "world-wide problem",
+      "grammar_pattern": "adj + n",
+      "headword": "problem",
+      "index_pdf_page": 184,
+      "normalized_expression": "world-wide problem",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "The sexual exploitation of children is a world-wide problem, as is child labour."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-042",
+      "collocation_type": "verb + adjective",
+      "expression": "sleep rough",
+      "grammar_pattern": "v + adj",
+      "headword": "rough",
+      "index_pdf_page": 186,
+      "normalized_expression": "sleep rough",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "We have thousands sleeping rough^2 every night in cities like London and New York, and street children in a lot of big cities around the world."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] the number of fish in the open, without shelter"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-043",
+      "collocation_type": "adjective + noun",
+      "expression": "simple solution",
+      "grammar_pattern": "adj + n",
+      "headword": "simple",
+      "index_pdf_page": 188,
+      "normalized_expression": "simple solution",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Delrio:   I accept that there is no simple solution."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-044",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "live on the street",
+      "grammar_pattern": "v + prep + np",
+      "headword": "street",
+      "index_pdf_page": 189,
+      "normalized_expression": "live on the street",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Delrio:   I agree, and I accept that children and adults who live on the streets are in desperate need, and that these social conditions breed crime."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-045",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "take to the street",
+      "grammar_pattern": "v + prep + np",
+      "headword": "street",
+      "index_pdf_page": 189,
+      "normalized_expression": "take to the street",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Hundreds of people took to the streets to demonstrate about third-world debt repayments."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-046",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "take to the streets",
+      "grammar_pattern": "v + prep + np",
+      "headword": "take",
+      "index_pdf_page": 191,
+      "normalized_expression": "take to the streets",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "C",
+          "text": "Hundreds of people took to the streets to demonstrate about third-world debt repayments."
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-047",
+      "collocation_type": "noun + verb",
+      "expression": "Crops fail",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "crops fail",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "A",
+          "text": "especially carbon dioxide Crops fail year after year in some of the"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U039-048",
+      "collocation_type": "adjective + noun",
+      "expression": "developing countries",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "developing countries",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 86,
+          "printed_page": 82,
+          "section_id": "B",
+          "text": "Interviewer:   But poverty is not just an issue for developing countries, is it?"
+        }
+      ],
+      "physical_page": 86,
+      "printed_page": 82,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U039",
+      "unit_number": 39,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U039-39.1",
+        "exercise_number": "39.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 87,
+        "prerequisite_confidence": "high",
+        "printed_page": 83,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U039-002",
+          "COL-ECI-INT-U039-006",
+          "COL-ECI-INT-U039-010",
+          "COL-ECI-INT-U039-014",
+          "COL-ECI-INT-U039-016",
+          "COL-ECI-INT-U039-018",
+          "COL-ECI-INT-U039-030",
+          "COL-ECI-INT-U039-031",
+          "COL-ECI-INT-U039-037",
+          "COL-ECI-INT-U039-042"
+        ],
+        "required_expressions": [
+          "asylum seeker",
+          "breed crime",
+          "combat poverty",
+          "death toll",
+          "deplete the ozone layer",
+          "desperate need",
+          "greenhouse gases",
+          "golden opportunity",
+          "below the poverty line",
+          "sleep rough"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U039-002",
+            "evidence_source": "answer_key",
+            "expression": "asylum seeker",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-006",
+            "evidence_source": "answer_key",
+            "expression": "breed crime",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-010",
+            "evidence_source": "prompt",
+            "expression": "combat poverty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-014",
+            "evidence_source": "answer_key",
+            "expression": "death toll",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-016",
+            "evidence_source": "answer_key",
+            "expression": "deplete the ozone layer",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-018",
+            "evidence_source": "answer_key",
+            "expression": "desperate need",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-030",
+            "evidence_source": "answer_key",
+            "expression": "greenhouse gases",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-031",
+            "evidence_source": "answer_key",
+            "expression": "golden opportunity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-037",
+            "evidence_source": "answer_key",
+            "expression": "below the poverty line",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-042",
+            "evidence_source": "answer_key",
+            "expression": "sleep rough",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U039"
+      },
+      "annotated_content": "1 a rise in the number of asylum.................................   6 people who................................. rough\n2 to deplete the ozone.................................   7 a massive................................. toll\n3 bad social conditions................................. crime   8   to be in desperate.................................\n4 increasing amounts of greenhouse...............................   9   to................................. people out\n5 a golden................................. to combat poverty   of poverty\n10 below the poverty.................................",
+      "content": "1 a rise in the number of asylum .................................   6 people who ................................. rough\n2 to deplete the ozone .................................   7 a massive ................................. toll\n3 bad social conditions ................................. crime   8   to be in desperate .................................\n4 increasing amounts of greenhouse ...............................   9   to ................................. people out\n5 a golden ................................. to combat poverty   of poverty\n10 below the poverty .................................",
+      "exercise_id": "EX-ECI-INT-U039-39.1",
+      "exercise_number": "39.1",
+      "hidden_key": true,
+      "instructions": "Complete the collocations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 87,
+      "printed_page": 83,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U039"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U039-39.2",
+        "exercise_number": "39.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 87,
+        "prerequisite_confidence": "high",
+        "printed_page": 83,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U039-008",
+          "COL-ECI-INT-U039-009",
+          "COL-ECI-INT-U039-022",
+          "COL-ECI-INT-U039-025",
+          "COL-ECI-INT-U039-028",
+          "COL-ECI-INT-U039-033",
+          "COL-ECI-INT-U039-040",
+          "COL-ECI-INT-U039-042",
+          "COL-ECI-INT-U039-045",
+          "COL-ECI-INT-U039-046"
+        ],
+        "required_expressions": [
+          "child labour",
+          "street children",
+          "economic migrant",
+          "escape poverty",
+          "fish stocks",
+          "widening gulf",
+          "tackle pollution",
+          "sleep rough",
+          "take to the street",
+          "take to the streets"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U039-008",
+            "evidence_source": "prompt",
+            "expression": "child labour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-009",
+            "evidence_source": "prompt",
+            "expression": "street children",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-022",
+            "evidence_source": "prompt",
+            "expression": "economic migrant",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-025",
+            "evidence_source": "prompt",
+            "expression": "escape poverty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-028",
+            "evidence_source": "prompt",
+            "expression": "fish stocks",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-033",
+            "evidence_source": "prompt",
+            "expression": "widening gulf",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-040",
+            "evidence_source": "prompt",
+            "expression": "tackle pollution",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-042",
+            "evidence_source": "prompt",
+            "expression": "sleep rough",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-045",
+            "evidence_source": "prompt",
+            "expression": "take to the street",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-046",
+            "evidence_source": "prompt",
+            "expression": "take to the streets",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U039"
+      },
+      "annotated_content": "1 There was a big protest against child labour.   a) There is some evidence to suggest that fish\n2 There is new evidence of a widening gulf   stocks are beginning to rise slightly in the\nbetween the wealthy and more deprived   North Sea.\nsectors of society.   b) People wanting to come to this country to\n3 There has been some small success in   escape poverty should be welcomed.\ntackling marine pollution.   c) Large numbers of people took to the streets\n4 The problem of street children in big cities   yesterday to demonstrate against the\nhas become a global crisis.   increasing employment of children in\n5 A spokesperson for one of the biggest   appalling conditions.\ncharities said access for economic migrants   d) A worldwide study of young people who\nshould be made easier.   sleep rough has raised universal alarm.\ne) Figures published today indicate that the\ndivide between the rich and the poor is\ngetting bigger.",
+      "content": "1 There was a big protest against child labour.   a) There is some evidence to suggest that fish\n2 There is new evidence of a widening gulf   stocks are beginning to rise slightly in the\nbetween the wealthy and more deprived   North Sea.\nsectors of society.   b) People wanting to come to this country to\n3 There has been some small success in   escape poverty should be welcomed.\ntackling marine pollution.   c) Large numbers of people took to the streets\n4 The problem of street children in big cities   yesterday to demonstrate against the\nhas become a global crisis.   increasing employment of children in\n5 A spokesperson for one of the biggest   appalling conditions.\ncharities said access for economic migrants   d) A worldwide study of young people who\nshould be made easier.   sleep rough has raised universal alarm.\ne) Figures published today indicate that the\ndivide between the rich and the poor is\ngetting bigger.",
+      "exercise_id": "EX-ECI-INT-U039-39.2",
+      "exercise_number": "39.2",
+      "hidden_key": true,
+      "instructions": "Match sentences 1–5 with sentences a–e.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 87,
+      "printed_page": 83,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U039"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U039-39.3",
+        "exercise_number": "39.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 87,
+        "prerequisite_confidence": "high",
+        "printed_page": 83,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U039-001",
+          "COL-ECI-INT-U039-015",
+          "COL-ECI-INT-U039-024",
+          "COL-ECI-INT-U039-032",
+          "COL-ECI-INT-U039-039",
+          "COL-ECI-INT-U039-043",
+          "COL-ECI-INT-U039-048"
+        ],
+        "required_expressions": [
+          "alleviate poverty",
+          "debt repayment",
+          "eradicate poverty",
+          "green politics",
+          "margins of society",
+          "simple solution",
+          "developing countries"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U039-001",
+            "evidence_source": "answer_key",
+            "expression": "alleviate poverty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-015",
+            "evidence_source": "answer_key",
+            "expression": "debt repayment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-024",
+            "evidence_source": "answer_key",
+            "expression": "eradicate poverty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-032",
+            "evidence_source": "answer_key",
+            "expression": "green politics",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-039",
+            "evidence_source": "answer_key",
+            "expression": "margins of society",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-043",
+            "evidence_source": "answer_key",
+            "expression": "simple solution",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-048",
+            "evidence_source": "answer_key",
+            "expression": "developing countries",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U039"
+      },
+      "annotated_content": "politics. The first issue includes an article on what happened to local crops when the\nearthquake (2)................................. Santa Graziela last year. Another feature looks at the\nproblems which (3)................................. repayments are causing for (4)................................\ncountries and how this affects people who live on the (5)................................. of society\nthere. We appreciate that there is no simple (6)................................. to the problem of\npoverty in today’s world but we have asked four experts what they would do to\n(7)................................. poverty. Their answers make stimulating reading.",
+      "content": "politics. The first issue includes an article on what happened to local crops when the\nearthquake (2) ................................. Santa Graziela last year. Another feature looks at the\nproblems which (3) ................................. repayments are causing for (4) ................................\ncountries and how this affects people who live on the (5) ................................. of society\nthere. We appreciate that there is no simple (6) ................................. to the problem of\npoverty in today’s world but we have asked four experts what they would do to\n(7) ................................. poverty. Their answers make stimulating reading.",
+      "exercise_id": "EX-ECI-INT-U039-39.3",
+      "exercise_number": "39.3",
+      "hidden_key": true,
+      "instructions": "Fill in the gaps in this announcement. Environment Concern is a new magazine for people interested in (1) ................................",
+      "italic_spans": [
+        "they"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 87,
+      "printed_page": 83,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U039"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U039-39.4",
+        "exercise_number": "39.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 87,
+        "prerequisite_confidence": "partial",
+        "printed_page": 83,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U039-007",
+          "COL-ECI-INT-U039-019",
+          "COL-ECI-INT-U039-020",
+          "COL-ECI-INT-U039-021",
+          "COL-ECI-INT-U039-026",
+          "COL-ECI-INT-U039-029",
+          "COL-ECI-INT-U039-032",
+          "COL-ECI-INT-U039-035",
+          "COL-ECI-INT-U039-047"
+        ],
+        "required_expressions": [
+          "climate change",
+          "devastating famine",
+          "devastating flood",
+          "natural disaster",
+          "exhaust fumes",
+          "fossil fuels",
+          "green politics",
+          "rising sea levels",
+          "Crops fail"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U039-007",
+            "evidence_source": "answer_key",
+            "expression": "climate change",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-019",
+            "evidence_source": "prompt",
+            "expression": "devastating famine",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-020",
+            "evidence_source": "prompt",
+            "expression": "devastating flood",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-021",
+            "evidence_source": "prompt",
+            "expression": "natural disaster",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-026",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "exhaust fumes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-029",
+            "evidence_source": "prompt",
+            "expression": "fossil fuels",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-032",
+            "evidence_source": "prompt",
+            "expression": "green politics",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-035",
+            "evidence_source": "prompt",
+            "expression": "rising sea levels",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U039-047",
+            "evidence_source": "prompt",
+            "expression": "Crops fail",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U039"
+      },
+      "annotated_content": "1 What will happen if crops fail in an important agricultural area?\n2 Name two fossil fuels.\n3 Name three types of natural disaster.\n4 What might a devastating flood do to an area?\n5 What could governments do in response to a devastating famine?\n6 What are green politics concerned with?\n7 What is the cause of rising sea-levels?\n8 Why are exhaust fumes an increasing problem?",
+      "content": "1 What will happen if crops fail in an important agricultural area?\n2 Name two fossil fuels.\n3 Name three types of natural disaster.\n4 What might a devastating flood do to an area?\n5 What could governments do in response to a devastating famine?\n6 What are green politics concerned with?\n7 What is the cause of rising sea-levels?\n8 Why are exhaust fumes an increasing problem?",
+      "exercise_id": "EX-ECI-INT-U039-39.4",
+      "exercise_number": "39.4",
+      "hidden_key": true,
+      "instructions": "Answer these questions about the collocations in A.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 87,
+      "printed_page": 83,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U039"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "problem_and_solution"
+  ],
+  "over_to_you": "",
+  "physical_pages": [
+    86,
+    87
+  ],
+  "printed_pages": [
+    82,
+    83
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "gases which cause the greenhouse effect, an important difference between the ideas, opinions, or situations of two groups of people",
+      "2": "the number of fish in the open, without shelter",
+      "3": "fuels such as gas, coal and oil fuels such as gas, coal and oil get rid of completely",
+      "4": "which cannot be repaired (also irreversible) make less serious",
+      "5": "reduced something in size or amount, reduced something in size or amount,",
+      "6": "causing a lot of damage or destruction"
+    },
+    "raw_text": "A  The environment\nLook at these extracts from letters to an international magazine.   Look at these extracts from letters to an international magazine.   Look at these extracts from letters to an international magazine.\nYour article on climate change was   It is clear that we must tackle pollution\nexcellent. Rising sea levels and the increase   before it is too late. Exhaust fumes from\nin greenhouse gases^1 are the result of our   millions of vehicles and the burning of fossil\nactions. We are disturbing the ecological   fuels^3 are causing irreparable^4 damage to\nbalance everywhere, as can be seen in the   our environment.\ndecrease in fish stocks^2 in the oceans.\nespecially carbon dioxide\nCrops fail year after year in some of the\nWe must accept that we have seriously depleted5   poorest parts of the world. This has brought\nthe ozone layer in the last few decades by our   devastating^6 famines to some regions and\nselfish actions. Embracing green politics may be   equally devastating floods to others. We\nour best hope in the long term, but we need   call these natural disasters, but it is\nurgent short-term measures too.   human beings who are causing them.\nespecially supplies of energy, money, etc.\n\nB  Poverty\nLook at this radio interview with Pascal Delrio, an international expert, talking about poverty.\nInterviewer: Mr Delrio, do you believe we can solve the problem of world poverty?\nDelrio:   I am more optimistic now than before. Millions of people have succeeded in escaping\npoverty in the last decade, but it is also true that in some regions, more people than\never are living below the poverty line, and we must help these people to lift them\nout of poverty.\nInterviewer: But how can we achieve that?\nDelrio:   I accept that there is no simple solution. The widening gulf^1 between rich and poor in\nsome countries is oft en due to external forces beyond their control. Some of the most\ndeprived regions have large populations living on the margins of society, and it is for\nthese specific groups that we can do most.\nInterviewer:   But poverty is not just an issue for developing countries, is it? We have thousands\nsleeping rough^2 every night in cities like London and New York, and street children in\na lot of big cities around the world.\nDelrio:   I agree, and I accept that children and adults who live on the streets are in desperate\nneed, and that these social conditions breed crime. But so much depends on the\nglobal economy. Right now, we have a golden opportunity to combat poverty.\nPerhaps we cannot eradicate^3 poverty altogether, but we can certainly alleviate^4\npoverty, and that is our challenge.\nInterviewer: Mr Delrio, thank you very much.\n\nC  Other global problems\nThousands of people seek political asylum in other countries every year. Most are genuine\nasylum seekers, but some are economic migrants looking for a better life.\nHundreds of people took to the streets to demonstrate about third-world debt repayments.\nA terrible earthquake hit the region last year. The death toll was massive.\nThe sexual exploitation of children is a world-wide problem, as is child labour.\n\nFootnotes:\n^1 gases which cause the greenhouse effect, an important difference between the ideas, opinions, or situations of two groups of people\n^2 the number of fish in the open, without shelter\n^3 fuels such as gas, coal and oil fuels such as gas, coal and oil get rid of completely\n^4 which cannot be repaired (also irreversible) make less serious\n^5 reduced something in size or amount, reduced something in size or amount,\n^6 causing a lot of damage or destruction",
+    "sections": [
+      {
+        "bold_spans": [
+          "climate change",
+          "tackle pollution",
+          "Rising",
+          "sea levels",
+          "Exhaust fumes",
+          "greenhouse gases",
+          "fossil",
+          "disturbing the ecological",
+          "fuels",
+          "irreparable damage",
+          "balance",
+          "fish stocks",
+          "Crops fail",
+          "depleted",
+          "the ozone layer",
+          "devastating",
+          "famines",
+          "green politics",
+          "devastating floods",
+          "natural disasters"
+        ],
+        "content": "Look at these extracts from letters to an international magazine.   Look at these extracts from letters to an international magazine.   Look at these extracts from letters to an international magazine.\nYour article on climate change was   It is clear that we must tackle pollution\nexcellent. Rising sea levels and the increase   before it is too late. Exhaust fumes from\nin greenhouse gases^1 are the result of our   millions of vehicles and the burning of fossil\nactions. We are disturbing the ecological   fuels^3 are causing irreparable^4 damage to\nbalance everywhere, as can be seen in the   our environment.\ndecrease in fish stocks^2 in the oceans.\nespecially carbon dioxide\nCrops fail year after year in some of the\nWe must accept that we have seriously depleted5   poorest parts of the world. This has brought\nthe ozone layer in the last few decades by our   devastating^6 famines to some regions and\nselfish actions. Embracing green politics may be   equally devastating floods to others. We\nour best hope in the long term, but we need   call these natural disasters, but it is\nurgent short-term measures too.   human beings who are causing them.\nespecially supplies of energy, money, etc.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "The environment"
+      },
+      {
+        "bold_spans": [
+          "escaping",
+          "poverty",
+          "below the poverty line",
+          "lift them",
+          "out of poverty",
+          "simple solution",
+          "widening gulf",
+          "deprived regions",
+          "margins of society",
+          "developing countries",
+          "sleeping rough",
+          "street children",
+          "live on the streets",
+          "desperate",
+          "need",
+          "breed crime",
+          "the",
+          "global economy",
+          "golden opportunity",
+          "combat poverty",
+          "eradicate",
+          "alleviate"
+        ],
+        "content": "Look at this radio interview with Pascal Delrio, an international expert, talking about poverty.\nInterviewer: Mr Delrio, do you believe we can solve the problem of world poverty?\nDelrio:   I am more optimistic now than before. Millions of people have succeeded in escaping\npoverty in the last decade, but it is also true that in some regions, more people than\never are living below the poverty line, and we must help these people to lift them\nout of poverty.\nInterviewer: But how can we achieve that?\nDelrio:   I accept that there is no simple solution. The widening gulf^1 between rich and poor in\nsome countries is oft en due to external forces beyond their control. Some of the most\ndeprived regions have large populations living on the margins of society, and it is for\nthese specific groups that we can do most.\nInterviewer:   But poverty is not just an issue for developing countries, is it? We have thousands\nsleeping rough^2 every night in cities like London and New York, and street children in\na lot of big cities around the world.\nDelrio:   I agree, and I accept that children and adults who live on the streets are in desperate\nneed, and that these social conditions breed crime. But so much depends on the\nglobal economy. Right now, we have a golden opportunity to combat poverty.\nPerhaps we cannot eradicate^3 poverty altogether, but we can certainly alleviate^4\npoverty, and that is our challenge.\nInterviewer: Mr Delrio, thank you very much.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Poverty"
+      },
+      {
+        "bold_spans": [
+          "political asylum",
+          "asylum seekers",
+          "economic migrants",
+          "took to the streets",
+          "debt repayments",
+          "earthquake hit",
+          "death toll",
+          "sexual exploitation",
+          "world-wide problem",
+          "child labour"
+        ],
+        "content": "Thousands of people seek political asylum in other countries every year. Most are genuine\nasylum seekers, but some are economic migrants looking for a better life.\nHundreds of people took to the streets to demonstrate about third-world debt repayments.\nA terrible earthquake hit the region last year. The death toll was massive.\nThe sexual exploitation of children is a world-wide problem, as is child labour.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Other global problems"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "gases which cause the greenhouse effect, an important difference between the ideas, opinions, or situations of two groups of people",
+      "2": "the number of fish in the open, without shelter",
+      "3": "fuels such as gas, coal and oil fuels such as gas, coal and oil get rid of completely",
+      "4": "which cannot be repaired (also irreversible) make less serious",
+      "5": "reduced something in size or amount, reduced something in size or amount,",
+      "6": "causing a lot of damage or destruction"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Global problems",
+  "toc_examples": [
+    "eradicate poverty",
+    "forced and voluntary migration"
+  ],
+  "topics": [
+    "environment_and_climate"
+  ],
+  "unit_key": "ECI-INT-U039",
+  "unit_number": 39
+}

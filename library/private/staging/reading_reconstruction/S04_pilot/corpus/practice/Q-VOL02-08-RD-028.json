@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "95c70013bd8abf79908de2f7c9736094499f64bd52b1abacc1b4e2dbe8d4e48c",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1184, 8460, 6295, 8569], \"page\": 128}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-08-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "illustrate how frequently patients lie",
+    "B": "describe the origins of Ekman’s theories",
+    "C": "compare Ekman’s research to previous studies",
+    "D": "show how patients behaviour is affected by filming"
+  },
+  "passage_id": "PASSAGE-VOL02-08-RD03",
+  "prompt_text": "the writer refers to the 12- minutes interviews in order to",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-08-RD-028",
+  "question_number": 28,
+  "question_type": "multiple-choice-single"
+}

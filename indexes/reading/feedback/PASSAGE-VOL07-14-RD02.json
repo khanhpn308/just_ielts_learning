@@ -1,0 +1,16 @@
+{
+  "passage_id": "PASSAGE-VOL07-14-RD02",
+  "label_vi": "Khóa tham khảo chưa xác minh",
+  "keys_by_slot": {
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-021": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-021-KEY.json",
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-022": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-022-KEY.json",
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-023": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-023-KEY.json",
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-024": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-024-KEY.json",
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-025": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-025-KEY.json",
+    "REF-PASSAGE-VOL07-14-RD02-SLOT-026": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-14-RD-026-KEY.json"
+  },
+  "paired_keys": [],
+  "automatic_grading": false,
+  "diagnostic_grading": false,
+  "band_conversion": false
+}

@@ -1,0 +1,307 @@
+{
+  "passage_id": "PASSAGE-VOL07-11-RD03",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-11-RD03.json",
+  "title": "Robert Louis Stevenson",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD03-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-027.json",
+          "question_id": "Q-VOL07-11-RD-027",
+          "numbers": [
+            27
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-027": "REF-PASSAGE-VOL07-11-RD03-SLOT-027"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-028.json",
+          "question_id": "Q-VOL07-11-RD-028",
+          "numbers": [
+            28
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-028": "REF-PASSAGE-VOL07-11-RD03-SLOT-028"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-029.json",
+          "question_id": "Q-VOL07-11-RD-029",
+          "numbers": [
+            29
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-029": "REF-PASSAGE-VOL07-11-RD03-SLOT-029"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-030.json",
+          "question_id": "Q-VOL07-11-RD-030",
+          "numbers": [
+            30
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-030": "REF-PASSAGE-VOL07-11-RD03-SLOT-030"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-031.json",
+          "question_id": "Q-VOL07-11-RD-031",
+          "numbers": [
+            31
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-031": "REF-PASSAGE-VOL07-11-RD03-SLOT-031"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD03-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-032.json",
+          "question_id": "Q-VOL07-11-RD-032",
+          "numbers": [
+            32
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-032": "REF-PASSAGE-VOL07-11-RD03-SLOT-032"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-033.json",
+          "question_id": "Q-VOL07-11-RD-033",
+          "numbers": [
+            33
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-033": "REF-PASSAGE-VOL07-11-RD03-SLOT-033"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-034.json",
+          "question_id": "Q-VOL07-11-RD-034",
+          "numbers": [
+            34
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-034": "REF-PASSAGE-VOL07-11-RD03-SLOT-034"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-035.json",
+          "question_id": "Q-VOL07-11-RD-035",
+          "numbers": [
+            35
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-035": "REF-PASSAGE-VOL07-11-RD03-SLOT-035"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD03-G03.json",
+      "context": "Robert Louis Stevenson and Sir Walter Scott\n\nOpinions differ as to whether Robert Louis Stevenson or Sir Walter Scott\nshould be considered Scotland's best writer. Scott had greater 36……. but\nStevenson had more 37……… and the same distinction can be made\nbetween the two composers Shostakovich and Prokofiev. It is true that\nScott's books showed more 38…… when it came to tragedy though in an\nold-fashioned\nway while Stevenson's books are still popular because of his 39…….. .\nAnd Stevenson's understanding of 40……. has resulted in the widespread\nuse of an express from one of his books.",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-036.json",
+          "question_id": "Q-VOL07-11-RD-036",
+          "numbers": [
+            36
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-036": "REF-PASSAGE-VOL07-11-RD03-SLOT-036"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD03-SLOT-036": {
+              "end": 186,
+              "start": 181,
+              "token": "36……."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-037.json",
+          "question_id": "Q-VOL07-11-RD-037",
+          "numbers": [
+            37
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-037": "REF-PASSAGE-VOL07-11-RD03-SLOT-037"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD03-SLOT-037": {
+              "end": 215,
+              "start": 210,
+              "token": "37………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-038.json",
+          "question_id": "Q-VOL07-11-RD-038",
+          "numbers": [
+            38
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-038": "REF-PASSAGE-VOL07-11-RD03-SLOT-038"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD03-SLOT-038": {
+              "end": 353,
+              "start": 349,
+              "token": "38……"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-039.json",
+          "question_id": "Q-VOL07-11-RD-039",
+          "numbers": [
+            39
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-039": "REF-PASSAGE-VOL07-11-RD03-SLOT-039"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD03-SLOT-039": {
+              "end": 472,
+              "start": 466,
+              "token": "39…….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-040.json",
+          "question_id": "Q-VOL07-11-RD-040",
+          "numbers": [
+            40
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-040": "REF-PASSAGE-VOL07-11-RD03-SLOT-040"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD03-SLOT-040": {
+              "end": 513,
+              "start": 508,
+              "token": "40……."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 14
+}

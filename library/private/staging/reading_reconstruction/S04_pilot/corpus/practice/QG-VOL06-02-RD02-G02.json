@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b4ccac86c84e62ac5bfe63ebea40c3653ad94a3a15f1db62649030872bb99dc4",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [141]}, {\"element\": [142]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 23,
+  "group_id": "QG-VOL06-02-RD02-G02",
+  "instruction_text": "Questions 19-23 Look at the following statements (Questions 19-23) and the list of people below.\nMatch each statement with the correct person, A-F.\nWrite the correct letter, A-F, in boxes 19-23 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-02-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Professor Mark Elgar"
+    },
+    {
+      "label": "B",
+      "text": "Paul Zborowski"
+    },
+    {
+      "label": "C",
+      "text": "Professor Gisela Kaplan"
+    },
+    {
+      "label": "D",
+      "text": "Dr Karen Cheney"
+    },
+    {
+      "label": "E",
+      "text": "Henry Bates"
+    },
+    {
+      "label": "F",
+      "text": "Martyn Robinson"
+    }
+  ],
+  "start_question_number": 19,
+  "word_limit_rule": null
+}

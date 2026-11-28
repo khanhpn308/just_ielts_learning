@@ -1,0 +1,189 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a38bdbd48d5f38cd446429ddb8bf63cdfa22a14c6be37855dcc68db4a6c782c5",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:3",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0002"
+  },
+  "applicable_prompts": [
+    "Describe a natural place in your city that you enjoy visiting",
+    "Describe a city you have been to and would like to visit again",
+    "Describe a quiet place that you would love to go to",
+    "Describe a place you have travelled to that you would like to recommend to others",
+    "A place you would like to visit in your free time",
+    "An important river/lake in your country"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-03",
+  "group_number": 3,
+  "matched_part2_ids": [
+    {
+      "card_number": 19,
+      "cue_prompt": "Describe a natural place in your city that you enjoy visiting",
+      "matched_applicable_prompt": "Describe a natural place in your city that you enjoy visiting",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-019"
+    },
+    {
+      "card_number": 25,
+      "cue_prompt": "Describe a city you have been to and would like to visit again",
+      "matched_applicable_prompt": "Describe a city you have been to and would like to visit again",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-025"
+    },
+    {
+      "card_number": 28,
+      "cue_prompt": "Describe a quiet place that you would love to go to.",
+      "matched_applicable_prompt": "Describe a quiet place that you would love to go to",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-028"
+    },
+    {
+      "card_number": 38,
+      "cue_prompt": "Describe a place you have travelled to that you would like to recommend to others",
+      "matched_applicable_prompt": "Describe a place you have travelled to that you would like to recommend to others",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-038"
+    },
+    {
+      "card_number": 59,
+      "cue_prompt": "A place you would like to visit in your free time",
+      "matched_applicable_prompt": "A place you would like to visit in your free time",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-059"
+    },
+    {
+      "card_number": 61,
+      "cue_prompt": "An important river/lake in your country",
+      "matched_applicable_prompt": "An important river/lake in your country",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-061"
+    }
+  ],
+  "pages": [
+    2,
+    3
+  ],
+  "samples": [
+    {
+      "label": "Đà Lạt - Điểm đến yên tĩnh, thiên nhiên",
+      "pages": [
+        3
+      ],
+      "sample_code": "3.1",
+      "sample_transcript": "I would like to describe a beautiful and quiet place that I highly recommend to everyone, which is Da Lat city. I traveled there last summer with my family. Unlike the noisy and crowded capital, Da Lat has a very peaceful vibe. It is famous for its pine forests, cool weather, and a stunning lake in the center of the city. During my trip, I spent most of my time walking around the lake, enjoying the fresh air and drinking local coffee. It is the perfect place to escape the daily grind. I really loved the serene atmosphere there. If I have free time next year, I will definitely visit this city again to relax and enjoy nature.",
+      "vocabulary": [
+        {
+          "expression": "Peaceful vibe",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Không khí thanh bình",
+          "pages": [
+            3
+          ],
+          "pos": "n",
+          "sample_code": "3.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Stunning",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Đẹp tuyệt vời",
+          "pages": [
+            3
+          ],
+          "pos": "adj",
+          "sample_code": "3.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Escape the daily grind",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Trốn khỏi guồng quay công việc hằng ngày",
+          "pages": [
+            3
+          ],
+          "pos": "idiom",
+          "sample_code": "3.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Serene",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Yên ả, tĩnh lặng",
+          "pages": [
+            3
+          ],
+          "pos": "adj",
+          "sample_code": "3.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 118
+    },
+    {
+      "label": "Hồ Tây/Hồ Hoàn Kiếm - Nơi tự nhiên trong thành phố",
+      "pages": [
+        3
+      ],
+      "sample_code": "3.2",
+      "sample_transcript": "I want to talk about West Lake, a famous natural place in my city. It is a huge and important lake located right in the heart of Hanoi. Even though the city is very busy, the area around this lake is surprisingly quiet and picturesque. I often go there in my free time to walk, watch the sunset, and take beautiful photos. The cool breeze from the water always makes me feel refreshed. I highly recommend this place to any tourist visiting Hanoi because it offers a great mix of natural beauty and local culture. Sitting by the lake and enjoying a cup of tea helps me relieve stress effectively. It is truly a mustvisit destination in my hometown.",
+      "vocabulary": [
+        {
+          "expression": "Picturesque",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Đẹp như tranh vẽ",
+          "pages": [
+            3
+          ],
+          "pos": "adj",
+          "sample_code": "3.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Refreshed",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Sảng khoái, tươi mới",
+          "pages": [
+            3
+          ],
+          "pos": "adj",
+          "sample_code": "3.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Relieve stress",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Giải tỏa căng thẳng",
+          "pages": [
+            3
+          ],
+          "pos": "v",
+          "sample_code": "3.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Must-visit",
+          "group_id": "SP-NB26PAIR-GRP-03",
+          "meaning_vi": "Nhất định phải đến",
+          "pages": [
+            3
+          ],
+          "pos": "adj",
+          "sample_code": "3.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 119
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "ĐIỂM ĐẾN LÝ TƯỞNG & BÌNH YÊN"
+}

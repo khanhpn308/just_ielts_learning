@@ -1,0 +1,634 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL02-01-SEC01",
+      "duration_sec": 299.833,
+      "file_path": "private/raw/VOL 2/listening/audio/test 1/part 1.mp3",
+      "format": "mp3",
+      "section_number": 1,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-01-SEC02",
+      "duration_sec": 427.807,
+      "file_path": "private/raw/VOL 2/listening/audio/test 1/part 2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-01-SEC03",
+      "duration_sec": 397.113,
+      "file_path": "private/raw/VOL 2/listening/audio/test 1/part 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL02-01-SEC01",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL02-01-LS-G01",
+          "instruction_text": "Question 1 - 10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Name: Anu 1..................",
+          "question_id": "Q-VOL02-01-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Post code: 2..................",
+          "question_id": "Q-VOL02-01-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Current address: 3.................. Avenue",
+          "question_id": "Q-VOL02-01-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Birthday: October 1st 4..................",
+          "question_id": "Q-VOL02-01-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Background: Illness has lasted for 5.................. days",
+          "question_id": "Q-VOL02-01-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Symptom: see 6.................. lights",
+          "question_id": "Q-VOL02-01-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Possible cause: the room was too 7..................",
+          "question_id": "Q-VOL02-01-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Previous hospital: 8.................. Hospital",
+          "question_id": "Q-VOL02-01-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Have a good rest after staring at a 9.................. for a long time",
+          "question_id": "Q-VOL02-01-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Use some medicine to ease eye 10..................",
+          "question_id": "Q-VOL02-01-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL02-01-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 1 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-01-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 13,
+          "group_id": "QG-VOL02-01-LS-G02",
+          "instruction_text": "Questions 11-13 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL02-01-LS-G03",
+          "instruction_text": "Questions 18 — 20 Choose THREE correct answers. Which THREE activities are popular now for tourists in inland region?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 18,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "At the reception",
+            "B": "Inside the cottage",
+            "C": "On the beach"
+          },
+          "prompt_text": "11 Where is the information board?",
+          "question_id": "Q-VOL02-01-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Beach soccer",
+            "B": "Water-skiing"
+          },
+          "prompt_text": "12 Which sport do customers have to book in advance?",
+          "question_id": "Q-VOL02-01-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "shoes",
+            "B": "amap of cave",
+            "C": "Safety helmet"
+          },
+          "prompt_text": "13 What does the cave tour ticket price include",
+          "question_id": "Q-VOL02-01-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14 ......",
+          "options": null,
+          "prompt_text": "14 Davison Wildlife Park is a great place for 14 ......00..0.....",
+          "question_id": "Q-VOL02-01-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15 ...........",
+          "options": null,
+          "prompt_text": "15 Children are allowed to 15 ...........",
+          "question_id": "Q-VOL02-01-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16 ................",
+          "options": null,
+          "prompt_text": "16 Red kangaroos are larger than 16 ................",
+          "question_id": "Q-VOL02-01-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17 ................",
+          "options": null,
+          "prompt_text": "17 Crocodiles can live for at least 17 ................",
+          "question_id": "Q-VOL02-01-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "hill hiking",
+            "B": "barbecue and bonfire",
+            "C": "buying souvenirs",
+            "D": "visiting EMU farm",
+            "E": "visiting cheese factory",
+            "F": "following nature trails",
+            "G": "fruit picking",
+            "H": "staff"
+          },
+          "prompt_text": "Questions 18 — 20 Choose THREE correct answers. Which THREE activities are popular now for tourists in inland region?",
+          "question_id": "Q-VOL02-01-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "hill hiking",
+            "B": "barbecue and bonfire",
+            "C": "buying souvenirs",
+            "D": "visiting EMU farm",
+            "E": "visiting cheese factory",
+            "F": "following nature trails",
+            "G": "fruit picking",
+            "H": "staff"
+          },
+          "prompt_text": "Questions 18 — 20 Choose THREE correct answers. Which THREE activities are popular now for tourists in inland region?",
+          "question_id": "Q-VOL02-01-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "hill hiking",
+            "B": "barbecue and bonfire",
+            "C": "buying souvenirs",
+            "D": "visiting EMU farm",
+            "E": "visiting cheese factory",
+            "F": "following nature trails",
+            "G": "fruit picking",
+            "H": "staff"
+          },
+          "prompt_text": "Questions 18 — 20 Choose THREE correct answers. Which THREE activities are popular now for tourists in inland region?",
+          "question_id": "Q-VOL02-01-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL02-01-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 1 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-01-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL02-01-LS-G04",
+          "instruction_text": "Questions 21-24 Choose the correct letter, A.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL02-01-LS-G05",
+          "instruction_text": "Questions 21-25 Choose the correct letter A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL02-01-LS-G06",
+          "instruction_text": "Questions 26-30 What does the tutor suggest doing with Jack's research regarding each of the following",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They needed to do a lot of research.",
+            "B": "They had worked together before.",
+            "C": "The research was very complicated."
+          },
+          "prompt_text": "21 =~ Why did they do it as a team?",
+          "question_id": "Q-VOL02-01-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "manufacturers",
+            "B": "shoppers",
+            "C": "managers"
+          },
+          "prompt_text": "22 Who will be the interviewees at the first stage?",
+          "question_id": "Q-VOL02-01-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the weight",
+            "B": "the ingredients",
+            "C": "the price"
+          },
+          "prompt_text": "23 What is the manufacturers’ top priority on the labels?",
+          "question_id": "Q-VOL02-01-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "There are a lot of additives in food.",
+            "B": "The cost of food is much higher than before,",
+            "C": "Fast food is popular among customers."
+          },
+          "prompt_text": "24 ~ What result surprised them?",
+          "question_id": "Q-VOL02-01-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They don't have enough respondents.",
+            "B": "There is not enough time.",
+            "C": "Some important data is not available."
+          },
+          "prompt_text": "25 What does Jack worry about most regarding the project?",
+          "question_id": "Q-VOL02-01-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "do it with a partner",
+            "B": "not worthy of doing",
+            "C": "leave it to others",
+            "D": "do it later",
+            "E": "need special training beforehand"
+          },
+          "prompt_text": "26 Suggestions",
+          "question_id": "Q-VOL02-01-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": ".............",
+          "options": null,
+          "prompt_text": "27 collect and analyse some specific data .............",
+          "question_id": "Q-VOL02-01-LS-027",
+          "question_number": 27,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".............",
+          "options": null,
+          "prompt_text": "28 do research on ingredients of well-done beef .............",
+          "question_id": "Q-VOL02-01-LS-028",
+          "question_number": 28,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".............",
+          "options": null,
+          "prompt_text": "29 interview customers when they shop .............",
+          "question_id": "Q-VOL02-01-LS-029",
+          "question_number": 29,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".............",
+          "options": null,
+          "prompt_text": "30 decide on the format of the presentation .............",
+          "question_id": "Q-VOL02-01-LS-030",
+          "question_number": 30,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-01-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 1 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 36,
+          "group_id": "QG-VOL02-01-LS-G07",
+          "instruction_text": "Questions 31-36 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL02-01-LS-G08",
+          "instruction_text": "Questions 37-40 Complete the table below. Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 37,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": ".................",
+          "options": null,
+          "prompt_text": "31 ................. fossils: more common, actual fossilised remains - 32.................. fossils: indirect evidence of animals, such as footprints or tunnels",
+          "question_id": "Q-VOL02-01-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": ".................",
+          "options": null,
+          "prompt_text": "32 ................. fossils: indirect evidence of animals, such as footprints or tunnels Fossilisation processes:",
+          "question_id": "Q-VOL02-01-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "- An animal is 33.................. in the mud after death.",
+          "question_id": "Q-VOL02-01-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": ".................",
+          "options": null,
+          "prompt_text": "34 ................. replace the bones leaving a stone shape. Purchasing fossils:",
+          "question_id": "Q-VOL02-01-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "- Site: Shop outside the park or from the park's 35..................",
+          "question_id": "Q-VOL02-01-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "- Prices: generally 36..................",
+          "question_id": "Q-VOL02-01-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "A tape measure | Record the 37.................. of each fossil",
+          "question_id": "Q-VOL02-01-LS-037",
+          "question_number": 37,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "A notebook | Record the types of 38..................",
+          "question_id": "Q-VOL02-01-LS-038",
+          "question_number": 38,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "A camera | Record the 39.................. of each fossil",
+          "question_id": "Q-VOL02-01-LS-039",
+          "question_number": 39,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "A compass | Detect 40.................. the fossils to locate",
+          "question_id": "Q-VOL02-01-LS-040",
+          "question_number": 40,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-01-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 1 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL02-01-LIS",
+  "test_number": 1,
+  "title": "IELTS VOL 2 Listening Test 1",
+  "track": "academic",
+  "volume": "VOL 2"
+}

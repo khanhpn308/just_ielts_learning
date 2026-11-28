@@ -1,0 +1,91 @@
+{
+  "passage_id": "PASSAGE-VOL06-05-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-05-RD02.json",
+  "title": "Sleep-who needs it?",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-05-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-014.json",
+          "question_id": "Q-VOL06-05-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-014": "SLOT-VOL06-05-RD-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-015.json",
+          "question_id": "Q-VOL06-05-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-015": "SLOT-VOL06-05-RD-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-016.json",
+          "question_id": "Q-VOL06-05-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-016": "SLOT-VOL06-05-RD-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-017.json",
+          "question_id": "Q-VOL06-05-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-017": "SLOT-VOL06-05-RD-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "practice_slot_count": 4
+}

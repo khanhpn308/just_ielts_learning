@@ -1,0 +1,1784 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U040.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Basic concepts",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-001",
+      "collocation_type": "verb + noun",
+      "expression": "take someone ages",
+      "grammar_pattern": "v + np",
+      "headword": "after-sales",
+      "index_pdf_page": 162,
+      "normalized_expression": "take someone ages",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "It’s taking them ages to complete their work but Tina is sure it will eventually all be worth their while^4."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] worth the time spent"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-002",
+      "collocation_type": "verb + noun",
+      "expression": "have a great future ahead",
+      "grammar_pattern": "v + np",
+      "headword": "agreement",
+      "index_pdf_page": 162,
+      "normalized_expression": "have a great future ahead",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "She is sure they both have a great future ahead of them."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-003",
+      "collocation_type": "collocational phrase",
+      "expression": "alarm goes off",
+      "grammar_pattern": "multiword phrase",
+      "headword": "alarm",
+      "index_pdf_page": 162,
+      "normalized_expression": "alarm goes off",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "They set their alarms for five o’clock and get up as soon as the alarm goes off."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-004",
+      "collocation_type": "verb + noun",
+      "expression": "set your alarm",
+      "grammar_pattern": "v + np",
+      "headword": "alarm",
+      "index_pdf_page": 162,
+      "normalized_expression": "set your alarm",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-005",
+      "collocation_type": "collocational phrase",
+      "expression": "bang on time",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bang",
+      "index_pdf_page": 164,
+      "normalized_expression": "bang on time",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-006",
+      "collocation_type": "noun + verb",
+      "expression": "big time",
+      "grammar_pattern": "n + v",
+      "headword": "big",
+      "index_pdf_page": 164,
+      "normalized_expression": "big time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "You’ll be sorry big time for speaking to me like that! [informal: extremely]"
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-007",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "early 21st century",
+      "grammar_pattern": "adj + np",
+      "headword": "central",
+      "index_pdf_page": 166,
+      "normalized_expression": "early 21st century",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "Her son’s is on early 21st century fiction while her daughter’s is about life in prehistoric times – she’s not interested in the recent past at all."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-008",
+      "collocation_type": "prepositional phrase",
+      "expression": "from dawn till dusk",
+      "grammar_pattern": "prep + np",
+      "headword": "dash",
+      "index_pdf_page": 169,
+      "normalized_expression": "from dawn till dusk",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "They work from dawn till dusk^1 and indeed sometimes they stay up until the small hours^2."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] all day",
+        "[^2] 2, 3, 4 a.m."
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-009",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "dead on time",
+      "grammar_pattern": "adj + pp",
+      "headword": "dead",
+      "index_pdf_page": 169,
+      "normalized_expression": "dead on time",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-010",
+      "collocation_type": "prepositional phrase",
+      "expression": "in the not too distant future",
+      "grammar_pattern": "prep + np",
+      "headword": "distant",
+      "index_pdf_page": 170,
+      "normalized_expression": "in the not too distant future",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "She thinks they will both get good academic jobs in the not too distant future."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-011",
+      "collocation_type": "prepositional phrase",
+      "expression": "past few weeks",
+      "grammar_pattern": "prep + np",
+      "headword": "fever",
+      "index_pdf_page": 173,
+      "normalized_expression": "past few weeks",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "The past few weeks have been really difficult for Tina’s two grown-up children."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-012",
+      "collocation_type": "verb + noun",
+      "expression": "free time",
+      "grammar_pattern": "v + np",
+      "headword": "free",
+      "index_pdf_page": 174,
+      "normalized_expression": "free time",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-013",
+      "collocation_type": "noun + verb",
+      "expression": "future holds",
+      "grammar_pattern": "n + v",
+      "headword": "future",
+      "index_pdf_page": 174,
+      "normalized_expression": "future holds",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "Of course, no one can know what the future holds, but I hope she is right."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-014",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "time goes by",
+      "grammar_pattern": "v + np + prep",
+      "headword": "go",
+      "index_pdf_page": 175,
+      "normalized_expression": "time goes by",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "Your attitude to work may change a bit as time goes by / as time passes."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-015",
+      "collocation_type": "verb + noun",
+      "expression": "have a good time",
+      "grammar_pattern": "v + np",
+      "headword": "good",
+      "index_pdf_page": 175,
+      "normalized_expression": "have a good time",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-016",
+      "collocation_type": "verb + noun",
+      "expression": "have a great time",
+      "grammar_pattern": "v + np",
+      "headword": "great",
+      "index_pdf_page": 175,
+      "normalized_expression": "have a great time",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-017",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have the time of your life",
+      "grammar_pattern": "v + np + prep",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have the time of your life",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-018",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have time to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have time to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "have time to   I’m sorry, I didn’t have time to do my   Compare: Jo doesn’t have time for"
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-019",
+      "collocation_type": "collocational phrase",
+      "expression": "the small hours",
+      "grammar_pattern": "multiword phrase",
+      "headword": "hours",
+      "index_pdf_page": 177,
+      "normalized_expression": "the small hours",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "They work from dawn till dusk^1 and indeed sometimes they stay up until the small hours^2."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] all day",
+        "[^2] 2, 3, 4 a.m."
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-020",
+      "collocation_type": "adverb + adjective",
+      "expression": "ungodly hours",
+      "grammar_pattern": "adv + adj",
+      "headword": "hours",
+      "index_pdf_page": 177,
+      "normalized_expression": "ungodly hours",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "Tina can’t wait until they stop working such ungodly hours^3."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] unreasonably late or early hours"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-021",
+      "collocation_type": "verb + noun",
+      "expression": "kill time",
+      "grammar_pattern": "v + np",
+      "headword": "kill",
+      "index_pdf_page": 179,
+      "normalized_expression": "kill time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "kill time   We got to the airport very early, so we   to fill in the time while you are waiting"
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-022",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "make time for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "make",
+      "index_pdf_page": 180,
+      "normalized_expression": "make time for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "make time for   The doctor’s very busy but he’ll try to   Make here has a simple meaning of"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "make time for you.   create."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-023",
+      "collocation_type": "verb + noun",
+      "expression": "pass the time",
+      "grammar_pattern": "v + np",
+      "headword": "pass",
+      "index_pdf_page": 183,
+      "normalized_expression": "pass the time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "when I was younger.   can say things like reading passes the time."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-024",
+      "collocation_type": "verb + noun",
+      "expression": "time passes",
+      "grammar_pattern": "v + np",
+      "headword": "pass",
+      "index_pdf_page": 183,
+      "normalized_expression": "time passes",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "Your attitude to work may change a bit as time goes by / as time passes."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-025",
+      "collocation_type": "adjective + noun",
+      "expression": "recent past",
+      "grammar_pattern": "adj + n",
+      "headword": "past",
+      "index_pdf_page": 183,
+      "normalized_expression": "recent past",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "Her son’s is on early 21st century fiction while her daughter’s is about life in prehistoric times – she’s not interested in the recent past at all."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-026",
+      "collocation_type": "noun + verb",
+      "expression": "prehistoric times",
+      "grammar_pattern": "n + v",
+      "headword": "prehistoric",
+      "index_pdf_page": 184,
+      "normalized_expression": "prehistoric times",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "B",
+          "text": "Her son’s is on early 21st century fiction while her daughter’s is about life in prehistoric times – she’s not interested in the recent past at all."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-027",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "right on time",
+      "grammar_pattern": "adj + pp",
+      "headword": "right",
+      "index_pdf_page": 186,
+      "normalized_expression": "right on time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "bang/dead/right   The train left bang/dead/right on time."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-028",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "run out of time",
+      "grammar_pattern": "v + prep + np",
+      "headword": "run",
+      "index_pdf_page": 187,
+      "normalized_expression": "run out of time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "I couldn’t finish the exam because I ran out of time."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-029",
+      "collocation_type": "verb + noun",
+      "expression": "save time",
+      "grammar_pattern": "v + np",
+      "headword": "save",
+      "index_pdf_page": 187,
+      "normalized_expression": "save time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "save time   time."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "You’ll save time if you do it like   with money as well as time."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-030",
+      "collocation_type": "verb + noun",
+      "expression": "spare time",
+      "grammar_pattern": "v + np",
+      "headword": "spare",
+      "index_pdf_page": 189,
+      "normalized_expression": "spare time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "free/spare time   What do you like to do in your free/   Both expressions refer to the time when"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "spare time?   you are not working."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-031",
+      "collocation_type": "verb + noun",
+      "expression": "spend some time",
+      "grammar_pattern": "v + np",
+      "headword": "spend",
+      "index_pdf_page": 189,
+      "normalized_expression": "spend some time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "spend time   I spent some time in South America   NOT passed in this context – though you"
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-032",
+      "collocation_type": "verb + noun",
+      "expression": "take your time",
+      "grammar_pattern": "v + np",
+      "headword": "take",
+      "index_pdf_page": 191,
+      "normalized_expression": "take your time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "take your time   No need to hurry – you can take your   This means you can be as long as you wish."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-033",
+      "collocation_type": "verb + noun",
+      "expression": "tell someone the time",
+      "grammar_pattern": "v + np",
+      "headword": "tell",
+      "index_pdf_page": 191,
+      "normalized_expression": "tell someone the time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "tell someone the   Can you tell me the time, please?"
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-034",
+      "collocation_type": "verb + noun",
+      "expression": "waste time",
+      "grammar_pattern": "v + np",
+      "headword": "time",
+      "index_pdf_page": 191,
+      "normalized_expression": "waste time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 88,
+          "printed_page": 84,
+          "section_id": "INTRO",
+          "text": "waste time,   Don’t do it like that."
+        }
+      ],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U040-035",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "worth your while",
+      "grammar_pattern": "adj + np",
+      "headword": "whiff",
+      "index_pdf_page": 193,
+      "normalized_expression": "worth your while",
+      "original_examples": [],
+      "physical_page": 88,
+      "printed_page": 84,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U040",
+      "unit_number": 40,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U040-40.1",
+        "exercise_number": "40.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 89,
+        "prerequisite_confidence": "high",
+        "printed_page": 85,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U040-005",
+          "COL-ECI-INT-U040-009",
+          "COL-ECI-INT-U040-012",
+          "COL-ECI-INT-U040-021",
+          "COL-ECI-INT-U040-022",
+          "COL-ECI-INT-U040-027",
+          "COL-ECI-INT-U040-029",
+          "COL-ECI-INT-U040-030",
+          "COL-ECI-INT-U040-031",
+          "COL-ECI-INT-U040-032",
+          "COL-ECI-INT-U040-034"
+        ],
+        "required_expressions": [
+          "bang on time",
+          "dead on time",
+          "free time",
+          "kill time",
+          "make time for",
+          "right on time",
+          "save time",
+          "spare time",
+          "spend some time",
+          "take your time",
+          "waste time"
+        ],
+        "required_target_count": 11,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U040-005",
+            "evidence_source": "answer_key",
+            "expression": "bang on time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-009",
+            "evidence_source": "answer_key",
+            "expression": "dead on time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-012",
+            "evidence_source": "answer_key",
+            "expression": "free time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-021",
+            "evidence_source": "answer_key",
+            "expression": "kill time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-022",
+            "evidence_source": "answer_key",
+            "expression": "make time for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-027",
+            "evidence_source": "answer_key",
+            "expression": "right on time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-029",
+            "evidence_source": "answer_key",
+            "expression": "save time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-030",
+            "evidence_source": "answer_key",
+            "expression": "spare time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-031",
+            "evidence_source": "answer_key",
+            "expression": "spend some time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-032",
+            "evidence_source": "answer_key",
+            "expression": "take your time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-034",
+            "evidence_source": "answer_key",
+            "expression": "waste time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U040"
+      },
+      "annotated_content": "Don’t (6).................................\ntime writing appointments\non your calendar! You can\n(7).................................\nvaluable time by using\nTimemate, the new software\nWhat do you do when you’re not working? If\nfrom Compcorpus. Just enter\nyou want to spend your (1)...............................\nappointment details and Timemate will\ntime in pleasant, relaxing surroundings, why\nautomatically text you on your mobile phone\nnot (2)................................. some time at the\nto remind you. You’ll arrive\nHaven Health Centre? Slow down,\n(8)................................. on time for every\n(3)................................. your time.\nappointment and never be late again.\n(4).............................. time for yourself in your\nbusy world.\nAre you looking for a watch\nComchess\nIf you like chess, you'll love this.   that doesn't just (9).................\nChess for your laptop or tablet.   the time? Do you also want to\nGreat for (5).................................   be able to measure the\ndistance you walk, your\ntime on a long plane or train\njourney! Play with a friend or   calorie consumption, heart\nplay the machine. Visit our   rate and sleeping quality? Well, here's what\nyou're looking for! The latest fitness tracker:\nFitWatch!\ncomchesswld.com",
+      "content": "Don’t (6) .................................\ntime writing appointments\non your calendar! You can\n(7) .................................\nvaluable time by using\nTimemate, the new software\nWhat do you do when you’re not working? If\nfrom Compcorpus. Just enter\nyou want to spend your (1) ...............................\nappointment details and Timemate will\ntime in pleasant, relaxing surroundings, why\nautomatically text you on your mobile phone\nnot (2) ................................. some time at the\nto remind you. You’ll arrive\nHaven Health Centre? Slow down,\n(8) ................................. on time for every\n(3) ................................. your time.\nappointment and never be late again.\n(4) .............................. time for yourself in your\nbusy world.\nAre you looking for a watch\nComchess\nIf you like chess, you'll love this.   that doesn't just (9) .................\nChess for your laptop or tablet.   the time? Do you also want to\nGreat for (5) .................................   be able to measure the\ndistance you walk, your\ntime on a long plane or train\njourney! Play with a friend or   calorie consumption, heart\nplay the machine. Visit our   rate and sleeping quality? Well, here's what\nyou're looking for! The latest fitness tracker:\nFitWatch!\ncomchesswld.com",
+      "exercise_id": "EX-ECI-INT-U040-40.1",
+      "exercise_number": "40.1",
+      "hidden_key": true,
+      "instructions": "Complete the collocations in these advertisements for leisure activities.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 89,
+      "printed_page": 85,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U040"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U040-40.2",
+        "exercise_number": "40.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 89,
+        "prerequisite_confidence": "high",
+        "printed_page": 85,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U040-008",
+          "COL-ECI-INT-U040-013",
+          "COL-ECI-INT-U040-015",
+          "COL-ECI-INT-U040-018",
+          "COL-ECI-INT-U040-028",
+          "COL-ECI-INT-U040-035"
+        ],
+        "required_expressions": [
+          "from dawn till dusk",
+          "future holds",
+          "have a good time",
+          "have time to",
+          "run out of time",
+          "worth your while"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U040-008",
+            "evidence_source": "answer_key",
+            "expression": "from dawn till dusk",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-013",
+            "evidence_source": "answer_key",
+            "expression": "future holds",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-015",
+            "evidence_source": "answer_key",
+            "expression": "have a good time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-018",
+            "evidence_source": "answer_key",
+            "expression": "have time to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-028",
+            "evidence_source": "answer_key",
+            "expression": "run out of time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-035",
+            "evidence_source": "answer_key",
+            "expression": "worth your while",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U040"
+      },
+      "annotated_content": "1 I was hoping to finish my dissertation last year but I ran off time.\n2 It’s hard work learning a language but I’m sure you’ll find it’s worth the while.\n3 Asher spends all his time at the office – he’s there from dusk till dawn.\n4 As a teacher I oft en wonder what the future has for my pupils.\n5 Did you spend a good time on holiday?\n6 I didn’t have time for doing the ironing last night.",
+      "content": "1 I was hoping to finish my dissertation last year but I ran off time.\n2 It’s hard work learning a language but I’m sure you’ll find it’s worth the while.\n3 Asher spends all his time at the office – he’s there from dusk till dawn.\n4 As a teacher I oft en wonder what the future has for my pupils.\n5 Did you spend a good time on holiday?\n6 I didn’t have time for doing the ironing last night.",
+      "exercise_id": "EX-ECI-INT-U040-40.2",
+      "exercise_number": "40.2",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 89,
+      "printed_page": 85,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U040"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U040-40.3",
+        "exercise_number": "40.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 89,
+        "prerequisite_confidence": "high",
+        "printed_page": 85,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U040-003",
+          "COL-ECI-INT-U040-004",
+          "COL-ECI-INT-U040-010",
+          "COL-ECI-INT-U040-014",
+          "COL-ECI-INT-U040-017",
+          "COL-ECI-INT-U040-018",
+          "COL-ECI-INT-U040-019"
+        ],
+        "required_expressions": [
+          "alarm goes off",
+          "set your alarm",
+          "in the not too distant future",
+          "time goes by",
+          "have the time of your life",
+          "have time to",
+          "the small hours"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U040-003",
+            "evidence_source": "answer_key",
+            "expression": "alarm goes off",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-004",
+            "evidence_source": "answer_key",
+            "expression": "set your alarm",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-010",
+            "evidence_source": "answer_key",
+            "expression": "in the not too distant future",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-014",
+            "evidence_source": "answer_key",
+            "expression": "time goes by",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-017",
+            "evidence_source": "answer_key",
+            "expression": "have the time of your life",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-018",
+            "evidence_source": "answer_key",
+            "expression": "have time to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U040-019",
+            "evidence_source": "answer_key",
+            "expression": "the small hours",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U040"
+      },
+      "annotated_content": "1   Adam: Don’t forget, everybody. We have to get up at 5 a.m. tomorrow.\nSadie: Well, we’d better all.............................................. (ALARMS)\n2 Sebastian: Did you enjoy your trip to Malaysia?\nElena: Yes. It was fantastic. I had............................................... (LIFE)\n3   Lydia:   I think as you get older you change your attitude towards your parents.\nMark: Yes, I think you learn to respect them more as............................................... (BY)\n4   Emmett: You must come and visit us some time. Don’t keep putting it off.\nMary: Yes. I’ll try to come and see you in the............................................... (NOT/DISTANT)\n5   Avery: You were late for work this morning!\nCarter: Yes. I didn’t wake up. The alarm didn’t............................................... (OFF)\n6   Julian: Sonia was studying till 2 a.m. again last night.\nAurora: Yes, she always stays up working until............................................... (SMALL)",
+      "content": "1   Adam: Don’t forget, everybody. We have to get up at 5 a.m. tomorrow.\nSadie: Well, we’d better all .............................................. (ALARMS)\n2 Sebastian: Did you enjoy your trip to Malaysia?\nElena: Yes. It was fantastic. I had ............................................... (LIFE)\n3   Lydia:   I think as you get older you change your attitude towards your parents.\nMark: Yes, I think you learn to respect them more as ............................................... (BY)\n4   Emmett: You must come and visit us some time. Don’t keep putting it off .\nMary: Yes. I’ll try to come and see you in the ............................................... (NOT/DISTANT)\n5   Avery: You were late for work this morning!\nCarter: Yes. I didn’t wake up. The alarm didn’t ............................................... (OFF)\n6   Julian: Sonia was studying till 2 a.m. again last night.\nAurora: Yes, she always stays up working until ............................................... (SMALL)",
+      "exercise_id": "EX-ECI-INT-U040-40.3",
+      "exercise_number": "40.3",
+      "hidden_key": true,
+      "instructions": "Complete the second part of each conversation with a collocation using the words in brackets.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 89,
+      "printed_page": 85,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U040"
+    },
+    {
+      "alignment": {
+        "alignment_status": "prerequisite_uncertain",
+        "exercise_id": "EX-ECI-INT-U040-40.4",
+        "exercise_number": "40.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 89,
+        "prerequisite_confidence": "uncertain",
+        "printed_page": 85,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U040"
+      },
+      "annotated_content": "day hour clock minute",
+      "content": "day hour clock minute",
+      "exercise_id": "EX-ECI-INT-U040-40.4",
+      "exercise_number": "40.4",
+      "hidden_key": true,
+      "instructions": "Find two collocations for each of these words in your dictionary.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 89,
+      "printed_page": 85,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U040"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    88,
+    89
+  ],
+  "printed_pages": [
+    84,
+    85
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "all day",
+      "2": "2, 3, 4 a.m.",
+      "3": "unreasonably late or early hours",
+      "4": "worth the time spent"
+    },
+    "raw_text": "Collocations using the word time\ncollocation   example   comment\nspend time   I spent some time in South America   NOT passed in this context – though you\nwhen I was younger.   can say things like reading passes the time.\nwaste time,   Don’t do it like that. You’re wasting   Spend, waste and save are often used\nsave time   time. You’ll save time if you do it like   with money as well as time.\nthis.\ntell someone the   Can you tell me the time, please?   NOT tell the hour\ntime   I left my watch at home.\nfree/spare time   What do you like to do in your free/   Both expressions refer to the time when\nspare time?   you are not working.\nhave time to   I’m sorry, I didn’t have time to do my   Compare: Jo doesn’t have time for\nhomework.   lazy people. [has no patience with]\nmake time for   The doctor’s very busy but he’ll try to   Make here has a simple meaning of\nmake time for you.   create.\nkill time   We got to the airport very early, so we   to fill in the time while you are waiting\nhad a meal in the restaurant to kill   to do something you have planned\n(some) time.\ntake your time   No need to hurry – you can take your   This means you can be as long as you wish.\ntime.\nbang/dead/right   The train left bang/dead/right on time.   Exactly on time – the first two are very\non time   informal.\nHere are some other useful expressions relating to time.\nWe had a good/great time at the party. [NOT spent a great time]\nLena had the time of her life in Brazil.\nYour attitude to work may change a bit as time goes by / as time passes.\nI couldn’t finish the exam because I ran out of time.\nYou’ll be sorry big time for speaking to me like that! [informal: extremely]\n\nB  Past and future\nThe past few weeks have been really difficult for Tina’s two grown-up children. They’re both at\nuniversity writing dissertations. Her son’s is on early 21st century fiction while her daughter’s is\nabout life in prehistoric times – she’s not interested in the recent past at all. They are both working\nvery hard. They are nearly finished but there are lots of last-minute things left to do. They set their\nalarms for five o’clock and get up as soon as the alarm goes off. They work from dawn till dusk^1\nand indeed sometimes they stay up until the small hours^2. Tina can’t wait until they stop working\nsuch ungodly hours^3. It’s taking them ages to complete their work but Tina is sure it will eventually\nall be worth their while^4. She is sure they both have a great future ahead of them. She thinks they\nwill both get good academic jobs in the not too distant future. Of course, no one can know what\nthe future holds, but I hope she is right.\n\nFootnotes:\n^1 all day\n^2 2, 3, 4 a.m.\n^3 unreasonably late or early hours\n^4 worth the time spent",
+    "sections": [
+      {
+        "bold_spans": [
+          "Collocations using the word time",
+          "collocation",
+          "example",
+          "comment",
+          "spent some time",
+          "passes the time",
+          "wasting",
+          "time",
+          "save time",
+          "tell me the time",
+          "free",
+          "spare time",
+          "have time to",
+          "doesn’t have time for",
+          "make time for",
+          "kill",
+          "take your",
+          "bang/dead/right on time",
+          "had a good/great time",
+          "had the time of her life",
+          "time goes by",
+          "time passes",
+          "ran out of time",
+          "big time"
+        ],
+        "content": "Collocations using the word time\ncollocation   example   comment\nspend time   I spent some time in South America   NOT passed in this context – though you\nwhen I was younger.   can say things like reading passes the time.\nwaste time,   Don’t do it like that. You’re wasting   Spend, waste and save are often used\nsave time   time. You’ll save time if you do it like   with money as well as time.\nthis.\ntell someone the   Can you tell me the time, please?   NOT tell the hour\ntime   I left my watch at home.\nfree/spare time   What do you like to do in your free/   Both expressions refer to the time when\nspare time?   you are not working.\nhave time to   I’m sorry, I didn’t have time to do my   Compare: Jo doesn’t have time for\nhomework.   lazy people. [has no patience with]\nmake time for   The doctor’s very busy but he’ll try to   Make here has a simple meaning of\nmake time for you.   create.\nkill time   We got to the airport very early, so we   to fill in the time while you are waiting\nhad a meal in the restaurant to kill   to do something you have planned\n(some) time.\ntake your time   No need to hurry – you can take your   This means you can be as long as you wish.\ntime.\nbang/dead/right   The train left bang/dead/right on time.   Exactly on time – the first two are very\non time   informal.\nHere are some other useful expressions relating to time.\nWe had a good/great time at the party. [NOT spent a great time]\nLena had the time of her life in Brazil.\nYour attitude to work may change a bit as time goes by / as time passes.\nI couldn’t finish the exam because I ran out of time.\nYou’ll be sorry big time for speaking to me like that! [informal: extremely]",
+        "italic_spans": [
+          "time",
+          "reading",
+          "passes the time",
+          "Spend",
+          "waste",
+          "save",
+          "money",
+          "Make",
+          "create"
+        ],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "past few weeks",
+          "early 21st century",
+          "prehistoric times",
+          "recent past",
+          "set their",
+          "alarms",
+          "alarm goes off",
+          "from dawn till dusk",
+          "the small hours",
+          "ungodly hours",
+          "taking them ages",
+          "worth their while",
+          "have a great future ahead",
+          "in the not too distant future",
+          "the future holds"
+        ],
+        "content": "The past few weeks have been really difficult for Tina’s two grown-up children. They’re both at\nuniversity writing dissertations. Her son’s is on early 21st century fiction while her daughter’s is\nabout life in prehistoric times – she’s not interested in the recent past at all. They are both working\nvery hard. They are nearly finished but there are lots of last-minute things left to do. They set their\nalarms for five o’clock and get up as soon as the alarm goes off. They work from dawn till dusk^1\nand indeed sometimes they stay up until the small hours^2. Tina can’t wait until they stop working\nsuch ungodly hours^3. It’s taking them ages to complete their work but Tina is sure it will eventually\nall be worth their while^4. She is sure they both have a great future ahead of them. She thinks they\nwill both get good academic jobs in the not too distant future. Of course, no one can know what\nthe future holds, but I hope she is right.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Past and future"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "all day",
+      "2": "2, 3, 4 a.m.",
+      "3": "unreasonably late or early hours",
+      "4": "worth the time spent"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Time",
+  "toc_examples": [
+    "save time",
+    "ungodly hours",
+    "from dawn till dusk"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U040",
+  "unit_number": 40
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "fbdc865421a6a7cf98c55b8c494d085fec503b803e2dc3425521b990ee7eab31",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1209, 5089, 8489, 5553], \"native_chars\": [745, 835], \"page\": 21}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL07-12-RD02-G03",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL07-12-RD02",
+  "prompt_text": "24 New roller coaster technology was introduced in the 1970s in\nresponse to public demand.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL07-12-RD-024",
+  "question_number": 24,
+  "question_type": "true-false-not-given"
+}

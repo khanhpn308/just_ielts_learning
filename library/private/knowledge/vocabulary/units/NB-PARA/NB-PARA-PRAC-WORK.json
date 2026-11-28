@@ -1,0 +1,531 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-PRAC-WORK.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_worked_model"
+  },
+  "audio_required": false,
+  "component_type": "practice_topic",
+  "disciplinary_contexts": [
+    "employment",
+    "human_resources",
+    "ielts_task2_academic"
+  ],
+  "exercises": [
+    {
+      "content": "Some young people prefer to gain knowledge of a specific profession when they leave school, and then to make progress in that career by stages.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-1",
+      "exercise_number": "WORK-1",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "In many factories, shops and offices, hours of work that can be changed by agreement between employers and employees are common, and this does not seem to affect the amount of work which is done.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-2",
+      "exercise_number": "WORK-2",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "Nowadays, there are few chances for young people to have a good career, or even to have a job which is likely to last for a long time.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-3",
+      "exercise_number": "WORK-3",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "An increasing number of people are not motivated to be successful and are not interested in the chance to move to a more important position at work.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-4",
+      "exercise_number": "WORK-4",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "People who work in an office experience working conditions that are safe, but boring.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-5",
+      "exercise_number": "WORK-5",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "In any job, working alongside people who give help and encouragement enables you to feel good about the job that you do.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-6",
+      "exercise_number": "WORK-6",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "In order to save money, some firms encourage older employees to leave work a few years earlier by offering them extra money or other benefits.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-7",
+      "exercise_number": "WORK-7",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    },
+    {
+      "content": "Some countries have laws which state the lowest wage that a business is allowed to pay, and which guarantee money for those who are unemployed.",
+      "exercise_id": "EX-NB-PARA-PRAC-WORK-WORK-8",
+      "exercise_number": "WORK-8",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-WORK"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "cause_and_effect",
+    "evaluation",
+    "register"
+  ],
+  "paraphrase_groups": [
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số người trẻ mới rời ghế nhà trường",
+      "origin_type": "original_source",
+      "original_expression": "Some young people...when they leave school",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Some school-leavers",
+        "A number of school-leavers"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Chọn tích luỹ kinh nghiệm ở một công việc cụ thể",
+      "origin_type": "original_source",
+      "original_expression": "prefer to gain knowledge of a specific profession",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "choose to gain experience in a specific career",
+        "prefer to acquire experience in a chosen career"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Sau đó tiến lên nấc thang sự nghiệp",
+      "origin_type": "original_source",
+      "original_expression": "and then to make progress in that career by stages",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "and then to move up the career ladder",
+        "and then to progress up the career ladder"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S1",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Ở nhiều nơi làm việc: nhà máy, cửa hàng, văn phòng",
+      "origin_type": "original_source",
+      "original_expression": "In many factories, shops and offices",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "In many workplaces",
+        "In many places where people work"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Thoả thuận thời gian làm việc linh động giữa nhân viên và người thuê lao động khá phổ biến",
+      "origin_type": "original_source",
+      "original_expression": "hours of work that can be changed by agreement between employers and employees are common",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "agreed changes for employees to working hours are common",
+        "flexible working hours are common"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S2",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "và điều này dường như không ảnh hưởng đến năng suất làm việc",
+      "origin_type": "original_source",
+      "original_expression": "and this does not seem to affect how much work is done",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "and this does not seem to affect the amount of work carried out",
+        "and this does not seem to affect labour productivity"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S2",
+      "transformation_mechanisms": [
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Ngày nay/Trong thế giới hiện đại",
+      "origin_type": "original_source",
+      "original_expression": "Nowadays",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "In today’s world",
+        "In the modern world"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người trẻ có rất ít cơ hội để có hướng đi tốt/công việc tốt",
+      "origin_type": "original_source",
+      "original_expression": "there are few chances for young people to have a good career",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "there are few opportunities for young people to have good job prospects",
+        "there a few chances of good job prospects for young people"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S3",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Hoặc thậm chí là có công việc cố định",
+      "origin_type": "original_source",
+      "original_expression": "or even to have a job which is likely to last a long time",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "or even to have a permanent job",
+        "or even to have a steady job"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S3",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Số người … đang tăng lên",
+      "origin_type": "original_source",
+      "original_expression": "An increasing number of people",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "Increasingly, people...",
+        "A growing number of people"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S4",
+      "transformation_mechanisms": [
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Không có tham vọng về sự nghiệp",
+      "origin_type": "original_source",
+      "original_expression": "are not motivated to be successful",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "have no career ambitions",
+        "are not ambitious"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Không quan tâm đến cơ hội thăng tiến",
+      "origin_type": "original_source",
+      "original_expression": "and are not interested in the chance to move to a more important position at work",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "and have no interest in promotion opportunities",
+        "and are not interested in promotion opportunities"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Những người/Những người mà…",
+      "origin_type": "original_source",
+      "original_expression": "People who",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Those people who",
+        "Those who"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Làm văn phòng/làm công việc bàn giấy",
+      "origin_type": "original_source",
+      "original_expression": "work in an office",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "work at a desk",
+        "have a desk job"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Làm việc trong môi trường an nhàn nhưng công việc lại nhàm chán",
+      "origin_type": "original_source",
+      "original_expression": "experience working conditions that are safe, but boring",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "experience a working environment that is safe but tedious",
+        "have a working environment that is safe, but boring"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Dù là bất kì công việc nào",
+      "origin_type": "original_source",
+      "original_expression": "In any job",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "In all jobs",
+        "In whatever job"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Làm việc cùng những đồng nghiệp luôn khuyến khích và hỗ trợ mình",
+      "origin_type": "original_source",
+      "original_expression": "working alongside people who give help and encouragement",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "working with supportive colleagues",
+        "being alongside supportive work colleagues"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S6",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Sẽ giúp mọi người có cảm giác thoải mái khi làm việc",
+      "origin_type": "original_source",
+      "original_expression": "enables you to feel good about the job that you do",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "enables everyone to enjoy work satisfaction",
+        "enables everyone to be more satisfied at work"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S6",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Để tiết kiệm tiền",
+      "origin_type": "original_source",
+      "original_expression": "In order to save money",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "In order to economise",
+        "In order to cut down on wages"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số công ty khuyến khích nhân viên lớn tuổi nghỉ hưu sớm một vài năm",
+      "origin_type": "original_source",
+      "original_expression": "some firms encourage older employees to leave work a few years earlier",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "some companies encourage older employees to take early retirement",
+        "some companies encourage older employees to retire early"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Bằng cách trả thêm tiền hay đưa ra các phúc lợi khác",
+      "origin_type": "original_source",
+      "original_expression": "by offering them extra money or other benefits",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "with an offer of a retirement package",
+        "by offering them a retirement package"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số nước có quy định",
+      "origin_type": "original_source",
+      "original_expression": "Some countries have laws",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Some countries have legislation",
+        "A number of countries have legislation"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Nêu ra mức lương tối thiểu mà mỗi công ty phải trả",
+      "origin_type": "original_source",
+      "original_expression": "which states the lowest wage that a business is allowed to pay",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "which states the minimum wage",
+        "which stipulates the minimum wage"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Và đảm bảo trợ cấp cho lao động thất nghiệp",
+      "origin_type": "original_source",
+      "original_expression": "and which guarantees money for those who are unemployed",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "and which guarantees unemployment benefit",
+        "and which provides unemployment benefit"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-WORK-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    }
+  ],
+  "physical_pages": [
+    35,
+    36,
+    37,
+    38
+  ],
+  "printed_pages": [
+    35,
+    36,
+    37,
+    38
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 2",
+  "theory": {
+    "linked_theory_refs": [
+      "NB-PARA-T2-GEN",
+      "NB-PARA-T2-WORDS"
+    ],
+    "sections": [
+      {
+        "content": "This practice section applies Task 2 paraphrasing principles (see NB-PARA-T2-GEN and NB-PARA-T2-WORDS) to 8 worked sentence-level transformations.",
+        "origin_type": "tutor_summary_with_source_links",
+        "section_id": "STRAT",
+        "title": "Section Structure & Linked Theory"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Expressions in paraphrase groups are contextual alternatives, not interchangeable synonyms in every collocation (per NB-PARA-T1-GEN)."
+    ]
+  },
+  "title": "Practice: Work Paraphrasing",
+  "topics": [
+    "work_and_careers",
+    "business_and_economy"
+  ],
+  "tutor_notes": [],
+  "unit_key": "NB-PARA-PRAC-WORK",
+  "unit_number": "NB-PARA-PRAC-WORK"
+}

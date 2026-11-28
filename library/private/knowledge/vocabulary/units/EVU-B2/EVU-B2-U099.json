@@ -1,0 +1,120 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U099.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    206
+  ],
+  "exercises": [
+    {
+      "content": "EXAMPLE 1 on a bus",
+      "exercise_id": "EX-EVU-B2-U099-99.1",
+      "exercise_number": "99.1",
+      "hidden_key": true,
+      "instructions": "Where would you expect to see each of the notices on the opposite page?",
+      "physical_page": 206,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U099",
+      "visual_dependency": false
+    },
+    {
+      "content": "c\n1 to prosecute a a young person under the age of 18\n2 a penalty b to get off a bicycle or a horse\n3 a purchase c to bring a legal case against\n4 a trespasser d not to do something\n5 to refrain e to forbid something\n6 to alight from f a means of transport\n7 to prohibit g a punishment\n8 an auditorium h something which has been or is to be bought\n9 to dismount i to get off a means of public transport\n10 a minor j a large place where an audience sits\n11 a vehicle k someone who goes on private land without permission",
+      "exercise_id": "EX-EVU-B2-U099-99.2",
+      "exercise_number": "99.2",
+      "hidden_key": true,
+      "instructions": "Match the words on the left with their meanings on the right.",
+      "physical_page": 206,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U099",
+      "visual_dependency": false
+    },
+    {
+      "content": "",
+      "exercise_id": "EX-EVU-B2-U099-99.3",
+      "exercise_number": "99.3",
+      "hidden_key": true,
+      "instructions": "Where might you see each of these notices? Explain what they mean. 1 5 9 2 6 10 3 7 11 4 8",
+      "physical_page": 206,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U099",
+      "visual_dependency": false
+    },
+    {
+      "content": "Breakfast now being served\n1 indicate that their café was now open for breakfast?\n2 let people know that the staff can speak Spanish?\n3 prohibit people under 18 from entering unless they are with an adult?\n4 ask customers not to enter the kitchen or the work area?\n5 announce that they will take people who steal anything to court?\n6 ask people politely not to handle the food or goods?",
+      "exercise_id": "EX-EVU-B2-U099-99.4",
+      "exercise_number": "99.4",
+      "hidden_key": true,
+      "instructions": "What notice would a café-owner or a shop-owner put up if they wanted to:",
+      "physical_page": 206,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U099",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "PARTIAL",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE",
+      "PARTIAL"
+    ]
+  },
+  "language_functions": [],
+  "over_to_you": "Look at the notices in your own language that you see around you every day. How would they be\nexpressed in English? Try to find out, if they are not included in this unit. Also, look out for any signs in\nEnglish in non-English-speaking countries. See if you can work out what they mean.",
+  "physical_pages": [
+    205,
+    206
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "PARTIAL",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A The language of signs and notices\nSigns and notices in English often use words and expressions that are rarely seen in\nother contexts. Look at the signs and notices below with their ‘translations’ into more everyday\nEnglish.\n1\n6\n11\nYoung people under 18 years\nGet off here for Buckingham\nWhat is in this packet is\nold can only come in if they\nPalace.\nofficially considered bad\nare with an adult.\nfor your health.\n2\n7\n12\nStart going more\nPeople who walk on\nslowly now.\nYou are not allowed to\nthis private land will be\nfeed the animals.\ntaken to court.\n3\n8\n13\nBuy a ticket and put it\nThere is no way out at the\nin a place where it can\nother end of this road for\nPlease don’t use mobile\neasily be seen.\ncars.\nphones in the theatre/hall.\n4\n9\n14\nYou can be taken to court\nYou may not enter without\nCyclists should get\nand made to pay £1,000 for\npermission or if you do not\noff their bikes here.\ndropping rubbish.\nwork here.\n5\n10\n15\nYou can buy lunch here\nOnly people with special\nnow.\nPlease put the things you are\ncards giving them\ngoing to buy/ have bought\npermission are allowed\nhere.\nto fish here.",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "Signs and notices in English often use words and expressions that are rarely seen in\nother contexts. Look at the signs and notices below with their ‘translations’ into more everyday\nEnglish.\n1\n6\n11\nYoung people under 18 years\nGet off here for Buckingham\nWhat is in this packet is\nold can only come in if they\nPalace.\nofficially considered bad\nare with an adult.\nfor your health.\n2\n7\n12\nStart going more\nPeople who walk on\nslowly now.\nYou are not allowed to\nthis private land will be\nfeed the animals.\ntaken to court.\n3\n8\n13\nBuy a ticket and put it\nThere is no way out at the\nin a place where it can\nother end of this road for\nPlease don’t use mobile\neasily be seen.\ncars.\nphones in the theatre/hall.\n4\n9\n14\nYou can be taken to court\nYou may not enter without\nCyclists should get\nand made to pay £1,000 for\npermission or if you do not\noff their bikes here.\ndropping rubbish.\nwork here.\n5\n10\n15\nYou can buy lunch here\nOnly people with special\nnow.\nPlease put the things you are\ncards giving them\ngoing to buy/ have bought\npermission are allowed\nhere.\nto fish here.",
+        "examples": [
+          "are with an adult. for your health.",
+          "People who walk on You are not allowed to slowly now.",
+          "this private land will be feed the animals.",
+          "phones in the theatre/hall. cars."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "The language of signs and notices",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    205
+  ],
+  "title": "The language of signs and notices",
+  "topics": [
+    "society_and_global_issues"
+  ],
+  "unit_key": "EVU-B2-U099",
+  "unit_number": 99,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

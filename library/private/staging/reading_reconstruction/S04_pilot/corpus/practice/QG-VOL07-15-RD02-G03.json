@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "61e7f0a6700993ea47689256e35228fdef2b43881dc78148d3837a45cc80ef4f",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 916, 8553, 1722], \"native_chars\": [0, 195], \"page\": 66}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL07-15-RD02-G03",
+  "instruction_text": "Questions 23–26\nLook at the following statements (Questions 23-26) and the list of people below.\nMatch each statement with the correct person, A-E.\nChoose the correct letter, A-E, in boxes 23-26.",
+  "passage_id": "PASSAGE-VOL07-15-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Allison Leach"
+    },
+    {
+      "label": "B",
+      "text": "Tara Garnett"
+    },
+    {
+      "label": "C",
+      "text": "Annette Pinner"
+    },
+    {
+      "label": "D",
+      "text": "Helmut Haberl"
+    },
+    {
+      "label": "E",
+      "text": "Walter Falcon"
+    }
+  ],
+  "start_question_number": 23,
+  "word_limit_rule": null
+}

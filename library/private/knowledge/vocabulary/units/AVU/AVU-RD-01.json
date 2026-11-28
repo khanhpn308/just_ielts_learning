@@ -1,0 +1,97 @@
+{
+  "academic_register": "academic_textbook_prose",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-RD-01.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "component_type": "reading_supplementary",
+  "disciplinary_contexts": [
+    "sports_science",
+    "nutrition",
+    "physiology"
+  ],
+  "exercises": [
+    {
+      "content": "1 the best possible | 3 produce (verb) | 5 changed in form\n2 not extreme | 4 use (noun) | 6 continuing for a long time",
+      "exercise_id": "EX-AVU-RD-01-1",
+      "exercise_number": "1",
+      "hidden_key": true,
+      "instructions": "Find words in the text to match the meanings.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-01"
+    },
+    {
+      "content": "1 misinformation | 2 kilocalorie | 3 half-full | 4 precompetition",
+      "exercise_id": "EX-AVU-RD-01-2",
+      "exercise_number": "2",
+      "hidden_key": true,
+      "instructions": "Explain how the prefix affects the meaning of the base word in these words from the text. Note down three other words using the same prefix.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-01"
+    },
+    {
+      "content": "1 types of carbohydrate food | 2 types of sports people",
+      "exercise_id": "EX-AVU-RD-01-3",
+      "exercise_number": "3",
+      "hidden_key": true,
+      "instructions": "Find five words in the text that fit in each of the following categories.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-01"
+    },
+    {
+      "content": "noun | verb | adjective\nrequire ______\nlimiting\nbeneficial\nintensity ______\n______ simple\ndigestion",
+      "exercise_id": "EX-AVU-RD-01-4",
+      "exercise_number": "4",
+      "hidden_key": true,
+      "instructions": "Complete the table. Use a dictionary if necessary.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-01"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "cause_and_effect",
+    "word_formation",
+    "classification"
+  ],
+  "physical_pages": [
+    112
+  ],
+  "printed_pages": [
+    110
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "language_help": [
+      "Once you have read and understood the content of a text, look over it again and check that you know the different forms of important words in it, as in the table above."
+    ],
+    "raw_text": "HOME | Nutrition for elite athletes\nHEALTH | Becoming an elite athlete requires good genes, good training and conditioning and a sensible diet. Optimal nutrition\nFITNESS | is essential for peak performance. Nutritional misinformation can do as much harm to the ambitious athlete as good\nnutrition can help.\nNUTRITION Athletes benefit the most from the amount of carbohydrates stored in the body. In the early stages of moderate\nEXERCISE | exercise, carbohydrates provide 40 to 50 per cent of the energy requirement. Carbohydrates yield more energy per\nunit of oxygen consumed than fats. Because oxygen often is the limiting factor in long duration events, it is beneficial\nfor the athlete to use the energy source requiring the least amount of oxygen per kilocalorie produced. As work\nintensity increases, carbohydrate utilization rises.\nComplex carbohydrates come from foods such as spaghetti, potatoes, lasagna, cereals and other grain products.\nSimple carbohydrates are found in fruits, milk, honey and sugar. During digestion, the body breaks down\ncarbohydrates to glucose and stores it in the muscles as glycogen.\nDuring exercise, the glycogen is converted back to glucose and is used for energy. The ability to sustain prolonged\nvigorous exercise is directly related to initial levels of muscle glycogen. The body stores a limited amount of\ncarbohydrate in the muscles and liver. If the event lasts for less than 90 minutes, the glycogen stored in the muscle is\nenough to supply the needed energy. Extra carbohydrates will not help, any more than adding gas to a half-full tank\nwill make the car go faster.\nFor events that require heavy work for more than 90 minutes, a high-carbohydrate diet eaten for two to three days\nbefore the event allows glycogen storage spaces to be filled. Long distance runners, cyclists, cross-country skiers,\ncanoe racers, swimmers and soccer players report benefits from a precompetition diet where 70 per cent of the\ncalories comes from carbohydrates.",
+    "sections": [
+      {
+        "content": "HOME | Nutrition for elite athletes\nHEALTH | Becoming an elite athlete requires good genes, good training and conditioning and a sensible diet. Optimal nutrition\nFITNESS | is essential for peak performance. Nutritional misinformation can do as much harm to the ambitious athlete as good\nnutrition can help.\nNUTRITION Athletes benefit the most from the amount of carbohydrates stored in the body. In the early stages of moderate\nEXERCISE | exercise, carbohydrates provide 40 to 50 per cent of the energy requirement. Carbohydrates yield more energy per\nunit of oxygen consumed than fats. Because oxygen often is the limiting factor in long duration events, it is beneficial\nfor the athlete to use the energy source requiring the least amount of oxygen per kilocalorie produced. As work\nintensity increases, carbohydrate utilization rises.\nComplex carbohydrates come from foods such as spaghetti, potatoes, lasagna, cereals and other grain products.\nSimple carbohydrates are found in fruits, milk, honey and sugar. During digestion, the body breaks down\ncarbohydrates to glucose and stores it in the muscles as glycogen.\nDuring exercise, the glycogen is converted back to glucose and is used for energy. The ability to sustain prolonged\nvigorous exercise is directly related to initial levels of muscle glycogen. The body stores a limited amount of\ncarbohydrate in the muscles and liver. If the event lasts for less than 90 minutes, the glycogen stored in the muscle is\nenough to supply the needed energy. Extra carbohydrates will not help, any more than adding gas to a half-full tank\nwill make the car go faster.\nFor events that require heavy work for more than 90 minutes, a high-carbohydrate diet eaten for two to three days\nbefore the event allows glycogen storage spaces to be filled. Long distance runners, cyclists, cross-country skiers,\ncanoe racers, swimmers and soccer players report benefits from a precompetition diet where 70 per cent of the\ncalories comes from carbohydrates.",
+        "section_id": "TEXT",
+        "title": "Nutrition for elite athletes"
+      }
+    ],
+    "vocabulary_targets": []
+  },
+  "title": "Nutrition for elite athletes",
+  "topics": [
+    "health_and_medicine",
+    "sport_and_leisure",
+    "academic_language"
+  ],
+  "unit_key": "AVU-RD-01",
+  "unit_number": "RD-01",
+  "unit_role": "supplementary_academic_reading"
+}

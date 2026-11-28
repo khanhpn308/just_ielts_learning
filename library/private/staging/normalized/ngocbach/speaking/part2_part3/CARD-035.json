@@ -1,0 +1,133 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "e1631a92026093f3d78579d50704ed2a828ebf4638f2d915171b84ae03199ffa",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:35",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0020"
+    },
+    "card_number": 35,
+    "cue_card_bullet_points": [
+      "Who you sent it to",
+      "What the message/email was about",
+      "Whether you finally received the reply",
+      "And explain how you felt about the experience"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-10",
+        "group_title": "CHUYẾN THĂM & GIẢI TRÍ",
+        "sample_codes": [
+          "10.1",
+          "10.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-035",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Do you think children are born smart or they learn to become smart?",
+      "How do children become smarter at school?",
+      "Why are some people well-rounded and others only good at one thing?",
+      "Why does modern society need talents of all kinds?"
+    ],
+    "prompt_questions": [
+      "Describe a time when you sent a message or an email to someone but received no reply for a long time"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-10 (10.1 - Đến nhà bạn xem thể thao/phim - Nhà người khác, Thể thao trực tiếp)]\nI want to talk about a time I visited my friend's new house in the suburbs. It is a very big and beautiful home, but honestly, I wouldn't want to live there because it is too far from the city center and quite isolated. I went there last Sunday to watch a live football match on his big TV. The match was the final of the World Cup. It was incredibly thrilling to watch it live with my friends. We cheered loudly every time a goal was scored. After the match, we tried to watch a movie, but it turned out to be my least favorite movie ever because the plot was so boring. Despite the bad movie, watching the exciting sports event in his spacious house was a very memorable experience for me.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      20,
+      21
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-035",
+    "target_vocabulary": [
+      "Isolated",
+      "Thrilling",
+      "Spacious",
+      "Memorable",
+      "Anxious",
+      "Inspiring",
+      "Disappointing",
+      "Catch up"
+    ],
+    "topic": "Describe a time when you sent a message or an email to someone but received no reply for a long time"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "6af4880ef998927c4c37cc539dba98eaaf276783e9edc07788d46d448e524202",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:35",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0020"
+    },
+    "card_number": 35,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-10",
+        "group_title": "CHUYẾN THĂM & GIẢI TRÍ",
+        "sample_codes": [
+          "10.1",
+          "10.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-035",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Do you think children are born smart or they learn to become smart?",
+      "How do children become smarter at school?",
+      "Why are some people well-rounded and others only good at one thing?",
+      "Why does modern society need talents of all kinds?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      20,
+      21
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-035",
+    "target_vocabulary": [],
+    "topic": "Describe a time when you sent a message or an email to someone but received no reply for a long time"
+  }
+}

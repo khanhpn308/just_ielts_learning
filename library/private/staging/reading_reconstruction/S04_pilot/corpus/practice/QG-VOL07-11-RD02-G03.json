@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "4b47eb43f0b3e684e0228d1d1a02cc2bce872b892fda502d4ee130b0083f0d8b",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 3095, 8724, 3959], \"native_chars\": [348, 470], \"page\": 9}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL07-11-RD02-G03",
+  "instruction_text": "Questions 22–26\nComplete the summary below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER from the\npassage for each answer.",
+  "passage_id": "PASSAGE-VOL07-11-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "summary-completion",
+  "shared_options": null,
+  "start_question_number": 22,
+  "word_limit_rule": "no_more_than_two_words_and_or_a_number"
+}

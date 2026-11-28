@@ -1,0 +1,103 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ebc2ce830f04fdee996336f5e015dacf7240b2cd310e5d32714699b78b1c0bad",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 1789, 8820, 3306], \"native_chars\": [79, 594], \"page\": 30}, {\"box\": [1176, 3313, 8826, 5920], \"native_chars\": [595, 1496], \"page\": 30}, {\"box\": [1176, 5927, 8823, 8534], \"native_chars\": [1497, 2357], \"page\": 30}, {\"box\": [1176, 8541, 8819, 8968], \"native_chars\": [2358, 2503], \"page\": 30}, {\"box\": [1176, 917, 8827, 2870], \"native_chars\": [0, 613], \"page\": 31}, {\"box\": [1176, 2876, 8821, 4395], \"native_chars\": [614, 1081], \"page\": 31}, {\"box\": [1176, 4403, 8827, 5701], \"native_chars\": [1082, 1512], \"page\": 31}, {\"box\": [1176, 5709, 8826, 7881], \"native_chars\": [1513, 2230], \"page\": 31}, {\"box\": [1176, 7887, 8821, 8752], \"native_chars\": [2231, 2542], \"page\": 31}, {\"box\": [1176, 917, 8819, 1345], \"native_chars\": [0, 128], \"page\": 32}, {\"box\": [1176, 1352, 8818, 1999], \"native_chars\": [129, 288], \"page\": 32}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A The first step toward today's bar codes came in 1948, when Bernard Silver,\na graduate student in the USA, overheard a conversation in the halls of\nPhiladelphia's Drexel Institute of Technology. The president of a food chain\nwas pleading with a professor to undertake research on a method of capturing\nproduct information automatically at store checkouts. The professor turned\ndown the request, but Bernard Silver mentioned the conversation to his friend\nNorman Woodland, a twenty-seven-year-old teacher at Drexel.\n\nB The problem fascinated the two friends, and they set about thinking of a\nsolution. Their first idea was to use patterns printed with an ink that would\nglow under ultraviolet light, and they built a device to test the concept. It\nworked, but the printing costs were high and the patterns faded over time.\nNonetheless, they were convinced they had a workable idea. After several\nmonths of work they came up with the linear bar code, using elements from\ntwo established technologies: Morse code, in which letters and numbers are\ncoded into a system of dots and dashes, and the method used to record\nsoundtracks in movies. Silver and Woodland patented the idea in 1952,\ndescribing their invention as 'article classification... through the medium of\nidentifying patterns'. But the cost, together with the fact that their scanning\nequipment was rather unreliable, made the idea a non-starter at that time.\n\nC Scanning systems made little progress until the 1970s, when lasers became\naffordable. Following this, various systems came into use around the world in\nstores, libraries, factories, and the like, each with its own proprietary code, but\nthere was no standardization. A consortium of grocery manufacturers and\nretailers therefore set up a committee to look into bar codes, and to standardize\nwhat became known formally as the Universal Product Code (UPC). At the\nheart of the committee's guidelines were a few basic principles. To make life\neasier for the cashier, bar codes would have to be readable from almost any\nangle and at a range of distances. Because they would be reproduced by the\nmillion, the labels would have to be cheap and easy to print. And to be\naffordable, automated checkout systems would have to pay for themselves in\ntwo and a half years.\n\nD The committee considered more than a dozen versions of bar codes,\nincluding one based on multi-colored dots and another using a circular bull's eye design with lines radiating from a central point. On April 1, 1973, they\nunanimously agreed on a standardized UPC, a combination of black and white\nlines and numbers, based on Woodland and Silver's idea but developed by\nGeorge Laurer at IBM. Alan Haberman, who headed the subcommittee as\npresident of First National Stores, described the bar code as a kind of world\nlanguage that worked for everyone. He recalls proudly. 'We showed that it\ncould be done on a massive scale, that cooperation… was possible for the\ncommon good, and that business didn't need the government to shove them in\nthe right direction.'\n\nE The investment involved in the bar-code revolution was huge. Each of the\ntens of thousands of grocery outlets in the US had to spend at least $200,000\non new scanning equipment. Chains had to install new data processing centers\nand retrain their employees. Printers had to develop the new types of ink,\nplates, and other technology to reproduce the code with the exact tolerances it\nrequires, and manufacturers had to spend millions of dollars a year on the\nlabels.\n\nF On June 26,1974, all the tests were done, all the proposals were complete,\nall the standards were set, and at a supermarket in Ohio, a single pack of Juicy\nFruit chewing gum became the first retail product sold with the help of a bar-\ncode scanner. Decades of schemes and billions of dollars in investment now\nbecame a practical reality. The bar code on any product could be read and\nunderstood in every suitably equipped store.\n\nG The advantages of the system were not clear immediately, as wholesalers,\nretailers and customers remained suspicious. Some customers believed bar\ncodes were a form of surveillance. During the early weeks Business Week\nmagazine ran the headline 'The Supermarket Scanner That Failed'. However,\nthe benefits eventually became apparent. 'It turns out there were massive\nsavings in labor and other areas,' Haberman says. These included checking out\nitems at twice the speed compared to using traditional equipment, which meant\nshorter lines. And it did not take supermarkets too long to see that, as well as\nvastly improving customer service, the bar code could hugely reduce the\namount of time spent checking inventory.\n\nH Now, every day more than 5 billion bar codes are scanned in retail outlets\nthroughout the world. Passengers' luggage is tagged with bar codes by airlines.\nStaff attach them to babies to ensure the right babies go home from hospitals\nwith the right mothers. Runners in major marathons set off with bar codes on their vests, and librarians rely on them. Tiny bar codes have even been mounted\non bees by researchers to track their movements.\n\nI As for that original pack of Juicy Fruit, it is now, unchewed and unopened,\nin the Smithsonian Institution National Museum of American History in\nWashington.",
+  "paragraphs": [
+    {
+      "char_end": 515,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A The first step toward today's bar codes came in 1948, when Bernard Silver,\na graduate student in the USA, overheard a conversation in the halls of\nPhiladelphia's Drexel Institute of Technology. The president of a food chain\nwas pleading with a professor to undertake research on a method of capturing\nproduct information automatically at store checkouts. The professor turned\ndown the request, but Bernard Silver mentioned the conversation to his friend\nNorman Woodland, a twenty-seven-year-old teacher at Drexel."
+    },
+    {
+      "char_end": 1418,
+      "char_start": 517,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B The problem fascinated the two friends, and they set about thinking of a\nsolution. Their first idea was to use patterns printed with an ink that would\nglow under ultraviolet light, and they built a device to test the concept. It\nworked, but the printing costs were high and the patterns faded over time.\nNonetheless, they were convinced they had a workable idea. After several\nmonths of work they came up with the linear bar code, using elements from\ntwo established technologies: Morse code, in which letters and numbers are\ncoded into a system of dots and dashes, and the method used to record\nsoundtracks in movies. Silver and Woodland patented the idea in 1952,\ndescribing their invention as 'article classification... through the medium of\nidentifying patterns'. But the cost, together with the fact that their scanning\nequipment was rather unreliable, made the idea a non-starter at that time."
+    },
+    {
+      "char_end": 2280,
+      "char_start": 1420,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "C Scanning systems made little progress until the 1970s, when lasers became\naffordable. Following this, various systems came into use around the world in\nstores, libraries, factories, and the like, each with its own proprietary code, but\nthere was no standardization. A consortium of grocery manufacturers and\nretailers therefore set up a committee to look into bar codes, and to standardize\nwhat became known formally as the Universal Product Code (UPC). At the\nheart of the committee's guidelines were a few basic principles. To make life\neasier for the cashier, bar codes would have to be readable from almost any\nangle and at a range of distances. Because they would be reproduced by the\nmillion, the labels would have to be cheap and easy to print. And to be\naffordable, automated checkout systems would have to pay for themselves in\ntwo and a half years."
+    },
+    {
+      "char_end": 3041,
+      "char_start": 2282,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D The committee considered more than a dozen versions of bar codes,\nincluding one based on multi-colored dots and another using a circular bull's eye design with lines radiating from a central point. On April 1, 1973, they\nunanimously agreed on a standardized UPC, a combination of black and white\nlines and numbers, based on Woodland and Silver's idea but developed by\nGeorge Laurer at IBM. Alan Haberman, who headed the subcommittee as\npresident of First National Stores, described the bar code as a kind of world\nlanguage that worked for everyone. He recalls proudly. 'We showed that it\ncould be done on a massive scale, that cooperation… was possible for the\ncommon good, and that business didn't need the government to shove them in\nthe right direction.'"
+    },
+    {
+      "char_end": 3510,
+      "char_start": 3043,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E The investment involved in the bar-code revolution was huge. Each of the\ntens of thousands of grocery outlets in the US had to spend at least $200,000\non new scanning equipment. Chains had to install new data processing centers\nand retrain their employees. Printers had to develop the new types of ink,\nplates, and other technology to reproduce the code with the exact tolerances it\nrequires, and manufacturers had to spend millions of dollars a year on the\nlabels."
+    },
+    {
+      "char_end": 3942,
+      "char_start": 3512,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "F On June 26,1974, all the tests were done, all the proposals were complete,\nall the standards were set, and at a supermarket in Ohio, a single pack of Juicy\nFruit chewing gum became the first retail product sold with the help of a bar-\ncode scanner. Decades of schemes and billions of dollars in investment now\nbecame a practical reality. The bar code on any product could be read and\nunderstood in every suitably equipped store."
+    },
+    {
+      "char_end": 4661,
+      "char_start": 3944,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "G The advantages of the system were not clear immediately, as wholesalers,\nretailers and customers remained suspicious. Some customers believed bar\ncodes were a form of surveillance. During the early weeks Business Week\nmagazine ran the headline 'The Supermarket Scanner That Failed'. However,\nthe benefits eventually became apparent. 'It turns out there were massive\nsavings in labor and other areas,' Haberman says. These included checking out\nitems at twice the speed compared to using traditional equipment, which meant\nshorter lines. And it did not take supermarkets too long to see that, as well as\nvastly improving customer service, the bar code could hugely reduce the\namount of time spent checking inventory."
+    },
+    {
+      "char_end": 5103,
+      "char_start": 4663,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "H Now, every day more than 5 billion bar codes are scanned in retail outlets\nthroughout the world. Passengers' luggage is tagged with bar codes by airlines.\nStaff attach them to babies to ensure the right babies go home from hospitals\nwith the right mothers. Runners in major marathons set off with bar codes on their vests, and librarians rely on them. Tiny bar codes have even been mounted\non bees by researchers to track their movements."
+    },
+    {
+      "char_end": 5264,
+      "char_start": 5105,
+      "label": "I",
+      "sequence_index": 8,
+      "text": "I As for that original pack of Juicy Fruit, it is now, unchewed and unopened,\nin the Smithsonian Institution National Museum of American History in\nWashington."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL07-13-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 1,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL07-13-ACAD",
+  "title": "The history of the bar code",
+  "word_count": 873
+}

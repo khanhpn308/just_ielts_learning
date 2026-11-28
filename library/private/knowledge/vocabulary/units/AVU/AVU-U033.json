@@ -1,0 +1,287 @@
+{
+  "academic_register": "academic_technical",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U033.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "mathematics",
+    "quantitative_research"
+  ],
+  "exercise_pages": [
+    77
+  ],
+  "exercises": [
+    {
+      "content": "1 What is five squared?\n2 What is the next prime number after 19?\n3 How is this sequence of numbers created? 3, 9, 27, 81\n4 What is the aggregate of this set of test marks? 6, 8, 9, 5, 6, 7\n5 If you round up 6.66, what number do you have?\n6 7/9 and 4 – which is a whole number and which is a fraction?\n7 In your country is tax automatically deducted from employees’ earnings?\n8 Is an accountant pleased or displeased if figures that he/she is checking tally?",
+      "exercise_id": "EX-AVU-U033-33.1",
+      "exercise_number": "33.1",
+      "hidden_key": true,
+      "instructions": "Answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U033"
+    },
+    {
+      "content": "Dr Syal: You could 1c ______ the total number of private cars that use the tunnel each week,\nbased on the day-to-day figures, and get an 2a ______ figure for how much carbon\nthey’re all emitting.\nMelissa: How 3p ______ would that figure have to be?\nDr Syal: Oh, it doesn’t have to be exact, you just need to 4e ______ more or less what the total\npollution will be. Then you can check to see if those figures 5t ______ with the figures\nthat have already been published for similar tunnels. And the figure won’t be\n6c ______ of course; it’ll go up and down depending on lots of factors such as\nweather conditions, average speed, etc.\nMelissa: But can we say if the figures will be true for the future too?\nDr Syal: Well, we do know that traffic has been growing over the past ten years; it hasn’t ever gone\ndown, so I think you can make some useful predictions.\nMelissa: Should I present each daily total as a 7d ______ item or can I just put them all\ntogether into one figure for each week?\nDr Syal: A weekly total is fine, and you can 8 ______ it up or 9 ______ to the nearest 100.\nMelissa: Right, OK. Thanks so much for your help.",
+      "exercise_id": "EX-AVU-U033-33.2",
+      "exercise_number": "33.2",
+      "hidden_key": true,
+      "instructions": "Dr Syal is advising one of his dissertation students who is interested in pollution in road tunnels. Complete the conversation with the correct words.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U033"
+    },
+    {
+      "content": "1 There were fewer accidents last year. (INCIDENCE) The incidence of accidents declined last year.\n2 We made a rough guess at what the final figure might be. (ESTIMATE)\n3 The graph shows the results from the lowest to the highest. (MAGNITUDE)\n4 A computer program helped us work out the significance of the different variables. (CALCULATE)\n5 Taking x away from y will help you arrive at the correct answer. (SUBTRACT)\n6 The results from the first experiment were not the same as those we got from the repeat\nexperiment. (TALLY)",
+      "exercise_id": "EX-AVU-U033-33.3",
+      "exercise_number": "33.3",
+      "hidden_key": true,
+      "instructions": "Rewrite the sentences using the correct form of the word in brackets.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U033"
+    },
+    {
+      "content": "calculations variables | Hi everyone,\nfigures reached | Just a quick note before you take the exam. Things to remember:\narea workings | The exam lasts one and a half hour, so plan your time carefully.\nvalues arrived | Don’t forget to show all your 1 ______ as we want to see how you\n2 ______ at your results. Take great care when you make your 3 ______\n– you’d be amazed at how many people submit answers that are hardly\neven in the right 4 ______ . And please write legibly – we must be able to\ndistinguish all your 5 ______ . When doing graphs, plot the 6 ______\ncarefully and if asked to describe an experiment don’t forget to take all\nsignificant 7 ______ into account. Good luck!\nHelen Ward",
+      "exercise_id": "EX-AVU-U033-33.4",
+      "exercise_number": "33.4",
+      "hidden_key": true,
+      "instructions": "Complete the email from a maths tutor using words from the box. There is one word you don’t need. There is also one deliberate mistake in the email. Can you find it and correct it?",
+      "source_id": "AVU",
+      "unit_key": "AVU-U033"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "quantity_and_degree",
+    "classification"
+  ],
+  "over_to_you": null,
+  "physical_pages": [
+    76,
+    77
+  ],
+  "printed_pages": [
+    74,
+    75
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Ways of talking about ...",
+  "source_id": "AVU",
+  "source_limitations": [
+    {
+      "note": "Section A colored callout boxes contain vector-outlined mathematical base glyphs (e.g., powers/roots) with only superscript '2' text glyphs extracted.",
+      "pages": [
+        76
+      ],
+      "type": "vector_outlined_math_graphics"
+    }
+  ],
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "Numbers\nA Types of numbers\nA series or set of numbers is\na group of numbers together. | 2 | 2 | 2\n1, 3, 5, 7 ... = odd numbers; 2, 4, 6, 8 ... = even numbers;\n2, 3, 5, 7, 11 ... = prime numbers [numbers that cannot be\ndivided by any other number, apart from themselves and 1].\nAn approximate number is one which is roughly correct but is not\nAn aggregate is a number reached\nthe precise or exact number. Work out the approximate answer in\nby totalling a set of numbers = the\nyour head, then use a calculator to find the exact number.\ntotal. The average exam mark is\ncalculated by taking the aggregate\nof all the marks and dividing by the\nA discrete number or unit is something which is separate and | number of exam entries.\ncannot be divided into smaller numbers or units of the same thing.\nA random number is one chosen by\nchance, i.e. you cannot predict it.\nB Working with numbers\nThe word figure is often used to refer to the symbol used for a number. Write the total number in\nwords and figures.\nYou can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of\nnumbers. Numbers can tally5. My figures don’t seem to tally with yours. You can also deduct6 one\nnumber from another number.\nValues are individual numbers in a set of data. The graph shows the temperature values for different\nmonths of the year. Variables are characteristics that can take on different values for different\nmembers of a group or set being studied. In investigating living standards you must take key\nvariables such as social provision and cost of living into account.\nThe incidence of something refers to how frequently it occurs. The incidence of twins in the\npopulation is growing. When talking about numbers, magnitude simply refers to the size of\nsomething, whereas in other contexts it indicates large size or importance. Write down the numbers\nin order of magnitude, beginning with the smallest.\nWhen making calculations in, say, an exam, it is often a good idea to make an estimate7 first of\nwhat the answer is likely to be. Then you will see if your final answer is in the right area8 or not.\nExam candidates are also often advised to show their workings9 so that the marker can see how they\narrived at their answer and they may get credit for their method even if the final answer is incorrect.\n1 work out 2 make a rough guess at 3 make a fraction, e.g. 1/6 or 0.78 into the nearest whole number\n4 add up 5 match, agree 6 take away, subtract 7 rough guess 8 approximately the same\n9 all the calculations leading up to an answer\nCommon Mistake\nNumbers between 1 and 2 (e.g. 1.6, one and a half, 1 1/4 ) are followed by a plural noun. The population\nwas studied over a period of one and a half years. (NOT one and a half year).",
+    "sections": [
+      {
+        "content": "A series or set of numbers is\na group of numbers together. | 2 | 2 | 2\n1, 3, 5, 7 ... = odd numbers; 2, 4, 6, 8 ... = even numbers;\n2, 3, 5, 7, 11 ... = prime numbers [numbers that cannot be\ndivided by any other number, apart from themselves and 1].\nAn approximate number is one which is roughly correct but is not\nAn aggregate is a number reached\nthe precise or exact number. Work out the approximate answer in\nby totalling a set of numbers = the\nyour head, then use a calculator to find the exact number.\ntotal. The average exam mark is\ncalculated by taking the aggregate\nof all the marks and dividing by the\nA discrete number or unit is something which is separate and | number of exam entries.\ncannot be divided into smaller numbers or units of the same thing.\nA random number is one chosen by\nchance, i.e. you cannot predict it.",
+        "section_id": "A",
+        "title": "Types of numbers"
+      },
+      {
+        "content": "The word figure is often used to refer to the symbol used for a number. Write the total number in\nwords and figures.\nYou can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of\nnumbers. Numbers can tally5. My figures don’t seem to tally with yours. You can also deduct6 one\nnumber from another number.\nValues are individual numbers in a set of data. The graph shows the temperature values for different\nmonths of the year. Variables are characteristics that can take on different values for different\nmembers of a group or set being studied. In investigating living standards you must take key\nvariables such as social provision and cost of living into account.\nThe incidence of something refers to how frequently it occurs. The incidence of twins in the\npopulation is growing. When talking about numbers, magnitude simply refers to the size of\nsomething, whereas in other contexts it indicates large size or importance. Write down the numbers\nin order of magnitude, beginning with the smallest.\nWhen making calculations in, say, an exam, it is often a good idea to make an estimate7 first of\nwhat the answer is likely to be. Then you will see if your final answer is in the right area8 or not.\nExam candidates are also often advised to show their workings9 so that the marker can see how they\narrived at their answer and they may get credit for their method even if the final answer is incorrect.\n1 work out 2 make a rough guess at 3 make a fraction, e.g. 1/6 or 0.78 into the nearest whole number\n4 add up 5 match, agree 6 take away, subtract 7 rough guess 8 approximately the same\n9 all the calculations leading up to an answer\nCommon Mistake\nNumbers between 1 and 2 (e.g. 1.6, one and a half, 1 1/4 ) are followed by a plural noun. The population\nwas studied over a period of one and a half years. (NOT one and a half year).",
+        "section_id": "B",
+        "title": "Working with numbers"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "series",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "A series or set of numbers is"
+      },
+      {
+        "expression": "set",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "A series or set of numbers is"
+      },
+      {
+        "expression": "odd numbers",
+        "font": "MinionPro-Bold",
+        "source_context": "1, 3, 5, 7 ... = odd numbers; 2, 4, 6, 8 ... = even numbers;"
+      },
+      {
+        "expression": "even numbers",
+        "font": "MinionPro-Bold",
+        "source_context": "1, 3, 5, 7 ... = odd numbers; 2, 4, 6, 8 ... = even numbers;"
+      },
+      {
+        "expression": "prime numbers",
+        "font": "MinionPro-Bold",
+        "source_context": "2, 3, 5, 7, 11 ... = prime numbers [numbers that cannot be"
+      },
+      {
+        "expression": "approximate",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "An approximate number is one which is roughly correct but is not"
+      },
+      {
+        "expression": "aggregate",
+        "font": "FuturaStd-Bold",
+        "source_context": "An aggregate is a number reached"
+      },
+      {
+        "expression": "precise",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "the precise or exact number. Work out the approximate answer in"
+      },
+      {
+        "expression": "exact",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "the precise or exact number. Work out the approximate answer in"
+      },
+      {
+        "expression": "total",
+        "font": "FuturaStd-Bold",
+        "source_context": "total. The average exam mark is"
+      },
+      {
+        "expression": "average",
+        "font": "FuturaStd-BoldOblique",
+        "source_context": "total. The average exam mark is"
+      },
+      {
+        "expression": "discrete",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "A discrete number or unit is something which is separate and"
+      },
+      {
+        "expression": "random",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "A random number is one chosen by"
+      },
+      {
+        "expression": "figure",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The word figure is often used to refer to the symbol used for a number. Write the total number in"
+      },
+      {
+        "expression": "figures",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "words and figures."
+      },
+      {
+        "expression": "calculate",
+        "font": "SourceSansPro-Bold",
+        "source_context": "You can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of"
+      },
+      {
+        "expression": "estimate",
+        "font": "SourceSansPro-Bold",
+        "source_context": "You can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of"
+      },
+      {
+        "expression": "up",
+        "font": "SourceSansPro-Bold",
+        "source_context": "You can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of"
+      },
+      {
+        "expression": "down",
+        "font": "SourceSansPro-Bold",
+        "source_context": "You can calculate1 a number, estimate2 a number, round a number up/down3 and total4 a set of"
+      },
+      {
+        "expression": "tally",
+        "font": "SourceSansPro-Bold",
+        "source_context": "numbers. Numbers can tally5. My figures don’t seem to tally with yours. You can also deduct6 one"
+      },
+      {
+        "expression": "deduct",
+        "font": "SourceSansPro-Bold",
+        "source_context": "numbers. Numbers can tally5. My figures don’t seem to tally with yours. You can also deduct6 one"
+      },
+      {
+        "expression": "Values",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Values are individual numbers in a set of data. The graph shows the temperature values for different"
+      },
+      {
+        "expression": "Variables",
+        "font": "SourceSansPro-Bold",
+        "source_context": "months of the year. Variables are characteristics that can take on different values for different"
+      },
+      {
+        "expression": "incidence",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The incidence of something refers to how frequently it occurs. The incidence of twins in the"
+      },
+      {
+        "expression": "The incidence of",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "The incidence of something refers to how frequently it occurs. The incidence of twins in the"
+      },
+      {
+        "expression": "magnitude",
+        "font": "SourceSansPro-Bold",
+        "source_context": "population is growing. When talking about numbers, magnitude simply refers to the size of"
+      },
+      {
+        "expression": "order of magnitude",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "in order of magnitude, beginning with the smallest."
+      },
+      {
+        "expression": "making calculations",
+        "font": "SourceSansPro-Bold",
+        "source_context": "When making calculations in, say, an exam, it is often a good idea to make an estimate7 first of"
+      },
+      {
+        "expression": "in the right",
+        "font": "SourceSansPro-Bold",
+        "source_context": "what the answer is likely to be. Then you will see if your final answer is in the right area8 or not."
+      },
+      {
+        "expression": "area",
+        "font": "SourceSansPro-Bold",
+        "source_context": "what the answer is likely to be. Then you will see if your final answer is in the right area8 or not."
+      },
+      {
+        "expression": "workings",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Exam candidates are also often advised to show their workings9 so that the marker can see how they"
+      },
+      {
+        "expression": "arrived at",
+        "font": "SourceSansPro-Bold",
+        "source_context": "arrived at their answer and they may get credit for their method even if the final answer is incorrect."
+      },
+      {
+        "expression": "fraction",
+        "font": "SourceSansPro-Bold",
+        "source_context": "3 make a fraction, e.g. 1/6 or 0.78 into the nearest whole number"
+      }
+    ]
+  },
+  "theory_pages": [
+    76
+  ],
+  "title": "Numbers",
+  "topics": [
+    "academic_language",
+    "abstract_concepts"
+  ],
+  "unit_key": "AVU-U033",
+  "unit_number": 33,
+  "unit_role": "core_teaching_unit"
+}

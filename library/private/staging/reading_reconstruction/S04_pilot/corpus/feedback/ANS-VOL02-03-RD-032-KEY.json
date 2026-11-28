@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "52f2813535f76dba91dd6b2e4e026080792b32239893f21c6476171cbec65e74",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [6190, 3880, 8500, 4439], \"page\": 61}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "acceptable_alternates": [
+    "alphabet and numbers"
+  ],
+  "answer_id": "ANS-VOL02-03-RD-032-KEY",
+  "case_sensitive": false,
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED",
+      "SINGLE_SOURCE_UNVERIFIED_KEY"
+    ]
+  },
+  "question_id": "Q-VOL02-03-RD-032",
+  "source_key_ref": "[{\"box\": [6190, 3880, 8500, 4439], \"page\": 61}]",
+  "target_value": "letters and numbers"
+}

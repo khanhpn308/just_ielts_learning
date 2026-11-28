@@ -1,0 +1,1859 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U037.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: the modern world",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-001",
+      "collocation_type": "adjective + noun",
+      "expression": "adverse reaction",
+      "grammar_pattern": "adj + n",
+      "headword": "adverse",
+      "index_pdf_page": 164,
+      "normalized_expression": "adverse reaction",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U037-37.3",
+          "origin": "original_textbook_exercise",
+          "physical_page": 83,
+          "printed_page": 79,
+          "text": "8 Why does Tony look so worried? h He initially had some adverse reactions."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-002",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "massive heart attack",
+      "grammar_pattern": "adj + np",
+      "headword": "attack",
+      "index_pdf_page": 165,
+      "normalized_expression": "massive heart attack",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "a massive heart attack   He suffered a massive heart attack.   a very serious heart attack"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-003",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "be in poor health",
+      "grammar_pattern": "v + prep + np",
+      "headword": "be",
+      "index_pdf_page": 165,
+      "normalized_expression": "be in poor health",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "be in poor health   My gran’s been in poor health for years.   not be very well"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-004",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "build up your strength",
+      "grammar_pattern": "v + prep + np",
+      "headword": "build up",
+      "index_pdf_page": 166,
+      "normalized_expression": "build up your strength",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "Build up your strength by doing plenty of exercise^1."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] NOT making exercise ^2 NOT make sport NOT make an operation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-005",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "build up resistance",
+      "grammar_pattern": "v + prep + np",
+      "headword": "build up",
+      "index_pdf_page": 166,
+      "normalized_expression": "build up resistance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "There’s no need to go on a diet: just eating the right food will help you to build up resistance to disease."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-006",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "suffer from chronic disease",
+      "grammar_pattern": "v + prep + np",
+      "headword": "childhood",
+      "index_pdf_page": 167,
+      "normalized_expression": "suffer from chronic disease",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "shake off a cold",
+      "grammar_pattern": "v + prep + np",
+      "headword": "cold",
+      "index_pdf_page": 167,
+      "normalized_expression": "shake off a cold",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "shake off a cold   I wish I could shake off this cold – I’ve had   get rid of a cold it for nearly two weeks."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-008",
+      "collocation_type": "noun + noun / compound",
+      "expression": "streaming cold",
+      "grammar_pattern": "n + n",
+      "headword": "cold",
+      "index_pdf_page": 167,
+      "normalized_expression": "streaming cold",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "a streaming cold   I’ve had a streaming cold for days now.   a heavy cold"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-009",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "come out of a coma",
+      "grammar_pattern": "v + prep + np",
+      "headword": "coma",
+      "index_pdf_page": 167,
+      "normalized_expression": "come out of a coma",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "fall into a coma",
+      "grammar_pattern": "v + prep + np",
+      "headword": "coma",
+      "index_pdf_page": 167,
+      "normalized_expression": "fall into a coma",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "fall into / come out of   The boxer fell into a coma aft er receiving   become unconscious;"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-011",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "serious medical condition",
+      "grammar_pattern": "adj + np",
+      "headword": "conclusions",
+      "index_pdf_page": 168,
+      "normalized_expression": "serious medical condition",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "When Alexa was diagnosed with a serious medical condition, she was worried that she might have to have an operation^1."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] NOT making exercise ^2 NOT make sport NOT make an operation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-012",
+      "collocation_type": "noun + of + noun",
+      "expression": "course of medication",
+      "grammar_pattern": "n + of + n",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "course of medication",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "However, her doctor first prescribed a course of medication."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-013",
+      "collocation_type": "adverb + adjective",
+      "expression": "critically ill",
+      "grammar_pattern": "adv + adj",
+      "headword": "critically",
+      "index_pdf_page": 169,
+      "normalized_expression": "critically ill",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "critically ill   She’s still critically ill in hospital.   extremely/dangerously ill"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-014",
+      "collocation_type": "adjective + noun",
+      "expression": "premature death",
+      "grammar_pattern": "adj + n",
+      "headword": "death",
+      "index_pdf_page": 169,
+      "normalized_expression": "premature death",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "death   woman’s untimely/premature death."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-015",
+      "collocation_type": "adverb + adjective",
+      "expression": "untimely death",
+      "grammar_pattern": "adv + adj",
+      "headword": "death",
+      "index_pdf_page": 169,
+      "normalized_expression": "untimely death",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-016",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "go on a diet",
+      "grammar_pattern": "v + prep + np",
+      "headword": "diet",
+      "index_pdf_page": 169,
+      "normalized_expression": "go on a diet",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "There’s no need to go on a diet: just eating the right food will help you to build up resistance to disease."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-017",
+      "collocation_type": "adjective + noun",
+      "expression": "infectious disease",
+      "grammar_pattern": "adj + n",
+      "headword": "disease",
+      "index_pdf_page": 170,
+      "normalized_expression": "infectious disease",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "an infectious disease   There are a number of infectious diseases   diseases caught from someone"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "suffer from a chronic disease",
+      "grammar_pattern": "v + prep + np",
+      "headword": "disease",
+      "index_pdf_page": 170,
+      "normalized_expression": "suffer from a chronic disease",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-019",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "do plenty of exercise",
+      "grammar_pattern": "v + np + prep",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do plenty of exercise",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-020",
+      "collocation_type": "verb + noun",
+      "expression": "do sport",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do sport",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U037-37.1",
+          "origin": "original_textbook_exercise",
+          "physical_page": 83,
+          "printed_page": 79,
+          "text": "your suffer watch do do enjoy exercise sport good exercise what gentle on health levels chronic of you plenty reduce disease eat stress diet from go a"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-021",
+      "collocation_type": "verb + noun",
+      "expression": "exceed the recommended dose",
+      "grammar_pattern": "v + np",
+      "headword": "dolphins",
+      "index_pdf_page": 170,
+      "normalized_expression": "exceed the recommended dose",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "• Do not exceed the recommended dose.   effects of a drug"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-022",
+      "collocation_type": "verb + noun",
+      "expression": "watch what you eat",
+      "grammar_pattern": "v + np",
+      "headword": "easy",
+      "index_pdf_page": 170,
+      "normalized_expression": "watch what you eat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "It’s equally important to watch what you eat."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-023",
+      "collocation_type": "adjective + noun",
+      "expression": "side effects",
+      "grammar_pattern": "adj + n",
+      "headword": "effects",
+      "index_pdf_page": 171,
+      "normalized_expression": "side effects",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "•   If you suffer any of the side effects^3 mentioned in this leaflet, or any other adverse^4 reactions, consult your doctor or pharmacist."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] unwanted secondary",
+        "[^4] negative"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-024",
+      "collocation_type": "verb + noun",
+      "expression": "enjoy good health",
+      "grammar_pattern": "v + np",
+      "headword": "enjoy",
+      "index_pdf_page": 171,
+      "normalized_expression": "enjoy good health",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "Do you want to enjoy good health?"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-025",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "exaggerated the recommended dose",
+      "grammar_pattern": "adj + np",
+      "headword": "exacting",
+      "index_pdf_page": 171,
+      "normalized_expression": "exaggerated the recommended dose",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-026",
+      "collocation_type": "noun + verb",
+      "expression": "gentle exercise",
+      "grammar_pattern": "n + v",
+      "headword": "exercise",
+      "index_pdf_page": 171,
+      "normalized_expression": "gentle exercise",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "It’s better to start with gentle exercise unless you already do a lot of sport^2."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] taken too much of a drug"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-027",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "fight for your life",
+      "grammar_pattern": "v + prep + np",
+      "headword": "fight",
+      "index_pdf_page": 172,
+      "normalized_expression": "fight for your life",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-028",
+      "collocation_type": "verb + noun",
+      "expression": "make a full recovery",
+      "grammar_pattern": "v + np",
+      "headword": "full",
+      "index_pdf_page": 173,
+      "normalized_expression": "make a full recovery",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "Fortunately, she responded well to treatment, and made a full recovery."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-029",
+      "collocation_type": "verb + noun",
+      "expression": "have an operation",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 175,
+      "normalized_expression": "have an operation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "When Alexa was diagnosed with a serious medical condition, she was worried that she might have to have an operation^1."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] NOT making exercise ^2 NOT make sport NOT make an operation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-030",
+      "collocation_type": "adjective + noun",
+      "expression": "rare illness",
+      "grammar_pattern": "adj + n",
+      "headword": "illegal",
+      "index_pdf_page": 176,
+      "normalized_expression": "rare illness",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "a rare illness/disease   The baby was born with a rare illness.   an illness that seldom occurs"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-031",
+      "collocation_type": "verb + noun",
+      "expression": "reduce your stress level",
+      "grammar_pattern": "v + np",
+      "headword": "level",
+      "index_pdf_page": 177,
+      "normalized_expression": "reduce your stress level",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "A",
+          "text": "Or perhaps you want to reduce your stress levels?"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-032",
+      "collocation_type": "verb + noun",
+      "expression": "take an overdose",
+      "grammar_pattern": "v + np",
+      "headword": "overdose",
+      "index_pdf_page": 180,
+      "normalized_expression": "take an overdose",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "•   If you think you have taken an overdose^2, consult a doctor immediately."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] taken too much of a drug"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-033",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "respond well to treatment",
+      "grammar_pattern": "v + np + prep",
+      "headword": "respond",
+      "index_pdf_page": 183,
+      "normalized_expression": "respond well to treatment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "B",
+          "text": "Fortunately, she responded well to treatment, and made a full recovery."
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-034",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "suffer from chronic a disease",
+      "grammar_pattern": "v + prep + np",
+      "headword": "suffer",
+      "index_pdf_page": 187,
+      "normalized_expression": "suffer from chronic a disease",
+      "original_examples": [],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U037-035",
+      "collocation_type": "collocational phrase",
+      "expression": "been in poor health",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "been in poor health",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 82,
+          "printed_page": 78,
+          "section_id": "C",
+          "text": "be in poor health   My gran’s been in poor health for years.   not be very well"
+        }
+      ],
+      "physical_page": 82,
+      "printed_page": 78,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "health_and_medicine"
+      ],
+      "unit_key": "ECI-ADV-U037",
+      "unit_number": 37,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U037-37.1",
+        "exercise_number": "37.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 83,
+        "prerequisite_confidence": "high",
+        "printed_page": 79,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U037-006",
+          "COL-ECI-ADV-U037-016",
+          "COL-ECI-ADV-U037-018",
+          "COL-ECI-ADV-U037-019",
+          "COL-ECI-ADV-U037-020",
+          "COL-ECI-ADV-U037-022",
+          "COL-ECI-ADV-U037-024",
+          "COL-ECI-ADV-U037-026",
+          "COL-ECI-ADV-U037-031",
+          "COL-ECI-ADV-U037-034"
+        ],
+        "required_expressions": [
+          "suffer from chronic disease",
+          "go on a diet",
+          "suffer from a chronic disease",
+          "do plenty of exercise",
+          "do sport",
+          "watch what you eat",
+          "enjoy good health",
+          "gentle exercise",
+          "reduce your stress level",
+          "suffer from chronic a disease"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U037-006",
+            "evidence_source": "answer_key",
+            "expression": "suffer from chronic disease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-016",
+            "evidence_source": "answer_key",
+            "expression": "go on a diet",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-018",
+            "evidence_source": "answer_key",
+            "expression": "suffer from a chronic disease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-019",
+            "evidence_source": "answer_key",
+            "expression": "do plenty of exercise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-020",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "do sport",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-022",
+            "evidence_source": "answer_key",
+            "expression": "watch what you eat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-024",
+            "evidence_source": "answer_key",
+            "expression": "enjoy good health",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-026",
+            "evidence_source": "answer_key",
+            "expression": "gentle exercise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-031",
+            "evidence_source": "answer_key",
+            "expression": "reduce your stress level",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-034",
+            "evidence_source": "answer_key",
+            "expression": "suffer from chronic a disease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U037"
+      },
+      "annotated_content": "your   suffer watch   do   do   enjoy exercise   sport   good\nexercise what   gentle   on   health   levels chronic   of   you\nplenty   reduce disease eat   stress diet   from   go   a",
+      "content": "your   suffer watch   do   do   enjoy exercise   sport   good\nexercise what   gentle   on   health   levels chronic   of   you\nplenty   reduce disease eat   stress diet   from   go   a",
+      "exercise_id": "EX-ECI-ADV-U037-37.1",
+      "exercise_number": "37.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Combine the words in the box to form eight collocations. Use each word only once.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 83,
+      "printed_page": 79,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U037"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U037-37.2",
+        "exercise_number": "37.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 83,
+        "prerequisite_confidence": "high",
+        "printed_page": 79,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U037-004",
+          "COL-ECI-ADV-U037-005",
+          "COL-ECI-ADV-U037-008",
+          "COL-ECI-ADV-U037-017"
+        ],
+        "required_expressions": [
+          "build up your strength",
+          "build up resistance",
+          "streaming cold",
+          "infectious disease"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U037-004",
+            "evidence_source": "answer_key",
+            "expression": "build up your strength",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-005",
+            "evidence_source": "answer_key",
+            "expression": "build up resistance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-008",
+            "evidence_source": "answer_key",
+            "expression": "streaming cold",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-017",
+            "evidence_source": "answer_key",
+            "expression": "infectious disease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U037"
+      },
+      "annotated_content": "1   go on a   4   an infectious\na balanced   a rare\na sensible   an incurable\n2   of flu   5   a nasty\na   of medicine   a heavy\nof penicillin   a streaming\n3   resistance   6   of antibiotics\nto   your strength   a   of treatment\na medical practice   of physiotherapy",
+      "content": "1   go on a   4   an infectious\na balanced   a rare\na sensible   an incurable\n2   of flu   5   a nasty\na   of medicine   a heavy\nof penicillin   a streaming\n3   resistance   6   of antibiotics\nto   your strength   a   of treatment\na medical practice   of physiotherapy",
+      "exercise_id": "EX-ECI-ADV-U037-37.2",
+      "exercise_number": "37.2",
+      "hidden_key": true,
+      "instructions": "Complete the collocation forks.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 83,
+      "printed_page": 79,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U037"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U037-37.3",
+        "exercise_number": "37.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 83,
+        "prerequisite_confidence": "high",
+        "printed_page": 79,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U037-001",
+          "COL-ECI-ADV-U037-002",
+          "COL-ECI-ADV-U037-004",
+          "COL-ECI-ADV-U037-008",
+          "COL-ECI-ADV-U037-012",
+          "COL-ECI-ADV-U037-013",
+          "COL-ECI-ADV-U037-026",
+          "COL-ECI-ADV-U037-027",
+          "COL-ECI-ADV-U037-029"
+        ],
+        "required_expressions": [
+          "adverse reaction",
+          "massive heart attack",
+          "build up your strength",
+          "streaming cold",
+          "course of medication",
+          "critically ill",
+          "gentle exercise",
+          "fight for your life",
+          "have an operation"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U037-001",
+            "evidence_source": "prompt",
+            "expression": "adverse reaction",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-002",
+            "evidence_source": "prompt",
+            "expression": "massive heart attack",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-004",
+            "evidence_source": "prompt",
+            "expression": "build up your strength",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-008",
+            "evidence_source": "prompt",
+            "expression": "streaming cold",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-012",
+            "evidence_source": "prompt",
+            "expression": "course of medication",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-013",
+            "evidence_source": "prompt",
+            "expression": "critically ill",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-026",
+            "evidence_source": "prompt",
+            "expression": "gentle exercise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-027",
+            "evidence_source": "prompt",
+            "expression": "fight for your life",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-029",
+            "evidence_source": "prompt",
+            "expression": "have an operation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U037"
+      },
+      "annotated_content": "1 Is the man still in a coma?   a He had to have an operation.\n2 What did Tasha’s grandfather die of?   b A massive heart attack.\n3 How did Tim’s uncle respond to treatment?   c A rare but not incurable disease.\n4 Why did Sam have to stay in hospital?   d His friend is critically ill.\n5 Your little boy has a runny nose, hasn’t he?   e Yes, he’s had a streaming cold since Sunday.\n6 What sort of medical condition has he got?   f A course of medication.\n7 What cured Julian’s brother?   g By doing some gentle exercise.\n8 Why does Tony look so worried?   h He initially had some adverse reactions.\n9 How does Joe plan to build up his strength?   i He’s still fighting for his life.\n10 Is the patient recovering yet?   j He came out of it this morning.",
+      "content": "1 Is the man still in a coma?   a He had to have an operation.\n2 What did Tasha’s grandfather die of?   b A massive heart attack.\n3 How did Tim’s uncle respond to treatment?   c A rare but not incurable disease.\n4 Why did Sam have to stay in hospital?   d His friend is critically ill.\n5 Your little boy has a runny nose, hasn’t he?   e Yes, he’s had a streaming cold since Sunday.\n6 What sort of medical condition has he got?   f A course of medication.\n7 What cured Julian’s brother?   g By doing some gentle exercise.\n8 Why does Tony look so worried?   h He initially had some adverse reactions.\n9 How does Joe plan to build up his strength?   i He’s still fighting for his life.\n10 Is the patient recovering yet?   j He came out of it this morning.",
+      "exercise_id": "EX-ECI-ADV-U037-37.3",
+      "exercise_number": "37.3",
+      "hidden_key": true,
+      "instructions": "Match each question with its answer.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 83,
+      "printed_page": 79,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U037"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U037-37.4",
+        "exercise_number": "37.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 83,
+        "prerequisite_confidence": "high",
+        "printed_page": 79,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U037-003",
+          "COL-ECI-ADV-U037-007",
+          "COL-ECI-ADV-U037-014",
+          "COL-ECI-ADV-U037-015",
+          "COL-ECI-ADV-U037-021",
+          "COL-ECI-ADV-U037-022",
+          "COL-ECI-ADV-U037-023",
+          "COL-ECI-ADV-U037-028",
+          "COL-ECI-ADV-U037-029",
+          "COL-ECI-ADV-U037-032"
+        ],
+        "required_expressions": [
+          "be in poor health",
+          "shake off a cold",
+          "premature death",
+          "untimely death",
+          "exceed the recommended dose",
+          "watch what you eat",
+          "side effects",
+          "make a full recovery",
+          "have an operation",
+          "take an overdose"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U037-003",
+            "evidence_source": "answer_key",
+            "expression": "be in poor health",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-007",
+            "evidence_source": "answer_key",
+            "expression": "shake off a cold",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-014",
+            "evidence_source": "answer_key",
+            "expression": "premature death",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-015",
+            "evidence_source": "answer_key",
+            "expression": "untimely death",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-021",
+            "evidence_source": "answer_key",
+            "expression": "exceed the recommended dose",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-022",
+            "evidence_source": "answer_key",
+            "expression": "watch what you eat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-023",
+            "evidence_source": "answer_key",
+            "expression": "side effects",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-028",
+            "evidence_source": "answer_key",
+            "expression": "make a full recovery",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-029",
+            "evidence_source": "answer_key",
+            "expression": "have an operation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U037-032",
+            "evidence_source": "answer_key",
+            "expression": "take an overdose",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U037"
+      },
+      "annotated_content": "1   Anna: Did the medication the doctor prescribed help you?\nBen: Yes, but it has had some rather unpleasant   .\n2   Clara: Mozart died when he was just 35.\nDean: Yes, he had a very   .\n3   Ellie: Have you still got that cold?\nFran: Yes, I just can’t   .\n4   Grant: Your aunt doesn’t look very well.\nHarry: Yes, I’m afraid she is in rather   .\n5   Inga: Why do they only sell these tablets in small packets?\nJoan: To try to prevent people   .\n6   Karl: Make sure you don’t take more than the doctor told you to.\nLotte: Don’t worry. I would never   .\n7 Masha: What did the doctor say about your grandfather’s painful leg?\nNina: She has referred him to a surgeon. He has to   .\n8   Orla: Do you have to change your diet if you’re diabetic?\nLuisa: Well, you have to   .\n9 Edward: What’s the prognosis for your uncle now he’s had a kidney transplant?\nRita: He’s still feeling rather weak but he’s expected to   .",
+      "content": "1   Anna: Did the medication the doctor prescribed help you?\nBen: Yes, but it has had some rather unpleasant   .\n2   Clara: Mozart died when he was just 35.\nDean: Yes, he had a very   .\n3   Ellie: Have you still got that cold?\nFran: Yes, I just can’t   .\n4   Grant: Your aunt doesn’t look very well.\nHarry: Yes, I’m afraid she is in rather   .\n5   Inga: Why do they only sell these tablets in small packets?\nJoan: To try to prevent people   .\n6   Karl: Make sure you don’t take more than the doctor told you to.\nLotte: Don’t worry. I would never   .\n7 Masha: What did the doctor say about your grandfather’s painful leg?\nNina: She has referred him to a surgeon. He has to   .\n8   Orla: Do you have to change your diet if you’re diabetic?\nLuisa: Well, you have to   .\n9 Edward: What’s the prognosis for your uncle now he’s had a kidney transplant?\nRita: He’s still feeling rather weak but he’s expected to   .",
+      "exercise_id": "EX-ECI-ADV-U037-37.4",
+      "exercise_number": "37.4",
+      "hidden_key": true,
+      "instructions": "Complete each short dialogue using a collocation from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 83,
+      "printed_page": 79,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U037"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    82,
+    83
+  ],
+  "printed_pages": [
+    78,
+    79
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "NOT making exercise ^2 NOT make sport NOT make an operation",
+      "2": "taken too much of a drug",
+      "3": "unwanted secondary",
+      "4": "negative"
+    },
+    "raw_text": "A  Maintaining good health\nDo you want to enjoy good health? Or perhaps you want to reduce\nyour stress levels? Build up your strength by doing plenty of\nexercise^1. It’s better to start with gentle exercise unless you already\ndo a lot of sport^2. It’s equally important to watch what you eat.\nThere’s no need to go on a diet: just eating the right food will help\nyou to build up resistance to disease.\n\nB  Treatment\nWhen Alexa was diagnosed with a serious medical condition, she was worried that\nshe might have to have an operation^1. However, her doctor first prescribed a course of\nmedication. Fortunately, she responded well to treatment, and made a full recovery.\nPATIENT INFORMATION LEAFLET\n• Do not exceed the recommended dose.   effects of a drug\n•   If you think you have taken an overdose^2, consult a doctor immediately.\n•   If you suffer any of the side effects^3 mentioned in this leaflet, or any other\nadverse^4 reactions, consult your doctor or pharmacist.\n\nC  Illness\ncollocation   example   meaning\na streaming cold   I’ve had a streaming cold for days now.   a heavy cold\nshake off a cold   I wish I could shake off this cold – I’ve had   get rid of a cold\nit for nearly two weeks.\nbe in poor health   My gran’s been in poor health for years.   not be very well\nan infectious disease   There are a number of infectious diseases   diseases caught from someone\nwhich mainly affect children.   with that disease\na rare illness/disease   The baby was born with a rare illness.   an illness that seldom occurs\nsuffer from a chronic   Oscar Wilde suffered from a chronic ear   to have a disease which usually\ndisease   disease which ultimately led to his death.   lasts throughout a person’s life\ncritically ill   She’s still critically ill in hospital.   extremely/dangerously ill\nfight for one’s life   The accident has left three people fighting   in danger of dying\nfor their lives.\nfall into / come out of   The boxer fell into a coma aft er receiving   become unconscious;\na coma   a blow to the head and didn’t come out of   regain consciousness\nthe coma for five days.\na massive heart attack   He suffered a massive heart attack.   a very serious heart attack\nuntimely/premature   We were all saddened by the young   death at too early an age\ndeath   woman’s untimely/premature death.\n\nFootnotes:\n^1 NOT making exercise ^2 NOT make sport NOT make an operation\n^2 taken too much of a drug\n^3 unwanted secondary\n^4 negative",
+    "sections": [
+      {
+        "bold_spans": [
+          "enjoy good health",
+          "reduce",
+          "your stress levels",
+          "Build up your strength",
+          "doing plenty of",
+          "exercise",
+          "gentle exercise",
+          "do",
+          "sport",
+          "watch what you eat",
+          "go on a diet",
+          "build up resistance"
+        ],
+        "content": "Do you want to enjoy good health? Or perhaps you want to reduce\nyour stress levels? Build up your strength by doing plenty of\nexercise^1. It’s better to start with gentle exercise unless you already\ndo a lot of sport^2. It’s equally important to watch what you eat.\nThere’s no need to go on a diet: just eating the right food will help\nyou to build up resistance to disease.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Maintaining good health"
+      },
+      {
+        "bold_spans": [
+          "serious medical condition",
+          "have an operation",
+          "course of",
+          "medication",
+          "responded well to treatment",
+          "made a full recovery",
+          "PATIENT INFORMATION LEAFLET",
+          "exceed the recommended dose",
+          "taken an overdose",
+          "side effects",
+          "adverse",
+          "reactions"
+        ],
+        "content": "When Alexa was diagnosed with a serious medical condition, she was worried that\nshe might have to have an operation^1. However, her doctor first prescribed a course of\nmedication. Fortunately, she responded well to treatment, and made a full recovery.\nPATIENT INFORMATION LEAFLET\n• Do not exceed the recommended dose.   effects of a drug\n•   If you think you have taken an overdose^2, consult a doctor immediately.\n•   If you suffer any of the side effects^3 mentioned in this leaflet, or any other\nadverse^4 reactions, consult your doctor or pharmacist.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Treatment"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "meaning",
+          "a streaming cold",
+          "shake off this cold",
+          "been in poor health",
+          "infectious diseases",
+          "a rare illness",
+          "suffered from",
+          "chronic",
+          "disease",
+          "critically ill",
+          "fighting",
+          "for their lives",
+          "fell into a coma",
+          "come out of",
+          "the coma",
+          "a massive heart attack",
+          "untimely/premature death"
+        ],
+        "content": "collocation   example   meaning\na streaming cold   I’ve had a streaming cold for days now.   a heavy cold\nshake off a cold   I wish I could shake off this cold – I’ve had   get rid of a cold\nit for nearly two weeks.\nbe in poor health   My gran’s been in poor health for years.   not be very well\nan infectious disease   There are a number of infectious diseases   diseases caught from someone\nwhich mainly affect children.   with that disease\na rare illness/disease   The baby was born with a rare illness.   an illness that seldom occurs\nsuffer from a chronic   Oscar Wilde suffered from a chronic ear   to have a disease which usually\ndisease   disease which ultimately led to his death.   lasts throughout a person’s life\ncritically ill   She’s still critically ill in hospital.   extremely/dangerously ill\nfight for one’s life   The accident has left three people fighting   in danger of dying\nfor their lives.\nfall into / come out of   The boxer fell into a coma aft er receiving   become unconscious;\na coma   a blow to the head and didn’t come out of   regain consciousness\nthe coma for five days.\na massive heart attack   He suffered a massive heart attack.   a very serious heart attack\nuntimely/premature   We were all saddened by the young   death at too early an age\ndeath   woman’s untimely/premature death.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Illness"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "NOT making exercise ^2 NOT make sport NOT make an operation",
+      "2": "taken too much of a drug",
+      "3": "unwanted secondary",
+      "4": "negative"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Health and medicine",
+  "toc_examples": [
+    "build up resistance",
+    "adverse reaction",
+    "shake off a cold"
+  ],
+  "topics": [
+    "health_and_medicine"
+  ],
+  "unit_key": "ECI-ADV-U037",
+  "unit_number": 37
+}

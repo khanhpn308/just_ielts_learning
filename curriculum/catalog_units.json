@@ -120,6 +120,7 @@
     }
   },
   "total_units": 444,
-  "status": "BIBLIOGRAPHIC_ONLY",
-  "record_format": "One unit per line. Check unit_key before using the record."
+  "record_format": "One Unit per line. Confirm unit_key, then open material_file or learner_markdown_file.",
+  "availability": "content",
+  "library_units": "indexes/library_units.json"
 }

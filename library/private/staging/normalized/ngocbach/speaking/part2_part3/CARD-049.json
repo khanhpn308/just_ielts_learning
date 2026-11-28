@@ -1,0 +1,135 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "854014bc65cfb0725a61eaf05443813eaa1e9ee1bcf27fcf3528733a3354910f",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:49",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0025"
+    },
+    "card_number": 49,
+    "cue_card_bullet_points": [
+      "Where it is",
+      "Who you went there with",
+      "What you did there",
+      "And explain why you think it is a boring place"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-04",
+        "group_title": "TRẢI NGHIỆM & ĐỊA ĐIỂM TỒI TỆ",
+        "sample_codes": [
+          "4.1",
+          "4.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-049",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Why do some people get bored easily?",
+      "What kinds of places do young people enjoy visiting?",
+      "Do people have different ideas of what is interesting?",
+      "How can tourist attractions become more appealing?",
+      "Is it important to try new experiences?",
+      "Do people today have less patience than in the past?"
+    ],
+    "prompt_questions": [
+      "Describe a boring place"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-04 (4.1 - Khu chợ đêm - Ồn ào, đông đúc, nhạc dở)]\nI am going to talk about a very crowded and noisy place I went to recently. It was a popular night market in my city. I went there with my friends last weekend to buy some clothes. However, the experience was quite frustrating. The market was packed with thousands of people, making it hard to even walk. Moreover, the shops were playing very loud, bad electronic music that gave me a terrible headache. I really didn't like the music because it was deafening and annoying. We couldn't even hear each other talking. Honestly, walking around that chaotic place felt like a total waste of time. We left after just 30 minutes. It was a very boring and exhausting evening, and I don't think I will ever go back there.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      25
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-049",
+    "target_vocabulary": [
+      "Frustrating",
+      "Deafening",
+      "Waste of time",
+      "Exhausting",
+      "Traffic jam",
+      "Monotonous",
+      "Irritated",
+      "Convenient"
+    ],
+    "topic": "Describe a boring place"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "bb0ce0638b3d850ae2016c459897d35a0e801c12cc018b6254e1d4820c748155",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:49",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0025"
+    },
+    "card_number": 49,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-04",
+        "group_title": "TRẢI NGHIỆM & ĐỊA ĐIỂM TỒI TỆ",
+        "sample_codes": [
+          "4.1",
+          "4.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-049",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Why do some people get bored easily?",
+      "What kinds of places do young people enjoy visiting?",
+      "Do people have different ideas of what is interesting?",
+      "How can tourist attractions become more appealing?",
+      "Is it important to try new experiences?",
+      "Do people today have less patience than in the past?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      25
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-049",
+    "target_vocabulary": [],
+    "topic": "Describe a boring place"
+  }
+}

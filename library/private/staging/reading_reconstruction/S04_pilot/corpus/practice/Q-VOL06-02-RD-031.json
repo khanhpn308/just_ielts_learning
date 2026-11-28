@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e33e0ee4a6f5b364f6008817f1308d6aedb500299376b1989c0b3c70b880df98",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [171, 2, 1]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL06-02-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "to examine the relationship between presence and course outcomes",
+    "B": "to analyse the differences between online and class-based courses",
+    "C": "to examine the importance of being present in a classroom",
+    "D": "to demonstrate that online courses are not generally effective"
+  },
+  "passage_id": "PASSAGE-VOL06-02-RD03",
+  "prompt_text": " What was a focus of Anthony Picciano's study?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL06-02-RD-031",
+  "question_number": 31,
+  "question_type": "multiple-choice-single"
+}

@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "861aea594956619a2409a45ec4f26cf772133ec8aa9d4984be07eebf62f4b796",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [197]}, {\"element\": [198]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 7,
+  "group_id": "QG-VOL06-03-RD01-G01",
+  "instruction_text": "Questions 1-7 Complete the notes below.\nChoose ONE WORD AND/OR A NUMBER from the passage for each answer.\nWrite your answers in boxes 1-7 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-03-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "note-completion",
+  "shared_options": null,
+  "start_question_number": 1,
+  "word_limit_rule": "one_word_and_or_a_number"
+}

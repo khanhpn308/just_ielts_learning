@@ -1,0 +1,728 @@
+{
+  "academic_register": "academic_data_reporting",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-T1-WORDS.json",
+    "status": "not_applicable",
+    "verification_status": "theory_and_examples_section"
+  },
+  "audio_required": false,
+  "component_type": "theory_lexical_groups",
+  "disciplinary_contexts": [
+    "ielts_task1_academic",
+    "demographics",
+    "economics"
+  ],
+  "exercises": [],
+  "exercises_expected": false,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "describing_trends",
+    "quantity_and_degree",
+    "word_formation"
+  ],
+  "paraphrase_groups": [
+    {
+      "group_topic": "Age group",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người già: người già = cư dân cao tuổi",
+      "origin_type": "original_source",
+      "original_expression": "Old people",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the elderly",
+        "elderly people",
+        "senior citizens"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'the elderly' takes a plural verb ('the elderly are...'); never write 'the elderlies'. Avoid 'old people' in formal essays as it can sound abrupt."
+      }
+    },
+    {
+      "group_topic": "Age group",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người trẻ: người trẻ = thanh niên",
+      "origin_type": "original_source",
+      "original_expression": "Young people",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the young",
+        "teenagers",
+        "youngsters"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'the young' is plural ('the young tend to...'); 'youths' can carry a negative connotation in crime reporting, so prefer 'youngsters' or 'young people'."
+      }
+    },
+    {
+      "group_topic": "Age group",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người trung niên = những người có tuổi 40 – 60",
+      "origin_type": "original_source",
+      "original_expression": "Middle aged people",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people aged 40 to 60"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Age group",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người trẻ = những người có tuổi từ 20 – 40.",
+      "origin_type": "original_source",
+      "original_expression": "People in early adulhood",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people who fall into 20 to 40 age group"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Spending",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "spending = expenditure",
+      "origin_type": "original_source",
+      "original_expression": "Spending",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "expenditure"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'spending' and 'expenditure' are uncountable when referring to aggregate outlay; use 'be allocated for/to' in passive Task 1 sentences only when an authority/budget assigns funds."
+      }
+    },
+    {
+      "group_topic": "Spending",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "người chi tiêu = người tiêu dùng",
+      "origin_type": "original_source",
+      "original_expression": "spender",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "consumer"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Spending",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "chi tiêu = dùng tiền của ai",
+      "origin_type": "original_source",
+      "original_expression": "spend",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "use one’s money"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Spending",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "được chi tiêu cho cái gì = được phân bổ cho = được dùng cho = được trả cho",
+      "origin_type": "original_source",
+      "original_expression": "be spent on",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "be allocated for",
+        "be used for",
+        "be expended",
+        "be paid out for"
+      ],
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Consumption",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Danh từ: Tiêu dùng cho X = Việc sử X/ Lượng X được dùng/ tiêu thụ",
+      "origin_type": "original_source",
+      "original_expression": "X consumption",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "X use/ the amount of X used/ consumed"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Consumption",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Động từ: Dùng = tiêu thụ",
+      "origin_type": "original_source",
+      "original_expression": "consume",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "use"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Internet usage",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "dân số sử dụng Internet = người dân sử dụng Internet = người có kết nối với Internet = người sử dụng Internet",
+      "origin_type": "original_source",
+      "original_expression": "the population who used the Internet",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people who used the Internet",
+        "people using the Internet",
+        "people who had access to the Internet",
+        "people accessing the Internet",
+        "Internet users"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "group_topic": "Internet usage",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "dùng = kết nối = kết nối với",
+      "origin_type": "original_source",
+      "original_expression": "use",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "access",
+        "connected to"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Note: source lists 'connected to', which is an adjective/participle form ('be connected to the Internet') rather than a finite verb substitute for 'use/access'."
+      }
+    },
+    {
+      "group_topic": "Production",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "lượng X được sản xuất/ làm ra bởi",
+      "origin_type": "original_source",
+      "original_expression": "the amount of X produced",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the amount of X made by…",
+        "the amount of X manufactured",
+        "the quantity of energy generated",
+        "the quantity of electricity generated"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Production",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "sản xuất = làm ra = tạo ra (điện, năng lượng)",
+      "origin_type": "original_source",
+      "original_expression": "to produce",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "to make",
+        "to manufacture",
+        "to generate (electricity/energy)"
+      ],
+      "source_restriction": "Source restriction: 'generate' applies specifically to electricity/energy; per NB-PARA-T1-GEN, 'made' cannot replace 'produced' for agricultural goods ('Rice is produced in India', not 'made').",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Per source note, 'generate' applies specifically to electricity/energy, and 'made' cannot substitute for 'produced' with agricultural commodities such as rice."
+      }
+    },
+    {
+      "group_topic": "Sales",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "doanh thu",
+      "origin_type": "original_source",
+      "original_expression": "sales",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "turnover"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Sales",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "kiếm được = đạt được = tạo ra",
+      "origin_type": "original_source",
+      "original_expression": "earn",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "obtain",
+        "gain",
+        "make"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Poverty",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tỉ lệ nghèo = mức nghèo",
+      "origin_type": "original_source",
+      "original_expression": "Poverty rate",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "level of poverty",
+        "poverty level"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Poverty",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "người nghèo = người sống trong sự nghèo khổ = người sống trong nỗi nghèo",
+      "origin_type": "original_source",
+      "original_expression": "poor people",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the poor",
+        "people who live in poverty",
+        "people who live under the poverty line"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Unemployment",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "những người thất nghiệp = người không có việc",
+      "origin_type": "original_source",
+      "original_expression": "people who were unemployed",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people who were jobless",
+        "people without a job",
+        "the unemployed",
+        "the jobless"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Unemployment",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "mức độ thất nghiệp = tỉ lệ thất nghiệp",
+      "origin_type": "original_source",
+      "original_expression": "level(s) of unemployment",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "unemployment rate"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Transportation",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "những người có xe ô tô/ những người sở hữu một chiếc xe",
+      "origin_type": "original_source",
+      "original_expression": "people who have cars",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people who own a car"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Transportation",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người sử dụng ô tô = người lái xe đi làm = người đi làm bằng xe ô tô = người di chuyển bằng xe ô tô = người sử dụng ô tô",
+      "origin_type": "original_source",
+      "original_expression": "people who use cars",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people driving to work",
+        "people who commute by car",
+        "people who travel by car",
+        "car users",
+        "people with cars"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    }
+  ],
+  "physical_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "printed_pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "raw_text": "2. Particular words\n\n- A period of time\n+ during the period between X and Y\n+ between X and Y\n+ from X to Y\n+ during the 1950s\n+ within five fears from X to Y\n+ over the period from X to Y\n+ over a period of 17 years\n+ during the researched/ observed period\n+ at the beginning/ end of the period shown\nDịch đại ý\n+ trong khoảng thời gian giữa X và Y (năm X và Y)\n+ giữa X và Y\n+ từ X đến Y\n+ trong những năm 1950\n+ trong vòng 5 năm từ X đến Y\n+ trong khoảng thời gian từ X đến Y\n+ qua 17 năm\n+ trong thời gian nghiên cứu/ quan sát\n+ giai đoạn đầu/ cuối\n\nExample: (bổ sung ví dụ)\n+ In contrast, the divorce rate peaked in 1980, at nearly 1.5 million divorces, before falling (back)\nto 1 million at the end of the period.\n+ The bar chart compares the cost of an average house in five major cities over a period of 13\nyears from 1989.\n+ London experienced by far the greatest changes in house prices over the 13-year period.\n+ The First World War took place between 1914 and 1918.\n+ During the 1950s, the US economy quickly developed, making it the biggest economy in the\nworld.\n+ Within 6 years from 1920 to 1926, hundreds of factories were established.\n+ Many schools were founded over a period of 25 years from 1900 to 1925.\n+ During the period shown in the graph, the quantity of ice cream consumed in Italy fell by about\n25%.\nDịch đại ý\nVí dụ\n+ Ngược lại, tỉ lệ li hôn cao nhất vào năm 1980, gần 1.5 triệu vụ li hôn, trước khi giảm xuống còn\n1 triệu vào giai đoạn cuối.\n+ Biểu đồ cột so sánh chi phí nhà ở tại 5 thành phố lớn trong thời gian 13 năm kể từ năm 1989.\n+ London đã trải qua những thay đổi lớn nhất về giá nhà trong khoảng 13 năm cho tới nay.\n+ Thế chiến thứ nhất diễn ra từ năm 1914 đến 1918.\n+ Trong những năm 1950, kinh tế Hoa Kỳ phát triển nhanh chóng, trở thành nền kinh tế lớn nhất\nthế giới.\n+ Trong vòng 6 năm kể từ 1920 đến 1926, hàng trăm nhà máy đã được thành lập.\n+ Rất nhiều trường học được sáng lập trong khoảng thời gian 25 năm từ 1900 đến 1925.\n+ Trong khoảng thời gian được thể hiện trên biểu đồ, số lượng kem được tiêu thụ tại Ý đã giảm\nkhoảng 25%.\n\n- Age group\n+ between X and Y years old\n+ X - to Y-year-olds\n+ X - to Y-year-old students\n+ people (who are) aged X to Y.\n+ people who fall into the X to Y age group\n+ people who belong to the X to Y age group\n+ in their forties (40 – 49 years old)\nDịch đại ý\n+ giữa X và Y tuổi\n+ X- Y tuổi\n+ những học sinh X –Y tuổi\n+ những người có tuổi từ X đến y\n+ những người rơi vào nhóm tuổi từ X đến Y\n+ những người thuộc nhóm tuổi X đến Y\n+ ở độ tuổi 40 (40-49 tuổi)\n- Old people: the elderly = elderly people = senior citizens\n- Young people: the young = teenagers = youngsters\n- Middle aged people = people aged 40 to 60\n- People in early adulhood = people who fall into 20 to 40 age group\nDịch đại ý\n- Người già: người già = cư dân cao tuổi\n- Người trẻ: người trẻ = thanh niên\n- Người trung niên = những người có tuổi 40 – 60\n- Người trẻ = những người có tuổi từ 20 – 40.\nExample:\n+ 12% of those aged between 14 and 16 years old were current smokers.\n+ There was a fall in the number of 16-19 year olds studying in higher education in Greece.\n+ The majority of students aged 16 to 18 were doing vocational courses.\n+ People in their forties went to the cinema more frequently than elderly people.\n+ While 60% of people who fell into the 30-50 age group owned at least one car, this proportion\nfell to 40% among those who belonged to the 50-60 age group.\n+ The period between 1980 and 1990 saw a dramatic increase in the number of youngsters and\npeople in early adulthood who had motorbikes.\n\n- Spending\n+ Noun: Spending = expenditure/ spender = consumer\n+ Verb (active form): spend = use one’s money\n+ Verb (passive form): be spent on = be allocated for = be used for = be expended = be paid out\nfor\nDịch đại ý\n- Việc chi tiêu\n+ Danh từ: spending = expenditure/ người chi tiêu = người tiêu dùng\n+ Động từ (dạng chủ động): chi tiêu = dùng tiền của ai\n+ Động từ (dạng bị động): được chi tiêu cho cái gì = được phân bổ cho = được dùng cho = được\ntrả cho\nExample:\n+ Around $800 per person was spent on IELTS books by Vietnamese consumers in 2017.\n+ Germans were the lowest overall spenders, with roughly the same figures (just under £150,000)\nfor each of the six products.\n+ Spending on IELTS books increased dramatically to $800 in 2017.\n+ Among US consumers, in 1990 $1 billion was spent on clothes, while the expenditure on\nholidays was almost double this figure.\n+ Almost half of government spending was allocated for health and education.\nDịch đại ý\nVí dụ\n+ Khoảng 800$/ người được người tiêu dùng Việt Nam chi tiêu cho sách IELTS năm 2017.\n+ Người Đức là những người chi tiêu ít nhất tổng thể, với số liệu gần như giống nhau (duoiws\n150000 bảng) cho mỗi sản phẩm trong số 6 sản phẩm.\n+ Chi tiêu cho sách IELTS đã tăng lên đáng kể, lên tới 800$ năm 2017.\n+ Với người tiêu dùng Mỹ, năm 1990 có 1 tỉ đô được chi tiêu cho quần áo, trong khi tiêu dùng cho\ncác kỳ nghỉ gần như gấp đôi số liệu này.\n\n- Consumption\n+ Noun: X consumption = X use/ the amount of X used/ consumed\n+ Verb: consume = use\nExample:\n+ The charts compare the amount of water used for agriculture, industry and homes around the\nworld, and water use in Brazil and the Democratic Republic of Congo.\n+ We can also see that water consumption was considerably higher in Brazil than in the Congo.\n+ The amount/The quantity of ice cream consumed fell from 5000 litres in 2004 to 3750 litres in\n2007.\nDịch đại ý\n- Tiêu dùng\n+ Danh từ: Tiêu dùng cho X = Việc sử X/ Lượng X được dùng/ tiêu thụ\n+ Động từ: Dùng = tiêu thụ\nVí dụ\n+ Các biểu đồ trên so sánh lượng nước được sử dụng cho nông nghiệp, công nghiệp và hộ gia đình\ntrên khắp thế giới, và việc sử dụng nước tại Brazil và Cộng hòa dân chủ Congo.\n+ Chúng ta có thể thấy rằng việc tiêu thụ nước tại Brazil cao hơn đáng kể so với Congo.\n+ Lượng kem được tiêu thụ giảm từ 5000l năm 2004 xuống còn 3750l năm 2007.\n\n- Internet usage\n+ Noun: Internet usage\n+ the population who used the Internet = people who used the Internet = people using the Internet\n= people who had access to the Internet = people accessing the Internet = Internet users\n+ Verb: use = access = connected to\nDịch đại ý\n- Việc sử dụng Internet\n+ Danh từ: sử dụng Internet\n+ dân số sử dụng Internet = người dân sử dụng Internet = người có kết nối với Internet = người sử\ndụng Internet\n+ Động từ: dùng = kết nối = kết nối với\nExample:\n+ Almost 100% of Canadians used the Internet, compared to about 80% of Americans and only\n40% of Mexicans.\n+ Overall, a much larger percentage of Canadians and Americans had access to the Internet in\ncomparison with Mexicans, and Canada experienced the fastest growth in Internet usage.\n+ 50% of people using the Internet in the US are teenagers.\n+ The number of Internet users rose sharply in Vietnam after 2002.\n+ China witnessed an incredible growth in Internet usage over a period of 10 years.\n+ The chart shows that in 2002, 50 million people had access to the Internet in Russia, compared\nwith 70 million ten years later.\nDịch đại ý\nVí dụ\n+ Gần 100% người Canada sử dụng Internet, so với khoảng 80% người Mỹ và chỉ khoảng 40%\nngười Mexico.\n+ Nhìn chung, phần trăm người Canada và Mỹ có kết nối với Internet lớn hơn rất nhiều so với\nngười Mexico, và Canada có sự tăng trưởng nhanh nhất trong việc dùng Internet.\n+ 50% những người sử dụng Internet tại Mỹ là thanh thiếu niên.\n+ Số lượng người dùng Internet tại Việt Nam tăng đáng kể sau năm 2002.\n+ Trung Quốc đã chứng kiến sự phát triển Internet hó tính trong khoảng thời gian 10 năm.\n+ Biểu đồ cho thấy trong năm 2002, 50 triệu người tại Nga đã có kết nối với Internet, so với 70\ntriệu vào 10 năm sau.\n\n- Production\n+ Noun: production, manufacture, generation\n+ the amount of X produced/ the amount of X made by…/ the amount of X manufactured/the\nquantity of energy generated/the quantity of electricity generated\n+ Verb: to produce = to make = to manufacture = to generate (electricity/energy)\nDịch đại ý\n- Sự sản xuất\n+ Danh từ: sự sản xuất, tạo ra\n+ lượng X được sản xuất/ làm ra bởi\n+ Động từ: sản xuất = làm ra = tạo ra (điện, năng lượng)\nExample: : (bổ sung ví dụ)\n+ Total electricity production/generation increased dramatically from 1980 to 2000 in both\nAustralia and France.\n+ The pie charts compare the amount of electricity produced/generated using five different\nsources of fuel in two countries over two separate years.\n+ The amount of rice produced in Thailand increased by 25%.\n+ The amount of leather manufactured in the Dominican Republic increased between 1970 and\n1975.\n+ No one can predict the the number of trainers that will made by China this year.\nDịch đại ý\nVí dụ\n+ Tổng lượng sản xuất điện tăng đáng kể tại cả Pháp và Úc từ 1980 đến 2000.\n+ Các biểu đồ hình tròn so sánh lượng điện được sản xuất nhờ việc sử dụng 5 nguồn nhiên liệu\nkhác nhau tại 2 quốc gia trong 2 năm riêng biệt.\n+ Lượng gạo được sản xuất tại Thái Lan đã tăng 25%.\n+ Lượng da được sản xuất tại Cộng hòa Dominic đã tăng từ năm 1970 đến năm 1975.\n+ Không ai có thể dự đoán được số máy bay được sản xuất bởi Trung Quốc năm nay.\n\n- Sales\n+ Noun: sales = turnover\n+ Verb: earn = obtain = gain = make\nDịch đại ý\n- Doanh thu\n+ Danh từ: doanh thu\n+ Động từ: kiếm được = đạt được = tạo ra\nExample: :\n+ We can see from the chart that turnover from cars increased hardly the turnover of jeans in\nSeptember totalled $100,000 and sales then increased to reach a peak of $200,000 in December.\nover the period shown\n+ They can obtain greater profits if they how to connect with customers In 2010, Company A\nobtained profits of $5 million, whereas Company B made profits of only $1 million in the same\nyear.\n+ The store gained a greater turnover after 7 years of conducting business Company X had a\nhigher turnover than Company Y.\n+ Shoe sales dropped by 12% after the new tax were introduced Earnings from sales of shoes\nwere the same as those from sales of jeans, at $5000 in 2015.\n+ Company A is predicted to earn $4000 next year, a gain of $1000 on the turnover for this year.\nDịch đại ý\nVí dụ\n+ Từ biểu đồ, ta có thể thấy rằng doanh thu của quần Jeans trong tháng 9 đạt tổng là 100000 và\ndoanh thu sau đó đã tăng lên và đạt đỉnh 200000 vào tháng 12.\n+ Năm 2010, Công ty A đạt được lợi nhuận 5 triệu, trong khi cùng năm đó công ty B tạo ra lợi\nnhuận chỉ 1 triệu đô.\n+ Lợi nhuận có được từ việc bán giày bằng với tiền kiếm được từ bán jeans, đều là 5000$ năm\n2015.\n+ Công ty A được dự đoán sẽ kiếm được 4000$ vào năm sau, so với doanh thu 1000$ cho năm\nnay.\n\n- Poverty\n+ Noun: Poverty rate = level of poverty = poverty level\n+ Noun: poor people = the poor = people who live in poverty = people who live under the poverty\nline\nDịch đại ý\n+ Danh từ: tỉ lệ nghèo = mức nghèo\n+ Danh từ: người nghèo = người sống trong sự nghèo khổ = người sống trong nỗi nghèo\nExample: :\n+ Overall, 11% of Australians, or 1,837,000 people, were living in poverty in 1999.\n+ It is noticeable that levels of poverty were higher for single people than for couples.\n+ The number of poor people in the UK fell by 50,000 between 2012 and 2013.\n+ The percentage of the poor who were aged over 70 remained at 3% between 2003 and 2008.\n+ While the poverty rate fell in the UK during the period shown, it rose in France and Italy.\n+ The graph compares the level of poverty among the elderly in four Asian countries.\nDịch đại ý\nVí dụ\n+ Nhìn chung, 11% người Úc, tức 1837000 người, đang sống trong nghèo khổ vào năm 1999.\n+ Đáng chú ý là mức nghèo của người độc thân cao hơn các cặp đôi.\n+ Số lượng người nghèo tại A giảm 50000 người từ năm 2012 đến 2013.\n+ Phần trăm người nghèo trên 70 tuổi vẫn giữ ở mức 3% trong năm 2003 đến 2008.\n+ Trong khi tỉ lệ nghèo tại Mỹ giảm trong thời gian được thể hiện trên biểu đồ, tỉ lệ này lại tăng\ntại Pháp và Ý.\n+ Biểu đồ so sánh mức nghèo của người già của 4 quốc gia châu Á.\n- Unemployment\n+ Noun: people who were unemployed = people who were jobless = people without a job = the\nunemployed = the jobless\n+ Noun: level(s) of unemployment = unemployment rate\nDịch đại ý\n- Thất nghiệp\n+ Danh từ: những người thất nghiệp = người không có việc\n+ Danh từ: mức độ thất nghiệp = tỉ lệ thất nghiệp\nExample:\n+ The percentage of people without a job in Vietnam was around 18% in 2015.\n+ The level of unemployment increased among graduates in the arts, but fell among science\ngraduates.\n+ The table compares the numbers of the unemployed from 2002 to 2005 in six European\ncountries.\n+ The jobless total decreased between 1990 and 2010 in the USA.\n+ Unemployment rates increased dramatically during the period shown in the chart.\nDịch đại ý\nVí dụ\n+ Tỉ lệ những người không có việc làm ở VN là khoảng 18% vào năm 2015.\n+ Tỉ lệ thất nghiệp của người học ngành nghệ thuật tăng, nhưng tỉ lệ này của những người học các\nngành khoa học lại giảm.\n+ Bảng số liệu so sánh số lượng người thất nghiệp từ năm 2002 đến năm 2004 tại 6 nước châu Âu.\n+ Tổng lượng người thất nghiệp tại Mỹ đã giảm trong khoảng thời gian từ năm 1990 và 2010.\n+ Tỉ lệ thất nghiệp tăng đáng kể trong khoảng thời gian được thể hiện trong biểu đồ.\n\n- Transportation\n+ Noun: car ownership\n+ people who have cars/ people who own a car\n+ people who use cars = people driving to work = people who commute by car = people who\ntravel by car = car users = people with cars\nDịch đại ý\n- Phương tiện giao thông\n+ Danh từ: việc sở hữu xe ô tô\n+ những người có xe ô tô/ những người sở hữu một chiếc xe\n+ Người sử dụng ô tô = người lái xe đi làm = người đi làm bằng xe ô tô = người di chuyển bằng\nxe ô tô = người sử dụng ô tô\nExample:\n+ The number of people who commute by car rose slighty in the next 3 years.\n+ The graph illustrates that car ownership in Vietnam increased greatly from 1980 to 2005.\n+ According to the table, the proportion of people who have cars is significantly higher in India\nthan in China.\nDịch đại ý\nVí dụ\n+ Số lượng người đi làm bằng ô tô tăng nhẹ trong 3 năm tiếp theo\n+ Biểu đồ minh họa việc sở hữu xe ô tô tại Việt Nam đã tăng lên đáng kể từ năm 1980 đến 2005.\n+ Theo như bảng số liệu, tỉ lệ người có xe ô tô tại Ấn Độ cao hơn rất nhiều so với Trung Quốc.",
+  "sentence_paraphrases": [],
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 1",
+  "theory": {
+    "examples_en": [
+      "In contrast, the divorce rate peaked in 1980, at nearly 1.5 million divorces, before falling (back) to 1 million at the end of the period.",
+      "The bar chart compares the cost of an average house in five major cities over a period of 13 years from 1989.",
+      "London experienced by far the greatest changes in house prices over the 13-year period.",
+      "The First World War took place between 1914 and 1918.",
+      "During the 1950s, the US economy quickly developed, making it the biggest economy in the world.",
+      "Within 6 years from 1920 to 1926, hundreds of factories were established.",
+      "Many schools were founded over a period of 25 years from 1900 to 1925.",
+      "During the period shown in the graph, the quantity of ice cream consumed in Italy fell by about 25%.",
+      "12% of those aged between 14 and 16 years old were current smokers.",
+      "There was a fall in the number of 16-19 year olds studying in higher education in Greece.",
+      "The majority of students aged 16 to 18 were doing vocational courses.",
+      "People in their forties went to the cinema more frequently than elderly people.",
+      "While 60% of people who fell into the 30-50 age group owned at least one car, this proportion fell to 40% among those who belonged to the 50-60 age group.",
+      "The period between 1980 and 1990 saw a dramatic increase in the number of youngsters and people in early adulthood who had motorbikes.",
+      "Around $800 per person was spent on IELTS books by Vietnamese consumers in 2017.",
+      "Germans were the lowest overall spenders, with roughly the same figures (just under £150,000) for each of the six products.",
+      "Spending on IELTS books increased dramatically to $800 in 2017.",
+      "Among US consumers, in 1990 $1 billion was spent on clothes, while the expenditure on holidays was almost double this figure.",
+      "Almost half of government spending was allocated for health and education.",
+      "The charts compare the amount of water used for agriculture, industry and homes around the world, and water use in Brazil and the Democratic Republic of Congo.",
+      "We can also see that water consumption was considerably higher in Brazil than in the Congo.",
+      "The amount/The quantity of ice cream consumed fell from 5000 litres in 2004 to 3750 litres in 2007.",
+      "Almost 100% of Canadians used the Internet, compared to about 80% of Americans and only 40% of Mexicans.",
+      "Overall, a much larger percentage of Canadians and Americans had access to the Internet in comparison with Mexicans, and Canada experienced the fastest growth in Internet usage.",
+      "50% of people using the Internet in the US are teenagers.",
+      "The number of Internet users rose sharply in Vietnam after 2002.",
+      "China witnessed an incredible growth in Internet usage over a period of 10 years.",
+      "The chart shows that in 2002, 50 million people had access to the Internet in Russia, compared with 70 million ten years later.",
+      "Total electricity production/generation increased dramatically from 1980 to 2000 in both Australia and France.",
+      "The pie charts compare the amount of electricity produced/generated using five different sources of fuel in two countries over two separate years.",
+      "The amount of rice produced in Thailand increased by 25%.",
+      "The amount of leather manufactured in the Dominican Republic increased between 1970 and 1975.",
+      "No one can predict the the number of trainers that will made by China this year.",
+      "We can see from the chart that turnover from cars increased hardly the turnover of jeans in September totalled $100,000 and sales then increased to reach a peak of $200,000 in December. over the period shown",
+      "They can obtain greater profits if they how to connect with customers In 2010, Company A obtained profits of $5 million, whereas Company B made profits of only $1 million in the same year.",
+      "The store gained a greater turnover after 7 years of conducting business Company X had a higher turnover than Company Y.",
+      "Shoe sales dropped by 12% after the new tax were introduced Earnings from sales of shoes were the same as those from sales of jeans, at $5000 in 2015.",
+      "Company A is predicted to earn $4000 next year, a gain of $1000 on the turnover for this year.",
+      "Overall, 11% of Australians, or 1,837,000 people, were living in poverty in 1999.",
+      "It is noticeable that levels of poverty were higher for single people than for couples.",
+      "The number of poor people in the UK fell by 50,000 between 2012 and 2013.",
+      "The percentage of the poor who were aged over 70 remained at 3% between 2003 and 2008.",
+      "While the poverty rate fell in the UK during the period shown, it rose in France and Italy.",
+      "The graph compares the level of poverty among the elderly in four Asian countries.",
+      "The percentage of people without a job in Vietnam was around 18% in 2015.",
+      "The level of unemployment increased among graduates in the arts, but fell among science graduates.",
+      "The table compares the numbers of the unemployed from 2002 to 2005 in six European countries.",
+      "The jobless total decreased between 1990 and 2010 in the USA.",
+      "Unemployment rates increased dramatically during the period shown in the chart.",
+      "The number of people who commute by car rose slighty in the next 3 years.",
+      "The graph illustrates that car ownership in Vietnam increased greatly from 1980 to 2005.",
+      "According to the table, the proportion of people who have cars is significantly higher in India than in China."
+    ],
+    "examples_vi": [
+      "Ngược lại, tỉ lệ li hôn cao nhất vào năm 1980, gần 1.5 triệu vụ li hôn, trước khi giảm xuống còn 1 triệu vào giai đoạn cuối.",
+      "Biểu đồ cột so sánh chi phí nhà ở tại 5 thành phố lớn trong thời gian 13 năm kể từ năm 1989.",
+      "London đã trải qua những thay đổi lớn nhất về giá nhà trong khoảng 13 năm cho tới nay.",
+      "Thế chiến thứ nhất diễn ra từ năm 1914 đến 1918.",
+      "Trong những năm 1950, kinh tế Hoa Kỳ phát triển nhanh chóng, trở thành nền kinh tế lớn nhất thế giới.",
+      "Trong vòng 6 năm kể từ 1920 đến 1926, hàng trăm nhà máy đã được thành lập.",
+      "Rất nhiều trường học được sáng lập trong khoảng thời gian 25 năm từ 1900 đến 1925.",
+      "Trong khoảng thời gian được thể hiện trên biểu đồ, số lượng kem được tiêu thụ tại Ý đã giảm khoảng 25%.",
+      "Khoảng 800$/ người được người tiêu dùng Việt Nam chi tiêu cho sách IELTS năm 2017.",
+      "Người Đức là những người chi tiêu ít nhất tổng thể, với số liệu gần như giống nhau (duoiws 150000 bảng) cho mỗi sản phẩm trong số 6 sản phẩm.",
+      "Chi tiêu cho sách IELTS đã tăng lên đáng kể, lên tới 800$ năm 2017.",
+      "Với người tiêu dùng Mỹ, năm 1990 có 1 tỉ đô được chi tiêu cho quần áo, trong khi tiêu dùng cho các kỳ nghỉ gần như gấp đôi số liệu này.",
+      "Các biểu đồ trên so sánh lượng nước được sử dụng cho nông nghiệp, công nghiệp và hộ gia đình trên khắp thế giới, và việc sử dụng nước tại Brazil và Cộng hòa dân chủ Congo.",
+      "Chúng ta có thể thấy rằng việc tiêu thụ nước tại Brazil cao hơn đáng kể so với Congo.",
+      "Lượng kem được tiêu thụ giảm từ 5000l năm 2004 xuống còn 3750l năm 2007.",
+      "Gần 100% người Canada sử dụng Internet, so với khoảng 80% người Mỹ và chỉ khoảng 40% người Mexico.",
+      "Nhìn chung, phần trăm người Canada và Mỹ có kết nối với Internet lớn hơn rất nhiều so với người Mexico, và Canada có sự tăng trưởng nhanh nhất trong việc dùng Internet.",
+      "50% những người sử dụng Internet tại Mỹ là thanh thiếu niên.",
+      "Số lượng người dùng Internet tại Việt Nam tăng đáng kể sau năm 2002.",
+      "Trung Quốc đã chứng kiến sự phát triển Internet hó tính trong khoảng thời gian 10 năm.",
+      "Biểu đồ cho thấy trong năm 2002, 50 triệu người tại Nga đã có kết nối với Internet, so với 70 triệu vào 10 năm sau.",
+      "Tổng lượng sản xuất điện tăng đáng kể tại cả Pháp và Úc từ 1980 đến 2000.",
+      "Các biểu đồ hình tròn so sánh lượng điện được sản xuất nhờ việc sử dụng 5 nguồn nhiên liệu khác nhau tại 2 quốc gia trong 2 năm riêng biệt.",
+      "Lượng gạo được sản xuất tại Thái Lan đã tăng 25%.",
+      "Lượng da được sản xuất tại Cộng hòa Dominic đã tăng từ năm 1970 đến năm 1975.",
+      "Không ai có thể dự đoán được số máy bay được sản xuất bởi Trung Quốc năm nay.",
+      "Từ biểu đồ, ta có thể thấy rằng doanh thu của quần Jeans trong tháng 9 đạt tổng là 100000 và doanh thu sau đó đã tăng lên và đạt đỉnh 200000 vào tháng 12.",
+      "Năm 2010, Công ty A đạt được lợi nhuận 5 triệu, trong khi cùng năm đó công ty B tạo ra lợi nhuận chỉ 1 triệu đô.",
+      "Lợi nhuận có được từ việc bán giày bằng với tiền kiếm được từ bán jeans, đều là 5000$ năm 2015.",
+      "Công ty A được dự đoán sẽ kiếm được 4000$ vào năm sau, so với doanh thu 1000$ cho năm nay.",
+      "Nhìn chung, 11% người Úc, tức 1837000 người, đang sống trong nghèo khổ vào năm 1999.",
+      "Đáng chú ý là mức nghèo của người độc thân cao hơn các cặp đôi.",
+      "Số lượng người nghèo tại A giảm 50000 người từ năm 2012 đến 2013.",
+      "Phần trăm người nghèo trên 70 tuổi vẫn giữ ở mức 3% trong năm 2003 đến 2008.",
+      "Trong khi tỉ lệ nghèo tại Mỹ giảm trong thời gian được thể hiện trên biểu đồ, tỉ lệ này lại tăng tại Pháp và Ý.",
+      "Biểu đồ so sánh mức nghèo của người già của 4 quốc gia châu Á.",
+      "Tỉ lệ những người không có việc làm ở VN là khoảng 18% vào năm 2015.",
+      "Tỉ lệ thất nghiệp của người học ngành nghệ thuật tăng, nhưng tỉ lệ này của những người học các ngành khoa học lại giảm.",
+      "Bảng số liệu so sánh số lượng người thất nghiệp từ năm 2002 đến năm 2004 tại 6 nước châu Âu.",
+      "Tổng lượng người thất nghiệp tại Mỹ đã giảm trong khoảng thời gian từ năm 1990 và 2010.",
+      "Tỉ lệ thất nghiệp tăng đáng kể trong khoảng thời gian được thể hiện trong biểu đồ.",
+      "Số lượng người đi làm bằng ô tô tăng nhẹ trong 3 năm tiếp theo",
+      "Biểu đồ minh họa việc sở hữu xe ô tô tại Việt Nam đã tăng lên đáng kể từ năm 1980 đến 2005.",
+      "Theo như bảng số liệu, tỉ lệ người có xe ô tô tại Ấn Độ cao hơn rất nhiều so với Trung Quốc."
+    ],
+    "raw_text": "2. Particular words\n\n- A period of time\n+ during the period between X and Y\n+ between X and Y\n+ from X to Y\n+ during the 1950s\n+ within five fears from X to Y\n+ over the period from X to Y\n+ over a period of 17 years\n+ during the researched/ observed period\n+ at the beginning/ end of the period shown\nDịch đại ý\n+ trong khoảng thời gian giữa X và Y (năm X và Y)\n+ giữa X và Y\n+ từ X đến Y\n+ trong những năm 1950\n+ trong vòng 5 năm từ X đến Y\n+ trong khoảng thời gian từ X đến Y\n+ qua 17 năm\n+ trong thời gian nghiên cứu/ quan sát\n+ giai đoạn đầu/ cuối\n\nExample: (bổ sung ví dụ)\n+ In contrast, the divorce rate peaked in 1980, at nearly 1.5 million divorces, before falling (back)\nto 1 million at the end of the period.\n+ The bar chart compares the cost of an average house in five major cities over a period of 13\nyears from 1989.\n+ London experienced by far the greatest changes in house prices over the 13-year period.\n+ The First World War took place between 1914 and 1918.\n+ During the 1950s, the US economy quickly developed, making it the biggest economy in the\nworld.\n+ Within 6 years from 1920 to 1926, hundreds of factories were established.\n+ Many schools were founded over a period of 25 years from 1900 to 1925.\n+ During the period shown in the graph, the quantity of ice cream consumed in Italy fell by about\n25%.\nDịch đại ý\nVí dụ\n+ Ngược lại, tỉ lệ li hôn cao nhất vào năm 1980, gần 1.5 triệu vụ li hôn, trước khi giảm xuống còn\n1 triệu vào giai đoạn cuối.\n+ Biểu đồ cột so sánh chi phí nhà ở tại 5 thành phố lớn trong thời gian 13 năm kể từ năm 1989.\n+ London đã trải qua những thay đổi lớn nhất về giá nhà trong khoảng 13 năm cho tới nay.\n+ Thế chiến thứ nhất diễn ra từ năm 1914 đến 1918.\n+ Trong những năm 1950, kinh tế Hoa Kỳ phát triển nhanh chóng, trở thành nền kinh tế lớn nhất\nthế giới.\n+ Trong vòng 6 năm kể từ 1920 đến 1926, hàng trăm nhà máy đã được thành lập.\n+ Rất nhiều trường học được sáng lập trong khoảng thời gian 25 năm từ 1900 đến 1925.\n+ Trong khoảng thời gian được thể hiện trên biểu đồ, số lượng kem được tiêu thụ tại Ý đã giảm\nkhoảng 25%.\n\n- Age group\n+ between X and Y years old\n+ X - to Y-year-olds\n+ X - to Y-year-old students\n+ people (who are) aged X to Y.\n+ people who fall into the X to Y age group\n+ people who belong to the X to Y age group\n+ in their forties (40 – 49 years old)\nDịch đại ý\n+ giữa X và Y tuổi\n+ X- Y tuổi\n+ những học sinh X –Y tuổi\n+ những người có tuổi từ X đến y\n+ những người rơi vào nhóm tuổi từ X đến Y\n+ những người thuộc nhóm tuổi X đến Y\n+ ở độ tuổi 40 (40-49 tuổi)\n- Old people: the elderly = elderly people = senior citizens\n- Young people: the young = teenagers = youngsters\n- Middle aged people = people aged 40 to 60\n- People in early adulhood = people who fall into 20 to 40 age group\nDịch đại ý\n- Người già: người già = cư dân cao tuổi\n- Người trẻ: người trẻ = thanh niên\n- Người trung niên = những người có tuổi 40 – 60\n- Người trẻ = những người có tuổi từ 20 – 40.\nExample:\n+ 12% of those aged between 14 and 16 years old were current smokers.\n+ There was a fall in the number of 16-19 year olds studying in higher education in Greece.\n+ The majority of students aged 16 to 18 were doing vocational courses.\n+ People in their forties went to the cinema more frequently than elderly people.\n+ While 60% of people who fell into the 30-50 age group owned at least one car, this proportion\nfell to 40% among those who belonged to the 50-60 age group.\n+ The period between 1980 and 1990 saw a dramatic increase in the number of youngsters and\npeople in early adulthood who had motorbikes.\n\n- Spending\n+ Noun: Spending = expenditure/ spender = consumer\n+ Verb (active form): spend = use one’s money\n+ Verb (passive form): be spent on = be allocated for = be used for = be expended = be paid out\nfor\nDịch đại ý\n- Việc chi tiêu\n+ Danh từ: spending = expenditure/ người chi tiêu = người tiêu dùng\n+ Động từ (dạng chủ động): chi tiêu = dùng tiền của ai\n+ Động từ (dạng bị động): được chi tiêu cho cái gì = được phân bổ cho = được dùng cho = được\ntrả cho\nExample:\n+ Around $800 per person was spent on IELTS books by Vietnamese consumers in 2017.\n+ Germans were the lowest overall spenders, with roughly the same figures (just under £150,000)\nfor each of the six products.\n+ Spending on IELTS books increased dramatically to $800 in 2017.\n+ Among US consumers, in 1990 $1 billion was spent on clothes, while the expenditure on\nholidays was almost double this figure.\n+ Almost half of government spending was allocated for health and education.\nDịch đại ý\nVí dụ\n+ Khoảng 800$/ người được người tiêu dùng Việt Nam chi tiêu cho sách IELTS năm 2017.\n+ Người Đức là những người chi tiêu ít nhất tổng thể, với số liệu gần như giống nhau (duoiws\n150000 bảng) cho mỗi sản phẩm trong số 6 sản phẩm.\n+ Chi tiêu cho sách IELTS đã tăng lên đáng kể, lên tới 800$ năm 2017.\n+ Với người tiêu dùng Mỹ, năm 1990 có 1 tỉ đô được chi tiêu cho quần áo, trong khi tiêu dùng cho\ncác kỳ nghỉ gần như gấp đôi số liệu này.\n\n- Consumption\n+ Noun: X consumption = X use/ the amount of X used/ consumed\n+ Verb: consume = use\nExample:\n+ The charts compare the amount of water used for agriculture, industry and homes around the\nworld, and water use in Brazil and the Democratic Republic of Congo.\n+ We can also see that water consumption was considerably higher in Brazil than in the Congo.\n+ The amount/The quantity of ice cream consumed fell from 5000 litres in 2004 to 3750 litres in\n2007.\nDịch đại ý\n- Tiêu dùng\n+ Danh từ: Tiêu dùng cho X = Việc sử X/ Lượng X được dùng/ tiêu thụ\n+ Động từ: Dùng = tiêu thụ\nVí dụ\n+ Các biểu đồ trên so sánh lượng nước được sử dụng cho nông nghiệp, công nghiệp và hộ gia đình\ntrên khắp thế giới, và việc sử dụng nước tại Brazil và Cộng hòa dân chủ Congo.\n+ Chúng ta có thể thấy rằng việc tiêu thụ nước tại Brazil cao hơn đáng kể so với Congo.\n+ Lượng kem được tiêu thụ giảm từ 5000l năm 2004 xuống còn 3750l năm 2007.\n\n- Internet usage\n+ Noun: Internet usage\n+ the population who used the Internet = people who used the Internet = people using the Internet\n= people who had access to the Internet = people accessing the Internet = Internet users\n+ Verb: use = access = connected to\nDịch đại ý\n- Việc sử dụng Internet\n+ Danh từ: sử dụng Internet\n+ dân số sử dụng Internet = người dân sử dụng Internet = người có kết nối với Internet = người sử\ndụng Internet\n+ Động từ: dùng = kết nối = kết nối với\nExample:\n+ Almost 100% of Canadians used the Internet, compared to about 80% of Americans and only\n40% of Mexicans.\n+ Overall, a much larger percentage of Canadians and Americans had access to the Internet in\ncomparison with Mexicans, and Canada experienced the fastest growth in Internet usage.\n+ 50% of people using the Internet in the US are teenagers.\n+ The number of Internet users rose sharply in Vietnam after 2002.\n+ China witnessed an incredible growth in Internet usage over a period of 10 years.\n+ The chart shows that in 2002, 50 million people had access to the Internet in Russia, compared\nwith 70 million ten years later.\nDịch đại ý\nVí dụ\n+ Gần 100% người Canada sử dụng Internet, so với khoảng 80% người Mỹ và chỉ khoảng 40%\nngười Mexico.\n+ Nhìn chung, phần trăm người Canada và Mỹ có kết nối với Internet lớn hơn rất nhiều so với\nngười Mexico, và Canada có sự tăng trưởng nhanh nhất trong việc dùng Internet.\n+ 50% những người sử dụng Internet tại Mỹ là thanh thiếu niên.\n+ Số lượng người dùng Internet tại Việt Nam tăng đáng kể sau năm 2002.\n+ Trung Quốc đã chứng kiến sự phát triển Internet hó tính trong khoảng thời gian 10 năm.\n+ Biểu đồ cho thấy trong năm 2002, 50 triệu người tại Nga đã có kết nối với Internet, so với 70\ntriệu vào 10 năm sau.\n\n- Production\n+ Noun: production, manufacture, generation\n+ the amount of X produced/ the amount of X made by…/ the amount of X manufactured/the\nquantity of energy generated/the quantity of electricity generated\n+ Verb: to produce = to make = to manufacture = to generate (electricity/energy)\nDịch đại ý\n- Sự sản xuất\n+ Danh từ: sự sản xuất, tạo ra\n+ lượng X được sản xuất/ làm ra bởi\n+ Động từ: sản xuất = làm ra = tạo ra (điện, năng lượng)\nExample: : (bổ sung ví dụ)\n+ Total electricity production/generation increased dramatically from 1980 to 2000 in both\nAustralia and France.\n+ The pie charts compare the amount of electricity produced/generated using five different\nsources of fuel in two countries over two separate years.\n+ The amount of rice produced in Thailand increased by 25%.\n+ The amount of leather manufactured in the Dominican Republic increased between 1970 and\n1975.\n+ No one can predict the the number of trainers that will made by China this year.\nDịch đại ý\nVí dụ\n+ Tổng lượng sản xuất điện tăng đáng kể tại cả Pháp và Úc từ 1980 đến 2000.\n+ Các biểu đồ hình tròn so sánh lượng điện được sản xuất nhờ việc sử dụng 5 nguồn nhiên liệu\nkhác nhau tại 2 quốc gia trong 2 năm riêng biệt.\n+ Lượng gạo được sản xuất tại Thái Lan đã tăng 25%.\n+ Lượng da được sản xuất tại Cộng hòa Dominic đã tăng từ năm 1970 đến năm 1975.\n+ Không ai có thể dự đoán được số máy bay được sản xuất bởi Trung Quốc năm nay.\n\n- Sales\n+ Noun: sales = turnover\n+ Verb: earn = obtain = gain = make\nDịch đại ý\n- Doanh thu\n+ Danh từ: doanh thu\n+ Động từ: kiếm được = đạt được = tạo ra\nExample: :\n+ We can see from the chart that turnover from cars increased hardly the turnover of jeans in\nSeptember totalled $100,000 and sales then increased to reach a peak of $200,000 in December.\nover the period shown\n+ They can obtain greater profits if they how to connect with customers In 2010, Company A\nobtained profits of $5 million, whereas Company B made profits of only $1 million in the same\nyear.\n+ The store gained a greater turnover after 7 years of conducting business Company X had a\nhigher turnover than Company Y.\n+ Shoe sales dropped by 12% after the new tax were introduced Earnings from sales of shoes\nwere the same as those from sales of jeans, at $5000 in 2015.\n+ Company A is predicted to earn $4000 next year, a gain of $1000 on the turnover for this year.\nDịch đại ý\nVí dụ\n+ Từ biểu đồ, ta có thể thấy rằng doanh thu của quần Jeans trong tháng 9 đạt tổng là 100000 và\ndoanh thu sau đó đã tăng lên và đạt đỉnh 200000 vào tháng 12.\n+ Năm 2010, Công ty A đạt được lợi nhuận 5 triệu, trong khi cùng năm đó công ty B tạo ra lợi\nnhuận chỉ 1 triệu đô.\n+ Lợi nhuận có được từ việc bán giày bằng với tiền kiếm được từ bán jeans, đều là 5000$ năm\n2015.\n+ Công ty A được dự đoán sẽ kiếm được 4000$ vào năm sau, so với doanh thu 1000$ cho năm\nnay.\n\n- Poverty\n+ Noun: Poverty rate = level of poverty = poverty level\n+ Noun: poor people = the poor = people who live in poverty = people who live under the poverty\nline\nDịch đại ý\n+ Danh từ: tỉ lệ nghèo = mức nghèo\n+ Danh từ: người nghèo = người sống trong sự nghèo khổ = người sống trong nỗi nghèo\nExample: :\n+ Overall, 11% of Australians, or 1,837,000 people, were living in poverty in 1999.\n+ It is noticeable that levels of poverty were higher for single people than for couples.\n+ The number of poor people in the UK fell by 50,000 between 2012 and 2013.\n+ The percentage of the poor who were aged over 70 remained at 3% between 2003 and 2008.\n+ While the poverty rate fell in the UK during the period shown, it rose in France and Italy.\n+ The graph compares the level of poverty among the elderly in four Asian countries.\nDịch đại ý\nVí dụ\n+ Nhìn chung, 11% người Úc, tức 1837000 người, đang sống trong nghèo khổ vào năm 1999.\n+ Đáng chú ý là mức nghèo của người độc thân cao hơn các cặp đôi.\n+ Số lượng người nghèo tại A giảm 50000 người từ năm 2012 đến 2013.\n+ Phần trăm người nghèo trên 70 tuổi vẫn giữ ở mức 3% trong năm 2003 đến 2008.\n+ Trong khi tỉ lệ nghèo tại Mỹ giảm trong thời gian được thể hiện trên biểu đồ, tỉ lệ này lại tăng\ntại Pháp và Ý.\n+ Biểu đồ so sánh mức nghèo của người già của 4 quốc gia châu Á.\n- Unemployment\n+ Noun: people who were unemployed = people who were jobless = people without a job = the\nunemployed = the jobless\n+ Noun: level(s) of unemployment = unemployment rate\nDịch đại ý\n- Thất nghiệp\n+ Danh từ: những người thất nghiệp = người không có việc\n+ Danh từ: mức độ thất nghiệp = tỉ lệ thất nghiệp\nExample:\n+ The percentage of people without a job in Vietnam was around 18% in 2015.\n+ The level of unemployment increased among graduates in the arts, but fell among science\ngraduates.\n+ The table compares the numbers of the unemployed from 2002 to 2005 in six European\ncountries.\n+ The jobless total decreased between 1990 and 2010 in the USA.\n+ Unemployment rates increased dramatically during the period shown in the chart.\nDịch đại ý\nVí dụ\n+ Tỉ lệ những người không có việc làm ở VN là khoảng 18% vào năm 2015.\n+ Tỉ lệ thất nghiệp của người học ngành nghệ thuật tăng, nhưng tỉ lệ này của những người học các\nngành khoa học lại giảm.\n+ Bảng số liệu so sánh số lượng người thất nghiệp từ năm 2002 đến năm 2004 tại 6 nước châu Âu.\n+ Tổng lượng người thất nghiệp tại Mỹ đã giảm trong khoảng thời gian từ năm 1990 và 2010.\n+ Tỉ lệ thất nghiệp tăng đáng kể trong khoảng thời gian được thể hiện trong biểu đồ.\n\n- Transportation\n+ Noun: car ownership\n+ people who have cars/ people who own a car\n+ people who use cars = people driving to work = people who commute by car = people who\ntravel by car = car users = people with cars\nDịch đại ý\n- Phương tiện giao thông\n+ Danh từ: việc sở hữu xe ô tô\n+ những người có xe ô tô/ những người sở hữu một chiếc xe\n+ Người sử dụng ô tô = người lái xe đi làm = người đi làm bằng xe ô tô = người di chuyển bằng\nxe ô tô = người sử dụng ô tô\nExample:\n+ The number of people who commute by car rose slighty in the next 3 years.\n+ The graph illustrates that car ownership in Vietnam increased greatly from 1980 to 2005.\n+ According to the table, the proportion of people who have cars is significantly higher in India\nthan in China.\nDịch đại ý\nVí dụ\n+ Số lượng người đi làm bằng ô tô tăng nhẹ trong 3 năm tiếp theo\n+ Biểu đồ minh họa việc sở hữu xe ô tô tại Việt Nam đã tăng lên đáng kể từ năm 1980 đến 2005.\n+ Theo như bảng số liệu, tỉ lệ người có xe ô tô tại Ấn Độ cao hơn rất nhiều so với Trung Quốc.",
+    "sections": [
+      {
+        "content": "2. Particular words",
+        "origin_type": "original_source",
+        "section_id": "S1",
+        "title": "General Overview"
+      },
+      {
+        "content": "+ during the period between X and Y\n+ between X and Y\n+ from X to Y\n+ during the 1950s\n+ within five fears from X to Y\n+ over the period from X to Y\n+ over a period of 17 years\n+ during the researched/ observed period\n+ at the beginning/ end of the period shown\nDịch đại ý\n+ trong khoảng thời gian giữa X và Y (năm X và Y)\n+ giữa X và Y\n+ từ X đến Y\n+ trong những năm 1950\n+ trong vòng 5 năm từ X đến Y\n+ trong khoảng thời gian từ X đến Y\n+ qua 17 năm\n+ trong thời gian nghiên cứu/ quan sát\n+ giai đoạn đầu/ cuối\nExample: (bổ sung ví dụ)\n+ In contrast, the divorce rate peaked in 1980, at nearly 1.5 million divorces, before falling (back) to 1 million at the end of the period.\n+ The bar chart compares the cost of an average house in five major cities over a period of 13 years from 1989.\n+ London experienced by far the greatest changes in house prices over the 13-year period.\n+ The First World War took place between 1914 and 1918.\n+ During the 1950s, the US economy quickly developed, making it the biggest economy in the world.\n+ Within 6 years from 1920 to 1926, hundreds of factories were established.\n+ Many schools were founded over a period of 25 years from 1900 to 1925.\n+ During the period shown in the graph, the quantity of ice cream consumed in Italy fell by about 25%.\nDịch đại ý\nVí dụ\n+ Ngược lại, tỉ lệ li hôn cao nhất vào năm 1980, gần 1.5 triệu vụ li hôn, trước khi giảm xuống còn 1 triệu vào giai đoạn cuối.\n+ Biểu đồ cột so sánh chi phí nhà ở tại 5 thành phố lớn trong thời gian 13 năm kể từ năm 1989.\n+ London đã trải qua những thay đổi lớn nhất về giá nhà trong khoảng 13 năm cho tới nay.\n+ Thế chiến thứ nhất diễn ra từ năm 1914 đến 1918.\n+ Trong những năm 1950, kinh tế Hoa Kỳ phát triển nhanh chóng, trở thành nền kinh tế lớn nhất thế giới.\n+ Trong vòng 6 năm kể từ 1920 đến 1926, hàng trăm nhà máy đã được thành lập.\n+ Rất nhiều trường học được sáng lập trong khoảng thời gian 25 năm từ 1900 đến 1925.\n+ Trong khoảng thời gian được thể hiện trên biểu đồ, số lượng kem được tiêu thụ tại Ý đã giảm khoảng 25%.",
+        "origin_type": "original_source",
+        "section_id": "S2",
+        "title": "A period of time"
+      },
+      {
+        "content": "+ between X and Y years old\n+ X - to Y-year-olds\n+ X - to Y-year-old students\n+ people (who are) aged X to Y.\n+ people who fall into the X to Y age group\n+ people who belong to the X to Y age group\n+ in their forties (40 – 49 years old)\nDịch đại ý\n+ giữa X và Y tuổi\n+ X- Y tuổi\n+ những học sinh X –Y tuổi\n+ những người có tuổi từ X đến y\n+ những người rơi vào nhóm tuổi từ X đến Y\n+ những người thuộc nhóm tuổi X đến Y\n+ ở độ tuổi 40 (40-49 tuổi)\n- Old people: the elderly = elderly people = senior citizens\n- Young people: the young = teenagers = youngsters\n- Middle aged people = people aged 40 to 60\n- People in early adulhood = people who fall into 20 to 40 age group\nDịch đại ý\n- Người già: người già = cư dân cao tuổi\n- Người trẻ: người trẻ = thanh niên\n- Người trung niên = những người có tuổi 40 – 60\n- Người trẻ = những người có tuổi từ 20 – 40.\nExample:\n+ 12% of those aged between 14 and 16 years old were current smokers.\n+ There was a fall in the number of 16-19 year olds studying in higher education in Greece.\n+ The majority of students aged 16 to 18 were doing vocational courses.\n+ People in their forties went to the cinema more frequently than elderly people.\n+ While 60% of people who fell into the 30-50 age group owned at least one car, this proportion fell to 40% among those who belonged to the 50-60 age group.\n+ The period between 1980 and 1990 saw a dramatic increase in the number of youngsters and people in early adulthood who had motorbikes.",
+        "origin_type": "original_source",
+        "section_id": "S3",
+        "title": "Age group"
+      },
+      {
+        "content": "+ Noun: Spending = expenditure/ spender = consumer\n+ Verb (active form): spend = use one’s money\n+ Verb (passive form): be spent on = be allocated for = be used for = be expended = be paid out for\nDịch đại ý\n- Việc chi tiêu\n+ Danh từ: spending = expenditure/ người chi tiêu = người tiêu dùng\n+ Động từ (dạng chủ động): chi tiêu = dùng tiền của ai\n+ Động từ (dạng bị động): được chi tiêu cho cái gì = được phân bổ cho = được dùng cho = được trả cho\nExample:\n+ Around $800 per person was spent on IELTS books by Vietnamese consumers in 2017.\n+ Germans were the lowest overall spenders, with roughly the same figures (just under £150,000) for each of the six products.\n+ Spending on IELTS books increased dramatically to $800 in 2017.\n+ Among US consumers, in 1990 $1 billion was spent on clothes, while the expenditure on holidays was almost double this figure.\n+ Almost half of government spending was allocated for health and education.\nDịch đại ý\nVí dụ\n+ Khoảng 800$/ người được người tiêu dùng Việt Nam chi tiêu cho sách IELTS năm 2017.\n+ Người Đức là những người chi tiêu ít nhất tổng thể, với số liệu gần như giống nhau (duoiws 150000 bảng) cho mỗi sản phẩm trong số 6 sản phẩm.\n+ Chi tiêu cho sách IELTS đã tăng lên đáng kể, lên tới 800$ năm 2017.\n+ Với người tiêu dùng Mỹ, năm 1990 có 1 tỉ đô được chi tiêu cho quần áo, trong khi tiêu dùng cho các kỳ nghỉ gần như gấp đôi số liệu này.",
+        "origin_type": "original_source",
+        "section_id": "S4",
+        "title": "Spending"
+      },
+      {
+        "content": "+ Noun: X consumption = X use/ the amount of X used/ consumed\n+ Verb: consume = use\nExample:\n+ The charts compare the amount of water used for agriculture, industry and homes around the world, and water use in Brazil and the Democratic Republic of Congo.\n+ We can also see that water consumption was considerably higher in Brazil than in the Congo.\n+ The amount/The quantity of ice cream consumed fell from 5000 litres in 2004 to 3750 litres in 2007.\nDịch đại ý\n- Tiêu dùng\n+ Danh từ: Tiêu dùng cho X = Việc sử X/ Lượng X được dùng/ tiêu thụ\n+ Động từ: Dùng = tiêu thụ\nVí dụ\n+ Các biểu đồ trên so sánh lượng nước được sử dụng cho nông nghiệp, công nghiệp và hộ gia đình trên khắp thế giới, và việc sử dụng nước tại Brazil và Cộng hòa dân chủ Congo.\n+ Chúng ta có thể thấy rằng việc tiêu thụ nước tại Brazil cao hơn đáng kể so với Congo.\n+ Lượng kem được tiêu thụ giảm từ 5000l năm 2004 xuống còn 3750l năm 2007.",
+        "origin_type": "original_source",
+        "section_id": "S5",
+        "title": "Consumption"
+      },
+      {
+        "content": "+ Noun: Internet usage\n+ the population who used the Internet = people who used the Internet = people using the Internet = people who had access to the Internet = people accessing the Internet = Internet users\n+ Verb: use = access = connected to\nDịch đại ý\n- Việc sử dụng Internet\n+ Danh từ: sử dụng Internet\n+ dân số sử dụng Internet = người dân sử dụng Internet = người có kết nối với Internet = người sử dụng Internet\n+ Động từ: dùng = kết nối = kết nối với\nExample:\n+ Almost 100% of Canadians used the Internet, compared to about 80% of Americans and only 40% of Mexicans.\n+ Overall, a much larger percentage of Canadians and Americans had access to the Internet in comparison with Mexicans, and Canada experienced the fastest growth in Internet usage.\n+ 50% of people using the Internet in the US are teenagers.\n+ The number of Internet users rose sharply in Vietnam after 2002.\n+ China witnessed an incredible growth in Internet usage over a period of 10 years.\n+ The chart shows that in 2002, 50 million people had access to the Internet in Russia, compared with 70 million ten years later.\nDịch đại ý\nVí dụ\n+ Gần 100% người Canada sử dụng Internet, so với khoảng 80% người Mỹ và chỉ khoảng 40% người Mexico.\n+ Nhìn chung, phần trăm người Canada và Mỹ có kết nối với Internet lớn hơn rất nhiều so với người Mexico, và Canada có sự tăng trưởng nhanh nhất trong việc dùng Internet.\n+ 50% những người sử dụng Internet tại Mỹ là thanh thiếu niên.\n+ Số lượng người dùng Internet tại Việt Nam tăng đáng kể sau năm 2002.\n+ Trung Quốc đã chứng kiến sự phát triển Internet hó tính trong khoảng thời gian 10 năm.\n+ Biểu đồ cho thấy trong năm 2002, 50 triệu người tại Nga đã có kết nối với Internet, so với 70 triệu vào 10 năm sau.",
+        "origin_type": "original_source",
+        "section_id": "S6",
+        "title": "Internet usage"
+      },
+      {
+        "content": "+ Noun: production, manufacture, generation\n+ the amount of X produced/ the amount of X made by…/ the amount of X manufactured/the quantity of energy generated/the quantity of electricity generated\n+ Verb: to produce = to make = to manufacture = to generate (electricity/energy)\nDịch đại ý\n- Sự sản xuất\n+ Danh từ: sự sản xuất, tạo ra\n+ lượng X được sản xuất/ làm ra bởi\n+ Động từ: sản xuất = làm ra = tạo ra (điện, năng lượng)\nExample: : (bổ sung ví dụ)\n+ Total electricity production/generation increased dramatically from 1980 to 2000 in both Australia and France.\n+ The pie charts compare the amount of electricity produced/generated using five different sources of fuel in two countries over two separate years.\n+ The amount of rice produced in Thailand increased by 25%.\n+ The amount of leather manufactured in the Dominican Republic increased between 1970 and 1975.\n+ No one can predict the the number of trainers that will made by China this year.\nDịch đại ý\nVí dụ\n+ Tổng lượng sản xuất điện tăng đáng kể tại cả Pháp và Úc từ 1980 đến 2000.\n+ Các biểu đồ hình tròn so sánh lượng điện được sản xuất nhờ việc sử dụng 5 nguồn nhiên liệu khác nhau tại 2 quốc gia trong 2 năm riêng biệt.\n+ Lượng gạo được sản xuất tại Thái Lan đã tăng 25%.\n+ Lượng da được sản xuất tại Cộng hòa Dominic đã tăng từ năm 1970 đến năm 1975.\n+ Không ai có thể dự đoán được số máy bay được sản xuất bởi Trung Quốc năm nay.",
+        "origin_type": "original_source",
+        "section_id": "S7",
+        "title": "Production"
+      },
+      {
+        "content": "+ Noun: sales = turnover\n+ Verb: earn = obtain = gain = make\nDịch đại ý\n- Doanh thu\n+ Danh từ: doanh thu\n+ Động từ: kiếm được = đạt được = tạo ra\nExample: :\n+ We can see from the chart that turnover from cars increased hardly the turnover of jeans in September totalled $100,000 and sales then increased to reach a peak of $200,000 in December. over the period shown\n+ They can obtain greater profits if they how to connect with customers In 2010, Company A obtained profits of $5 million, whereas Company B made profits of only $1 million in the same year.\n+ The store gained a greater turnover after 7 years of conducting business Company X had a higher turnover than Company Y.\n+ Shoe sales dropped by 12% after the new tax were introduced Earnings from sales of shoes were the same as those from sales of jeans, at $5000 in 2015.\n+ Company A is predicted to earn $4000 next year, a gain of $1000 on the turnover for this year.\nDịch đại ý\nVí dụ\n+ Từ biểu đồ, ta có thể thấy rằng doanh thu của quần Jeans trong tháng 9 đạt tổng là 100000 và doanh thu sau đó đã tăng lên và đạt đỉnh 200000 vào tháng 12.\n+ Năm 2010, Công ty A đạt được lợi nhuận 5 triệu, trong khi cùng năm đó công ty B tạo ra lợi nhuận chỉ 1 triệu đô.\n+ Lợi nhuận có được từ việc bán giày bằng với tiền kiếm được từ bán jeans, đều là 5000$ năm 2015.\n+ Công ty A được dự đoán sẽ kiếm được 4000$ vào năm sau, so với doanh thu 1000$ cho năm nay.",
+        "origin_type": "original_source",
+        "section_id": "S8",
+        "title": "Sales"
+      },
+      {
+        "content": "+ Noun: Poverty rate = level of poverty = poverty level\n+ Noun: poor people = the poor = people who live in poverty = people who live under the poverty line\nDịch đại ý\n+ Danh từ: tỉ lệ nghèo = mức nghèo\n+ Danh từ: người nghèo = người sống trong sự nghèo khổ = người sống trong nỗi nghèo\nExample: :\n+ Overall, 11% of Australians, or 1,837,000 people, were living in poverty in 1999.\n+ It is noticeable that levels of poverty were higher for single people than for couples.\n+ The number of poor people in the UK fell by 50,000 between 2012 and 2013.\n+ The percentage of the poor who were aged over 70 remained at 3% between 2003 and 2008.\n+ While the poverty rate fell in the UK during the period shown, it rose in France and Italy.\n+ The graph compares the level of poverty among the elderly in four Asian countries.\nDịch đại ý\nVí dụ\n+ Nhìn chung, 11% người Úc, tức 1837000 người, đang sống trong nghèo khổ vào năm 1999.\n+ Đáng chú ý là mức nghèo của người độc thân cao hơn các cặp đôi.\n+ Số lượng người nghèo tại A giảm 50000 người từ năm 2012 đến 2013.\n+ Phần trăm người nghèo trên 70 tuổi vẫn giữ ở mức 3% trong năm 2003 đến 2008.\n+ Trong khi tỉ lệ nghèo tại Mỹ giảm trong thời gian được thể hiện trên biểu đồ, tỉ lệ này lại tăng tại Pháp và Ý.\n+ Biểu đồ so sánh mức nghèo của người già của 4 quốc gia châu Á.",
+        "origin_type": "original_source",
+        "section_id": "S9",
+        "title": "Poverty"
+      },
+      {
+        "content": "+ Noun: people who were unemployed = people who were jobless = people without a job = the unemployed = the jobless\n+ Noun: level(s) of unemployment = unemployment rate\nDịch đại ý\n- Thất nghiệp\n+ Danh từ: những người thất nghiệp = người không có việc\n+ Danh từ: mức độ thất nghiệp = tỉ lệ thất nghiệp\nExample:\n+ The percentage of people without a job in Vietnam was around 18% in 2015.\n+ The level of unemployment increased among graduates in the arts, but fell among science graduates.\n+ The table compares the numbers of the unemployed from 2002 to 2005 in six European countries.\n+ The jobless total decreased between 1990 and 2010 in the USA.\n+ Unemployment rates increased dramatically during the period shown in the chart.\nDịch đại ý\nVí dụ\n+ Tỉ lệ những người không có việc làm ở VN là khoảng 18% vào năm 2015.\n+ Tỉ lệ thất nghiệp của người học ngành nghệ thuật tăng, nhưng tỉ lệ này của những người học các ngành khoa học lại giảm.\n+ Bảng số liệu so sánh số lượng người thất nghiệp từ năm 2002 đến năm 2004 tại 6 nước châu Âu.\n+ Tổng lượng người thất nghiệp tại Mỹ đã giảm trong khoảng thời gian từ năm 1990 và 2010.\n+ Tỉ lệ thất nghiệp tăng đáng kể trong khoảng thời gian được thể hiện trong biểu đồ.",
+        "origin_type": "original_source",
+        "section_id": "S10",
+        "title": "Unemployment"
+      },
+      {
+        "content": "+ Noun: car ownership\n+ people who have cars/ people who own a car\n+ people who use cars = people driving to work = people who commute by car = people who travel by car = car users = people with cars\nDịch đại ý\n- Phương tiện giao thông\n+ Danh từ: việc sở hữu xe ô tô\n+ những người có xe ô tô/ những người sở hữu một chiếc xe\n+ Người sử dụng ô tô = người lái xe đi làm = người đi làm bằng xe ô tô = người di chuyển bằng xe ô tô = người sử dụng ô tô\nExample:\n+ The number of people who commute by car rose slighty in the next 3 years.\n+ The graph illustrates that car ownership in Vietnam increased greatly from 1980 to 2005.\n+ According to the table, the proportion of people who have cars is significantly higher in India than in China.\nDịch đại ý\nVí dụ\n+ Số lượng người đi làm bằng ô tô tăng nhẹ trong 3 năm tiếp theo\n+ Biểu đồ minh họa việc sở hữu xe ô tô tại Việt Nam đã tăng lên đáng kể từ năm 1980 đến 2005.\n+ Theo như bảng số liệu, tỉ lệ người có xe ô tô tại Ấn Độ cao hơn rất nhiều so với Trung Quốc.",
+        "origin_type": "original_source",
+        "section_id": "S11",
+        "title": "Transportation"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Production: 'to generate' is specifically scoped to electricity/energy (e.g., 'electricity produced/generated'); 'made' is not universally interchangeable with 'produced' (per NB-PARA-T1-GEN).",
+      "Internet usage: source lists 'Verb: use = access = connected to'; note that 'connected to' requires a linking verb ('be connected to') rather than substituting directly for transitive 'use/access'."
+    ],
+    "structural_patterns": [
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "during the period between X and Y"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "between X and Y"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "from X to Y"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "during the 1950s"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "within five fears from X to Y"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "over the period from X to Y"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "over a period of 17 years"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "during the researched/ observed period"
+      },
+      {
+        "group": "A period of time",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "at the beginning/ end of the period shown"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "between X and Y years old"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "X - to Y-year-olds"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "X - to Y-year-old students"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "people (who are) aged X to Y."
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "people who fall into the X to Y age group"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "people who belong to the X to Y age group"
+      },
+      {
+        "group": "Age group",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "in their forties (40 – 49 years old)"
+      },
+      {
+        "group": "Internet usage",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "Noun: Internet usage"
+      },
+      {
+        "group": "Production",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "Noun: production, manufacture, generation"
+      },
+      {
+        "group": "Transportation",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "Noun: car ownership"
+      }
+    ]
+  },
+  "title": "Task 1 Paraphrasing: Key Expression Groups",
+  "topics": [
+    "academic_language",
+    "business_and_economy",
+    "transport_and_travel"
+  ],
+  "tutor_notes": [
+    {
+      "note": "Distinguish lexical substitution (swapping headwords/collocations within the same syntactic slot) from grammatical transformation (changing subject framing, voice, clause reduction, or nominalisation) before combining them into sentence-level paraphrases.",
+      "origin_type": "tutor_generated"
+    }
+  ],
+  "unit_key": "NB-PARA-T1-WORDS",
+  "unit_number": "NB-PARA-T1-WORDS"
+}

@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "98a5efd8d0b999ead693a4b66fd5c0383fb2cf5c3ada76b171ec75219bf4e9b5",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1190, 1949, 4620, 2083], \"page\": 54}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-03-RD02-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "revitalized interest in scientific knowledge.",
+    "B": "enabled maps to be produced more cheaply.",
+    "C": "changed the approach to mapmaking.",
+    "D": "ensured that the work of Ptolemy was continued."
+  },
+  "passage_id": "PASSAGE-VOL02-03-RD02",
+  "prompt_text": "The invention of the printing press",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-03-RD-017",
+  "question_number": 17,
+  "question_type": "multiple-choice-single"
+}

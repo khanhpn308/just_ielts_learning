@@ -1,0 +1,103 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a0df3a95a019a7a40a5a4eba911045dbd59a665155fea7161306e5113528ae9a",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [742, 1989, 8960, 2986], \"page\": 72}, {\"box\": [750, 3288, 8952, 5031], \"page\": 72}, {\"box\": [710, 5259, 9016, 6427], \"page\": 72}, {\"box\": [750, 6672, 8718, 7670], \"page\": 72}, {\"box\": [750, 7915, 9024, 8912], \"page\": 72}, {\"box\": [750, 895, 9113, 2097], \"page\": 73}, {\"box\": [742, 2348, 8935, 3345], \"page\": 73}, {\"box\": [750, 3590, 8871, 4234], \"page\": 73}, {\"box\": [750, 4479, 8911, 5123], \"page\": 73}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Violins made by long-dead Italian craftsmen from the Cremona region are beautiful works of art, coveted by collectors as well as players. Particularly outstanding violins have reputedly changed hands for over a million pounds. In contrast, fine modern instruments can be bought for under £100. Do such figures really reflect such large differences in quality? After more than a hundred years of vigorous debate, this question remains highly contentious, provoking strongly held but divergent views among musicians, violin makers and scientists alike.\n\nEvery violin, whether a Stradivarius or the cheapest factory- made copy, has a distinctive ‘voice’ of its o. Just as any musician can immediately recognise the difference between Domingo and Pavarotti singing the same operatic aria, so a skilled violinist can distinguish between different qualities in the sound produced by individual Stradivari or Guarneri violins. Individual notes on a single instrument sound different each time they are played, which suggests that the perceived tone of a violin must be related to the overall design of the instrument, rather than the frequencies of particular resonances on it. But although various attempts have been made to analyse such global properties, it is extremely difficult to distinguish between a fine Stradivarius instrument and an indifferent modern copy on the basis of the measured response alone. The ear is a supreme detection device, and a system has yet to be developed which can match the brain’s sophisticated ability to assess complex sounds.\n\nSo how do skilled violinmakers optimise the tone of an instrument during the construction process? They begin by selecting a wood of the highest possible quality for the front and back plates (or parts of the violin), which they test by tapping with a hammer and judging how well it ‘rings’. The next important step is to skillfully carve the plates out of the solid wood, taking great care to get the right degree of arching and variations in thickness. Traditional makers optimise the thickness by testing the ‘feel’ of the plates when they are flexed, and by the sounds produced when they are tapped at different positions with the knuckles.\n\nHowever, in the last 50 years or so a group of violin makers has emerged who have tried to take a more overtly scientific approach to violin making. One common practice they have adopted is to replace the traditional flexing and tapping of plates by controlled measurements. During the carving process, the thinned plates are sprinkled with flakes of glitter and suspended horizontally above a loudspeaker. The glitter forms a pattern each time the loudspeaker excites a resonance. The aim is to interactively ‘tune’ these first few free plate resonances to specified patterns.\n\nUnfortunately, there are very few examples of such measurements for really fine Italian instruments because their owners are naturally reluctant to allow their violins to be taken apart for the sake of science. The few tests that have been performed suggest that the first Italian makers may have tuned the resonant modes of the individual plates - which they could identify as they tapped them - to exact musical intervals. This would be consistent with the prevailing Renaissance view of ‘perfection’, which was measured in terms of numbers and exact ratios. However, there is no historical data to support this case.\n\nAnother factor that affects sound quality is the presence of moisture. To achieve the quality of “vibrancy” in a violin requires high-quality wood with low internal damping. By measuring the pattern of growth-rings in the wood of a Stradivarius, we know that the Italian violin makers sometimes used planks of wood that had only been seasoned for five years. However, such wood is now 300 years old, and the intrinsic internal damping will almost certainly have decreased with time. The age of the wood may therefore automatically contribute to the improved quality of older instruments. This may also explain why the quality of a modern instrument appears to improve in its first few years.\n\nAnother factor thought to account for sound quality is the nature of the varnish used to protect the instrument. One of the most popular theories for well over a century to account for the Stradivarius secret has been that the varnish had some sort of ‘magic’ composition. However, historical research has shown that it was very similar to the varnish used today. So apart from the possibility that the Italian varnish was contaminated with the wings of passing insects and debris from the workshop floor, there is no convincing evidence to support the idea of a secret formula.\n\nOther researchers, meanwhile, have claimed that Stradivarius’s secret was to soak the timber in water, to leach out supposedly harmful chemicals, before it was seasoned. Although this would be consistent with the idea that the masts and cars of recently sunken Venetian war galleys might have been used to make violins, other scientific and historical evidence to support this view is unconvincing.\n\nIn conclusion, science has not provided any convincing evidence to set Cremonese instruments apart from the finest violins made by skilled craftsmen today. Indeed, some leading soloists do occasionally play on modern instruments. However, the foremost soloists - and, not surprisingly, violin dealers, who have a vested interest in maintaining the Cremonese legend of intrinsic superiority - remain utterly unconvinced.",
+  "paragraphs": [
+    {
+      "char_end": 550,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "Violins made by long-dead Italian craftsmen from the Cremona region are beautiful works of art, coveted by collectors as well as players. Particularly outstanding violins have reputedly changed hands for over a million pounds. In contrast, fine modern instruments can be bought for under £100. Do such figures really reflect such large differences in quality? After more than a hundred years of vigorous debate, this question remains highly contentious, provoking strongly held but divergent views among musicians, violin makers and scientists alike."
+    },
+    {
+      "char_end": 1558,
+      "char_start": 552,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "Every violin, whether a Stradivarius or the cheapest factory- made copy, has a distinctive ‘voice’ of its o. Just as any musician can immediately recognise the difference between Domingo and Pavarotti singing the same operatic aria, so a skilled violinist can distinguish between different qualities in the sound produced by individual Stradivari or Guarneri violins. Individual notes on a single instrument sound different each time they are played, which suggests that the perceived tone of a violin must be related to the overall design of the instrument, rather than the frequencies of particular resonances on it. But although various attempts have been made to analyse such global properties, it is extremely difficult to distinguish between a fine Stradivarius instrument and an indifferent modern copy on the basis of the measured response alone. The ear is a supreme detection device, and a system has yet to be developed which can match the brain’s sophisticated ability to assess complex sounds."
+    },
+    {
+      "char_end": 2204,
+      "char_start": 1560,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "So how do skilled violinmakers optimise the tone of an instrument during the construction process? They begin by selecting a wood of the highest possible quality for the front and back plates (or parts of the violin), which they test by tapping with a hammer and judging how well it ‘rings’. The next important step is to skillfully carve the plates out of the solid wood, taking great care to get the right degree of arching and variations in thickness. Traditional makers optimise the thickness by testing the ‘feel’ of the plates when they are flexed, and by the sounds produced when they are tapped at different positions with the knuckles."
+    },
+    {
+      "char_end": 2783,
+      "char_start": 2206,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "However, in the last 50 years or so a group of violin makers has emerged who have tried to take a more overtly scientific approach to violin making. One common practice they have adopted is to replace the traditional flexing and tapping of plates by controlled measurements. During the carving process, the thinned plates are sprinkled with flakes of glitter and suspended horizontally above a loudspeaker. The glitter forms a pattern each time the loudspeaker excites a resonance. The aim is to interactively ‘tune’ these first few free plate resonances to specified patterns."
+    },
+    {
+      "char_end": 3404,
+      "char_start": 2785,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "Unfortunately, there are very few examples of such measurements for really fine Italian instruments because their owners are naturally reluctant to allow their violins to be taken apart for the sake of science. The few tests that have been performed suggest that the first Italian makers may have tuned the resonant modes of the individual plates - which they could identify as they tapped them - to exact musical intervals. This would be consistent with the prevailing Renaissance view of ‘perfection’, which was measured in terms of numbers and exact ratios. However, there is no historical data to support this case."
+    },
+    {
+      "char_end": 4097,
+      "char_start": 3406,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "Another factor that affects sound quality is the presence of moisture. To achieve the quality of “vibrancy” in a violin requires high-quality wood with low internal damping. By measuring the pattern of growth-rings in the wood of a Stradivarius, we know that the Italian violin makers sometimes used planks of wood that had only been seasoned for five years. However, such wood is now 300 years old, and the intrinsic internal damping will almost certainly have decreased with time. The age of the wood may therefore automatically contribute to the improved quality of older instruments. This may also explain why the quality of a modern instrument appears to improve in its first few years."
+    },
+    {
+      "char_end": 4677,
+      "char_start": 4099,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "Another factor thought to account for sound quality is the nature of the varnish used to protect the instrument. One of the most popular theories for well over a century to account for the Stradivarius secret has been that the varnish had some sort of ‘magic’ composition. However, historical research has shown that it was very similar to the varnish used today. So apart from the possibility that the Italian varnish was contaminated with the wings of passing insects and debris from the workshop floor, there is no convincing evidence to support the idea of a secret formula."
+    },
+    {
+      "char_end": 5077,
+      "char_start": 4679,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "Other researchers, meanwhile, have claimed that Stradivarius’s secret was to soak the timber in water, to leach out supposedly harmful chemicals, before it was seasoned. Although this would be consistent with the idea that the masts and cars of recently sunken Venetian war galleys might have been used to make violins, other scientific and historical evidence to support this view is unconvincing."
+    },
+    {
+      "char_end": 5498,
+      "char_start": 5079,
+      "label": "I",
+      "sequence_index": 8,
+      "text": "In conclusion, science has not provided any convincing evidence to set Cremonese instruments apart from the finest violins made by skilled craftsmen today. Indeed, some leading soloists do occasionally play on modern instruments. However, the foremost soloists - and, not surprisingly, violin dealers, who have a vested interest in maintaining the Cremonese legend of intrinsic superiority - remain utterly unconvinced."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL03-07-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": "Uncovering the secret of quality",
+  "test_id": "TEST-IELTS-VOL03-07-ACAD",
+  "title": "Science and the Stradivarius:",
+  "word_count": 879
+}

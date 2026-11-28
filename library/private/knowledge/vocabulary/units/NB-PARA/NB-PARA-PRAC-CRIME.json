@@ -1,0 +1,538 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-PRAC-CRIME.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_worked_model"
+  },
+  "audio_required": false,
+  "component_type": "practice_topic",
+  "disciplinary_contexts": [
+    "criminal_justice",
+    "law",
+    "ielts_task2_academic"
+  ],
+  "exercises": [
+    {
+      "content": "Some people think that governments should deal with crime severely, and that every illegal action should be punished, even if it is not very serious.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-1",
+      "exercise_number": "CRIME-1",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "There are many reasons why people start committing crimes, but the law must be applied strictly in all cases, without any excuses.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-2",
+      "exercise_number": "CRIME-2",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "People who support the policy of punishment by death believe that it will protect those who obey and respect the law.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-3",
+      "exercise_number": "CRIME-3",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "Former prisoners should have a chance of living a normal life when they have finished their time in prison.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-4",
+      "exercise_number": "CRIME-4",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "Many people think that it is right to punish people who act illegally with the strictest punishment possible.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-5",
+      "exercise_number": "CRIME-5",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "Some teachers used to think that punishing children by physically hurting them made them less likely to misbehave in future.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-6",
+      "exercise_number": "CRIME-6",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "There are other options to prison, such as sentences which are not served in prison, which may involve offenders seeing an official regularly to check on their good behaviour.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-7",
+      "exercise_number": "CRIME-7",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    },
+    {
+      "content": "Scientific tests to show that someone has carried out a crime are often used to prove criminals guilty.",
+      "exercise_id": "EX-NB-PARA-PRAC-CRIME-CRIME-8",
+      "exercise_number": "CRIME-8",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-CRIME"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "problem_and_solution",
+    "argumentation",
+    "register"
+  ],
+  "paraphrase_groups": [
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số người cho rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some people think that",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "There are those who argue that",
+        "Some argue that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S1",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Impersonal passive reporting ('It is thought/argued/believed that...') elevates Task 2 register and avoids repetitive 'Some people think'."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Chính phủ nên áp dụng chính sách nghiêm minh để giải quyết vấn đề tội phạm",
+      "origin_type": "original_source",
+      "original_expression": "governments should deal with crime severely",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "governments should adopt tough policies to deal with crime",
+        "governments should be tough on crime"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "xử phạt tất cả hành vi trái pháp luật dù hành vi đó không nghiêm trọng",
+      "origin_type": "original_source",
+      "original_expression": "and punish every illegal action, even if it is not very serious",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "and punish even minor crimes",
+        "and adopt a policy of zero tolerance"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Có nhiều lí do tại sao…",
+      "origin_type": "original_source",
+      "original_expression": "There are many reasons why",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "A number of factors explain why",
+        "Several factors explain why"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "con người thực hiện những hành vi phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "people start committing crimes",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people turn to crime",
+        "people become criminals"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tuy nhiên trong bất cứ hoàn cảnh nào, pháp luật cũng đều phải nghiêm minh",
+      "origin_type": "original_source",
+      "original_expression": "but the law must be applied strictly in all cases, without any excuses",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "but the letter of the law must be applied in all cases",
+        "but the strict application of the law is essential in all cases"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S2",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Những người tán thành chính sách…",
+      "origin_type": "original_source",
+      "original_expression": "People who support the policy of",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Supporters of the policy of",
+        "Those who advocate the policy of"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Án phạt tử hình",
+      "origin_type": "original_source",
+      "original_expression": "punishment by death",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the death penalty",
+        "capital punishment"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'capital punishment' and 'the death penalty' are exact formal synonyms in legal contexts."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tin rằng điều này sẽ bảo vệ công dân tuân theo pháp luật",
+      "origin_type": "original_source",
+      "original_expression": "believe that it will protect those who obey and respect the law",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "believe that it will protect law-abiding citizens",
+        "believe that it will protect everyone who abides by the law"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Phạm nhân sau khi ra tù",
+      "origin_type": "original_source",
+      "original_expression": "Former prisoners",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Ex-prisoners",
+        "Ex-offenders"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "cần được trao cơ hội để sống một cuộc đời bình thường",
+      "origin_type": "original_source",
+      "original_expression": "should have a chance of living a normal life",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "should have a chance of rehabilitation",
+        "should have a chance of leading a normal life"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "sau khi chấp hành xong mức phạt tù",
+      "origin_type": "original_source",
+      "original_expression": "when they have finished their time in prison",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "when they have served their prison sentences",
+        "when they have served their time in prison"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Nhiều người nghĩ rằng – Nhiều người tin rằng/Số đông cho rằng",
+      "origin_type": "original_source",
+      "original_expression": "Many people think that",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "It is widely believed that",
+        "It is widely thought that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S5",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Xử phạt người vi phạm pháp luật là hợp lý/đúng đắn",
+      "origin_type": "original_source",
+      "original_expression": "it is right to punish people who act illegally",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "it is right to punish wrongdoers",
+        "it is correct to punish wrongdoers"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S5",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "hình thức xử phạt nghiêm khắc",
+      "origin_type": "original_source",
+      "original_expression": "with the strictest punishment possible",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "with the full weight of the law",
+        "with the most severe punishment available"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số giáo viên cho rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some teachers used to think that",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "One view among some teachers used to be that",
+        "One view among some teachers was that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Dùng đòn roi để phạt học sinh – Đánh đập học sinh",
+      "origin_type": "original_source",
+      "original_expression": "punishing children by physically hurting them",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "hitting children as a punishment",
+        "corporal punishment of children"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Sẽ làm chúng sau này không tái phạm nữa",
+      "origin_type": "original_source",
+      "original_expression": "made them less likely to misbehave in future",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "acted as a deterrent",
+        "stopped them from misbehaving in future"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Có nhiều hình phạt khác ngoài phạt tù",
+      "origin_type": "original_source",
+      "original_expression": "There are other options to prison",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "There are alternatives to imprisonment",
+        "There are alternatives to going to prison"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S7",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Chẳng hạn như phạt cải tạo không giam giữ",
+      "origin_type": "original_source",
+      "original_expression": "such as sentences which are not served in prison",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "such as non-prison sentences",
+        "non-custodial sentences"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S7",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Trong đó những người phạm tội sẽ bị quản chế - sẽ có nhân viên xem xét thái độ hợp tác đối với những kẻ phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "which may involve offenders seeing an official regularly to check on their good behaviour",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "which may involve an offender being put on probation",
+        "which may mean that offenders are put on probation"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Các cuộc thử nghiệm cho thấy",
+      "origin_type": "original_source",
+      "original_expression": "Scientific tests to show that",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Scientific evidence to show that",
+        "Forensic evidence to indicate that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Kẻ phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "someone has carried out a crime",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "someone has committed a crime",
+        "someone has committed an offence"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "đã từng phạm tội trước đó",
+      "origin_type": "original_source",
+      "original_expression": "is often used to prove criminals guilty",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "is often used to convict criminals",
+        "is often used to convict offenders"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-CRIME-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    }
+  ],
+  "physical_pages": [
+    39,
+    40,
+    41,
+    42
+  ],
+  "printed_pages": [
+    39,
+    40,
+    41,
+    42
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 2",
+  "theory": {
+    "linked_theory_refs": [
+      "NB-PARA-T2-GEN",
+      "NB-PARA-T2-WORDS"
+    ],
+    "sections": [
+      {
+        "content": "This practice section applies Task 2 paraphrasing principles (see NB-PARA-T2-GEN and NB-PARA-T2-WORDS) to 8 worked sentence-level transformations.",
+        "origin_type": "tutor_summary_with_source_links",
+        "section_id": "STRAT",
+        "title": "Section Structure & Linked Theory"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Expressions in paraphrase groups are contextual alternatives, not interchangeable synonyms in every collocation (per NB-PARA-T1-GEN)."
+    ]
+  },
+  "title": "Practice: Crime Paraphrasing",
+  "topics": [
+    "crime_and_law",
+    "government_and_politics"
+  ],
+  "tutor_notes": [],
+  "unit_key": "NB-PARA-PRAC-CRIME",
+  "unit_number": "NB-PARA-PRAC-CRIME"
+}

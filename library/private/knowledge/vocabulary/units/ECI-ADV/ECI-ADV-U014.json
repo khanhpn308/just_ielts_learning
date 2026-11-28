@@ -1,0 +1,2162 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U014.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: work and study",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-001",
+      "collocation_type": "collocational phrase",
+      "expression": "announce record profits",
+      "grammar_pattern": "multiword phrase",
+      "headword": "announce",
+      "index_pdf_page": 164,
+      "normalized_expression": "announce record profits",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Charles Park and Sons have announced record profits for last year despite a slight decline in demand for one of their key products, caused by increasingly fierce competition1 in the sector."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-002",
+      "collocation_type": "collocational phrase",
+      "expression": "balance the books",
+      "grammar_pattern": "multiword phrase",
+      "headword": "balance",
+      "index_pdf_page": 165,
+      "normalized_expression": "balance the books",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "However, we have set ourselves clear objectives and are confident we will still be able to balance the books^7."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] make sure the amount spent is not more than the amount earned"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-003",
+      "collocation_type": "verb + noun",
+      "expression": "boost sales",
+      "grammar_pattern": "v + np",
+      "headword": "boost",
+      "index_pdf_page": 166,
+      "normalized_expression": "boost sales",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U014-14.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 37,
+          "printed_page": 33,
+          "text": "8 We are confident that our new business strategy will help boost both sales and ."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-004",
+      "collocation_type": "verb + noun",
+      "expression": "boost profits",
+      "grammar_pattern": "v + np",
+      "headword": "boost",
+      "index_pdf_page": 166,
+      "normalized_expression": "boost profits",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-005",
+      "collocation_type": "collocational phrase",
+      "expression": "affect the bottom line",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bottle",
+      "index_pdf_page": 166,
+      "normalized_expression": "affect the bottom line",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Their MD said, ‘This hike in prices^5 will seriously affect the bottom line^6."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] (journalistic) rise in prices",
+        "[^6] affect the net income"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-006",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "allocate part of a budget",
+      "grammar_pattern": "v + np + prep",
+      "headword": "budget",
+      "index_pdf_page": 166,
+      "normalized_expression": "allocate part of a budget",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-007",
+      "collocation_type": "verb + noun",
+      "expression": "generate business",
+      "grammar_pattern": "v + np",
+      "headword": "business",
+      "index_pdf_page": 166,
+      "normalized_expression": "generate business",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Roger Middle, who chaired the committee working on this scheme, said that local people welcomed the decision, which should generate more business for local firms."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-008",
+      "collocation_type": "verb + noun",
+      "expression": "make sound business sense",
+      "grammar_pattern": "v + np",
+      "headword": "business",
+      "index_pdf_page": 166,
+      "normalized_expression": "make sound business sense",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Their spokesperson, Mark Mulloy, said yesterday that the proposal made sound business sense."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-009",
+      "collocation_type": "collocational phrase",
+      "expression": "chair a committee",
+      "grammar_pattern": "multiword phrase",
+      "headword": "chair",
+      "index_pdf_page": 167,
+      "normalized_expression": "chair a committee",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-010",
+      "collocation_type": "adjective + noun",
+      "expression": "fierce competition",
+      "grammar_pattern": "adj + n",
+      "headword": "competition",
+      "index_pdf_page": 168,
+      "normalized_expression": "fierce competition",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-011",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "decline in demand",
+      "grammar_pattern": "v + prep + np",
+      "headword": "decline",
+      "index_pdf_page": 169,
+      "normalized_expression": "decline in demand",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Charles Park and Sons have announced record profits for last year despite a slight decline in demand for one of their key products, caused by increasingly fierce competition1 in the sector."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-012",
+      "collocation_type": "verb + noun",
+      "expression": "experience a decline",
+      "grammar_pattern": "v + np",
+      "headword": "decline",
+      "index_pdf_page": 169,
+      "normalized_expression": "experience a decline",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "the market   experienced   a decline"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-013",
+      "collocation_type": "verb + noun",
+      "expression": "see a decline",
+      "grammar_pattern": "v + np",
+      "headword": "decline",
+      "index_pdf_page": 169,
+      "normalized_expression": "see a decline",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-014",
+      "collocation_type": "verb + noun",
+      "expression": "show a decline",
+      "grammar_pattern": "v + np",
+      "headword": "decline",
+      "index_pdf_page": 169,
+      "normalized_expression": "show a decline",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-015",
+      "collocation_type": "noun + verb",
+      "expression": "slight decrease",
+      "grammar_pattern": "n + v",
+      "headword": "decrease",
+      "index_pdf_page": 169,
+      "normalized_expression": "slight decrease",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "exports/imports   NOT had   a growth Common mistakes We say a slight decrease/increase, NOT a little decrease/increase, and a substantial decrease/ increase, NOT a strong decrease/increase."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-016",
+      "collocation_type": "noun + verb",
+      "expression": "substantial decrease",
+      "grammar_pattern": "n + v",
+      "headword": "decrease",
+      "index_pdf_page": 169,
+      "normalized_expression": "substantial decrease",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "exports/imports   NOT had   a growth Common mistakes We say a slight decrease/increase, NOT a little decrease/increase, and a substantial decrease/ increase, NOT a strong decrease/increase."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-017",
+      "collocation_type": "verb + noun",
+      "expression": "satisfy a demand",
+      "grammar_pattern": "v + np",
+      "headword": "demand",
+      "index_pdf_page": 169,
+      "normalized_expression": "satisfy a demand",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-018",
+      "collocation_type": "verb + noun",
+      "expression": "pay dividends",
+      "grammar_pattern": "v + np",
+      "headword": "divided",
+      "index_pdf_page": 170,
+      "normalized_expression": "pay dividends",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "They appreciate that their area has many unique selling points for businesses and their employees, and feel that development will pay dividends^4 for everyone living and working in the area."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] bring advantages"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-019",
+      "collocation_type": "noun + verb",
+      "expression": "nagging doubt",
+      "grammar_pattern": "n + v",
+      "headword": "doubt",
+      "index_pdf_page": 170,
+      "normalized_expression": "nagging doubt",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-020",
+      "collocation_type": "noun + noun / compound",
+      "expression": "emergency meeting",
+      "grammar_pattern": "n + n",
+      "headword": "emergency",
+      "index_pdf_page": 171,
+      "normalized_expression": "emergency meeting",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "SIB Distribution held an emergency meeting last night to discuss the crisis caused by yesterday’s rise in fuel prices."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-021",
+      "collocation_type": "verb + noun",
+      "expression": "experience a fall",
+      "grammar_pattern": "v + np",
+      "headword": "experience",
+      "index_pdf_page": 172,
+      "normalized_expression": "experience a fall",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-022",
+      "collocation_type": "verb + noun",
+      "expression": "experience a growth",
+      "grammar_pattern": "v + np",
+      "headword": "experience",
+      "index_pdf_page": 172,
+      "normalized_expression": "experience a growth",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-023",
+      "collocation_type": "verb + noun",
+      "expression": "experience a rise",
+      "grammar_pattern": "v + np",
+      "headword": "experience",
+      "index_pdf_page": 172,
+      "normalized_expression": "experience a rise",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-024",
+      "collocation_type": "verb + noun",
+      "expression": "see a fall",
+      "grammar_pattern": "v + np",
+      "headword": "fall",
+      "index_pdf_page": 172,
+      "normalized_expression": "see a fall",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "profits   saw   a fall"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-025",
+      "collocation_type": "verb + noun",
+      "expression": "show a fall",
+      "grammar_pattern": "v + np",
+      "headword": "fall",
+      "index_pdf_page": 172,
+      "normalized_expression": "show a fall",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-026",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "go into production",
+      "grammar_pattern": "v + prep + np",
+      "headword": "go",
+      "index_pdf_page": 174,
+      "normalized_expression": "go into production",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-027",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "grasp the importance of",
+      "grammar_pattern": "v + np + prep",
+      "headword": "grasp",
+      "index_pdf_page": 174,
+      "normalized_expression": "grasp the importance of",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-028",
+      "collocation_type": "verb + noun",
+      "expression": "see a growth",
+      "grammar_pattern": "v + np",
+      "headword": "growth",
+      "index_pdf_page": 174,
+      "normalized_expression": "see a growth",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-029",
+      "collocation_type": "verb + noun",
+      "expression": "show a growth",
+      "grammar_pattern": "v + np",
+      "headword": "growth",
+      "index_pdf_page": 174,
+      "normalized_expression": "show a growth",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-030",
+      "collocation_type": "verb + noun",
+      "expression": "stimulate growth",
+      "grammar_pattern": "v + np",
+      "headword": "growth",
+      "index_pdf_page": 174,
+      "normalized_expression": "stimulate growth",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "The government today announced its intentions to stimulate growth in the Southwest by allocating a large part of its development budget to industrial projects in the area."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-031",
+      "collocation_type": "collocational phrase",
+      "expression": "hike in prices",
+      "grammar_pattern": "multiword phrase",
+      "headword": "hike",
+      "index_pdf_page": 175,
+      "normalized_expression": "hike in prices",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Their MD said, ‘This hike in prices^5 will seriously affect the bottom line^6."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] (journalistic) rise in prices",
+        "[^6] affect the net income"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-032",
+      "collocation_type": "verb + noun",
+      "expression": "exports are five times greater than imports",
+      "grammar_pattern": "v + np",
+      "headword": "imports",
+      "index_pdf_page": 176,
+      "normalized_expression": "exports are five times greater than imports",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-033",
+      "collocation_type": "noun + verb",
+      "expression": "slight increase",
+      "grammar_pattern": "n + v",
+      "headword": "increase",
+      "index_pdf_page": 176,
+      "normalized_expression": "slight increase",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-034",
+      "collocation_type": "noun + verb",
+      "expression": "substantial increase",
+      "grammar_pattern": "n + v",
+      "headword": "increase",
+      "index_pdf_page": 176,
+      "normalized_expression": "substantial increase",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-035",
+      "collocation_type": "verb + noun",
+      "expression": "promote interests",
+      "grammar_pattern": "v + np",
+      "headword": "interests",
+      "index_pdf_page": 176,
+      "normalized_expression": "promote interests",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "‘It will be easier for us to maintain quality and promote the interests of our shareholders at the same time as satisfying the demands of our target market,’ he said."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-036",
+      "collocation_type": "verb + noun",
+      "expression": "maintain quality",
+      "grammar_pattern": "v + np",
+      "headword": "maintain",
+      "index_pdf_page": 178,
+      "normalized_expression": "maintain quality",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "‘It will be easier for us to maintain quality and promote the interests of our shareholders at the same time as satisfying the demands of our target market,’ he said."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-037",
+      "collocation_type": "verb + noun",
+      "expression": "narrow profit margins",
+      "grammar_pattern": "v + np",
+      "headword": "manner",
+      "index_pdf_page": 178,
+      "normalized_expression": "narrow profit margins",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "It’s a considerable challenge for us as we already operate on narrow profit margins."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-038",
+      "collocation_type": "verb + noun",
+      "expression": "target market",
+      "grammar_pattern": "v + np",
+      "headword": "market",
+      "index_pdf_page": 178,
+      "normalized_expression": "target market",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "‘It will be easier for us to maintain quality and promote the interests of our shareholders at the same time as satisfying the demands of our target market,’ he said."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-039",
+      "collocation_type": "verb + noun",
+      "expression": "meet a target",
+      "grammar_pattern": "v + np",
+      "headword": "meet",
+      "index_pdf_page": 178,
+      "normalized_expression": "meet a target",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-040",
+      "collocation_type": "verb + noun",
+      "expression": "set yourself clear objectives",
+      "grammar_pattern": "v + np",
+      "headword": "number",
+      "index_pdf_page": 179,
+      "normalized_expression": "set yourself clear objectives",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-041",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "unique selling point",
+      "grammar_pattern": "adj + np",
+      "headword": "point",
+      "index_pdf_page": 181,
+      "normalized_expression": "unique selling point",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "They appreciate that their area has many unique selling points for businesses and their employees, and feel that development will pay dividends^4 for everyone living and working in the area."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] bring advantages"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-042",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "call in the receivers",
+      "grammar_pattern": "v + prep + np",
+      "headword": "reason",
+      "index_pdf_page": 182,
+      "normalized_expression": "call in the receivers",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "We have no intention of calling in the receivers^8 yet!’"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] going bankrupt"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-043",
+      "collocation_type": "verb + noun",
+      "expression": "see a rise",
+      "grammar_pattern": "v + np",
+      "headword": "rise",
+      "index_pdf_page": 183,
+      "normalized_expression": "see a rise",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-044",
+      "collocation_type": "verb + noun",
+      "expression": "show a rise",
+      "grammar_pattern": "v + np",
+      "headword": "rise",
+      "index_pdf_page": 183,
+      "normalized_expression": "show a rise",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "sales   showed   a rise"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U014-045",
+      "collocation_type": "noun + verb",
+      "expression": "than imports",
+      "grammar_pattern": "n + v",
+      "headword": "time",
+      "index_pdf_page": 188,
+      "normalized_expression": "than imports",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "When comparing two things in terms of quantity, we say, for example, Exports were five times greater than imports, NOT Exports were five times larger than imports."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U014-14.1",
+        "exercise_number": "14.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U014-011",
+          "COL-ECI-ADV-U014-012",
+          "COL-ECI-ADV-U014-037",
+          "COL-ECI-ADV-U014-038",
+          "COL-ECI-ADV-U014-039",
+          "COL-ECI-ADV-U014-041",
+          "COL-ECI-ADV-U014-042"
+        ],
+        "required_expressions": [
+          "decline in demand",
+          "experience a decline",
+          "narrow profit margins",
+          "target market",
+          "meet a target",
+          "unique selling point",
+          "call in the receivers"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U014-011",
+            "evidence_source": "prompt",
+            "expression": "decline in demand",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-012",
+            "evidence_source": "prompt",
+            "expression": "experience a decline",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-037",
+            "evidence_source": "prompt",
+            "expression": "narrow profit margins",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-038",
+            "evidence_source": "answer_key",
+            "expression": "target market",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-039",
+            "evidence_source": "answer_key",
+            "expression": "meet a target",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-041",
+            "evidence_source": "prompt",
+            "expression": "unique selling point",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-042",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "call in the receivers",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U014"
+      },
+      "annotated_content": "1 A business executive will feel worried if the company experiences a decline in demand\nfor its products.\n2 A business CEO is pleased if the company does not meet its quarterly sales targets.\n3 A hike in the price of raw materials is likely to present a difficult challenge for a business\nthat uses those materials.\n4 Marketing and sales staff will promote their products’ unique selling points.\n5 Business managers are likely to be happy about calling in the receivers.\n6 A company is likely to feel more secure if it has narrow profit margins.",
+      "content": "1 A business executive will feel worried if the company experiences a decline in demand\nfor its products.\n2 A business CEO is pleased if the company does not meet its quarterly sales targets.\n3 A hike in the price of raw materials is likely to present a difficult challenge for a business\nthat uses those materials.\n4 Marketing and sales staff will promote their products’ unique selling points.\n5 Business managers are likely to be happy about calling in the receivers.\n6 A company is likely to feel more secure if it has narrow profit margins.",
+      "exercise_id": "EX-ECI-ADV-U014-14.1",
+      "exercise_number": "14.1",
+      "hidden_key": true,
+      "instructions": "Are these sentences true or false?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U014-14.2",
+        "exercise_number": "14.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U014-002",
+          "COL-ECI-ADV-U014-003",
+          "COL-ECI-ADV-U014-004",
+          "COL-ECI-ADV-U014-005",
+          "COL-ECI-ADV-U014-008",
+          "COL-ECI-ADV-U014-018",
+          "COL-ECI-ADV-U014-026",
+          "COL-ECI-ADV-U014-041",
+          "COL-ECI-ADV-U014-042"
+        ],
+        "required_expressions": [
+          "balance the books",
+          "boost sales",
+          "boost profits",
+          "affect the bottom line",
+          "make sound business sense",
+          "pay dividends",
+          "go into production",
+          "unique selling point",
+          "call in the receivers"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U014-002",
+            "evidence_source": "answer_key",
+            "expression": "balance the books",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-003",
+            "evidence_source": "prompt",
+            "expression": "boost sales",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-004",
+            "evidence_source": "answer_key",
+            "expression": "boost profits",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-005",
+            "evidence_source": "answer_key",
+            "expression": "affect the bottom line",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-008",
+            "evidence_source": "answer_key",
+            "expression": "make sound business sense",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-018",
+            "evidence_source": "answer_key",
+            "expression": "pay dividends",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-026",
+            "evidence_source": "answer_key",
+            "expression": "go into production",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-041",
+            "evidence_source": "answer_key",
+            "expression": "unique selling point",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-042",
+            "evidence_source": "answer_key",
+            "expression": "call in the receivers",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U014"
+      },
+      "annotated_content": "1 It was a sad day for the company when it finally had to call in the   .\n2 I’m sure you’ll agree that our new mobile phone has a number of unique selling\n.\n3 We use a professional accountant to help us balance our   .\n4 The bank agreed that our plans make sound business   .\n5 We must ensure that the research project does not negatively affect the bottom\n.\n6 We look forward to next spring, when our exciting new line will go into   .\n7 All your hard work will eventually pay   .\n8 We are confident that our new business strategy will help boost both sales and\n.",
+      "content": "1 It was a sad day for the company when it finally had to call in the   .\n2 I’m sure you’ll agree that our new mobile phone has a number of unique selling\n.\n3 We use a professional accountant to help us balance our   .\n4 The bank agreed that our plans make sound business   .\n5 We must ensure that the research project does not negatively affect the bottom\n.\n6 We look forward to next spring, when our exciting new line will go into   .\n7 All your hard work will eventually pay   .\n8 We are confident that our new business strategy will help boost both sales and\n.",
+      "exercise_id": "EX-ECI-ADV-U014-14.2",
+      "exercise_number": "14.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U014-14.3",
+        "exercise_number": "14.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U014-009",
+          "COL-ECI-ADV-U014-010",
+          "COL-ECI-ADV-U014-015",
+          "COL-ECI-ADV-U014-016",
+          "COL-ECI-ADV-U014-022",
+          "COL-ECI-ADV-U014-023",
+          "COL-ECI-ADV-U014-028",
+          "COL-ECI-ADV-U014-029",
+          "COL-ECI-ADV-U014-030",
+          "COL-ECI-ADV-U014-033",
+          "COL-ECI-ADV-U014-034",
+          "COL-ECI-ADV-U014-036",
+          "COL-ECI-ADV-U014-043",
+          "COL-ECI-ADV-U014-044"
+        ],
+        "required_expressions": [
+          "chair a committee",
+          "fierce competition",
+          "slight decrease",
+          "substantial decrease",
+          "experience a growth",
+          "experience a rise",
+          "see a growth",
+          "show a growth",
+          "stimulate growth",
+          "slight increase",
+          "substantial increase",
+          "maintain quality",
+          "see a rise",
+          "show a rise"
+        ],
+        "required_target_count": 14,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U014-009",
+            "evidence_source": "answer_key",
+            "expression": "chair a committee",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-010",
+            "evidence_source": "answer_key",
+            "expression": "fierce competition",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-015",
+            "evidence_source": "answer_key",
+            "expression": "slight decrease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-016",
+            "evidence_source": "answer_key",
+            "expression": "substantial decrease",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-022",
+            "evidence_source": "answer_key",
+            "expression": "experience a growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-023",
+            "evidence_source": "answer_key",
+            "expression": "experience a rise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-028",
+            "evidence_source": "answer_key",
+            "expression": "see a growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-029",
+            "evidence_source": "answer_key",
+            "expression": "show a growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-030",
+            "evidence_source": "answer_key",
+            "expression": "stimulate growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-033",
+            "evidence_source": "answer_key",
+            "expression": "slight increase",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-034",
+            "evidence_source": "answer_key",
+            "expression": "substantial increase",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-036",
+            "evidence_source": "answer_key",
+            "expression": "maintain quality",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-043",
+            "evidence_source": "answer_key",
+            "expression": "see a rise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-044",
+            "evidence_source": "answer_key",
+            "expression": "show a rise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U014"
+      },
+      "annotated_content": "1 The company is pleased to report a strong increase in profits over the last quarter.\n2 The new health and safety committee is to be tabled by a retired doctor.\n3 There is increasingly high competition between airline companies.\n4 The company’s exports to Japan had considerable growth over the last decade.\n5 The sales figures for March show a little decrease on those for February.\n6 Our sales in the domestic market are certain to have a rise next year.\n7 Last year sales were three times larger in Europe than in Australia.\n8 We feel that this proposal does considerable business sense.\n9 Although we need to reduce our costs, it’s important we attain the quality that our\nreputation is built on.\n10 Business leaders hope new government policies will stimulus growth.",
+      "content": "1 The company is pleased to report a strong increase in profits over the last quarter.\n2 The new health and safety committee is to be tabled by a retired doctor.\n3 There is increasingly high competition between airline companies.\n4 The company’s exports to Japan had considerable growth over the last decade.\n5 The sales figures for March show a little decrease on those for February.\n6 Our sales in the domestic market are certain to have a rise next year.\n7 Last year sales were three times larger in Europe than in Australia.\n8 We feel that this proposal does considerable business sense.\n9 Although we need to reduce our costs, it’s important we attain the quality that our\nreputation is built on.\n10 Business leaders hope new government policies will stimulus growth.",
+      "exercise_id": "EX-ECI-ADV-U014-14.3",
+      "exercise_number": "14.3",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U014-14.4",
+        "exercise_number": "14.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U014-001",
+          "COL-ECI-ADV-U014-006",
+          "COL-ECI-ADV-U014-020",
+          "COL-ECI-ADV-U014-030",
+          "COL-ECI-ADV-U014-038",
+          "COL-ECI-ADV-U014-039"
+        ],
+        "required_expressions": [
+          "announce record profits",
+          "allocate part of a budget",
+          "emergency meeting",
+          "stimulate growth",
+          "target market",
+          "meet a target"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U014-001",
+            "evidence_source": "prompt",
+            "expression": "announce record profits",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-006",
+            "evidence_source": "prompt",
+            "expression": "allocate part of a budget",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-020",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "emergency meeting",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-030",
+            "evidence_source": "prompt",
+            "expression": "stimulate growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-038",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "target market",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U014-039",
+            "evidence_source": "answer_key",
+            "expression": "meet a target",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U014"
+      },
+      "annotated_content": "1 When might the Managing Director of a company call an emergency meeting?\n2 What kind of age group is a sports car company likely to have as its target market?\n3 Why would shareholders be pleased if their company announced record profits?\n4 In what situations other than business do people set themselves objectives?\n5 Name three things that a business would have to allocate part of its budget to.\n6 How might a company try to stimulate growth in demand for its products?",
+      "content": "1 When might the Managing Director of a company call an emergency meeting?\n2 What kind of age group is a sports car company likely to have as its target market?\n3 Why would shareholders be pleased if their company announced record profits?\n4 In what situations other than business do people set themselves objectives?\n5 Name three things that a business would have to allocate part of its budget to.\n6 How might a company try to stimulate growth in demand for its products?",
+      "exercise_id": "EX-ECI-ADV-U014-14.4",
+      "exercise_number": "14.4",
+      "hidden_key": true,
+      "instructions": "Answer these questions about the collocations in this unit.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U014"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nOn the website www.companieshouse.gov.uk you can find reports on several million companies.\nLook up a company that interests you and make a note of any interesting collocations that you find.",
+  "physical_pages": [
+    36,
+    37
+  ],
+  "printed_pages": [
+    32,
+    33
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "NOT high competition",
+      "2": "start being made",
+      "3": "increase",
+      "4": "bring advantages",
+      "5": "(journalistic) rise in prices",
+      "6": "affect the net income",
+      "7": "make sure the amount spent is not more than the amount earned",
+      "8": "going bankrupt"
+    },
+    "raw_text": "A  Business news\nCharles Park and Sons have announced record profits for last year despite a slight decline\nin demand for one of their key products, caused by increasingly fierce competition1 in\nthe sector. They say they are already well on the way to meeting their targets for the first\nquarter. Their new models will go into production2 in the spring and this is expected to\nboost3 their sales and profits even more.\nThe government today announced its intentions to stimulate growth in the Southwest by allocating\na large part of its development budget to industrial projects in the area. Roger Middle, who chaired\nthe committee working on this scheme, said that local people welcomed the decision, which should\ngenerate more business for local firms. They appreciate that their area has many unique selling\npoints for businesses and their employees, and feel that development will pay dividends^4 for\neveryone living and working in the area.\nClothing firm G & L has announced plans to build a new factory in the Midlands. Their spokesperson,\nMark Mulloy, said yesterday that the proposal made sound business sense. ‘It will be easier for us\nto maintain quality and promote the interests of our shareholders at the same time as satisfying\nthe demands of our target market,’ he said.\nSIB Distribution held an emergency meeting last night to discuss the crisis caused by\nyesterday’s rise in fuel prices. Their MD said, ‘This hike in prices^5 will seriously affect the\nbottom line^6. It’s a considerable challenge for us as we already operate on narrow profit\nmargins. However, we have set ourselves clear objectives and are confident we will still\nbe able to balance the books^7. We have no intention of calling in the receivers^8 yet!’\n\nB  Describing trends\nAn important part of many business reports is the description of trends. The Cambridge Learner\nCorpus shows that there are a number of collocation errors which are frequently made when\ncandidates write about business in advanced English exams.\nsales   showed   a rise\nprofits   saw   a fall\nthe market   experienced   a decline\nexports/imports   NOT had   a growth\nCommon mistakes\nWe say a slight decrease/increase, NOT a little decrease/increase, and a substantial decrease/\nincrease, NOT a strong decrease/increase.\nWhen comparing two things in terms of quantity, we say, for example, Exports were five times\ngreater than imports, NOT Exports were five times larger than imports.\n\nFootnotes:\n^1 NOT high competition\n^2 start being made\n^3 increase\n^4 bring advantages\n^5 (journalistic) rise in prices\n^6 affect the net income\n^7 make sure the amount spent is not more than the amount earned\n^8 going bankrupt",
+    "sections": [
+      {
+        "bold_spans": [
+          "announced record profits",
+          "decline",
+          "in demand",
+          "fierce competition",
+          "meeting their targets",
+          "go into production",
+          "boost",
+          "sales",
+          "profits",
+          "stimulate growth",
+          "allocating",
+          "part of its",
+          "budget",
+          "chaired",
+          "the committee",
+          "generate",
+          "business",
+          "unique selling",
+          "points",
+          "pay dividends",
+          "made sound business sense",
+          "maintain quality",
+          "promote the interests",
+          "satisfying",
+          "the demands",
+          "target market",
+          "emergency meeting",
+          "hike in prices",
+          "affect the",
+          "bottom line",
+          "narrow profit",
+          "margins",
+          "set ourselves clear objectives",
+          "balance the books",
+          "calling in the receivers"
+        ],
+        "content": "Charles Park and Sons have announced record profits for last year despite a slight decline\nin demand for one of their key products, caused by increasingly fierce competition1 in\nthe sector. They say they are already well on the way to meeting their targets for the first\nquarter. Their new models will go into production2 in the spring and this is expected to\nboost3 their sales and profits even more.\nThe government today announced its intentions to stimulate growth in the Southwest by allocating\na large part of its development budget to industrial projects in the area. Roger Middle, who chaired\nthe committee working on this scheme, said that local people welcomed the decision, which should\ngenerate more business for local firms. They appreciate that their area has many unique selling\npoints for businesses and their employees, and feel that development will pay dividends^4 for\neveryone living and working in the area.\nClothing firm G & L has announced plans to build a new factory in the Midlands. Their spokesperson,\nMark Mulloy, said yesterday that the proposal made sound business sense. ‘It will be easier for us\nto maintain quality and promote the interests of our shareholders at the same time as satisfying\nthe demands of our target market,’ he said.\nSIB Distribution held an emergency meeting last night to discuss the crisis caused by\nyesterday’s rise in fuel prices. Their MD said, ‘This hike in prices^5 will seriously affect the\nbottom line^6. It’s a considerable challenge for us as we already operate on narrow profit\nmargins. However, we have set ourselves clear objectives and are confident we will still\nbe able to balance the books^7. We have no intention of calling in the receivers^8 yet!’",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Business news"
+      },
+      {
+        "bold_spans": [
+          "showed",
+          "saw",
+          "experienced",
+          "NOT had",
+          "Common mistakes",
+          "slight decrease/increase",
+          "substantial decrease/",
+          "increase",
+          "five times",
+          "greater than"
+        ],
+        "content": "An important part of many business reports is the description of trends. The Cambridge Learner\nCorpus shows that there are a number of collocation errors which are frequently made when\ncandidates write about business in advanced English exams.\nsales   showed   a rise\nprofits   saw   a fall\nthe market   experienced   a decline\nexports/imports   NOT had   a growth\nCommon mistakes\nWe say a slight decrease/increase, NOT a little decrease/increase, and a substantial decrease/\nincrease, NOT a strong decrease/increase.\nWhen comparing two things in terms of quantity, we say, for example, Exports were five times\ngreater than imports, NOT Exports were five times larger than imports.",
+        "italic_spans": [
+          "Cambridge Learner",
+          "Corpus"
+        ],
+        "section_id": "B",
+        "title": "Describing trends"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "NOT high competition",
+      "2": "start being made",
+      "3": "increase",
+      "4": "bring advantages",
+      "5": "(journalistic) rise in prices",
+      "6": "affect the net income",
+      "7": "make sure the amount spent is not more than the amount earned",
+      "8": "going bankrupt"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Business reports",
+  "toc_examples": [
+    "fierce competition",
+    "stimulate growth",
+    "hike in prices"
+  ],
+  "topics": [
+    "business_and_economy",
+    "media_and_communication"
+  ],
+  "unit_key": "ECI-ADV-U014",
+  "unit_number": 14
+}

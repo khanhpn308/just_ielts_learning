@@ -1,0 +1,181 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ac439306dd2b2bf65618b242d02d9b206c4407d63890feabb242bd2717ecb87c",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:9",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0008"
+  },
+  "applicable_prompts": [
+    "Describe a gift you would like to buy for your friend",
+    "Describe a time when you saved money to buy something you wanted",
+    "Describe a time when you received good service in a shop/store",
+    "Describe a food that people eat on special occasions/events",
+    "A special cake you received from others"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-09",
+  "group_number": 9,
+  "matched_part2_ids": [
+    {
+      "card_number": 2,
+      "cue_prompt": "Describe a gift you would like to buy for your friend",
+      "matched_applicable_prompt": "Describe a gift you would like to buy for your friend",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-002"
+    },
+    {
+      "card_number": 11,
+      "cue_prompt": "Describe a time when you saved money to buy something you wanted",
+      "matched_applicable_prompt": "Describe a time when you saved money to buy something you wanted",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-011"
+    },
+    {
+      "card_number": 24,
+      "cue_prompt": "Describe a time when you received good service in a shop/store",
+      "matched_applicable_prompt": "Describe a time when you received good service in a shop/store",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-024"
+    },
+    {
+      "card_number": 41,
+      "cue_prompt": "Describe a food that people eat on special occasions/events",
+      "matched_applicable_prompt": "Describe a food that people eat on special occasions/events",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-041"
+    },
+    {
+      "card_number": 57,
+      "cue_prompt": "A special cake you received from others",
+      "matched_applicable_prompt": "A special cake you received from others",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-057"
+    }
+  ],
+  "pages": [
+    8,
+    9
+  ],
+  "samples": [
+    {
+      "label": "Tiết kiệm mua Đồng hồ/Bánh kem - Quà tặng, Tiết kiệm, Bánh",
+      "pages": [
+        9
+      ],
+      "sample_code": "9.1",
+      "sample_transcript": "I would like to talk about a time I saved money to buy a special gift for my best friend. It was her 20th birthday, and I wanted to buy her a beautiful watch and a custom-made birthday cake. As a student, I didn't have much money, so I had to save up for a whole month by not drinking milk tea and cooking at home. I bought the watch and the cake at a very nice store in the mall. The cake was very special because it was shaped like her favorite book. When I gave her the gift, she was totally surprised and happy. Seeing her smile made all my effort worthwhile. It made me feel proud that I could manage my money well to buy something valuable for a person I love.",
+      "vocabulary": [
+        {
+          "expression": "Surprised",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Bất ngờ",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Worthwhile",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Xứng đáng, bõ công",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Proud",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Tự hào",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Valuable",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Có giá trị",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 135
+    },
+    {
+      "label": "Đi ăn Phở ở nhà hàng dịp đặc biệt - Đồ ăn, Dịch vụ tốt",
+      "pages": [
+        9
+      ],
+      "sample_code": "9.2",
+      "sample_transcript": "I am going to share an experience of receiving great service when eating a special food. Last month, my family went to a famous local restaurant to eat \"Pho\", a traditional Vietnamese noodle soup. We usually eat this dish on special occasions like family reunions. When we arrived, the restaurant was very busy, but the staff was incredibly welcoming and polite. A waiter quickly found us a good table and served the food within 10 minutes. The Pho was delicious, with hot broth and fresh herbs. The waiter even gave us a free dessert to celebrate my mother's birthday. I was very impressed by their professional service. Eating good food with excellent customer service made the whole evening very delightful.",
+      "vocabulary": [
+        {
+          "expression": "Welcoming",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Hiếu khách, niềm nở",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Delicious",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Ngon miệng",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Impressed",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Ấn tượng",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Delightful",
+          "group_id": "SP-NB26PAIR-GRP-09",
+          "meaning_vi": "Vui vẻ, dễ chịu",
+          "pages": [
+            9
+          ],
+          "pos": "adj",
+          "sample_code": "9.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 120
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "MUA SẮM, QUÀ TẶNG & ẨM THỰC"
+}

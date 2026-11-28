@@ -1,0 +1,133 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "dfe20a4eb122d4965680a7cae64bc3b29840e085f3acf6819770ec2069d831c4",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:21",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0015"
+    },
+    "card_number": 21,
+    "cue_card_bullet_points": [
+      "Who this person is",
+      "How you knew this person",
+      "What kinds of things you like to do together",
+      "And explain how you feel about this person"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-01",
+        "group_title": "NGƯỜI TRUYỀN CẢM HỨNG & THÀNH CÔNG",
+        "sample_codes": [
+          "1.1",
+          "1.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-021",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "What can young and old people learn from each other?",
+      "Has old people's life quality improved when compared to the past?",
+      "Why is there a generation gap between the young and the old?",
+      "What do old people usually do in their daily life?"
+    ],
+    "prompt_questions": [
+      "Describe someone who is older than you that you admire"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-01 (1.1 - Nói về chú Minh - Bác sĩ/Người kinh doanh thành công)]\nI would like to talk about my Uncle Minh. He is a doctor who runs a very successful private clinic in my city. When he was young, his family was poor, but he didn't give up. He studied very hard to get a medical degree. Now, he is a highly respected person in our community. I really admire him because he is incredibly organized. Even though he has a heavy workload, he always manages his time well. Moreover, he is a very optimistic person. He always smiles and brings a positive energy to his patients. He taught me that if you work hard and stay positive, you can overcome any difficulty. He is definitely my role model.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      15,
+      16
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-021",
+    "target_vocabulary": [
+      "Respected",
+      "Incredibly organized",
+      "Optimistic",
+      "Role model",
+      "Exceptional",
+      "Perseverance",
+      "Courage",
+      "Dedication"
+    ],
+    "topic": "Describe someone who is older than you that you admire"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "0035aadac62982c0444672e6313cbe582c2eeb7000c2b45e41de7a8903501f4a",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:21",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0015"
+    },
+    "card_number": 21,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-01",
+        "group_title": "NGƯỜI TRUYỀN CẢM HỨNG & THÀNH CÔNG",
+        "sample_codes": [
+          "1.1",
+          "1.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-021",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "What can young and old people learn from each other?",
+      "Has old people's life quality improved when compared to the past?",
+      "Why is there a generation gap between the young and the old?",
+      "What do old people usually do in their daily life?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      15,
+      16
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-021",
+    "target_vocabulary": [],
+    "topic": "Describe someone who is older than you that you admire"
+  }
+}

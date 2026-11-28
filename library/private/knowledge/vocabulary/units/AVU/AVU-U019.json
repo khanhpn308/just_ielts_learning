@@ -1,0 +1,373 @@
+{
+  "academic_register": "academic_neutral",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U019.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "university_campus_life"
+  ],
+  "exercise_pages": [
+    49
+  ],
+  "exercises": [
+    {
+      "content": "1 speak to a lecturer in the history department? | 5 attend a graduation ceremony?\n2 find information about student clubs? | 6 enquire about payment of fees?\n3 visit a friend in the student accommodation? | 7 see a doctor?\n4 listen to a talk about English literature? | 8 borrow a book?",
+      "exercise_id": "EX-AVU-U019-19.1",
+      "exercise_number": "19.1",
+      "hidden_key": true,
+      "instructions": "Look at the map in A opposite. Which building must students go to if they want to:",
+      "source_id": "AVU",
+      "unit_key": "AVU-U019"
+    },
+    {
+      "content": "1 Are there likely to be more people in a seminar or a tutorial?\n2 Who is the academic who guides a postgraduate student through their dissertation?\n3 What word is used for the holiday period between university terms or semesters?\n4 What is the difference between a personal tutor and a student counsellor?\n5 What is the difference between a postgrad rep and a research assistant?",
+      "exercise_id": "EX-AVU-U019-19.2",
+      "exercise_number": "19.2",
+      "hidden_key": true,
+      "instructions": "Look at the information in B opposite and answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U019"
+    },
+    {
+      "content": "Hi Mum,\nI’ve settled in well here at Wanstow. I like my room in this hall of 1 ______ . I went to my first\n2 ______ this morning – it was on research methodology - and there were hundreds of students\nthere. The 3 ______ was very good – it was Professor Jones, our head of 4 ______ .\nTomorrow I’ll have my first 5 ______ – that’ll be just me and one other student. We’ll be\ndiscussing what we have to get done by the end of the 6 ______ . I need to try to think some\nmore about the topic for my 7 ______ . When that is finalised I’ll be assigned a 8 ______ .\nI’ll be expected to see him or her at least once a week during their office 9 ______ . I hope I’ll like\nhim or her. You hear some awful stories!\nDaisy",
+      "exercise_id": "EX-AVU-U019-19.3",
+      "exercise_number": "19.3",
+      "hidden_key": true,
+      "instructions": "Complete the email with the missing words.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U019"
+    },
+    {
+      "content": "cafeteria counsellor sophomore lecture lecturer librarian library faculty (AmE)\nprofessor semester junior research assistant research student seminar faculty (BrE)\nsports centre sports grounds tutor tutorial lecture theatre\npeople | places | events or institutions",
+      "exercise_id": "EX-AVU-U019-19.4",
+      "exercise_number": "19.4",
+      "hidden_key": true,
+      "instructions": "Write the words in the box under the correct headings.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U019"
+    },
+    {
+      "content": "1 | 2 | 3\nOnly faculty can | All postgraduates must attend | I went to school at\neat here. | the research methods module. | Millintown, where I got\nmy masters and PhD.\n4 | 5 | 6\nI’m a junior. My brother’s | My dissertation adviser | Did you go straight to\na freshman. He’s just a | has been really helpful. | college after high school?\nyear younger than me.",
+      "exercise_id": "EX-AVU-U019-19.5",
+      "exercise_number": "19.5",
+      "hidden_key": true,
+      "instructions": "Read the sentences and decide who is more likely to be speaking – a British person or an American. Explain why. Use a dictionary to help you if necessary.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U019"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_LAYOUT_FLATTENED_UPSTREAM"
+    ]
+  },
+  "language_functions": [
+    "definition_and_explanation",
+    "classification"
+  ],
+  "over_to_you": "Are universities/colleges in your country roughly based on a similar system to the UK one or the US\none, or are there important differences? Make sure you can describe the main features in English.",
+  "physical_pages": [
+    48,
+    49
+  ],
+  "printed_pages": [
+    46,
+    47
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Academic life",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "The social and academic environment\nA Places\nA | COLLEGE AVENUE F\nKey\nR D\nA Halls of residence1 | G Cafeteria | E | A\nC | E V\nB Staff car park | H University Library | U L\nO | G\nC Administration2 Building I Student Union5 | B | B\nD | Y\nD Arts Faculty3 Building | J Sports ground | I T\nR S | H\nE Great Hall4 | K School6 of Engineering | L | E\nI V I\nU N\nF University Health Centre L Arts Lecture Theatre7 | K\nJ\n1 a building where students live 2 the main offices 3 a group of similar departments 4 a large\nhall where graduation ceremonies are held 5 a building where students meet socially 6 part of a\nuniversity specialising in a particular subject; also department 7 a large hall where lectures are held\nB People, structures and activities\nperson | meaning / example\nprofessor | a senior university teacher: The Head of Department is Professor Bradley.\nlecturer | a university teacher: She’s now a senior lecturer.\nstaff | all the teachers in a university; also faculty AmE\nhead of department the most senior person in a department\ntutor | a teacher who looks after one student or a small group: All students have a personal tutor.\nsupervisor | a teacher with responsibility for a particular student’s work; adviser AmE: a\ndissertation supervisor\npostgraduate | a student who has completed their first degree and is studying for a second degree;\nstudent | graduate student AmE\nresearch student | a postgraduate student doing research\nresearch assistant someone who is paid to do research at the university\nstudent counsellor someone trained to give students advice about their problems\npostgrad rep | someone who acts officially for postgraduate students; postgraduate representative\nA lecture is a large formal class where students listen and take notes. A seminar is a smaller\ndiscussion group. A tutorial is a very small group where students discuss their work with a teacher.\nA semester is a time when a university is open (also term BrE). A vacation is a time when it is closed\n(also holiday BrE). The office hours are the hours when the university offices are open.\nC Ways of talking about academic life: American (AmE) and British English (BrE)\nIn the UK, school is your primary or | In the USA, school is often used to mean\nsecondary education. University is your | university. For example, you can say you\nundergraduate years. A college is a place | go to Cornell University, or you go to\nthat specialises in certain subjects, for | school at Harvard. College refers to your\nexample an art college. When you go to | undergraduate years. When you go to\nuniversity, you start as a fresher in your | college, you start as a freshman in your\nfirst year, then you become a second- | first year. The following year you become\nyear student and, next, a third-year | a sophomore, then a junior and finally a\nstudent, etc. | senior in your fourth year.",
+    "sections": [
+      {
+        "content": "A | COLLEGE AVENUE F\nKey\nR D\nA Halls of residence1 | G Cafeteria | E | A\nC | E V\nB Staff car park | H University Library | U L\nO | G\nC Administration2 Building I Student Union5 | B | B\nD | Y\nD Arts Faculty3 Building | J Sports ground | I T\nR S | H\nE Great Hall4 | K School6 of Engineering | L | E\nI V I\nU N\nF University Health Centre L Arts Lecture Theatre7 | K\nJ\n1 a building where students live 2 the main offices 3 a group of similar departments 4 a large\nhall where graduation ceremonies are held 5 a building where students meet socially 6 part of a\nuniversity specialising in a particular subject; also department 7 a large hall where lectures are held",
+        "section_id": "A",
+        "title": "Places"
+      },
+      {
+        "content": "person | meaning / example\nprofessor | a senior university teacher: The Head of Department is Professor Bradley.\nlecturer | a university teacher: She’s now a senior lecturer.\nstaff | all the teachers in a university; also faculty AmE\nhead of department the most senior person in a department\ntutor | a teacher who looks after one student or a small group: All students have a personal tutor.\nsupervisor | a teacher with responsibility for a particular student’s work; adviser AmE: a\ndissertation supervisor\npostgraduate | a student who has completed their first degree and is studying for a second degree;\nstudent | graduate student AmE\nresearch student | a postgraduate student doing research\nresearch assistant someone who is paid to do research at the university\nstudent counsellor someone trained to give students advice about their problems\npostgrad rep | someone who acts officially for postgraduate students; postgraduate representative\nA lecture is a large formal class where students listen and take notes. A seminar is a smaller\ndiscussion group. A tutorial is a very small group where students discuss their work with a teacher.\nA semester is a time when a university is open (also term BrE). A vacation is a time when it is closed\n(also holiday BrE). The office hours are the hours when the university offices are open.",
+        "section_id": "B",
+        "title": "People, structures and activities"
+      },
+      {
+        "content": "In the UK, school is your primary or | In the USA, school is often used to mean\nsecondary education. University is your | university. For example, you can say you\nundergraduate years. A college is a place | go to Cornell University, or you go to\nthat specialises in certain subjects, for | school at Harvard. College refers to your\nexample an art college. When you go to | undergraduate years. When you go to\nuniversity, you start as a fresher in your | college, you start as a freshman in your\nfirst year, then you become a second- | first year. The following year you become\nyear student and, next, a third-year | a sophomore, then a junior and finally a\nstudent, etc. | senior in your fourth year.",
+        "section_id": "C",
+        "title": "Ways of talking about academic life: American (AmE) and British English (BrE)"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "Key",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Key"
+      },
+      {
+        "expression": "Halls of residence",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A Halls of residence1"
+      },
+      {
+        "expression": "Cafeteria",
+        "font": "SourceSansPro-Bold",
+        "source_context": "G Cafeteria"
+      },
+      {
+        "expression": "Library",
+        "font": "SourceSansPro-Bold",
+        "source_context": "H University Library"
+      },
+      {
+        "expression": "Administration",
+        "font": "SourceSansPro-Bold",
+        "source_context": "C Administration2 Building"
+      },
+      {
+        "expression": "Student Union",
+        "font": "SourceSansPro-Bold",
+        "source_context": "I Student Union5"
+      },
+      {
+        "expression": "Faculty",
+        "font": "SourceSansPro-Bold",
+        "source_context": "D Arts Faculty3 Building"
+      },
+      {
+        "expression": "Sports ground",
+        "font": "SourceSansPro-Bold",
+        "source_context": "J Sports ground"
+      },
+      {
+        "expression": "Great Hall",
+        "font": "SourceSansPro-Bold",
+        "source_context": "E Great Hall4"
+      },
+      {
+        "expression": "School",
+        "font": "SourceSansPro-Bold",
+        "source_context": "K School6 of Engineering"
+      },
+      {
+        "expression": "Lecture Theatre",
+        "font": "SourceSansPro-Bold",
+        "source_context": "L Arts Lecture Theatre7"
+      },
+      {
+        "expression": "Health Centre",
+        "font": "SourceSansPro-Bold",
+        "source_context": "F University Health Centre"
+      },
+      {
+        "expression": "departments",
+        "font": "SourceSansPro-Bold",
+        "source_context": "1 a building where students live 2 the main offices 3 a group of similar departments 4 a large"
+      },
+      {
+        "expression": "department",
+        "font": "SourceSansPro-Bold",
+        "source_context": "university specialising in a particular subject; also department 7 a large hall where lectures are held"
+      },
+      {
+        "expression": "person",
+        "font": "SourceSansPro-Bold",
+        "source_context": "person"
+      },
+      {
+        "expression": "meaning / example",
+        "font": "SourceSansPro-Bold",
+        "source_context": "meaning / example"
+      },
+      {
+        "expression": "professor",
+        "font": "SourceSansPro-Bold",
+        "source_context": "professor"
+      },
+      {
+        "expression": "lecturer",
+        "font": "SourceSansPro-Bold",
+        "source_context": "lecturer"
+      },
+      {
+        "expression": "staff",
+        "font": "SourceSansPro-Bold",
+        "source_context": "staff"
+      },
+      {
+        "expression": "head of department",
+        "font": "SourceSansPro-Bold",
+        "source_context": "head of department"
+      },
+      {
+        "expression": "tutor",
+        "font": "SourceSansPro-Bold",
+        "source_context": "tutor"
+      },
+      {
+        "expression": "supervisor",
+        "font": "SourceSansPro-Bold",
+        "source_context": "supervisor"
+      },
+      {
+        "expression": "adviser",
+        "font": "SourceSansPro-Bold",
+        "source_context": "a teacher with responsibility for a particular student’s work; adviser AmE: a"
+      },
+      {
+        "expression": "postgraduate",
+        "font": "SourceSansPro-Bold",
+        "source_context": "postgraduate"
+      },
+      {
+        "expression": "student",
+        "font": "SourceSansPro-Bold",
+        "source_context": "student"
+      },
+      {
+        "expression": "graduate student",
+        "font": "SourceSansPro-Bold",
+        "source_context": "graduate student AmE"
+      },
+      {
+        "expression": "research student",
+        "font": "SourceSansPro-Bold",
+        "source_context": "research student"
+      },
+      {
+        "expression": "research assistant",
+        "font": "SourceSansPro-Bold",
+        "source_context": "research assistant"
+      },
+      {
+        "expression": "student counsellor",
+        "font": "SourceSansPro-Bold",
+        "source_context": "student counsellor"
+      },
+      {
+        "expression": "postgrad rep",
+        "font": "SourceSansPro-Bold",
+        "source_context": "postgrad rep"
+      },
+      {
+        "expression": "postgraduate representative",
+        "font": "SourceSansPro-Bold",
+        "source_context": "someone who acts officially for postgraduate students; postgraduate representative"
+      },
+      {
+        "expression": "lecture",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A lecture is a large formal class where students listen and take notes. A seminar is a smaller"
+      },
+      {
+        "expression": "seminar",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A lecture is a large formal class where students listen and take notes. A seminar is a smaller"
+      },
+      {
+        "expression": "tutorial",
+        "font": "SourceSansPro-Bold",
+        "source_context": "discussion group. A tutorial is a very small group where students discuss their work with a teacher."
+      },
+      {
+        "expression": "semester",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A semester is a time when a university is open (also term BrE). A vacation is a time when it is closed"
+      },
+      {
+        "expression": "term",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A semester is a time when a university is open (also term BrE). A vacation is a time when it is closed"
+      },
+      {
+        "expression": "vacation",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A semester is a time when a university is open (also term BrE). A vacation is a time when it is closed"
+      },
+      {
+        "expression": "holiday",
+        "font": "SourceSansPro-Bold",
+        "source_context": "(also holiday BrE). The office hours are the hours when the university offices are open."
+      },
+      {
+        "expression": "office hours",
+        "font": "SourceSansPro-Bold",
+        "source_context": "(also holiday BrE). The office hours are the hours when the university offices are open."
+      },
+      {
+        "expression": "University",
+        "font": "SourceSansPro-Bold",
+        "source_context": "secondary education. University is your"
+      },
+      {
+        "expression": "college",
+        "font": "SourceSansPro-Bold",
+        "source_context": "undergraduate years. A college is a place"
+      },
+      {
+        "expression": "fresher",
+        "font": "SourceSansPro-Bold",
+        "source_context": "university, you start as a fresher in your"
+      },
+      {
+        "expression": "freshman",
+        "font": "SourceSansPro-Bold",
+        "source_context": "college, you start as a freshman in your"
+      },
+      {
+        "expression": "second-",
+        "font": "SourceSansPro-Bold",
+        "source_context": "first year, then you become a second-"
+      },
+      {
+        "expression": "year",
+        "font": "SourceSansPro-Bold",
+        "source_context": "year student and, next, a third-year"
+      },
+      {
+        "expression": "third-year",
+        "font": "SourceSansPro-Bold",
+        "source_context": "year student and, next, a third-year"
+      },
+      {
+        "expression": "sophomore",
+        "font": "SourceSansPro-Bold",
+        "source_context": "a sophomore, then a junior and finally a"
+      },
+      {
+        "expression": "junior",
+        "font": "SourceSansPro-Bold",
+        "source_context": "a sophomore, then a junior and finally a"
+      },
+      {
+        "expression": "senior",
+        "font": "SourceSansPro-Bold",
+        "source_context": "senior in your fourth year."
+      }
+    ]
+  },
+  "theory_pages": [
+    48
+  ],
+  "title": "The social and academic environment",
+  "topics": [
+    "education_and_learning",
+    "housing_and_urbanisation"
+  ],
+  "unit_key": "AVU-U019",
+  "unit_number": 19,
+  "unit_role": "core_teaching_unit"
+}

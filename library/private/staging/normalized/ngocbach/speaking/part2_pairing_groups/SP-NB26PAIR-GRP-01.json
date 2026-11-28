@@ -1,0 +1,212 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c7eeb84aa8ee73f34c4d91e23a776f05ddeeeee321774e4975ddeaff5a5d2f24",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:1",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0001"
+  },
+  "applicable_prompts": [
+    "Describe a famous person in your local area",
+    "Describe a person you know who did something difficult and was successful",
+    "Describe a person you know who is very organized",
+    "Describe a happy person you know",
+    "Describe someone who is older than you that you admire",
+    "Describe a person who is good at learning and speaking new languages",
+    "Describe a person you know who would like to choose a career in the medical field",
+    "Describe a person you know who has a successful business",
+    "A person who works in a successful company"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-01",
+  "group_number": 1,
+  "matched_part2_ids": [
+    {
+      "card_number": 4,
+      "cue_prompt": "Describe a famous person in your local area",
+      "matched_applicable_prompt": "Describe a famous person in your local area",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-004"
+    },
+    {
+      "card_number": 6,
+      "cue_prompt": "Describe a person you know who did something difficult and was successful",
+      "matched_applicable_prompt": "Describe a person you know who did something difficult and was successful",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-006"
+    },
+    {
+      "card_number": 12,
+      "cue_prompt": "Describe a person you know who is very organized",
+      "matched_applicable_prompt": "Describe a person you know who is very organized",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-012"
+    },
+    {
+      "card_number": 14,
+      "cue_prompt": "Describe a happy person you know",
+      "matched_applicable_prompt": "Describe a happy person you know",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-014"
+    },
+    {
+      "card_number": 21,
+      "cue_prompt": "Describe someone who is older than you that you admire",
+      "matched_applicable_prompt": "Describe someone who is older than you that you admire",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-021"
+    },
+    {
+      "card_number": 40,
+      "cue_prompt": "Describe a person who is good at learning and speaking new languages",
+      "matched_applicable_prompt": "Describe a person who is good at learning and speaking new languages",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-040"
+    },
+    {
+      "card_number": 43,
+      "cue_prompt": "Describe a person you know who would like to choose a career in the medical field (e.g. a doctor, a nurse)",
+      "matched_applicable_prompt": "Describe a person you know who would like to choose a career in the medical field",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-043"
+    },
+    {
+      "card_number": 45,
+      "cue_prompt": "Describe a person you know who has a successful business",
+      "matched_applicable_prompt": "Describe a person you know who has a successful business",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-045"
+    },
+    {
+      "card_number": 60,
+      "cue_prompt": "A person who works in a successful company",
+      "matched_applicable_prompt": "A person who works in a successful company",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-060"
+    }
+  ],
+  "pages": [
+    1
+  ],
+  "samples": [
+    {
+      "label": "Nói về chú Minh - Bác sĩ/Người kinh doanh thành công",
+      "pages": [
+        1
+      ],
+      "sample_code": "1.1",
+      "sample_transcript": "I would like to talk about my Uncle Minh. He is a doctor who runs a very successful private clinic in my city. When he was young, his family was poor, but he didn't give up. He studied very hard to get a medical degree. Now, he is a highly respected person in our community. I really admire him because he is incredibly organized. Even though he has a heavy workload, he always manages his time well. Moreover, he is a very optimistic person. He always smiles and brings a positive energy to his patients. He taught me that if you work hard and stay positive, you can overcome any difficulty. He is definitely my role model.",
+      "vocabulary": [
+        {
+          "expression": "Respected",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Được kính trọng",
+          "pages": [
+            1
+          ],
+          "pos": "adj",
+          "sample_code": "1.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Incredibly organized",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Cực kỳ có tổ chức/ngăn nắp",
+          "pages": [
+            1
+          ],
+          "pos": "adj",
+          "sample_code": "1.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Optimistic",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Lạc quan",
+          "pages": [
+            1
+          ],
+          "pos": "adj",
+          "sample_code": "1.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Role model",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Hình mẫu lý tưởng",
+          "pages": [
+            1
+          ],
+          "pos": "n",
+          "sample_code": "1.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 117
+    },
+    {
+      "label": "Nói về cô Hoa - Học ngôn ngữ giỏi/Vượt qua khó khăn",
+      "pages": [
+        1
+      ],
+      "sample_code": "1.2",
+      "sample_transcript": "I want to share about a woman named Hoa, who is older than me. She works at a successful multinational company. What makes her stand out is her exceptional ability to learn new languages. She can speak English, French, and Chinese fluently. A few years ago, she did something very difficult: she moved to a foreign country completely alone to start a new business. Despite facing many culture shocks and business challenges, her perseverance helped her succeed. She is always happy and willing to help young people like me. I admire her courage and her dedication to learning. Whenever I face a hard problem, I think of her as a great source of inspiration.",
+      "vocabulary": [
+        {
+          "expression": "Exceptional",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Xuất chúng, xuất sắc",
+          "pages": [
+            1
+          ],
+          "pos": "adj",
+          "sample_code": "1.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Perseverance",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Sự kiên trì, bền bỉ",
+          "pages": [
+            1
+          ],
+          "pos": "n",
+          "sample_code": "1.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Courage",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Sự can đảm",
+          "pages": [
+            1
+          ],
+          "pos": "n",
+          "sample_code": "1.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Dedication",
+          "group_id": "SP-NB26PAIR-GRP-01",
+          "meaning_vi": "Sự cống hiến, tận tâm",
+          "pages": [
+            1
+          ],
+          "pos": "n",
+          "sample_code": "1.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 114
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "NGƯỜI TRUYỀN CẢM HỨNG & THÀNH CÔNG"
+}

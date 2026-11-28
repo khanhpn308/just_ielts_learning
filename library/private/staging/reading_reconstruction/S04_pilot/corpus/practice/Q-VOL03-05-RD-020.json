@@ -1,0 +1,44 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "44ae2a7a68be6b11687f2e46ce08a1f2b48c9a71ffd5fe933433e03d4d1e89c0",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 5913, 8678, 6280], \"page\": 48}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-05-RD02-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "Robots will work independently of humans.",
+    "B": "Robots will begin to oppose human interests.",
+    "C": "Robots will be used to help humans perform tasks more efficiently.",
+    "D": "Robots will think in the same way as humans.",
+    "E": "Robots will become too costly to use on space missions."
+  },
+  "passage_id": "PASSAGE-VOL03-05-RD02",
+  "prompt_text": "According to the writer, which TWO predictions about artificial intelligence have not yet been fulfilled?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-05-RD-020",
+  "question_number": 20,
+  "question_type": "multiple-choice-multi"
+}

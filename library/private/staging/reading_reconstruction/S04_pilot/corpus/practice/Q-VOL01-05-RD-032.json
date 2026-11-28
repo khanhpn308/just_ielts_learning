@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "944443ac602a6e423d0d46f90f56592f2d752e26935f781395b41307373c8fd0",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1614, 2970, 8302, 3320], \"page\": 17}]",
+    "relative_path": "private/raw/VOL 1/TEST 5/Test_5.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-9e41207ac2e1",
+    "source_legacy_id": "SRC-031",
+    "source_sha256": "a39ddeb7b4bcf4a60deb9a3fbc5766bb72e5ba6c14fd8889528a7e1c1f65e663",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-05-RD03-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-05-RD03",
+  "prompt_text": "32. The Grimm brothers based the story “Cinderella” on the life of Dorothea Viehmann",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-05-RD-032",
+  "question_number": 32,
+  "question_type": "yes-no-not-given"
+}

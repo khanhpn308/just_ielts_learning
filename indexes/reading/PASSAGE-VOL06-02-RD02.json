@@ -1,0 +1,259 @@
+{
+  "passage_id": "PASSAGE-VOL06-02-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-02-RD02.json",
+  "title": "Australia's camouflaged creatures",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-02-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-014.json",
+          "question_id": "Q-VOL06-02-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-014": "SLOT-VOL06-02-RD-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-015.json",
+          "question_id": "Q-VOL06-02-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-015": "SLOT-VOL06-02-RD-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-016.json",
+          "question_id": "Q-VOL06-02-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-016": "SLOT-VOL06-02-RD-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-017.json",
+          "question_id": "Q-VOL06-02-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-017": "SLOT-VOL06-02-RD-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-018.json",
+          "question_id": "Q-VOL06-02-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-018": "SLOT-VOL06-02-RD-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-02-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-019.json",
+          "question_id": "Q-VOL06-02-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-019": "SLOT-VOL06-02-RD-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-020.json",
+          "question_id": "Q-VOL06-02-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-020": "SLOT-VOL06-02-RD-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-021.json",
+          "question_id": "Q-VOL06-02-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-021": "SLOT-VOL06-02-RD-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-022.json",
+          "question_id": "Q-VOL06-02-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-022": "SLOT-VOL06-02-RD-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-023.json",
+          "question_id": "Q-VOL06-02-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-023": "SLOT-VOL06-02-RD-023"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-02-RD02-G03.json",
+      "context": "The bluestriped fangblenny Dr Karen Cheney studies the bluestriped fangblenny on 24………………………. off Queensland's coast. She found that the fangblenny was able to make itself resemble other fish by adjusting its colouration. The fangblenny impersonates the striped cleaner wrasse, a fish that is welcomed by other species as it gets rid of their 25………………………. . The fangblenny can approach its 26………………………. without drawing the attention of predators or disturbing the work of the striped cleaner wrasse.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-024.json",
+          "question_id": "Q-VOL06-02-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-024": "SLOT-VOL06-02-RD-024"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-024": {
+              "end": 93,
+              "start": 81,
+              "token": "24………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-025.json",
+          "question_id": "Q-VOL06-02-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-025": "SLOT-VOL06-02-RD-025"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-025": {
+              "end": 355,
+              "start": 343,
+              "token": "25………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-026.json",
+          "question_id": "Q-VOL06-02-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-026": "SLOT-VOL06-02-RD-026"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-026": {
+              "end": 402,
+              "start": 390,
+              "token": "26………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

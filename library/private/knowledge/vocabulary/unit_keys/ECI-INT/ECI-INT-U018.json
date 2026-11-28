@@ -1,0 +1,74 @@
+{
+  "answer_key": {
+    "answers": {
+      "18.1": "‘fat’ words    ‘thin’ words\nportly    lanky\ndumpy    slender\nchubby    slim\n1 slender, slim    4 portly\n2 lanky    5 dumpy\n3 chubby",
+      "18.2": "bushy eyebrows    droopy moustache\noval face    chubby cheeks\nstriking resemblance    dishevelled hair\nbroad shoulders",
+      "18.3": "1 immaculately groomed    6 slim/slender waist\n2 jet-black    7 portly gentleman\n3 shoulder-length    8 youthful appearance\n4 lovely complexion    9 gone\n5 striking appearance    10 go",
+      "18.4": "1 fair; dark    3 round/pointed; pointed/round\n2 upturned; straight    4 coarse; sleek"
+    },
+    "exercises": {
+      "18.1": {
+        "annotated_answer_text": "‘fat’ words    ‘thin’ words\nportly    lanky\ndumpy    slender\nchubby    slim\n1 slender, slim    4 portly\n2 lanky    5 dumpy\n3 chubby",
+        "answer_text": "‘fat’ words    ‘thin’ words\nportly    lanky\ndumpy    slender\nchubby    slim\n1 slender, slim    4 portly\n2 lanky    5 dumpy\n3 chubby",
+        "exercise_id": "EX-ECI-INT-U018-18.1",
+        "exercise_number": "18.1",
+        "physical_pages": [
+          139
+        ],
+        "printed_pages": [
+          135
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "18.2": {
+        "annotated_answer_text": "bushy eyebrows    droopy moustache\noval face    chubby cheeks\nstriking resemblance    dishevelled hair\nbroad shoulders",
+        "answer_text": "bushy eyebrows    droopy moustache\noval face    chubby cheeks\nstriking resemblance    dishevelled hair\nbroad shoulders",
+        "exercise_id": "EX-ECI-INT-U018-18.2",
+        "exercise_number": "18.2",
+        "physical_pages": [
+          140
+        ],
+        "printed_pages": [
+          136
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "18.3": {
+        "annotated_answer_text": "1 immaculately groomed    6 slim/slender waist\n2 jet-black    7 portly gentleman\n3 shoulder-length    8 youthful appearance\n4 lovely complexion    9 gone\n5 striking appearance    10 go",
+        "answer_text": "1 immaculately groomed    6 slim/slender waist\n2 jet-black    7 portly gentleman\n3 shoulder-length    8 youthful appearance\n4 lovely complexion    9 gone\n5 striking appearance    10 go",
+        "exercise_id": "EX-ECI-INT-U018-18.3",
+        "exercise_number": "18.3",
+        "physical_pages": [
+          140
+        ],
+        "printed_pages": [
+          136
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "18.4": {
+        "annotated_answer_text": "1 fair; dark    3 round/pointed; pointed/round\n2 upturned; straight    4 coarse; sleek",
+        "answer_text": "1 fair; dark    3 round/pointed; pointed/round\n2 upturned; straight    4 coarse; sleek",
+        "exercise_id": "EX-ECI-INT-U018-18.4",
+        "exercise_number": "18.4",
+        "physical_pages": [
+          140
+        ],
+        "printed_pages": [
+          136
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U018"
+}

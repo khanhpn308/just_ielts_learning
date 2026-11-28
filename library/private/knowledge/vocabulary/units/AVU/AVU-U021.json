@@ -1,0 +1,188 @@
+{
+  "academic_register": "academic_neutral",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U021.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "educational_technology",
+    "online_learning"
+  ],
+  "exercise_pages": [
+    53
+  ],
+  "exercises": [
+    {
+      "content": "1 a language course in which the teacher gives feedback to work that students deposited\nonline earlier\n2 a classroom\n3 a student chat room online where students discuss their courses, problems, etc.\n4 an engineering course where the teacher and students are in immediate contact, with each other\n5 a college web page where students can find links to websites connected with their course\n6 a social work course in which students study at home and correspond with their tutors by phone\nor email\n7 software that lets a maths teachers see what work their students have done, how long they spent\non it, etc.\n8 studying geography via a computer rather than in a face-to-face classroom",
+      "exercise_id": "EX-AVU-U021-21.1",
+      "exercise_number": "21.1",
+      "hidden_key": true,
+      "instructions": "Match the examples with e-learning phrases from A opposite.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U021"
+    },
+    {
+      "content": "1 The LMS can follow the progress of courses and see how the students are using them. ______\n2 The online course provides an environment experienced via the computer which makes learning ______ ______\neasier for students. ______\n3 Students can access material from very many sources via the learning portal. The portal gives ______\nthem access all joined together to content, support and services. ______\n4 In asynchronous learning, students only interact with their teachers at given times, not ______\ncontinuously. However, online learning encourages working together, sharing the same goals. ______ ______",
+      "exercise_id": "EX-AVU-U021-21.2",
+      "exercise_number": "21.2",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined parts of the sentences using words and phrases from A opposite.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U021"
+    },
+    {
+      "content": "Next semester we’ll be going over to the blended learning programme. For the online elements\nyou’ll record your experience of the course and any thoughts you have on 1b ______ ,\nor 2v ______ if you want to use video. And you can work together and edit stuff on\n3w ______ and leave messages on the 4f ______ . The good thing is that, for the\ntasks and exercises, you’ll be able to work at your own 5p ______ . I’ll be 6m ______\nyour work but I won’t be watching you all the time. You’ll be assessed in the normal way for\nthe assignments, just as you would in the 7c ______ classroom, but there’ll also be\n8p ______ assessment where you’ll assess each other’s work. One thing I would warn\nyou about, though: the 9p ______ detection software is very good these days, so make\nsure everything you submit is your own work and not copied from the internet or from another\nstudent. And you won’t have to panic to take notes at lectures and so on because there’ll be\n10w ______ you can watch at any time.",
+      "exercise_id": "EX-AVU-U021-21.3",
+      "exercise_number": "21.3",
+      "hidden_key": true,
+      "instructions": "Read what Dr Phelan says about a blended learning programme and complete it with words from B opposite. The first letter of each word is given to help you.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U021"
+    },
+    {
+      "content": "computer-mediated flipped classroom virtual campus\nmobile learning MOOCs adaptive learning\n1 Smart phones and tablets are useful ______ resources.\n2 ______ improves as students input their essays to the system. The computer learns about\neach student’s typical behaviour and can give individual feedback.\n3 ______ pedagogy only began on a large scale in the first decade of this century. Before that,\nmost learning was done using books in face-to-face classrooms.\n4 The ______ alters the balance between what is done in class and what is done for\nhomework.\n5 When you enrol as a student in a ______ , you do not even need to leave your home.\n6 Popular ______ can often attract hundreds of thousands of participants globally.",
+      "exercise_id": "EX-AVU-U021-21.4",
+      "exercise_number": "21.4",
+      "hidden_key": true,
+      "instructions": "Complete the sentences using words from the box.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U021"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "definition_and_explanation",
+    "evaluation"
+  ],
+  "over_to_you": null,
+  "physical_pages": [
+    52,
+    53
+  ],
+  "printed_pages": [
+    50,
+    51
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Academic life",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "E-learning\nA E-learning terminology\nLook at this glossary of e-learning terminology.\nDistance education: Education in which the instructor and the student are in\ndifferent locations and may also be working at different times.\nE-learning: Learning that occurs through the use of digitally delivered content\nand support.\nSynchronous learning: Online learning in which instructors and participants are\nlogged in at the same time and instructors and students communicate directly with\neach other in real time.\nAsynchronous learning: Online learning in which students and instructors can\nparticipate intermittently1 at times that suit them individually.\nLearning environment: The physical or virtual2 context for learning.\nLMS (learning management system): Software that is used to organise the\nadministration of learning. It allows instructors to register and track3 learners, and can\nrecord data and provide feedback for all participants.\nOnline community: A meeting place on the internet for people who share common\ninterests and needs, facilitating4 contact and collaboration5 between them.\nLearning portal: Website offering consolidated6 access to multiple7 sources of\neducational resources.\n1 stopping and starting repeatedly, not continuously 2 that can be experienced via a computer,\nwithout the need to go to the physical location 3 follow the progress of 4 making easier\n5 working together with the same goals 6 brought together in one place 7 very many\nB E-learning environments\n1\n2\n3\n4 | 5 | 6\n7 | 8\n9\n10 | 11\n12\n1 traditional 2 which happens via a computer 3 where work usually done in class can become\nhomework and vice-versa 4 a blog is a record of opinions and experiences on the internet; a\nblog with video is a vlog; a wiki allows users to add and edit content, a forum (plural fora) is a\nwebsite where people can discuss subjects 5 seminars delivered over the internet 6 watched\nand checked 7 at their own speed 8 where students mark each other’s work 9 software that\nchecks whether someone has copied someone else’s work 10 massive open online courses:\ncourses delivered over the internet and free of charge 11 learning via smart phones, tablets,\netc. 12 learning where the computer changes the feedback it gives according to the behaviour of\nthe individual user",
+    "sections": [
+      {
+        "content": "Look at this glossary of e-learning terminology.\nDistance education: Education in which the instructor and the student are in\ndifferent locations and may also be working at different times.\nE-learning: Learning that occurs through the use of digitally delivered content\nand support.\nSynchronous learning: Online learning in which instructors and participants are\nlogged in at the same time and instructors and students communicate directly with\neach other in real time.\nAsynchronous learning: Online learning in which students and instructors can\nparticipate intermittently1 at times that suit them individually.\nLearning environment: The physical or virtual2 context for learning.\nLMS (learning management system): Software that is used to organise the\nadministration of learning. It allows instructors to register and track3 learners, and can\nrecord data and provide feedback for all participants.\nOnline community: A meeting place on the internet for people who share common\ninterests and needs, facilitating4 contact and collaboration5 between them.\nLearning portal: Website offering consolidated6 access to multiple7 sources of\neducational resources.\n1 stopping and starting repeatedly, not continuously 2 that can be experienced via a computer,\nwithout the need to go to the physical location 3 follow the progress of 4 making easier\n5 working together with the same goals 6 brought together in one place 7 very many",
+        "section_id": "A",
+        "title": "E-learning terminology"
+      },
+      {
+        "content": "1\n2\n3\n4 | 5 | 6\n7 | 8\n9\n10 | 11\n12\n1 traditional 2 which happens via a computer 3 where work usually done in class can become\nhomework and vice-versa 4 a blog is a record of opinions and experiences on the internet; a\nblog with video is a vlog; a wiki allows users to add and edit content, a forum (plural fora) is a\nwebsite where people can discuss subjects 5 seminars delivered over the internet 6 watched\nand checked 7 at their own speed 8 where students mark each other’s work 9 software that\nchecks whether someone has copied someone else’s work 10 massive open online courses:\ncourses delivered over the internet and free of charge 11 learning via smart phones, tablets,\netc. 12 learning where the computer changes the feedback it gives according to the behaviour of\nthe individual user",
+        "section_id": "B",
+        "title": "E-learning environments"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "Distance education",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Distance education: Education in which the instructor and the student are in"
+      },
+      {
+        "expression": "E-learning",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "E-learning: Learning that occurs through the use of digitally delivered content"
+      },
+      {
+        "expression": "Synchronous learning",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Synchronous learning: Online learning in which instructors and participants are"
+      },
+      {
+        "expression": "Asynchronous learning",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Asynchronous learning: Online learning in which students and instructors can"
+      },
+      {
+        "expression": "intermittently",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "participate intermittently1 at times that suit them individually."
+      },
+      {
+        "expression": "Learning environment",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Learning environment: The physical or virtual2 context for learning."
+      },
+      {
+        "expression": "virtual",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Learning environment: The physical or virtual2 context for learning."
+      },
+      {
+        "expression": "LMS (learning management system",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "LMS (learning management system): Software that is used to organise the"
+      },
+      {
+        "expression": "track",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "administration of learning. It allows instructors to register and track3 learners, and can"
+      },
+      {
+        "expression": "Online community",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Online community: A meeting place on the internet for people who share common"
+      },
+      {
+        "expression": "facilitating",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "interests and needs, facilitating4 contact and collaboration5 between them."
+      },
+      {
+        "expression": "collaboration",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "interests and needs, facilitating4 contact and collaboration5 between them."
+      },
+      {
+        "expression": "Learning portal",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Learning portal: Website offering consolidated6 access to multiple7 sources of"
+      },
+      {
+        "expression": "consolidated",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Learning portal: Website offering consolidated6 access to multiple7 sources of"
+      },
+      {
+        "expression": "multiple",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "Learning portal: Website offering consolidated6 access to multiple7 sources of"
+      }
+    ]
+  },
+  "theory_pages": [
+    52
+  ],
+  "title": "E-learning",
+  "topics": [
+    "education_and_learning",
+    "science_and_technology"
+  ],
+  "unit_key": "AVU-U021",
+  "unit_number": 21,
+  "unit_role": "core_teaching_unit"
+}

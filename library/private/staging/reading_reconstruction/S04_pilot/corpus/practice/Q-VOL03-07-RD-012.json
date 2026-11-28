@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "701b89b0c98fc7b8f25def330269c714f206bd157e03aaa0954ed5c25ddf087e",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1194, 4074, 6452, 4194], \"page\": 70}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-07-RD01-G03",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-07-RD01",
+  "prompt_text": "12. Capturing carbon dioxide has become financially attractive.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-07-RD-012",
+  "question_number": 12,
+  "question_type": "true-false-not-given"
+}

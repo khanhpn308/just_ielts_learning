@@ -1,0 +1,181 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "0b2bb463a3d75e8692ade18e61d5f107b20ae87ee2e90ab3dcffdf1ea1082022",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:8",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0007"
+  },
+  "applicable_prompts": [
+    "Describe a law on environmental protection",
+    "Describe a tall building you like or dislike",
+    "A new law you would like to introduce in your country",
+    "An environmental law you would like your country to introduce",
+    "A piece of local news that people are interested in"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-08",
+  "group_number": 8,
+  "matched_part2_ids": [
+    {
+      "card_number": 33,
+      "cue_prompt": "Describe a law on environmental protection",
+      "matched_applicable_prompt": "Describe a law on environmental protection",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-033"
+    },
+    {
+      "card_number": 48,
+      "cue_prompt": "Describe a tall building you like or dislike",
+      "matched_applicable_prompt": "Describe a tall building you like or dislike",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-048"
+    },
+    {
+      "card_number": 51,
+      "cue_prompt": "A new law you would like to introduce in your country",
+      "matched_applicable_prompt": "A new law you would like to introduce in your country",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-051"
+    },
+    {
+      "card_number": 63,
+      "cue_prompt": "An environmental law you would like your country to introduce",
+      "matched_applicable_prompt": "An environmental law you would like your country to introduce",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-063"
+    },
+    {
+      "card_number": 64,
+      "cue_prompt": "A piece of local news that people are interested in",
+      "matched_applicable_prompt": "A piece of local news that people are interested in",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-064"
+    }
+  ],
+  "pages": [
+    7,
+    8
+  ],
+  "samples": [
+    {
+      "label": "Luật cấm rác thải nhựa - Luật mới, Tin tức, Môi trường",
+      "pages": [
+        8
+      ],
+      "sample_code": "8.1",
+      "sample_transcript": "I would like to talk about a new environmental law that I really want my country to introduce. I heard about this idea on a piece of local news last week. The law is a strict ban on single-use plastic bags. Currently, plastic pollution is a massive problem in my city, causing dirty streets and blocked rivers. If this law is introduced, supermarkets will have to use paper bags or reusable bags instead of plastic. I believe this will significantly reduce waste and protect the environment. At first, some people might find it inconvenient, but in the long run, everyone will benefit from a cleaner city. I feel very optimistic about this rule. It is a necessary step towards a sustainable future for our next generation.",
+      "vocabulary": [
+        {
+          "expression": "Significantly",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Đáng kể",
+          "pages": [
+            8
+          ],
+          "pos": "adv",
+          "sample_code": "8.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Inconvenient",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Bất tiện",
+          "pages": [
+            8
+          ],
+          "pos": "adj",
+          "sample_code": "8.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Optimistic",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Lạc quan",
+          "pages": [
+            8
+          ],
+          "pos": "adj",
+          "sample_code": "8.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Sustainable",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Bền vững",
+          "pages": [
+            8
+          ],
+          "pos": "adj",
+          "sample_code": "8.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 126
+    },
+    {
+      "label": "Tòa nhà cao tầng thiết kế xanh - Tòa nhà, Luật môi trường",
+      "pages": [
+        8
+      ],
+      "sample_code": "8.2",
+      "sample_transcript": "I am going to describe a tall building in my city that I really like, and it relates to environmental protection. It is a newly built 40-story office tower in the city center. What makes it special is its \"green design.\" The building has solar panels on the roof and a lot of trees planted on every balcony. I think the government should introduce a law requiring all new tall buildings to have this eco-friendly design. I like this building because it looks very modern but still respects nature. It helps reduce the heat and air pollution in the city. Seeing this building makes me feel hopeful. It proves that we can develop modern infrastructure while still protecting our ecosystem.",
+      "vocabulary": [
+        {
+          "expression": "Eco-friendly",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Thân thiện với môi trường",
+          "pages": [
+            8
+          ],
+          "pos": "adj",
+          "sample_code": "8.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Hopeful",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Đầy hy vọng",
+          "pages": [
+            8
+          ],
+          "pos": "adj",
+          "sample_code": "8.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Infrastructure",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Cơ sở hạ tầng",
+          "pages": [
+            8
+          ],
+          "pos": "n",
+          "sample_code": "8.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Ecosystem",
+          "group_id": "SP-NB26PAIR-GRP-08",
+          "meaning_vi": "Hệ sinh thái",
+          "pages": [
+            8
+          ],
+          "pos": "n",
+          "sample_code": "8.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 120
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "LUẬT PHÁP & MÔI TRƯỜNG XÃ HỘI"
+}

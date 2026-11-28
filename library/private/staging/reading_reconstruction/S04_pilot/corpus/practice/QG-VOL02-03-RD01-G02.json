@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "4b26a69392f6456e4f842558665940f7617537430102f18f63532fa62661d939",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 5977, 8470, 7602], \"page\": 49}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 10,
+  "group_id": "QG-VOL02-03-RD01-G02",
+  "instruction_text": "Questions 6-10\nDo the following statements agree with the claims of the writer in Reading Passage?\nOn your answer sheet please write\nTRUE if the statement agrees with the writer\nFALSE if the statement contradicts with the writer\nNOT GIVEN _ if there is no information about this in the passage.",
+  "passage_id": "PASSAGE-VOL02-03-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "true-false-not-given",
+  "shared_options": null,
+  "start_question_number": 6,
+  "word_limit_rule": null
+}

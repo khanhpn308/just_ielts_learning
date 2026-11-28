@@ -1,0 +1,24 @@
+{
+  "answer_key": {
+    "answers": {
+      "48.1": "1  chat room   4  cookie\n2  webinar   5  attachment\n3  ISP   6  spam",
+      "48.2": "word   opposite   exists   doesn’t exist\ndelete   undelete   ✓\ndownload   upload   ✓\nupdate   downdate   ✓\ninbox   outbox   ✓\nonline   offline   ✓\ninstall   uninstall   ✓",
+      "48.3": "1  upload, online\n2  inbox\n3  install\n4  undelete\n5  offline\n6  update",
+      "48.4": "Suggested answers:\n1   E-signatures are a way of identifying yourself on the internet with a unique code or name, which\nyou can use, for example, to agree to pay for goods.\n2   E-learning means taking courses over the internet instead of going to a school or college to do\nyour studies.\n3   E-enabled here means that all the study materials can be accessed and worked with through the\ninternet.\n4   E-books are books which you buy from the internet, and which you then read on your computer,\ntablet, e-reader or smartphone.\n5   The dotcom economy refers to internet companies, whose web addresses typically end in ‘.com’,\ne.g. a company that sells bicycles over the internet might call itself newbikes.com, which would be\nread aloud as ‘new bikes dot com’.\n6   A tablet is a very thin (and often quite small) portable computer used mostly for email and online\nactivities.\n7   Parental controls are controls on the computer which allow parents to decide which websites\ntheir children can visit and to restrict certain activities.\n8  I can’t stop doing this activity; I want to do it all the time and can’t stop myself."
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-ADV-U048-48.1": "1  chat room   4  cookie\n2  webinar   5  attachment\n3  ISP   6  spam",
+      "EX-EVU-ADV-U048-48.2": "word   opposite   exists   doesn’t exist\ndelete   undelete   ✓\ndownload   upload   ✓\nupdate   downdate   ✓\ninbox   outbox   ✓\nonline   offline   ✓\ninstall   uninstall   ✓",
+      "EX-EVU-ADV-U048-48.3": "1  upload, online\n2  inbox\n3  install\n4  undelete\n5  offline\n6  update",
+      "EX-EVU-ADV-U048-48.4": "Suggested answers:\n1   E-signatures are a way of identifying yourself on the internet with a unique code or name, which\nyou can use, for example, to agree to pay for goods.\n2   E-learning means taking courses over the internet instead of going to a school or college to do\nyour studies.\n3   E-enabled here means that all the study materials can be accessed and worked with through the\ninternet.\n4   E-books are books which you buy from the internet, and which you then read on your computer,\ntablet, e-reader or smartphone.\n5   The dotcom economy refers to internet companies, whose web addresses typically end in ‘.com’,\ne.g. a company that sells bicycles over the internet might call itself newbikes.com, which would be\nread aloud as ‘new bikes dot com’.\n6   A tablet is a very thin (and often quite small) portable computer used mostly for email and online\nactivities.\n7   Parental controls are controls on the computer which allow parents to decide which websites\ntheir children can visit and to restrict certain activities.\n8  I can’t stop doing this activity; I want to do it all the time and can’t stop myself."
+    },
+    "graphical_only_keys": [],
+    "missing_exercise_keys": [],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "unit_key": "EVU-ADV-U048"
+}

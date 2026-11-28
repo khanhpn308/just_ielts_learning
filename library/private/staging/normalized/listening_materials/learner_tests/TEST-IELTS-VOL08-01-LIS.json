@@ -1,0 +1,648 @@
+{
+  "audio_assets": [],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL08_T01_image1.jpg"
+  ],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL08-01-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Date of birth:     1 .............",
+          "question_id": "Q-VOL08-01-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Contact tel. no.:      2 ............",
+          "question_id": "Q-VOL08-01-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "wants to travel in 3 ......... Europe",
+          "question_id": "Q-VOL08-01-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "hopes to travel by 4 .......",
+          "question_id": "Q-VOL08-01-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "interested in working in a 5............",
+          "question_id": "Q-VOL08-01-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "recommended to consider an alternative e.g. 6........... work",
+          "question_id": "Q-VOL08-01-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "advised to buy a European 7...........for travelling",
+          "question_id": "Q-VOL08-01-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "given a 8 ........... with accommodation details",
+          "question_id": "Q-VOL08-01-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "agreed to take out 9 .........from the Agency",
+          "question_id": "Q-VOL08-01-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "told to use an 10 .........for contacting people",
+          "question_id": "Q-VOL08-01-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-01-LS01",
+      "section_number": 1,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 1 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL08-01-LS-G02",
+          "instruction_text": "Questions 11–15 Label the map below. Choose the correct letter, A-H, next to questions",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL08-01-LS-G03",
+          "instruction_text": "Questions 16–20 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": null,
+          "prompt_text": "11 seating area",
+          "question_id": "Q-VOL08-01-LS-011",
+          "question_number": 11,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": null,
+          "prompt_text": "12 cushions",
+          "question_id": "Q-VOL08-01-LS-012",
+          "question_number": 12,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": null,
+          "prompt_text": "13 computer bench",
+          "question_id": "Q-VOL08-01-LS-013",
+          "question_number": 13,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": null,
+          "prompt_text": "14 café bar",
+          "question_id": "Q-VOL08-01-LS-014",
+          "question_number": 14,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 newspapers",
+          "question_id": "Q-VOL08-01-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "sell as many books as possible",
+            "B": "create an energetic environment",
+            "C": "attract people to remain in the shop"
+          },
+          "prompt_text": "16 bookshop aims to",
+          "question_id": "Q-VOL08-01-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ground floor",
+            "B": "highest level",
+            "C": "midway up"
+          },
+          "prompt_text": "17 children’s books are located",
+          "question_id": "Q-VOL08-01-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "train floor-staff to take care children",
+            "B": "free nursery",
+            "C": "professional child care"
+          },
+          "prompt_text": "18 parents to relax",
+          "question_id": "Q-VOL08-01-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to sell more books",
+            "B": "author gathering",
+            "C": "bring more money by charing"
+          },
+          "prompt_text": "19 regular book reading",
+          "question_id": "Q-VOL08-01-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "encourage their works to be published",
+            "B": "to become professional poet",
+            "C": "to read them in public"
+          },
+          "prompt_text": "20 poetry workshop",
+          "question_id": "Q-VOL08-01-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-01-LS02",
+      "section_number": 2,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 1 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL08-01-LS-G04",
+          "instruction_text": "Questions 21–24 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL08-01-LS-G05",
+          "instruction_text": "Questions 25–30 What criticism is made of each of the following technical aspect of Ron's presentation? Choose SIX correct answers, A-H, next to questions 25-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "too informal"
+            },
+            {
+              "label": "B",
+              "text": "too irregular"
+            },
+            {
+              "label": "C",
+              "text": "too predictable"
+            },
+            {
+              "label": "D",
+              "text": "too sudden"
+            },
+            {
+              "label": "E",
+              "text": "too technical"
+            },
+            {
+              "label": "F",
+              "text": "too unenthusiastic"
+            },
+            {
+              "label": "G",
+              "text": "too loosely related"
+            },
+            {
+              "label": "H",
+              "text": "too vague"
+            }
+          ],
+          "start_question_number": 25,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "given credit to the originators of the JIT idea.",
+            "B": "discussed why the Japanese adopted the JIT idea.",
+            "C": "explained how supermarkets used the JIT idea."
+          },
+          "prompt_text": "21 Ron suggests that in his presentation he should have",
+          "question_id": "Q-VOL08-01-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a description of classic business theory.",
+            "B": "an introductory definition of JIT.",
+            "C": "a statement of the aims of JIT."
+          },
+          "prompt_text": "22 The tutor says that in his presentation Ron omitted",
+          "question_id": "Q-VOL08-01-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a website.",
+            "B": "journal articles",
+            "C": "a textbook."
+          },
+          "prompt_text": "23 Ron says that he found his information on standardising parts from",
+          "question_id": "Q-VOL08-01-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "difficult to apply because of the absence of countable things.",
+            "B": "regarded by most members of staff as unfashionable",
+            "C": "unlikely to be accepted by important clients"
+          },
+          "prompt_text": "24 The tutor suggests that in the service sector, JIT is",
+          "question_id": "Q-VOL08-01-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "speed of delivery 25..........",
+          "question_id": "Q-VOL08-01-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "purpose 26..........",
+          "question_id": "Q-VOL08-01-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "transitions 27..........",
+          "question_id": "Q-VOL08-01-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "visuals 28............",
+          "question_id": "Q-VOL08-01-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "vocabulary 29............",
+          "question_id": "Q-VOL08-01-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "A": "too informal",
+            "B": "too irregular",
+            "C": "too predictable",
+            "D": "too sudden",
+            "E": "too technical",
+            "F": "too unenthusiastic",
+            "G": "too loosely related",
+            "H": "too vague"
+          },
+          "prompt_text": "body language 30............",
+          "question_id": "Q-VOL08-01-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-01-LS03",
+      "section_number": 3,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 1 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL08-01-LS-G06",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "Teaching applied in class 31 .......... method of teaching",
+          "question_id": "Q-VOL08-01-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "Children have difficulty to learn the concept of 32 .......... and sequence",
+          "question_id": "Q-VOL08-01-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "In the class, they are taught everyday practice / problem e.g. dealing with 33..........",
+          "question_id": "Q-VOL08-01-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "For children with mathematics disorder, they should develop more calculation to develop more 34 ..........",
+          "question_id": "Q-VOL08-01-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "Solution : teachers encourage them to solve the problem by 35 ..........",
+          "question_id": "Q-VOL08-01-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "Do exercises e.g. breathing , relaxation and 36.............",
+          "question_id": "Q-VOL08-01-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "Researchers like to find a 37 .......... with language barrier/ language learning difficulty",
+          "question_id": "Q-VOL08-01-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "Children are likely to have some problems with 38 ............",
+          "question_id": "Q-VOL08-01-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "With this approach, children no longer needed 39 .......... training again",
+          "question_id": "Q-VOL08-01-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "The mathematics disorder is popular with 40 ......... and families of children",
+          "question_id": "Q-VOL08-01-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL08-01-LS04",
+      "section_number": 4,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 1 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL08-01-LIS",
+  "test_number": 1,
+  "title": "IELTS VOL 8 Listening Test 1",
+  "track": "academic",
+  "volume": "VOL 8"
+}

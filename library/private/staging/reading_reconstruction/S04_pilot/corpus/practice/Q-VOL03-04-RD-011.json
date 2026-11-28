@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "fd42e8fe86981f1230efb464d0d865e6f6d80916a0b449e3c0d70cac30725735",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [694, 6826, 7508, 6957], \"page\": 39}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-04-RD01-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-04-RD01",
+  "prompt_text": "11. The greatest danger to bamboo is disturbance of the places it grows in.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-04-RD-011",
+  "question_number": 11,
+  "question_type": "matching-features"
+}

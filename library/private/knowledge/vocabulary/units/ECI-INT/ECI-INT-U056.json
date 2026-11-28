@@ -1,0 +1,1642 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U056.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-001",
+      "collocation_type": "verb + noun",
+      "expression": "leave someone alone",
+      "grammar_pattern": "v + np",
+      "headword": "alone",
+      "index_pdf_page": 162,
+      "normalized_expression": "leave someone alone",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "C",
+          "text": "I wish they would just leave me alone."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-002",
+      "collocation_type": "noun + noun / compound",
+      "expression": "poles apart",
+      "grammar_pattern": "n + n",
+      "headword": "anti-virus",
+      "index_pdf_page": 163,
+      "normalized_expression": "poles apart",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "A",
+          "text": "We are poles apart^2   It’s a matter of   I had a difference of   I’ve got a sneaking"
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] are completely different affected her judgement"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-003",
+      "collocation_type": "verb + noun",
+      "expression": "make an assumption",
+      "grammar_pattern": "v + np",
+      "headword": "assignment",
+      "index_pdf_page": 163,
+      "normalized_expression": "make an assumption",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-004",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "attach importance to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "attach",
+      "index_pdf_page": 163,
+      "normalized_expression": "attach importance to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "However, her evidence is based on one single document and attaches too much importance to this."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-005",
+      "collocation_type": "collocational phrase",
+      "expression": "evidence is based on",
+      "grammar_pattern": "multiword phrase",
+      "headword": "based",
+      "index_pdf_page": 164,
+      "normalized_expression": "evidence is based on",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "However, her evidence is based on one single document and attaches too much importance to this."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-006",
+      "collocation_type": "adjective + noun",
+      "expression": "popular belief",
+      "grammar_pattern": "adj + n",
+      "headword": "belief",
+      "index_pdf_page": 164,
+      "normalized_expression": "popular belief",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "unshakeable belief",
+      "grammar_pattern": "n + n",
+      "headword": "belief",
+      "index_pdf_page": 164,
+      "normalized_expression": "unshakeable belief",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "The writer seems to make assumptions^1 based on an unshakeable belief in the superiority of her own value system."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^1] what many people think thinks or says things are true without enough evidence"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-008",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "set of beliefs",
+      "grammar_pattern": "v + prep + np",
+      "headword": "belief",
+      "index_pdf_page": 164,
+      "normalized_expression": "set of beliefs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "She seems to be unaware of the extent to which her own set of beliefs has coloured her judgement^2."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^2] are completely different affected her judgement"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-009",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have reason to believe",
+      "grammar_pattern": "v + np + prep",
+      "headword": "believe",
+      "index_pdf_page": 164,
+      "normalized_expression": "have reason to believe",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-010",
+      "collocation_type": "adverb + adjective",
+      "expression": "firmly believe",
+      "grammar_pattern": "adv + adj",
+      "headword": "believe",
+      "index_pdf_page": 164,
+      "normalized_expression": "firmly believe",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "A",
+          "text": "I firmly believe that   I share your opinion   Contrary to popular   We have reason to"
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-011",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "great believer in",
+      "grammar_pattern": "adj + pp",
+      "headword": "believe",
+      "index_pdf_page": 164,
+      "normalized_expression": "great believer in",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "A",
+          "text": "should have the   I’m a great believer in   that blondes are dumb.   witnessed the"
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-012",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "cast doubt on",
+      "grammar_pattern": "v + np + prep",
+      "headword": "cast",
+      "index_pdf_page": 166,
+      "normalized_expression": "cast doubt on",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "Moreover, other documents cast doubt on^3 her conclusions."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^3] disagreement suggest something may be wrong with"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-013",
+      "collocation_type": "collocational phrase",
+      "expression": "colour someone’s judgement",
+      "grammar_pattern": "multiword phrase",
+      "headword": "colour",
+      "index_pdf_page": 167,
+      "normalized_expression": "colour someone’s judgement",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "She seems to be unaware of the extent to which her own set of beliefs has coloured her judgement^2."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^2] are completely different affected her judgement"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-014",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "lead someone to conclude",
+      "grammar_pattern": "v + np + prep",
+      "headword": "concise",
+      "index_pdf_page": 167,
+      "normalized_expression": "lead someone to conclude",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "Her research leads her to conclude that military action was justified."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "considered opinion",
+      "grammar_pattern": "n + n",
+      "headword": "considered",
+      "index_pdf_page": 168,
+      "normalized_expression": "considered opinion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "Opinions on the issue are divided^4 and my own considered opinion^5 is that the writer is not to be trusted."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^4] I’m beginning to think people have different opinions",
+        "[^5] opinion aft er much thought"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-016",
+      "collocation_type": "noun + of + noun",
+      "expression": "difference of opinion",
+      "grammar_pattern": "n + of + n",
+      "headword": "difference",
+      "index_pdf_page": 170,
+      "normalized_expression": "difference of opinion",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-017",
+      "collocation_type": "collocational phrase",
+      "expression": "opinions are divided",
+      "grammar_pattern": "multiword phrase",
+      "headword": "disturb",
+      "index_pdf_page": 170,
+      "normalized_expression": "opinions are divided",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-018",
+      "collocation_type": "verb + noun",
+      "expression": "have doubts",
+      "grammar_pattern": "v + np",
+      "headword": "doomed",
+      "index_pdf_page": 170,
+      "normalized_expression": "have doubts",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "I have serious misgivings about^6 her research and I have doubts about the accuracy of some of her facts."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^6] I have serious doubts about"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "give up hope",
+      "grammar_pattern": "v + prep + np",
+      "headword": "give up",
+      "index_pdf_page": 175,
+      "normalized_expression": "give up hope",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "C",
+          "text": "They’ve given up hope of any survivors."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-020",
+      "collocation_type": "verb + adjective",
+      "expression": "think hard",
+      "grammar_pattern": "v + adj",
+      "headword": "hard",
+      "index_pdf_page": 176,
+      "normalized_expression": "think hard",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "C",
+          "text": "We need to think hard about this problem."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-021",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have misgivings about",
+      "grammar_pattern": "v + np + prep",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have misgivings about",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "I have serious misgivings about^6 her research and I have doubts about the accuracy of some of her facts."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^6] I have serious doubts about"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-022",
+      "collocation_type": "verb + noun",
+      "expression": "have a sneaking suspicion",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have a sneaking suspicion",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-023",
+      "collocation_type": "verb + noun",
+      "expression": "have strong opinions",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have strong opinions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "C",
+          "text": "He has strong opinions on many subjects."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-024",
+      "collocation_type": "verb + noun",
+      "expression": "hold the opinion that",
+      "grammar_pattern": "v + np",
+      "headword": "hold",
+      "index_pdf_page": 177,
+      "normalized_expression": "hold the opinion that",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-025",
+      "collocation_type": "verb + noun",
+      "expression": "hold the view that",
+      "grammar_pattern": "v + np",
+      "headword": "hold",
+      "index_pdf_page": 177,
+      "normalized_expression": "hold the view that",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-026",
+      "collocation_type": "verb + noun",
+      "expression": "trust someone’s judgement",
+      "grammar_pattern": "v + np",
+      "headword": "judgement",
+      "index_pdf_page": 178,
+      "normalized_expression": "trust someone’s judgement",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "I do not trust her judgement."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-027",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "matter of opinion",
+      "grammar_pattern": "v + prep + np",
+      "headword": "matter",
+      "index_pdf_page": 181,
+      "normalized_expression": "matter of opinion",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-028",
+      "collocation_type": "adjective + noun",
+      "expression": "serious misgivings",
+      "grammar_pattern": "adj + n",
+      "headword": "misgivings",
+      "index_pdf_page": 181,
+      "normalized_expression": "serious misgivings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "B",
+          "text": "I have serious misgivings about^6 her research and I have doubts about the accuracy of some of her facts."
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [
+        "[^6] I have serious doubts about"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-029",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "share someone’s opinion on",
+      "grammar_pattern": "v + np + prep",
+      "headword": "opinion",
+      "index_pdf_page": 182,
+      "normalized_expression": "share someone’s opinion on",
+      "original_examples": [],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-030",
+      "collocation_type": "verb + noun",
+      "expression": "share your opinion",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "share your opinion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "A",
+          "text": "I firmly believe that   I share your opinion   Contrary to popular   We have reason to"
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U056-031",
+      "collocation_type": "verb + noun",
+      "expression": "hold the view/opinion",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "hold the view/opinion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 120,
+          "printed_page": 116,
+          "section_id": "C",
+          "text": "NOT let Many people hold the view/opinion that … NOT meaning"
+        }
+      ],
+      "physical_page": 120,
+      "printed_page": 116,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U056",
+      "unit_number": 56,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U056-56.1",
+        "exercise_number": "56.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 121,
+        "prerequisite_confidence": "high",
+        "printed_page": 117,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U056-002",
+          "COL-ECI-INT-U056-006",
+          "COL-ECI-INT-U056-009",
+          "COL-ECI-INT-U056-010",
+          "COL-ECI-INT-U056-011",
+          "COL-ECI-INT-U056-016",
+          "COL-ECI-INT-U056-022",
+          "COL-ECI-INT-U056-027",
+          "COL-ECI-INT-U056-030"
+        ],
+        "required_expressions": [
+          "poles apart",
+          "popular belief",
+          "have reason to believe",
+          "firmly believe",
+          "great believer in",
+          "difference of opinion",
+          "have a sneaking suspicion",
+          "matter of opinion",
+          "share your opinion"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U056-002",
+            "evidence_source": "answer_key",
+            "expression": "poles apart",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-006",
+            "evidence_source": "answer_key",
+            "expression": "popular belief",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-009",
+            "evidence_source": "answer_key",
+            "expression": "have reason to believe",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-010",
+            "evidence_source": "answer_key",
+            "expression": "firmly believe",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-011",
+            "evidence_source": "answer_key",
+            "expression": "great believer in",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-016",
+            "evidence_source": "answer_key",
+            "expression": "difference of opinion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-022",
+            "evidence_source": "answer_key",
+            "expression": "have a sneaking suspicion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-027",
+            "evidence_source": "answer_key",
+            "expression": "matter of opinion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-030",
+            "evidence_source": "answer_key",
+            "expression": "share your opinion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U056"
+      },
+      "annotated_content": "Sir/Madam,   Sir/Madam,   Sir/Madam,\nI (1)........................................   According to popular   While I (7)..............................\nthe opinion of your   (4).........................................,   believe in the right of\ncorrespondent that the EU   the war between Gronbia and   everyone to own a car, I am\nhas brought peace to Europe,   Karzkut started with a   also a great\nbut I cannot agree that a   (5).................................. of   (8)...........................................\nsingle currency for all of   opinion over how best to   in keeping fit and healthy.\nEurope is necessary. It is a   preserve the beautiful   The government tells us we\n(2).......................................   mountain environment on   must take exercise, but I have\nof opinion whether economic   both sides of the border   a (9)........................................\nstability can be maintained   between them. The two   suspicion that they are afraid\nwith one currency, and there   countries were apparently   of saying we should sell our\nis (3).......................................   (6)..........................................   cars because they would lose\nto believe that some   apart on how to approach the   billions in road taxes.\nEuropean economies were   issue, and war resulted. If this\nYours,\nmore stable before they   is indeed true, how stupid can\njoined the euro.   human beings become?   S. Adams\nYours,   Yours sincerely,\nL. Knight   B. Stephenson",
+      "content": "Sir/Madam,   Sir/Madam,   Sir/Madam,\nI (1) ........................................   According to popular   While I (7) ..............................\nthe opinion of your   (4) .........................................,   believe in the right of\ncorrespondent that the EU   the war between Gronbia and   everyone to own a car, I am\nhas brought peace to Europe,   Karzkut started with a   also a great\nbut I cannot agree that a   (5) .................................. of   (8) ...........................................\nsingle currency for all of   opinion over how best to   in keeping fit and healthy.\nEurope is necessary. It is a   preserve the beautiful   The government tells us we\n(2) .......................................   mountain environment on   must take exercise, but I have\nof opinion whether economic   both sides of the border   a (9) ........................................\nstability can be maintained   between them. The two   suspicion that they are afraid\nwith one currency, and there   countries were apparently   of saying we should sell our\nis (3) .......................................   (6) ..........................................   cars because they would lose\nto believe that some   apart on how to approach the   billions in road taxes.\nEuropean economies were   issue, and war resulted. If this\nYours,\nmore stable before they   is indeed true, how stupid can\njoined the euro.   human beings become?   S. Adams\nYours,   Yours sincerely,\nL. Knight   B. Stephenson",
+      "exercise_id": "EX-ECI-INT-U056-56.1",
+      "exercise_number": "56.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Complete the collocations in these letters to a newspaper.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 121,
+      "printed_page": 117,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U056"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U056-56.2",
+        "exercise_number": "56.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 121,
+        "prerequisite_confidence": "high",
+        "printed_page": 117,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U056-007",
+          "COL-ECI-INT-U056-008",
+          "COL-ECI-INT-U056-015",
+          "COL-ECI-INT-U056-017",
+          "COL-ECI-INT-U056-023"
+        ],
+        "required_expressions": [
+          "unshakeable belief",
+          "set of beliefs",
+          "considered opinion",
+          "opinions are divided",
+          "have strong opinions"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U056-007",
+            "evidence_source": "answer_key",
+            "expression": "unshakeable belief",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-008",
+            "evidence_source": "answer_key",
+            "expression": "set of beliefs",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-015",
+            "evidence_source": "answer_key",
+            "expression": "considered opinion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-017",
+            "evidence_source": "answer_key",
+            "expression": "opinions are divided",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-023",
+            "evidence_source": "answer_key",
+            "expression": "have strong opinions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U056"
+      },
+      "annotated_content": "I wish we can solve a big problem we have regarding our student committee. Opinions are\nseparated about how to approach the issue and, naturally, some members have very heavy\nopinions. Some of their views are based on their unstirred belief that they are always right\nand that no one can challenge their group of beliefs. My own thoughtful opinion is that we\nshould have new elections, but I know that others have quite a different meaning.",
+      "content": "I wish we can solve a big problem we have regarding our student committee. Opinions are\nseparated about how to approach the issue and, naturally, some members have very heavy\nopinions. Some of their views are based on their unstirred belief that they are always right\nand that no one can challenge their group of beliefs. My own thoughtful opinion is that we\nshould have new elections, but I know that others have quite a different meaning.",
+      "exercise_id": "EX-ECI-INT-U056-56.2",
+      "exercise_number": "56.2",
+      "hidden_key": true,
+      "instructions": "Correct the seven collocation errors in this text.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 121,
+      "printed_page": 117,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U056"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U056-56.3",
+        "exercise_number": "56.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 121,
+        "prerequisite_confidence": "high",
+        "printed_page": 117,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U056-003",
+          "COL-ECI-INT-U056-004",
+          "COL-ECI-INT-U056-012",
+          "COL-ECI-INT-U056-013",
+          "COL-ECI-INT-U056-018",
+          "COL-ECI-INT-U056-021",
+          "COL-ECI-INT-U056-028"
+        ],
+        "required_expressions": [
+          "make an assumption",
+          "attach importance to",
+          "cast doubt on",
+          "colour someone’s judgement",
+          "have doubts",
+          "have misgivings about",
+          "serious misgivings"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U056-003",
+            "evidence_source": "answer_key",
+            "expression": "make an assumption",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-004",
+            "evidence_source": "answer_key",
+            "expression": "attach importance to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-012",
+            "evidence_source": "answer_key",
+            "expression": "cast doubt on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-013",
+            "evidence_source": "answer_key",
+            "expression": "colour someone’s judgement",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-018",
+            "evidence_source": "answer_key",
+            "expression": "have doubts",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-021",
+            "evidence_source": "answer_key",
+            "expression": "have misgivings about",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-028",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "serious misgivings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U056"
+      },
+      "annotated_content": "cast colour attach make have trust\nverb   noun\n1   assumptions\n2\nsomebody’s judgement\n3\n4   importance to\n5   doubt on\n6   serious misgivings\ndoubts",
+      "content": "cast colour attach make have trust\nverb   noun\n1   assumptions\n2\nsomebody’s judgement\n3\n4   importance to\n5   doubt on\n6   serious misgivings\ndoubts",
+      "exercise_id": "EX-ECI-INT-U056-56.3",
+      "exercise_number": "56.3",
+      "hidden_key": true,
+      "instructions": "Match each verb in the box with its noun collocation in the table below. Then write one sentence for each collocation.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 121,
+      "printed_page": 117,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U056"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U056-56.4",
+        "exercise_number": "56.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 121,
+        "prerequisite_confidence": "high",
+        "printed_page": 117,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U056-002",
+          "COL-ECI-INT-U056-006",
+          "COL-ECI-INT-U056-010",
+          "COL-ECI-INT-U056-012",
+          "COL-ECI-INT-U056-020"
+        ],
+        "required_expressions": [
+          "poles apart",
+          "popular belief",
+          "firmly believe",
+          "cast doubt on",
+          "think hard"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U056-002",
+            "evidence_source": "answer_key",
+            "expression": "poles apart",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-006",
+            "evidence_source": "answer_key",
+            "expression": "popular belief",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-010",
+            "evidence_source": "answer_key",
+            "expression": "firmly believe",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-012",
+            "evidence_source": "answer_key",
+            "expression": "cast doubt on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U056-020",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "think hard",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U056"
+      },
+      "annotated_content": "apart belief believe cast think firmly hard opinions\nsneaking strong suspicion doubt poles popular",
+      "content": "apart belief believe cast think firmly hard opinions\nsneaking strong suspicion doubt poles popular",
+      "exercise_id": "EX-ECI-INT-U056-56.4",
+      "exercise_number": "56.4",
+      "hidden_key": true,
+      "instructions": "Make seven collocations using the words in the box. Use each word once only.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 121,
+      "printed_page": 117,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U056"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    120,
+    121
+  ],
+  "printed_pages": [
+    116,
+    117
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "what many people think thinks or says things are true without enough evidence",
+      "2": "are completely different affected her judgement",
+      "3": "disagreement suggest something may be wrong with",
+      "4": "I’m beginning to think people have different opinions",
+      "5": "opinion aft er much thought",
+      "6": "I have serious doubts about"
+    },
+    "raw_text": "A  Speaking about beliefs and opinions\nI firmly believe that   I share your opinion   Contrary to popular   We have reason to\nyoung people   on the issue of hunting.   belief^1, it is not true   believe that you\nshould have the   I’m a great believer in   that blondes are dumb.   witnessed the\nright to vote at 16.   animals’ rights.   accident.\nWe are poles apart^2   It’s a matter of   I had a difference of   I’ve got a sneaking\nin our attitudes to   opinion whether   opinion^3 with my   suspicion^4 you may\nlife.   men are better   brother.   be right.\ndrivers than women.\n\nB  More formal ways of discussing beliefs\nLook at this extract from a student essay and notice the collocations referring to beliefs.\nThe writer seems to make assumptions^1 based on an unshakeable belief in the\nsuperiority of her own value system. She seems to be unaware of the extent to which\nher own set of beliefs has coloured her judgement^2. Her research leads her to\nconclude that military action was justified. However, her evidence is based on one\nsingle document and attaches too much importance to this. I do not trust her\njudgement. Moreover, other documents cast doubt on^3 her conclusions. Opinions\non the issue are divided^4 and my own considered opinion^5 is that the writer is not to\nbe trusted. I have serious misgivings about^6 her research and I have doubts about\nthe accuracy of some of her facts.\n\nC  Some error warnings\nThe expressions in this table are collocations that learners oft en have difficulty with.\ncollocation   comment\nI hope you’ll come to my party.   NOT wish\nThey’ve given up hope of any survivors.   NOT the hope\nWe need to think hard about this problem.   NOT consider hard – could be consider this problem carefully\nI wish they would just leave me alone.   NOT let\nMany people hold the view/opinion that … NOT meaning\nHe has strong opinions on many subjects.   NOT heavy or big\n\nFootnotes:\n^1 what many people think thinks or says things are true without enough evidence\n^2 are completely different affected her judgement\n^3 disagreement suggest something may be wrong with\n^4 I’m beginning to think people have different opinions\n^5 opinion aft er much thought\n^6 I have serious doubts about",
+    "sections": [
+      {
+        "bold_spans": [
+          "firmly believe",
+          "share your opinion",
+          "popular",
+          "have reason to",
+          "on",
+          "belief",
+          "believe",
+          "a great believer in",
+          "We are poles apart",
+          "a matter of",
+          "difference of",
+          "I’ve got a sneaking",
+          "opinion",
+          "suspicion"
+        ],
+        "content": "I firmly believe that   I share your opinion   Contrary to popular   We have reason to\nyoung people   on the issue of hunting.   belief^1, it is not true   believe that you\nshould have the   I’m a great believer in   that blondes are dumb.   witnessed the\nright to vote at 16.   animals’ rights.   accident.\nWe are poles apart^2   It’s a matter of   I had a difference of   I’ve got a sneaking\nin our attitudes to   opinion whether   opinion^3 with my   suspicion^4 you may\nlife.   men are better   brother.   be right.\ndrivers than women.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Speaking about beliefs and opinions"
+      },
+      {
+        "bold_spans": [
+          "make assumptions",
+          "unshakeable belief",
+          "set of beliefs",
+          "coloured her judgement",
+          "leads her to",
+          "conclude",
+          "evidence is based on",
+          "attaches",
+          "importance",
+          "trust her",
+          "judgement",
+          "cast doubt",
+          "on",
+          "Opinions",
+          "are divided",
+          "considered",
+          "opinion",
+          "have serious misgivings about",
+          "have doubts"
+        ],
+        "content": "Look at this extract from a student essay and notice the collocations referring to beliefs.\nThe writer seems to make assumptions^1 based on an unshakeable belief in the\nsuperiority of her own value system. She seems to be unaware of the extent to which\nher own set of beliefs has coloured her judgement^2. Her research leads her to\nconclude that military action was justified. However, her evidence is based on one\nsingle document and attaches too much importance to this. I do not trust her\njudgement. Moreover, other documents cast doubt on^3 her conclusions. Opinions\non the issue are divided^4 and my own considered opinion^5 is that the writer is not to\nbe trusted. I have serious misgivings about^6 her research and I have doubts about\nthe accuracy of some of her facts.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "More formal ways of discussing beliefs"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "comment",
+          "hope you’ll come",
+          "given up hope",
+          "think hard",
+          "consider",
+          "carefully",
+          "leave me alone",
+          "hold the view/opinion",
+          "has strong opinions"
+        ],
+        "content": "The expressions in this table are collocations that learners oft en have difficulty with.\ncollocation   comment\nI hope you’ll come to my party.   NOT wish\nThey’ve given up hope of any survivors.   NOT the hope\nWe need to think hard about this problem.   NOT consider hard – could be consider this problem carefully\nI wish they would just leave me alone.   NOT let\nMany people hold the view/opinion that … NOT meaning\nHe has strong opinions on many subjects.   NOT heavy or big",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Some error warnings"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "what many people think thinks or says things are true without enough evidence",
+      "2": "are completely different affected her judgement",
+      "3": "disagreement suggest something may be wrong with",
+      "4": "I’m beginning to think people have different opinions",
+      "5": "opinion aft er much thought",
+      "6": "I have serious doubts about"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Talking about beliefs and opinions",
+  "toc_examples": [
+    "firmly believe",
+    "colour someone’s judgement"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U056",
+  "unit_number": 56
+}

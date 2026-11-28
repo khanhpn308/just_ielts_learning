@@ -1,0 +1,85 @@
+{
+  "academic_register": "academic_scientific",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-RD-02.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "component_type": "reading_supplementary",
+  "disciplinary_contexts": [
+    "astronomy",
+    "planetary_science"
+  ],
+  "exercises": [
+    {
+      "content": "1 were of the opinion | 4 generally called\n2 it therefore seems very unlikely | 5 in contrast\n3 a great many | 6 mainly made up of",
+      "exercise_id": "EX-AVU-RD-02-1",
+      "exercise_number": "1",
+      "hidden_key": true,
+      "instructions": "Underline word combinations in the first four paragraphs of the text which match the meanings.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-02"
+    },
+    {
+      "content": "1 comparatively | 5 ascertain | 9 calculate\n2 case | 6 perplexing | 10 downgraded\n3 thought | 7 group\n4 allowed | 8 stretches",
+      "exercise_id": "EX-AVU-RD-02-2",
+      "exercise_number": "2",
+      "hidden_key": true,
+      "instructions": "Find words in the last two paragraphs that could be replaced by the following words.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-02"
+    },
+    {
+      "content": "1 evolve | 3 comprise | 5 rotate\n2 flourish | 4 orbit | 6 emit\nOver to you\nUse a search engine on the web to find a recent article relating to astronomy. Make a note of any\ninteresting new facts and vocabulary that you find there.",
+      "exercise_id": "EX-AVU-RD-02-3",
+      "exercise_number": "3",
+      "hidden_key": true,
+      "instructions": "Explain the meaning of these words in the text.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-02"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "classification",
+    "definition_and_explanation",
+    "evidence_and_reasoning"
+  ],
+  "physical_pages": [
+    113
+  ],
+  "printed_pages": [
+    111
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "language_help": [],
+    "raw_text": "Until very recently, many scientists held the view that the or much larger bodies, known as giant planets, composed\nSolar System was unique. In part this was due to the fact\nthat carbon-based life had evolved on Earth, and in part\nbecause astronomers had been unable to detect any other\nplanets in our Universe. Today, however, planetary systems\nhave been discovered elsewhere in our own Galaxy and\nmust, by any kind of logic, exist in others. There is thus\nlittle reason to suppose that some form of life has not\ndeveloped there also, and that Homo sapiens and the other\nforms of life that flourish here, are not unique.\nThe Solar System comprises a central star – the Sun –\nand a large number of much smaller, denser, bodies that\ninclude the eight planets: Mercury, Venus, Mars, Earth,\nJupiter, Saturn, Uranus and Neptune, together with their\nmoons, dwarf planets and large numbers of meteoroids,\nasteroids and comets.\nMost of the smaller bodies orbit the Sun in the same\nplane – known as the ecliptic – and the entire system\nrotates and moves through Space. In fact the Sun and its\nattendant family take roughly 200 million years to rotate\naround the centre of our Galaxy, known as the Milky Way.\nStars usually are composed of hydrogen, deuterium,\ntritium, helium, and lithium and have a mass that is\nsufficient to sustain stable fusion reactions. Because of\nthese nuclear reactions, they emit massive amounts of\nelectromagnetic radiation at a wide range of wavelengths.\nPlanets, on the other hand, are usually relatively cool and\nstable, and much smaller. They may be small, rocky bodies,\nsuch as the terrestrial planets, dwarf planets, and asteroids,\npredominantly of gases and ices.\nPlanets, being relatively non-massive, are gravitationally\nbound to more massive stars, which is the situation in our\nown Solar System. During the early stages of its evolution,\nmany of the planets captured smaller bodies that now\norbit around them; these are their moons. Amongst them\nare Earth’s Moon, the Galilean satellites of Jupiter and\nmany others. Such bodies have a wide range of size and\ncomposition.\nOnce there were considered to be nine planets, the\noutermost, Pluto, being discovered as recently as 1930.\nHowever, astronomers were not sure about Pluto’s mass\nuntil the discovery in 1978 of an attendant companion,\nnamed Charon. Calculations on the orbital behaviour of\nthe two enabled astronomers to establish that Pluto had a\ndiameter of 2400 km, which was puzzling, as it was far too\nsmall to cause certain orbital perturbations that had been\nobserved. However, powerful new ground- and space-based\nobservations have completely changed our understanding\nof the outer Solar System. Instead of being the only planet\nin its region, Pluto and its moon are now known to be\nexamples of a collection of objects that orbit the Sun\nwithin the Kuiper Belt, a region that extends from the orbit\nof Neptune out to 55 astronomical units. Astronomers\nestimate that there are at least 70000 icy objects in this\nregion similar in composition to Pluto, and many of these\nare more than 100km across. As a consequence, Pluto/\nCharon was demoted to the class of dwarf planet.",
+    "sections": [
+      {
+        "content": "Until very recently, many scientists held the view that the or much larger bodies, known as giant planets, composed\nSolar System was unique. In part this was due to the fact\nthat carbon-based life had evolved on Earth, and in part\nbecause astronomers had been unable to detect any other\nplanets in our Universe. Today, however, planetary systems\nhave been discovered elsewhere in our own Galaxy and\nmust, by any kind of logic, exist in others. There is thus\nlittle reason to suppose that some form of life has not\ndeveloped there also, and that Homo sapiens and the other\nforms of life that flourish here, are not unique.\nThe Solar System comprises a central star – the Sun –\nand a large number of much smaller, denser, bodies that\ninclude the eight planets: Mercury, Venus, Mars, Earth,\nJupiter, Saturn, Uranus and Neptune, together with their\nmoons, dwarf planets and large numbers of meteoroids,\nasteroids and comets.\nMost of the smaller bodies orbit the Sun in the same\nplane – known as the ecliptic – and the entire system\nrotates and moves through Space. In fact the Sun and its\nattendant family take roughly 200 million years to rotate\naround the centre of our Galaxy, known as the Milky Way.\nStars usually are composed of hydrogen, deuterium,\ntritium, helium, and lithium and have a mass that is\nsufficient to sustain stable fusion reactions. Because of\nthese nuclear reactions, they emit massive amounts of\nelectromagnetic radiation at a wide range of wavelengths.\nPlanets, on the other hand, are usually relatively cool and\nstable, and much smaller. They may be small, rocky bodies,\nsuch as the terrestrial planets, dwarf planets, and asteroids,\npredominantly of gases and ices.\nPlanets, being relatively non-massive, are gravitationally\nbound to more massive stars, which is the situation in our\nown Solar System. During the early stages of its evolution,\nmany of the planets captured smaller bodies that now\norbit around them; these are their moons. Amongst them\nare Earth’s Moon, the Galilean satellites of Jupiter and\nmany others. Such bodies have a wide range of size and\ncomposition.\nOnce there were considered to be nine planets, the\noutermost, Pluto, being discovered as recently as 1930.\nHowever, astronomers were not sure about Pluto’s mass\nuntil the discovery in 1978 of an attendant companion,\nnamed Charon. Calculations on the orbital behaviour of\nthe two enabled astronomers to establish that Pluto had a\ndiameter of 2400 km, which was puzzling, as it was far too\nsmall to cause certain orbital perturbations that had been\nobserved. However, powerful new ground- and space-based\nobservations have completely changed our understanding\nof the outer Solar System. Instead of being the only planet\nin its region, Pluto and its moon are now known to be\nexamples of a collection of objects that orbit the Sun\nwithin the Kuiper Belt, a region that extends from the orbit\nof Neptune out to 55 astronomical units. Astronomers\nestimate that there are at least 70000 icy objects in this\nregion similar in composition to Pluto, and many of these\nare more than 100km across. As a consequence, Pluto/\nCharon was demoted to the class of dwarf planet.",
+        "section_id": "TEXT",
+        "title": "The solar system"
+      }
+    ],
+    "vocabulary_targets": []
+  },
+  "title": "The solar system",
+  "topics": [
+    "science_and_technology",
+    "nature_and_animals",
+    "academic_language"
+  ],
+  "unit_key": "AVU-RD-02",
+  "unit_number": "RD-02",
+  "unit_role": "supplementary_academic_reading"
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "fc440f4470cdae3cd275f4905964297da69ed370ca9f615a15c785478fdbe6e6",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1189, 6431, 8511, 6807], \"page\": 14}]",
+    "relative_path": "private/raw/VOL 1/TEST 6/Test_6.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-1f2cc42a1e9b",
+    "source_legacy_id": "SRC-034",
+    "source_sha256": "875fccd745825d4e1dd599d04d609bb078cc6c47f55ac77de0469b1cdc02e661",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-06-RD02-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-06-RD02",
+  "prompt_text": "14 The term “biodiversity” consists of living creatures and the environment that they live in.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-06-RD-014",
+  "question_number": 14,
+  "question_type": "true-false-not-given"
+}

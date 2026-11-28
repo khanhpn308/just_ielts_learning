@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b6069ae477d9ea362b23e5b3be46185fdf6a70c45f8151c83062c1e46e0e10ac",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [333, 2, 1]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL06-04-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "They had no effective means of storing food.",
+    "B": "Food was expensive because of high shipping costs.",
+    "C": "Their access to food was limited at certain times.",
+    "D": "Food could not be transported for long distances by road."
+  },
+  "passage_id": "PASSAGE-VOL06-04-RD03",
+  "prompt_text": " What problem did subsistence farmers have in the past?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL06-04-RD-028",
+  "question_number": 28,
+  "question_type": "multiple-choice-single"
+}

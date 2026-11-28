@@ -1,0 +1,655 @@
+{
+  "audio_assets": [],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL08_T03_image1.png"
+  ],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL08-03-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Date of arrival: 1__________ (staying for 2 weeks)",
+          "question_id": "Q-VOL08-03-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "• Book a 2__________ on the beach",
+          "question_id": "Q-VOL08-03-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "• Budge is around 3__________ a night",
+          "question_id": "Q-VOL08-03-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "• The children want to go 4__________ – arrange for them to have a 5__________",
+          "question_id": "Q-VOL08-03-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "• The children want to go 4__________ – arrange for them to have a 5__________",
+          "question_id": "Q-VOL08-03-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "• Book a time for Susan and Jenny to play 6__________",
+          "question_id": "Q-VOL08-03-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "• Duncan wants to go 7__________ – send some information",
+          "question_id": "Q-VOL08-03-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Accommodation: National Park- book a 8__________ ($100 per night)",
+          "question_id": "Q-VOL08-03-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "• Arrange a 9__________ for Jenny",
+          "question_id": "Q-VOL08-03-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "• Send Duncan a 10__________ for Marco’s",
+          "question_id": "Q-VOL08-03-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL08-03-LS01",
+      "section_number": 1,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 8 Test 3 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL08-03-LS-G02",
+          "instruction_text": "Questions 11–15 Complete the flow-chart below. Choose FIVE correct answers, A–I, next to the questions 11–15.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "button"
+            },
+            {
+              "label": "B",
+              "text": "website"
+            },
+            {
+              "label": "C",
+              "text": "helmet"
+            },
+            {
+              "label": "D",
+              "text": "light"
+            },
+            {
+              "label": "E",
+              "text": "locker"
+            },
+            {
+              "label": "F",
+              "text": "password"
+            },
+            {
+              "label": "G",
+              "text": "rack"
+            },
+            {
+              "label": "H",
+              "text": "screen"
+            },
+            {
+              "label": "I",
+              "text": "sound"
+            }
+          ],
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL08-03-LS-G03",
+          "instruction_text": "Questions 16–20",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": {
+            "A": "button",
+            "B": "website",
+            "C": "helmet",
+            "D": "light",
+            "E": "locker",
+            "F": "password",
+            "G": "rack",
+            "H": "screen",
+            "I": "sound"
+          },
+          "prompt_text": "Select a bike by using the 11__________",
+          "question_id": "Q-VOL08-03-LS-011",
+          "question_number": 11,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": {
+            "A": "button",
+            "B": "website",
+            "C": "helmet",
+            "D": "light",
+            "E": "locker",
+            "F": "password",
+            "G": "rack",
+            "H": "screen",
+            "I": "sound"
+          },
+          "prompt_text": "Release the bike by using the 12__________ – of your chosen bike",
+          "question_id": "Q-VOL08-03-LS-012",
+          "question_number": 12,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": {
+            "A": "button",
+            "B": "website",
+            "C": "helmet",
+            "D": "light",
+            "E": "locker",
+            "F": "password",
+            "G": "rack",
+            "H": "screen",
+            "I": "sound"
+          },
+          "prompt_text": "Remove the bike from the 13__________ (You have ten seconds.)",
+          "question_id": "Q-VOL08-03-LS-013",
+          "question_number": 13,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": {
+            "A": "button",
+            "B": "website",
+            "C": "helmet",
+            "D": "light",
+            "E": "locker",
+            "F": "password",
+            "G": "rack",
+            "H": "screen",
+            "I": "sound"
+          },
+          "prompt_text": "Make sure you have a 14__________ before setting off",
+          "question_id": "Q-VOL08-03-LS-014",
+          "question_number": 14,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": {
+            "A": "button",
+            "B": "website",
+            "C": "helmet",
+            "D": "light",
+            "E": "locker",
+            "F": "password",
+            "G": "rack",
+            "H": "screen",
+            "I": "sound"
+          },
+          "prompt_text": "(A 15__________ – will tell you the bike is locked correctly)",
+          "question_id": "Q-VOL08-03-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 Coffee cart",
+          "question_id": "Q-VOL08-03-LS-016",
+          "question_number": 16,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Workshop",
+          "question_id": "Q-VOL08-03-LS-017",
+          "question_number": 17,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 Lockers",
+          "question_id": "Q-VOL08-03-LS-018",
+          "question_number": 18,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 Showers",
+          "question_id": "Q-VOL08-03-LS-019",
+          "question_number": 19,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 Towel",
+          "question_id": "Q-VOL08-03-LS-020",
+          "question_number": 20,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-03-LS02",
+      "section_number": 2,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 8 Test 3 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 23,
+          "group_id": "QG-VOL08-03-LS-G04",
+          "instruction_text": "Questions 21–23 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL08-03-LS-G05",
+          "instruction_text": "Questions 24–25 Choose TWO correct answers.",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 24,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL08-03-LS-G06",
+          "instruction_text": "Questions 26–30 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "21............",
+          "options": null,
+          "prompt_text": "can use wind power in any 21__________",
+          "question_id": "Q-VOL08-03-LS-021",
+          "question_number": 21,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "22............",
+          "options": null,
+          "prompt_text": "uses 22__________ as a power source",
+          "question_id": "Q-VOL08-03-LS-022",
+          "question_number": 22,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "23............",
+          "options": null,
+          "prompt_text": "are safer than paraffin stoves as less likely to 23__________",
+          "question_id": "Q-VOL08-03-LS-023",
+          "question_number": 23,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "companies",
+            "B": "lecturers",
+            "C": "local residents",
+            "D": "schoolchildren",
+            "E": "university students"
+          },
+          "prompt_text": "Questions 24–25 Choose TWO correct answers. 24–25 Who will Sylvia and Greg ask to take part in the survey?",
+          "question_id": "Q-VOL08-03-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "companies",
+            "B": "lecturers",
+            "C": "local residents",
+            "D": "schoolchildren",
+            "E": "university students"
+          },
+          "prompt_text": "Questions 24–25 Choose TWO correct answers. 24–25 Who will Sylvia and Greg ask to take part in the survey?",
+          "question_id": "Q-VOL08-03-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Many people know little about it.",
+            "B": "People understand it because it has been in the news recently",
+            "C": "People are eager to find out more about it"
+          },
+          "prompt_text": "26 What does Sylvia say about people's knowledge of renewable energy?",
+          "question_id": "Q-VOL08-03-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the best way of preventing pollution",
+            "B": "possible future developments",
+            "C": "how expensive people find it"
+          },
+          "prompt_text": "27 What do Sylvia and Greg decide to ask about traditional energy consumption?",
+          "question_id": "Q-VOL08-03-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It is not important for their survey",
+            "B": "People today have a positive attitude towards it.",
+            "C": "Some people think it is unsafe"
+          },
+          "prompt_text": "28 What does Greg say about nuclear power?",
+          "question_id": "Q-VOL08-03-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Prices will drop in the future",
+            "B": "People won't pay the high price",
+            "C": "The benefits outweigh the high cost"
+          },
+          "prompt_text": "29 What do Sylvia and Greg agree about the cost of renewable energy ?",
+          "question_id": "Q-VOL08-03-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "are the most efficient way of harnessing energy",
+            "B": "should be put in carefully selected locations",
+            "C": "make the landscape look unattractive"
+          },
+          "prompt_text": "30 Sylvia and Greg agree that modern windmills",
+          "question_id": "Q-VOL08-03-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-03-LS03",
+      "section_number": 3,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 8 Test 3 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL08-03-LS-G07",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• a the 31__________ of employees (e.g. females are likely to have responsibility for children)",
+          "question_id": "Q-VOL08-03-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• employees’ 32__________ (but the evidence is inconclusive)",
+          "question_id": "Q-VOL08-03-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• the 33__________ of the organization (absenteeism may be acceptable)",
+          "question_id": "Q-VOL08-03-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• the type of work (higher absence among employees in 34__________)",
+          "question_id": "Q-VOL08-03-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• the 35__________ of an employees work group",
+          "question_id": "Q-VOL08-03-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "Possible explanation – the public sector is less 36__________",
+          "question_id": "Q-VOL08-03-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "Systems may be more bureaucratic because of 37__________ factors (e.g. state controls)",
+          "question_id": "Q-VOL08-03-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• have a 38__________ workforce",
+          "question_id": "Q-VOL08-03-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• provide 39__________ for longer, with fewer restrictions",
+          "question_id": "Q-VOL08-03-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "• are less likely to 40__________ employer",
+          "question_id": "Q-VOL08-03-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL08-03-LS04",
+      "section_number": 4,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 8 Test 3 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL08-03-LIS",
+  "test_number": 3,
+  "title": "IELTS VOL 8 Listening Test 3",
+  "track": "academic",
+  "volume": "VOL 8"
+}

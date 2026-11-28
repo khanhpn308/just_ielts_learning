@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "512c64469437204fe7c9acf582f284c054f104bb1a707de04b341d11973e5d85",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [501]}, {\"element\": [502]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 33,
+  "group_id": "QG-VOL06-06-RD03-G01",
+  "instruction_text": "Questions 27-33 Look at the following statements (Questions 27-33) and the list of people below.\nMatch each statement with the correct person, A-F.\nWrite the correct letter, A-F, in boxes 27-33 on your answer sheet.\nNB You may use any letter more than once",
+  "passage_id": "PASSAGE-VOL06-06-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Philip Watts"
+    },
+    {
+      "label": "B",
+      "text": "Dr James Canton"
+    },
+    {
+      "label": "C",
+      "text": "Robin Gunsto (OCR: Robin Gunston)"
+    },
+    {
+      "label": "D",
+      "text": "Alan Beckley"
+    },
+    {
+      "label": "E",
+      "text": "Bill Rammell"
+    },
+    {
+      "label": "F",
+      "text": "Steve Brant"
+    }
+  ],
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

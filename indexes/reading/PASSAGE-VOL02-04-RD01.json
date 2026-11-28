@@ -1,0 +1,298 @@
+{
+  "passage_id": "PASSAGE-VOL02-04-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-04-RD01.json",
+  "title": "Why should we study history?",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-04-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-001.json",
+          "question_id": "Q-VOL02-04-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-001": "SLOT-VOL02-04-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-002.json",
+          "question_id": "Q-VOL02-04-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-002": "SLOT-VOL02-04-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-003.json",
+          "question_id": "Q-VOL02-04-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-003": "SLOT-VOL02-04-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-004.json",
+          "question_id": "Q-VOL02-04-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-004": "SLOT-VOL02-04-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-04-RD01-G02.json",
+      "context": "Hegel and Spengler: history is a process of 5 ...............\nHegel: historical process ends in an increase in 6 ...............\nSpengler: historical process ends in 7 ...............\nSouthgate: history helps to create a nation’s 8 ...............\nFuray and Salevouris: study of history encourages 9 ............... of other cultures.",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-005.json",
+          "question_id": "Q-VOL02-04-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-005": "SLOT-VOL02-04-RD01-005"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-005": {
+              "end": 61,
+              "start": 44,
+              "token": "5 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-006.json",
+          "question_id": "Q-VOL02-04-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-006": "SLOT-VOL02-04-RD01-006"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-006": {
+              "end": 128,
+              "start": 111,
+              "token": "6 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-007.json",
+          "question_id": "Q-VOL02-04-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-007": "SLOT-VOL02-04-RD01-007"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-007": {
+              "end": 183,
+              "start": 166,
+              "token": "7 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-008.json",
+          "question_id": "Q-VOL02-04-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-008": "SLOT-VOL02-04-RD01-008"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-008": {
+              "end": 247,
+              "start": 230,
+              "token": "8 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-009.json",
+          "question_id": "Q-VOL02-04-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-009": "SLOT-VOL02-04-RD01-009"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-009": {
+              "end": 315,
+              "start": 298,
+              "token": "9 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-04-RD01-G03.json",
+      "context": "10 Peter N Stearns believes that the study of history helps people to avoid ............... with\nthe society they live in.\n11 Southgate compares societies with ............... .\n12 Furay and Salevouris believe ignorance of history is like suffering from ............... -\n13 One educational benefit of studying history is the ability to analyse ............... .",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-010.json",
+          "question_id": "Q-VOL02-04-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-010": "SLOT-VOL02-04-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-010": {
+              "end": 91,
+              "start": 0,
+              "token": "10 Peter N Stearns believes that the study of history helps people to avoid ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-011.json",
+          "question_id": "Q-VOL02-04-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-011": "SLOT-VOL02-04-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-011": {
+              "end": 175,
+              "start": 123,
+              "token": "11 Southgate compares societies with ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-012.json",
+          "question_id": "Q-VOL02-04-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-012": "SLOT-VOL02-04-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-012": {
+              "end": 269,
+              "start": 178,
+              "token": "12 Furay and Salevouris believe ignorance of history is like suffering from ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-013.json",
+          "question_id": "Q-VOL02-04-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-013": "SLOT-VOL02-04-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD01-013": {
+              "end": 360,
+              "start": 272,
+              "token": "13 One educational benefit of studying history is the ability to analyse ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

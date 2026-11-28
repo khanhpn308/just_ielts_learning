@@ -1,0 +1,614 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL02-09-SEC01",
+      "duration_sec": 440.738,
+      "file_path": "private/raw/VOL 2/listening/audio/test 9/part 1.mp3",
+      "format": "mp3",
+      "section_number": 1,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-09-SEC03",
+      "duration_sec": 437.812,
+      "file_path": "private/raw/VOL 2/listening/audio/test 9/part 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL02_T09/page73_plan-73.png"
+  ],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL02-09-SEC01",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL02-09-LS-G01",
+          "instruction_text": "Question 1-10 Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Newspaper pages: the 1.................. Page",
+          "question_id": "Q-VOL02-09-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Newspaper story: Student Athlete of the 2..................",
+          "question_id": "Q-VOL02-09-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Photo subject: James 3..................",
+          "question_id": "Q-VOL02-09-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Photo use: 4..................",
+          "question_id": "Q-VOL02-09-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Image type: 5..................",
+          "question_id": "Q-VOL02-09-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Price: 6..................",
+          "question_id": "Q-VOL02-09-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Processing option: 7..................",
+          "question_id": "Q-VOL02-09-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Payment type: 8..................",
+          "question_id": "Q-VOL02-09-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Delivery method: 9..................",
+          "question_id": "Q-VOL02-09-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Reading frequency: every 10..................",
+          "question_id": "Q-VOL02-09-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL02-09-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 9 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL02-09-LS-G02",
+          "instruction_text": "Question 11-15. Choose the correct letter, A,B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL02-09-LS-G03",
+          "instruction_text": "Question 16-20 Label the plan below. Write the correct letter, A-J, next to question 16-20.",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the range of jobs available",
+            "B": "the range of countries he has visited",
+            "C": "the range of people he has worked with"
+          },
+          "prompt_text": "11 What has the speaker enjoyed most about working in hospitality?",
+          "question_id": "Q-VOL02-09-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the long hours will not suit everyone",
+            "B": "their work is sometimes quite boring",
+            "C": "the pay is not particularly good"
+          },
+          "prompt_text": "12 | What point does the speaker make about kitchen assistants?",
+          "question_id": "Q-VOL02-09-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "porter",
+            "B": "cleaner",
+            "C": "Dishwasher"
+          },
+          "prompt_text": "13 According to the speaker, which job is sometimes undervalued?",
+          "question_id": "Q-VOL02-09-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to learn foreign languages",
+            "B": "to manage successfully situations",
+            "C": "to get a better job eventually"
+          },
+          "prompt_text": "14 Experience in reception may help employees",
+          "question_id": "Q-VOL02-09-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "are particularly important in hospitality",
+            "B": "easy to learn if you have some practice",
+            "C": "are understood better now than in the past"
+          },
+          "prompt_text": "15 The speakers says that interview skills",
+          "question_id": "Q-VOL02-09-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "16 Restaurant Service ..................",
+          "question_id": "Q-VOL02-09-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "17 Kitchen Hands ..................",
+          "question_id": "Q-VOL02-09-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "18 Porters, Cleaners, Dishwasher ..................",
+          "question_id": "Q-VOL02-09-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "19 Receptionists ..................",
+          "question_id": "Q-VOL02-09-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "20 Interview Skills ..................",
+          "question_id": "Q-VOL02-09-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-09-LS02",
+      "section_number": 2,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 9 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-09-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL02-09-LS-G04",
+          "instruction_text": "Question 21-26. Choose the correct letter, A,B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL02-09-LS-G05",
+          "instruction_text": "Question 27-30 Which option is expressed by the students about each of the following aspects",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "different student made a careless mistake."
+            },
+            {
+              "label": "D",
+              "text": "They benefited from a relative’s help."
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "as part of their final assessment",
+            "B": "to attract potential future students",
+            "C": "to share their work with their classmates"
+          },
+          "prompt_text": "21 The students are preparing the presentation",
+          "question_id": "Q-VOL02-09-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "itis more efficient than ordinary motorbikes",
+            "B": "itis faster than ordinary motorbikes",
+            "C": "itis more complex than ordinary motorbikes"
+          },
+          "prompt_text": "22 What do the students say about the battery-powered motorbike in their project?",
+          "question_id": "Q-VOL02-09-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "they have a lot to cover in 15 minutes",
+            "B": "several different people are involved",
+            "C": "they do not have long to prepare it"
+          },
+          "prompt_text": "23 The students agree the presentation will be difficult because",
+          "question_id": "Q-VOL02-09-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "each giving part of the talk",
+            "B": "opening with a short video clip",
+            "C": "allowing most of the time for the questions"
+          },
+          "prompt_text": "24 The students decide to deal with the presentation by",
+          "question_id": "Q-VOL02-09-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "photos of their project at its different stages",
+            "B": "keywords reflecting the characteristic of the project",
+            "C": "diagrams illustrating the process of the project"
+          },
+          "prompt_text": "25 What do the students agree to use in their slides?",
+          "question_id": "Q-VOL02-09-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "talk to a student in a different year",
+            "B": "prepare a first draft of their slides",
+            "C": "discuss their outline with a tutor"
+          },
+          "prompt_text": "26 What do the students decide to do that afternoon?",
+          "question_id": "Q-VOL02-09-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It took longer than expected.",
+            "B": "It was unexpectedly enjoyable.",
+            "C": "c. A member of staff was surprisingly helpful",
+            "D": "They benefited from a relative’s help.",
+            "E": "A member of staff identified one serious problem.",
+            "F": "A different student made a careless mistake."
+          },
+          "prompt_text": "27 Options",
+          "question_id": "Q-VOL02-09-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "different student made a careless mistake.",
+            "D": "They benefited from a relative’s help."
+          },
+          "prompt_text": "28 Keeping a log book eee",
+          "question_id": "Q-VOL02-09-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "different student made a careless mistake.",
+            "D": "They benefited from a relative’s help."
+          },
+          "prompt_text": "29 doing the sketches ceceeeeseeee",
+          "question_id": "Q-VOL02-09-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "different student made a careless mistake.",
+            "D": "They benefited from a relative’s help."
+          },
+          "prompt_text": "30 finding sponsors .",
+          "question_id": "Q-VOL02-09-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-09-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 9 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL02-09-LS-G06",
+          "instruction_text": "Question 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "- His invention assisted 31.................. With sight problems when they were reading",
+          "question_id": "Q-VOL02-09-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "- The small telescope was first use in the 32..................",
+          "question_id": "Q-VOL02-09-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "- He started 33.................. of the lenses he needed",
+          "question_id": "Q-VOL02-09-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "The venetian government hoped to use this instrument for the 34..................",
+          "question_id": "Q-VOL02-09-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "- he worked out the height of the mountains by identifying spots that were 35..................",
+          "question_id": "Q-VOL02-09-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "- he created 36.................. of the moon's surface",
+          "question_id": "Q-VOL02-09-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "- he realized that the bodies orbiting Jupiter were not 37.................. But moons.",
+          "question_id": "Q-VOL02-09-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "- Scientists discovered that increasing the telescope's 38.................. Improved its power.",
+          "question_id": "Q-VOL02-09-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "- poor results: the telescope will would move with the 39..................",
+          "question_id": "Q-VOL02-09-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "- the problem was solved by attaching it to a 40..................",
+          "question_id": "Q-VOL02-09-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL02-09-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 9 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL02-09-LIS",
+  "test_number": 9,
+  "title": "IELTS VOL 2 Listening Test 9",
+  "track": "academic",
+  "volume": "VOL 2"
+}

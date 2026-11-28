@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5a26c0d9b51d5e9bbb01c0f8340fe898ee1a51670a5dc77ef6af1c6947e37db7",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 4151, 8065, 5699], \"page\": 13}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 36,
+  "group_id": "QG-VOL02-11-RD03-G02",
+  "instruction_text": "Questions 31-36\nLook at the following statements (Questions 31-36) and the list of people below.\nMatch each statement with the correct person, A-E.\nWrite the correct letter, A-E, in boxes 31-36 on your answer sheet.\nNB You may use any letter more than once.",
+  "passage_id": "PASSAGE-VOL02-11-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Dr. Holly Pittman"
+    },
+    {
+      "label": "B",
+      "text": "Dr. Peter Damerow"
+    },
+    {
+      "label": "C",
+      "text": "Dr. Denise Schmandt-Besserat"
+    },
+    {
+      "label": "D",
+      "text": "Dr. Piotr Michalowski"
+    },
+    {
+      "label": "E",
+      "text": "Dr. Pascal Vernus"
+    }
+  ],
+  "start_question_number": 31,
+  "word_limit_rule": null
+}

@@ -1,0 +1,722 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL06-04-SEC03",
+      "duration_sec": 395.871,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 4/03 Track 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-04-SEC04",
+      "duration_sec": 1044.802,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 4/04 Track 4.mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL06-04-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Damage deposit: 1 £............................ (for drivers of 21 - 25)",
+          "question_id": "Q-VOL06-04-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "No charge for an 2............................driver",
+          "question_id": "Q-VOL06-04-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "An 3............................driving licence is acceptable",
+          "question_id": "Q-VOL06-04-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "All motorhomes have 4............................gearboxes",
+          "question_id": "Q-VOL06-04-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Customers’ 5............................are allowed",
+          "question_id": "Q-VOL06-04-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "All cooking facilities including a 6............................ and a microwave",
+          "question_id": "Q-VOL06-04-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "A 7............................ (new this year)",
+          "question_id": "Q-VOL06-04-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "A 8............................ rack",
+          "question_id": "Q-VOL06-04-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Electricity: mains hook-up or can hire a 9............................",
+          "question_id": "Q-VOL06-04-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Nearest station: 10............................ (customers can be picked up from there)",
+          "question_id": "Q-VOL06-04-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL06-04-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 4 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL06-04-LS-G02",
+          "instruction_text": "Questions 11-16 What information does the woman give about the following events at the Citadel theatre? Choose SIX answers from the box and write the correct letter, A-H, next to questions 11-16.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "adapted from a film"
+            },
+            {
+              "label": "B",
+              "text": "audience are invited on stage"
+            },
+            {
+              "label": "C",
+              "text": "enjoyed by young children"
+            },
+            {
+              "label": "D",
+              "text": "features a local actor"
+            },
+            {
+              "label": "E",
+              "text": "fully booked"
+            },
+            {
+              "label": "F",
+              "text": "not suitable for everyone"
+            },
+            {
+              "label": "G",
+              "text": "recently performed abroad"
+            },
+            {
+              "label": "H",
+              "text": "very few tickets available"
+            }
+          ],
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL06-04-LS-G03",
+          "instruction_text": "Questions 17-20 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "hoose SIX answers from the box and write the correct letter, A-H, next to questions 11-16.",
+            "I": "nformation"
+          },
+          "prompt_text": "11 What information does the woman give about the following events at the Citadel theatre?",
+          "question_id": "Q-VOL06-04-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "enjoyed by young children",
+            "D": "features a local actor",
+            "E": "fully booked",
+            "F": "not suitable for everyone",
+            "G": "recently performed abroad",
+            "H": "very few tickets available"
+          },
+          "prompt_text": "12 Seekers ............................",
+          "question_id": "Q-VOL06-04-LS-012",
+          "question_number": 12,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "enjoyed by young children",
+            "D": "features a local actor",
+            "E": "fully booked",
+            "F": "not suitable for everyone",
+            "G": "recently performed abroad",
+            "H": "very few tickets available"
+          },
+          "prompt_text": "13 The Hidden Box ............................",
+          "question_id": "Q-VOL06-04-LS-013",
+          "question_number": 13,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "enjoyed by young children",
+            "D": "features a local actor",
+            "E": "fully booked",
+            "F": "not suitable for everyone",
+            "G": "recently performed abroad",
+            "H": "very few tickets available"
+          },
+          "prompt_text": "14 Night Shift ............................",
+          "question_id": "Q-VOL06-04-LS-014",
+          "question_number": 14,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "enjoyed by young children",
+            "D": "features a local actor",
+            "E": "fully booked",
+            "F": "not suitable for everyone",
+            "G": "recently performed abroad",
+            "H": "very few tickets available"
+          },
+          "prompt_text": "15 John Dory ............................",
+          "question_id": "Q-VOL06-04-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "adapted from a film",
+            "B": "audience are invited on stage",
+            "C": "enjoyed by young children",
+            "D": "features a local actor",
+            "E": "fully booked",
+            "F": "not suitable for everyone",
+            "G": "recently performed abroad",
+            "H": "very few tickets available"
+          },
+          "prompt_text": "16 Vital Signs ............................",
+          "question_id": "Q-VOL06-04-LS-016",
+          "question_number": 16,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the middle of March",
+            "B": "the end of April",
+            "C": "the beginning of August"
+          },
+          "prompt_text": "17 When will the programme for the Youth Arts Festival be finalised?",
+          "question_id": "Q-VOL06-04-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a DVD of the performance.",
+            "B": "a short summary of the performance.",
+            "C": "details of costumes and music used in the performance."
+          },
+          "prompt_text": "18 An application to put on a performance at the festival must include",
+          "question_id": "Q-VOL06-04-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "take part in their own play",
+            "B": "have their play show on TV",
+            "C": "direct their play at the festival."
+          },
+          "prompt_text": "19 The winner of the play-writing competition will be offered the chance to",
+          "question_id": "Q-VOL06-04-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Actors use invented language.",
+            "B": "There is no script.",
+            "C": "The actors change roles in the performance"
+          },
+          "prompt_text": "20 What is unusual about the production of ‘Calcamon’?",
+          "question_id": "Q-VOL06-04-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-04-LS02",
+      "section_number": 2,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 4 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-04-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL06-04-LS-G04",
+          "instruction_text": "Questions 21-25 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL06-04-LS-G05",
+          "instruction_text": "Questions 26-30 Which topic can be found in each of the following case studies? Choose FIVE answers from the box and write the correct letter, A-F, next to questions 26-30",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "bargaining power"
+            },
+            {
+              "label": "B",
+              "text": "changing suppliers"
+            },
+            {
+              "label": "C",
+              "text": "location of head office"
+            },
+            {
+              "label": "D",
+              "text": "mergers"
+            },
+            {
+              "label": "E",
+              "text": "size of workforce"
+            },
+            {
+              "label": "F",
+              "text": "timing of going global"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "has different proportions of the ingredients.",
+            "B": "uses different methods of advertising.",
+            "C": "is sold at different prices."
+          },
+          "prompt_text": "21 The tutor points out to Lara that in different markets, a brand of chocolate",
+          "question_id": "Q-VOL06-04-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "making profit",
+            "B": "maximising sales",
+            "C": "expanding production"
+          },
+          "prompt_text": "22 Which aim of global marketing has Lara explained very clearly?",
+          "question_id": "Q-VOL06-04-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "can use new advertising methods to bring new business.",
+            "B": "may fail to take local values into consideration.",
+            "C": "need time to build up their reputation."
+          },
+          "prompt_text": "23 The tutor gives the example of the supermarket chain to show how companies",
+          "question_id": "Q-VOL06-04-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "offering poor working conditions locally.",
+            "B": "failing to improve machinery.",
+            "C": "replacing local managers."
+          },
+          "prompt_text": "24 Lara believes that some multinational companies can be criticised for",
+          "question_id": "Q-VOL06-04-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "delivery times",
+            "B": "stock control",
+            "C": "centralisation"
+          },
+          "prompt_text": "25 Which aspect of distribution does Lara want to read about?",
+          "question_id": "Q-VOL06-04-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "bargaining power",
+            "B": "changing suppliers",
+            "C": "location of head office",
+            "D": "mergers",
+            "E": "size of workforce",
+            "F": "timing of going global"
+          },
+          "prompt_text": "26 Topic",
+          "question_id": "Q-VOL06-04-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "bargaining power",
+            "B": "changing suppliers",
+            "C": "location of head office",
+            "D": "mergers",
+            "E": "size of workforce",
+            "F": "timing of going global"
+          },
+          "prompt_text": "27 Multiplan ............................",
+          "question_id": "Q-VOL06-04-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "bargaining power",
+            "B": "changing suppliers",
+            "C": "location of head office",
+            "D": "mergers",
+            "E": "size of workforce",
+            "F": "timing of going global"
+          },
+          "prompt_text": "28 Elbeys ............................",
+          "question_id": "Q-VOL06-04-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "bargaining power",
+            "B": "changing suppliers",
+            "C": "location of head office",
+            "D": "mergers",
+            "E": "size of workforce",
+            "F": "timing of going global"
+          },
+          "prompt_text": "29 Babbis ............................",
+          "question_id": "Q-VOL06-04-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "bargaining power",
+            "B": "changing suppliers",
+            "C": "location of head office",
+            "D": "mergers",
+            "E": "size of workforce",
+            "F": "timing of going global"
+          },
+          "prompt_text": "30 Emerson ............................",
+          "question_id": "Q-VOL06-04-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-04-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 4 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-04-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL06-04-LS-G06",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• the term was first used by a Canadian, Murray Schafer, a well-known 31............................",
+          "question_id": "Q-VOL06-04-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• the soundscape is not just noise, but has 32............................ which can be interpreted",
+          "question_id": "Q-VOL06-04-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• biophony - created by living organisms, e.g. 33............................",
+          "question_id": "Q-VOL06-04-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• geophony - caused by non-biological forces, e.g. 34............................",
+          "question_id": "Q-VOL06-04-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• every sound in nature has a unique 35............................",
+          "question_id": "Q-VOL06-04-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• the sounds of nature are harmonious in 36............................ and frequency",
+          "question_id": "Q-VOL06-04-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• an indication of a change in the 37............................ of an environment",
+          "question_id": "Q-VOL06-04-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• a warning of the presence of different types of 38............................ e.g.insecticides",
+          "question_id": "Q-VOL06-04-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• acoustic recorders - data are used to create 39............................ in 3-D",
+          "question_id": "Q-VOL06-04-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "Answer: probably a particular kind of 40............................which lives in the ocean",
+          "question_id": "Q-VOL06-04-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-04-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 4 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL06-04-LIS",
+  "test_number": 4,
+  "title": "IELTS VOL 6 Listening Test 4",
+  "track": "academic",
+  "volume": "VOL 6"
+}

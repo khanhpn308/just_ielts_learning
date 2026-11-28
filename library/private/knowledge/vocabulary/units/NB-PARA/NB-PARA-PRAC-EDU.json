@@ -1,0 +1,922 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-PRAC-EDU.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_worked_model"
+  },
+  "audio_required": false,
+  "component_type": "practice_topic",
+  "disciplinary_contexts": [
+    "education",
+    "higher_education",
+    "ielts_task2_academic"
+  ],
+  "exercises": [
+    {
+      "content": "Some people think that it is better to educate boys and girls in separate schools.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-1",
+      "exercise_number": "EDU-1",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "Others, however, believe that boys and girls benefit more from attending mixed schools.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-2",
+      "exercise_number": "EDU-2",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "Some people think that all university students should study whatever they like.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-3",
+      "exercise_number": "EDU-3",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "A lot of young people who leave school choose to take a year out to get more experience of the world before entering university.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-4",
+      "exercise_number": "EDU-4",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "Many people believe that the subjects studied by youngsters aged 11-16 should prepare them for jobs after they leave school.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-5",
+      "exercise_number": "EDU-5",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "Some people criticise exams because they think that it is fairer to assess students on their work throughout the year.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-6",
+      "exercise_number": "EDU-6",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "A growing number of people think that those who leave school will have access to more and better job opportunities if they go to college or university.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-7",
+      "exercise_number": "EDU-7",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    },
+    {
+      "content": "Some people think that in future teachers will adapt their methods to interaction online with students using the internet, not in a classroom.",
+      "exercise_id": "EX-NB-PARA-PRAC-EDU-EDU-8",
+      "exercise_number": "EDU-8",
+      "exercise_type": "paraphrase_transformation",
+      "hidden_key": true,
+      "instructions": "Paraphrase the following IELTS Writing Task 2 sentence using lexical substitution and grammatical transformation.",
+      "origin_type": "source_derived_practice",
+      "source_id": "NB-PARA",
+      "unit_key": "NB-PARA-PRAC-EDU"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "argumentation",
+    "definition_and_explanation",
+    "register"
+  ],
+  "paraphrase_groups": [
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "những người tốt nghiệp đại học",
+      "origin_type": "original_source",
+      "original_expression": "university graduates",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "people who graduate from university",
+        "people graduating from university",
+        "people with a university qualification"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "bằng cấp học thuật",
+      "origin_type": "original_source",
+      "original_expression": "academic qualifications",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "degrees"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "giáo dục đại học",
+      "origin_type": "original_source",
+      "original_expression": "university education",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "tertiary education",
+        "third-level education"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "All three refer to post-secondary education; 'tertiary education' is standard academic British/IELTS style, whereas 'third-level education' is especially common in Irish/UK policy contexts."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tập trung vào …",
+      "origin_type": "original_source",
+      "original_expression": "concentrate on …",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "focus on …"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "có được kết quả cao hơn",
+      "origin_type": "original_source",
+      "original_expression": "get higher grades",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "achieve better academic results"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "các môn học nòng cốt",
+      "origin_type": "original_source",
+      "original_expression": "core subjects",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "important subjects",
+        "main subjects"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "các khóa học online/ việc học từ xa",
+      "origin_type": "original_source",
+      "original_expression": "online courses",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "distance learning programmes",
+        "internet-based learning"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tiếp tục con đường học vấn bậc đại học",
+      "origin_type": "original_source",
+      "original_expression": "go to college or university",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "continue (their) studies"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "có cơ hội việc làm tốt hơn",
+      "origin_type": "original_source",
+      "original_expression": "have access to more and better job opportunities",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "have more opportunities to get a well-paid job"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "đi du học",
+      "origin_type": "original_source",
+      "original_expression": "study abroad",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "study overseas",
+        "study in a foreign country"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "học được kỹ năng giải quyết vấn đề",
+      "origin_type": "original_source",
+      "original_expression": "learn problem-solving skills",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "learn how to deal with difficult situations more effectively"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "sự sáng tạo",
+      "origin_type": "original_source",
+      "original_expression": "creativity",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "creative thinking"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tham gia vào …",
+      "origin_type": "original_source",
+      "original_expression": "take part in",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "participate in"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "chương trình học",
+      "origin_type": "original_source",
+      "original_expression": "curriculum",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "learning programmes"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "nhiều môn học",
+      "origin_type": "original_source",
+      "original_expression": "many subjects",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "a wide range of subjects"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "chuẩn bị tốt hơn cho sự nghiệp tương lai",
+      "origin_type": "original_source",
+      "original_expression": "to be better prepared for their future career",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "facilitate their future career preparation"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "học được những kỹ năng quan trọng",
+      "origin_type": "original_source",
+      "original_expression": "learn important skills",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "develop essential skills"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "nên có quyền làm gì",
+      "origin_type": "original_source",
+      "original_expression": "should have the right to …",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "should be allowed to …",
+        "should have the freedom to …"
+      ],
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "cảm thấy chán nản và căng thẳng",
+      "origin_type": "original_source",
+      "original_expression": "feel bored and stressed",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "suffer from boredom and stress"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "học phí",
+      "origin_type": "original_source",
+      "original_expression": "tuition fees",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "education costs"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'tuition fees' refers strictly to course instruction charges; 'education costs' is broader and may encompass living expenses and study materials."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "miễn phí",
+      "origin_type": "original_source",
+      "original_expression": "to be free",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "to be free of charge",
+        "to be provided for free"
+      ],
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "dành nhiều thời gian hơn vào …",
+      "origin_type": "original_source",
+      "original_expression": "spend a larger amount of time on ….",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "devote more time to …"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "những môn học liên quan đến khoa học",
+      "origin_type": "original_source",
+      "original_expression": "subjects related to science",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "science-based subjects"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "những sinh viên đại học",
+      "origin_type": "original_source",
+      "original_expression": "students entering university",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "undergraduates"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "dành 1 năm để đi làm hay du lịch trước khi học đại học",
+      "origin_type": "original_source",
+      "original_expression": "take a year off between school and university",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "take a gap year before entering tertiary education",
+        "spend a year working or travelling before going to university"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số người nghĩ -> Người ta nghĩ rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some people think",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "It is thought that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S1",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Impersonal passive reporting ('It is thought/argued/believed that...') elevates Task 2 register and avoids repetitive 'Some people think'."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Tốt hơn là nên -> Làm việc gì đó thì có lợi hơn",
+      "origin_type": "original_source",
+      "original_expression": "it is better to",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "it is more beneficial to"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Cho nam nữ học riêng -> Dạy học sinh ở trường đơn giới",
+      "origin_type": "original_source",
+      "original_expression": "educate boys and girls in separate schools",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "send boys and girls to single-sex schools"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S1",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Tuy nhiên những người khác lại cho rằng",
+      "origin_type": "original_source",
+      "original_expression": "Others, however, believe that",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "Other people, however, argue that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "nam và nữ sẽ có nhiều lợi ích hơn",
+      "origin_type": "original_source",
+      "original_expression": "boys and girls benefit more",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "they gain more benefits"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "khi đi học ở trường có cả hai giới/có cả nam lẫn nữ",
+      "origin_type": "original_source",
+      "original_expression": "from attending mixed schools",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "by entering mixed-gender schools"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S2",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số người nghĩ rằng -> Người ta nghĩ rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some people think that",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "It is thought that",
+        "It is argued that",
+        "It is believed that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S3",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Impersonal passive reporting ('It is thought/argued/believed that...') elevates Task 2 register and avoids repetitive 'Some people think'."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Tất cả sinh viên đại học -> Tất cả sinh viên tiếp tục con đường học vấn cao hơn",
+      "origin_type": "original_source",
+      "original_expression": "all university students",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "all students entering university",
+        "all students entering tertiary education",
+        "all students entering third-level education"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Nên học ngành mình ưa thích -> nên chọn chương trình học mà mình thích",
+      "origin_type": "original_source",
+      "original_expression": "should study whatever they like",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "should study whatever that they have an interest in",
+        "should choose the courses that they have a passion for"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S3",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "nhiều người trẻ sau khi ra trường/nhiều sinh viên mới tốt nghiệp",
+      "origin_type": "original_source",
+      "original_expression": "A lot of young people who leave school",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "Many school-leavers",
+        "Numerous young people leaving school"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S4",
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "chọn cách nghỉ ngơi một năm",
+      "origin_type": "original_source",
+      "original_expression": "choose to take a year out",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "opt to take a gap year",
+        "prefer to take a gap year"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "để trải nghiệm thế giới bên ngoài – mở mang hiểu biết/ lấy thêm kinh nghiệm",
+      "origin_type": "original_source",
+      "original_expression": "get more experience of the world",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "broaden their horizons",
+        "gain wider experience"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S4",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Nhiều người tin rằng",
+      "origin_type": "original_source",
+      "original_expression": "Many people believe that",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "It is widely argued that",
+        "It is widely considered that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S5",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Chương trình học",
+      "origin_type": "original_source",
+      "original_expression": "the subjects studied",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the curriculum studied",
+        "the curriculum followed"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "cho lứa tuổi từ 11-16",
+      "origin_type": "original_source",
+      "original_expression": "by youngsters aged 11-16",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "by secondary school students",
+        "by pupils in secondary schools"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S5",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Những người phản đối các kì thi cho rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some people criticise exams because",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "The critics of formal examinations argue that",
+        "Those who criticise exams argue that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "công bằng hơn thì phải đánh giá…",
+      "origin_type": "original_source",
+      "original_expression": "it is fairer",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "a fairer system is",
+        "a more just system is"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S6",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "thông qua quá trình nỗ lực học tập trong suốt năm học",
+      "origin_type": "original_source",
+      "original_expression": "to assess students on their work throughout the year",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "continuous assessment of students",
+        "to assess the work of students continuously over the year"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S6",
+      "transformation_mechanisms": [
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Số người cho rằng…đang tăng lên – Số quan điểm cho rằng … đang tăng lên/ Số quan điểm ủng hộ ý kiến … đang tăng lên",
+      "origin_type": "original_source",
+      "original_expression": "A growing number of people think",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "There is an increasing body of opinion which argues that",
+        "An increasing body of opinion supports the view that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S7",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "học sinh đã tốt nghiệp THPT",
+      "origin_type": "original_source",
+      "original_expression": "those who leave school",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "school-leavers",
+        "pupils who finish school"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "sẽ có nhiều cơ hội việc làm tốt hơn",
+      "origin_type": "original_source",
+      "original_expression": "will have access to more and better job opportunities",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "will enhance their career prospects",
+        "will improve their career chances"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "nếu tiếp tục con đường học vấn cao hơn",
+      "origin_type": "original_source",
+      "original_expression": "go to college or university",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "enter higher education",
+        "follow a college or university course"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S7",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Một số người cho rằng trong tương lai – Nhiều người dự đoán rằng/Người ta dự báo rằng",
+      "origin_type": "original_source",
+      "original_expression": "Some people think that in future",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "It is widely predicted that",
+        "It is forecast that"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S8",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Impersonal passive reporting ('It is thought/argued/believed that...') elevates Task 2 register and avoids repetitive 'Some people think'."
+      }
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "phương pháp dạy học sẽ được sửa đổi thành…",
+      "origin_type": "original_source",
+      "original_expression": "teachers will adapt their methods",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "teachers will tailor their teaching styles to",
+        "teaching styles will be tailored to"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S8",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Tương tác trực tuyến – học trực tuyến/học qua máy tính",
+      "origin_type": "original_source",
+      "original_expression": "interaction online",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "interactive learning",
+        "learning via the computer"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "trong môi trường lớp học ảo",
+      "origin_type": "original_source",
+      "original_expression": "with students using the internet, not in a classroom",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "in a virtual classroom",
+        "in a virtual environment, not a real classroom"
+      ],
+      "sentence_ref": "NB-PARA-PRAC-EDU-S8",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    }
+  ],
+  "physical_pages": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "printed_pages": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 2",
+  "theory": {
+    "linked_theory_refs": [
+      "NB-PARA-T2-GEN",
+      "NB-PARA-T2-WORDS"
+    ],
+    "sections": [
+      {
+        "content": "- university graduates = people who graduate from university = people graduating from university = people with a university qualification: những người tốt nghiệp đại học\n- academic qualifications = degrees: bằng cấp học thuật\n- university education = tertiary education = third-level education: giáo dục đại học\n- concentrate on … = focus on …: tập trung vào …\n- get higher grades = achieve better academic results: có được kết quả cao hơn\n- core subjects = important subjects = main subjects: các môn học nòng cốt\n- online courses = distance learning programmes = internet-based learning: các khóa học online/ việc học từ xa\n- go to college or university = continue (their) studies: tiếp tục con đường học vấn bậc đại học\n- have access to more and better job opportunities = have more opportunities to get a well-paid job: có cơ hội việc làm tốt hơn\n- study abroad = study overseas = study in a foreign country: đi du học\n- learn problem-solving skills = learn how to deal with difficult situations more effectively: học được kỹ năng giải quyết vấn đề\n- creativity = creative thinking: sự sáng tạo\n- take part in = participate in: tham gia vào …\n- curriculum = learning programmes: chương trình học\n- many subjects = a wide range of subjects: nhiều môn học\n- to be better prepared for their future career = facilitate their future career preparation: chuẩn bị tốt hơn cho sự nghiệp tương lai\n- learn important skills = develop essential skills: học được những kỹ năng quan trọng\n- should have the right to … = should be allowed to … = should have the freedom to …: nên có quyền làm gì\n- feel bored and stressed = suffer from boredom and stress: cảm thấy chán nản và căng thẳng\n- tuition fees = education costs: học phí\n- to be free = to be free of charge = to be provided for free: miễn phí\n- spend a larger amount of time on …. = devote more time to …: dành nhiều thời gian hơn vào …\n- subjects related to science = science-based subjects: những môn học liên quan đến khoa học\n- students entering university = undergraduates: những sinh viên đại học\n- take a year off between school and university = take a gap year before entering tertiary education = spend a year working or travelling before going to university: dành 1 năm để đi làm hay du lịch trước khi học đại học",
+        "origin_type": "original_source",
+        "section_id": "LEX",
+        "title": "Topic Lexical Paraphrase Groups (Source)"
+      },
+      {
+        "content": "This practice section applies Task 2 paraphrasing principles (see NB-PARA-T2-GEN and NB-PARA-T2-WORDS) to 8 worked sentence-level transformations and 25 topic-specific expression groups.",
+        "origin_type": "tutor_summary_with_source_links",
+        "section_id": "STRAT",
+        "title": "Section Structure & Linked Theory"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Expressions in paraphrase groups are contextual alternatives, not interchangeable synonyms in every collocation (per NB-PARA-T1-GEN)."
+    ]
+  },
+  "title": "Practice: Education Paraphrasing",
+  "topics": [
+    "education_and_learning",
+    "academic_language"
+  ],
+  "tutor_notes": [],
+  "unit_key": "NB-PARA-PRAC-EDU",
+  "unit_number": "NB-PARA-PRAC-EDU"
+}

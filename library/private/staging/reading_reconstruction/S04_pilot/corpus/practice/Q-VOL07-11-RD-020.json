@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "01acaf6b739ddea919e55105da35f345564651aa4daf0f27dc7d7ce12739f7d5",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 8427, 8236, 8855], \"native_chars\": [873, 949], \"page\": 8}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL07-11-RD02-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "rethinking ideas of what can be achieved",
+    "B": "extending the deadline for completing the task",
+    "C": "using more workers on a project",
+    "D": "taking more time off for sport or other recreation"
+  },
+  "passage_id": "PASSAGE-VOL07-11-RD02",
+  "prompt_text": "20 Which method of lessening work stress is NOT suggested by Neil\nPlumridge?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL07-11-RD-020",
+  "question_number": 20,
+  "question_type": "multiple-choice-single"
+}

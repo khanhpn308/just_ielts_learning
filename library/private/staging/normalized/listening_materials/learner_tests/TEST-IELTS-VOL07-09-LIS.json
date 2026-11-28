@@ -1,0 +1,678 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL07-09-FULL",
+      "duration_sec": 1453.546,
+      "file_path": "private/raw/VOL 7/LISTENING/AUDIO/VOL 7 TEST 9.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL07-09-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 4,
+          "group_id": "QG-VOL07-09-LS-G01",
+          "instruction_text": "Questions 1–4 Complete the form below Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 7,
+          "group_id": "QG-VOL07-09-LS-G02",
+          "instruction_text": "Questions 5–7 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 5,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL07-09-LS-G03",
+          "instruction_text": "Questions 8–10 Complete the form below Write NO MORE THAN TWO WORDS AND/OR A NUMBER for",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 8,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Location: in the 1 ........",
+          "question_id": "Q-VOL07-09-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "two 2......... bedrooms",
+          "question_id": "Q-VOL07-09-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "(third bedroom used as 3........ )",
+          "question_id": "Q-VOL07-09-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "o  4..............",
+          "question_id": "Q-VOL07-09-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "changing the bed linen",
+            "B": "washing the windows",
+            "C": "cleaning the fridge"
+          },
+          "prompt_text": "5 Which extra service does agency agree to provide?",
+          "question_id": "Q-VOL07-09-LS-005",
+          "question_number": 5,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the children’s room",
+            "B": "the carpet",
+            "C": "the bathroom"
+          },
+          "prompt_text": "6 What will be cleaned more thoroughly every three months?",
+          "question_id": "Q-VOL07-09-LS-006",
+          "question_number": 6,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "do the washing",
+            "B": "iron the clothes",
+            "C": "put the clothes away"
+          },
+          "prompt_text": "7 The woman would like the cleaners to",
+          "question_id": "Q-VOL07-09-LS-007",
+          "question_number": 7,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Address: 48 8......... Road",
+          "question_id": "Q-VOL07-09-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Day of job: 9..........",
+          "question_id": "Q-VOL07-09-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Maximum length of job: 10...........",
+          "question_id": "Q-VOL07-09-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-09-LS01",
+      "section_number": 1,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 9 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-09-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL07-09-LS-G04",
+          "instruction_text": "Questions 11–16 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL07-09-LS-G05",
+          "instruction_text": "Questions 17–20 What information does the guide give about each of the following",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "see the most popular exhibits first",
+            "B": "pay a brief visit to each gallery",
+            "C": "go to the photography gallery last"
+          },
+          "prompt_text": "11 What does the tour guide advise the visitors to do in the museum today?",
+          "question_id": "Q-VOL07-09-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a textile factory",
+            "B": "a town hall",
+            "C": "a railway station"
+          },
+          "prompt_text": "12 The museum was designed by William Craven, who also designed",
+          "question_id": "Q-VOL07-09-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "staircase",
+            "B": "floor",
+            "C": "windows"
+          },
+          "prompt_text": "13 The museum won an award for the preservation of the",
+          "question_id": "Q-VOL07-09-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the public",
+            "B": "the government",
+            "C": "local business"
+          },
+          "prompt_text": "14 Most of the money for the project came from",
+          "question_id": "Q-VOL07-09-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "restoring existing collections.",
+            "B": "developing educational programmes.",
+            "C": "purchasing new objects for display."
+          },
+          "prompt_text": "15 Over the next five years, the museum will invest mainly in",
+          "question_id": "Q-VOL07-09-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "visit the museum’s website",
+            "B": "read the leaflet on display",
+            "C": "attend the monthly lecture"
+          },
+          "prompt_text": "16 Visitors who are interested in learning more about the exhibits should",
+          "question_id": "Q-VOL07-09-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "18th-century paintings 17........",
+          "question_id": "Q-VOL07-09-LS-017",
+          "question_number": 17,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "Farnley collection 18........",
+          "question_id": "Q-VOL07-09-LS-018",
+          "question_number": 18,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "Kitchen appliances 19.......",
+          "question_id": "Q-VOL07-09-LS-019",
+          "question_number": 19,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "Fashion gallery 20.........",
+          "question_id": "Q-VOL07-09-LS-020",
+          "question_number": 20,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-09-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 9 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-09-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL07-09-LS-G06",
+          "instruction_text": "Questions 21–25 What are the characteristics of the following analysis methods? Choose FIVE correct letters, A-G, next to questions 21-25.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "it will save a lot of business time and effort"
+            },
+            {
+              "label": "B",
+              "text": "it is visualized"
+            },
+            {
+              "label": "C",
+              "text": "it does not fit our company"
+            },
+            {
+              "label": "D",
+              "text": "it will take too long"
+            },
+            {
+              "label": "E",
+              "text": "it is easy to use"
+            },
+            {
+              "label": "F",
+              "text": "it is difficult to apply"
+            },
+            {
+              "label": "G",
+              "text": "it is suitable to almost all sized companies"
+            }
+          ],
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL07-09-LS-G07",
+          "instruction_text": "Questions 26–30 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "21............",
+          "options": {
+            "A": "it will save a lot of business time and effort",
+            "B": "it is visualized",
+            "C": "it does not fit our company",
+            "D": "it will take too long",
+            "E": "it is easy to use",
+            "F": "it is difficult to apply",
+            "G": "it is suitable to almost all sized companies"
+          },
+          "prompt_text": "PEST 21....",
+          "question_id": "Q-VOL07-09-LS-021",
+          "question_number": 21,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "22............",
+          "options": {
+            "A": "it will save a lot of business time and effort",
+            "B": "it is visualized",
+            "C": "it does not fit our company",
+            "D": "it will take too long",
+            "E": "it is easy to use",
+            "F": "it is difficult to apply",
+            "G": "it is suitable to almost all sized companies"
+          },
+          "prompt_text": "Drill Down 22......",
+          "question_id": "Q-VOL07-09-LS-022",
+          "question_number": 22,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "23............",
+          "options": {
+            "A": "it will save a lot of business time and effort",
+            "B": "it is visualized",
+            "C": "it does not fit our company",
+            "D": "it will take too long",
+            "E": "it is easy to use",
+            "F": "it is difficult to apply",
+            "G": "it is suitable to almost all sized companies"
+          },
+          "prompt_text": "PMI 23......",
+          "question_id": "Q-VOL07-09-LS-023",
+          "question_number": 23,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "24............",
+          "options": {
+            "A": "it will save a lot of business time and effort",
+            "B": "it is visualized",
+            "C": "it does not fit our company",
+            "D": "it will take too long",
+            "E": "it is easy to use",
+            "F": "it is difficult to apply",
+            "G": "it is suitable to almost all sized companies"
+          },
+          "prompt_text": "Pareto 24......",
+          "question_id": "Q-VOL07-09-LS-024",
+          "question_number": 24,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": {
+            "A": "it will save a lot of business time and effort",
+            "B": "it is visualized",
+            "C": "it does not fit our company",
+            "D": "it will take too long",
+            "E": "it is easy to use",
+            "F": "it is difficult to apply",
+            "G": "it is suitable to almost all sized companies"
+          },
+          "prompt_text": "SWOT 25........",
+          "question_id": "Q-VOL07-09-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "reputation",
+            "B": "experienced employees",
+            "C": "management"
+          },
+          "prompt_text": "26 What does Frances consider as the best strength of the company?",
+          "question_id": "Q-VOL07-09-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "seek for cheaper suppliers",
+            "B": "set up an overseas office",
+            "C": "compete with major competitors"
+          },
+          "prompt_text": "27 What factor did Sam overlooked for the future growth of the company?",
+          "question_id": "Q-VOL07-09-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "increasing competition",
+            "B": "outdated technology",
+            "C": "new legislation"
+          },
+          "prompt_text": "28 Which of the following can be the threat to a company?",
+          "question_id": "Q-VOL07-09-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "using better tools",
+            "B": "cost of a success business",
+            "C": "gap between reality and theory"
+          },
+          "prompt_text": "29 What has Sam learned from the research?",
+          "question_id": "Q-VOL07-09-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "give a final determination",
+            "B": "reorganize a clear structure",
+            "C": "add more detailed information"
+          },
+          "prompt_text": "30 What is the professor’s suggestion for the report?",
+          "question_id": "Q-VOL07-09-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-09-LS03",
+      "section_number": 3,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 9 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-09-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL07-09-LS-G08",
+          "instruction_text": "Questions 31–40 Complete the notes below Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "interviews from which subject: 31........",
+          "question_id": "Q-VOL07-09-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "two research methods: email questionnaires and 32.........",
+          "question_id": "Q-VOL07-09-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "o  32% of students tended to acquire another 33.........",
+          "question_id": "Q-VOL07-09-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "o  most of students work in the 34....... sector",
+          "question_id": "Q-VOL07-09-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "o  majority are happy with: 35........",
+          "question_id": "Q-VOL07-09-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "o  working as a 36 ....... member",
+          "question_id": "Q-VOL07-09-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "o  37.......... ability",
+          "question_id": "Q-VOL07-09-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "o  38............(lack of training)",
+          "question_id": "Q-VOL07-09-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "o  advice on 39 ............(unnecessary)",
+          "question_id": "Q-VOL07-09-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "o  advice on finding a 40 .............(not enough)",
+          "question_id": "Q-VOL07-09-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-09-LS04",
+      "section_number": 4,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 9 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL07-09-LIS",
+  "test_number": 9,
+  "title": "IELTS VOL 7 Listening Test 9",
+  "track": "academic",
+  "volume": "VOL 7"
+}

@@ -1,0 +1,18 @@
+{
+  "answer_key": {
+    "answers": {
+      "1": "1 symbols | 4 depending\n2 unit | 5 known\n3 capable | 6 signal",
+      "2": "1 from | 5 to\n2 to | 6 on\n3 in | 7 between\n4 by; with | 8 to",
+      "3": "1 communication | 7 application | 12 adoption\n2 distinction | 8 development | 13 appearance\n3 reference | 9 introduction | 14 knowledge\n4 use | 10 representation | 15 speech\n5 government | 11 inclusion | 16 pronunciation\n6 combination",
+      "EX-AVU-RD-03-1": "1 symbols | 4 depending\n2 unit | 5 known\n3 capable | 6 signal",
+      "EX-AVU-RD-03-2": "1 from | 5 to\n2 to | 6 on\n3 in | 7 between\n4 by; with | 8 to",
+      "EX-AVU-RD-03-3": "1 communication | 7 application | 12 adoption\n2 distinction | 8 development | 13 appearance\n3 reference | 9 introduction | 14 knowledge\n4 use | 10 representation | 15 speech\n5 government | 11 inclusion | 16 pronunciation\n6 combination"
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "unit_key": "AVU-RD-03"
+}

@@ -9,7 +9,7 @@
 
 **Distinction:** principle = invariant reasoning rule; strategy = question-type method; workflow = sequence of study/marking actions.
 
-To add an atomic file, copy `../templates/principle.md`, choose a stable ID and specific `triggers`, then run `python scripts/build_principles_index.py`. Avoid duplicating the entire general guide into each file.
+To add a principle, follow the frontmatter of an existing file. Give it a stable ID and specific triggers, then add its link to the index.
 
 File status vocabulary: `draft` (needs review), `reviewed` (reviewed for pedagogical clarity), `verified` (checked against referenced sources). Status is not an IELTS certification.
 

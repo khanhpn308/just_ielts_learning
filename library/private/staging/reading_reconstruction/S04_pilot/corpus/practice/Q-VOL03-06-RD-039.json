@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "2c43afdbc0523bbec80a9c6d5c47c9f3f4a796200535c97534cb2097b54e5181",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 7994, 8516, 8296], \"page\": 65}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-06-RD03-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-06-RD03",
+  "prompt_text": "39 Articles in American History Review have explored aspects of modern history through popular films.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-06-RD-039",
+  "question_number": 39,
+  "question_type": "yes-no-not-given"
+}

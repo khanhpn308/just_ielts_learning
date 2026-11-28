@@ -1,0 +1,89 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "3a6740c5d3da0c421a6f29a8ff44a53b2a9e18be515e7d1f61f0d7184b2dd570",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [2062, 2591, 9395, 3668], \"page\": 38}, {\"box\": [2068, 3856, 8356, 4964], \"page\": 38}, {\"box\": [2068, 5113, 8192, 6208], \"page\": 38}, {\"box\": [2056, 6383, 9498, 7935], \"page\": 38}, {\"box\": [1947, 1321, 8422, 2296], \"page\": 39}, {\"box\": [1965, 2475, 8434, 3553], \"page\": 39}, {\"box\": [1977, 3749, 8343, 4840], \"page\": 39}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Dr William Masters was reading a book about mosquitoes when an idea struck him. ' ‘There was this anecdote about the yellow fever epidemic that hit Philadelphia in 1793,’ Masters recalls. ‘This epidemic decimated the city until the first frost came.’ The sub-zero temperatures froze out the insects, allowing Philadelphia to recover. lf weather could be the key to a city's fortunes, Masters thought, then why not to the historical fortunes of nations? And could frost lie at the heart of one of the most enduring economic mysteries of all — why are almost all the wealthy, industrialised nations to be found where the climate is cooler?\n\nAfter two years of research, he thinks that he has found a piece of the puzzle. Masters, an agricultural economist from Purdue University in Indiana, and Margaret McMillan at Tufts University, Boston, show that annual frosts are among the factors that distinguish rich nations from poor ones. Their study is published this month in the Journal of Economic Growth. The pair speculate that cold snaps have two main benefits — they freeze pests that would otherwise destroy crops, and also freeze organisms, such as those carried by mosquitoes, that carry disease. The result is agricultural abundance and a big workforce.\n\nThe academics took two sets of information. The first was average income for countries, the second was climate data provided by the University of East Anglia. They found a curious tally between the sets. Countries having five or more frosty days in the winter months are uniformly rich; those with fewer than five are impoverished. The authors speculate that the five-day figure is important: it could be the minimum time needed to kill pests in the soil. To illustrate this, Masters notes: ‘Finland is a small country that is growing quickly, but Bolivia is a small country that isn’t growing at all. Perhaps climate has something to do with that.’\n\nOther minds have applied themselves to the split between poor and rich nations, citing anthropological, climatic and zoological reasons for why temperate nations are the most affluent. Jared Diamond, from the University of California at Los Angeles, pointed out in his book Guns, Germs and Stee/ that Eurasia is broadly aligned east-west, while Africa and the Americas are aligned north-south. So in . Europe crops could move quickly across latitudes because climates are similar. 1 One of the first domesticated crops, einkorn wheat, extended quickly from the Middle East into Europe; it took twice as long for it to get from Mexico to what is now the eastern United States. This easy movement along similar latitudes in Eurasia would also have meant a faster dissemination of other technologies, such as the wheel and writing, Diamond speculates.\n\nThere are exceptions to the ‘cold equals rich’ argument. There are well-heeled tropical countries such as Singapore, a result of its superior trading position. Likewise, not all European countries are moneyed. Masters stresses that climate will never be the overriding factor — the wealth of nations is too complicated to be attributable to just one factor. Climate, he feels, somehow combines with other factors — such as the presence of institutions, including governments, and access to trading routes — to determine whether a country will do well.\n\nIn the past, Masters says, economists thought that institutions had the biggest effect on the economy, because they brought order to a country in the form of, for example, laws and property rights. With order, so the thinking went, came affluence. ‘But there are some problems that even countries with institutions have not been able to get around,’ he says. ‘My feeling is that, as countries get richer, they get better institutions. And the accumulation of wealth and improvement in governing institutions are both helped by a favourable environment, including climate.’\n\nThis does not mean, he insists, that tropical countries are beyond economic help and destined to remain penniless. Instead of aid being geared towards improving administrative systems, it should be spent on technology to improve agriculture and to combat disease. Masters cites one example: ‘There are regions in India that have been provided with irrigation — agricultural productivity has gone up and there has been an improvement in health.’ Supplying vaccines against tropical diseases and developing crop varieties that can grow in the tropics would break the poverty cycle.",
+  "paragraphs": [
+    {
+      "char_end": 637,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "Dr William Masters was reading a book about mosquitoes when an idea struck him. ' ‘There was this anecdote about the yellow fever epidemic that hit Philadelphia in 1793,’ Masters recalls. ‘This epidemic decimated the city until the first frost came.’ The sub-zero temperatures froze out the insects, allowing Philadelphia to recover. lf weather could be the key to a city's fortunes, Masters thought, then why not to the historical fortunes of nations? And could frost lie at the heart of one of the most enduring economic mysteries of all — why are almost all the wealthy, industrialised nations to be found where the climate is cooler?"
+    },
+    {
+      "char_end": 1258,
+      "char_start": 639,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "After two years of research, he thinks that he has found a piece of the puzzle. Masters, an agricultural economist from Purdue University in Indiana, and Margaret McMillan at Tufts University, Boston, show that annual frosts are among the factors that distinguish rich nations from poor ones. Their study is published this month in the Journal of Economic Growth. The pair speculate that cold snaps have two main benefits — they freeze pests that would otherwise destroy crops, and also freeze organisms, such as those carried by mosquitoes, that carry disease. The result is agricultural abundance and a big workforce."
+    },
+    {
+      "char_end": 1909,
+      "char_start": 1260,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "The academics took two sets of information. The first was average income for countries, the second was climate data provided by the University of East Anglia. They found a curious tally between the sets. Countries having five or more frosty days in the winter months are uniformly rich; those with fewer than five are impoverished. The authors speculate that the five-day figure is important: it could be the minimum time needed to kill pests in the soil. To illustrate this, Masters notes: ‘Finland is a small country that is growing quickly, but Bolivia is a small country that isn’t growing at all. Perhaps climate has something to do with that.’"
+    },
+    {
+      "char_end": 2759,
+      "char_start": 1911,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "Other minds have applied themselves to the split between poor and rich nations, citing anthropological, climatic and zoological reasons for why temperate nations are the most affluent. Jared Diamond, from the University of California at Los Angeles, pointed out in his book Guns, Germs and Stee/ that Eurasia is broadly aligned east-west, while Africa and the Americas are aligned north-south. So in . Europe crops could move quickly across latitudes because climates are similar. 1 One of the first domesticated crops, einkorn wheat, extended quickly from the Middle East into Europe; it took twice as long for it to get from Mexico to what is now the eastern United States. This easy movement along similar latitudes in Eurasia would also have meant a faster dissemination of other technologies, such as the wheel and writing, Diamond speculates."
+    },
+    {
+      "char_end": 3312,
+      "char_start": 2761,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "There are exceptions to the ‘cold equals rich’ argument. There are well-heeled tropical countries such as Singapore, a result of its superior trading position. Likewise, not all European countries are moneyed. Masters stresses that climate will never be the overriding factor — the wealth of nations is too complicated to be attributable to just one factor. Climate, he feels, somehow combines with other factors — such as the presence of institutions, including governments, and access to trading routes — to determine whether a country will do well."
+    },
+    {
+      "char_end": 3886,
+      "char_start": 3314,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "In the past, Masters says, economists thought that institutions had the biggest effect on the economy, because they brought order to a country in the form of, for example, laws and property rights. With order, so the thinking went, came affluence. ‘But there are some problems that even countries with institutions have not been able to get around,’ he says. ‘My feeling is that, as countries get richer, they get better institutions. And the accumulation of wealth and improvement in governing institutions are both helped by a favourable environment, including climate.’"
+    },
+    {
+      "char_end": 4467,
+      "char_start": 3888,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "This does not mean, he insists, that tropical countries are beyond economic help and destined to remain penniless. Instead of aid being geared towards improving administrative systems, it should be spent on technology to improve agriculture and to combat disease. Masters cites one example: ‘There are regions in India that have been provided with irrigation — agricultural productivity has gone up and there has been an improvement in health.’ Supplying vaccines against tropical diseases and developing crop varieties that can grow in the tropics would break the poverty cycle."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL02-02-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": "Latitude is crucial to a nation’s strength, says Anjana Ahuja",
+  "test_id": "TEST-IELTS-VOL02-02-ACAD",
+  "title": "The economic effect of climate",
+  "word_count": 720
+}

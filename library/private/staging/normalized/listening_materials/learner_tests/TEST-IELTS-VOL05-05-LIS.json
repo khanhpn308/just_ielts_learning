@@ -1,0 +1,624 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL05-05-SEC02",
+      "duration_sec": 502.999,
+      "file_path": "private/raw/VOL 5/listening/audio/test 5/P2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL05-05-SEC03",
+      "duration_sec": 508.134,
+      "file_path": "private/raw/VOL 5/listening/audio/test 5/P3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL05_T05/page2_map-2.png"
+  ],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL05-05-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the notes below, Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Focus - water familiarisation using 1..................",
+          "question_id": "Q-VOL05-05-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Focus = 2ieewe......... techniques",
+          "question_id": "Q-VOL05-05-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Cost - £ 3.80 per lesson",
+          "question_id": "Q-VOL05-05-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "...",
+          "options": null,
+          "prompt_text": "4 ...45..08... injthe water Cost - £61 per course",
+          "question_id": "Q-VOL05-05-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "- class is for5..........essnedee",
+          "question_id": "Q-VOL05-05-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "- improving 6...............",
+          "question_id": "Q-VOL05-05-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "e Date when Intermediate course begins: Tuesday 7............",
+          "question_id": "Q-VOL05-05-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "e Participants will-be provided with aswimming 8.222. c0..00",
+          "question_id": "Q-VOL05-05-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "e Bring change for the 9................",
+          "question_id": "Q-VOL05-05-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "e Improvement in 10..............",
+          "question_id": "Q-VOL05-05-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL05-05-LS01",
+      "section_number": 1,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 5 Test 5 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL05-05-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL05-05-LS-G02",
+          "instruction_text": "Questions 11-15 Listen to the directions and match the places in questions 11-15 to the appropriate place",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL05-05-LS-G03",
+          "instruction_text": "Questions 16-20 Complete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "sentence-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": null,
+          "prompt_text": "11 “Student Cenre () ~) Cpt nn Zi)",
+          "question_id": "Q-VOL05-05-LS-011",
+          "question_number": 11,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": null,
+          "prompt_text": "12 ~—_—- Health Centre SARE OICD",
+          "question_id": "Q-VOL05-05-LS-012",
+          "question_number": 12,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": null,
+          "prompt_text": "13 Internet Un og eRe Oee",
+          "question_id": "Q-VOL05-05-LS-013",
+          "question_number": 13,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": null,
+          "prompt_text": "14 ~— Complaint Office ;",
+          "question_id": "Q-VOL05-05-LS-014",
+          "question_number": 14,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 Café SEGVENER CIES",
+          "question_id": "Q-VOL05-05-LS-015",
+          "question_number": 15,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "..................",
+          "options": null,
+          "prompt_text": "16 Students in a room don't need to. share avivss..................with ones in other rooms.",
+          "question_id": "Q-VOL05-05-LS-016",
+          "question_number": 16,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".................",
+          "options": null,
+          "prompt_text": "17 Everyone has to.write down his name on the.................0e...-",
+          "question_id": "Q-VOL05-05-LS-017",
+          "question_number": 17,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".......................",
+          "options": null,
+          "prompt_text": "18 _—_— All the students use a.......................to enter the door.",
+          "question_id": "Q-VOL05-05-LS-018",
+          "question_number": 18,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 If you want to wash your clothes, go to the laundry room which is located in EEA ROE COR PERE",
+          "question_id": "Q-VOL05-05-LS-019",
+          "question_number": 19,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".........",
+          "options": null,
+          "prompt_text": "20 The dormitory closes at.........0000......2. every night.",
+          "question_id": "Q-VOL05-05-LS-020",
+          "question_number": 20,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL05-05-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 5 Test 5 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL05-05-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL05-05-LS-G04",
+          "instruction_text": "Questions 21-25 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL05-05-LS-G05",
+          "instruction_text": "Questions 26-30 What job opportunities are the following companies offering? Choose FIVE answers from the box and write the correct letter, A-G, next to Questions 26-",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "make business contacts"
+            },
+            {
+              "label": "B",
+              "text": "understand customer relations"
+            },
+            {
+              "label": "D",
+              "text": "use a foreign language"
+            },
+            {
+              "label": "E",
+              "text": "travel to another country"
+            },
+            {
+              "label": "F",
+              "text": "receive financial training"
+            },
+            {
+              "label": "G",
+              "text": "learn project management"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "how to organise ideas",
+            "B": "how to handle data",
+            "C": "c how to write a business proposal"
+          },
+          "prompt_text": "21 What skills does Peter want to learn?",
+          "question_id": "Q-VOL05-05-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "he is a good leader",
+            "B": "he can work long hours",
+            "C": "c he can communicate well with many people"
+          },
+          "prompt_text": "22 What is Peter's main strength?",
+          "question_id": "Q-VOL05-05-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "CV",
+            "B": "personal,statement",
+            "C": "c school application form"
+          },
+          "prompt_text": "23 What will the careers officer help Peter with?",
+          "question_id": "Q-VOL05-05-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to update his knowledge in the area",
+            "B": "to be good at presentations"
+          },
+          "prompt_text": "24 Why did Peter choose the IT business?",
+          "question_id": "Q-VOL05-05-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "continue with the same language",
+            "B": "change to another language"
+          },
+          "prompt_text": "25 What will Peter do for the next term?",
+          "question_id": "Q-VOL05-05-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make business contacts",
+            "B": "understand customer relations",
+            "C": "c learn time management",
+            "D": "use a foreign language",
+            "E": "travel to another country",
+            "F": "receive financial training"
+          },
+          "prompt_text": "26 Job opportunities",
+          "question_id": "Q-VOL05-05-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make business contacts",
+            "B": "understand customer relations",
+            "D": "use a foreign language",
+            "E": "travel to another country",
+            "F": "receive financial training",
+            "G": "learn project management"
+          },
+          "prompt_text": "27 ~Gemini Technologies -+ +++ eee",
+          "question_id": "Q-VOL05-05-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make business contacts",
+            "B": "understand customer relations",
+            "D": "use a foreign language",
+            "E": "travel to another country",
+            "F": "receive financial training",
+            "G": "learn project management"
+          },
+          "prompt_text": "28 ~— Deloitte oo +e",
+          "question_id": "Q-VOL05-05-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make business contacts",
+            "B": "understand customer relations",
+            "D": "use a foreign language",
+            "E": "travel to another country",
+            "F": "receive financial training",
+            "G": "learn project management"
+          },
+          "prompt_text": "29 ~=—Kearney 2005",
+          "question_id": "Q-VOL05-05-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make business contacts",
+            "B": "understand customer relations",
+            "D": "use a foreign language",
+            "E": "travel to another country",
+            "F": "receive financial training",
+            "G": "learn project management"
+          },
+          "prompt_text": "30 = Vortex Saas",
+          "question_id": "Q-VOL05-05-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL05-05-LS03",
+      "section_number": 3,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 5 Test 5 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL05-05-LS-G06",
+          "instruction_text": "Questions 31 - 40 Complete the notes below, Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "Trust relies onthe stranger’s 31..............",
+          "question_id": "Q-VOL05-05-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "The understanding of trust can reduce 32...............",
+          "question_id": "Q-VOL05-05-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "e People’s ability of recognizing a person’s 33...............",
+          "question_id": "Q-VOL05-05-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "e Oxytocin will be released when 34.............. occurs",
+          "question_id": "Q-VOL05-05-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "e The second participant has no 35................ to return the money",
+          "question_id": "Q-VOL05-05-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "e Trust involves a@36.................... —$0 it is conditional.",
+          "question_id": "Q-VOL05-05-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "e Ifanimals have 37................. they will be seen to have oxytocin",
+          "question_id": "Q-VOL05-05-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "e Participants have no 38................ that the other person would change his",
+          "question_id": "Q-VOL05-05-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "e People under stress have 39............ levels of oxytocin.",
+          "question_id": "Q-VOL05-05-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "e Oxytocin is a social 40...........00",
+          "question_id": "Q-VOL05-05-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL05-05-LS04",
+      "section_number": 4,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 5 Test 5 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL05-05-LIS",
+  "test_number": 5,
+  "title": "IELTS VOL 5 Listening Test 5",
+  "track": "academic",
+  "volume": "VOL 5"
+}

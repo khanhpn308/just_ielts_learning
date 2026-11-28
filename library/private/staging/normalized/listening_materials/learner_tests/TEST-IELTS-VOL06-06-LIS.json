@@ -1,0 +1,678 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL06-06-SEC02",
+      "duration_sec": 316.264,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 6/P2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-06-SEC03",
+      "duration_sec": 365.322,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 6/P3 .mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION",
+    "MISSING_FIGURE_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 5,
+          "group_id": "QG-VOL06-06-LS-G01",
+          "instruction_text": "Questions 1-5 Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL06-06-LS-G02",
+          "instruction_text": "Questions 6-10 Complete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 6,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Current occupation: 1............................",
+          "question_id": "Q-VOL06-06-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Length of living in the north: 2............................",
+          "question_id": "Q-VOL06-06-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Exact living area: 3............................",
+          "question_id": "Q-VOL06-06-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Type of accommodation: a shared 4............................",
+          "question_id": "Q-VOL06-06-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "public: 5............................ and taxi",
+          "question_id": "Q-VOL06-06-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Frequency of eating out: 6............................",
+          "question_id": "Q-VOL06-06-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Places for entertainment: 7............................",
+          "question_id": "Q-VOL06-06-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Other free time activity: go to the 8............................",
+          "question_id": "Q-VOL06-06-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "- go 9............................",
+          "question_id": "Q-VOL06-06-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Partime course: 10............................",
+          "question_id": "Q-VOL06-06-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-06-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 6 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-06-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL06-06-LS-G03",
+          "instruction_text": "Questions 11-14 Label the map below Write the correct letter, A-I, next to the questions 11-14",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL06-06-LS-G04",
+          "instruction_text": "Questions 15-20 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "11 Rocks ............................",
+          "question_id": "Q-VOL06-06-LS-011",
+          "question_number": 11,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "12 Colleen Nature Reserve ............................",
+          "question_id": "Q-VOL06-06-LS-012",
+          "question_number": 12,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "13 Ashington China Factory ............................",
+          "question_id": "Q-VOL06-06-LS-013",
+          "question_number": 13,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "14 Langton forest ............................",
+          "question_id": "Q-VOL06-06-LS-014",
+          "question_number": 14,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "there may be traffic jams",
+            "B": "avoid wet cycle paths",
+            "C": "there may be animals in the way"
+          },
+          "prompt_text": "15 What kind of warning does the speaker give to cyclists:",
+          "question_id": "Q-VOL06-06-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "very busy",
+            "B": "more modern",
+            "C": "re-opened recently"
+          },
+          "prompt_text": "16 The starting point of Elmsden station is",
+          "question_id": "Q-VOL06-06-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "rent a bike",
+            "B": "buy refreshments",
+            "C": "learn local history"
+          },
+          "prompt_text": "17 What can people do at the visitor’s centre",
+          "question_id": "Q-VOL06-06-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "book in advance",
+            "B": "go on weekends",
+            "C": "pay additional charges"
+          },
+          "prompt_text": "18 To commute between Langton and Elmston by train, you need to",
+          "question_id": "Q-VOL06-06-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "it takes a long time",
+            "B": "the waterfall is inaccessible",
+            "C": "go by bike"
+          },
+          "prompt_text": "19 What should you be aware of when visiting River Elm",
+          "question_id": "Q-VOL06-06-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the local newspaper",
+            "B": "the station website",
+            "C": "national cycling network"
+          },
+          "prompt_text": "20 Where can you get the information if you want to join the local route?",
+          "question_id": "Q-VOL06-06-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-06-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_incomplete_stimulus",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 6 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-06-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL06-06-LS-G05",
+          "instruction_text": "Questions 21-25 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL06-06-LS-G06",
+          "instruction_text": "Questions 26-30 Complete the flow chart below Choose FIVE letters from A-I, next to questions 26-30",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "some soil samples"
+            },
+            {
+              "label": "B",
+              "text": "some photographs"
+            },
+            {
+              "label": "C",
+              "text": "objects to team leader"
+            },
+            {
+              "label": "D",
+              "text": "labels on objects"
+            },
+            {
+              "label": "E",
+              "text": "a record sheet"
+            },
+            {
+              "label": "F",
+              "text": "a unit number"
+            },
+            {
+              "label": "G",
+              "text": "further analysis of objects"
+            },
+            {
+              "label": "H",
+              "text": "tools from the site hut"
+            },
+            {
+              "label": "I",
+              "text": "a comprehensive plan"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They lacked motivation.",
+            "B": "They were enthusiastic.",
+            "C": "They were confused."
+          },
+          "prompt_text": "21 How did Tomas and May both feel about parts of their studies before going on are excavations?",
+          "question_id": "Q-VOL06-06-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "how important photography was",
+            "B": "how careful you had to be with your records",
+            "C": "how many rules there were to follow"
+          },
+          "prompt_text": "22 What surprised Tomas and May most when they were excavating?",
+          "question_id": "Q-VOL06-06-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "some fabric",
+            "B": "some pieces of pots",
+            "C": "some jewellery"
+          },
+          "prompt_text": "23 What did May find that was particularly interesting?",
+          "question_id": "Q-VOL06-06-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "The food they ale was very varied.",
+            "B": "Their main activity was fishing.",
+            "C": "They were not as tall as people today"
+          },
+          "prompt_text": "24 What did Tomas and May both find surprising about the people they were studying?",
+          "question_id": "Q-VOL06-06-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They came from a variety of countries.",
+            "B": "They worked really hard.",
+            "C": "They were young and enthusiastic."
+          },
+          "prompt_text": "25 What do Tomas and May both say about the people they worked with?",
+          "question_id": "Q-VOL06-06-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "some soil samples",
+            "B": "some photographs",
+            "C": "hoose FIVE letters from A-I, next to questions 26-30"
+          },
+          "prompt_text": "26 Complete the flow chart below",
+          "question_id": "Q-VOL06-06-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "27............",
+          "options": {
+            "A": "some soil samples",
+            "B": "some photographs",
+            "C": "objects to team leader",
+            "D": "labels on objects",
+            "E": "a record sheet",
+            "F": "a unit number",
+            "G": "further analysis of objects",
+            "H": "tools from the site hut",
+            "I": "a comprehensive plan"
+          },
+          "prompt_text": "And your team leader for 27............................",
+          "question_id": "Q-VOL06-06-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "A": "some soil samples",
+            "B": "some photographs",
+            "C": "objects to team leader",
+            "D": "labels on objects",
+            "E": "a record sheet",
+            "F": "a unit number",
+            "G": "further analysis of objects",
+            "H": "tools from the site hut",
+            "I": "a comprehensive plan"
+          },
+          "prompt_text": "Make 28............................ of the site and measure the levels",
+          "question_id": "Q-VOL06-06-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "A": "some soil samples",
+            "B": "some photographs",
+            "C": "objects to team leader",
+            "D": "labels on objects",
+            "E": "a record sheet",
+            "F": "a unit number",
+            "G": "further analysis of objects",
+            "H": "tools from the site hut",
+            "I": "a comprehensive plan"
+          },
+          "prompt_text": "Take 29............................",
+          "question_id": "Q-VOL06-06-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "A": "some soil samples",
+            "B": "some photographs",
+            "C": "objects to team leader",
+            "D": "labels on objects",
+            "E": "a record sheet",
+            "F": "a unit number",
+            "G": "further analysis of objects",
+            "H": "tools from the site hut",
+            "I": "a comprehensive plan"
+          },
+          "prompt_text": "Register and put 30............................",
+          "question_id": "Q-VOL06-06-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-06-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 6 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL06-06-LS-G07",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• Significance of study: unique because it was the first time a 31............................ had been used to track crocodiles",
+          "question_id": "Q-VOL06-06-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• done using 32............................",
+          "question_id": "Q-VOL06-06-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• stressful method, also unreliable due to loss of the 33............................",
+          "question_id": "Q-VOL06-06-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• How easily can crocodiles 34............................ ?",
+          "question_id": "Q-VOL06-06-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "Challenge: crocodiles are difficult to observe because they avoid 35............................",
+          "question_id": "Q-VOL06-06-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• method: crocodiles were measured and Tagged hen relocated using a 36............................",
+          "question_id": "Q-VOL06-06-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• monitoring: scientists got data from a transmitter located on the crocodile’s 37............................",
+          "question_id": "Q-VOL06-06-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• then took the most 38............................ way home",
+          "question_id": "Q-VOL06-06-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• i) their own senses and the position of the 39............................",
+          "question_id": "Q-VOL06-06-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "• ii) a similar system to 40............................",
+          "question_id": "Q-VOL06-06-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-06-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 6 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL06-06-LIS",
+  "test_number": 6,
+  "title": "IELTS VOL 6 Listening Test 6",
+  "track": "academic",
+  "volume": "VOL 6"
+}

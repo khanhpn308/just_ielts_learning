@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "1366e48b5f7bde8541f72fff468f9c09b5cbf8651cf751c5df2fa8935e615e32",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 3177, 7781, 4220], \"page\": 60}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL02-03-RD03-G03",
+  "instruction_text": "Question 36-40\nThe passage has paragraphs as A-I; which paragraph contains the following\ninformation?\nWrite the appropriate letter A-I for box 36-40 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL02-03-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-information",
+  "shared_options": null,
+  "start_question_number": 36,
+  "word_limit_rule": null
+}

@@ -1,0 +1,149 @@
+{
+  "passage_id": "PASSAGE-VOL07-14-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-14-RD02.json",
+  "title": "Pantomime",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-14-RD02-G02.json",
+      "context": "Commedia dell’arte actors used 21……….. to disguise their real identities.\nHarlequinades combined elements of a 16th-century art form with\na 22……….written many centuries earlier.\nIn early 19th-century pantomimes, 23………….. were often victims of the\nClown’s activities.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-021.json",
+          "question_id": "Q-VOL07-14-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-021": "REF-PASSAGE-VOL07-14-RD02-SLOT-021"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-14-RD02-SLOT-021": {
+              "end": 38,
+              "start": 31,
+              "token": "21……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-022.json",
+          "question_id": "Q-VOL07-14-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-022": "REF-PASSAGE-VOL07-14-RD02-SLOT-022"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-14-RD02-SLOT-022": {
+              "end": 146,
+              "start": 140,
+              "token": "22………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-023.json",
+          "question_id": "Q-VOL07-14-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-023": "REF-PASSAGE-VOL07-14-RD02-SLOT-023"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-14-RD02-SLOT-023": {
+              "end": 220,
+              "start": 212,
+              "token": "23………….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-14-RD02-G03.json",
+      "context": "List of People A B C D",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-024.json",
+          "question_id": "Q-VOL07-14-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-024": "REF-PASSAGE-VOL07-14-RD02-SLOT-024"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-025.json",
+          "question_id": "Q-VOL07-14-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-025": "REF-PASSAGE-VOL07-14-RD02-SLOT-025"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-14-RD-026.json",
+          "question_id": "Q-VOL07-14-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL07-14-RD-026": "REF-PASSAGE-VOL07-14-RD02-SLOT-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "practice_slot_count": 6
+}

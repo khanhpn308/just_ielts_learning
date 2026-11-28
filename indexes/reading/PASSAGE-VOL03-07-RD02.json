@@ -1,0 +1,100 @@
+{
+  "passage_id": "PASSAGE-VOL03-07-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-07-RD02.json",
+  "title": "Science and the Stradivarius:",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-07-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-07-RD-022.json",
+          "question_id": "Q-VOL03-07-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL03-07-RD-022": "SLOT-VOL03-07-RD02-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-07-RD-023.json",
+          "question_id": "Q-VOL03-07-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL03-07-RD-023": "SLOT-VOL03-07-RD02-023"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-07-RD-024.json",
+          "question_id": "Q-VOL03-07-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL03-07-RD-024": "SLOT-VOL03-07-RD02-024"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-07-RD-025.json",
+          "question_id": "Q-VOL03-07-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL03-07-RD-025": "SLOT-VOL03-07-RD02-025"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-07-RD-026.json",
+          "question_id": "Q-VOL03-07-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL03-07-RD-026": "SLOT-VOL03-07-RD02-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "practice_slot_count": 5
+}

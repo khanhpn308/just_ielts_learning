@@ -1,0 +1,708 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-ADV/EVU-ADV-U051.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    212,
+    277
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    111
+  ],
+  "exercises": [
+    {
+      "content": "1 2 3\n4 5 6",
+      "exercise_id": "EX-EVU-ADV-U051-51.1",
+      "exercise_number": "51.1",
+      "hidden_key": true,
+      "instructions": "What kind of medical specialist is each of these people?",
+      "physical_page": 111,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U051",
+      "visual_dependency": false
+    },
+    {
+      "content": "acute       chronic       condition       locum       organ       prescription       refer       surgery\n1  I need to phone the to make an appointment for a blood test.\n2  He suffers from bronchitis – it comes back year after year.\n3  The doctor wrote me a for some painkillers.\n4  The GP decided to Alex to a specialist.\n5  Chris has a skin which is taking a long time to clear up.\n6  I saw a very nice today because our normal GP was on leave.\n7  The heart is the which pumps blood around our bodies.\n8  Lydia had her appendix removed after an attack of appendicitis.",
+      "exercise_id": "EX-EVU-ADV-U051-51.2",
+      "exercise_number": "51.2",
+      "hidden_key": true,
+      "instructions": "Choose a word from the box to complete each sentence.",
+      "physical_page": 111,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U051",
+      "visual_dependency": false
+    },
+    {
+      "content": "1  What is the name of your familiar doctor?\n2  Is there a prescription price in your country?\n3  In your country is there a similar structure of primary care and second care?\n4  Do doctors often do home visitors in your country?\n5  Are there insurance societies for private healthcare in your country?\n6  When it comes to healthcare, do many people in your country make private?\n7  How popular is complimentary medicine in your country?\n8  Have you ever been to a specialist who practises some kind of alternating medicine?",
+      "exercise_id": "EX-EVU-ADV-U051-51.3",
+      "exercise_number": "51.3",
+      "hidden_key": true,
+      "instructions": "Correct the mistakes in the collocations in these questions about healthcare.",
+      "physical_page": 111,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U051",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "51.4 Over to you\nAnswer the questions in 51.3 about yourself and the healthcare in your country.",
+  "physical_pages": [
+    110,
+    111
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "theory": {
+    "raw_text": "A Healthcare professionals\nMany professionals are trained to help people\nstay healthy and to treat health problems.\nPrimary care is provided by the doctors (also\nknown as physicians) or nurses who the patient\ngoes to first when they have a problem. This may\nhappen at the doctor’s surgery or, sometimes,\nduring a home visit. A locum is a doctor who does\nthe job of another doctor who is ill or on holiday.\nMost medical care, whether it is for an acute\ncondition1 or a chronic condition, is provided\nthrough the primary care system. Secondary care\nis provided by specialists in special clinics or hospitals. Patients are referred to a specialist by\ntheir doctor. These may specialise, for example, in a particular organ2 or a specific age group.\nSpecialists (what they specialise in is in brackets) include, among many others: ophthalmologists\n(eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists\n(women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians\n(children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).\nThere are also healthcare workers who focus on what is sometimes referred to as alternative\nmedicine or complementary medicine3, including: acupuncturists4, chiropractors5,\nhomeopathic doctors6 and aromatherapists7.\n\nB Health systems\nIn Britain, healthcare1 is paid for through taxes and national insurance2 payments taken\ndirectly from wages and salaries. The government decides how much will be spent on the\nNational Health Service3, but a lot of people feel they do not spend enough. Hospital treatment\nand visits to a family doctor (or GP4) at a surgery5 or clinic6 are free, but there is often a\nprescription charge7. Private healthcare is available and a large number of insurance schemes\nexist to enable people to ‘go private’8.",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "Many professionals are trained to help people\nstay healthy and to treat health problems.\nPrimary care is provided by the doctors (also\nknown as physicians) or nurses who the patient\ngoes to first when they have a problem. This may\nhappen at the doctor’s surgery or, sometimes,\nduring a home visit. A locum is a doctor who does\nthe job of another doctor who is ill or on holiday.\nMost medical care, whether it is for an acute\ncondition1 or a chronic condition, is provided\nthrough the primary care system. Secondary care\nis provided by specialists in special clinics or hospitals. Patients are referred to a specialist by\ntheir doctor. These may specialise, for example, in a particular organ2 or a specific age group.\nSpecialists (what they specialise in is in brackets) include, among many others: ophthalmologists\n(eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists\n(women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians\n(children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).\nThere are also healthcare workers who focus on what is sometimes referred to as alternative\nmedicine or complementary medicine3, including: acupuncturists4, chiropractors5,\nhomeopathic doctors6 and aromatherapists7.",
+        "examples": [
+          "stay healthy and to treat health problems.",
+          "the job of another doctor who is ill or on holiday.",
+          "their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+          "(children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery)."
+        ],
+        "footnotes": [
+          {
+            "definition": "one that is severe and sudden in onset",
+            "number": "1"
+          },
+          {
+            "definition": "part of the body, e.g. stomach, liver",
+            "number": "2"
+          },
+          {
+            "definition": "approaches that differ from conventional western approaches",
+            "number": "3"
+          },
+          {
+            "definition": "/ˈækjʊpʌŋktʃərɪsts/ people who treat patients by using needles at special points around the skin",
+            "number": "4"
+          },
+          {
+            "definition": "/ˈkaɪrəʊpræktəz/ people who treat patients by pressing joints in places where two joints are connected, e.g. the spine, or backbone",
+            "number": "5"
+          },
+          {
+            "definition": "/ˌhəʊmiəʊˈpæθɪk/ doctors who use tiny amounts of natural substances to treat an illness",
+            "number": "6"
+          },
+          {
+            "definition": "/əˌrəʊməˈθerəpɪsts/ therapists who use aromatic oils and massage",
+            "number": "7"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Healthcare professionals",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Primary care is provided by the doctors (also known as physicians) or nurses who the patient goes to first when they have a problem. This may happen at the doctor’s surgery or, sometimes, during a home visit. A locum is a doctor who does the job of another doctor who is ill or on holiday.",
+            "expression": "Primary care",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Primary care is provided by the doctors (also known as physicians) or nurses who the patient goes to first when they have a problem. This may happen at the doctor’s surgery or, sometimes, during a home visit. A locum is a doctor who does the job of another doctor who is ill or on holiday.",
+            "expression": "physicians",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Primary care is provided by the doctors (also known as physicians) or nurses who the patient goes to first when they have a problem. This may happen at the doctor’s surgery or, sometimes, during a home visit. A locum is a doctor who does the job of another doctor who is ill or on holiday.",
+            "expression": "home visit",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Primary care is provided by the doctors (also known as physicians) or nurses who the patient goes to first when they have a problem. This may happen at the doctor’s surgery or, sometimes, during a home visit. A locum is a doctor who does the job of another doctor who is ill or on holiday.",
+            "expression": "locum",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Most medical care, whether it is for an acute condition or a chronic condition, is provided through the primary care system. Secondary care is provided by specialists in special clinics or hospitals. Patients are referred to a specialist by their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+            "expression": "acute condition",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "one that is severe and sudden in onset",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Most medical care, whether it is for an acute condition or a chronic condition, is provided through the primary care system. Secondary care is provided by specialists in special clinics or hospitals. Patients are referred to a specialist by their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+            "expression": "chronic",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Most medical care, whether it is for an acute condition or a chronic condition, is provided through the primary care system. Secondary care is provided by specialists in special clinics or hospitals. Patients are referred to a specialist by their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+            "expression": "Secondary care",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Most medical care, whether it is for an acute condition or a chronic condition, is provided through the primary care system. Secondary care is provided by specialists in special clinics or hospitals. Patients are referred to a specialist by their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+            "expression": "referred to",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Most medical care, whether it is for an acute condition or a chronic condition, is provided through the primary care system. Secondary care is provided by specialists in special clinics or hospitals. Patients are referred to a specialist by their doctor. These may specialise, for example, in a particular organ or a specific age group.",
+            "expression": "organ",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "part of the body, e.g. stomach, liver",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "ophthalmologists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "cardiologists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "psychiatrists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "dermatologists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "gynaecologists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "obstetricians",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "paediatricians",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "anaesthetists",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "Specialists (what they specialise in is in brackets) include, among many others: ophthalmologists (eyes), cardiologists (heart), psychiatrists (the mind), dermatologists (skin), gynaecologists (women’s reproductive systems), obstetricians (pregnancy and childbirth), paediatricians (children), and anaesthetists (anaesthesia or stopping people from feeling pain during surgery).",
+            "expression": "anaesthesia",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "alternative medicine",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "complementary medicine",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "approaches that differ from conventional western approaches",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "acupuncturists",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "/ˈækjʊpʌŋktʃərɪsts/ people who treat patients by using needles at special points around the skin",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "chiropractors",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "/ˈkaɪrəʊpræktəz/ people who treat patients by pressing joints in places where two joints are connected, e.g. the spine, or backbone",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "homeopathic doctors",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "/ˌhəʊmiəʊˈpæθɪk/ doctors who use tiny amounts of natural substances to treat an illness",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "There are also healthcare workers who focus on what is sometimes referred to as alternative medicine or complementary medicine, including: acupuncturists, chiropractors, homeopathic doctors and aromatherapists.",
+            "expression": "aromatherapists",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "/əˌrəʊməˈθerəpɪsts/ therapists who use aromatic oils and massage",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "In Britain, healthcare1 is paid for through taxes and national insurance2 payments taken\ndirectly from wages and salaries. The government decides how much will be spent on the\nNational Health Service3, but a lot of people feel they do not spend enough. Hospital treatment\nand visits to a family doctor (or GP4) at a surgery5 or clinic6 are free, but there is often a\nprescription charge7. Private healthcare is available and a large number of insurance schemes\nexist to enable people to ‘go private’8.",
+        "examples": [
+          "exist to enable people to ‘go private’."
+        ],
+        "footnotes": [
+          {
+            "definition": "general expression for all of the services offered by hospitals, clinics, dentists, opticians, etc.",
+            "number": "1"
+          },
+          {
+            "definition": "tax paid by most working adults which covers the costs of healthcare for everyone",
+            "number": "2"
+          },
+          {
+            "definition": "British name for the state-funded service that covers hospitals, clinics, dentists, etc. (often abbreviated to the NHS)",
+            "number": "3"
+          },
+          {
+            "definition": "doctor who looks after people’s general health (GP = general practitioner )",
+            "number": "4"
+          },
+          {
+            "definition": "small centre offering primary care, run by a single GP or a group of GPs ( surgery can of course also mean the branch of medicine that involves carrying out operations)",
+            "number": "5"
+          },
+          {
+            "definition": "centre which specialises in treating a particular condition or group of conditions",
+            "number": "6"
+          },
+          {
+            "definition": "charge for the medication the doctor prescribes, which you pay at a pharmacy",
+            "number": "7"
+          },
+          {
+            "definition": "choose private healthcare",
+            "number": "8"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Health systems",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "healthcare",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "general expression for all of the services offered by hospitals, clinics, dentists, opticians, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "national insurance",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "tax paid by most working adults which covers the costs of healthcare for everyone",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "National Health Service",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "British name for the state-funded service that covers hospitals, clinics, dentists, etc. (often abbreviated to the NHS)",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "family doctor",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "GP",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "doctor who looks after people’s general health (GP = general practitioner )",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "surgery",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "small centre offering primary care, run by a single GP or a group of GPs ( surgery can of course also mean the branch of medicine that involves carrying out operations)",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "clinic",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "centre which specialises in treating a particular condition or group of conditions",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "prescription charge",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "charge for the medication the doctor prescribes, which you pay at a pharmacy",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "insurance schemes",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "go private",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          },
+          {
+            "example": "In Britain, healthcare is paid for through taxes and national insurance payments taken directly from wages and salaries. The government decides how much will be spent on the National Health Service, but a lot of people feel they do not spend enough. Hospital treatment and visits to a family doctor (or GP) at a surgery or clinic are free, but there is often a prescription charge. Private healthcare is available and a large number of insurance schemes exist to enable people to ‘go private’.",
+            "expression": "private’",
+            "footnote_ref": "8",
+            "ipa": null,
+            "meaning_or_gloss": "choose private healthcare",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 110,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U051"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    110
+  ],
+  "title": "Healthcare",
+  "topics": [
+    "health_and_medicine"
+  ],
+  "unit_key": "EVU-ADV-U051",
+  "unit_number": 51,
+  "visual_dependency_notes": []
+}

@@ -1,0 +1,708 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL06-01-SEC02",
+      "duration_sec": 442.984,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 1/S2 (1).mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-01-SEC04",
+      "duration_sec": 1096.751,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 1/S4 (1).mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL06-01-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Children are always accompanied by their 1............................",
+          "question_id": "Q-VOL06-01-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Cost: £ 2 £ ............................",
+          "question_id": "Q-VOL06-01-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Children receive a 3............................ on the last day.",
+          "question_id": "Q-VOL06-01-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Children must wear 4............................",
+          "question_id": "Q-VOL06-01-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Children are recommended to bring extra trousers which are 5............................",
+          "question_id": "Q-VOL06-01-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Children are not allowed to wear 6............................",
+          "question_id": "Q-VOL06-01-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Visitors can buy a 7............................in the Marina Stores.",
+          "question_id": "Q-VOL06-01-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "There is a free car park next to the 8............................",
+          "question_id": "Q-VOL06-01-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Remember to include the name of Jacob’s 9............................",
+          "question_id": "Q-VOL06-01-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "There is an optional form giving permission to take 10............................",
+          "question_id": "Q-VOL06-01-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL06-01-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 1 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-01-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL06-01-LS-G02",
+          "instruction_text": "Questions 11-15 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL06-01-LS-G03",
+          "instruction_text": "Questions 16-20 Choose FIVE answers from the box and write the correct letter A-G What information is given about each of the following staff holiday centres?",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "available for celebrations and parties"
+            },
+            {
+              "label": "B",
+              "text": "suitable for families with children"
+            },
+            {
+              "label": "C",
+              "text": "regularly used by senior management"
+            },
+            {
+              "label": "D",
+              "text": "also supplies food to the company’s supermarkets"
+            },
+            {
+              "label": "E",
+              "text": "spa facilities available"
+            },
+            {
+              "label": "F",
+              "text": "similar to being in someone’s home"
+            },
+            {
+              "label": "G",
+              "text": "good for short breaks"
+            }
+          ],
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the pay",
+            "B": "the staff discount",
+            "C": "the working hours"
+          },
+          "prompt_text": "11 What does Mark say first attracts people to working for Johnson Jones?",
+          "question_id": "Q-VOL06-01-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "is focused on long term planning.",
+            "B": "provides excellent customer service.",
+            "C": "offers value for money."
+          },
+          "prompt_text": "12 Mark says the company is one of the country s most successful retailers because it",
+          "question_id": "Q-VOL06-01-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "are better trained .",
+            "B": "have better job security.",
+            "C": "are given more responsibility."
+          },
+          "prompt_text": "13 Mark says that because Johnson Jones is a partnership, the staff",
+          "question_id": "Q-VOL06-01-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "8%",
+            "B": "15%",
+            "C": "20%"
+          },
+          "prompt_text": "14 What is the typical annual bonus that partners receive?",
+          "question_id": "Q-VOL06-01-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "one year.",
+            "B": "six months.",
+            "C": "three months"
+          },
+          "prompt_text": "15 To qualify for the leisure and holiday facilities, partners must have worked for the company for",
+          "question_id": "Q-VOL06-01-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "available for celebrations and parties",
+            "B": "suitable for families with children",
+            "C": "regularly used by senior management",
+            "D": "also supplies food to the company’s supermarkets",
+            "E": "spa facilities available",
+            "I": "nformation"
+          },
+          "prompt_text": "16 What information is given about each of the following staff holiday centres?",
+          "question_id": "Q-VOL06-01-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "available for celebrations and parties",
+            "B": "suitable for families with children",
+            "C": "regularly used by senior management",
+            "D": "also supplies food to the company’s supermarkets",
+            "E": "spa facilities available",
+            "F": "similar to being in someone’s home",
+            "G": "good for short breaks"
+          },
+          "prompt_text": "17 Meadow House ............................",
+          "question_id": "Q-VOL06-01-LS-017",
+          "question_number": 17,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "available for celebrations and parties",
+            "B": "suitable for families with children",
+            "C": "regularly used by senior management",
+            "D": "also supplies food to the company’s supermarkets",
+            "E": "spa facilities available",
+            "F": "similar to being in someone’s home",
+            "G": "good for short breaks"
+          },
+          "prompt_text": "18 Coombe Manor ............................",
+          "question_id": "Q-VOL06-01-LS-018",
+          "question_number": 18,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "available for celebrations and parties",
+            "B": "suitable for families with children",
+            "C": "regularly used by senior management",
+            "D": "also supplies food to the company’s supermarkets",
+            "E": "spa facilities available",
+            "F": "similar to being in someone’s home",
+            "G": "good for short breaks"
+          },
+          "prompt_text": "19 The Barn ............................",
+          "question_id": "Q-VOL06-01-LS-019",
+          "question_number": 19,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "available for celebrations and parties",
+            "B": "suitable for families with children",
+            "C": "regularly used by senior management",
+            "D": "also supplies food to the company’s supermarkets",
+            "E": "spa facilities available",
+            "F": "similar to being in someone’s home",
+            "G": "good for short breaks"
+          },
+          "prompt_text": "20 The Stable ............................",
+          "question_id": "Q-VOL06-01-LS-020",
+          "question_number": 20,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-01-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 1 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL06-01-LS-G04",
+          "instruction_text": "Questions 21-26 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL06-01-LS-G05",
+          "instruction_text": "Questions 27-30 What will Daniel and Fiona do at the meeting to help students with debate? Choose FOUR answers from the box and write the correct letter, A-F.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "ask for suggestion"
+            },
+            {
+              "label": "B",
+              "text": "give a handout of key points"
+            },
+            {
+              "label": "C",
+              "text": "write on the board"
+            },
+            {
+              "label": "D",
+              "text": "provide a photocopy of an article"
+            },
+            {
+              "label": "E",
+              "text": "recommend a textbook"
+            },
+            {
+              "label": "F",
+              "text": "give a demonstration"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "She has attended debates in other departments.",
+            "B": "She organised debates while at secondary school.",
+            "C": "She has talked about debating with a friend."
+          },
+          "prompt_text": "21 Why is Fiona keen to organise a debate?",
+          "question_id": "Q-VOL06-01-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "help students to form opinions.",
+            "B": "improve students’ listening skills.",
+            "C": "develop students’ self-confidence."
+          },
+          "prompt_text": "22 Fiona says that an advantage of debating is that it can",
+          "question_id": "Q-VOL06-01-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Daniel and Fiona will ask the lecturer to choose one from a list.",
+            "B": "The other students will select one of Daniel and Fiona’ suggestions.",
+            "C": "Daniel and Fiona will collect suggestions from the other students."
+          },
+          "prompt_text": "23 How will the debate topic be selected",
+          "question_id": "Q-VOL06-01-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "have a topic that really involves them.",
+            "B": "plan their speech carefully.",
+            "C": "be given positions to defend."
+          },
+          "prompt_text": "24 Daniel and Fiona think one key to a successful debate is for students to",
+          "question_id": "Q-VOL06-01-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "give everyone a chance to speak.",
+            "B": "help students with less confidence.",
+            "C": "share out the preparation required."
+          },
+          "prompt_text": "25 Daniel thinks it would be good for the students to be in two teams because it would",
+          "question_id": "Q-VOL06-01-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "make comments on students’ written work.",
+            "B": "help Daniel and Fiona to write a report.",
+            "C": "set the students an essay on a different topic"
+          },
+          "prompt_text": "26 What does the lecturer agree to do after the debate?",
+          "question_id": "Q-VOL06-01-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ask for suggestion",
+            "B": "give a handout of key points",
+            "C": "write on the board",
+            "D": "provide a photocopy of an article",
+            "E": "recommend a textbook",
+            "F": "give a demonstration"
+          },
+          "prompt_text": "27 Actions at the meeting",
+          "question_id": "Q-VOL06-01-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "ask for suggestion",
+            "B": "give a handout of key points",
+            "C": "write on the board",
+            "D": "provide a photocopy of an article",
+            "E": "recommend a textbook",
+            "F": "give a demonstration"
+          },
+          "prompt_text": "28 using body language ............................",
+          "question_id": "Q-VOL06-01-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "ask for suggestion",
+            "B": "give a handout of key points",
+            "C": "write on the board",
+            "D": "provide a photocopy of an article",
+            "E": "recommend a textbook",
+            "F": "give a demonstration"
+          },
+          "prompt_text": "29 accessing resources ............................",
+          "question_id": "Q-VOL06-01-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "ask for suggestion",
+            "B": "give a handout of key points",
+            "C": "write on the board",
+            "D": "provide a photocopy of an article",
+            "E": "recommend a textbook",
+            "F": "give a demonstration"
+          },
+          "prompt_text": "30 asking and answering questions ............................",
+          "question_id": "Q-VOL06-01-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-01-LS03",
+      "section_number": 3,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 1 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-01-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL06-01-LS-G06",
+          "instruction_text": "Questions 31-40 Complete the tables below. Write ONE WORD ONLY for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "Some people think using 31............................ is better than theory",
+          "question_id": "Q-VOL06-01-LS-031",
+          "question_number": 31,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "But a lot of advice is simply a 32............................",
+          "question_id": "Q-VOL06-01-LS-032",
+          "question_number": 32,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "The organisation can be a victim- e.g. due to a 33............................",
+          "question_id": "Q-VOL06-01-LS-033",
+          "question_number": 33,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "Crisis can be preventable - resulting from a 34............................ in the organization",
+          "question_id": "Q-VOL06-01-LS-034",
+          "question_number": 34,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "Communicate what 35............................ is to be taken",
+          "question_id": "Q-VOL06-01-LS-035",
+          "question_number": 35,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "provide 36............................ that the crisis is not so bad",
+          "question_id": "Q-VOL06-01-LS-036",
+          "question_number": 36,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "Initial objective is to lessen 37............................ opinions",
+          "question_id": "Q-VOL06-01-LS-037",
+          "question_number": 37,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "there is a serious 38............................ to the organisation’s reputation",
+          "question_id": "Q-VOL06-01-LS-038",
+          "question_number": 38,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "Things can be improved by providing an 39............................",
+          "question_id": "Q-VOL06-01-LS-039",
+          "question_number": 39,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "In serious cases, 40............................ is usually offered",
+          "question_id": "Q-VOL06-01-LS-040",
+          "question_number": 40,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-01-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 1 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL06-01-LIS",
+  "test_number": 1,
+  "title": "IELTS VOL 6 Listening Test 1",
+  "track": "academic",
+  "volume": "VOL 6"
+}

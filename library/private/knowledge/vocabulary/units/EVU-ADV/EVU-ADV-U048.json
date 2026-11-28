@@ -1,0 +1,800 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-ADV/EVU-ADV-U048.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    212,
+    277
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    105
+  ],
+  "exercises": [
+    {
+      "content": "attachment       cookie       spam       chat room       ISP       webinar\n1  website where people with common interests can email each other online\n2  a sort of class held live on the web\n3  company that gives you access to the internet and offers news pages, shopping, etc.\n4  program sent to your computer from the internet, used to follow your activities\n5  file sent at the same time as an email message\n6  unwanted material (e.g. advertisements) sent to you via the internet",
+      "exercise_id": "EX-EVU-ADV-U048-48.1",
+      "exercise_number": "48.1",
+      "hidden_key": true,
+      "instructions": "Match the words in the box with the explanations.",
+      "physical_page": 105,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U048",
+      "visual_dependency": false
+    },
+    {
+      "content": "word opposite exists doesn’t exist\ndelete undelete\ndownload upload\nupdate downdate\ninbox outbox\nonline offline\ninstall uninstall",
+      "exercise_id": "EX-EVU-ADV-U048-48.2",
+      "exercise_number": "48.2",
+      "hidden_key": true,
+      "instructions": "Some of these pairs of opposites exist in the language of internet/computer communications, others do not. Tick the box for ‘exists’ or ‘doesn’t exist’. Use a search engine to find the answer on the web if you’re not sure.",
+      "physical_page": 105,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U048",
+      "visual_dependency": false
+    },
+    {
+      "content": "1  I sent a photo of my house by email to a friend in Canada,\nbut it took ages to (transfer from here to there) and I spent nearly five minutes\n(connected to the internet) just waiting for it to go.\n2  I’ve had your message in my (a place where unread emails are stored) for two days,\nbut haven’t had time to read it yet.\n3  I had a lot of trouble trying to (add to the programs already on my computer) that\nnew software I bought.\n4  How do I (restore something accidentally erased) on this computer?\n5  I edit my pictures (while disconnected from the internet) and then connect to\nsend them.\n6  This is an old version of the software. You can (get a new version) it online for free.",
+      "exercise_id": "EX-EVU-ADV-U048-48.3",
+      "exercise_number": "48.3",
+      "hidden_key": true,
+      "instructions": "Use the correct words from the table above to fill the gaps in these sentences. You are given a paraphrase of the meaning in brackets.",
+      "physical_page": 105,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U048",
+      "visual_dependency": true
+    },
+    {
+      "content": "",
+      "exercise_id": "EX-EVU-ADV-U048-48.4",
+      "exercise_number": "48.4",
+      "hidden_key": true,
+      "instructions": "In your own words, say what the words in bold mean in these sentences. 1  A new law has given e-signatures the same legal status as handwritten ones. 2  E-learning will become more and more common as an alternative to traditional learning. 3  We have e-enabled everything you need to study on the internet. 4  E-books are selling faster than traditional books. 5  The dotcom economy has attracted hundreds of new businesses hoping to make a fortune. 6  With this smartphone, you’ll never need a tablet or a laptop! 7  Parental controls provided by ISPs are vital these days. 8  I send about 40 texts per day. It’s very addictive.",
+      "physical_page": 105,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U048",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
+    ]
+  },
+  "language_functions": [],
+  "over_to_you": null,
+  "physical_pages": [
+    104,
+    105
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "theory": {
+    "raw_text": "A The pros and cons of internet use\nHere are some possible advantages (pros) and disadvantages (cons) of the internet.\npros\nemail, instant messaging1, chat\nrooms2, newsgroups3, social\nnetworking sites4, webinars5\ne-commerce6 (e.g. internet banking,\ntravel booking), e-books, e-learning\naccessing vast amounts of useful\ninformation, fun of just browsing7 and\nsurfing the web8\nability to transfer graphic images9 and\nsound files\nability to send files as attachments10,\nusefulness of file-sharing11\ngaming – you can play video games\nwith anyone in the world\ncons\nISP12 charges can be high for heavy\nusers, people you’ve never met may get\nyour contact details, your account may\nbe hacked13\ndownload14 and upload15 times can\nbe slow, e-books don’t feel the same as\nreal books, e-learners may miss a ‘live’\nteacher\nspam16 and junk mail17 can be\nannoying\ncan become addictive18\ncookies19 track your activities on the\nweb\nmany sites contain offensive\nmaterial20, parental control21 may be\nnecessary for children\n\nB Email and internet communications\nI’ve bookmarked the CNN home page, as I use it regularly to get the latest news. [put it in a list of\nwebsites I can access immediately]\nIf you subscribe to newsgroups, you often get hundreds of messages. [become a member of]\nSome ISPs allow you to screen out / filter out unwanted mail. [prevent from reaching you]\nOur server at work was down yesterday, so I didn’t get your message till today. [central computer that\ndistributes email and other services to a group of users] [not working]\nDo you have good anti-virus software? It’s worth updating it frequently. [protection against\ncomputer viruses]\nShe must have changed her email address – the email I sent her bounced. [came back to me]\nShe often posts ridiculous details about her life on social networking sites. [adds them]\nSee also Unit 56.",
+    "register_notes": [
+      "many sites contain offensive"
+    ],
+    "sections": [
+      {
+        "content": "Here are some possible advantages (pros) and disadvantages (cons) of the internet.\npros\nemail, instant messaging1, chat\nrooms2, newsgroups3, social\nnetworking sites4, webinars5\ne-commerce6 (e.g. internet banking,\ntravel booking), e-books, e-learning\naccessing vast amounts of useful\ninformation, fun of just browsing7 and\nsurfing the web8\nability to transfer graphic images9 and\nsound files\nability to send files as attachments10,\nusefulness of file-sharing11\ngaming – you can play video games\nwith anyone in the world\ncons\nISP12 charges can be high for heavy\nusers, people you’ve never met may get\nyour contact details, your account may\nbe hacked13\ndownload14 and upload15 times can\nbe slow, e-books don’t feel the same as\nreal books, e-learners may miss a ‘live’\nteacher\nspam16 and junk mail17 can be\nannoying\ncan become addictive18\ncookies19 track your activities on the\nweb\nmany sites contain offensive\nmaterial20, parental control21 may be\nnecessary for children",
+        "examples": [
+          "Here are some possible advantages (pros) and disadvantages (cons) of the internet.",
+          "e-commerce (e.g. internet banking,"
+        ],
+        "footnotes": [
+          {
+            "definition": "a kind of email where both people are online at the same time",
+            "number": "1"
+          },
+          {
+            "definition": "an online conversation between a group of people on topics chosen by them, where you can enter or leave the ‘room’ at any time",
+            "number": "2"
+          },
+          {
+            "definition": "a website where people with shared interests can get news and information",
+            "number": "3"
+          },
+          {
+            "definition": "websites that enable you to connect with other people, make new friends, exchange photographs, keep up with people’s personal news, etc.",
+            "number": "4"
+          },
+          {
+            "definition": "online seminars",
+            "number": "5"
+          },
+          {
+            "definition": "all kinds of business done on the internet",
+            "number": "6"
+          },
+          {
+            "definition": "looking at different websites, with no particular goal",
+            "number": "7"
+          },
+          {
+            "definition": "moving from one website or web page to another, usually looking for something",
+            "number": "8"
+          },
+          {
+            "definition": "technical term for pictures, icons, diagrams, etc.",
+            "number": "9"
+          },
+          {
+            "definition": "files you send with email messages",
+            "number": "10"
+          },
+          {
+            "definition": "the practice of sharing computer data or space on a network",
+            "number": "11"
+          },
+          {
+            "definition": "(pronounced I-S-P) I nternet S ervice P rovider: a company that offers users access to the internet and services such as news, email, shopping sites, etc., usually for a monthly fee",
+            "number": "12"
+          },
+          {
+            "definition": "someone may access it illegally",
+            "number": "13"
+          },
+          {
+            "definition": "bringing files to your computer from the internet",
+            "number": "14"
+          },
+          {
+            "definition": "sending files from your computer to the internet or to another internet user",
+            "number": "15"
+          },
+          {
+            "definition": "unwanted advertisements and other material sent to you by email from companies",
+            "number": "16"
+          },
+          {
+            "definition": "another term for spam",
+            "number": "17"
+          },
+          {
+            "definition": "something you cannot stop doing, which has become out of your control",
+            "number": "18"
+          },
+          {
+            "definition": "pieces of software that are sent from the internet to your computer, which can follow and record what you do, which websites you visit, etc.",
+            "number": "19"
+          },
+          {
+            "definition": "material such as pornography, or extreme political views, or material that encourages hate and violence against people",
+            "number": "20"
+          },
+          {
+            "definition": "ability of parents to control which websites their children can visit",
+            "number": "21"
+          }
+        ],
+        "register_notes": [
+          "many sites contain offensive"
+        ],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "The pros and cons of internet use",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "pros",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "instant messaging",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "a kind of email where both people are online at the same time",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "chat rooms",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "an online conversation between a group of people on topics chosen by them, where you can enter or leave the ‘room’ at any time",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "newsgroups",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "a website where people with shared interests can get news and information",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "social networking sites",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "websites that enable you to connect with other people, make new friends, exchange photographs, keep up with people’s personal news, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "webinar",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "e-commerce",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "all kinds of business done on the internet",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "e-books",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "e-learning accessing",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "browsing",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "looking at different websites, with no particular goal",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "surfing the web",
+            "footnote_ref": "8",
+            "ipa": null,
+            "meaning_or_gloss": "moving from one website or web page to another, usually looking for something",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "graphic images",
+            "footnote_ref": "9",
+            "ipa": null,
+            "meaning_or_gloss": "technical term for pictures, icons, diagrams, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "attachments",
+            "footnote_ref": "10",
+            "ipa": null,
+            "meaning_or_gloss": "files you send with email messages",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "file-sharing",
+            "footnote_ref": "11",
+            "ipa": null,
+            "meaning_or_gloss": "the practice of sharing computer data or space on a network",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "gaming",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "cons ISP",
+            "footnote_ref": "12",
+            "ipa": null,
+            "meaning_or_gloss": "(pronounced I-S-P) I nternet S ervice P rovider: a company that offers users access to the internet and services such as news, email, shopping sites, etc., usually for a monthly fee",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "contact details",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "hacked",
+            "footnote_ref": "13",
+            "ipa": null,
+            "meaning_or_gloss": "someone may access it illegally",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "download",
+            "footnote_ref": "14",
+            "ipa": null,
+            "meaning_or_gloss": "bringing files to your computer from the internet",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "upload",
+            "footnote_ref": "15",
+            "ipa": null,
+            "meaning_or_gloss": "sending files from your computer to the internet or to another internet user",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "spam",
+            "footnote_ref": "16",
+            "ipa": null,
+            "meaning_or_gloss": "unwanted advertisements and other material sent to you by email from companies",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "junk mail",
+            "footnote_ref": "17",
+            "ipa": null,
+            "meaning_or_gloss": "another term for spam",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "addictive",
+            "footnote_ref": "18",
+            "ipa": null,
+            "meaning_or_gloss": "something you cannot stop doing, which has become out of your control",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "cookies",
+            "footnote_ref": "19",
+            "ipa": null,
+            "meaning_or_gloss": "pieces of software that are sent from the internet to your computer, which can follow and record what you do, which websites you visit, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "offensive material",
+            "footnote_ref": "20",
+            "ipa": null,
+            "meaning_or_gloss": "material such as pornography, or extreme political views, or material that encourages hate and violence against people",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "parental control",
+            "footnote_ref": "21",
+            "ipa": null,
+            "meaning_or_gloss": "ability of parents to control which websites their children can visit",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "pros email, instant messaging, chat rooms, newsgroups, social networking sites, webinars e-commerce (e.g. internet banking, travel booking), e-books, e-learning accessing vast amounts of useful information, fun of just browsing and surfing the web ability to transfer graphic images and sound files ability to send files as attachments, usefulness of file-sharing gaming – you can play video games with anyone in the world cons ISP charges can be high for heavy users, people you’ve never met may get your contact details, your account may be hacked download and upload times can be slow, e-books don’t feel the same as real books, e-learners may miss a ‘live’ teacher spam and junk mail can be annoying can become addictive cookies track your activities on the web many sites contain offensive material, parental control may be necessary for children",
+            "expression": "webinars",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "online seminars",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "offensive"
+            ],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "I’ve bookmarked the CNN home page, as I use it regularly to get the latest news. [put it in a list of\nwebsites I can access immediately]\nIf you subscribe to newsgroups, you often get hundreds of messages. [become a member of]\nSome ISPs allow you to screen out / filter out unwanted mail. [prevent from reaching you]\nOur server at work was down yesterday, so I didn’t get your message till today. [central computer that\ndistributes email and other services to a group of users] [not working]\nDo you have good anti-virus software? It’s worth updating it frequently. [protection against\ncomputer viruses]\nShe must have changed her email address – the email I sent her bounced. [came back to me]\nShe often posts ridiculous details about her life on social networking sites. [adds them]\nSee also Unit 56.",
+        "examples": [],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Email and internet communications",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "I’ve bookmarked the CNN home page, as I use it regularly to get the latest news. [put it in a list of websites I can access immediately]",
+            "expression": "bookmarked",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "put it in a list of websites I can access immediately",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "If you subscribe to newsgroups, you often get hundreds of messages. [become a member of]",
+            "expression": "subscribe to",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "become a member of",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "Some ISPs allow you to screen out / filter out unwanted mail. [prevent from reaching you]",
+            "expression": "screen out / filter out",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "prevent from reaching you",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "Our server at work was down yesterday, so I didn’t get your message till today. [central computer that distributes email and other services to a group of users] [not working]",
+            "expression": "server",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "central computer that distributes email and other services to a group of users",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "Our server at work was down yesterday, so I didn’t get your message till today. [central computer that distributes email and other services to a group of users] [not working]",
+            "expression": "down",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "not working",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "Do you have good anti-virus software? It’s worth updating it frequently. [protection against computer viruses]",
+            "expression": "anti-virus software",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "protection against computer viruses",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "She must have changed her email address – the email I sent her bounced. [came back to me]",
+            "expression": "bounced",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "came back to me",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          },
+          {
+            "example": "She often posts ridiculous details about her life on social networking sites. [adds them]",
+            "expression": "posts",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "adds them",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 104,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U048"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    104
+  ],
+  "title": "The media: internet and email",
+  "topics": [
+    "media_and_communication"
+  ],
+  "unit_key": "EVU-ADV-U048",
+  "unit_number": 48,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

@@ -1,0 +1,1263 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/IVU-65/IVU-65-U009.json",
+    "physical_pages": [
+      142,
+      143,
+      144
+    ],
+    "printed_pages": [
+      139,
+      140,
+      141
+    ],
+    "status": "extracted_ocr_key",
+    "verification_status": "extracted_ocr_key"
+  },
+  "answer_key_file": "library/private/knowledge/vocabulary/unit_keys/IVU-65/IVU-65-U009.json",
+  "audio_available": false,
+  "audio_dependency_note": "Audio files are missing from the selected source; use recording scripts when present.",
+  "audio_required": true,
+  "audio_track_refs": [],
+  "exercise_pages": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "exercises": [
+    {
+      "adjudication_notes": "Personal speaking questions about animals and farming.",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "1 Do people in your country keep animals in their home? (Why? / Why not?)\nDo you think the way farm animals are kept is acceptable?\n\nDo you think we do enough to protect wild animals? (What type of things\n\nshould we do?)\n\n4 Should animals be used in scientific experiments?",
+      "exercise_id": "EX-IVU-65-U009-1.1",
+      "exercise_number": "1.1",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "",
+      "key_adjudication_status": "PERSONAL_RESPONSE_EXERCISE",
+      "key_availability": "personal_opinions_no_textbook_key",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Do people in your country keep animals in their home? (Why? / Why not?)"
+        },
+        {
+          "item_number": "4",
+          "prompt": "Should animals be used in scientific experiments?"
+        }
+      ],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "answer_key_id": "KEY-EX-IVU-65-U009-1.2",
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "(Cis) Listen to three speakers and decide which question in 1.1\neach of them is answering. Is their attitude negative or neutral?\n\nSpeaker | Question\n\nAttitude\n\nappalling cruel distressing dreadful horrifying hypo\nimpartial irresponsible objective outrageous upsetting,\n\na I think animals that\nare used in\n\nb_ | believe animal\ntesting\n\n¢ I think it’s common\nknowledge that\n\nd_ Not really. We should\nmake sure people\n\ne Well, it is difficult to\nf Yes, they do. Pets",
+      "exercise_id": "EX-IVU-65-U009-1.2",
+      "exercise_number": "1.2",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_adjudication_status": "CLOSED_EXERCISE_WITH_SOURCE_KEY",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source_id": "IVU-65",
+      "source_key_ref": "IVU-65-U009#1.2",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "/18) Listen again and note the adjectives in the box that you hear.\n\n1\n\nical",
+      "exercise_id": "EX-IVU-65-U009-1.3",
+      "exercise_number": "1.3",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "The adjectives in the box are all negative except two. Which are they?",
+      "exercise_id": "EX-IVU-65-U009-1.4",
+      "exercise_number": "1.4",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "answer_key_id": "KEY-EX-IVU-65-U009-1.5",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Match the beginnings of these answers (a-f) with the endings (1-6).\n\nare kept well away from areas where endangered animals live and that their\nhabitat is protected.\n\nargue against using animals in cancer research, but | object to animal testing\nfor cosmetics.\n\nare very popular and almost every household has a cat, dog or hamster.\n\nis perfectly acceptable because medical research is more important than\nanimal welfare.\n\nagriculture should have a good quality of life and a painless death.\n\nintensively reared livestock suffer horribly because of their cramped living\nconditions.",
+      "exercise_id": "EX-IVU-65-U009-1.5",
+      "exercise_number": "1.5",
+      "exercise_type": "matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_adjudication_status": "CLOSED_EXERCISE_WITH_SOURCE_KEY",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        49
+      ],
+      "printed_pages": [
+        46
+      ],
+      "source_id": "IVU-65",
+      "source_key_ref": "IVU-65-U009#1.5",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "[ENS] Now match the answers with the questions in 1.1. Then answer the questions in your own words.\n\nNOUewWNE\n\nNatural history 9",
+      "exercise_id": "EX-IVU-65-U009-1.6",
+      "exercise_number": "1.6",
+      "exercise_type": "matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        49,
+        50
+      ],
+      "printed_pages": [
+        46,
+        47
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": ") Cross out the odd one out in each of the following lists. Give a reason for your answer.\n\nscales feathers trunk\n\nswarm herd pack burrow\n\nwasp fly bee scorpion\n\nwasp ant cockroach deer 6 fur\nthe others are all insects\n\nhive flock nest den 7\n\nbutterfly snail crab turtle 8\n\nbear reindeer rhinoceros goat 9\n\ncat tiger dog horse 10\n\njatch the descriptions (1-7) with the animals (a-g).\n\nzebra _ giraffe\n\ntiger bee\n\nemu ostrich penguin eagle\n\na domestic pack animal a penguin\na venomous arachnid b bat\n\nan aquatic invertebrate ¢ tarantula\na nocturnal, hibernating mammal d_ gorilla\n\na flightless, nesting bird e jellyfish\n\na parasitic insect mosquito\na critically endangered primate g_ llama\n\na Read the passage about the pygmy shrew and choose up to ten words to look up ina dictionary.\n\nHaving evolved 45 million years ago and remaining virtually\nunchanged in North America for at least ten million years,\nshrews are some of the world’s most ancient and widespread\nmammals. Their speed of life defies imagination — they\n\nhave the fastest heartbeat (1,200 per minute) and shortest\nlifespans (11 to 13 months) of any mammal. They don't sleep\nfor more than a few minutes at a time and never hibernate.\nInstead, their brief life is spent foraging. To stay alive, the\npygmy shrew has to eat three times its body weight daily,\nwhich means capturing prey every 15 to 30 minutes, day\nand night. In northern Montana, shrews manage to maintain\ntheir metabolism even in winter by building an extensive\nsystem of tunnels under the snow. Yet, at northern latitudes,\nthey are unusually vulnerable to accelerated global warming:\nwith their high-speed metabolism, they cannot survive\nexposure to temperatures higher than 77 degrees Fahrenheit\n(25°C). The shrew’s Achilles’ heel is its dependence on\n\n| a habitat most affected by global climate change and\n\ninterference from humans ~ in order to thrive, they require\ncool, dark coniferous bogs with dense understory, standing\nwater and an abundance of decaying mossy logs.\n\nTo help you prepare for the Reading\ntest, try not to look up every word in\na dictionary when you are reading\n\na passage. Limit yourself to only\n\nten words and try to work out the\nmeaning of any other words from the\ncontext.\n\n9 Natural history",
+      "exercise_id": "EX-IVU-65-U009-2.1",
+      "exercise_number": "2.1",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        50,
+        51
+      ],
+      "printed_pages": [
+        47,
+        48
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "9",
+          "prompt": "Natural history"
+        }
+      ],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "",
+      "exercise_id": "EX-IVU-65-U009-3.2",
+      "exercise_number": "3.2",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "answer_key_id": "KEY-EX-IVU-65-U009-3.2-B",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "from the passage to explain your answers. Vocabulary note\n\nNature refers to all the things in\n\n1 Today's sh different to th Ft illion yea .\njay’s shrews are very differ those of ten million years ago. the world that were not crested by,\n2 Shrews are found within a limited area. people: I love wildlife and anything to do\n3 Shrews sleep through most of the winter. with nature. NOT\nThe cou) ide = areas of land wh\n\n4 Shrews spend most of their life looking for food. eee cae ae cides We Rok\n5 Shrews construct a home underground to help shelter them @ lovely walk in the countryside.\n\nfrom the cold. Landscape = the appearance (or view)\n6 Shrews are too small to be affected by global warming. ore ae ce ee endacare ae\n\nThe ideal living conditions for the shrew are dry and warm. Area = a more general term for a\nplace, piece of land or country: Too\nmany tourists are visiting this area.\n\n(NOT are visiting this tandseape)\n\n8 Shrews are likely to be negatively affected by logging.",
+      "exercise_id": "EX-IVU-65-U009-3.2-B",
+      "exercise_number": "3.2-B",
+      "exercise_type": "reading_true_false_not_given",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Are the following sentences TRUE OR FALSE? Use words 1",
+      "key_adjudication_status": "GROUPED_ANSWER_KEY",
+      "key_availability": "grouped_textbook_key_available",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source_id": "IVU-65",
+      "source_key_ref": "IVU-65-U009#3.2",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Today's sh different to th Ft illion yea ."
+        },
+        {
+          "item_number": "2",
+          "prompt": "Shrews are found within a limited area. people: I love wildlife and anything to do"
+        },
+        {
+          "item_number": "3",
+          "prompt": "Shrews sleep through most of the winter. with nature. NOT"
+        },
+        {
+          "item_number": "4",
+          "prompt": "Shrews spend most of their life looking for food. eee cae ae cides We Rok"
+        },
+        {
+          "item_number": "5",
+          "prompt": "Shrews construct a home underground to help shelter them @ lovely walk in the countryside."
+        },
+        {
+          "item_number": "6",
+          "prompt": "Shrews are too small to be affected by global warming. ore ae ce ee endacare ae"
+        },
+        {
+          "item_number": "8",
+          "prompt": "Shrews are likely to be negatively affected by logging."
+        }
+      ],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Read the following passage as fast as you can. Highlight or underline the possible threats to animals\ncaused by humans. Can you think of any more?\n\nExtinction is part of evolution. It was the demise of the dinosaurs that let mammals flourish, and humans\nemerge. But with an estimated 130 species disappearing each day, the world is on the brink of another mass\nextinction that could rival the one that saw the dinosaurs disappear. Environmentalists warn that the record\nrate of extinction due to human activity is putting the natural systems necessary for our survival at risk.\nThreats such as habirat loss, overexploitation, pollution, invasive non-native species, disease and climate\nchange are on the rise. “There is a high risk of dramatic biodiversity loss and accompanying degradation\n\nof a broad range of ecosystem services if the Earth’s system is pushed beyond a certain threshold.’ These\n‘ecosystem services’ include the most basic human needs: food, fuel, clean water, materials and medicines. It\nmight be said that there is not one aspect of our lives that doesn’t require other species.",
+      "exercise_id": "EX-IVU-65-U009-4.1",
+      "exercise_number": "4.1",
+      "exercise_type": "reading_comprehension",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "5]| PARAPHRASE Match the words in italics in the passage in 4.1 with the words in the box with a\nsimilar meaning.\n\nruin indanger thrive verge level match appear death",
+      "exercise_id": "EX-IVU-65-U009-4.2",
+      "exercise_number": "4.2",
+      "exercise_type": "paraphrase_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Complete the sentences below with the correct form Vocabulary note\nof the words in the box.\n\nWe use harm for things or people but\n\ndamage risk devastation harm we use damage only for things: Luckily\nno one was harmed in the accident,\n1 The oil spill caused a great deal of _________to seabirds. which damaged two buildings.\n2. The spider's bite is painful, but it is _____________ to humans.\n3 Heavy rains and winds caused several trees to fall.\n4 Farms were attacked by a swarm of locusts that _____________crops in the area.\n5 The introduction of foxes to this area put many native species at ______of extinction.\n6 Pesticides may help control pests but they are also _________to local wildlife.",
+      "exercise_id": "EX-IVU-65-U009-4.3",
+      "exercise_number": "4.3",
+      "exercise_type": "gap_fill",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        51
+      ],
+      "printed_pages": [
+        48
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "The oil spill caused a great deal of _________to seabirds. which damaged two buildings."
+        },
+        {
+          "item_number": "3",
+          "prompt": "Heavy rains and winds caused several trees to fall."
+        },
+        {
+          "item_number": "4",
+          "prompt": "Farms were attacked by a swarm of locusts that _____________crops in the area."
+        },
+        {
+          "item_number": "5",
+          "prompt": "The introduction of foxes to this area put many native species at ______of extinction."
+        },
+        {
+          "item_number": "6",
+          "prompt": "Pesticides may help control pests but they are also _________to local wildlife."
+        }
+      ],
+      "unit_key": "IVU-65-U009"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "omer\n\nReading\n\nYou should spend about 20 minutes on Questions 1-13, which are based on the Reading Passage\nbelow.\n\nSwarm theory\n\nlused to think that ants knew what they were doing. The ones marching across my kitchen bench looked\nso confident that | figured they had a plan, knew where they were going and what needed to be done.\nHow else could ants organise highways, build elaborate nests, stage epic raids and do all of the other\nthings ants do? But it turns out | was wrong. Ants aren't clever little engineers, architects or warriors\nafter all — at least not as individuals. When it comes to deciding what to do next, most ants don’t have a\nClue. ‘If you watch an ant trying to accomplish something, you'd be impressed by how inept it is.” says\nDeborah M. Gordon, a biologist at Stanford University. How do we explain, then, the success of Earth’s\n12,000 or so known ant species? They must have learned something in 140 million years.\n\n‘Ants aren't smart,’ Gordon says, ‘Ant colonies are.’ A colony can solve problems unthinkable to\nindividual ants, such as finding the shortest path to the best food source, or defending territory\n\nfrom neighbours. As individuals, ants might be tiny dummies, but as colonies they respond quickly\nand effectively to their environment. They do this with something called swarm intelligence. Where\nthis intelligence comes from raises a fundamental question in nature: how do the simple actions\n\nof individuals add up to the complex behaviour of a group? How do hundreds of honeybees make\n\na critical decision about their hive if many of them disagree? What enables a school of herring to\ncoordinate its movements so precisely it can change direction in a flash, like a single organism? One\nkey to an ant colony is that no one's in charge. No generals command ant warriors. No managers\nboss ant workers. The queen plays no role except to lay eggs. Even with half a million ants, a colony\nfunctions just fine with no management at all. It relies instead upon countless interactions between\nindividual ants, each of which is following simple rules of thumb. Scientists describe such a system as\n‘self-organising’.\n\nConsider the problem of job allocation. In the Arizona desert, where Deborah Gordon studies red\nharvester ants, a colony calculates each morning how many workers to send out foraging for food.\n\nThe number can change, depending on conditions. Have foragers recently discovered a bonanza of\ntasty seeds? More ants may be needed to haul the bounty home. Was the nest damaged by a storm\nlast night? Additional maintenance workers may be held back to make repairs. An ant might be a nest\nworker one day, a trash collector the next. But how does a colony make such adjustments if no one is in\ncharge? Gordon has a theory.\n\nAnts communicate by touch and smell. When one ant bumps into another, it sniffs with its antennae\nto find out if the other belongs to the same nest and where it has been working. Before they leave the\nnest each day, foragers normally wait for early morning patrollers to return. As patrollers enter the nest,\nthey touch antennae briefly with foragers. ‘When a forager has contact with a patroller, it's a stimulus\nfor the forager to go out,’ Gordon says. ‘But the forager needs several contacts more than ten seconds\napart before it will go out.’ To see how this works, Gordon and her team captured patroller ants as\nthey left a nest one morning. After waiting half an hour, they simulated the ants’ return by dropping\nglass beads into the nest entrance at regular Intervals — some coated with patroller scent, some with\nmaintenance worker scent, some with no scent. Only the beads coated with patroller scent stimulated\nforagers to leave the nest. Their conclusion: foragers use the rate of their encounters with patrollers\nto tell if it's safe to go out. (If you bump into patrollers at the right rate, it's time to go foraging. If not,\nit's better to wait - there might be a hungry lizard out there.) Once the ants start foraging and bringing\nback food, other ants join the effort. ‘So nobody's deciding whether it's a good day to forage. The\ncollective is.’ That's how swarm intelligence works: simple creatures following simple rules, each one\nacting on local information.\n\nNatural history 9\n\n9 Natural history\n\nWhen it comes to swarm intelligence, ants aren’t the only insects with something useful to teach us.\nBiologist Thomas Seeley has been looking into the uncanny ability of honeybees to make good decisions.\nWith as many as 50,000 workers in a single hive, honeybees have evolved ways to work through individual\ndifferences of opinion to do what’s best for the colony. Seeley has been studying colonies of honeybees to\nsee how they choose a new home. To find out, Seeley and his team applied paint dots and tiny plastic tags\nto 4,000 bees in several swarms that they ferried to Appledore Island. There, they released each swarm to\nlocate five nest boxes they had placed on one side of the island. Scout bees soon appeared at each box.\nWhen they returned to the swarm, each performed a dance urging other scouts to go and have a look. These\ndances include a code to give directions to a box’s location. The strength of each dance reflected the scout's\nenthusiasm for the site. Soon, a small cloud of bees was buzzing around each box. As soon as the number\nof scouts visible near the entrance to a box reached about 15, the bees sensed that a decision had been\nreached and returned to the swarm with the news. The bees’ rules for decision-making — seek a diversity of\nopinions, encourage a free competition among ideas, and use effective mechanisms to narrow choices - so\nimpressed Seeley that he now uses them in his role as chairman of his department.\n\nQuestions 1-5\nChoose the correct letter, A, B, C or D.\n| In the first paragraph, what does the writer conclude about ants?\n\nA They are far less impressive than we tend to think.\n\nB_ Their success is largely due to their construction skills.\n\nC_ Although skilful, they often rely on humans as a source of food.\n\nD__ They fall into social groups that are surprisingly similar to human ones.\n\n2 According to the second paragraph, what is the ‘fundamental question’ in nature?\n\nA How do large groups of animals appoint a leader?\n\nB How do large groups of animals reach an agreement?\n\nC Dodifferent species of animals use similar behaviour?\n\nD Why are small insects better organised than larger mammals?\n\n3 Whatis the focus of Deborah Gordon's research?\n\nA The effects of bad weather on ant colonies\n\nB The number of ants required to maintain the nest\nC The methods ants use to assign different tasks\n\nD__ The role of the queen ant in organising the colony\n\n4 Inthe fourth paragraph, what are we told about forager and patroller ants?\n\nAcolony needs more forager ants than patroller ants.\nPatrollers’ movements determine what foragers will do.\nPatrollers are the first ants to bring food back to the nest.\nForagers spend more time out of the nest than patroller ants.\n\no0omDr\n\niE en ee ee\n\n5°\nNatural history 9\n\n5 In an experiment, Deborah Gordon’s team\n\nA mimicked patroller ants returning to the nest.\n\nB left a trail of food for patroller ants to follow.\n\nC __ followed patroller ants to see where they went to.\n\nD__ changed the scent of patroller ants to that of forager ants.\nQuestions 6-9\n\nComplete the following sentences using NO MORE THAN TWO WORDS AND/OR A NUMBER from\nthe passage.\n\n6 Approximately ... .. different types of ant have been identified.\n7 Ants use their . to identify another ant.\n\n8 A. ... is one animal that preys on ants.\n\n9 Ant colonies use .... .. to reach a decision.\n\nQuestions 10-13\n\nComplete the summary using the list of words, A-G, below.\n\nFirst, the scientists 10...\n. The scientists placed several nest boxes in an area away from the bees. Scout bees\n\nWs:\n\ninspected the nest boxes and 12..\n\nAppledore Island honeybee study\n\n.. each of the bees involved in their experiment. Next the bees were\n\n... to other bees where the boxes were. They chose their\n\nnest box once enough bees had 13 here.\nA attracted B found C gathered D located\nE _ signalled F marked G relocated\n\nSummary completion items with a\nbox of answers will usually feature\nparaphrase, not words from the\npassage. Before you start, use the\nheading to locate the part of the\n\npassage which is being summarised.\n\nsr",
+      "exercise_id": "EX-IVU-65-U009-Test_practice",
+      "exercise_number": "Test practice",
+      "exercise_type": "ielts_test_practice_reading",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Reading",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        52,
+        53,
+        54
+      ],
+      "printed_pages": [
+        49,
+        50,
+        51
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "9",
+          "prompt": "Natural history"
+        },
+        {
+          "item_number": "2",
+          "prompt": "According to the second paragraph, what is the ‘fundamental question’ in nature?"
+        },
+        {
+          "item_number": "3",
+          "prompt": "Whatis the focus of Deborah Gordon's research?"
+        },
+        {
+          "item_number": "4",
+          "prompt": "Inthe fourth paragraph, what are we told about forager and patroller ants?"
+        },
+        {
+          "item_number": "5",
+          "prompt": "In an experiment, Deborah Gordon’s team"
+        },
+        {
+          "item_number": "6",
+          "prompt": "Approximately ... .. different types of ant have been identified."
+        },
+        {
+          "item_number": "7",
+          "prompt": "Ants use their . to identify another ant."
+        },
+        {
+          "item_number": "8",
+          "prompt": "A. ... is one animal that preys on ants."
+        },
+        {
+          "item_number": "9",
+          "prompt": "Ant colonies use .... .. to reach a decision."
+        }
+      ],
+      "unit_key": "IVU-65-U009"
+    }
+  ],
+  "figures": [],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "AUDIO_MISSING"
+    ]
+  },
+  "language_functions": [
+    "classification",
+    "cause_and_effect"
+  ],
+  "missing_items": [],
+  "ocr_defects_corrected": [
+    "Removed scan watermark/artifact in line: |",
+    "Repaired garbled exercise header '13.2' -> '3.2'",
+    "Disambiguated repeated exercise '3.2-B'"
+  ],
+  "physical_pages": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "printed_pages": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "processing_version": "2.1.0-A01-r1",
+  "readiness_status": "LEARNING_READY",
+  "recording_scripts": [
+    {
+      "pdf_pages": [
+        163
+      ],
+      "printed_pages": [
+        160
+      ],
+      "track_id": "Track 19",
+      "track_number": 19,
+      "transcript": "collision propulsion rotation\nevaporation erosion attraction\ncondensation penetration illusion\npersuasion navigation reflection\ndimension situation magnification\nexplosion corrosion division",
+      "unit_key": "IVU-65-U009",
+      "unit_number": 9
+    }
+  ],
+  "reused_ocr_pages_count": 0,
+  "source_id": "IVU-65",
+  "source_sha256": "4cec17a45277301fe92b97c2fe3941aac9abad0b02cf512e69f88ef0d5641a12",
+  "subtopics": "Animals, conservation",
+  "test_practice": "Reading",
+  "theory": {
+    "collocations": [],
+    "error_warnings": [],
+    "examples": [
+      "(NOT are visiting this tandseape)"
+    ],
+    "grammar_patterns": [],
+    "raw_text": "--- PAGE BREAK (Printed p.46 / PDF p.49) ---\n\nte\n\n| |\n\n19 Natural history\n\nAnimals, conservation\n\n1 Do people in your country keep animals in their home? (Why? / Why not?)\nDo you think the way farm animals are kept is acceptable?\n\nDo you think we do enough to protect wild animals? (What type of things\n\nshould we do?)\n\n4 Should animals be used in scientific experiments?\n\n(Cis) Listen to three speakers and decide which question in 1.1\neach of them is answering. Is their attitude negative or neutral?\n\nSpeaker | Question\n\nAttitude\n\nappalling cruel distressing dreadful horrifying hypo\nimpartial irresponsible objective outrageous upsetting,\n\na I think animals that\nare used in\n\nb_ | believe animal\ntesting\n\n¢ I think it’s common\nknowledge that\n\nd_ Not really. We should\nmake sure people\n\ne Well, it is difficult to\nf Yes, they do. Pets\n\n/18) Listen again and note the adjectives in the box that you hear.\n\n1\n\nical\n\nThe adjectives in the box are all negative except two. Which are they?\n\nMatch the beginnings of these answers (a-f) with the endings (1-6).\n\nare kept well away from areas where endangered animals live and that their\nhabitat is protected.\n\nargue against using animals in cancer research, but | object to animal testing\nfor cosmetics.\n\nare very popular and almost every household has a cat, dog or hamster.\n\nis perfectly acceptable because medical research is more important than\nanimal welfare.\n\nagriculture should have a good quality of life and a painless death.\n\nintensively reared livestock suffer horribly because of their cramped living\nconditions.\n\n[ENS] Now match the answers with the questions in 1.1. Then answer the questions in your own words.\n\n46\n\n--- PAGE BREAK (Printed p.47 / PDF p.50) ---\n\nNOUewWNE\n\nNatural history 9\n\n) Cross out the odd one out in each of the following lists. Give a reason for your answer.\n\nscales feathers trunk\n\nswarm herd pack burrow\n\nwasp fly bee scorpion\n\nwasp ant cockroach deer 6 fur\nthe others are all insects\n\nhive flock nest den 7\n\nbutterfly snail crab turtle 8\n\nbear reindeer rhinoceros goat 9\n\ncat tiger dog horse 10\n\njatch the descriptions (1-7) with the animals (a-g).\n\nzebra _ giraffe\n\ntiger bee\n\nemu ostrich penguin eagle\n\na domestic pack animal a penguin\na venomous arachnid b bat\n\nan aquatic invertebrate ¢ tarantula\na nocturnal, hibernating mammal d_ gorilla\n\na flightless, nesting bird e jellyfish\n\na parasitic insect mosquito\na critically endangered primate g_ llama\n\na Read the passage about the pygmy shrew and choose up to ten words to look up ina dictionary.\n\nHaving evolved 45 million years ago and remaining virtually\nunchanged in North America for at least ten million years,\nshrews are some of the world’s most ancient and widespread\nmammals. Their speed of life defies imagination — they\n\nhave the fastest heartbeat (1,200 per minute) and shortest\nlifespans (11 to 13 months) of any mammal. They don't sleep\nfor more than a few minutes at a time and never hibernate.\nInstead, their brief life is spent foraging. To stay alive, the\npygmy shrew has to eat three times its body weight daily,\nwhich means capturing prey every 15 to 30 minutes, day\nand night. In northern Montana, shrews manage to maintain\ntheir metabolism even in winter by building an extensive\nsystem of tunnels under the snow. Yet, at northern latitudes,\nthey are unusually vulnerable to accelerated global warming:\nwith their high-speed metabolism, they cannot survive\nexposure to temperatures higher than 77 degrees Fahrenheit\n(25°C). The shrew’s Achilles’ heel is its dependence on\n\n| a habitat most affected by global climate change and\n\ninterference from humans ~ in order to thrive, they require\ncool, dark coniferous bogs with dense understory, standing\nwater and an abundance of decaying mossy logs.\n\nTo help you prepare for the Reading\ntest, try not to look up every word in\na dictionary when you are reading\n\na passage. Limit yourself to only\n\nten words and try to work out the\nmeaning of any other words from the\ncontext.\n\n47\n\n--- PAGE BREAK (Printed p.48 / PDF p.51) ---\n\n9 Natural history\n\n13.2) Are the following sentences TRUE OR FALSE? Use words 1\nfrom the passage to explain your answers. Vocabulary note\n\nNature refers to all the things in\n\n1 Today's sh different to th Ft illion yea .\njay’s shrews are very differ those of ten million years ago. the world that were not crested by,\n2 Shrews are found within a limited area. people: I love wildlife and anything to do\n3 Shrews sleep through most of the winter. with nature. NOT\nThe cou) ide = areas of land wh\n\n4 Shrews spend most of their life looking for food. eee cae ae cides We Rok\n5 Shrews construct a home underground to help shelter them @ lovely walk in the countryside.\n\nfrom the cold. Landscape = the appearance (or view)\n6 Shrews are too small to be affected by global warming. ore ae ce ee endacare ae\n\nThe ideal living conditions for the shrew are dry and warm. Area = a more general term for a\nplace, piece of land or country: Too\nmany tourists are visiting this area.\n\n(NOT are visiting this tandseape)\n\n8 Shrews are likely to be negatively affected by logging.\n\nRead the following passage as fast as you can. Highlight or underline the possible threats to animals\ncaused by humans. Can you think of any more?\n\nExtinction is part of evolution. It was the demise of the dinosaurs that let mammals flourish, and humans\nemerge. But with an estimated 130 species disappearing each day, the world is on the brink of another mass\nextinction that could rival the one that saw the dinosaurs disappear. Environmentalists warn that the record\nrate of extinction due to human activity is putting the natural systems necessary for our survival at risk.\nThreats such as habirat loss, overexploitation, pollution, invasive non-native species, disease and climate\nchange are on the rise. “There is a high risk of dramatic biodiversity loss and accompanying degradation\n\nof a broad range of ecosystem services if the Earth’s system is pushed beyond a certain threshold.’ These\n‘ecosystem services’ include the most basic human needs: food, fuel, clean water, materials and medicines. It\nmight be said that there is not one aspect of our lives that doesn’t require other species.\n\n5]| PARAPHRASE Match the words in italics in the passage in 4.1 with the words in the box with a\nsimilar meaning.\n\nruin indanger thrive verge level match appear death\n\nComplete the sentences below with the correct form Vocabulary note\nof the words in the box.\n\nWe use harm for things or people but\n\ndamage risk devastation harm we use damage only for things: Luckily\nno one was harmed in the accident,\n1 The oil spill caused a great deal of _________to seabirds. which damaged two buildings.\n2. The spider's bite is painful, but it is _____________ to humans.\n3 Heavy rains and winds caused several trees to fall.\n4 Farms were attacked by a swarm of locusts that _____________crops in the area.\n5 The introduction of foxes to this area put many native species at ______of extinction.\n6 Pesticides may help control pests but they are also _________to local wildlife.\n\n--- PAGE BREAK (Printed p.49 / PDF p.52) ---\n\nTest practice\n\nomer\n\nReading\n\nYou should spend about 20 minutes on Questions 1-13, which are based on the Reading Passage\nbelow.\n\nSwarm theory\n\nlused to think that ants knew what they were doing. The ones marching across my kitchen bench looked\nso confident that | figured they had a plan, knew where they were going and what needed to be done.\nHow else could ants organise highways, build elaborate nests, stage epic raids and do all of the other\nthings ants do? But it turns out | was wrong. Ants aren't clever little engineers, architects or warriors\nafter all — at least not as individuals. When it comes to deciding what to do next, most ants don’t have a\nClue. ‘If you watch an ant trying to accomplish something, you'd be impressed by how inept it is.” says\nDeborah M. Gordon, a biologist at Stanford University. How do we explain, then, the success of Earth’s\n12,000 or so known ant species? They must have learned something in 140 million years.\n\n‘Ants aren't smart,’ Gordon says, ‘Ant colonies are.’ A colony can solve problems unthinkable to\nindividual ants, such as finding the shortest path to the best food source, or defending territory\n\nfrom neighbours. As individuals, ants might be tiny dummies, but as colonies they respond quickly\nand effectively to their environment. They do this with something called swarm intelligence. Where\nthis intelligence comes from raises a fundamental question in nature: how do the simple actions\n\nof individuals add up to the complex behaviour of a group? How do hundreds of honeybees make\n\na critical decision about their hive if many of them disagree? What enables a school of herring to\ncoordinate its movements so precisely it can change direction in a flash, like a single organism? One\nkey to an ant colony is that no one's in charge. No generals command ant warriors. No managers\nboss ant workers. The queen plays no role except to lay eggs. Even with half a million ants, a colony\nfunctions just fine with no management at all. It relies instead upon countless interactions between\nindividual ants, each of which is following simple rules of thumb. Scientists describe such a system as\n‘self-organising’.\n\nConsider the problem of job allocation. In the Arizona desert, where Deborah Gordon studies red\nharvester ants, a colony calculates each morning how many workers to send out foraging for food.\n\nThe number can change, depending on conditions. Have foragers recently discovered a bonanza of\ntasty seeds? More ants may be needed to haul the bounty home. Was the nest damaged by a storm\nlast night? Additional maintenance workers may be held back to make repairs. An ant might be a nest\nworker one day, a trash collector the next. But how does a colony make such adjustments if no one is in\ncharge? Gordon has a theory.\n\nAnts communicate by touch and smell. When one ant bumps into another, it sniffs with its antennae\nto find out if the other belongs to the same nest and where it has been working. Before they leave the\nnest each day, foragers normally wait for early morning patrollers to return. As patrollers enter the nest,\nthey touch antennae briefly with foragers. ‘When a forager has contact with a patroller, it's a stimulus\nfor the forager to go out,’ Gordon says. ‘But the forager needs several contacts more than ten seconds\napart before it will go out.’ To see how this works, Gordon and her team captured patroller ants as\nthey left a nest one morning. After waiting half an hour, they simulated the ants’ return by dropping\nglass beads into the nest entrance at regular Intervals — some coated with patroller scent, some with\nmaintenance worker scent, some with no scent. Only the beads coated with patroller scent stimulated\nforagers to leave the nest. Their conclusion: foragers use the rate of their encounters with patrollers\nto tell if it's safe to go out. (If you bump into patrollers at the right rate, it's time to go foraging. If not,\nit's better to wait - there might be a hungry lizard out there.) Once the ants start foraging and bringing\nback food, other ants join the effort. ‘So nobody's deciding whether it's a good day to forage. The\ncollective is.’ That's how swarm intelligence works: simple creatures following simple rules, each one\nacting on local information.\n\nNatural history 9\n\n49\n\n--- PAGE BREAK (Printed p.50 / PDF p.53) ---\n\n9 Natural history\n\nWhen it comes to swarm intelligence, ants aren’t the only insects with something useful to teach us.\nBiologist Thomas Seeley has been looking into the uncanny ability of honeybees to make good decisions.\nWith as many as 50,000 workers in a single hive, honeybees have evolved ways to work through individual\ndifferences of opinion to do what’s best for the colony. Seeley has been studying colonies of honeybees to\nsee how they choose a new home. To find out, Seeley and his team applied paint dots and tiny plastic tags\nto 4,000 bees in several swarms that they ferried to Appledore Island. There, they released each swarm to\nlocate five nest boxes they had placed on one side of the island. Scout bees soon appeared at each box.\nWhen they returned to the swarm, each performed a dance urging other scouts to go and have a look. These\ndances include a code to give directions to a box’s location. The strength of each dance reflected the scout's\nenthusiasm for the site. Soon, a small cloud of bees was buzzing around each box. As soon as the number\nof scouts visible near the entrance to a box reached about 15, the bees sensed that a decision had been\nreached and returned to the swarm with the news. The bees’ rules for decision-making — seek a diversity of\nopinions, encourage a free competition among ideas, and use effective mechanisms to narrow choices - so\nimpressed Seeley that he now uses them in his role as chairman of his department.\n\nQuestions 1-5\nChoose the correct letter, A, B, C or D.\n| In the first paragraph, what does the writer conclude about ants?\n\nA They are far less impressive than we tend to think.\n\nB_ Their success is largely due to their construction skills.\n\nC_ Although skilful, they often rely on humans as a source of food.\n\nD__ They fall into social groups that are surprisingly similar to human ones.\n\n2 According to the second paragraph, what is the ‘fundamental question’ in nature?\n\nA How do large groups of animals appoint a leader?\n\nB How do large groups of animals reach an agreement?\n\nC Dodifferent species of animals use similar behaviour?\n\nD Why are small insects better organised than larger mammals?\n\n3 Whatis the focus of Deborah Gordon's research?\n\nA The effects of bad weather on ant colonies\n\nB The number of ants required to maintain the nest\nC The methods ants use to assign different tasks\n\nD__ The role of the queen ant in organising the colony\n\n4 Inthe fourth paragraph, what are we told about forager and patroller ants?\n\nAcolony needs more forager ants than patroller ants.\nPatrollers’ movements determine what foragers will do.\nPatrollers are the first ants to bring food back to the nest.\nForagers spend more time out of the nest than patroller ants.\n\no0omDr\n\niE en ee ee\n\n5°\n\n--- PAGE BREAK (Printed p.51 / PDF p.54) ---\n\nNatural history 9\n\n5 In an experiment, Deborah Gordon’s team\n\nA mimicked patroller ants returning to the nest.\n\nB left a trail of food for patroller ants to follow.\n\nC __ followed patroller ants to see where they went to.\n\nD__ changed the scent of patroller ants to that of forager ants.\nQuestions 6-9\n\nComplete the following sentences using NO MORE THAN TWO WORDS AND/OR A NUMBER from\nthe passage.\n\n6 Approximately ... .. different types of ant have been identified.\n7 Ants use their . to identify another ant.\n\n8 A. ... is one animal that preys on ants.\n\n9 Ant colonies use .... .. to reach a decision.\n\nQuestions 10-13\n\nComplete the summary using the list of words, A-G, below.\n\nFirst, the scientists 10...\n. The scientists placed several nest boxes in an area away from the bees. Scout bees\n\nWs:\n\ninspected the nest boxes and 12..\n\nAppledore Island honeybee study\n\n.. each of the bees involved in their experiment. Next the bees were\n\n... to other bees where the boxes were. They chose their\n\nnest box once enough bees had 13 here.\nA attracted B found C gathered D located\nE _ signalled F marked G relocated\n\nSummary completion items with a\nbox of answers will usually feature\nparaphrase, not words from the\npassage. Before you start, use the\nheading to locate the part of the\n\npassage which is being summarised.\n\nsr",
+    "test_tips": [],
+    "vocabulary_notes": [
+      "Vocabulary note\n\nNature refers to all the things in\n\n1 Today's sh different to th Ft illion yea .\njay’s shrews are very differ those of ten million years ago. the world that were not crested by,\n2 Shrews are found within a limited area. people: I love wildlife and anything to do\n3 Shrews sleep through most of the winter. with nature. NOT\nThe cou) ide = areas of land wh\n\n4 Shrews spend most of their life looking for food. eee cae ae cides We Rok\n5 Shrews construct a home underground to help shelter them @ lovely walk in the countryside.\n\nfrom the cold. Landscape = the appearance (or view)\n6 Shrews are too small to be affected by global warming. ore ae ce ee endacare ae\n\nThe ideal living conditions for the shrew are dry and warm. Area = a more general term for a\nplace, piece of land or country: Too\nmany tourists are visiting this area.\n\n(NOT are visiting this tandseape)\n\n8 Shrews are likely to be negatively affected by logging.\n\nRead the following passage as fast as you can. Highlight or underline the possible threats to animals\ncaused by humans. Can you think of any more?\n\nExtinction is part of evolution. It was the demise of the dinosaurs that let mammals flourish, and humans"
+    ],
+    "vocabulary_targets": [
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "Ibarau!"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "burrow"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "'koloni/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "colony"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fdi:,fori'sterfon/"
+      },
+      {
+        "ipa": "/ degra'deifon/",
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "deforestation"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "degradation"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fdrmaiz!"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "demise"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "devastation"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "flooding"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "Mheebrtet/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "habitat"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "harm"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "thard/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "herd"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fharvi"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "hive"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "Maifspen/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "lifespan"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "pack"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fpeck/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "Mpzrasart/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "parasite"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "(prei/"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "prey"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "rival"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "rarvall"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fswoun!"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "swarm"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "threshold"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fa'poilm!"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "appalling"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fo'kweetk/”"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "aquatic"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "hypocritical"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "{ hipe*kritikel/"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "impartial"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "fari'sppnsabal/"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "irresponsible"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "nocturnal"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 169,
+        "source_section": "Wordlist",
+        "term": "outrageous"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "friski/"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "risky"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "f\"venomos/"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "venomous"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "flourish"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "fflanif/"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "Mforidz/"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "forage"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "Mharboneit/"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "hibernate"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "Next"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "lay"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "fpautf!"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "poach"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "frarv/"
+      },
+      {
+        "ipa": null,
+        "pos": "Verb",
+        "printed_page": 170,
+        "source_section": "Wordlist",
+        "term": "thrive"
+      }
+    ]
+  },
+  "theory_pages": [
+    49,
+    50
+  ],
+  "title": "Natural history",
+  "topics": [
+    "nature_and_animals",
+    "environment_and_climate"
+  ],
+  "transcript_available": true,
+  "unit_key": "IVU-65-U009",
+  "unit_number": 9,
+  "wordlist": [
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "Ibarau!"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "burrow"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "'koloni/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "colony"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "fdi:,fori'sterfon/"
+    },
+    {
+      "ipa": "/ degra'deifon/",
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "deforestation"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "degradation"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "fdrmaiz!"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "demise"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "devastation"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "flooding"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "Mheebrtet/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "habitat"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "harm"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "thard/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "herd"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "fharvi"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "hive"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "Maifspen/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "lifespan"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "pack"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "fpeck/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "Mpzrasart/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "parasite"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "(prei/"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "prey"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "rival"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "rarvall"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "fswoun!"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "swarm"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 169,
+      "term": "threshold"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "fa'poilm!"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "appalling"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "fo'kweetk/”"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "aquatic"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "hypocritical"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "{ hipe*kritikel/"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "impartial"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "fari'sppnsabal/"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "irresponsible"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "nocturnal"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 169,
+      "term": "outrageous"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 170,
+      "term": "friski/"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 170,
+      "term": "risky"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 170,
+      "term": "f\"venomos/"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 170,
+      "term": "venomous"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "flourish"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "fflanif/"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "Mforidz/"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "forage"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "Mharboneit/"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "hibernate"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "Next"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "lay"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "fpautf!"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "poach"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "frarv/"
+    },
+    {
+      "ipa": null,
+      "pos": "Verb",
+      "printed_page": 170,
+      "term": "thrive"
+    }
+  ]
+}

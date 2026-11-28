@@ -300,5 +300,18 @@
       "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
       "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
     }
+  },
+  "library": {
+    "record_count": 10792,
+    "record_id_field": "item_id",
+    "expression_field": "expression",
+    "default_topic": "education_and_learning",
+    "default_unit": "EVU-ADV-U001",
+    "default_record_file": "library/private/knowledge/vocabulary/by-unit/vocabulary/EVU-ADV-U001.jsonl",
+    "record_path_pattern": "library/private/knowledge/vocabulary/by-unit/vocabulary/{unit_key}.jsonl",
+    "record_counts_by_unit_file": "indexes/expressions/vocabulary/unit-counts.json",
+    "expression_directory": "indexes/expressions/vocabulary/directory.json",
+    "expression_normalization": "Unicode NFKC, casefold, collapse whitespace. Match full expression. Directory key is first Unicode code point as lowercase hex padded to at least four digits. Choose page using inclusive first/last. Each match is [unit_key, record_ids]. Confirm ID inside record shard.",
+    "topics_file": "indexes/expressions/vocabulary/topics.json"
   }
 }

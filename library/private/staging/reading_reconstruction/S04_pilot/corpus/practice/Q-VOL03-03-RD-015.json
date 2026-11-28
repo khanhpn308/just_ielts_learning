@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e2e990000ca7081fe17890febf44cf763da07b51473ee3978acad49b10170fdd",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1952, 2097, 8492, 5356], \"page\": 30}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "15 ....................",
+  "group_id": "QG-VOL03-03-RD02-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-03-RD02",
+  "prompt_text": "15 ....................",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-03-RD-015",
+  "question_number": 15,
+  "question_type": "flow-chart-completion"
+}

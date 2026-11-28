@@ -1,0 +1,45 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "d69c8ce28525e2fb4bc47c4c9a2722905d12871059b753af625ff00526ac4246",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:specific_topic:12",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0003"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "Is it easy for you to remember names?",
+    "Will you forget other people’s names if others forget your name?",
+    "How can you strengthen your memory?"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "specific_topic",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    3
+  ],
+  "source_topic_number": 12,
+  "speaking_id": "SP-NB26Q3-PART1-014",
+  "target_vocabulary": [],
+  "topic": "Remembering names"
+}

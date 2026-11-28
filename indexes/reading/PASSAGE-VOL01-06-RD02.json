@@ -1,0 +1,252 @@
+{
+  "passage_id": "PASSAGE-VOL01-06-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL01-06-RD02.json",
+  "title": "Biodiversity",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-06-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-014.json",
+          "question_id": "Q-VOL01-06-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-014": "REF-PASSAGE-VOL01-06-RD02-SLOT-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-015.json",
+          "question_id": "Q-VOL01-06-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-015": "REF-PASSAGE-VOL01-06-RD02-SLOT-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-016.json",
+          "question_id": "Q-VOL01-06-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-016": "REF-PASSAGE-VOL01-06-RD02-SLOT-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-017.json",
+          "question_id": "Q-VOL01-06-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-017": "REF-PASSAGE-VOL01-06-RD02-SLOT-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-018.json",
+          "question_id": "Q-VOL01-06-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-018": "REF-PASSAGE-VOL01-06-RD02-SLOT-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-019.json",
+          "question_id": "Q-VOL01-06-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-019": "REF-PASSAGE-VOL01-06-RD02-SLOT-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-020.json",
+          "question_id": "Q-VOL01-06-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-020": "REF-PASSAGE-VOL01-06-RD02-SLOT-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-06-RD02-G02.json",
+      "context": "Because of the ignorance brought by media, people tend to neglect significant creatures\ncalled 21......................... Every creature has diet connections with others, such\nas 22.............................., which provide a majority of foods for other species. In\nsome states of America, the decline in a number of sea otters leads to the boom\nof 23............................ An impressing case is that imported 24............................\nsuccessfully tackles the plant cacti in 25.............................. However, the operation\nis needed for the government to increase its financial support in 26...........................",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-021.json",
+          "question_id": "Q-VOL01-06-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-021": "REF-PASSAGE-VOL01-06-RD02-SLOT-021"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-021": {
+              "end": 122,
+              "start": 95,
+              "token": "21........................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-022.json",
+          "question_id": "Q-VOL01-06-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-022": "REF-PASSAGE-VOL01-06-RD02-SLOT-022"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-022": {
+              "end": 212,
+              "start": 180,
+              "token": "22.............................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-023.json",
+          "question_id": "Q-VOL01-06-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-023": "REF-PASSAGE-VOL01-06-RD02-SLOT-023"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-023": {
+              "end": 383,
+              "start": 353,
+              "token": "23............................"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-024.json",
+          "question_id": "Q-VOL01-06-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-024": "REF-PASSAGE-VOL01-06-RD02-SLOT-024"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-024": {
+              "end": 450,
+              "start": 420,
+              "token": "24............................"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-025.json",
+          "question_id": "Q-VOL01-06-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-025": "REF-PASSAGE-VOL01-06-RD02-SLOT-025"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-025": {
+              "end": 523,
+              "start": 491,
+              "token": "25.............................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-026.json",
+          "question_id": "Q-VOL01-06-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-026": "REF-PASSAGE-VOL01-06-RD02-SLOT-026"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD02-SLOT-026": {
+              "end": 642,
+              "start": 613,
+              "token": "26..........................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

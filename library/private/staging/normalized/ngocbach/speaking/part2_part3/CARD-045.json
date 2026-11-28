@@ -1,0 +1,131 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "9a7a24bb7c25fe33d3da56574f213483ed78b915f1cdd2c6da20db6c4344ce5c",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:45",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0024"
+    },
+    "card_number": 45,
+    "cue_card_bullet_points": [
+      "Who this person is",
+      "How you got to know him/her",
+      "Why and how he/she started the business",
+      "What business he/she does",
+      "And explain why you think the business is successful"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-01",
+        "group_title": "NGƯỜI TRUYỀN CẢM HỨNG & THÀNH CÔNG",
+        "sample_codes": [
+          "1.1",
+          "1.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-045",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Would you like to start a family business?",
+      "What are the advantages and disadvantages of family businesses?"
+    ],
+    "prompt_questions": [
+      "Describe a person you know who has a successful business"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "segmented_imperfect",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "PART3_HEADER_OMITTED_IN_SOURCE"
+      ]
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-01 (1.1 - Nói về chú Minh - Bác sĩ/Người kinh doanh thành công)]\nI would like to talk about my Uncle Minh. He is a doctor who runs a very successful private clinic in my city. When he was young, his family was poor, but he didn't give up. He studied very hard to get a medical degree. Now, he is a highly respected person in our community. I really admire him because he is incredibly organized. Even though he has a heavy workload, he always manages his time well. Moreover, he is a very optimistic person. He always smiles and brings a positive energy to his patients. He taught me that if you work hard and stay positive, you can overcome any difficulty. He is definitely my role model.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      24
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-045",
+    "target_vocabulary": [
+      "Respected",
+      "Incredibly organized",
+      "Optimistic",
+      "Role model",
+      "Exceptional",
+      "Perseverance",
+      "Courage",
+      "Dedication"
+    ],
+    "topic": "Describe a person you know who has a successful business"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "6bb494d4ad63b0c2c00481268f9aeb55879ef344e823ef32263a8581271b2057",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:45",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0024"
+    },
+    "card_number": 45,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-01",
+        "group_title": "NGƯỜI TRUYỀN CẢM HỨNG & THÀNH CÔNG",
+        "sample_codes": [
+          "1.1",
+          "1.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-045",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Would you like to start a family business?",
+      "What are the advantages and disadvantages of family businesses?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "segmented_imperfect",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "PART3_HEADER_OMITTED_IN_SOURCE",
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      24
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-045",
+    "target_vocabulary": [],
+    "topic": "Describe a person you know who has a successful business"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "26bb601a0c97065b8bcf4d9003d32c0214e5bf01fccf160bdc5adbf3f782ecd1",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1183, 8777, 2839, 8899], \"page\": 18}, {\"box\": [1183, 939, 7198, 1341], \"page\": 19}]",
+    "relative_path": "private/raw/VOL 1/TEST 10/test_10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-fb18a747804f",
+    "source_legacy_id": "SRC-016",
+    "source_sha256": "0d04e1d03851cb74bb011a89f65ea5ed2317061f3243d153b055a5bc2385e768",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL01-10-RD03-G03",
+  "instruction_text": "Questions 37 - 40. Complete each sentence with the correct ending , A- G, below\nWrite the correct letter , A - G , in boxes 37-40 on your answer sheet .",
+  "passage_id": "PASSAGE-VOL01-10-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-sentence-endings",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "people imitated behaviour that was linked with success ."
+    },
+    {
+      "label": "B",
+      "text": "younger animals of a certain species are more likely to imitate each other ."
+    },
+    {
+      "label": "C",
+      "text": "an animal would imitate another that had higher status ."
+    },
+    {
+      "label": "D",
+      "text": "imitation of popular sportspeople has occurred for many decades ."
+    },
+    {
+      "label": "E",
+      "text": "products are marketed to potential consumers who are unaware that marketing is occurring ."
+    },
+    {
+      "label": "F",
+      "text": "animals can develop new habits by observation."
+    },
+    {
+      "label": "G",
+      "text": "incentives are provided for consumers who behave in a certain way."
+    }
+  ],
+  "start_question_number": 37,
+  "word_limit_rule": null
+}

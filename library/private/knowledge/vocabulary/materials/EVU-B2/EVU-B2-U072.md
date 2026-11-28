@@ -1,0 +1,140 @@
+# EVU-B2-U072: Roots
+
+- **Source:** `EVU-B2` | **Unit:** 72 | **PDF Pages:** 151–152 | **Status:** `LEARNING_READY`
+- **Topics:** education_and_learning
+
+## Theory & Vocabulary
+
+### A. Verbs based on Latin words
+
+Many words in English are formed from Latin roots. These words are often considered fairly formal
+in English. Here are some examples of the more common Latin roots, with some of the English verbs
+derived from them.
+DUC, DUCT lead
+He conducted the orchestra with great vigour. [led]
+Nothing would induce me to join their organisation. [persuade/ lead]
+The railway goes over a high viaduct. [a high bridge across a river or valley]
+PONE, POSE place, put
+The meeting has been postponed until next week. [put off to a later date]
+The President was deposed by his own son. [put out of office]
+The government have imposed a sizeable tax increase. [put into force]
+Beethoven composed some beautiful pieces of music. [created, put together]
+She deposited some money in her bank account. [placed, put in]
+PORT carry, take
+How are you going to transport your things to the States? [send across]
+Britain imports cotton and exports wool. [buys in] [sells out]
+Our opinions are supported by a considerable amount of research. [held up/ backed]
+Foreigners who commit crimes are usually deported. [taken/sent away to another country]
+PRESS press, push
+She was impressed by his presentation. [filled with admiration and respect]
+This weather depresses me. [fills me with miserable feelings]
+She always expresses herself very articulately. [puts her thoughts into words]
+SPECT see, look
+You should respect your parents/ the laws of a country. [look up to]
+The police officer inspected the mysterious package. [looked into/ examined]
+Many pioneers travelled west in America to prospect for gold. [look for/ search]
+VERT turn
+I tried the new make of coffee but I soon reverted to my old favourite brand. [went back]
+Can you convert this document to a pdf? [change from one form to another]
+The police diverted the traffic because there was a demonstration. [sent it a different way]
+
+#### Target Expressions
+
+| Expression | Source Gloss / Meaning | Register | Example / Context |
+| --- | --- | --- | --- |
+| **conducted** | led | — | DUC, DUCT lead He conducted the orchestra with great vigour. [led] |
+| **induce** | persuade/ lead | — | Nothing would induce me to join their organisation. [persuade/ lead] |
+| **viaduct** | a high bridge across a river or valley | — | The railway goes over a high viaduct. [a high bridge across a river or valley] |
+| **postponed** | put off to a later date | — | PONE, POSE place, put The meeting has been postponed until next week. [put off to a later date] |
+| **deposed** | put out of office | — | The President was deposed by his own son. [put out of office] |
+| **imposed** | put into force | — | The government have imposed a sizeable tax increase. [put into force] |
+| **composed** | created, put together | — | Beethoven composed some beautiful pieces of music. [created, put together] |
+| **deposited** | placed, put in | — | She deposited some money in her bank account. [placed, put in] |
+| **transport** | send across | — | PORT carry, take How are you going to transport your things to the States? [send across] |
+| **imports** | buys in | — | Britain imports cotton and exports wool. [buys in] [sells out] |
+| **exports** | sells out | — | Britain imports cotton and exports wool. [buys in] [sells out] |
+| **supported** | held up/ backed | — | Our opinions are supported by a considerable amount of research. [held up/ backed] |
+| **deported** | taken/sent away to another country | — | Foreigners who commit crimes are usually deported. [taken/sent away to another country] |
+| **impressed** | filled with admiration and respect | — | PRESS press, push She was impressed by his presentation. [filled with admiration and respect] |
+| **depresses** | fills me with miserable feelings | — | This weather depresses me. [fills me with miserable feelings] |
+| **expresses** | puts her thoughts into words | — | She always expresses herself very articulately. [puts her thoughts into words] |
+| **respect** | look up to | — | SPECT see, look You should respect your parents/ the laws of a country. [look up to] |
+| **inspected** | looked into/ examined | — | The police officer inspected the mysterious package. [looked into/ examined] |
+| **prospect** | look for/ search | — | Many pioneers travelled west in America to prospect for gold. [look for/ search] |
+| **reverted** | went back | — | VERT turn I tried the new make of coffee but I soon reverted to my old favourite brand. [went back] |
+| **convert** | change from one form to another | — | Can you convert this document to a pdf? [change from one form to another] |
+| **diverted** | sent it a different way | — | The police diverted the traffic because there was a demonstration. [sent it a different way] |
+
+### B. Nouns based on Latin words
+
+The examples above are of verbs only. Note that for all the verbs listed, there is usually at least one
+noun, sometimes a different one for a person and an idea. Here are some examples.
+verb person noun abstract noun
+inspect inspector inspection
+advertise advertiser advertisement
+deport deportee deportation
+introduce introducer introduction
+oppress oppressor oppression
+compose composer composition
+
+#### Target Expressions
+
+| Expression | Source Gloss / Meaning | Register | Example / Context |
+| --- | --- | --- | --- |
+| **person noun** | — | — | person noun inspector |
+| **abstract noun** | — | — | abstract noun inspection |
+
+## Exercises (Answer Key Separated)
+
+### 72.1 (`EX-EVU-B2-U072-72.1`)
+
+**Instructions:** Complete the table with other forms of some of the words presented in B opposite. Use a dictionary if necessary. Do not fill the shaded boxes.
+
+verb person noun abstract noun
+convert conversion
+conduct
+impress
+support
+compress
+
+### 72.2 (`EX-EVU-B2-U072-72.2`)
+
+**Instructions:** Fill the gaps in the sentences below using words based on the root given in brackets at the end of the sentence.
+
+1 The bad news depressed
+everyone. (PRESS)
+2 He was from the USA for not having a visa. (PORT)
+3 The magazine seems to have nothing in it but for cosmetics. (VERT)
+4 The new manager a lot of new rules on the staff when she took over. (POSE)
+5 The tax wrote to tell me I owed a lot of money. (SPECT)
+6 Because of the flood, the traffic was and we had to drive a long way. (VERT)
+7 Thank you for me to Dino last week. (DUC)
+8 Tchaikovsky some wonderful ballet music. (POSE)
+9 Grey, wet weather always me. I love the sun. (PRESS)
+10 I think we should our tennis game till tomorrow. It’s going to rain. (PONE)
+
+### 72.3 (`EX-EVU-B2-U072-72.3`)
+
+**Instructions:** Can you work out the meanings of the underlined words in the sentences below? To help you, here are the meanings of the main Latin prefixes: intro: within, inward o, ob: against in, im: in, into re: again, back de: down, from ex: out sub: under trans: across
+
+1 She’s a very introspective person and her husband’s also a quiet, thoughtful person.
+thinks privately about her own thoughts and feelings instead of talking about them to others
+2 He always seems to oppose everything I suggest. Why can’t he agree sometimes?
+3 I don’t think it’s healthy to repress your emotions too much. You should just behave naturally.
+4 Perhaps you can deduce what the word means from the way it’s formed. Otherwise, use a dictionary.
+5 The documentary exposed corruption in high places. Now everyone knows the truth.
+6 She just thought he looked so funny. She tried hard to suppress a laugh but couldn’t.
+
+### 72.4 (`EX-EVU-B2-U072-72.4`)
+
+**Instructions:** Below are some words based on Latin roots and their two-part verb equivalents. Match each word with its synonym. Which in each pair is more formal?
+
+hold up
+support postpone oppose inspect deposit
+divert
+put off look at hold up turn away go against put down
+
+### Over to you
+
+Choose any four words from A opposite. Write sentences which will help you to remember their
+meanings.

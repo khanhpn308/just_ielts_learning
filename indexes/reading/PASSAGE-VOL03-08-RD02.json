@@ -1,0 +1,281 @@
+{
+  "passage_id": "PASSAGE-VOL03-08-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-08-RD02.json",
+  "title": "Australian parrots and their adaptation to habitat change",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-08-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-014.json",
+          "question_id": "Q-VOL03-08-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-014": "SLOT-VOL03-08-RD02-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-015.json",
+          "question_id": "Q-VOL03-08-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-015": "SLOT-VOL03-08-RD02-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-016.json",
+          "question_id": "Q-VOL03-08-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-016": "SLOT-VOL03-08-RD02-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-017.json",
+          "question_id": "Q-VOL03-08-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-017": "SLOT-VOL03-08-RD02-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-018.json",
+          "question_id": "Q-VOL03-08-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-018": "SLOT-VOL03-08-RD02-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-019.json",
+          "question_id": "Q-VOL03-08-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-019": "SLOT-VOL03-08-RD02-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-08-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-020.json",
+          "question_id": "Q-VOL03-08-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-020": "SLOT-VOL03-08-RD02-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-021.json",
+          "question_id": "Q-VOL03-08-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-021": "SLOT-VOL03-08-RD02-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-022.json",
+          "question_id": "Q-VOL03-08-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-022": "SLOT-VOL03-08-RD02-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-08-RD02-G03.json",
+      "context": "Parrots in Australia\nThere are 345 varieties of parrot in existence and, of these, 23 ..................... live in Australia. As early as the 24 ..................... , the mapmaker 25 ..................... recognized that parrots lived in that part of the world. 26 ..................... , the famous painter of animals and birds, commented on the size and beauty of the Australian parrot family.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 1,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-023.json",
+          "question_id": "Q-VOL03-08-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-023": "SLOT-VOL03-08-RD02-023"
+          },
+          "blanks": {
+            "SLOT-VOL03-08-RD02-023": {
+              "end": 107,
+              "start": 83,
+              "token": "23 ....................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-024.json",
+          "question_id": "Q-VOL03-08-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-024": "SLOT-VOL03-08-RD02-024"
+          },
+          "blanks": {
+            "SLOT-VOL03-08-RD02-024": {
+              "end": 167,
+              "start": 143,
+              "token": "24 ....................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-025.json",
+          "question_id": "Q-VOL03-08-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-025": "SLOT-VOL03-08-RD02-025"
+          },
+          "blanks": {
+            "SLOT-VOL03-08-RD02-025": {
+              "end": 207,
+              "start": 183,
+              "token": "25 ....................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-08-RD-026.json",
+          "question_id": "Q-VOL03-08-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL03-08-RD-026": "SLOT-VOL03-08-RD02-026"
+          },
+          "blanks": {
+            "SLOT-VOL03-08-RD02-026": {
+              "end": 289,
+              "start": 265,
+              "token": "26 ....................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

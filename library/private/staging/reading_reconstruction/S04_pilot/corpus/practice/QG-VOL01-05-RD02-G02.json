@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "f1f6cb5a8d29f16379137a9800524144a12136799cdd9dbc391657975587b184",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1446, 4041, 8743, 5576], \"page\": 13}]",
+    "relative_path": "private/raw/VOL 1/TEST 5/Test_5.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-9e41207ac2e1",
+    "source_legacy_id": "SRC-031",
+    "source_sha256": "a39ddeb7b4bcf4a60deb9a3fbc5766bb72e5ba6c14fd8889528a7e1c1f65e663",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 23,
+  "group_id": "QG-VOL01-05-RD02-G02",
+  "instruction_text": "Questions 19-23\nLook at the following statements (Questions 19-23) and the list of scientists below.\nMatch each statement with the correct scientist, A-E.\nWrite the correct letter, A-E, in boxes 19-23 on your answer sheet.NB\nYou may use any letter more than once.\nList of Scientists",
+  "passage_id": "PASSAGE-VOL01-05-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Thomas Lehman"
+    },
+    {
+      "label": "B",
+      "text": "Earl Miller"
+    },
+    {
+      "label": "C",
+      "text": "David Meyer"
+    },
+    {
+      "label": "D",
+      "text": "Gloria Mark"
+    },
+    {
+      "label": "E",
+      "text": "Edward Hallowell"
+    }
+  ],
+  "start_question_number": 19,
+  "word_limit_rule": null
+}

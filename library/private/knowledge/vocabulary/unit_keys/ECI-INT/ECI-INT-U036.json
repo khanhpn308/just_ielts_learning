@@ -1,0 +1,59 @@
+{
+  "answer_key": {
+    "answers": {
+      "36.1": "Monday    latest\nTuesday    make\nWednesday    headline/front-page\nThursday    leaked\nFriday    hit; ran\nSaturday    front-page\nSunday    hold",
+      "36.2": "Across    Down\n1 down    2 plans\n4 go    3 flick\n6 close    5    item\n7 break",
+      "36.3": "1 turn; keep; comes    4 hold; interested\n2 seized; taken    5 top; controversial\n3 struck; caught    6 launched"
+    },
+    "exercises": {
+      "36.1": {
+        "annotated_answer_text": "Monday    latest\nTuesday    make\nWednesday    headline/front-page\nThursday    leaked\nFriday    hit; ran\nSaturday    front-page\nSunday    hold",
+        "answer_text": "Monday    latest\nTuesday    make\nWednesday    headline/front-page\nThursday    leaked\nFriday    hit; ran\nSaturday    front-page\nSunday    hold",
+        "exercise_id": "EX-ECI-INT-U036-36.1",
+        "exercise_number": "36.1",
+        "physical_pages": [
+          149
+        ],
+        "printed_pages": [
+          145
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "36.2": {
+        "annotated_answer_text": "Across    Down\n1 down    2 plans\n4 go    3 flick\n6 close    5    item\n7 break",
+        "answer_text": "Across    Down\n1 down    2 plans\n4 go    3 flick\n6 close    5    item\n7 break",
+        "exercise_id": "EX-ECI-INT-U036-36.2",
+        "exercise_number": "36.2",
+        "physical_pages": [
+          149
+        ],
+        "printed_pages": [
+          145
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "36.3": {
+        "annotated_answer_text": "1 turn; keep; comes    4 hold; interested\n2 seized; taken    5 top; controversial\n3 struck; caught    6 launched",
+        "answer_text": "1 turn; keep; comes    4 hold; interested\n2 seized; taken    5 top; controversial\n3 struck; caught    6 launched",
+        "exercise_id": "EX-ECI-INT-U036-36.3",
+        "exercise_number": "36.3",
+        "physical_pages": [
+          150
+        ],
+        "printed_pages": [
+          146
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U036"
+}

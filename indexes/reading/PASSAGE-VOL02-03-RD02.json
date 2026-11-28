@@ -1,0 +1,291 @@
+{
+  "passage_id": "PASSAGE-VOL02-03-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-03-RD02.json",
+  "title": "Revolutions in Mapping",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-014.json",
+          "question_id": "Q-VOL02-03-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-014": "SLOT-VOL02-03-RD02-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-015.json",
+          "question_id": "Q-VOL02-03-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-015": "SLOT-VOL02-03-RD02-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-016.json",
+          "question_id": "Q-VOL02-03-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-016": "SLOT-VOL02-03-RD02-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-017.json",
+          "question_id": "Q-VOL02-03-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-017": "SLOT-VOL02-03-RD02-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-018.json",
+          "question_id": "Q-VOL02-03-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-018": "SLOT-VOL02-03-RD02-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-019.json",
+          "question_id": "Q-VOL02-03-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-019": "SLOT-VOL02-03-RD02-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-020.json",
+          "question_id": "Q-VOL02-03-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-020": "SLOT-VOL02-03-RD02-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-021.json",
+          "question_id": "Q-VOL02-03-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-021": "SLOT-VOL02-03-RD02-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD02-G03.json",
+      "context": "Ancient maps allow us to see how we have come to make sense of the world.\nThey also reflect the attitudes and knowledge of the day. The first great step in\nmapmaking took place in 22 ............ in the 3rd century BC. Work continued in\nthis tradition until the 2nd century AD but was then abandoned for over a thousand\nyears, during which time maps were the responsibility of 23. ............ scientists.\nFortunately, however, the writings of 24 ............ rather than had been kept, and interest\nin scientific mapmaking was revived as scholars sought to produce maps, inspired by the\naccounts of travellers. These days, 25 ............ are vital to the creation of maps and\nradar has allowed cartographers to map areas beyond our immediate world. In addition,\nthis high-tech equipment is not only used to map faraway places, but cheaper versions\nhave also been developed for use in 26 ............",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-022.json",
+          "question_id": "Q-VOL02-03-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-022": "SLOT-VOL02-03-RD02-022"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD02-022": {
+              "end": 195,
+              "start": 180,
+              "token": "22 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-023.json",
+          "question_id": "Q-VOL02-03-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-023": "SLOT-VOL02-03-RD02-023"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD02-023": {
+              "end": 393,
+              "start": 377,
+              "token": "23. ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-024.json",
+          "question_id": "Q-VOL02-03-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-024": "SLOT-VOL02-03-RD02-024"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD02-024": {
+              "end": 459,
+              "start": 444,
+              "token": "24 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-025.json",
+          "question_id": "Q-VOL02-03-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-025": "SLOT-VOL02-03-RD02-025"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD02-025": {
+              "end": 639,
+              "start": 624,
+              "token": "25 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-026.json",
+          "question_id": "Q-VOL02-03-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-026": "SLOT-VOL02-03-RD02-026"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD02-026": {
+              "end": 901,
+              "start": 886,
+              "token": "26 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "d82077ff5723d74d5bcae59ea2fc665ca256a492d2b3482e064de4261e602835",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1431, 4461, 8101, 4599], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-02-RD03-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "success can come out of a business failure",
+    "B": "the majority of companies now value risk-talking.",
+    "C": "TV advertising works better on older people",
+    "D": "young beer drinkers do not like a sweet taste"
+  },
+  "passage_id": "PASSAGE-VOL01-02-RD03",
+  "prompt_text": "38 The writer describes the Empire Lager disaster in order to show that",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-02-RD-038",
+  "question_number": 38,
+  "question_type": "multiple-choice-single"
+}

@@ -1,0 +1,1924 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U004.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Learning about collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-001",
+      "collocation_type": "adverb + adjective",
+      "expression": "acutely embarrassing",
+      "grammar_pattern": "adv + adj",
+      "headword": "acutely",
+      "index_pdf_page": 162,
+      "normalized_expression": "acutely embarrassing",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-002",
+      "collocation_type": "noun + noun",
+      "expression": "surge of anger",
+      "grammar_pattern": "n + n",
+      "headword": "anger",
+      "index_pdf_page": 163,
+      "normalized_expression": "surge of anger",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "C",
+          "text": "As Max read the lies about him, he felt a surge of anger. [literary: a sudden angry feeling] Every parent feels a sense of pride when their child does well or wins something."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "literary",
+      "register_tags": [
+        "literary"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-003",
+      "collocation_type": "adverb + adjective",
+      "expression": "fully aware",
+      "grammar_pattern": "adv + adj",
+      "headword": "awarded",
+      "index_pdf_page": 163,
+      "normalized_expression": "fully aware",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "F",
+          "text": "I am fully aware that there are serious problems. [I know well] Harry was blissfully unaware that he was in danger. [Harry had no idea at all, often used about something unpleasant]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "F"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-004",
+      "collocation_type": "adverb + adjective",
+      "expression": "blissfully happy",
+      "grammar_pattern": "adv + adj",
+      "headword": "blissfully",
+      "index_pdf_page": 164,
+      "normalized_expression": "blissfully happy",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-005",
+      "collocation_type": "adverb + adjective",
+      "expression": "blissfully unaware",
+      "grammar_pattern": "adv + adj",
+      "headword": "blissfully",
+      "index_pdf_page": 164,
+      "normalized_expression": "blissfully unaware",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "F",
+          "text": "I am fully aware that there are serious problems. [I know well] Harry was blissfully unaware that he was in danger. [Harry had no idea at all, often used about something unpleasant]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "F"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "economy booms",
+      "grammar_pattern": "n + n",
+      "headword": "book",
+      "index_pdf_page": 165,
+      "normalized_expression": "economy booms",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-007",
+      "collocation_type": "adjective + noun",
+      "expression": "brief chat",
+      "grammar_pattern": "adj + n",
+      "headword": "brief",
+      "index_pdf_page": 165,
+      "normalized_expression": "brief chat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "A",
+          "text": "We had a brief chat about the exams but didn’t have time to discuss them properly."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-008",
+      "collocation_type": "adjective + noun",
+      "expression": "bright colour",
+      "grammar_pattern": "adj + n",
+      "headword": "bright",
+      "index_pdf_page": 165,
+      "normalized_expression": "bright colour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "A",
+          "text": "Emma always wears red or yellow or some other bright colour."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-009",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "burst into song",
+      "grammar_pattern": "v + prep + np",
+      "headword": "burst",
+      "index_pdf_page": 165,
+      "normalized_expression": "burst into song",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "burst into tears",
+      "grammar_pattern": "v + prep + np",
+      "headword": "burst",
+      "index_pdf_page": 165,
+      "normalized_expression": "burst into tears",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "D",
+          "text": "When she spilt juice on her new skirt the little girl burst into tears. [suddenly started crying]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-011",
+      "collocation_type": "noun + noun / compound",
+      "expression": "tread carefully",
+      "grammar_pattern": "n + n",
+      "headword": "career",
+      "index_pdf_page": 166,
+      "normalized_expression": "tread carefully",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-012",
+      "collocation_type": "noun + noun / compound",
+      "expression": "ginger cat",
+      "grammar_pattern": "n + n",
+      "headword": "casual",
+      "index_pdf_page": 166,
+      "normalized_expression": "ginger cat",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-013",
+      "collocation_type": "noun + verb",
+      "expression": "company expands",
+      "grammar_pattern": "n + v",
+      "headword": "company",
+      "index_pdf_page": 167,
+      "normalized_expression": "company expands",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-014",
+      "collocation_type": "noun + verb",
+      "expression": "company grows",
+      "grammar_pattern": "n + v",
+      "headword": "company",
+      "index_pdf_page": 167,
+      "normalized_expression": "company grows",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-015",
+      "collocation_type": "noun + verb",
+      "expression": "company merges",
+      "grammar_pattern": "n + v",
+      "headword": "company",
+      "index_pdf_page": 167,
+      "normalized_expression": "company merges",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-016",
+      "collocation_type": "noun + verb",
+      "expression": "create opportunities",
+      "grammar_pattern": "n + v",
+      "headword": "create",
+      "index_pdf_page": 168,
+      "normalized_expression": "create opportunities",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "B",
+          "text": "The company launched the product in 2012. [introduced the product] The price increase poses a problem for us. [is a problem] The internet has created opportunities for our business. [brought new opportunities]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-017",
+      "collocation_type": "verb + noun",
+      "expression": "make a decision",
+      "grammar_pattern": "v + np",
+      "headword": "decision",
+      "index_pdf_page": 169,
+      "normalized_expression": "make a decision",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "surge of emotion",
+      "grammar_pattern": "v + prep + np",
+      "headword": "embarrassment",
+      "index_pdf_page": 171,
+      "normalized_expression": "surge of emotion",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-019",
+      "collocation_type": "adjective + noun",
+      "expression": "key factor",
+      "grammar_pattern": "adj + n",
+      "headword": "factor",
+      "index_pdf_page": 172,
+      "normalized_expression": "key factor",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-020",
+      "collocation_type": "collocational phrase",
+      "expression": "filled with horror",
+      "grammar_pattern": "multiword phrase",
+      "headword": "filled",
+      "index_pdf_page": 173,
+      "normalized_expression": "filled with horror",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "D",
+          "text": "As Jack went on stage to receive his gold medal for the judo competition you could see his parents swelling with pride. [looking extremely proud] I was filled with horror when I read the newspaper report of the explosion."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-021",
+      "collocation_type": "verb + adverb",
+      "expression": "place gently",
+      "grammar_pattern": "v + adv",
+      "headword": "gentle",
+      "index_pdf_page": 174,
+      "normalized_expression": "place gently",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-022",
+      "collocation_type": "adverb + adjective",
+      "expression": "happily married",
+      "grammar_pattern": "adv + adj",
+      "headword": "happily",
+      "index_pdf_page": 176,
+      "normalized_expression": "happily married",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "F",
+          "text": "They are happily married."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "F"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-023",
+      "collocation_type": "adjective + noun",
+      "expression": "key issue",
+      "grammar_pattern": "adj + n",
+      "headword": "issue",
+      "index_pdf_page": 178,
+      "normalized_expression": "key issue",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "A",
+          "text": "Improving the health service is another key issue for government."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-024",
+      "collocation_type": "collocational phrase",
+      "expression": "roar with laughter",
+      "grammar_pattern": "multiword phrase",
+      "headword": "laughter",
+      "index_pdf_page": 179,
+      "normalized_expression": "roar with laughter",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-025",
+      "collocation_type": "adjective + noun",
+      "expression": "major problem",
+      "grammar_pattern": "adj + n",
+      "headword": "major",
+      "index_pdf_page": 180,
+      "normalized_expression": "major problem",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "A",
+          "text": "Unemployment is a major problem for the government at the moment."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-026",
+      "collocation_type": "noun + noun",
+      "expression": "pang of nostalgia",
+      "grammar_pattern": "n + n",
+      "headword": "nose",
+      "index_pdf_page": 182,
+      "normalized_expression": "pang of nostalgia",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "C",
+          "text": "I felt a pang of nostalgia when I saw the old photos of the village where I grew up."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-027",
+      "collocation_type": "noun + verb",
+      "expression": "pose a problem",
+      "grammar_pattern": "n + v",
+      "headword": "pose",
+      "index_pdf_page": 184,
+      "normalized_expression": "pose a problem",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "B",
+          "text": "The company launched the product in 2012. [introduced the product] The price increase poses a problem for us. [is a problem] The internet has created opportunities for our business. [brought new opportunities]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-028",
+      "collocation_type": "noun + verb",
+      "expression": "prices rise",
+      "grammar_pattern": "n + v",
+      "headword": "price",
+      "index_pdf_page": 184,
+      "normalized_expression": "prices rise",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U004-4.5",
+          "origin": "original_textbook_exercise",
+          "physical_page": 17,
+          "printed_page": 13,
+          "text": "1 make a decision 6 roar with laughter 2 blissfully happy 7 a key factor 3 tread carefully 8 prices rise 4 a surge of emotion 9 a ginger cat 5 acutely embarrassing 10 burst into song"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-029",
+      "collocation_type": "noun + noun",
+      "expression": "sense of pride",
+      "grammar_pattern": "n + n",
+      "headword": "pride",
+      "index_pdf_page": 184,
+      "normalized_expression": "sense of pride",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "C",
+          "text": "As Max read the lies about him, he felt a surge of anger. [literary: a sudden angry feeling] Every parent feels a sense of pride when their child does well or wins something."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "literary",
+      "register_tags": [
+        "literary"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-030",
+      "collocation_type": "collocational phrase",
+      "expression": "well with pride",
+      "grammar_pattern": "multiword phrase",
+      "headword": "pride",
+      "index_pdf_page": 184,
+      "normalized_expression": "well with pride",
+      "original_examples": [],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-031",
+      "collocation_type": "verb + adverb",
+      "expression": "smile proudly",
+      "grammar_pattern": "v + adv",
+      "headword": "protect",
+      "index_pdf_page": 185,
+      "normalized_expression": "smile proudly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "E",
+          "text": "She smiled proudly as she looked at the photos of her new grandson."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "E"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-032",
+      "collocation_type": "verb + adverb",
+      "expression": "pull steadily",
+      "grammar_pattern": "v + adv",
+      "headword": "pull",
+      "index_pdf_page": 185,
+      "normalized_expression": "pull steadily",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "E",
+          "text": "She pulled steadily on the rope and helped him to safety. [pulled firmly and evenly] He placed the beautiful vase gently on the window ledge."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "E"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-033",
+      "collocation_type": "verb + adverb",
+      "expression": "whisper softly",
+      "grammar_pattern": "v + adv",
+      "headword": "softly",
+      "index_pdf_page": 188,
+      "normalized_expression": "whisper softly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "E",
+          "text": "‘I love you and want to marry you,’ Dylan whispered softly to Madison."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "E"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-034",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "swell with pride",
+      "grammar_pattern": "v + prep + np",
+      "headword": "swell",
+      "index_pdf_page": 190,
+      "normalized_expression": "swell with pride",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "D",
+          "text": "As Jack went on stage to receive his gold medal for the judo competition you could see his parents swelling with pride. [looking extremely proud] I was filled with horror when I read the newspaper report of the explosion."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-035",
+      "collocation_type": "noun + verb",
+      "expression": "economy boomed",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "economy boomed",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "B",
+          "text": "The economy boomed in the 1990s. [the economy was very strong] The company has grown and now employs 50 more people than last year."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-036",
+      "collocation_type": "noun + verb",
+      "expression": "companies merged",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "companies merged",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "B",
+          "text": "The two companies merged in 2013 and now form one very large corporation."
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U004-037",
+      "collocation_type": "noun + verb",
+      "expression": "launched the product",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "launched the product",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 16,
+          "printed_page": 12,
+          "section_id": "B",
+          "text": "The company launched the product in 2012. [introduced the product] The price increase poses a problem for us. [is a problem] The internet has created opportunities for our business. [brought new opportunities]"
+        }
+      ],
+      "physical_page": 16,
+      "printed_page": 12,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U004",
+      "unit_number": 4,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U004-4.1",
+        "exercise_number": "4.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 17,
+        "prerequisite_confidence": "high",
+        "printed_page": 13,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U004-007",
+          "COL-ECI-INT-U004-008",
+          "COL-ECI-INT-U004-023",
+          "COL-ECI-INT-U004-025"
+        ],
+        "required_expressions": [
+          "brief chat",
+          "bright colour",
+          "key issue",
+          "major problem"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U004-007",
+            "evidence_source": "answer_key",
+            "expression": "brief chat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-008",
+            "evidence_source": "answer_key",
+            "expression": "bright colour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-023",
+            "evidence_source": "answer_key",
+            "expression": "key issue",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-025",
+            "evidence_source": "answer_key",
+            "expression": "major problem",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U004"
+      },
+      "annotated_content": "1 Come to my office ten minutes before the meeting so we can have …\n2 With her lovely dark hair Ella looks best when she wears …\n3 In your essay on the influence of TV, don’t forget to discuss these …\n4 There is some crime in our town but it isn’t …",
+      "content": "1 Come to my office ten minutes before the meeting so we can have …\n2 With her lovely dark hair Ella looks best when she wears …\n3 In your essay on the influence of TV, don’t forget to discuss these …\n4 There is some crime in our town but it isn’t …",
+      "exercise_id": "EX-ECI-INT-U004-4.1",
+      "exercise_number": "4.1",
+      "hidden_key": true,
+      "instructions": "Complete each sentence with a collocation from A.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 17,
+      "printed_page": 13,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U004"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U004-4.2",
+        "exercise_number": "4.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 17,
+        "prerequisite_confidence": "medium",
+        "printed_page": 13,
+        "referenced_theory_sections": [
+          "B"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U004-016",
+          "COL-ECI-INT-U004-027"
+        ],
+        "required_expressions": [
+          "create opportunities",
+          "pose a problem"
+        ],
+        "required_target_count": 2,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U004-016",
+            "evidence_source": "answer_key",
+            "expression": "create opportunities",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-027",
+            "evidence_source": "answer_key",
+            "expression": "pose a problem",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U004"
+      },
+      "annotated_content": "1 We are going to _introduce_ an exciting new product in June.\n2 The economy _was_ _extremely_ _high_ 30 years ago.\n3 The new university they are planning will _provide_ a lot of job opportunities.\n4 There are always some problems when two companies _join_ _together_ but I think it will be worth it\nin the long run.\n5 The increase in oil prices certainly _creates_ a problem for us.\n6 The company _got_ _bigger_ and has now added children’s clothing to its product range.",
+      "content": "1 We are going to introduce an exciting new product in June.\n2 The economy was extremely high 30 years ago.\n3 The new university they are planning will provide a lot of job opportunities.\n4 There are always some problems when two companies join together but I think it will be worth it\nin the long run.\n5 The increase in oil prices certainly creates a problem for us.\n6 The company got bigger and has now added children’s clothing to its product range.",
+      "exercise_id": "EX-ECI-INT-U004-4.2",
+      "exercise_number": "4.2",
+      "hidden_key": true,
+      "instructions": "Replace the underlined words with a collocating verb from B.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 17,
+      "printed_page": 13,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "introduce",
+        "was",
+        "extremely",
+        "high",
+        "provide",
+        "join",
+        "together",
+        "creates",
+        "got",
+        "bigger"
+      ],
+      "unit_key": "ECI-INT-U004"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U004-4.3",
+        "exercise_number": "4.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 17,
+        "prerequisite_confidence": "high",
+        "printed_page": 13,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U004-002",
+          "COL-ECI-INT-U004-010",
+          "COL-ECI-INT-U004-020",
+          "COL-ECI-INT-U004-026",
+          "COL-ECI-INT-U004-029",
+          "COL-ECI-INT-U004-030",
+          "COL-ECI-INT-U004-034"
+        ],
+        "required_expressions": [
+          "surge of anger",
+          "burst into tears",
+          "filled with horror",
+          "pang of nostalgia",
+          "sense of pride",
+          "well with pride",
+          "swell with pride"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U004-002",
+            "evidence_source": "answer_key",
+            "expression": "surge of anger",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-010",
+            "evidence_source": "answer_key",
+            "expression": "burst into tears",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-020",
+            "evidence_source": "answer_key",
+            "expression": "filled with horror",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-026",
+            "evidence_source": "answer_key",
+            "expression": "pang of nostalgia",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-029",
+            "evidence_source": "answer_key",
+            "expression": "sense of pride",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-030",
+            "evidence_source": "answer_key",
+            "expression": "well with pride",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-034",
+            "evidence_source": "answer_key",
+            "expression": "swell with pride",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U004"
+      },
+      "annotated_content": "anger horror tears nostalgia pride pride\n1 Most older people feel a slight pang of............................................... as they think back on their schooldays.\n2 Grace’s father was filled with............................................... when he saw that she had dyed her beautiful black\nhair blonde.\n3 When Daniel saw how harshly the poor were treated by the wealthy landowners he felt a surge\nof................................................\n4 Swelling with..............................................., Jack watched his daughter pick up her violin and play.\n5 When she saw her exam results, Kate burst into................................................\n6 If people have a sense of............................................... in their town, they are more likely to behave\nwell there.",
+      "content": "anger horror tears nostalgia pride pride\n1 Most older people feel a slight pang of ............................................... as they think back on their schooldays.\n2 Grace’s father was filled with ............................................... when he saw that she had dyed her beautiful black\nhair blonde.\n3 When Daniel saw how harshly the poor were treated by the wealthy landowners he felt a surge\nof ............................................... .\n4 Swelling with ..............................................., Jack watched his daughter pick up her violin and play.\n5 When she saw her exam results, Kate burst into ............................................... .\n6 If people have a sense of ............................................... in their town, they are more likely to behave\nwell there.",
+      "exercise_id": "EX-ECI-INT-U004-4.3",
+      "exercise_number": "4.3",
+      "hidden_key": true,
+      "instructions": "Choose the correct feeling from the box to complete each sentence.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 17,
+      "printed_page": 13,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U004"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U004-4.4",
+        "exercise_number": "4.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 17,
+        "prerequisite_confidence": "high",
+        "printed_page": 13,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U004-003",
+          "COL-ECI-INT-U004-005",
+          "COL-ECI-INT-U004-021",
+          "COL-ECI-INT-U004-022",
+          "COL-ECI-INT-U004-033"
+        ],
+        "required_expressions": [
+          "fully aware",
+          "blissfully unaware",
+          "place gently",
+          "happily married",
+          "whisper softly"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U004-003",
+            "evidence_source": "answer_key",
+            "expression": "fully aware",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "F"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-005",
+            "evidence_source": "answer_key",
+            "expression": "blissfully unaware",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "F"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-021",
+            "evidence_source": "answer_key",
+            "expression": "place gently",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-022",
+            "evidence_source": "answer_key",
+            "expression": "happily married",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "F"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-033",
+            "evidence_source": "answer_key",
+            "expression": "whisper softly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "E"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U004"
+      },
+      "annotated_content": "1 Perhaps it’s a good thing that Liam’s............................................... unaware of what people really think of him.\n2 I am............................................... aware that there will be problems whatever we decide.\n3 Stella smiled............................................... as she watched the children playing happily in the garden.\n4 My grandparents have been............................................... married for 45 years.\n5 Place the glasses............................................... in the box – they’re very fragile.\n6 William whispered............................................... in Anna’s ear that he would always love her.",
+      "content": "1 Perhaps it’s a good thing that Liam’s ............................................... unaware of what people really think of him.\n2 I am ............................................... aware that there will be problems whatever we decide.\n3 Stella smiled ............................................... as she watched the children playing happily in the garden.\n4 My grandparents have been ............................................... married for 45 years.\n5 Place the glasses ............................................... in the box – they’re very fragile.\n6 William whispered ............................................... in Anna’s ear that he would always love her.",
+      "exercise_id": "EX-ECI-INT-U004-4.4",
+      "exercise_number": "4.4",
+      "hidden_key": true,
+      "instructions": "Look at E and F and choose the correct adverb to complete these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 17,
+      "printed_page": 13,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U004"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U004-4.5",
+        "exercise_number": "4.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 17,
+        "prerequisite_confidence": "high",
+        "printed_page": 13,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U004-001",
+          "COL-ECI-INT-U004-004",
+          "COL-ECI-INT-U004-009",
+          "COL-ECI-INT-U004-011",
+          "COL-ECI-INT-U004-012",
+          "COL-ECI-INT-U004-017",
+          "COL-ECI-INT-U004-018",
+          "COL-ECI-INT-U004-019",
+          "COL-ECI-INT-U004-024",
+          "COL-ECI-INT-U004-028"
+        ],
+        "required_expressions": [
+          "acutely embarrassing",
+          "blissfully happy",
+          "burst into song",
+          "tread carefully",
+          "ginger cat",
+          "make a decision",
+          "surge of emotion",
+          "key factor",
+          "roar with laughter",
+          "prices rise"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U004-001",
+            "evidence_source": "prompt",
+            "expression": "acutely embarrassing",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-004",
+            "evidence_source": "prompt",
+            "expression": "blissfully happy",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-009",
+            "evidence_source": "prompt",
+            "expression": "burst into song",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-011",
+            "evidence_source": "prompt",
+            "expression": "tread carefully",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-012",
+            "evidence_source": "prompt",
+            "expression": "ginger cat",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-017",
+            "evidence_source": "prompt",
+            "expression": "make a decision",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-018",
+            "evidence_source": "prompt",
+            "expression": "surge of emotion",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-019",
+            "evidence_source": "prompt",
+            "expression": "key factor",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-024",
+            "evidence_source": "prompt",
+            "expression": "roar with laughter",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U004-028",
+            "evidence_source": "prompt",
+            "expression": "prices rise",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U004"
+      },
+      "annotated_content": "1 make a decision   6 roar with laughter\n2 blissfully happy   7 a key factor\n3 tread carefully   8 prices rise\n4 a surge of emotion   9 a ginger cat\n5 acutely embarrassing   10 burst into song",
+      "content": "1 make a decision   6 roar with laughter\n2 blissfully happy   7 a key factor\n3 tread carefully   8 prices rise\n4 a surge of emotion   9 a ginger cat\n5 acutely embarrassing   10 burst into song",
+      "exercise_id": "EX-ECI-INT-U004-4.5",
+      "exercise_number": "4.5",
+      "hidden_key": true,
+      "instructions": "Which of the sections A–F on the opposite page would each of these collocations fit into?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 17,
+      "printed_page": 13,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U004"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "classification"
+  ],
+  "over_to_you": "Over to you\nMake a page in your vocabulary notebook for each of the types of collocation listed on the\nopposite page.",
+  "physical_pages": [
+    16,
+    17
+  ],
+  "printed_pages": [
+    12,
+    13
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {},
+    "raw_text": "There are many different types of collocation. Here are some examples.\n\nA  Adjectives and nouns\nNotice adjectives that are typically used with particular nouns.\nEmma always wears red or yellow or some other bright colour.\nWe had a brief chat about the exams but didn’t have time to discuss them properly.\nUnemployment is a major problem for the government at the moment.\nImproving the health service is another key issue for government.\n\nB  Nouns and verbs\nNotice how nouns and verbs often go together. The examples below are all to do with economics\nand business.\nThe economy boomed in the 1990s. [the economy was very strong]\nThe company has grown and now employs 50 more people than last year.\nThe company has expanded and now has branches in most major cities.\nThe two companies merged in 2013 and now form one very large corporation.\nThe company launched the product in 2012. [introduced the product]\nThe price increase poses a problem for us. [is a problem]\nThe internet has created opportunities for our business. [brought new opportunities]\n\nC  Noun + noun\nThere are a lot of collocations with the pattern a … of … .\nAs Max read the lies about him, he felt a surge of anger. [literary: a sudden angry feeling]\nEvery parent feels a sense of pride when their child does well or wins something.\nI felt a pang of nostalgia when I saw the old photos of the village where I grew up.\n\nD  Verbs and expressions with prepositions\nSome verbs collocate with particular prepositional expressions.\nAs Jack went on stage to receive his gold medal for the judo competition you could see his parents\nswelling with pride. [looking extremely proud]\nI was filled with horror when I read the newspaper report of the explosion.\nWhen she spilt juice on her new skirt the little girl burst into tears. [suddenly started crying]\n\nE  Verbs and adverbs\nSome verbs have particular adverbs which regularly collocate with them.\nShe pulled steadily on the rope and helped him to safety. [pulled firmly and evenly]\nHe placed the beautiful vase gently on the window ledge.\n‘I love you and want to marry you,’ Dylan whispered softly to Madison.\nShe smiled proudly as she looked at the photos of her new grandson.\n\nF  Adverbs and adjectives\nAdjectives often have particular adverbs which regularly collocate with them.\nThey are happily married.\nI am fully aware that there are serious problems. [I know well]\nHarry was blissfully unaware that he was in danger. [Harry had no idea at all, often used about something\nunpleasant]",
+    "sections": [
+      {
+        "bold_spans": [],
+        "content": "There are many different types of collocation. Here are some examples.",
+        "italic_spans": [],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "bright colour",
+          "brief chat",
+          "major problem",
+          "key issue"
+        ],
+        "content": "Notice adjectives that are typically used with particular nouns.\nEmma always wears red or yellow or some other bright colour.\nWe had a brief chat about the exams but didn’t have time to discuss them properly.\nUnemployment is a major problem for the government at the moment.\nImproving the health service is another key issue for government.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Adjectives and nouns"
+      },
+      {
+        "bold_spans": [
+          "economy boomed",
+          "The company",
+          "grown",
+          "expanded",
+          "companies merged",
+          "launched the product",
+          "poses a problem",
+          "created opportunities"
+        ],
+        "content": "Notice how nouns and verbs often go together. The examples below are all to do with economics\nand business.\nThe economy boomed in the 1990s. [the economy was very strong]\nThe company has grown and now employs 50 more people than last year.\nThe company has expanded and now has branches in most major cities.\nThe two companies merged in 2013 and now form one very large corporation.\nThe company launched the product in 2012. [introduced the product]\nThe price increase poses a problem for us. [is a problem]\nThe internet has created opportunities for our business. [brought new opportunities]",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Nouns and verbs"
+      },
+      {
+        "bold_spans": [
+          "a surge of anger",
+          "a sense of pride",
+          "a pang of nostalgia"
+        ],
+        "content": "There are a lot of collocations with the pattern a … of … .\nAs Max read the lies about him, he felt a surge of anger. [literary: a sudden angry feeling]\nEvery parent feels a sense of pride when their child does well or wins something.\nI felt a pang of nostalgia when I saw the old photos of the village where I grew up.",
+        "italic_spans": [
+          "a … of …"
+        ],
+        "section_id": "C",
+        "title": "Noun + noun"
+      },
+      {
+        "bold_spans": [
+          "swelling with pride",
+          "filled with horror",
+          "burst into tears"
+        ],
+        "content": "Some verbs collocate with particular prepositional expressions.\nAs Jack went on stage to receive his gold medal for the judo competition you could see his parents\nswelling with pride. [looking extremely proud]\nI was filled with horror when I read the newspaper report of the explosion.\nWhen she spilt juice on her new skirt the little girl burst into tears. [suddenly started crying]",
+        "italic_spans": [],
+        "section_id": "D",
+        "title": "Verbs and expressions with prepositions"
+      },
+      {
+        "bold_spans": [
+          "pulled steadily",
+          "placed",
+          "gently",
+          "whispered softly",
+          "smiled proudly"
+        ],
+        "content": "Some verbs have particular adverbs which regularly collocate with them.\nShe pulled steadily on the rope and helped him to safety. [pulled firmly and evenly]\nHe placed the beautiful vase gently on the window ledge.\n‘I love you and want to marry you,’ Dylan whispered softly to Madison.\nShe smiled proudly as she looked at the photos of her new grandson.",
+        "italic_spans": [],
+        "section_id": "E",
+        "title": "Verbs and adverbs"
+      },
+      {
+        "bold_spans": [
+          "happily married",
+          "fully aware",
+          "blissfully unaware"
+        ],
+        "content": "Adjectives often have particular adverbs which regularly collocate with them.\nThey are happily married.\nI am fully aware that there are serious problems. [I know well]\nHarry was blissfully unaware that he was in danger. [Harry had no idea at all, often used about something\nunpleasant]",
+        "italic_spans": [],
+        "section_id": "F",
+        "title": "Adverbs and adjectives"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {},
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Types of collocation",
+  "toc_examples": [],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U004",
+  "unit_number": 4
+}

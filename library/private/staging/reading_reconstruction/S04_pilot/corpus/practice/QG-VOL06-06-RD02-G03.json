@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "8fe0988da2330c695450265df25c2c71a6ac09819fe4502d668155b8919b6172",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [484]}, {\"element\": [485]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL06-06-RD02-G03",
+  "instruction_text": "Questions 23-26 Do the following statements agree with the information given in Reading Passage 2?\nIn boxes 23-26 on your answer sheet, write\nTRUE If the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this",
+  "passage_id": "PASSAGE-VOL06-06-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "true-false-not-given",
+  "shared_options": null,
+  "start_question_number": 23,
+  "word_limit_rule": null
+}

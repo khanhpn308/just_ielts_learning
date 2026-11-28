@@ -1,0 +1,134 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "069c3241b798978a71c079b351529463520b77789f7bd6eecfcd4987cad50403",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:9",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0011"
+    },
+    "card_number": 9,
+    "cue_card_bullet_points": [
+      "Who the person is",
+      "When and how you got to know him/her",
+      "Where he/she takes photos",
+      "And explain how you feel about him/her"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-02",
+        "group_title": "BẠN BÈ & ĐAM MÊ CÁ NHÂN",
+        "sample_codes": [
+          "2.1",
+          "2.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-009",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Why are some people keen on taking photos?",
+      "What kind of photos do people often take?",
+      "Do you think it's OK to take photos everywhere?",
+      "Why do tourists like taking photos while they are travelling?",
+      "Some people don't mind others walking into their shot when they're taking photos. What do you think?"
+    ],
+    "prompt_questions": [
+      "Describe a person you know who really likes taking photos"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-02 (2.1 - Bạn Nam - Mê lịch sử và trồng cây)]\nI am going to talk about my childhood friend, Nam. We have known each other since primary school. Nam is a very interesting guy with a strong passion for history and nature. He loves reading about ancient times and often spends his weekends doing gardening. He grows many beautiful flowers and vegetables in his backyard. Sometimes, when we meet, he talks for hours about a historical event or how to take care of a specific plant. To be honest, I am not really interested in these topics, but I always keep listening. I do this because I respect him and I love seeing his genuine enthusiasm. His hobbies make him a very knowledgeable and calm person. He is a loyal friend that I always treasure.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      11,
+      12
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-009",
+    "target_vocabulary": [
+      "Strong passion",
+      "Genuine enthusiasm",
+      "Knowledgeable",
+      "Loyal",
+      "Engaging",
+      "Creative outlet",
+      "Favorable impression"
+    ],
+    "topic": "Describe a person you know who really likes taking photos"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "aa0b340ae3337f1ea06f176b103a2d7346e064594b82a6f6b71b0d3aa0d9c6f6",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:9",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0011"
+    },
+    "card_number": 9,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-02",
+        "group_title": "BẠN BÈ & ĐAM MÊ CÁ NHÂN",
+        "sample_codes": [
+          "2.1",
+          "2.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-009",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Why are some people keen on taking photos?",
+      "What kind of photos do people often take?",
+      "Do you think it's OK to take photos everywhere?",
+      "Why do tourists like taking photos while they are travelling?",
+      "Some people don't mind others walking into their shot when they're taking photos. What do you think?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      11,
+      12
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-009",
+    "target_vocabulary": [],
+    "topic": "Describe a person you know who really likes taking photos"
+  }
+}

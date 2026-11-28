@@ -1,0 +1,131 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "6b12dc09a720ea87cbc21c55a29d9729533838c65ca9bdb89193f3d382285b98",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:59",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0028"
+    },
+    "card_number": 59,
+    "cue_card_bullet_points": [
+      "Where it is",
+      "What you will do there",
+      "How long you will stay there",
+      "And explain why you would like to visit it"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-03",
+        "group_title": "ĐIỂM ĐẾN LÝ TƯỞNG & BÌNH YÊN",
+        "sample_codes": [
+          "3.1",
+          "3.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-059",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Do people prefer planned travel?",
+      "Why do places with historical attractions develop tourism more aggressively?",
+      "Why do you think people usually travel?",
+      "Why does living in tourist cities experience more noise?"
+    ],
+    "prompt_questions": [
+      "A place you would like to visit in your free time"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-03 (3.1 - Đà Lạt - Điểm đến yên tĩnh, thiên nhiên)]\nI would like to describe a beautiful and quiet place that I highly recommend to everyone, which is Da Lat city. I traveled there last summer with my family. Unlike the noisy and crowded capital, Da Lat has a very peaceful vibe. It is famous for its pine forests, cool weather, and a stunning lake in the center of the city. During my trip, I spent most of my time walking around the lake, enjoying the fresh air and drinking local coffee. It is the perfect place to escape the daily grind. I really loved the serene atmosphere there. If I have free time next year, I will definitely visit this city again to relax and enjoy nature.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      28
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-059",
+    "target_vocabulary": [
+      "Peaceful vibe",
+      "Stunning",
+      "Escape the daily grind",
+      "Serene",
+      "Picturesque",
+      "Refreshed",
+      "Relieve stress",
+      "Must-visit"
+    ],
+    "topic": "A place you would like to visit in your free time"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "e309815cf3ad86e4adb1e2b70b2a1276289f990167e1e2a87fee57b29086f35a",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:59",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0028"
+    },
+    "card_number": 59,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-03",
+        "group_title": "ĐIỂM ĐẾN LÝ TƯỞNG & BÌNH YÊN",
+        "sample_codes": [
+          "3.1",
+          "3.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-059",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Do people prefer planned travel?",
+      "Why do places with historical attractions develop tourism more aggressively?",
+      "Why do you think people usually travel?",
+      "Why does living in tourist cities experience more noise?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      28
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-059",
+    "target_vocabulary": [],
+    "topic": "A place you would like to visit in your free time"
+  }
+}

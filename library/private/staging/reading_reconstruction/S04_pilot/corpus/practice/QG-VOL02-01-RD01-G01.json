@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "01a0739499453d214d9f9577f97643cf3c93996bfaa78dfd7bc3914f2d7fa557",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [2056, 1582, 7437, 2467], \"page\": 20}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 4,
+  "group_id": "QG-VOL02-01-RD01-G01",
+  "instruction_text": "Questions 1-4\nLook at the following statements (Questions 1-4) and the list of people below.\nMatch each statement with the correct person, A-F.\nWrite the correct letter, A-F, in boxes 1-4 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL02-01-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Bill Phillips-Turner"
+    },
+    {
+      "label": "B",
+      "text": "Mike Berwick"
+    },
+    {
+      "label": "C",
+      "text": "Karen Benn"
+    },
+    {
+      "label": "D",
+      "text": "Brian Roberts"
+    },
+    {
+      "label": "E",
+      "text": "Tom Watters"
+    },
+    {
+      "label": "F",
+      "text": "Doug Crees"
+    }
+  ],
+  "start_question_number": 1,
+  "word_limit_rule": null
+}

@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c57e649d08816e6b8065fe0066e57d42a009baa9162067ea9d015c28f6f12313",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 872, 7758, 2142], \"page\": 69}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 6,
+  "group_id": "QG-VOL03-07-RD01-G01",
+  "instruction_text": "Questions 1-6\nLook at the following issues (Questions 1-6) and the list of people and organisations below.\nMatch each issue with the correct person or organization, A-F.\nWrite the correct letter, A-F, in boxes 1-6 on your answer sheet.\nNB You may use any letter more than once.",
+  "passage_id": "PASSAGE-VOL03-07-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Scott Klara"
+    },
+    {
+      "label": "B",
+      "text": "Intergovernmental Panel on Climate Change"
+    },
+    {
+      "label": "C",
+      "text": "International Energy Agency"
+    },
+    {
+      "label": "D",
+      "text": "Klaus Lackner"
+    },
+    {
+      "label": "E",
+      "text": "David Hawkins"
+    },
+    {
+      "label": "F",
+      "text": "World Wide Fund for Nature Australia"
+    }
+  ],
+  "start_question_number": 1,
+  "word_limit_rule": null
+}

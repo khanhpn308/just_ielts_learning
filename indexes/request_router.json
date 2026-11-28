@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.2.0",
   "intents": {
     "START_PRACTICE": {
       "reading": "indexes/skills_index.json",
@@ -58,15 +58,18 @@
       "module_indexes": [
         "indexes/vocabulary_index.json",
         "indexes/collocations_index.json",
-        "indexes/paraphrases_index.json"
+        "indexes/paraphrases_index.json",
+        "indexes/grammar_index.json"
       ],
       "topic_aliases": {
         "Environment": "environment_and_climate"
-      }
+      },
+      "unit_topics": "indexes/unit_topics.json"
     },
     "LEARN_TEXTBOOK_UNIT": {
       "catalog": "curriculum/catalog_units.json",
-      "topics": "curriculum/topics.json"
+      "topics": "curriculum/topics.json",
+      "unit_lookup": "indexes/library_units.json"
     },
     "LEARN_GRAMMAR": {
       "grammar_index": "indexes/grammar_index.json",
@@ -76,7 +79,8 @@
       "protocol": "rules/github-progress-sync.md",
       "curriculum_state": "progress/curriculum.json",
       "vocabulary_journal": "progress/vocabulary.jsonl",
-      "fallback": "ROADMAP.md"
+      "fallback": "ROADMAP.md",
+      "unit_lookup": "indexes/library_units.json"
     },
     "SUBMIT_ANSWERS": {
       "skills": "indexes/skills_index.json",
@@ -86,14 +90,15 @@
     "REVIEW_DUE_VOCABULARY": {
       "legacy_journal": "progress/vocabulary.jsonl",
       "rules": "rules/pedagogy-and-srs.md",
-      "protocol": "rules/github-progress-sync.md"
+      "protocol": "rules/github-progress-sync.md",
+      "vocabulary_index": "indexes/vocabulary_index.json"
     },
     "FLUENCY_ROUTINE": {
       "principles_index": "principles/INDEX.md",
       "skills": "indexes/skills_index.json"
     }
   },
-  "release_version": "1.1.0",
+  "release_version": "1.2.0",
   "routing_rules": "rules/intent-routing.md",
   "commands": {
     "Học từ vựng": {
@@ -166,6 +171,52 @@
     },
     "Luyện Speaking 4/3/2": {
       "intent": "FLUENCY_ROUTINE"
+    },
+    "Học IVU-60 Unit 1": {
+      "intent": "LEARN_TEXTBOOK_UNIT",
+      "source_id": "IVU-60",
+      "unit_key": "IVU-60-U001"
+    },
+    "Học EVU-B2 Unit 14": {
+      "intent": "LEARN_TEXTBOOK_UNIT",
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U014"
+    },
+    "Học chủ đề Environment": {
+      "intent": "LEARN_TOPIC",
+      "topic_id": "environment_and_climate"
+    },
+    "Reading VOL 6 Test 6 Passage 1": {
+      "intent": "START_PRACTICE",
+      "skill": "reading",
+      "volume": "VOL06",
+      "test": 6,
+      "passage": 1
+    },
+    "Listening VOL 9 Test 6": {
+      "intent": "START_PRACTICE",
+      "skill": "listening",
+      "volume": "VOL09",
+      "test": 6
+    },
+    "Luyện Writing Task 2": {
+      "intent": "START_PRACTICE",
+      "skill": "writing",
+      "part": "task-2"
+    },
+    "Luyện Speaking Part 2": {
+      "intent": "START_PRACTICE",
+      "skill": "speaking",
+      "part": "part-2"
     }
+  },
+  "library_retrieval": {
+    "availability": "indexes/availability.json",
+    "dependency_report": "sources/library-integration.md",
+    "deployment_ref": "expand-learning-corpus",
+    "repository": "khanhpn308/just_ielts_learning",
+    "path_base": "repository_root",
+    "feedback_read": "after_relevant_submission_or_explicit_solution_request",
+    "transport": "GitHub exact path at fixed ref, then https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>"
   }
 }

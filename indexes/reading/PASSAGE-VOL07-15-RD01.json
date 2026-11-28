@@ -1,0 +1,252 @@
+{
+  "passage_id": "PASSAGE-VOL07-15-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-15-RD01.json",
+  "title": "Katsushika Hokusai",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-15-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-001.json",
+          "question_id": "Q-VOL07-15-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-001": "REF-PASSAGE-VOL07-15-RD01-SLOT-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-002.json",
+          "question_id": "Q-VOL07-15-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-002": "REF-PASSAGE-VOL07-15-RD01-SLOT-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-003.json",
+          "question_id": "Q-VOL07-15-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-003": "REF-PASSAGE-VOL07-15-RD01-SLOT-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-004.json",
+          "question_id": "Q-VOL07-15-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-004": "REF-PASSAGE-VOL07-15-RD01-SLOT-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-005.json",
+          "question_id": "Q-VOL07-15-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-005": "REF-PASSAGE-VOL07-15-RD01-SLOT-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-006.json",
+          "question_id": "Q-VOL07-15-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-006": "REF-PASSAGE-VOL07-15-RD01-SLOT-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-007.json",
+          "question_id": "Q-VOL07-15-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-007": "REF-PASSAGE-VOL07-15-RD01-SLOT-007"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-15-RD01-G02.json",
+      "context": "Hokusai showed interest in drawing at the age of five and may have been the son of\na 8……. As a teenager, he was apprenticed to a wood-block engraver, and later\nstudied under the Ukiyo-e master Shunshō, producing actor prints of the 9 …………\nDuring his career, Hokusai created a wide variety of works, including landscapes,\nactor prints, and 10 ………… produced for special occasions. He also published\nsketchbooks for amateur artists known as Hokusai 11………. In many of his\nlandscape works, he experimented Western-style colouring and 12………..for a\ntime.Although he worked in different genres, Hokusai also competed with other\nmasters such as 13…………, who was famous for figure prints.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-008.json",
+          "question_id": "Q-VOL07-15-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-008": "REF-PASSAGE-VOL07-15-RD01-SLOT-008"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-008": {
+              "end": 89,
+              "start": 85,
+              "token": "8……."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-009.json",
+          "question_id": "Q-VOL07-15-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-009": "REF-PASSAGE-VOL07-15-RD01-SLOT-009"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-009": {
+              "end": 238,
+              "start": 232,
+              "token": "9 …………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-010.json",
+          "question_id": "Q-VOL07-15-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-010": "REF-PASSAGE-VOL07-15-RD01-SLOT-010"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-010": {
+              "end": 346,
+              "start": 339,
+              "token": "10 …………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-011.json",
+          "question_id": "Q-VOL07-15-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-011": "REF-PASSAGE-VOL07-15-RD01-SLOT-011"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-011": {
+              "end": 452,
+              "start": 446,
+              "token": "11………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-012.json",
+          "question_id": "Q-VOL07-15-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-012": "REF-PASSAGE-VOL07-15-RD01-SLOT-012"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-012": {
+              "end": 536,
+              "start": 529,
+              "token": "12……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-013.json",
+          "question_id": "Q-VOL07-15-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-013": "REF-PASSAGE-VOL07-15-RD01-SLOT-013"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD01-SLOT-013": {
+              "end": 642,
+              "start": 636,
+              "token": "13…………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

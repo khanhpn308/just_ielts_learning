@@ -1,0 +1,70 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5eccac5e2cb458176338f7796c5bf44b2438c48b23a6efe9bf03949c1fbc0504",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1596, 1287, 6862, 1979], \"page\": 43}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 30,
+  "group_id": "QG-VOL02-02-RD03-G01",
+  "instruction_text": "Questions 27 - 30\nComplete the summary using the list of words and phrases, A-H, below.\nWrite the correct letter, A-H, in boxes 27-30 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL02-02-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "summary-completion",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "facial expressions"
+    },
+    {
+      "label": "B",
+      "text": "purposes"
+    },
+    {
+      "label": "C",
+      "text": "printed words"
+    },
+    {
+      "label": "D",
+      "text": "effects"
+    },
+    {
+      "label": "E",
+      "text": "word meanings"
+    },
+    {
+      "label": "F",
+      "text": "gender differences"
+    },
+    {
+      "label": "G",
+      "text": "feelings"
+    },
+    {
+      "label": "H",
+      "text": "characteristics"
+    }
+  ],
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

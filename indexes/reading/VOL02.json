@@ -1,0 +1,73 @@
+{
+  "1": {
+    "test_id": "TEST-IELTS-VOL02-01-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-01-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-01-RD02.json"
+    }
+  },
+  "2": {
+    "test_id": "TEST-IELTS-VOL02-02-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-02-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-02-RD02.json",
+      "3": "indexes/reading/PASSAGE-VOL02-02-RD03.json"
+    }
+  },
+  "3": {
+    "test_id": "TEST-IELTS-VOL02-03-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-03-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-03-RD02.json",
+      "3": "indexes/reading/PASSAGE-VOL02-03-RD03.json"
+    }
+  },
+  "4": {
+    "test_id": "TEST-IELTS-VOL02-04-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-04-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-04-RD02.json",
+      "3": "indexes/reading/PASSAGE-VOL02-04-RD03.json"
+    }
+  },
+  "6": {
+    "test_id": "TEST-IELTS-VOL02-06-ACAD",
+    "passages": {
+      "3": "indexes/reading/PASSAGE-VOL02-06-RD03.json"
+    }
+  },
+  "7": {
+    "test_id": "TEST-IELTS-VOL02-07-ACAD",
+    "passages": {
+      "3": "indexes/reading/PASSAGE-VOL02-07-RD03.json"
+    }
+  },
+  "8": {
+    "test_id": "TEST-IELTS-VOL02-08-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-08-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-08-RD02.json",
+      "3": "indexes/reading/PASSAGE-VOL02-08-RD03.json"
+    }
+  },
+  "9": {
+    "test_id": "TEST-IELTS-VOL02-09-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-09-RD01.json"
+    }
+  },
+  "10": {
+    "test_id": "TEST-IELTS-VOL02-10-ACAD",
+    "passages": {
+      "3": "indexes/reading/PASSAGE-VOL02-10-RD03.json"
+    }
+  },
+  "11": {
+    "test_id": "TEST-IELTS-VOL02-11-ACAD",
+    "passages": {
+      "1": "indexes/reading/PASSAGE-VOL02-11-RD01.json",
+      "2": "indexes/reading/PASSAGE-VOL02-11-RD02.json",
+      "3": "indexes/reading/PASSAGE-VOL02-11-RD03.json"
+    }
+  }
+}

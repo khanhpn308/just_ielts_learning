@@ -1,0 +1,223 @@
+{
+  "passage_id": "PASSAGE-VOL06-06-RD03",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-06-RD03.json",
+  "title": "The long view",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-06-RD03-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-027.json",
+          "question_id": "Q-VOL06-06-RD-027",
+          "numbers": [
+            27
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-027": "SLOT-VOL06-06-RD-027"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-028.json",
+          "question_id": "Q-VOL06-06-RD-028",
+          "numbers": [
+            28
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-028": "SLOT-VOL06-06-RD-028"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-029.json",
+          "question_id": "Q-VOL06-06-RD-029",
+          "numbers": [
+            29
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-029": "SLOT-VOL06-06-RD-029"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-030.json",
+          "question_id": "Q-VOL06-06-RD-030",
+          "numbers": [
+            30
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-030": "SLOT-VOL06-06-RD-030"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-031.json",
+          "question_id": "Q-VOL06-06-RD-031",
+          "numbers": [
+            31
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-031": "SLOT-VOL06-06-RD-031"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-032.json",
+          "question_id": "Q-VOL06-06-RD-032",
+          "numbers": [
+            32
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-032": "SLOT-VOL06-06-RD-032"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-033.json",
+          "question_id": "Q-VOL06-06-RD-033",
+          "numbers": [
+            33
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-033": "SLOT-VOL06-06-RD-033"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-06-RD03-G02.json",
+      "context": "34 A report by Shell considered the impact of various kinds of ………………………. on future lifestyles.\n35 The Scottish parliament has decided to use futurists to advise on ………………………. from Asian and other European countries.\n36 Dr James Canton is similar to other futurists in that he began his career in the ………………………. .\n37 Britain s FCO sometimes studies developments in areas like………………………. beyond 10 years",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-034.json",
+          "question_id": "Q-VOL06-06-RD-034",
+          "numbers": [
+            34
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-034": "SLOT-VOL06-06-RD-034"
+          },
+          "blanks": {
+            "SLOT-VOL06-06-RD-034": {
+              "end": 73,
+              "start": 0,
+              "token": "34 A report by Shell considered the impact of various kinds of ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-035.json",
+          "question_id": "Q-VOL06-06-RD-035",
+          "numbers": [
+            35
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-035": "SLOT-VOL06-06-RD-035"
+          },
+          "blanks": {
+            "SLOT-VOL06-06-RD-035": {
+              "end": 175,
+              "start": 96,
+              "token": "35 The Scottish parliament has decided to use futurists to advise on ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-036.json",
+          "question_id": "Q-VOL06-06-RD-036",
+          "numbers": [
+            36
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-036": "SLOT-VOL06-06-RD-036"
+          },
+          "blanks": {
+            "SLOT-VOL06-06-RD-036": {
+              "end": 311,
+              "start": 217,
+              "token": "36 Dr James Canton is similar to other futurists in that he began his career in the ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-06-RD-037.json",
+          "question_id": "Q-VOL06-06-RD-037",
+          "numbers": [
+            37
+          ],
+          "slots": {
+            "Q-VOL06-06-RD-037": "SLOT-VOL06-06-RD-037"
+          },
+          "blanks": {
+            "SLOT-VOL06-06-RD-037": {
+              "end": 385,
+              "start": 314,
+              "token": "37 Britain s FCO sometimes studies developments in areas like………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    38,
+    39,
+    40
+  ],
+  "practice_slot_count": 11
+}

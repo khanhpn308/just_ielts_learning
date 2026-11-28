@@ -1,0 +1,1825 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U022.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Leisure and lifestyle",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-001",
+      "collocation_type": "noun + noun / compound",
+      "expression": "food additives",
+      "grammar_pattern": "n + n",
+      "headword": "add",
+      "index_pdf_page": 162,
+      "normalized_expression": "food additives",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Liam:   I can’t believe food additives^4 are good for our long-term health."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] substances added to food to improve its taste or appearance or to preserve it"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-002",
+      "collocation_type": "adjective + noun",
+      "expression": "healthy appetite",
+      "grammar_pattern": "adj + n",
+      "headword": "appetite",
+      "index_pdf_page": 163,
+      "normalized_expression": "healthy appetite",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Eva   I know you have a healthy appetite, but you had"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-003",
+      "collocation_type": "verb + noun",
+      "expression": "spoil your appetite",
+      "grammar_pattern": "v + np",
+      "headword": "appetite",
+      "index_pdf_page": 163,
+      "normalized_expression": "spoil your appetite",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Leo   Crisps will only spoil your appetite."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-004",
+      "collocation_type": "noun + noun / compound",
+      "expression": "hearty breakfast",
+      "grammar_pattern": "n + n",
+      "headword": "breakfast",
+      "index_pdf_page": 165,
+      "normalized_expression": "hearty breakfast",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "food, there’s something   a hearty breakfast only three hours ago!"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-005",
+      "collocation_type": "adjective + noun",
+      "expression": "first-time buyer",
+      "grammar_pattern": "adj + n",
+      "headword": "business",
+      "index_pdf_page": 165,
+      "normalized_expression": "first-time buyer",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "Chinese/Mexican/French cooking",
+      "grammar_pattern": "n + n",
+      "headword": "cooking",
+      "index_pdf_page": 168,
+      "normalized_expression": "chinese/mexican/french cooking",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "Chinese/Mexican/French cuisine",
+      "grammar_pattern": "n + n",
+      "headword": "cuisine",
+      "index_pdf_page": 169,
+      "normalized_expression": "chinese/mexican/french cuisine",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-008",
+      "collocation_type": "adjective + noun",
+      "expression": "international cuisine",
+      "grammar_pattern": "adj + n",
+      "headword": "cuisine",
+      "index_pdf_page": 169,
+      "normalized_expression": "international cuisine",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-009",
+      "collocation_type": "adjective + noun",
+      "expression": "decent meal",
+      "grammar_pattern": "adj + n",
+      "headword": "decent",
+      "index_pdf_page": 169,
+      "normalized_expression": "decent meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "I need a decent meal."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-010",
+      "collocation_type": "noun + verb",
+      "expression": "refreshing drink",
+      "grammar_pattern": "n + v",
+      "headword": "drink",
+      "index_pdf_page": 171,
+      "normalized_expression": "refreshing drink",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "And or a substantial^1 meal I could really do with a refreshing drink."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] meals which make you healthy and strong large ^2 unusually large and good large ^2 unusually large and good"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-011",
+      "collocation_type": "noun + verb",
+      "expression": "soft drink",
+      "grammar_pattern": "n + v",
+      "headword": "drink",
+      "index_pdf_page": 171,
+      "normalized_expression": "soft drink",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "for everyone in the Old   how about having a soft drink and a bag of crisps"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-012",
+      "collocation_type": "noun + of + noun",
+      "expression": "dying of hunger",
+      "grammar_pattern": "n + of + n",
+      "headword": "dying",
+      "index_pdf_page": 171,
+      "normalized_expression": "dying of hunger",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "slap-up meal^2, a   Leo   I’m dying of hunger!"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-013",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "turn into a flat",
+      "grammar_pattern": "v + prep + np",
+      "headword": "flat",
+      "index_pdf_page": 173,
+      "normalized_expression": "turn into a flat",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-014",
+      "collocation_type": "noun + noun / compound",
+      "expression": "Chinese/Mexican/French food",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 173,
+      "normalized_expression": "chinese/mexican/french food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "When referring in general to the food of a country or culture we say Chinese/Mexican/French food/cooking/cuisine."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "food poisoning",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 173,
+      "normalized_expression": "food poisoning",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Stella: The restaurant was leaving perishable food^7 lying round outside the fridge, and some people got food poisoning, so the authorities closed it down."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] food which goes bad quickly, e.g. cheese, fish"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-016",
+      "collocation_type": "noun + noun / compound",
+      "expression": "GM food",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 173,
+      "normalized_expression": "gm food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Ryan:   No, and I think processed foods^5 in general are probably bad for us, not to mention GM foods^6!"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] foods which are changed or treated as part of an industrial operation",
+        "[^6] genetically modified foods"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-017",
+      "collocation_type": "adjective + noun",
+      "expression": "home-cooked food",
+      "grammar_pattern": "adj + n",
+      "headword": "food",
+      "index_pdf_page": 173,
+      "normalized_expression": "home-cooked food",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-018",
+      "collocation_type": "adjective + noun",
+      "expression": "international food",
+      "grammar_pattern": "adj + n",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "international food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Common mistakes We say international food/cuisine, NOT world-wide food/cuisine."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-019",
+      "collocation_type": "noun + noun / compound",
+      "expression": "junk food",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "junk food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Tom: Kids eat far too much junk food."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-020",
+      "collocation_type": "adjective + noun",
+      "expression": "organic food",
+      "grammar_pattern": "adj + n",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "organic food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "The fresh produce^2 is excellent, and they have a big organic food section."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-021",
+      "collocation_type": "noun + noun / compound",
+      "expression": "perishable food",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "perishable food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Stella: The restaurant was leaving perishable food^7 lying round outside the fridge, and some people got food poisoning, so the authorities closed it down."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] food which goes bad quickly, e.g. cheese, fish"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-022",
+      "collocation_type": "noun + noun / compound",
+      "expression": "processed food",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "processed food",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Ryan:   No, and I think processed foods^5 in general are probably bad for us, not to mention GM foods^6!"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] foods which are changed or treated as part of an industrial operation",
+        "[^6] genetically modified foods"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-023",
+      "collocation_type": "noun + verb",
+      "expression": "fresh produce",
+      "grammar_pattern": "n + v",
+      "headword": "fresh",
+      "index_pdf_page": 174,
+      "normalized_expression": "fresh produce",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "The fresh produce^2 is excellent, and they have a big organic food section."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-024",
+      "collocation_type": "verb + noun",
+      "expression": "overlook the garden",
+      "grammar_pattern": "v + np",
+      "headword": "game",
+      "index_pdf_page": 174,
+      "normalized_expression": "overlook the garden",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-025",
+      "collocation_type": "noun + noun / compound",
+      "expression": "gourmet meal",
+      "grammar_pattern": "n + n",
+      "headword": "gourmet",
+      "index_pdf_page": 175,
+      "normalized_expression": "gourmet meal",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-026",
+      "collocation_type": "verb + noun",
+      "expression": "have a quick snack",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have a quick snack",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Eva   Let’s find a café and have a quick snack."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-027",
+      "collocation_type": "verb + noun",
+      "expression": "light meal",
+      "grammar_pattern": "v + np",
+      "headword": "light",
+      "index_pdf_page": 179,
+      "normalized_expression": "light meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "OLD PORT Whether it’s a light meal"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-028",
+      "collocation_type": "noun + noun / compound",
+      "expression": "Chinese/Mexican/French meal",
+      "grammar_pattern": "n + n",
+      "headword": "meal",
+      "index_pdf_page": 181,
+      "normalized_expression": "chinese/mexican/french meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "A Chinese/ Mexican/French meal is what you eat in a restaurant."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-029",
+      "collocation_type": "adjective + noun",
+      "expression": "nourishing meal",
+      "grammar_pattern": "adj + n",
+      "headword": "meal",
+      "index_pdf_page": 181,
+      "normalized_expression": "nourishing meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Lucy: Yeah, but it’s hard to get them to eat nourishing meals^1."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] meals which make you healthy and strong large ^2 unusually large and good large ^2 unusually large and good"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-030",
+      "collocation_type": "adjective + noun",
+      "expression": "ready meal",
+      "grammar_pattern": "adj + n",
+      "headword": "meal",
+      "index_pdf_page": 181,
+      "normalized_expression": "ready meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "I actually think their ready meals^3 are good too."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] meals already prepared or which just need to be heated quickly before eating high-quality"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-031",
+      "collocation_type": "adjective + noun",
+      "expression": "slap-up meal",
+      "grammar_pattern": "adj + n",
+      "headword": "meal",
+      "index_pdf_page": 181,
+      "normalized_expression": "slap-up meal",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "slap-up meal^2, a   Leo   I’m dying of hunger!"
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-032",
+      "collocation_type": "adjective + noun",
+      "expression": "substantial meal",
+      "grammar_pattern": "adj + n",
+      "headword": "meal",
+      "index_pdf_page": 181,
+      "normalized_expression": "substantial meal",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-033",
+      "collocation_type": "verb + noun",
+      "expression": "set menu",
+      "grammar_pattern": "v + np",
+      "headword": "memory",
+      "index_pdf_page": 181,
+      "normalized_expression": "set menu",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Look, this restuarant looks good and the set menu is reasonably priced."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-034",
+      "collocation_type": "adverb + adjective",
+      "expression": "reasonably priced",
+      "grammar_pattern": "adv + adj",
+      "headword": "price",
+      "index_pdf_page": 184,
+      "normalized_expression": "reasonably priced",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 52,
+          "printed_page": 48,
+          "section_id": "A",
+          "text": "Look, this restuarant looks good and the set menu is reasonably priced."
+        }
+      ],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U022-035",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "spacious living room",
+      "grammar_pattern": "adj + np",
+      "headword": "spacious",
+      "index_pdf_page": 189,
+      "normalized_expression": "spacious living room",
+      "original_examples": [],
+      "physical_page": 52,
+      "printed_page": 48,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "food_and_lifestyle"
+      ],
+      "unit_key": "ECI-INT-U022",
+      "unit_number": 22,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U022-22.1",
+        "exercise_number": "22.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 53,
+        "prerequisite_confidence": "high",
+        "printed_page": 49,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U022-001",
+          "COL-ECI-INT-U022-019",
+          "COL-ECI-INT-U022-023",
+          "COL-ECI-INT-U022-030",
+          "COL-ECI-INT-U022-033"
+        ],
+        "required_expressions": [
+          "food additives",
+          "junk food",
+          "fresh produce",
+          "ready meal",
+          "set menu"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U022-001",
+            "evidence_source": "answer_key",
+            "expression": "food additives",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-019",
+            "evidence_source": "answer_key",
+            "expression": "junk food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-023",
+            "evidence_source": "answer_key",
+            "expression": "fresh produce",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-030",
+            "evidence_source": "answer_key",
+            "expression": "ready meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-033",
+            "evidence_source": "answer_key",
+            "expression": "set menu",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U022"
+      },
+      "annotated_content": "1 set   additives\n2 food   food\n3 junk   produce\n4 ready   menu\n5 fresh   meals",
+      "content": "1 set   additives\n2 food   food\n3 junk   produce\n4 ready   menu\n5 fresh   meals",
+      "exercise_id": "EX-ECI-INT-U022-22.1",
+      "exercise_number": "22.1",
+      "hidden_key": true,
+      "instructions": "Match the words on the left with their collocations on the right.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 53,
+      "printed_page": 49,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U022"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U022-22.2",
+        "exercise_number": "22.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 53,
+        "prerequisite_confidence": "high",
+        "printed_page": 49,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U022-001",
+          "COL-ECI-INT-U022-019",
+          "COL-ECI-INT-U022-023",
+          "COL-ECI-INT-U022-030",
+          "COL-ECI-INT-U022-033"
+        ],
+        "required_expressions": [
+          "food additives",
+          "junk food",
+          "fresh produce",
+          "ready meal",
+          "set menu"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U022-001",
+            "evidence_source": "answer_key",
+            "expression": "food additives",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-019",
+            "evidence_source": "answer_key",
+            "expression": "junk food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-023",
+            "evidence_source": "answer_key",
+            "expression": "fresh produce",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-030",
+            "evidence_source": "answer_key",
+            "expression": "ready meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-033",
+            "evidence_source": "answer_key",
+            "expression": "set menu",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U022"
+      },
+      "annotated_content": "1   ............................................................................................ such as artificial flavours and colouring can cause allergies.\n2   ............................................................................................ may be unhealthy, but it’s quick and easy and fills you up.\n3 People who don’t have much time to cook often buy............................................................................................ from\nthe supermarket.\n4 It’s always better to buy............................................................................................ instead of canned or frozen foods.\n5 The............................................................................................ is usually cheaper than ordering dishes separately in a\nrestaurant.",
+      "content": "1   .............................................. .............................................. such as artificial flavours and colouring can cause allergies.\n2   .............................................. .............................................. may be unhealthy, but it’s quick and easy and fills you up.\n3 People who don’t have much time to cook often buy .............................................. .............................................. from\nthe supermarket.\n4 It’s always better to buy .............................................. .............................................. instead of canned or frozen foods.\n5 The .............................................. .............................................. is usually cheaper than ordering dishes separately in a\nrestaurant.",
+      "exercise_id": "EX-ECI-INT-U022-22.2",
+      "exercise_number": "22.2",
+      "hidden_key": true,
+      "instructions": "Complete these sentences using the collocations from exercise 22.1 to fill the gaps.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 53,
+      "printed_page": 49,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U022"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U022-22.3",
+        "exercise_number": "22.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 53,
+        "prerequisite_confidence": "high",
+        "printed_page": 49,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U022-002",
+          "COL-ECI-INT-U022-012",
+          "COL-ECI-INT-U022-015",
+          "COL-ECI-INT-U022-020",
+          "COL-ECI-INT-U022-021"
+        ],
+        "required_expressions": [
+          "healthy appetite",
+          "dying of hunger",
+          "food poisoning",
+          "organic food",
+          "perishable food"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U022-002",
+            "evidence_source": "prompt",
+            "expression": "healthy appetite",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-012",
+            "evidence_source": "prompt",
+            "expression": "dying of hunger",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-015",
+            "evidence_source": "prompt",
+            "expression": "food poisoning",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-020",
+            "evidence_source": "prompt",
+            "expression": "organic food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-021",
+            "evidence_source": "prompt",
+            "expression": "perishable food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U022"
+      },
+      "annotated_content": "Logan:   I’ve got some cheese and milk. Is there a fridge here I could put them in?\nConnor:   I feel so hungry! I can’t believe it!\nLayla:   I’ve been sick and my stomach is aching. Must be something I ate.\nMichael: No matter how much I eat, I always want more.\nScarlett: All these vegetables have been grown without any chemicals at all.\nBella:   I always enjoy my food and look forward to it.\nname\n1 Who has organic food?\n2 Who has an insatiable appetite?\n3 Who has perishable food?\n4 Who has a healthy appetite?\n5 Who has food poisoning?\n6 Who is dying of hunger?",
+      "content": "Logan:   I’ve got some cheese and milk. Is there a fridge here I could put them in?\nConnor:   I feel so hungry! I can’t believe it!\nLayla:   I’ve been sick and my stomach is aching. Must be something I ate.\nMichael: No matter how much I eat, I always want more.\nScarlett: All these vegetables have been grown without any chemicals at all.\nBella:   I always enjoy my food and look forward to it.\nname\n1 Who has organic food?\n2 Who has an insatiable appetite?\n3 Who has perishable food?\n4 Who has a healthy appetite?\n5 Who has food poisoning?\n6 Who is dying of hunger?",
+      "exercise_id": "EX-ECI-INT-U022-22.3",
+      "exercise_number": "22.3",
+      "hidden_key": true,
+      "instructions": "Read these remarks by different people, then answer the questions.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 53,
+      "printed_page": 49,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U022"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U022-22.4",
+        "exercise_number": "22.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 53,
+        "prerequisite_confidence": "high",
+        "printed_page": 49,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U022-004",
+          "COL-ECI-INT-U022-009",
+          "COL-ECI-INT-U022-010",
+          "COL-ECI-INT-U022-011",
+          "COL-ECI-INT-U022-017",
+          "COL-ECI-INT-U022-022",
+          "COL-ECI-INT-U022-025",
+          "COL-ECI-INT-U022-027",
+          "COL-ECI-INT-U022-031",
+          "COL-ECI-INT-U022-032",
+          "COL-ECI-INT-U022-034"
+        ],
+        "required_expressions": [
+          "hearty breakfast",
+          "decent meal",
+          "refreshing drink",
+          "soft drink",
+          "home-cooked food",
+          "processed food",
+          "gourmet meal",
+          "light meal",
+          "slap-up meal",
+          "substantial meal",
+          "reasonably priced"
+        ],
+        "required_target_count": 11,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U022-004",
+            "evidence_source": "answer_key",
+            "expression": "hearty breakfast",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-009",
+            "evidence_source": "answer_key",
+            "expression": "decent meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-010",
+            "evidence_source": "answer_key",
+            "expression": "refreshing drink",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-011",
+            "evidence_source": "answer_key",
+            "expression": "soft drink",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-017",
+            "evidence_source": "answer_key",
+            "expression": "home-cooked food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-022",
+            "evidence_source": "answer_key",
+            "expression": "processed food",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-025",
+            "evidence_source": "answer_key",
+            "expression": "gourmet meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-027",
+            "evidence_source": "answer_key",
+            "expression": "light meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-031",
+            "evidence_source": "answer_key",
+            "expression": "slap-up meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-032",
+            "evidence_source": "answer_key",
+            "expression": "substantial meal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U022-034",
+            "evidence_source": "answer_key",
+            "expression": "reasonably priced",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U022"
+      },
+      "annotated_content": "1 _Foods_ _which_ _are_ _changed_ _or_ _treated_ _as_ _part_ _of_ _an_ _industrial_ _operation_ may damage our health in\nthe long term.\n2 Some people always have three _full,_ _satisfying_ _meals_ a day, but I prefer a _large_ _breakfast_ and then\na _small_ _meal_ around midday and a more _sizeable_ _meal_ in the evening.\n3 There are some overpriced restaurants in the city centre, but down at the beach, there are some\nnice, _not_ _too_ _expensively_ _priced_ ones.\n4 On my birthday my parents took me out for a _big,_ _good_ _meal_. They wanted to go for a _very_ _high_\n_quality_ _meal_ but I said I’d prefer something more ordinary.\n5 Iced tea is a _drink_ _that_ _cools_ _you_ _and_ _makes_ _you_ _feel_ _less_ _tired_ on a hot day, and is probably better\nfor you than _non-alcoholic_ _drinks_ such as cola or lemonade.\n6 Let me take you out to dinner on your birthday. Or would you prefer a _meal_ _prepared_ _at_ _home_?\nI could make dinner for you at my place.",
+      "content": "1 Foods which are changed or treated as part of an industrial operation may damage our health in\nthe long term.\n2 Some people always have three full, satisfying meals a day, but I prefer a large breakfast and then\na small meal around midday and a more sizeable meal in the evening.\n3 There are some overpriced restaurants in the city centre, but down at the beach, there are some\nnice, not too expensively priced ones.\n4 On my birthday my parents took me out for a big, good meal. They wanted to go for a very high\nquality meal but I said I’d prefer something more ordinary.\n5 Iced tea is a drink that cools you and makes you feel less tired on a hot day, and is probably better\nfor you than non-alcoholic drinks such as cola or lemonade.\n6 Let me take you out to dinner on your birthday. Or would you prefer a meal prepared at home?\nI could make dinner for you at my place.",
+      "exercise_id": "EX-ECI-INT-U022-22.4",
+      "exercise_number": "22.4",
+      "hidden_key": true,
+      "instructions": "Replace the underlined words with suitable collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 53,
+      "printed_page": 49,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "Foods",
+        "which",
+        "are",
+        "changed",
+        "or",
+        "treated",
+        "as",
+        "part",
+        "of",
+        "an",
+        "industrial",
+        "operation",
+        "full,",
+        "satisfying",
+        "meals",
+        "large",
+        "breakfast",
+        "small",
+        "meal",
+        "sizeable",
+        "meal",
+        "not",
+        "too",
+        "expensively",
+        "priced",
+        "big,",
+        "good",
+        "meal",
+        "very",
+        "high",
+        "quality",
+        "meal",
+        "drink",
+        "that",
+        "cools",
+        "you",
+        "and",
+        "makes",
+        "you",
+        "feel",
+        "less",
+        "tired",
+        "non-alcoholic",
+        "drinks",
+        "meal",
+        "prepared",
+        "at",
+        "home"
+      ],
+      "unit_key": "ECI-INT-U022"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    52,
+    53
+  ],
+  "printed_pages": [
+    48,
+    49
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "meals which make you healthy and strong large ^2 unusually large and good large ^2 unusually large and good",
+      "2": "foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/",
+      "3": "meals already prepared or which just need to be heated quickly before eating high-quality",
+      "4": "substances added to food to improve its taste or appearance or to preserve it",
+      "5": "foods which are changed or treated as part of an industrial operation",
+      "6": "genetically modified foods",
+      "7": "food which goes bad quickly, e.g. cheese, fish"
+    },
+    "raw_text": "A  Talking about types of food\nTom: Kids eat far too much junk food.\nLucy: Yeah, but it’s hard to get them to eat nourishing meals^1. They think they’re boring.\nSergio: Have you tried the new supermarket yet?\nJim: Yes. The fresh produce^2 is excellent, and they have a big organic food section.\nSergio: Mm, yes. I actually think their ready meals^3 are good too.\nLiam:   I can’t believe food additives^4 are good for our long-term health.\nRyan:   No, and I think processed foods^5 in general are probably bad for us, not to mention GM foods^6!\nStella: The restaurant was leaving perishable food^7 lying round outside the fridge, and\nsome people got food poisoning, so the authorities closed it down.\nJaxon: Oh dear.\nb   Eating and drinking\nEva and Leo are in the Old Port restaurant area looking for somewhere to eat.\nOLD PORT\nWhether it’s a light meal\nEva   Let’s find a café and have a quick snack. And\nor a substantial^1 meal\nI could really do with a refreshing drink.\nyou’re looking for,\nwhether you want a\nslap-up meal^2, a   Leo   I’m dying of hunger! I need a decent meal.\ngourmet^3 meal or just\ntasty, home-cooked\nEva   I know you have a healthy appetite, but you had\nfood, there’s something   a hearty breakfast only three hours ago! Well,\nfor everyone in the Old   how about having a soft drink and a bag of crisps\nPort restaurant area.   now, and a proper lunch later?\nEnjoy good food in a\npleasant setting.\nLeo   Crisps will only spoil your appetite. Look,\nthis restuarant looks good and the set menu\nis reasonably priced. Let's go in.\nCommon mistakes\nWe say international food/cuisine, NOT world-wide food/cuisine. A Chinese/ Mexican/French\nmeal is what you eat in a restaurant. When referring in general to the food of a country or culture\nwe say Chinese/Mexican/French food/cooking/cuisine.\n\nFootnotes:\n^1 meals which make you healthy and strong large ^2 unusually large and good large ^2 unusually large and good\n^2 foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/\n^3 meals already prepared or which just need to be heated quickly before eating high-quality\n^4 substances added to food to improve its taste or appearance or to preserve it\n^5 foods which are changed or treated as part of an industrial operation\n^6 genetically modified foods\n^7 food which goes bad quickly, e.g. cheese, fish",
+    "sections": [
+      {
+        "bold_spans": [
+          "junk food",
+          "nourishing meals",
+          "fresh produce",
+          "organic food",
+          "ready meals",
+          "food additives",
+          "processed foods",
+          "GM foods",
+          "perishable food",
+          "food poisoning",
+          "Eating and drinking",
+          "light meal",
+          "Eva",
+          "quick snack",
+          "substantial meal",
+          "refreshing drink",
+          "slap-up meal",
+          "Leo",
+          "dying of hunger",
+          "decent meal",
+          "gourmet meal",
+          "home-cooked",
+          "healthy appetite",
+          "food",
+          "hearty breakfast",
+          "soft drink",
+          "spoil your appetite",
+          "set menu",
+          "reasonably priced",
+          "Common mistakes",
+          "international food/cuisine",
+          "meal",
+          "food/cooking/cuisine"
+        ],
+        "content": "Tom: Kids eat far too much junk food.\nLucy: Yeah, but it’s hard to get them to eat nourishing meals^1. They think they’re boring.\nSergio: Have you tried the new supermarket yet?\nJim: Yes. The fresh produce^2 is excellent, and they have a big organic food section.\nSergio: Mm, yes. I actually think their ready meals^3 are good too.\nLiam:   I can’t believe food additives^4 are good for our long-term health.\nRyan:   No, and I think processed foods^5 in general are probably bad for us, not to mention GM foods^6!\nStella: The restaurant was leaving perishable food^7 lying round outside the fridge, and\nsome people got food poisoning, so the authorities closed it down.\nJaxon: Oh dear.\nb   Eating and drinking\nEva and Leo are in the Old Port restaurant area looking for somewhere to eat.\nOLD PORT\nWhether it’s a light meal\nEva   Let’s find a café and have a quick snack. And\nor a substantial^1 meal\nI could really do with a refreshing drink.\nyou’re looking for,\nwhether you want a\nslap-up meal^2, a   Leo   I’m dying of hunger! I need a decent meal.\ngourmet^3 meal or just\ntasty, home-cooked\nEva   I know you have a healthy appetite, but you had\nfood, there’s something   a hearty breakfast only three hours ago! Well,\nfor everyone in the Old   how about having a soft drink and a bag of crisps\nPort restaurant area.   now, and a proper lunch later?\nEnjoy good food in a\npleasant setting.\nLeo   Crisps will only spoil your appetite. Look,\nthis restuarant looks good and the set menu\nis reasonably priced. Let's go in.\nCommon mistakes\nWe say international food/cuisine, NOT world-wide food/cuisine. A Chinese/ Mexican/French\nmeal is what you eat in a restaurant. When referring in general to the food of a country or culture\nwe say Chinese/Mexican/French food/cooking/cuisine.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Talking about types of food"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "meals which make you healthy and strong large ^2 unusually large and good large ^2 unusually large and good",
+      "2": "foods produced from farming, e.g. dairy produce, agricultural produce; pronounced /'prɒdjuːs/",
+      "3": "meals already prepared or which just need to be heated quickly before eating high-quality",
+      "4": "substances added to food to improve its taste or appearance or to preserve it",
+      "5": "foods which are changed or treated as part of an industrial operation",
+      "6": "genetically modified foods",
+      "7": "food which goes bad quickly, e.g. cheese, fish"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Eating and drinking OLD PORT",
+  "toc_examples": [
+    "nourishing meal",
+    "spoil your appetite",
+    "dying of hunger"
+  ],
+  "topics": [
+    "food_and_lifestyle"
+  ],
+  "unit_key": "ECI-INT-U022",
+  "unit_number": 22
+}

@@ -1,0 +1,900 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U005.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    18
+  ],
+  "exercises": [
+    {
+      "content": "Ireland Iceland Thailand Latvia Israel Switzerland China Pakistan\nTurkey Arabia Brazil the Netherlands Korea Denmark\n-(i) an -ic -ish -i -ese (other)\nLatvian Irish",
+      "exercise_id": "EX-EVU-B2-U005-5.1",
+      "exercise_number": "5.1",
+      "hidden_key": true,
+      "instructions": "Write the related adjectives in the correct columns.",
+      "physical_page": 18,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U005",
+      "visual_dependency": false
+    },
+    {
+      "content": "c\n1 Sweden a the Middle East\n2 Cambodia b Southern Africa\n3 Nicaragua c Scandinavia\n4 Tunisia d East Asia\n5 Saudi Arabia e Central America\n6 Botswana f North Africa",
+      "exercise_id": "EX-EVU-B2-U005-5.2",
+      "exercise_number": "5.2",
+      "hidden_key": true,
+      "instructions": "Match the countries with their world regions.",
+      "physical_page": 18,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U005",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 2 3\nNew James Bond BRITAIN’S HAVE HIGHEST MALTISH PRIME MINISTER\nto be played by a TAX RATE IN EUROPE\nVISITS WASHINGTON\nSwedish!\nSwede\n4 5\nPolice arrest Danish Iraqian delegation\non smuggling charge meets Pakistanian\nPresident",
+      "exercise_id": "EX-EVU-B2-U005-5.3",
+      "exercise_number": "5.3",
+      "hidden_key": true,
+      "instructions": "Correct the mistakes in these newspaper headlines.",
+      "physical_page": 18,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U005",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 Argentinian sportsman or woman? Lionel Messi 5 Italian opera singer?\n2 Spanish actor? 6 Irish rock-music band?\n3 South African political leader? 7 American golfer?\n4 Australian singer?",
+      "exercise_id": "EX-EVU-B2-U005-5.4",
+      "exercise_number": "5.4",
+      "hidden_key": true,
+      "instructions": "Famous names. Can you name a famous …",
+      "physical_page": 18,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U005",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Complete the sentences so that they are true for you.\n1 I am . (nationality)\n2 My first language is .\n3 I speak (number) language(s) fluently, so I am .\n4 My ethnic/ regional group is .\n5 I have visited these countries: .\n6 I would like to travel to .\n7 One language I would like to learn is .\n8 I’ve never been to these two countries: and .",
+  "physical_pages": [
+    17,
+    18
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Using ‘the’\nMost names of countries are used without ‘the’, but some countries and other names have ‘the’\nbefore them, e.g. the United States/ the US(A), the United Kingdom/ the UK, the Netherlands,\nthe Philippines, the United Arab Emirates/ the UAE, the European Union/ the EU, the\nCommonwealth.\n\nB Adjectives referring to people, countries and languages\nWith -ish: British Irish Flemish Polish Danish Turkish Spanish\nWith -(i) an: Canadian Brazilian Latvian Korean Russian Australian\nWith -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese\nWith -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi\nWith -ic: Icelandic Arabic Slavonic\nSome adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.\n\nC Nationalities\nSome nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a\nTurk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as\na noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African,\na European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt,\nuse them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.\n\nD World regions\nThe Arctic\nScandinavia\nAsia\nNorth America\nEurope\nThe Mediterranean\nNorth Africa The Far East\nThe Caribbean The Middle\nCentral East East Asia The Pacic\nAmerica\nThe Atlantic\nThe Indian Ocean\nSouth America\nSouthern Africa Australia\nThe Antarctic\nAntarctica\nE Regional groups and ethnic groups\nPeople belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin\nAmerican, North African, Scandinavian, Southern African, European, Arabic. These can be used\nas countable nouns or as adjectives.\nMany Europeans enjoy travelling to the Far East to experience Asian cultures.\nArabic culture extends across a vast region of North Africa and the Middle East.\nPeople speak dialects as well as languages. Everyone has a native language or first language\n(sometimes called mother tongue); many have second and third languages. Some people are\nexpert in more than one language and are bilingual or multilingual. People who only know one\nlanguage are monolingual.",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "Most names of countries are used without ‘the’, but some countries and other names have ‘the’\nbefore them, e.g. the United States/ the US(A), the United Kingdom/ the UK, the Netherlands,\nthe Philippines, the United Arab Emirates/ the UAE, the European Union/ the EU, the\nCommonwealth.",
+        "examples": [
+          "before them, e.g. the United States/ the US(A), the United Kingdom/ the UK, the Netherlands,"
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Using ‘the’",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [],
+        "warnings": []
+      },
+      {
+        "content": "With -ish: British Irish Flemish Polish Danish Turkish Spanish\nWith -(i) an: Canadian Brazilian Latvian Korean Russian Australian\nWith -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese\nWith -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi\nWith -ic: Icelandic Arabic Slavonic\nSome adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+        "examples": [
+          "Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Adjectives referring to people, countries and languages",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "With -ish: British Irish Flemish Polish Danish Turkish Spanish With -(i) an: Canadian Brazilian Latvian Korean Russian Australian With -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese With -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi",
+            "expression": "-ish",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ish: British Irish Flemish Polish Danish Turkish Spanish With -(i) an: Canadian Brazilian Latvian Korean Russian Australian With -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese With -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi",
+            "expression": "-(i) an",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ish: British Irish Flemish Polish Danish Turkish Spanish With -(i) an: Canadian Brazilian Latvian Korean Russian Australian With -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese With -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi",
+            "expression": "-ese",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ish: British Irish Flemish Polish Danish Turkish Spanish With -(i) an: Canadian Brazilian Latvian Korean Russian Australian With -ese: Japanese Chinese Vietnamese Portuguese Maltese Taiwanese With -i: Israeli Iraqi Kuwaiti Pakistani Yemeni Bangladeshi",
+            "expression": "-i",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "-ic",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "Swiss",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "Thai",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "Greek",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "Dutch",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "With -ic: Icelandic Arabic Slavonic Some adjectives are worth learning separately, e.g. Swiss, Thai, Greek, Dutch, Cypriot.",
+            "expression": "Cypriot",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a\nTurk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as\na noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African,\na European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt,\nuse them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+        "examples": [
+          "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a",
+          "a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African,",
+          "use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Nationalities",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Finn",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Swede",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Turk",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Spaniard",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Dane",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Briton",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "an Arab",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Pole",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a German",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "an Italian",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Belgian",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Catalan",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Greek",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "an African",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a European",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a Dutch man",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "a French woman",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "an Irish person",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Some nationalities and cultural identities have nouns for referring to people, e.g. a Finn, a Swede, a Turk, a Spaniard, a Dane, a Briton, an Arab, a Pole. For most nationalities we can use the adjective as a noun, e.g. a German, an Italian, a Belgian, a Catalan, a Greek, an African, a European. Some need woman/ man/ person added to them (you can’t say ‘a Dutch’), so if in doubt, use them, e.g. a Dutch man, a French woman, an Irish person, an Icelandic man.",
+            "expression": "an Icelandic man",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "The Arctic\nScandinavia\nAsia\nNorth America\nEurope\nThe Mediterranean\nNorth Africa The Far East\nThe Caribbean The Middle\nCentral East East Asia The Pacic\nAmerica\nThe Atlantic\nThe Indian Ocean\nSouth America\nSouthern Africa Australia\nThe Antarctic\nAntarctica\nE Regional groups and ethnic groups\nPeople belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin\nAmerican, North African, Scandinavian, Southern African, European, Arabic. These can be used\nas countable nouns or as adjectives.\nMany Europeans enjoy travelling to the Far East to experience Asian cultures.\nArabic culture extends across a vast region of North Africa and the Middle East.\nPeople speak dialects as well as languages. Everyone has a native language or first language\n(sometimes called mother tongue); many have second and third languages. Some people are\nexpert in more than one language and are bilingual or multilingual. People who only know one\nlanguage are monolingual.",
+        "examples": [
+          "as countable nouns or as adjectives.",
+          "Many Europeans enjoy travelling to the Far East to experience Asian cultures.",
+          "Arabic culture extends across a vast region of North Africa and the Middle East."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "D",
+        "semantic_distinctions": [],
+        "title": "World regions",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "ethnic groups",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "regional groups",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "African-Caribbean",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "Asian",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "American",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "North African",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "Scandinavian",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "Southern African",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "European",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People belong to ethnic groups and regional groups such as African-Caribbean, Asian, Latin American, North African, Scandinavian, Southern African, European, Arabic. These can be used as countable nouns or as adjectives.",
+            "expression": "Arabic",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "Many Europeans enjoy travelling to the Far East to experience Asian cultures.",
+            "expression": "Europeans",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "dialects",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "native language",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "first language",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "mother tongue",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "second",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "third languages",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "bilingual",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "multilingual",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          },
+          {
+            "example": "People speak dialects as well as languages. Everyone has a native language or first language (sometimes called mother tongue); many have second and third languages. Some people are expert in more than one language and are bilingual or multilingual. People who only know one language are monolingual.",
+            "expression": "monolingual",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 17,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U005"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    17
+  ],
+  "title": "Countries, nationalities and languages",
+  "topics": [
+    "government_and_politics",
+    "people_and_relationships"
+  ],
+  "unit_key": "EVU-B2-U005",
+  "unit_number": 5,
+  "visual_dependency_notes": []
+}

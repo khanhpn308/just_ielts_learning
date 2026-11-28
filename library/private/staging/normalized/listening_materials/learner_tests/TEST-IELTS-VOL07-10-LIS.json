@@ -1,0 +1,672 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL07-10-FULL",
+      "duration_sec": 1581.667,
+      "file_path": "private/raw/VOL 7/LISTENING/AUDIO/VOL 7 TEST 10.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL07-10-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL07-10-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the form below. Write ONE WORD AND/OR NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ddress: 15 Hill Street",
+            "B": "uilding Work",
+            "C": "ontact information"
+          },
+          "prompt_text": "1 Write ONE WORD AND/OR NUMBER for each answer.",
+          "question_id": "Q-VOL07-10-LS-001",
+          "question_number": 1,
+          "question_type": "multiple-choice-single",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "the kitchen is too hot – fit a 2...........",
+          "question_id": "Q-VOL07-10-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "o  put in a 3......... on the back wall",
+          "question_id": "Q-VOL07-10-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "o  decide the 4......... of the small tiles later",
+          "question_id": "Q-VOL07-10-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "o  put a higher 5.......... in the garden",
+          "question_id": "Q-VOL07-10-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "o  put a new 6............ on the garage door",
+          "question_id": "Q-VOL07-10-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "o  fix the roof – it was damaged by a 7..............",
+          "question_id": "Q-VOL07-10-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "o  fit a new rain gutter made of 8...........",
+          "question_id": "Q-VOL07-10-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "o  start date: 9...........",
+          "question_id": "Q-VOL07-10-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "o  security code: 10..........",
+          "question_id": "Q-VOL07-10-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL07-10-LS01",
+      "section_number": 1,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 10 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-10-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL07-10-LS-G02",
+          "instruction_text": "Questions 11–14 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL07-10-LS-G03",
+          "instruction_text": "Questions 15–20 Which information is given about each of the following facilities at the",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "only at weekends"
+            },
+            {
+              "label": "B",
+              "text": "voluntary donation expected"
+            },
+            {
+              "label": "C",
+              "text": "not yet available"
+            },
+            {
+              "label": "D",
+              "text": "help from guests requested"
+            },
+            {
+              "label": "E",
+              "text": "provided free"
+            },
+            {
+              "label": "F",
+              "text": "advance booking required"
+            },
+            {
+              "label": "G",
+              "text": "new equipment"
+            },
+            {
+              "label": "H",
+              "text": "available on first-come-first-served basic"
+            },
+            {
+              "label": "I",
+              "text": "special rate for children"
+            }
+          ],
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "provide secure parking facilities from cars.",
+            "B": "are within easy access from public roads.",
+            "C": "have a regular shuttle bus service."
+          },
+          "prompt_text": "11 All entry points along the trail",
+          "question_id": "Q-VOL07-10-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "electric recharge points",
+            "B": "picnic areas",
+            "C": "maps and other information"
+          },
+          "prompt_text": "12 Which facilities at the trail rest stations has been added as a result of a user survey?",
+          "question_id": "Q-VOL07-10-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "see many different plants.",
+            "B": "enjoy spectacular scenic views.",
+            "C": "identify a wide range of birds."
+          },
+          "prompt_text": "13 On the Red Rock Walk, hikers are easily able to",
+          "question_id": "Q-VOL07-10-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "There are not many other walkers in the area.",
+            "B": "The area does not get much ice and snow.",
+            "C": "It may not be possible to use this section of the trail."
+          },
+          "prompt_text": "14 What does the speaker say about the River Walk in wintertime?",
+          "question_id": "Q-VOL07-10-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "dormitory beds 15........",
+          "question_id": "Q-VOL07-10-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "family rooms 16........",
+          "question_id": "Q-VOL07-10-LS-016",
+          "question_number": 16,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "clothes washing 17...........",
+          "question_id": "Q-VOL07-10-LS-017",
+          "question_number": 17,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "meals 18..........",
+          "question_id": "Q-VOL07-10-LS-018",
+          "question_number": 18,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "hot showers 19..........",
+          "question_id": "Q-VOL07-10-LS-019",
+          "question_number": 19,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": {
+            "A": "only at weekends",
+            "B": "voluntary donation expected",
+            "C": "not yet available",
+            "D": "help from guests requested",
+            "E": "provided free",
+            "F": "advance booking required",
+            "G": "new equipment",
+            "H": "available on first-come-first-served basic",
+            "I": "special rate for children"
+          },
+          "prompt_text": "bicycle rental 20.............",
+          "question_id": "Q-VOL07-10-LS-020",
+          "question_number": 20,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-10-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 10 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-10-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL07-10-LS-G04",
+          "instruction_text": "Questions 21–25 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL07-10-LS-G05",
+          "instruction_text": "Questions 26–30 What action do Pam and Jason agree to take for each of the following",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "maximizing profits",
+            "B": "minimizing environmental damage",
+            "C": "meeting legal requirements"
+          },
+          "prompt_text": "21 What do Pam and Jason primarily hope to learn more about from their project?",
+          "question_id": "Q-VOL07-10-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "providing information about contents",
+            "B": "extending the useful life of products",
+            "C": "reducing excess waste from packaging"
+          },
+          "prompt_text": "22 Which issue about packaging do Pam and Jason feel is most important to food shoppers today?",
+          "question_id": "Q-VOL07-10-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They are the subjects of previously published studies.",
+            "B": "They are the most profitable food retail businesses.",
+            "C": "They will offer good opportunities for interviews."
+          },
+          "prompt_text": "23 Why have Pam and Jason decided to concentrate specifically on large supermarkets?",
+          "question_id": "Q-VOL07-10-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "its range of nationalities",
+            "B": "its high education level",
+            "C": "its young age"
+          },
+          "prompt_text": "24 The professor says that the local population has unusual food- shopping habits because of",
+          "question_id": "Q-VOL07-10-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "taste",
+            "B": "price",
+            "C": "health benefits"
+          },
+          "prompt_text": "25 According to the literature, what influences food shoppers most?",
+          "question_id": "Q-VOL07-10-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": null,
+          "prompt_text": "the number of different designs offered 26...........",
+          "question_id": "Q-VOL07-10-LS-026",
+          "question_number": 26,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": null,
+          "prompt_text": "the sample size of students 27...........",
+          "question_id": "Q-VOL07-10-LS-027",
+          "question_number": 27,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": null,
+          "prompt_text": "how to display the packages 28..........",
+          "question_id": "Q-VOL07-10-LS-028",
+          "question_number": 28,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": null,
+          "prompt_text": "finding the reasons for students' choices 29...........",
+          "question_id": "Q-VOL07-10-LS-029",
+          "question_number": 29,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": null,
+          "prompt_text": "analysis of data collected 30...........",
+          "question_id": "Q-VOL07-10-LS-030",
+          "question_number": 30,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-10-LS03",
+      "section_number": 3,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 10 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-10-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL07-10-LS-G06",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "create and use 31............ .",
+          "question_id": "Q-VOL07-10-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "Computer will be seen as being 32........... .",
+          "question_id": "Q-VOL07-10-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "Research will become much more 33............... , and also more",
+          "question_id": "Q-VOL07-10-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "practical since more 34............... will be working in the field.",
+          "question_id": "Q-VOL07-10-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "the 35........... .",
+          "question_id": "Q-VOL07-10-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "the 36............. of elderly people’s lives.",
+          "question_id": "Q-VOL07-10-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "be affected by a 37............. .",
+          "question_id": "Q-VOL07-10-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "The approach to treatment will be on an increasingly 38........... basis.",
+          "question_id": "Q-VOL07-10-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "of 39.......... in East Africa.",
+          "question_id": "Q-VOL07-10-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "the 40............ .",
+          "question_id": "Q-VOL07-10-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL07-10-LS04",
+      "section_number": 4,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 10 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL07-10-LIS",
+  "test_number": 10,
+  "title": "IELTS VOL 7 Listening Test 10",
+  "track": "academic",
+  "volume": "VOL 7"
+}

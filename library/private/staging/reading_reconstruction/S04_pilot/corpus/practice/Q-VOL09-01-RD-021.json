@@ -1,0 +1,44 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "db6f0997e13d2dc1815ed3386265451d6f2e44c10f1e53cef7db6fcdae1f2807",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [82]}]",
+    "relative_path": "private/raw/VOL 9/reading/FULL READING VOL 9.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-c54188920e98",
+    "source_legacy_id": "SRC-203",
+    "source_sha256": "c1f5b5c167f121a731594784ea2c58d257dca7e3967919cdbd00af575b67ea7f",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL09-01-RD02-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "There is no record of the names of the coin makers.",
+    "B": "Coins were not popular as payment for traded objects.",
+    "C": "Coins with the same design often looked quite different.",
+    "D": "Greek coins were more beautiful in design than Roman coins.",
+    "E": "At times, too many coins were produced in Greece."
+  },
+  "passage_id": "PASSAGE-VOL09-01-RD02",
+  "prompt_text": "21-22 Which TWO of these comments about ancient coins are made by the writer of the text?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL09-01-RD-021",
+  "question_number": 21,
+  "question_type": "multiple-choice-multi"
+}

@@ -1,0 +1,264 @@
+{
+  "passage_id": "PASSAGE-VOL03-10-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-10-RD01.json",
+  "title": "A Brief History of Humans and Food",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-10-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-001.json",
+          "question_id": "Q-VOL03-10-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-001": "SLOT-VOL03-10-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-002.json",
+          "question_id": "Q-VOL03-10-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-002": "SLOT-VOL03-10-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-003.json",
+          "question_id": "Q-VOL03-10-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-003": "SLOT-VOL03-10-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-004.json",
+          "question_id": "Q-VOL03-10-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-004": "SLOT-VOL03-10-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-005.json",
+          "question_id": "Q-VOL03-10-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-005": "SLOT-VOL03-10-RD01-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-10-RD01-G02.json",
+      "context": "The development of agriculture and food preservation The changes agriculture brought about were: • the development of equipment and larger 6 .................... • the ability to keep 7 .................... as writing developed • the setting up of organised government Food preservation • early methods of food preservation included: smoking, drying and combining food with acid or 8 .................... • canning - Nicholas Appert put food into containers made of 9 .................... - Appert’s method resulted in preserved food that had the same taste and 10 .................... as fresh food - Peter Durand introduced cans which had the advantage of being 11 .................... and hard to break - in 1855, the metal can opener replaced the 12 .................... which had been used with a hammer to open cans - some food was still found to be edible after more than a hundred years, e.g. an old can of 13 .................... • freezing",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-006.json",
+          "question_id": "Q-VOL03-10-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-006": "SLOT-VOL03-10-RD01-006"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-006": {
+              "end": 161,
+              "start": 139,
+              "token": "6 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-007.json",
+          "question_id": "Q-VOL03-10-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-007": "SLOT-VOL03-10-RD01-007"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-007": {
+              "end": 206,
+              "start": 184,
+              "token": "7 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-008.json",
+          "question_id": "Q-VOL03-10-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-008": "SLOT-VOL03-10-RD01-008"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-008": {
+              "end": 404,
+              "start": 382,
+              "token": "8 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-009.json",
+          "question_id": "Q-VOL03-10-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-009": "SLOT-VOL03-10-RD01-009"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-009": {
+              "end": 488,
+              "start": 466,
+              "token": "9 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-010.json",
+          "question_id": "Q-VOL03-10-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-010": "SLOT-VOL03-10-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-010": {
+              "end": 585,
+              "start": 562,
+              "token": "10 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-011.json",
+          "question_id": "Q-VOL03-10-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-011": "SLOT-VOL03-10-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-011": {
+              "end": 687,
+              "start": 664,
+              "token": "11 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-012.json",
+          "question_id": "Q-VOL03-10-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-012": "SLOT-VOL03-10-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-012": {
+              "end": 774,
+              "start": 751,
+              "token": "12 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-10-RD-013.json",
+          "question_id": "Q-VOL03-10-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL03-10-RD-013": "SLOT-VOL03-10-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL03-10-RD01-013": {
+              "end": 938,
+              "start": 915,
+              "token": "13 ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

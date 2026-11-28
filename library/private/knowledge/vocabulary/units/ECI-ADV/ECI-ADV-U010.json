@@ -1,0 +1,1700 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U010.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Varieties of collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-001",
+      "collocation_type": "collocational phrase",
+      "expression": "abide by a decision",
+      "grammar_pattern": "multiword phrase",
+      "headword": "abide",
+      "index_pdf_page": 164,
+      "normalized_expression": "abide by a decision",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-002",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "act on a tip-off",
+      "grammar_pattern": "v + prep + np",
+      "headword": "act on",
+      "index_pdf_page": 164,
+      "normalized_expression": "act on a tip-off",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "A",
+          "text": "The Education Commission has been asked by the government to come up with an alternative to the The police, acting on a tip-off ^3, arrested present schools examination system."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a secret warning"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-003",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "jot down an address",
+      "grammar_pattern": "v + prep + np",
+      "headword": "address",
+      "index_pdf_page": 164,
+      "normalized_expression": "jot down an address",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "jot down an address / a phone number / a room number [write down quickly] Can I jot down your email address?"
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-004",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "adhere to beliefs",
+      "grammar_pattern": "v + prep + np",
+      "headword": "adhere",
+      "index_pdf_page": 164,
+      "normalized_expression": "adhere to beliefs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "adhere to principles / beliefs / ideals / a philosophy [formal: continue to maintain a belief] It’s difficult to adhere to one’s beliefs when one is being constantly attacked."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-005",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "adhere to ideals",
+      "grammar_pattern": "v + prep + np",
+      "headword": "adhere",
+      "index_pdf_page": 164,
+      "normalized_expression": "adhere to ideals",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-006",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "adhere to a philosophy",
+      "grammar_pattern": "v + prep + np",
+      "headword": "adhere",
+      "index_pdf_page": 164,
+      "normalized_expression": "adhere to a philosophy",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "adhere to principles",
+      "grammar_pattern": "v + prep + np",
+      "headword": "adhere",
+      "index_pdf_page": 164,
+      "normalized_expression": "adhere to principles",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "adhere to principles / beliefs / ideals / a philosophy [formal: continue to maintain a belief] It’s difficult to adhere to one’s beliefs when one is being constantly attacked."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-008",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "come up with an alternative",
+      "grammar_pattern": "v + prep + np",
+      "headword": "alternative",
+      "index_pdf_page": 164,
+      "normalized_expression": "come up with an alternative",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "A",
+          "text": "The Education Commission has been asked by the government to come up with an alternative to the The police, acting on a tip-off ^3, arrested present schools examination system."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a secret warning"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-009",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "work up an appetite",
+      "grammar_pattern": "v + prep + np",
+      "headword": "appear",
+      "index_pdf_page": 164,
+      "normalized_expression": "work up an appetite",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: Yes, it certainly helps to work up an appetite."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-010",
+      "collocation_type": "collocational phrase",
+      "expression": "soak up the atmosphere",
+      "grammar_pattern": "multiword phrase",
+      "headword": "atmosphere",
+      "index_pdf_page": 165,
+      "normalized_expression": "soak up the atmosphere",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: Yes, it was nice to just sit there soaking up the atmosphere."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": [
+        "[Note] Note how B uses a collocation with a phrasal verb to repeat A’s ideas. A:   It was great just sitting in the sunshine and enjoying the feel of the place, wasn’t it? B: Yes, it was nice to just sit there soaking up the atmosphere. A:   I think we should both arrange our work schedules so"
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-011",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "burst into tears",
+      "grammar_pattern": "v + prep + np",
+      "headword": "burst",
+      "index_pdf_page": 166,
+      "normalized_expression": "burst into tears",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "burst into laughter/tears [suddenly start to laugh/cry] When she saw the damage the floods had done to her house, she burst into tears."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-012",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "come down heavily on",
+      "grammar_pattern": "v + prep + np",
+      "headword": "come down",
+      "index_pdf_page": 167,
+      "normalized_expression": "come down heavily on",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-013",
+      "collocation_type": "collocational phrase",
+      "expression": "dip into funds",
+      "grammar_pattern": "multiword phrase",
+      "headword": "dip",
+      "index_pdf_page": 170,
+      "normalized_expression": "dip into funds",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "dip into savings/funds [spend part of some money which was being saved] The club had to dip into their emergency funds to pay for the repairs to the roof."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-014",
+      "collocation_type": "collocational phrase",
+      "expression": "dip into savings",
+      "grammar_pattern": "multiword phrase",
+      "headword": "dip",
+      "index_pdf_page": 170,
+      "normalized_expression": "dip into savings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "dip into savings/funds [spend part of some money which was being saved] The club had to dip into their emergency funds to pay for the repairs to the roof."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-015",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "file for divorce",
+      "grammar_pattern": "v + prep + np",
+      "headword": "divorce",
+      "index_pdf_page": 170,
+      "normalized_expression": "file for divorce",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "A",
+          "text": "Hollywood star Glenda Nixon has filed for divorce^4."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] made an official request for a divorce"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-016",
+      "collocation_type": "collocational phrase",
+      "expression": "dip into emergency funds",
+      "grammar_pattern": "multiword phrase",
+      "headword": "emergency",
+      "index_pdf_page": 171,
+      "normalized_expression": "dip into emergency funds",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "dip into savings/funds [spend part of some money which was being saved] The club had to dip into their emergency funds to pay for the repairs to the roof."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-017",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "live up to expectations",
+      "grammar_pattern": "v + prep + np",
+      "headword": "exhaustive",
+      "index_pdf_page": 172,
+      "normalized_expression": "live up to expectations",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: No, it didn’t live up to my expectations either."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "fit in with plans",
+      "grammar_pattern": "v + prep + np",
+      "headword": "fit",
+      "index_pdf_page": 172,
+      "normalized_expression": "fit in with plans",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: Yes, that would fit in perfectly with my plans too."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "free up time",
+      "grammar_pattern": "v + prep + np",
+      "headword": "free",
+      "index_pdf_page": 173,
+      "normalized_expression": "free up time",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B:   Yes, I’ll try to free up some time so we can go away together."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-020",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "see off an intruder",
+      "grammar_pattern": "v + prep + np",
+      "headword": "introduce",
+      "index_pdf_page": 176,
+      "normalized_expression": "see off an intruder",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "see off an intruder/opponent [get rid of, defeat] He’s a tough guy."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-021",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "jot down a phone number",
+      "grammar_pattern": "v + prep + np",
+      "headword": "jot down",
+      "index_pdf_page": 176,
+      "normalized_expression": "jot down a phone number",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-022",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "jot down a room number",
+      "grammar_pattern": "v + prep + np",
+      "headword": "jot down",
+      "index_pdf_page": 176,
+      "normalized_expression": "jot down a room number",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-023",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "keep up a foreign language",
+      "grammar_pattern": "v + prep + np",
+      "headword": "keep up",
+      "index_pdf_page": 177,
+      "normalized_expression": "keep up a foreign language",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-024",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "burst into laughter",
+      "grammar_pattern": "v + prep + np",
+      "headword": "laughable",
+      "index_pdf_page": 177,
+      "normalized_expression": "burst into laughter",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "burst into laughter/tears [suddenly start to laugh/cry] When she saw the damage the floods had done to her house, she burst into tears."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-025",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "take up office",
+      "grammar_pattern": "v + prep + np",
+      "headword": "office",
+      "index_pdf_page": 180,
+      "normalized_expression": "take up office",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "A",
+          "text": "The Justice Minister said he would abide by the   The new regional governor will take up office^2 on"
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] (formal) start work in an"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-026",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "see off an opponent",
+      "grammar_pattern": "v + prep + np",
+      "headword": "opponent",
+      "index_pdf_page": 180,
+      "normalized_expression": "see off an opponent",
+      "original_examples": [],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-027",
+      "collocation_type": "collocational phrase",
+      "expression": "soak up atmosphere",
+      "grammar_pattern": "multiword phrase",
+      "headword": "soak",
+      "index_pdf_page": 185,
+      "normalized_expression": "soak up atmosphere",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: Yes, it was nice to just sit there soaking up the atmosphere."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": [
+        "[Note] Note how B uses a collocation with a phrasal verb to repeat A’s ideas. A:   It was great just sitting in the sunshine and enjoying the feel of the place, wasn’t it? B: Yes, it was nice to just sit there soaking up the atmosphere. A:   I think we should both arrange our work schedules so"
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-028",
+      "collocation_type": "collocational phrase",
+      "expression": "keeping up my Spanish",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "keeping up my spanish",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "B",
+          "text": "B: Yes, I have a similar problem keeping up my Spanish."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U010-029",
+      "collocation_type": "collocational phrase",
+      "expression": "saw off several intruders",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "saw off several intruders",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 28,
+          "printed_page": 24,
+          "section_id": "C",
+          "text": "He saw off several intruders who were trying to break into his house."
+        }
+      ],
+      "physical_page": 28,
+      "printed_page": 24,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "media_and_communication"
+      ],
+      "unit_key": "ECI-ADV-U010",
+      "unit_number": 10,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U010-10.1",
+        "exercise_number": "10.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 29,
+        "prerequisite_confidence": "high",
+        "printed_page": 25,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U010-001",
+          "COL-ECI-ADV-U010-003",
+          "COL-ECI-ADV-U010-006",
+          "COL-ECI-ADV-U010-008",
+          "COL-ECI-ADV-U010-015",
+          "COL-ECI-ADV-U010-017",
+          "COL-ECI-ADV-U010-018",
+          "COL-ECI-ADV-U010-025"
+        ],
+        "required_expressions": [
+          "abide by a decision",
+          "jot down an address",
+          "adhere to a philosophy",
+          "come up with an alternative",
+          "file for divorce",
+          "live up to expectations",
+          "fit in with plans",
+          "take up office"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U010-001",
+            "evidence_source": "prompt",
+            "expression": "abide by a decision",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-003",
+            "evidence_source": "answer_key",
+            "expression": "jot down an address",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-006",
+            "evidence_source": "prompt",
+            "expression": "adhere to a philosophy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-008",
+            "evidence_source": "answer_key",
+            "expression": "come up with an alternative",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-015",
+            "evidence_source": "answer_key",
+            "expression": "file for divorce",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-017",
+            "evidence_source": "prompt",
+            "expression": "live up to expectations",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-018",
+            "evidence_source": "answer_key",
+            "expression": "fit in with plans",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-025",
+            "evidence_source": "prompt",
+            "expression": "take up office",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U010"
+      },
+      "annotated_content": "by   down   for   in with   to   up   up to   up with\n1 file   divorce\n2 come   an alternative\n3 take   office\n4 adhere   a philosophy\n5 live   expectations\n6 abide   a decision\n7 jot   someone’s address\n8 fit   plans",
+      "content": "by   down   for   in with   to   up   up to   up with\n1 file   divorce\n2 come   an alternative\n3 take   office\n4 adhere   a philosophy\n5 live   expectations\n6 abide   a decision\n7 jot   someone’s address\n8 fit   plans",
+      "exercise_id": "EX-ECI-ADV-U010-10.1",
+      "exercise_number": "10.1",
+      "hidden_key": true,
+      "instructions": "Complete the collocations using prepositions from the box.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 29,
+      "printed_page": 25,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U010"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U010-10.2",
+        "exercise_number": "10.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 29,
+        "prerequisite_confidence": "high",
+        "printed_page": 25,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U010-001",
+          "COL-ECI-ADV-U010-003",
+          "COL-ECI-ADV-U010-006",
+          "COL-ECI-ADV-U010-008",
+          "COL-ECI-ADV-U010-017",
+          "COL-ECI-ADV-U010-018",
+          "COL-ECI-ADV-U010-025"
+        ],
+        "required_expressions": [
+          "abide by a decision",
+          "jot down an address",
+          "adhere to a philosophy",
+          "come up with an alternative",
+          "live up to expectations",
+          "fit in with plans",
+          "take up office"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U010-001",
+            "evidence_source": "answer_key",
+            "expression": "abide by a decision",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-003",
+            "evidence_source": "answer_key",
+            "expression": "jot down an address",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-006",
+            "evidence_source": "answer_key",
+            "expression": "adhere to a philosophy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-008",
+            "evidence_source": "answer_key",
+            "expression": "come up with an alternative",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-017",
+            "evidence_source": "answer_key",
+            "expression": "live up to expectations",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-018",
+            "evidence_source": "answer_key",
+            "expression": "fit in with plans",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-025",
+            "evidence_source": "answer_key",
+            "expression": "take up office",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U010"
+      },
+      "annotated_content": "1 I’d been looking forward to the course but unfortunately it   my\nexpectations.\n2 Has anyone   a good alternative to the petrol- or diesel-fuelled car yet?\n3 I should   your address in case I forget it.\n4 The new president of our club is due to   office next week.\n5 We have to   the decision of the committee; we have no choice.\n6 Most members of the group   a common philosophy.\n7 I don’t have any special arrangements, so can easily   your plans.\n8 Melissa Bragg has   divorce in a New York court.",
+      "content": "1 I’d been looking forward to the course but unfortunately it   my\nexpectations.\n2 Has anyone   a good alternative to the petrol- or diesel-fuelled car yet?\n3 I should   your address in case I forget it.\n4 The new president of our club is due to   office next week.\n5 We have to   the decision of the committee; we have no choice.\n6 Most members of the group   a common philosophy.\n7 I don’t have any special arrangements, so can easily   your plans.\n8 Melissa Bragg has   divorce in a New York court.",
+      "exercise_id": "EX-ECI-ADV-U010-10.2",
+      "exercise_number": "10.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a collocation from 10.1 in the appropriate form.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 29,
+      "printed_page": 25,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U010"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U010-10.3",
+        "exercise_number": "10.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 29,
+        "prerequisite_confidence": "high",
+        "printed_page": 25,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U010-005",
+          "COL-ECI-ADV-U010-007",
+          "COL-ECI-ADV-U010-013",
+          "COL-ECI-ADV-U010-014",
+          "COL-ECI-ADV-U010-016",
+          "COL-ECI-ADV-U010-020"
+        ],
+        "required_expressions": [
+          "adhere to ideals",
+          "adhere to principles",
+          "dip into funds",
+          "dip into savings",
+          "dip into emergency funds",
+          "see off an intruder"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U010-005",
+            "evidence_source": "answer_key",
+            "expression": "adhere to ideals",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-007",
+            "evidence_source": "answer_key",
+            "expression": "adhere to principles",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-013",
+            "evidence_source": "answer_key",
+            "expression": "dip into funds",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-014",
+            "evidence_source": "answer_key",
+            "expression": "dip into savings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-016",
+            "evidence_source": "answer_key",
+            "expression": "dip into emergency funds",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-020",
+            "evidence_source": "answer_key",
+            "expression": "see off an intruder",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U010"
+      },
+      "annotated_content": "1 What can you do with savings or funds in an emergency?\n2 What can you do with principles or ideals?\n3 What can you try to do with a language if you don’t want to lose it?\n4 What can guard dogs help you to do if you have intruders?",
+      "content": "1 What can you do with savings or funds in an emergency?\n2 What can you do with principles or ideals?\n3 What can you try to do with a language if you don’t want to lose it?\n4 What can guard dogs help you to do if you have intruders?",
+      "exercise_id": "EX-ECI-ADV-U010-10.3",
+      "exercise_number": "10.3",
+      "hidden_key": true,
+      "instructions": "Answer these questions using collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 29,
+      "printed_page": 25,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U010"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U010-10.4",
+        "exercise_number": "10.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 29,
+        "prerequisite_confidence": "high",
+        "printed_page": 25,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U010-002",
+          "COL-ECI-ADV-U010-009",
+          "COL-ECI-ADV-U010-010",
+          "COL-ECI-ADV-U010-012",
+          "COL-ECI-ADV-U010-017",
+          "COL-ECI-ADV-U010-019",
+          "COL-ECI-ADV-U010-024",
+          "COL-ECI-ADV-U010-027"
+        ],
+        "required_expressions": [
+          "act on a tip-off",
+          "work up an appetite",
+          "soak up the atmosphere",
+          "come down heavily on",
+          "live up to expectations",
+          "free up time",
+          "burst into laughter",
+          "soak up atmosphere"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U010-002",
+            "evidence_source": "answer_key",
+            "expression": "act on a tip-off",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-009",
+            "evidence_source": "answer_key",
+            "expression": "work up an appetite",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-010",
+            "evidence_source": "answer_key",
+            "expression": "soak up the atmosphere",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-012",
+            "evidence_source": "answer_key",
+            "expression": "come down heavily on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-017",
+            "evidence_source": "answer_key",
+            "expression": "live up to expectations",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-019",
+            "evidence_source": "answer_key",
+            "expression": "free up time",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-024",
+            "evidence_source": "answer_key",
+            "expression": "burst into laughter",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-027",
+            "evidence_source": "answer_key",
+            "expression": "soak up atmosphere",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U010"
+      },
+      "annotated_content": "1 Everyone broke into laughter when she told the story.\n2 We had a run along the beach to work in an appetite before lunch.\n3 The police have said they intend to go down heavily on anyone carrying an offensive weapon at\nthe match.\n4 Do you think you could free out some time to have a quick meeting this afternoon?\n5 The police acted on a rip-off and managed to avert a possible disaster.\n6 I hope the party will live on to your expectations.\n7 We sat on our hotel balcony, soaking through the atmosphere of the carnival.\n8 Tanya quickly saw out her opponent in the semi-final and now goes on to the final.",
+      "content": "1 Everyone broke into laughter when she told the story.\n2 We had a run along the beach to work in an appetite before lunch.\n3 The police have said they intend to go down heavily on anyone carrying an offensive weapon at\nthe match.\n4 Do you think you could free out some time to have a quick meeting this afternoon?\n5 The police acted on a rip-off and managed to avert a possible disaster.\n6 I hope the party will live on to your expectations.\n7 We sat on our hotel balcony, soaking through the atmosphere of the carnival.\n8 Tanya quickly saw out her opponent in the semi-final and now goes on to the final.",
+      "exercise_id": "EX-ECI-ADV-U010-10.4",
+      "exercise_number": "10.4",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 29,
+      "printed_page": 25,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U010"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U010-10.5",
+        "exercise_number": "10.5",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 29,
+        "prerequisite_confidence": "partial",
+        "printed_page": 25,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U010-007",
+          "COL-ECI-ADV-U010-008",
+          "COL-ECI-ADV-U010-014",
+          "COL-ECI-ADV-U010-017",
+          "COL-ECI-ADV-U010-018"
+        ],
+        "required_expressions": [
+          "adhere to principles",
+          "come up with an alternative",
+          "dip into savings",
+          "live up to expectations",
+          "fit in with plans"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U010-007",
+            "evidence_source": "answer_key",
+            "expression": "adhere to principles",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-008",
+            "evidence_source": "answer_key",
+            "expression": "come up with an alternative",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-014",
+            "evidence_source": "answer_key",
+            "expression": "dip into savings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-017",
+            "evidence_source": "answer_key",
+            "expression": "live up to expectations",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U010-018",
+            "evidence_source": "answer_key",
+            "expression": "fit in with plans",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U010"
+      },
+      "annotated_content": "1 What do you plan to do in future to make sure you don’t lose your English? (keep)\n2 What film or gig or sports event have you been to that wasn’t as good as you expected? (live)\n3 What sort of thing might tempt you to use some of your savings? (dip)\n4 Your best friend is getting married 100 miles away tomorrow and all the trains have been\ncancelled. What would you try to do? (come)\n5 At short notice some friends have invited you to stay for the weekend. They’ve already made some\nplans for the weekend. What would you do your best to do? (fit)\n6 How easy do you find it always to act according to your principles? (adhere)",
+      "content": "1 What do you plan to do in future to make sure you don’t lose your English? (keep)\n2 What film or gig or sports event have you been to that wasn’t as good as you expected? (live)\n3 What sort of thing might tempt you to use some of your savings? (dip)\n4 Your best friend is getting married 100 miles away tomorrow and all the trains have been\ncancelled. What would you try to do? (come)\n5 At short notice some friends have invited you to stay for the weekend. They’ve already made some\nplans for the weekend. What would you do your best to do? (fit)\n6 How easy do you find it always to act according to your principles? (adhere)",
+      "exercise_id": "EX-ECI-ADV-U010-10.5",
+      "exercise_number": "10.5",
+      "hidden_key": true,
+      "instructions": "Answer these questions. Write full sentences using the word in brackets in a collocation from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 29,
+      "printed_page": 25,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U010"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    28,
+    29
+  ],
+  "printed_pages": [
+    24,
+    25
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "(formal) accept the decision",
+      "2": "(formal) start work in an",
+      "3": "a secret warning",
+      "4": "made an official request for a divorce",
+      "5": "punish very severely"
+    },
+    "raw_text": "A  News items\nThe Justice Minister said he would abide by the   The new regional governor will take up office^2 on\ndecision^1 of the High Court to free the prisoner.   1 March, following his party’s recent election victory.\nThe Education Commission has been asked by the\ngovernment to come up with an alternative to the\nThe police, acting on a tip-off ^3, arrested\npresent schools examination system.\nthe thieves as they left the building.\nHollywood star Glenda Nixon has filed for divorce^4. She and her   The police intend to come down\nhusband Kevin Lomax have lived apart for the last six months.   heavily on^5 anyone causing trouble\nat tomorrow’s football final.\nofficial position\n\nB  Everyday conversation\nNote how B uses a collocation with a phrasal verb to repeat A’s ideas.\nA:   It was great just sitting in the sunshine and enjoying the feel of the place, wasn’t it?\nB: Yes, it was nice to just sit there soaking up the atmosphere.\nA:   I think we should both arrange our work schedules so\nwe don’t have to work in May.\nB:   Yes, I’ll try to free up some time so we can go away\ntogether.\nA:   I’m finding it hard to find time to practise the French\nI learnt at school.\nB: Yes, I have a similar problem keeping up my Spanish.\nA: Well, all that gardening has made me hungry.\nB: Yes, it certainly helps to work up an appetite.\nA:   It’d suit my arrangements if we could meet up at lunchtime.\nB: Yes, that would fit in perfectly with my plans too.\nA: The hotel wasn’t as good as I thought it would be.\nB: No, it didn’t live up to my expectations either.\n\nC  Other phrasal verbs with strong collocations\nburst into laughter/tears [suddenly start to laugh/cry]\nWhen she saw the damage the floods had done to her house, she burst into tears.\ndip into savings/funds [spend part of some money which was being saved]\nThe club had to dip into their emergency funds to pay for the repairs to the roof.\njot down an address / a phone number / a room number [write down quickly]\nCan I jot down your email address?\nsee off an intruder/opponent [get rid of, defeat]\nHe’s a tough guy. He saw off several intruders who were trying to break into his house.\nadhere to principles / beliefs / ideals / a philosophy [formal: continue to maintain a belief]\nIt’s difficult to adhere to one’s beliefs when one is being constantly attacked.\nTip\nIt is oft en difficult to remember the meanings of phrasal verbs. When a phrasal verb has a set of\ncollocations as in the examples in C, write them down together. This is a good way of\nremembering their meaning.\n\nFootnotes:\n^1 (formal) accept the decision\n^2 (formal) start work in an\n^3 a secret warning\n^4 made an official request for a divorce\n^5 punish very severely",
+    "sections": [
+      {
+        "bold_spans": [
+          "abide by the",
+          "take up office",
+          "decision",
+          "come up with an alternative",
+          "acting on a tip-off",
+          "filed for divorce",
+          "come down",
+          "heavily on"
+        ],
+        "content": "The Justice Minister said he would abide by the   The new regional governor will take up office^2 on\ndecision^1 of the High Court to free the prisoner.   1 March, following his party’s recent election victory.\nThe Education Commission has been asked by the\ngovernment to come up with an alternative to the\nThe police, acting on a tip-off ^3, arrested\npresent schools examination system.\nthe thieves as they left the building.\nHollywood star Glenda Nixon has filed for divorce^4. She and her   The police intend to come down\nhusband Kevin Lomax have lived apart for the last six months.   heavily on^5 anyone causing trouble\nat tomorrow’s football final.\nofficial position",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "News items"
+      },
+      {
+        "bold_spans": [
+          "soaking up the atmosphere",
+          "free up some time",
+          "keeping up my Spanish",
+          "work up an appetite",
+          "fit in",
+          "with my plans",
+          "live up to my expectations"
+        ],
+        "content": "Note how B uses a collocation with a phrasal verb to repeat A’s ideas.\nA:   It was great just sitting in the sunshine and enjoying the feel of the place, wasn’t it?\nB: Yes, it was nice to just sit there soaking up the atmosphere.\nA:   I think we should both arrange our work schedules so\nwe don’t have to work in May.\nB:   Yes, I’ll try to free up some time so we can go away\ntogether.\nA:   I’m finding it hard to find time to practise the French\nI learnt at school.\nB: Yes, I have a similar problem keeping up my Spanish.\nA: Well, all that gardening has made me hungry.\nB: Yes, it certainly helps to work up an appetite.\nA:   It’d suit my arrangements if we could meet up at lunchtime.\nB: Yes, that would fit in perfectly with my plans too.\nA: The hotel wasn’t as good as I thought it would be.\nB: No, it didn’t live up to my expectations either.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Everyday conversation"
+      },
+      {
+        "bold_spans": [
+          "burst into laughter",
+          "tears",
+          "burst into tears",
+          "dip into savings",
+          "funds",
+          "dip into",
+          "jot down an address",
+          "a phone number",
+          "a room number",
+          "jot down",
+          "address",
+          "see off an intruder",
+          "opponent",
+          "saw off several intruders",
+          "adhere to principles",
+          "beliefs",
+          "ideals",
+          "a philosophy",
+          "adhere to one’s beliefs",
+          "Tip"
+        ],
+        "content": "burst into laughter/tears [suddenly start to laugh/cry]\nWhen she saw the damage the floods had done to her house, she burst into tears.\ndip into savings/funds [spend part of some money which was being saved]\nThe club had to dip into their emergency funds to pay for the repairs to the roof.\njot down an address / a phone number / a room number [write down quickly]\nCan I jot down your email address?\nsee off an intruder/opponent [get rid of, defeat]\nHe’s a tough guy. He saw off several intruders who were trying to break into his house.\nadhere to principles / beliefs / ideals / a philosophy [formal: continue to maintain a belief]\nIt’s difficult to adhere to one’s beliefs when one is being constantly attacked.\nTip\nIt is oft en difficult to remember the meanings of phrasal verbs. When a phrasal verb has a set of\ncollocations as in the examples in C, write them down together. This is a good way of\nremembering their meaning.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Other phrasal verbs with strong collocations"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "(formal) accept the decision",
+      "2": "(formal) start work in an",
+      "3": "a secret warning",
+      "4": "made an official request for a divorce",
+      "5": "punish very severely"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Note",
+        "section_id": "B",
+        "text": "Note how B uses a collocation with a phrasal verb to repeat A’s ideas. A:   It was great just sitting in the sunshine and enjoying the feel of the place, wasn’t it? B: Yes, it was nice to just sit there soaking up the atmosphere. A:   I think we should both arrange our work schedules so"
+      },
+      {
+        "box_type": "Tip",
+        "section_id": "C",
+        "text": "Tip It is oft en difficult to remember the meanings of phrasal verbs. When a phrasal verb has a set of collocations as in the examples in C, write them down together. This is a good way of remembering their meaning."
+      }
+    ]
+  },
+  "title": "Collocations with phrasal verbs",
+  "toc_examples": [
+    "take up office",
+    "work up an appetite",
+    "see off an intruder"
+  ],
+  "topics": [
+    "media_and_communication"
+  ],
+  "unit_key": "ECI-ADV-U010",
+  "unit_number": 10
+}

@@ -1,0 +1,59 @@
+{
+  "answer_key": {
+    "answers": {
+      "47.1": "1 quick    5 rapid\n2 hasty    6 fast\n3 prompt    7 brisk\n4 swift    8 speedy",
+      "47.2": "1 picked    6 leisurely\n2 moving    7 took\n3 standstill    8 lost\n4 make    9 lost\n5 painfully    10 took",
+      "47.3": "1 … the fast train …    6 … a quick lunch …\n2 … to steer the conversation …    7 … in an unhurried manner.\n3 … turn the clock upside down …    8 … at breakneck speed …\n4 … in slow motion.    9 … a top speed of …\n5 … go astray."
+    },
+    "exercises": {
+      "47.1": {
+        "annotated_answer_text": "1 quick    5 rapid\n2 hasty    6 fast\n3 prompt    7 brisk\n4 swift    8 speedy",
+        "answer_text": "1 quick    5 rapid\n2 hasty    6 fast\n3 prompt    7 brisk\n4 swift    8 speedy",
+        "exercise_id": "EX-ECI-INT-U047-47.1",
+        "exercise_number": "47.1",
+        "physical_pages": [
+          155
+        ],
+        "printed_pages": [
+          151
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "47.2": {
+        "annotated_answer_text": "1 picked    6 leisurely\n2 moving    7 took\n3 standstill    8 lost\n4 make    9 lost\n5 painfully    10 took",
+        "answer_text": "1 picked    6 leisurely\n2 moving    7 took\n3 standstill    8 lost\n4 make    9 lost\n5 painfully    10 took",
+        "exercise_id": "EX-ECI-INT-U047-47.2",
+        "exercise_number": "47.2",
+        "physical_pages": [
+          155
+        ],
+        "printed_pages": [
+          151
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "47.3": {
+        "annotated_answer_text": "1 … the fast train …    6 … a quick lunch …\n2 … to steer the conversation …    7 … in an unhurried manner.\n3 … turn the clock upside down …    8 … at breakneck speed …\n4 … in slow motion.    9 … a top speed of …\n5 … go astray.",
+        "answer_text": "1 … the fast train …    6 … a quick lunch …\n2 … to steer the conversation …    7 … in an unhurried manner.\n3 … turn the clock upside down …    8 … at breakneck speed …\n4 … in slow motion.    9 … a top speed of …\n5 … go astray.",
+        "exercise_id": "EX-ECI-INT-U047-47.3",
+        "exercise_number": "47.3",
+        "physical_pages": [
+          155
+        ],
+        "printed_pages": [
+          151
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U047"
+}

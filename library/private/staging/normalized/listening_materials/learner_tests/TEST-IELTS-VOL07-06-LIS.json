@@ -1,0 +1,576 @@
+{
+  "audio_assets": [],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL07_T06/img-000.png"
+  ],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL07-06-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "o  Customer address 118 1...... Park, Ballysillan",
+          "question_id": "Q-VOL07-06-LS-001",
+          "question_number": 1,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "o  Phone no: 2......... (mobile)",
+          "question_id": "Q-VOL07-06-LS-002",
+          "question_number": 2,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "o  Anna is hoping to find work as a 3.........",
+          "question_id": "Q-VOL07-06-LS-003",
+          "question_number": 3,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "o  She needs to find a 4......... school for her son.",
+          "question_id": "Q-VOL07-06-LS-004",
+          "question_number": 4,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "o  Her preferred location is in the 5.......... of the city.",
+          "question_id": "Q-VOL07-06-LS-005",
+          "question_number": 5,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "o  Her husband would like to be near a 6............",
+          "question_id": "Q-VOL07-06-LS-006",
+          "question_number": 6,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "o  Her son would prefer to be close to a 7............",
+          "question_id": "Q-VOL07-06-LS-007",
+          "question_number": 7,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "o  She would like to live in a 8...........",
+          "question_id": "Q-VOL07-06-LS-008",
+          "question_number": 8,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "o  She would prefer 9............ bedrooms.",
+          "question_id": "Q-VOL07-06-LS-009",
+          "question_number": 9,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "A small 10............ is also desirable.",
+          "question_id": "Q-VOL07-06-LS-010",
+          "question_number": 10,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL07-06-LS01",
+      "section_number": 1,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 6 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL07-06-LS-G02",
+          "instruction_text": "Questions 11–14 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL07-06-LS-G03",
+          "instruction_text": "Questions 15–20 Label the plan below. Choose the correct letter, A-J, next to questions",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "be aware of the importance of teamwork.",
+            "B": "be flexible in terms of their availability.",
+            "C": "be capable of lifting heavy loads."
+          },
+          "prompt_text": "11 The supervisor starts her talk by explaining that employees have to",
+          "question_id": "Q-VOL07-06-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "decide for themselves what needs doing.",
+            "B": "postpone their scheduled break.",
+            "C": "report minor accidents quickly."
+          },
+          "prompt_text": "12 The supervisor says that when the supermarket is very busy, employees must",
+          "question_id": "Q-VOL07-06-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "helps everyone in the supermarket to relax.",
+            "B": "encourages customers to spend more.",
+            "C": "improves work effectiveness."
+          },
+          "prompt_text": "13 The supervisor explains that when employees have a positive attitude, it",
+          "question_id": "Q-VOL07-06-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "reports an employee to the manager.",
+            "B": "delays other shoppers.",
+            "C": "refuses to wait their turn."
+          },
+          "prompt_text": "14 The supervisor says it is essential to stay calm when a customer",
+          "question_id": "Q-VOL07-06-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 Staff entrance",
+          "question_id": "Q-VOL07-06-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 Manager's office",
+          "question_id": "Q-VOL07-06-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Storage and unpacking",
+          "question_id": "Q-VOL07-06-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 Kitchen",
+          "question_id": "Q-VOL07-06-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 Cleaning equipment",
+          "question_id": "Q-VOL07-06-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 Staff relaxation area",
+          "question_id": "Q-VOL07-06-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-06-LS02",
+      "section_number": 2,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 6 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL07-06-LS-G04",
+          "instruction_text": "Questions 21–26 What reason do teachers give for using each of the following",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 28,
+          "group_id": "QG-VOL07-06-LS-G05",
+          "instruction_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO points from Smith's article about picture",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 27,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL07-06-LS-G06",
+          "instruction_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO aspects of picture books do the speakers",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 29,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "21............",
+          "options": null,
+          "prompt_text": "Spy Friends 21......",
+          "question_id": "Q-VOL07-06-LS-021",
+          "question_number": 21,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "22............",
+          "options": null,
+          "prompt_text": "Goodnight Little Rabbit 22.......",
+          "question_id": "Q-VOL07-06-LS-022",
+          "question_number": 22,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "23............",
+          "options": null,
+          "prompt_text": "The Boat Party 23.........",
+          "question_id": "Q-VOL07-06-LS-023",
+          "question_number": 23,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "24............",
+          "options": null,
+          "prompt_text": "Puppy and Friends 24........",
+          "question_id": "Q-VOL07-06-LS-024",
+          "question_number": 24,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": null,
+          "prompt_text": "Hats and Socks 25........",
+          "question_id": "Q-VOL07-06-LS-025",
+          "question_number": 25,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": null,
+          "prompt_text": "A Family Adventure 26........",
+          "question_id": "Q-VOL07-06-LS-026",
+          "question_number": 26,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "their standard length how recent the genre is",
+            "B": "the argument that they are not literature",
+            "C": "the lack of research about this age group",
+            "D": "the popularity of books from overseas",
+            "E": "the variety of versions"
+          },
+          "prompt_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO points from Smith's article about picture books did both speakers find surprising?",
+          "question_id": "Q-VOL07-06-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "their standard length how recent the genre is",
+            "B": "the argument that they are not literature",
+            "C": "the lack of research about this age group",
+            "D": "the popularity of books from overseas",
+            "E": "the variety of versions"
+          },
+          "prompt_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO points from Smith's article about picture books did both speakers find surprising?",
+          "question_id": "Q-VOL07-06-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the material they are made from",
+            "B": "common characters in them",
+            "C": "the variety of roles in them",
+            "D": "cultural elements in them",
+            "E": "the future of the genre"
+          },
+          "prompt_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO aspects of picture books do the speakers agree to talk about in their presentation?",
+          "question_id": "Q-VOL07-06-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the material they are made from",
+            "B": "common characters in them",
+            "C": "the variety of roles in them",
+            "D": "cultural elements in them",
+            "E": "the future of the genre"
+          },
+          "prompt_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO aspects of picture books do the speakers agree to talk about in their presentation?",
+          "question_id": "Q-VOL07-06-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL07-06-LS03",
+      "section_number": 3,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 6 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL07-06-LS-G07",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "for 31........... .",
+          "question_id": "Q-VOL07-06-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "o  For safety reasons, there are 32........ on the highway.",
+          "question_id": "Q-VOL07-06-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "region's 33 ..........",
+          "question_id": "Q-VOL07-06-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "o  Lectures will discuss the effect of 34......... on the land.",
+          "question_id": "Q-VOL07-06-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "variations in the 35 .............",
+          "question_id": "Q-VOL07-06-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "o  Breakdowns are serious as car 36 ........... are expensive.",
+          "question_id": "Q-VOL07-06-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "o  There are not many types of 37 .........., but a good range",
+          "question_id": "Q-VOL07-06-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "hidden 38 ...........",
+          "question_id": "Q-VOL07-06-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "future 39 ............",
+          "question_id": "Q-VOL07-06-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "o  Water samples will be checked for 40 ............",
+          "question_id": "Q-VOL07-06-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL07-06-LS04",
+      "section_number": 4,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 6 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL07-06-LIS",
+  "test_number": 6,
+  "title": "IELTS VOL 7 Listening Test 6",
+  "track": "academic",
+  "volume": "VOL 7"
+}

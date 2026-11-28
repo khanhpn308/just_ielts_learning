@@ -61,8 +61,7 @@
         "IVU-65-U024",
         "IVU-65-U025"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "IVU-60": {
       "track_id": "IVU-60",
@@ -98,8 +97,7 @@
         "IVU-60-U024",
         "IVU-60-U025"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "IVU-65": {
       "track_id": "IVU-65",
@@ -135,8 +133,7 @@
         "IVU-65-U024",
         "IVU-65-U025"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "EVU-B2": {
       "track_id": "EVU-B2",
@@ -248,8 +245,7 @@
         "EVU-B2-U100",
         "EVU-B2-U101"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "EVU-ADV": {
       "track_id": "EVU-ADV",
@@ -361,8 +357,7 @@
         "EVU-ADV-U100",
         "EVU-ADV-U101"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "ECI-INT": {
       "track_id": "ECI-INT",
@@ -433,8 +428,7 @@
         "ECI-INT-U059",
         "ECI-INT-U060"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "ECI-ADV": {
       "track_id": "ECI-ADV",
@@ -505,8 +499,7 @@
         "ECI-ADV-U059",
         "ECI-ADV-U060"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "AVU": {
       "track_id": "AVU",
@@ -568,8 +561,7 @@
         "AVU-U049",
         "AVU-U050"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     },
     "NB-PARA": {
       "track_id": "NB-PARA",
@@ -590,8 +582,7 @@
         "NB-PARA-PRAC-ENV",
         "NB-PARA-PRAC-TRANS"
       ],
-      "cloud_full_text_available": false,
-      "cloud_note": "Bibliographic track positions preserved; use authorized topic/collocation/paraphrase modules in knowledge/."
+      "unit_lookup": "indexes/library_units.json"
     }
   }
 }

@@ -1,0 +1,22 @@
+{
+  "answer_key": {
+    "answers": {
+      "51.1": "1  anaesthetist\n2  cardiologist\n3  paediatrician\n4  ophthalmologist\n5  obstetrician\n6  dermatologist",
+      "51.2": "1  surgery   5  condition\n2  chronic   6   locum\n3  prescription   7  organ\n4  refer   8  acute",
+      "51.3": "1  What is the name of your family doctor?\n2  Is there a prescription charge in your country?\n3  In your country is there a similar structure of primary care and secondary care?\n4  Do doctors often do home visits in your country?\n5  Are there insurance schemes for private healthcare in your country?\n6  When it comes to healthcare, do many people in your country go private?\n7  How popular is complementary medicine in your country?\n8  Have you ever been to a specialist who practises some kind of alternative medicine?"
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-ADV-U051-51.1": "1  anaesthetist\n2  cardiologist\n3  paediatrician\n4  ophthalmologist\n5  obstetrician\n6  dermatologist",
+      "EX-EVU-ADV-U051-51.2": "1  surgery   5  condition\n2  chronic   6   locum\n3  prescription   7  organ\n4  refer   8  acute",
+      "EX-EVU-ADV-U051-51.3": "1  What is the name of your family doctor?\n2  Is there a prescription charge in your country?\n3  In your country is there a similar structure of primary care and secondary care?\n4  Do doctors often do home visits in your country?\n5  Are there insurance schemes for private healthcare in your country?\n6  When it comes to healthcare, do many people in your country go private?\n7  How popular is complementary medicine in your country?\n8  Have you ever been to a specialist who practises some kind of alternative medicine?"
+    },
+    "graphical_only_keys": [],
+    "missing_exercise_keys": [],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "unit_key": "EVU-ADV-U051"
+}

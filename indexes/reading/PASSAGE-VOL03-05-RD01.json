@@ -1,0 +1,258 @@
+{
+  "passage_id": "PASSAGE-VOL03-05-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-05-RD01.json",
+  "title": "Caral: an ancient South American city",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-001.json",
+          "question_id": "Q-VOL03-05-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-001": "SLOT-VOL03-05-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-002.json",
+          "question_id": "Q-VOL03-05-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-002": "SLOT-VOL03-05-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-003.json",
+          "question_id": "Q-VOL03-05-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-003": "SLOT-VOL03-05-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-004.json",
+          "question_id": "Q-VOL03-05-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-004": "SLOT-VOL03-05-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-005.json",
+          "question_id": "Q-VOL03-05-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-005": "SLOT-VOL03-05-RD01-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-006.json",
+          "question_id": "Q-VOL03-05-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-006": "SLOT-VOL03-05-RD01-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD01-G02.json",
+      "context": "Caral as a trading centre\nItems discovered at Caral but not naturally occurring in the area\n• the 7............. of a certain plant\n• 8 ............ used to make jewellery\n• the remains of certain food such as 9..........\nClues to farming around Caral\n• 10............ still in existence today indicate water diverted from rivers • no evidence that 11 ............ was grown\nEvidence of relationship with fishing communities\n• the excavation findings and fishing nets found on the coast suggest Caral farmers traded 12...........\n• dried squash may have been used to aid 13 ............. of fishing nets",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-007.json",
+          "question_id": "Q-VOL03-05-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-007": "SLOT-VOL03-05-RD01-007"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-007": {
+              "end": 112,
+              "start": 98,
+              "token": "7............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-008.json",
+          "question_id": "Q-VOL03-05-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-008": "SLOT-VOL03-05-RD01-008"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-008": {
+              "end": 148,
+              "start": 134,
+              "token": "8 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-009.json",
+          "question_id": "Q-VOL03-05-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-009": "SLOT-VOL03-05-RD01-009"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-009": {
+              "end": 221,
+              "start": 210,
+              "token": "9.........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-010.json",
+          "question_id": "Q-VOL03-05-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-010": "SLOT-VOL03-05-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-010": {
+              "end": 268,
+              "start": 254,
+              "token": "10............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-011.json",
+          "question_id": "Q-VOL03-05-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-011": "SLOT-VOL03-05-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-011": {
+              "end": 364,
+              "start": 349,
+              "token": "11 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-012.json",
+          "question_id": "Q-VOL03-05-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-012": "SLOT-VOL03-05-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-012": {
+              "end": 529,
+              "start": 516,
+              "token": "12..........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-013.json",
+          "question_id": "Q-VOL03-05-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-013": "SLOT-VOL03-05-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD01-013": {
+              "end": 587,
+              "start": 571,
+              "token": "13 ............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

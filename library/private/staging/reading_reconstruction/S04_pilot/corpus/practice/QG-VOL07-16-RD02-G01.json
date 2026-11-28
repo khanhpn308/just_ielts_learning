@@ -1,0 +1,78 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "65cc587bedcd1d6b80cb28c4bb8331221e21a9c06116baa4812f38e80fb4a68a",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 2542, 8411, 3350], \"native_chars\": [537, 719], \"page\": 78}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 20,
+  "group_id": "QG-VOL07-16-RD02-G01",
+  "instruction_text": "Questions 14–20\nReading Passage 2 has seven paragraphs.\nChoose the correct heading for each paragraph from the list of headings below.\nChoose the correct number, i-x, in boxes 14-20.",
+  "passage_id": "PASSAGE-VOL07-16-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "The best moment to migrate"
+    },
+    {
+      "label": "ii",
+      "text": "The unexplained rejection of closer feeding grounds"
+    },
+    {
+      "label": "iii",
+      "text": "The influence of weather on the migration route"
+    },
+    {
+      "label": "iv",
+      "text": "Physical characteristics that allow birds to migrate"
+    },
+    {
+      "label": "v",
+      "text": "The main reason why birds migrate"
+    },
+    {
+      "label": "vi",
+      "text": "The best wintering grounds for birds"
+    },
+    {
+      "label": "vii",
+      "text": "Research findings on how birds migrate"
+    },
+    {
+      "label": "viii",
+      "text": "Successful migration despite the trouble of wind"
+    },
+    {
+      "label": "ix",
+      "text": "The contrast between long-distance migration and short-distance migration"
+    },
+    {
+      "label": "x",
+      "text": "Mysterious migration despite lack of teaching"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

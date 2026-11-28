@@ -1,0 +1,279 @@
+{
+  "passage_id": "PASSAGE-VOL02-03-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-03-RD01.json",
+  "title": "Becoming an Expert",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD01-G01.json",
+      "context": "Novice: needs to study 1..........under the guidance of a 2.........\n↓\n3 ............: starts to identify 4...........for cases within or between study more 5............\nways of doing things create new knowledge\n↓\nExpert: performs task independently",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 3
+      },
+      "assets": [
+        "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-QG-VOL02-03-RD01-G01.png"
+      ],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-001.json",
+          "question_id": "Q-VOL02-03-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-001": "SLOT-VOL02-03-RD01-001"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-001": {
+              "end": 34,
+              "start": 23,
+              "token": "1.........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-002.json",
+          "question_id": "Q-VOL02-03-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-002": "SLOT-VOL02-03-RD01-002"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-002": {
+              "end": 68,
+              "start": 58,
+              "token": "2........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-003.json",
+          "question_id": "Q-VOL02-03-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-003": "SLOT-VOL02-03-RD01-003"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-003": {
+              "end": 85,
+              "start": 71,
+              "token": "3 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-004.json",
+          "question_id": "Q-VOL02-03-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-004": "SLOT-VOL02-03-RD01-004"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-004": {
+              "end": 118,
+              "start": 106,
+              "token": "4..........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-005.json",
+          "question_id": "Q-VOL02-03-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-005": "SLOT-VOL02-03-RD01-005"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-005": {
+              "end": 170,
+              "start": 157,
+              "token": "5............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD01-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-006.json",
+          "question_id": "Q-VOL02-03-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-006": "SLOT-VOL02-03-RD01-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-007.json",
+          "question_id": "Q-VOL02-03-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-007": "SLOT-VOL02-03-RD01-007"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-008.json",
+          "question_id": "Q-VOL02-03-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-008": "SLOT-VOL02-03-RD01-008"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-009.json",
+          "question_id": "Q-VOL02-03-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-009": "SLOT-VOL02-03-RD01-009"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-010.json",
+          "question_id": "Q-VOL02-03-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-010": "SLOT-VOL02-03-RD01-010"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-03-RD01-G03.json",
+      "context": "While experts outperform novices and machines in pattern recognition and\nproblem solving, expert predictions of future behavior or events are seldom as accurate\nas simple actuarial tables. Why? Some have tried to explain that experts differ when using\ncognitive 11.............. to forecast. Researchers believe it is due to 12.............. However\nattempting endevour of finding answers did not yet produce 13..................",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-011.json",
+          "question_id": "Q-VOL02-03-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-011": "SLOT-VOL02-03-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-011": {
+              "end": 278,
+              "start": 262,
+              "token": "11.............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-012.json",
+          "question_id": "Q-VOL02-03-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-012": "SLOT-VOL02-03-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-012": {
+              "end": 341,
+              "start": 325,
+              "token": "12.............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-03-RD-013.json",
+          "question_id": "Q-VOL02-03-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL02-03-RD-013": "SLOT-VOL02-03-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL02-03-RD01-013": {
+              "end": 429,
+              "start": 409,
+              "token": "13.................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

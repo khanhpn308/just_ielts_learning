@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "0ff3c227393679573984fb967658f97b7fc1dc54350eb96c82ec5ea3d35d0501",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [313]}, {\"element\": [314]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL06-04-RD02-G03",
+  "instruction_text": "Questions 24-26 Look at the following research areas (Questions 24-26) and the list of researchers below.\nMatch each Statement with the correct researcher, A-E.\nWrite the correct letter, A-E, in boxes 24-26 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-04-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Rebecca Spencer"
+    },
+    {
+      "label": "B",
+      "text": "Rebecca Gomez"
+    },
+    {
+      "label": "C",
+      "text": "Jamie Edgin"
+    },
+    {
+      "label": "D",
+      "text": "Maria Korman"
+    },
+    {
+      "label": "E",
+      "text": "Jeanne Duffy"
+    }
+  ],
+  "start_question_number": 24,
+  "word_limit_rule": null
+}

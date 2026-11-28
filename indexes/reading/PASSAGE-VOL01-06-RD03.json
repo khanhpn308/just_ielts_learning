@@ -1,0 +1,237 @@
+{
+  "passage_id": "PASSAGE-VOL01-06-RD03",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL01-06-RD03.json",
+  "title": "Nature works Polylactic acid",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-06-RD03-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-027.json",
+          "question_id": "Q-VOL01-06-RD-027",
+          "numbers": [
+            27
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-027": "REF-PASSAGE-VOL01-06-RD03-SLOT-027"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-028.json",
+          "question_id": "Q-VOL01-06-RD-028",
+          "numbers": [
+            28
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-028": "REF-PASSAGE-VOL01-06-RD03-SLOT-028"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-029.json",
+          "question_id": "Q-VOL01-06-RD-029",
+          "numbers": [
+            29
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-029": "REF-PASSAGE-VOL01-06-RD03-SLOT-029"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-030.json",
+          "question_id": "Q-VOL01-06-RD-030",
+          "numbers": [
+            30
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-030": "REF-PASSAGE-VOL01-06-RD03-SLOT-030"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-06-RD03-G02.json",
+      "context": "Process: Polylactic acid\nproduct\nMilling → Corn\n↓\n31 ______\n↓\nunrefined dextrose\n↓\n32 ______ → Lactic acid\n↓\n33 ______ → Lactide\n↓\nVacuum distillation → 34 get ______\n↓\nSolvent-free melting → Nature works  and PLA",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [
+        "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-PASSAGE-VOL01-06-RD03-G02.png"
+      ],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-031.json",
+          "question_id": "Q-VOL01-06-RD-031",
+          "numbers": [
+            31
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-031": "REF-PASSAGE-VOL01-06-RD03-SLOT-031"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD03-SLOT-031": {
+              "end": 59,
+              "start": 50,
+              "token": "31 ______"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-032.json",
+          "question_id": "Q-VOL01-06-RD-032",
+          "numbers": [
+            32
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-032": "REF-PASSAGE-VOL01-06-RD03-SLOT-032"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD03-SLOT-032": {
+              "end": 92,
+              "start": 83,
+              "token": "32 ______"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-033.json",
+          "question_id": "Q-VOL01-06-RD-033",
+          "numbers": [
+            33
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-033": "REF-PASSAGE-VOL01-06-RD03-SLOT-033"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD03-SLOT-033": {
+              "end": 118,
+              "start": 109,
+              "token": "33 ______"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-034.json",
+          "question_id": "Q-VOL01-06-RD-034",
+          "numbers": [
+            34
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-034": "REF-PASSAGE-VOL01-06-RD03-SLOT-034"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-06-RD03-SLOT-034": {
+              "end": 166,
+              "start": 153,
+              "token": "34 get ______"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-06-RD03-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-035.json",
+          "question_id": "Q-VOL01-06-RD-035",
+          "numbers": [
+            35
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-035": "REF-PASSAGE-VOL01-06-RD03-SLOT-035"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-06-RD-036.json",
+          "question_id": "Q-VOL01-06-RD-036",
+          "numbers": [
+            36
+          ],
+          "slots": {
+            "Q-VOL01-06-RD-036": "REF-PASSAGE-VOL01-06-RD03-SLOT-036"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    37,
+    38,
+    39,
+    40
+  ],
+  "practice_slot_count": 10
+}

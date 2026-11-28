@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "740cd3fe54537f2205672af6004414accf97084197a5041ac2710f4cce1b674b",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [3089, 1789, 7629, 1897], \"page\": 96}, {\"box\": [1435, 2063, 4452, 2194], \"page\": 96}, {\"box\": [1742, 2251, 9105, 2558], \"page\": 96}, {\"box\": [1742, 2587, 9161, 2769], \"page\": 96}, {\"box\": [1742, 2775, 8121, 3111], \"page\": 96}, {\"box\": [1444, 3328, 5758, 3464], \"page\": 96}, {\"box\": [1742, 3516, 8613, 3810], \"page\": 96}, {\"box\": [1742, 3852, 9266, 4160], \"page\": 96}, {\"box\": [1742, 4239, 8016, 4560], \"page\": 96}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "5 ......................",
+  "group_id": "QG-VOL03-09-RD01-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-09-RD01",
+  "prompt_text": "5 ......................",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-09-RD-005",
+  "question_number": 5,
+  "question_type": "note-completion"
+}

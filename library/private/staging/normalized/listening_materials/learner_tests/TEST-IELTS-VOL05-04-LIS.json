@@ -1,0 +1,635 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL05-04-SEC01",
+      "duration_sec": 421.998,
+      "file_path": "private/raw/VOL 5/listening/audio/test 4/P1.mp3",
+      "format": "asf",
+      "section_number": 1,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL05-04-SEC02",
+      "duration_sec": 385.658,
+      "file_path": "private/raw/VOL 5/listening/audio/test 4/P2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL05-04-SEC01",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL05-04-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Contact phone number: 1..................",
+          "question_id": "Q-VOL05-04-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Best day to call: 2.................. morning",
+          "question_id": "Q-VOL05-04-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Number of people travelling: 3..................",
+          "question_id": "Q-VOL05-04-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Date of outward journey: 4..................",
+          "question_id": "Q-VOL05-04-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Purpose of trip: a 5..................",
+          "question_id": "Q-VOL05-04-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Special requirements: 6.................. | one passenger can't eat",
+          "question_id": "Q-VOL05-04-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Last country visited: 7..................",
+          "question_id": "Q-VOL05-04-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Purpose of last foreign trip: 8..................",
+          "question_id": "Q-VOL05-04-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Customer feedback on website: too 9..................",
+          "question_id": "Q-VOL05-04-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Email address: carter.s@10...................com",
+          "question_id": "Q-VOL05-04-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL05-04-LS01",
+      "section_number": 1,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 5 Test 4 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL05-04-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 17,
+          "group_id": "QG-VOL05-04-LS-G02",
+          "instruction_text": "Questions 11-17 Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL05-04-LS-G03",
+          "instruction_text": "Questions 18-20 Choose THREE letters, A-G. Which THREE of the following are given as the training advice by the speaker?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 18,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": null,
+          "prompt_text": "Starting point: at the 11.................. this year",
+          "question_id": "Q-VOL05-04-LS-011",
+          "question_number": 11,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": null,
+          "prompt_text": "Distance: 12..................",
+          "question_id": "Q-VOL05-04-LS-012",
+          "question_number": 12,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": null,
+          "prompt_text": "Prize: 13.................. for the winner",
+          "question_id": "Q-VOL05-04-LS-013",
+          "question_number": 13,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": null,
+          "prompt_text": "Finishing point: at the 14..................",
+          "question_id": "Q-VOL05-04-LS-014",
+          "question_number": 14,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "Registration site: at the 15..................",
+          "question_id": "Q-VOL05-04-LS-015",
+          "question_number": 15,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "Age limit: people who are under 16.................. are not allowed",
+          "question_id": "Q-VOL05-04-LS-016",
+          "question_number": 16,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "Need to bring: a 17.................. and spare shoes",
+          "question_id": "Q-VOL05-04-LS-017",
+          "question_number": 17,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "be careful of dogs",
+            "B": "compete with a friend",
+            "C": "run under all weather conditions",
+            "D": "warm up before running",
+            "E": "compete in groups",
+            "F": "time yourself",
+            "G": "run on various types of roads and paths"
+          },
+          "prompt_text": "Questions 18-20 Choose THREE letters, A-G. Which THREE of the following are given as the training advice by the speaker?",
+          "question_id": "Q-VOL05-04-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "be careful of dogs",
+            "B": "compete with a friend",
+            "C": "run under all weather conditions",
+            "D": "warm up before running",
+            "E": "compete in groups",
+            "F": "time yourself",
+            "G": "run on various types of roads and paths"
+          },
+          "prompt_text": "Questions 18-20 Choose THREE letters, A-G. Which THREE of the following are given as the training advice by the speaker?",
+          "question_id": "Q-VOL05-04-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "be careful of dogs",
+            "B": "compete with a friend",
+            "C": "run under all weather conditions",
+            "D": "warm up before running",
+            "E": "compete in groups",
+            "F": "time yourself",
+            "G": "run on various types of roads and paths"
+          },
+          "prompt_text": "Questions 18-20 Choose THREE letters, A-G. Which THREE of the following are given as the training advice by the speaker?",
+          "question_id": "Q-VOL05-04-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL05-04-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 5 Test 4 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL05-04-LS-G04",
+          "instruction_text": "Questions 21-26 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL05-04-LS-G05",
+          "instruction_text": "Questions 27-30 What do they think of each of the following courses? Choose FOUR letters from the box and write the correct letter, A-F, next to questions 27-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "became more engaging"
+            },
+            {
+              "label": "B",
+              "text": "Professor's note was detailed"
+            },
+            {
+              "label": "C",
+              "text": "involved lot of practical work"
+            },
+            {
+              "label": "D",
+              "text": "Profesors explanation was clear"
+            },
+            {
+              "label": "E",
+              "text": "Useful material online"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It's the final day.",
+            "B": "It will be full very soon.",
+            "C": "They don't have time later on."
+          },
+          "prompt_text": "21 Why should they choose selective course immediately?",
+          "question_id": "Q-VOL05-04-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Language course",
+            "B": "Business study",
+            "C": "Mathematics"
+          },
+          "prompt_text": "22 What is the compulsory course for all students?",
+          "question_id": "Q-VOL05-04-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It's useful.",
+            "B": "It's convenient to take.",
+            "C": "It involves a lot of work."
+          },
+          "prompt_text": "23 What does Rick think of the course Information Statistics?",
+          "question_id": "Q-VOL05-04-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "consult the students about the teaching quality",
+            "B": "look online about the related information",
+            "C": "ask their parents for suggestions"
+          },
+          "prompt_text": "24 What will they do before choosing the selective courses?",
+          "question_id": "Q-VOL05-04-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "surprising",
+            "B": "confusing",
+            "C": "valuable"
+          },
+          "prompt_text": "25 How did they feel about the art design class?",
+          "question_id": "Q-VOL05-04-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "How they register the course",
+            "B": "When the course will take place",
+            "C": "amount of work to be done online"
+          },
+          "prompt_text": "26 What does Nina want to make sure about selective courses?",
+          "question_id": "Q-VOL05-04-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "became more engaging",
+            "B": "Professor's note was detailed",
+            "C": "hoose FOUR letters from the box and write the correct letter, A-F, next to questions 27-30."
+          },
+          "prompt_text": "27 What do they think of each of the following courses?",
+          "question_id": "Q-VOL05-04-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............",
+          "options": {
+            "A": "became more engaging",
+            "B": "Professor's note was detailed",
+            "C": "involved lot of practical work",
+            "D": "Profesors explanation was clear",
+            "E": "Useful material online"
+          },
+          "prompt_text": "28 Fluid mechanics ............",
+          "question_id": "Q-VOL05-04-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............",
+          "options": {
+            "A": "became more engaging",
+            "B": "Professor's note was detailed",
+            "C": "involved lot of practical work",
+            "D": "Profesors explanation was clear",
+            "E": "Useful material online"
+          },
+          "prompt_text": "29 Computing ............",
+          "question_id": "Q-VOL05-04-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............",
+          "options": {
+            "A": "became more engaging",
+            "B": "Professor's note was detailed",
+            "C": "involved lot of practical work",
+            "D": "Profesors explanation was clear",
+            "E": "Useful material online"
+          },
+          "prompt_text": "30 Energy economy ............",
+          "question_id": "Q-VOL05-04-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL05-04-LS03",
+      "section_number": 3,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 5 Test 4 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL05-04-LS-G06",
+          "instruction_text": "Questions 31-40 (printed in source as Questions 1-10) Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "- Boar is not a 31.................. species.",
+          "question_id": "Q-VOL05-04-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "- Their number should be controlled as a result of their damage to the 32..................",
+          "question_id": "Q-VOL05-04-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "- They also spread 33..................",
+          "question_id": "Q-VOL05-04-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "- Law was passed regarding banning use of 34.................. in killing boars.",
+          "question_id": "Q-VOL05-04-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "- Measures should be taken to keep the boars in the 35.................. away from people in urban areas.",
+          "question_id": "Q-VOL05-04-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "- The early 1990s witnessed a significant population rise of boars due to their escape from 36..................",
+          "question_id": "Q-VOL05-04-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "- Red deer can also damage agricultural produce, such as grain and 37..................",
+          "question_id": "Q-VOL05-04-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "- In winter the red deer come out to the villages for 38..................",
+          "question_id": "Q-VOL05-04-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "- The number of deer keep stable for 39..................",
+          "question_id": "Q-VOL05-04-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "- Deer can have a devastating effect on the local 40..................",
+          "question_id": "Q-VOL05-04-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL05-04-LS04",
+      "section_number": 4,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 5 Test 4 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL05-04-LIS",
+  "test_number": 4,
+  "title": "IELTS VOL 5 Listening Test 4",
+  "track": "academic",
+  "volume": "VOL 5"
+}

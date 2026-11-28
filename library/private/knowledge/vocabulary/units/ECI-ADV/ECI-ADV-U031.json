@@ -1,0 +1,1642 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U031.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: the modern world",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-001",
+      "collocation_type": "adverb + adjective",
+      "expression": "absolutely vital",
+      "grammar_pattern": "adv + adj",
+      "headword": "absolutely",
+      "index_pdf_page": 164,
+      "normalized_expression": "absolutely vital",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "It’s absolutely vital that we change our ways before it’s too late."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "•   We say absolutely vital, NOT very vital."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "It’s absolutely vital that everyone plays their part in combating climate change."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-002",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "alternative energy source",
+      "grammar_pattern": "adj + np",
+      "headword": "alternative",
+      "index_pdf_page": 164,
+      "normalized_expression": "alternative energy source",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Buy a hybrid car^6, develop alternative energy sources for homes, solar heating for instance, and build more offshore^7 wind farms."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] a car can alternate between different",
+        "[^7] at sea, away from the coast"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-003",
+      "collocation_type": "noun + noun / compound",
+      "expression": "hybrid car",
+      "grammar_pattern": "n + n",
+      "headword": "car",
+      "index_pdf_page": 166,
+      "normalized_expression": "hybrid car",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Buy a hybrid car^6, develop alternative energy sources for homes, solar heating for instance, and build more offshore^7 wind farms."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] a car can alternate between different",
+        "[^7] at sea, away from the coast"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-004",
+      "collocation_type": "verb + noun",
+      "expression": "offset carbon emissions",
+      "grammar_pattern": "v + np",
+      "headword": "carbon",
+      "index_pdf_page": 166,
+      "normalized_expression": "offset carbon emissions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Some airlines have schemes now for offsetting carbon emissions^5."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] paying for an equivalent amount of carbon dioxide to be"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-005",
+      "collocation_type": "verb + noun",
+      "expression": "reduce your carbon footprint",
+      "grammar_pattern": "v + np",
+      "headword": "carbon",
+      "index_pdf_page": 166,
+      "normalized_expression": "reduce your carbon footprint",
+      "original_examples": [],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-006",
+      "collocation_type": "adjective + noun",
+      "expression": "environmental catastrophe",
+      "grammar_pattern": "adj + n",
+      "headword": "casual",
+      "index_pdf_page": 167,
+      "normalized_expression": "environmental catastrophe",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "A",
+          "text": "One expert recently warned that the risks to public health are so great that we may have less than a decade to avoid an environmental catastrophe on a global scale."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-007",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "irreversible climate change",
+      "grammar_pattern": "adj + np",
+      "headword": "change",
+      "index_pdf_page": 167,
+      "normalized_expression": "irreversible climate change",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Interviewer: So what can people do in the face of this irreversible climate change?"
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-008",
+      "collocation_type": "verb + noun",
+      "expression": "change your ways",
+      "grammar_pattern": "v + np",
+      "headword": "change",
+      "index_pdf_page": 167,
+      "normalized_expression": "change your ways",
+      "original_examples": [],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-009",
+      "collocation_type": "adjective + noun",
+      "expression": "disastrous consequences",
+      "grammar_pattern": "adj + n",
+      "headword": "consequences",
+      "index_pdf_page": 168,
+      "normalized_expression": "disastrous consequences",
+      "original_examples": [],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-010",
+      "collocation_type": "adverb + verb",
+      "expression": "eco-friendly design",
+      "grammar_pattern": "adv + v",
+      "headword": "design",
+      "index_pdf_page": 169,
+      "normalized_expression": "eco-friendly design",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "And politicians shouldn’t be afraid of introducing green taxes^9 and incentives to encourage eco-friendly design in architecture."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^9] taxes relating to the protection of the"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-011",
+      "collocation_type": "noun + of + noun",
+      "expression": "disposal of household waste",
+      "grammar_pattern": "n + of + n",
+      "headword": "disposal",
+      "index_pdf_page": 170,
+      "normalized_expression": "disposal of household waste",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "A",
+          "text": "Disposal of household waste is a daunting task for local authorities."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-012",
+      "collocation_type": "verb + adjective",
+      "expression": "run dry",
+      "grammar_pattern": "v + adj",
+      "headword": "drum up",
+      "index_pdf_page": 170,
+      "normalized_expression": "run dry",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Oil supplies will run dry^8 within 50 years."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] run out"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-013",
+      "collocation_type": "verb + noun",
+      "expression": "dump waste",
+      "grammar_pattern": "v + np",
+      "headword": "dump",
+      "index_pdf_page": 170,
+      "normalized_expression": "dump waste",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U031-31.1",
+          "origin": "original_textbook_exercise",
+          "physical_page": 71,
+          "printed_page": 67,
+          "text": "2 Who is complaining about people dumping toxic waste?"
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-014",
+      "collocation_type": "noun + noun / compound",
+      "expression": "vehicle emissions",
+      "grammar_pattern": "n + n",
+      "headword": "emissions",
+      "index_pdf_page": 171,
+      "normalized_expression": "vehicle emissions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Most of the problems come from vehicle emissions and power stations."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-015",
+      "collocation_type": "adjective + noun",
+      "expression": "renewable energy",
+      "grammar_pattern": "adj + n",
+      "headword": "energy",
+      "index_pdf_page": 171,
+      "normalized_expression": "renewable energy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Renewable energy can make a real difference."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-016",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "harmful to the environment",
+      "grammar_pattern": "adj + pp",
+      "headword": "environment",
+      "index_pdf_page": 171,
+      "normalized_expression": "harmful to the environment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "A",
+          "text": "Household waste contains many materials and substances which are extremely harmful to the environment, and authorities need long-term solutions."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-017",
+      "collocation_type": "collocational phrase",
+      "expression": "offshore wind farm",
+      "grammar_pattern": "multiword phrase",
+      "headword": "family",
+      "index_pdf_page": 172,
+      "normalized_expression": "offshore wind farm",
+      "original_examples": [],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-018",
+      "collocation_type": "verb + noun",
+      "expression": "find a solution",
+      "grammar_pattern": "v + np",
+      "headword": "find",
+      "index_pdf_page": 172,
+      "normalized_expression": "find a solution",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "With sufficient will, we can find a solution."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "•   We say find a solution, NOT give a solution."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "We need to find a solution to the problem of energy supplies."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-019",
+      "collocation_type": "adjective + noun",
+      "expression": "widespread flooding",
+      "grammar_pattern": "adj + n",
+      "headword": "flock",
+      "index_pdf_page": 173,
+      "normalized_expression": "widespread flooding",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Other areas suffer widespread flooding on a regular basis."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-020",
+      "collocation_type": "noun + noun / compound",
+      "expression": "food miles",
+      "grammar_pattern": "n + n",
+      "headword": "food",
+      "index_pdf_page": 173,
+      "normalized_expression": "food miles",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Prime:   Well, for a start we can all reduce our carbon footprint^3 by flying less, and reduce our food miles^4 by buying local produce."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] amount of carbon dioxide created by a person/business",
+        "[^4] distance food has to travel between where it is grown or"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-021",
+      "collocation_type": "verb + noun",
+      "expression": "introduce green taxes",
+      "grammar_pattern": "v + np",
+      "headword": "greatly",
+      "index_pdf_page": 174,
+      "normalized_expression": "introduce green taxes",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "And politicians shouldn’t be afraid of introducing green taxes^9 and incentives to encourage eco-friendly design in architecture."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^9] taxes relating to the protection of the"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-022",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "risk to public health",
+      "grammar_pattern": "v + prep + np",
+      "headword": "health",
+      "index_pdf_page": 175,
+      "normalized_expression": "risk to public health",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "A",
+          "text": "One expert recently warned that the risks to public health are so great that we may have less than a decade to avoid an environmental catastrophe on a global scale."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-023",
+      "collocation_type": "noun + verb",
+      "expression": "searing heat",
+      "grammar_pattern": "n + v",
+      "headword": "heart-to-heart",
+      "index_pdf_page": 175,
+      "normalized_expression": "searing heat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Parts of Europe which used to be cooler now experience intense, searing heat^1, and temperatures soar above the average every summer."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] dispose of in an irresponsible manner extreme heat ^2 extremely serious"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-024",
+      "collocation_type": "adjective + noun",
+      "expression": "solar heating",
+      "grammar_pattern": "adj + n",
+      "headword": "heart-to-heart",
+      "index_pdf_page": 175,
+      "normalized_expression": "solar heating",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "Buy a hybrid car^6, develop alternative energy sources for homes, solar heating for instance, and build more offshore^7 wind farms."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] a car can alternate between different",
+        "[^7] at sea, away from the coast"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-025",
+      "collocation_type": "adjective + noun",
+      "expression": "weather patterns",
+      "grammar_pattern": "adj + n",
+      "headword": "pattern",
+      "index_pdf_page": 180,
+      "normalized_expression": "weather patterns",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "B",
+          "text": "You only have to look at the changing weather patterns in many parts of the world."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-026",
+      "collocation_type": "noun + verb",
+      "expression": "recycle waste",
+      "grammar_pattern": "n + v",
+      "headword": "recycle",
+      "index_pdf_page": 183,
+      "normalized_expression": "recycle waste",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 70,
+          "printed_page": 66,
+          "section_id": "A",
+          "text": "Efforts to recycle waste are only a partial solution."
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-027",
+      "collocation_type": "noun + verb",
+      "expression": "temperature soars",
+      "grammar_pattern": "n + v",
+      "headword": "soaring",
+      "index_pdf_page": 185,
+      "normalized_expression": "temperature soars",
+      "original_examples": [],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U031-028",
+      "collocation_type": "noun + verb",
+      "expression": "toxic waste",
+      "grammar_pattern": "n + v",
+      "headword": "toxic",
+      "index_pdf_page": 188,
+      "normalized_expression": "toxic waste",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U031-31.1",
+          "origin": "original_textbook_exercise",
+          "physical_page": 71,
+          "printed_page": 67,
+          "text": "2 Who is complaining about people dumping toxic waste?"
+        }
+      ],
+      "physical_page": 70,
+      "printed_page": 66,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-ADV-U031",
+      "unit_number": 31,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U031-31.1",
+        "exercise_number": "31.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 71,
+        "prerequisite_confidence": "high",
+        "printed_page": 67,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U031-006",
+          "COL-ECI-ADV-U031-013",
+          "COL-ECI-ADV-U031-016",
+          "COL-ECI-ADV-U031-028"
+        ],
+        "required_expressions": [
+          "environmental catastrophe",
+          "dump waste",
+          "harmful to the environment",
+          "toxic waste"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U031-006",
+            "evidence_source": "prompt",
+            "expression": "environmental catastrophe",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-013",
+            "evidence_source": "prompt",
+            "expression": "dump waste",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-016",
+            "evidence_source": "prompt",
+            "expression": "harmful to the environment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-028",
+            "evidence_source": "prompt",
+            "expression": "toxic waste",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U031"
+      },
+      "annotated_content": "Sylvia: We found that poisonous chemicals had been thrown into the river.\nTomas: We have to protect everyone from illnesses caused by environmental problems.\nMarcos: We can collect glass and plastic from homes which can then be re-used.\nGerard: We are heading for a major disaster in terms of the pollution of the oceans.\nUlla: We must stop using this chemical. It can destroy plant and animal life.\n1 Who mentions public health?\n2 Who is complaining about people dumping toxic waste?\n3 Who is talking about avoiding the use of something which is harmful to the environment?\n4 Who is explaining about recycling household waste?\n5 Who is sounding a warning about an environmental catastrophe?",
+      "content": "Sylvia: We found that poisonous chemicals had been thrown into the river.\nTomas: We have to protect everyone from illnesses caused by environmental problems.\nMarcos: We can collect glass and plastic from homes which can then be re-used.\nGerard: We are heading for a major disaster in terms of the pollution of the oceans.\nUlla: We must stop using this chemical. It can destroy plant and animal life.\n1 Who mentions public health?\n2 Who is complaining about people dumping toxic waste?\n3 Who is talking about avoiding the use of something which is harmful to the environment?\n4 Who is explaining about recycling household waste?\n5 Who is sounding a warning about an environmental catastrophe?",
+      "exercise_id": "EX-ECI-ADV-U031-31.1",
+      "exercise_number": "31.1",
+      "hidden_key": true,
+      "instructions": "Read these remarks by different speakers, and then answer the questions.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 71,
+      "printed_page": 67,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U031"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U031-31.2",
+        "exercise_number": "31.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 71,
+        "prerequisite_confidence": "high",
+        "printed_page": 67,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U031-001",
+          "COL-ECI-ADV-U031-004",
+          "COL-ECI-ADV-U031-009",
+          "COL-ECI-ADV-U031-010",
+          "COL-ECI-ADV-U031-012",
+          "COL-ECI-ADV-U031-017"
+        ],
+        "required_expressions": [
+          "absolutely vital",
+          "offset carbon emissions",
+          "disastrous consequences",
+          "eco-friendly design",
+          "run dry",
+          "offshore wind farm"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U031-001",
+            "evidence_source": "answer_key",
+            "expression": "absolutely vital",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-004",
+            "evidence_source": "answer_key",
+            "expression": "offset carbon emissions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-009",
+            "evidence_source": "answer_key",
+            "expression": "disastrous consequences",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-010",
+            "evidence_source": "answer_key",
+            "expression": "eco-friendly design",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-012",
+            "evidence_source": "answer_key",
+            "expression": "run dry",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-017",
+            "evidence_source": "answer_key",
+            "expression": "offshore wind farm",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U031"
+      },
+      "annotated_content": "1 We looked out to sea and spotted some   wind farms.\n2 Oil supplies are likely to   dry within the next 200 years.\n3 It’s absolutely   that we all do something to reduce global warming.\n4 As a green organisation we only use architects who specialise in   design.\n5 Continued use of fossil fuels will have   consequences in the long term.\n6 The airline has a scheme where you can   your carbon emissions.",
+      "content": "1 We looked out to sea and spotted some   wind farms.\n2 Oil supplies are likely to   dry within the next 200 years.\n3 It’s absolutely   that we all do something to reduce global warming.\n4 As a green organisation we only use architects who specialise in   design.\n5 Continued use of fossil fuels will have   consequences in the long term.\n6 The airline has a scheme where you can   your carbon emissions.",
+      "exercise_id": "EX-ECI-ADV-U031-31.2",
+      "exercise_number": "31.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 71,
+      "printed_page": 67,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U031"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U031-31.3",
+        "exercise_number": "31.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 71,
+        "prerequisite_confidence": "high",
+        "printed_page": 67,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U031-007",
+          "COL-ECI-ADV-U031-011",
+          "COL-ECI-ADV-U031-015",
+          "COL-ECI-ADV-U031-017",
+          "COL-ECI-ADV-U031-018",
+          "COL-ECI-ADV-U031-019",
+          "COL-ECI-ADV-U031-020",
+          "COL-ECI-ADV-U031-028"
+        ],
+        "required_expressions": [
+          "irreversible climate change",
+          "disposal of household waste",
+          "renewable energy",
+          "offshore wind farm",
+          "find a solution",
+          "widespread flooding",
+          "food miles",
+          "toxic waste"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U031-007",
+            "evidence_source": "answer_key",
+            "expression": "irreversible climate change",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-011",
+            "evidence_source": "answer_key",
+            "expression": "disposal of household waste",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-015",
+            "evidence_source": "answer_key",
+            "expression": "renewable energy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-017",
+            "evidence_source": "answer_key",
+            "expression": "offshore wind farm",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-018",
+            "evidence_source": "answer_key",
+            "expression": "find a solution",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-019",
+            "evidence_source": "answer_key",
+            "expression": "widespread flooding",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-020",
+            "evidence_source": "answer_key",
+            "expression": "food miles",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-028",
+            "evidence_source": "prompt",
+            "expression": "toxic waste",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U031"
+      },
+      "annotated_content": "1 _How_ _far_ _our_ _food_ _travels_ _before_ _we_ _consume_ _it_ should be a concern for everyone. (mile)\n2 _Energy_ _which_ _comes_ _from_ _inexhaustible_ _sources_, such as wind, is our greatest hope for the\nfuture. (renew)\n3 The region has experienced _flooding_ _over_ _large_ _areas_ in recent years. (wide)\n4 We have caused _the_ _world’s_ _climate_ _to_ _alter_ _in_ _a_ _way_ _that_ _cannot_ _be_ _changed_ _back_. (change)\n5 We must _do_ _something_ _to_ _eliminate_ the problem of toxic waste. (solve)\n6 We should all try to reduce _the_ _amount_ _of_ _carbon_ _we_ _emit_. (foot)\n7 _Wind_ _farms_ _located_ _out_ _at_ _sea_ can provide a partial solution to the problem. (shore)\n8 The minister chairs a committee aiming to improve _the_ _way_ _we_ _get_ _rid_ _of_ _rubbish_ _from_ _our_\n_homes_. (dispose)",
+      "content": "1 How far our food travels before we consume it should be a concern for everyone. (mile)\n2 Energy which comes from inexhaustible sources, such as wind, is our greatest hope for the\nfuture. (renew)\n3 The region has experienced flooding over large areas in recent years. (wide)\n4 We have caused the world’s climate to alter in a way that cannot be changed back. (change)\n5 We must do something to eliminate the problem of toxic waste. (solve)\n6 We should all try to reduce the amount of carbon we emit. (foot)\n7 Wind farms located out at sea can provide a partial solution to the problem. (shore)\n8 The minister chairs a committee aiming to improve the way we get rid of rubbish from our\nhomes. (dispose)",
+      "exercise_id": "EX-ECI-ADV-U031-31.3",
+      "exercise_number": "31.3",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined part of each sentence using a collocation from the opposite page based on the word in brackets.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 71,
+      "printed_page": 67,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "How",
+        "far",
+        "our",
+        "food",
+        "travels",
+        "before",
+        "we",
+        "consume",
+        "it",
+        "Energy",
+        "which",
+        "comes",
+        "from",
+        "inexhaustible",
+        "sources",
+        "flooding",
+        "over",
+        "large",
+        "areas",
+        "the",
+        "world’s",
+        "climate",
+        "to",
+        "alter",
+        "in",
+        "a",
+        "way",
+        "that",
+        "cannot",
+        "be",
+        "changed",
+        "back",
+        "do",
+        "something",
+        "to",
+        "eliminate",
+        "the",
+        "amount",
+        "of",
+        "carbon",
+        "we",
+        "emit",
+        "Wind",
+        "farms",
+        "located",
+        "out",
+        "at",
+        "sea",
+        "the",
+        "way",
+        "we",
+        "get",
+        "rid",
+        "of",
+        "rubbish",
+        "from",
+        "our",
+        "homes"
+      ],
+      "unit_key": "ECI-ADV-U031"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U031-31.4",
+        "exercise_number": "31.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 71,
+        "prerequisite_confidence": "high",
+        "printed_page": 67,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U031-002",
+          "COL-ECI-ADV-U031-003",
+          "COL-ECI-ADV-U031-014",
+          "COL-ECI-ADV-U031-021",
+          "COL-ECI-ADV-U031-023",
+          "COL-ECI-ADV-U031-024",
+          "COL-ECI-ADV-U031-025"
+        ],
+        "required_expressions": [
+          "alternative energy source",
+          "hybrid car",
+          "vehicle emissions",
+          "introduce green taxes",
+          "searing heat",
+          "solar heating",
+          "weather patterns"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U031-002",
+            "evidence_source": "answer_key",
+            "expression": "alternative energy source",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-003",
+            "evidence_source": "answer_key",
+            "expression": "hybrid car",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-014",
+            "evidence_source": "answer_key",
+            "expression": "vehicle emissions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-021",
+            "evidence_source": "answer_key",
+            "expression": "introduce green taxes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-023",
+            "evidence_source": "answer_key",
+            "expression": "searing heat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-024",
+            "evidence_source": "answer_key",
+            "expression": "solar heating",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U031-025",
+            "evidence_source": "answer_key",
+            "expression": "weather patterns",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U031"
+      },
+      "annotated_content": "1 Temperatures expanded during the summer months and reached a record high.\n2 We must change our way before it is too late.\n3 They now have a sun heating system in their house; it’s very economical.\n4 The desert experiences soaring heat during the day but is cold at night.\n5 The weather designs have changed in recent years: winters are milder, summers are hotter.\n6 He has one of those mixed cars which alternates between petrol and battery power.\n7 The government must present green taxes so people who damage the environment pay more.\n8 Vehicle transmissions are the main source of pollution in big cities.\n9 We need to find alternative energy origins for private homes.",
+      "content": "1 Temperatures expanded during the summer months and reached a record high.\n2 We must change our way before it is too late.\n3 They now have a sun heating system in their house; it’s very economical.\n4 The desert experiences soaring heat during the day but is cold at night.\n5 The weather designs have changed in recent years: winters are milder, summers are hotter.\n6 He has one of those mixed cars which alternates between petrol and battery power.\n7 The government must present green taxes so people who damage the environment pay more.\n8 Vehicle transmissions are the main source of pollution in big cities.\n9 We need to find alternative energy origins for private homes.",
+      "exercise_id": "EX-ECI-ADV-U031-31.4",
+      "exercise_number": "31.4",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 71,
+      "printed_page": 67,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U031"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nGo to the United Nations Environment Programme website at www.unep.org and\nmake a note of useful collocations you find there connected with the environment.",
+  "physical_pages": [
+    70,
+    71
+  ],
+  "printed_pages": [
+    66,
+    67
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "dispose of in an irresponsible manner extreme heat ^2 extremely serious",
+      "2": "poisonous",
+      "3": "amount of carbon dioxide created by a person/business",
+      "4": "distance food has to travel between where it is grown or",
+      "5": "paying for an equivalent amount of carbon dioxide to be",
+      "6": "a car can alternate between different",
+      "7": "at sea, away from the coast",
+      "8": "run out",
+      "9": "taxes relating to the protection of the"
+    },
+    "raw_text": "A  Damaging the environment\nRead this extract from a report on getting rid of waste.\nDisposal of household waste is a daunting task for local authorities. Towns and cities cannot\njust dump^1 such waste and hope it will go away. Household waste contains many materials and\nsubstances which are extremely harmful to the environment, and authorities need long-term\nsolutions. Efforts to recycle waste are only a partial solution. Meanwhile, the problem of toxic^2\nwaste remains. One expert recently warned that the risks to public health are so great that we\nmay have less than a decade to avoid an environmental catastrophe on a global scale.\n\nB  Climate change and its consequences\nHere is an interview with Gary Prime, an American rock star known\nfor his support of environmental campaigns, who is visiting London.\nInterviewer:   Would you agree that climate change is the most urgent\nissue facing us today?\nPrime:   Definitely. You only have to look at the changing weather\npatterns in many parts of the world. It’s absolutely vital\nthat we change our ways before it’s too late. Parts of Europe\nwhich used to be cooler now experience intense, searing heat^1, and temperatures\nsoar above the average every summer. Other areas suffer widespread flooding on a\nregular basis. We can’t continue in this way without there being dire^2 consequences.\nInterviewer: So what can people do in the face of this irreversible climate change?\nPrime:   Well, for a start we can all reduce our carbon footprint^3 by flying less, and reduce\nour food miles^4 by buying local produce. Some airlines have schemes now for\noffsetting carbon emissions^5.\nInterviewer: Flying’s only one part of it, though. Most of the problems come from vehicle\nemissions and power stations.\nPrime: True, but there are things we can do about that too. Buy a\nhybrid car^6, develop alternative energy sources for homes,\nsolar heating for instance, and build more offshore^7 wind\nfarms. Oil supplies will run dry^8 within 50 years. Renewable\nenergy can make a real difference. And politicians shouldn’t\nbe afraid of introducing green taxes^9 and incentives to\nencourage eco-friendly design in architecture. With sufficient\nwill, we can find a solution.\nInterviewer: Gary Prime, thank you for giving up your time for this interview.\nPrime: No problem. I’ve got just enough time to catch my flight to Los Angeles.\nenergy sources (e.g. petrol and battery)\nmade and where it is consumed\nsaved elsewhere   environment\nCommon mistakes\n•   We say absolutely vital, NOT very vital.\nIt’s absolutely vital that everyone plays their part in combating climate change.\n•   We say find a solution, NOT give a solution.\nWe need to find a solution to the problem of energy supplies.\n\nFootnotes:\n^1 dispose of in an irresponsible manner extreme heat ^2 extremely serious\n^2 poisonous\n^3 amount of carbon dioxide created by a person/business\n^4 distance food has to travel between where it is grown or\n^5 paying for an equivalent amount of carbon dioxide to be\n^6 a car can alternate between different\n^7 at sea, away from the coast\n^8 run out\n^9 taxes relating to the protection of the",
+    "sections": [
+      {
+        "bold_spans": [
+          "Disposal of household waste",
+          "dump",
+          "waste",
+          "harmful to the environment",
+          "recycle waste",
+          "toxic",
+          "public health",
+          "environmental catastrophe"
+        ],
+        "content": "Read this extract from a report on getting rid of waste.\nDisposal of household waste is a daunting task for local authorities. Towns and cities cannot\njust dump^1 such waste and hope it will go away. Household waste contains many materials and\nsubstances which are extremely harmful to the environment, and authorities need long-term\nsolutions. Efforts to recycle waste are only a partial solution. Meanwhile, the problem of toxic^2\nwaste remains. One expert recently warned that the risks to public health are so great that we\nmay have less than a decade to avoid an environmental catastrophe on a global scale.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Damaging the environment"
+      },
+      {
+        "bold_spans": [
+          "weather",
+          "patterns",
+          "absolutely vital",
+          "change our ways",
+          "searing heat",
+          "temperatures",
+          "soar",
+          "widespread flooding",
+          "dire",
+          "consequences",
+          "irreversible climate change",
+          "reduce our carbon footprint",
+          "food miles",
+          "offsetting carbon emissions",
+          "vehicle",
+          "emissions",
+          "hybrid car",
+          "alternative energy sources",
+          "solar heating",
+          "offshore",
+          "wind",
+          "farms",
+          "run dry",
+          "Renewable",
+          "energy",
+          "green taxes",
+          "eco-friendly design",
+          "find a solution",
+          "Common mistakes",
+          "find",
+          "a solution"
+        ],
+        "content": "Here is an interview with Gary Prime, an American rock star known\nfor his support of environmental campaigns, who is visiting London.\nInterviewer:   Would you agree that climate change is the most urgent\nissue facing us today?\nPrime:   Definitely. You only have to look at the changing weather\npatterns in many parts of the world. It’s absolutely vital\nthat we change our ways before it’s too late. Parts of Europe\nwhich used to be cooler now experience intense, searing heat^1, and temperatures\nsoar above the average every summer. Other areas suffer widespread flooding on a\nregular basis. We can’t continue in this way without there being dire^2 consequences.\nInterviewer: So what can people do in the face of this irreversible climate change?\nPrime:   Well, for a start we can all reduce our carbon footprint^3 by flying less, and reduce\nour food miles^4 by buying local produce. Some airlines have schemes now for\noffsetting carbon emissions^5.\nInterviewer: Flying’s only one part of it, though. Most of the problems come from vehicle\nemissions and power stations.\nPrime: True, but there are things we can do about that too. Buy a\nhybrid car^6, develop alternative energy sources for homes,\nsolar heating for instance, and build more offshore^7 wind\nfarms. Oil supplies will run dry^8 within 50 years. Renewable\nenergy can make a real difference. And politicians shouldn’t\nbe afraid of introducing green taxes^9 and incentives to\nencourage eco-friendly design in architecture. With sufficient\nwill, we can find a solution.\nInterviewer: Gary Prime, thank you for giving up your time for this interview.\nPrime: No problem. I’ve got just enough time to catch my flight to Los Angeles.\nenergy sources (e.g. petrol and battery)\nmade and where it is consumed\nsaved elsewhere   environment\nCommon mistakes\n•   We say absolutely vital, NOT very vital.\nIt’s absolutely vital that everyone plays their part in combating climate change.\n•   We say find a solution, NOT give a solution.\nWe need to find a solution to the problem of energy supplies.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Climate change and its consequences"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "dispose of in an irresponsible manner extreme heat ^2 extremely serious",
+      "2": "poisonous",
+      "3": "amount of carbon dioxide created by a person/business",
+      "4": "distance food has to travel between where it is grown or",
+      "5": "paying for an equivalent amount of carbon dioxide to be",
+      "6": "a car can alternate between different",
+      "7": "at sea, away from the coast",
+      "8": "run out",
+      "9": "taxes relating to the protection of the"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "The environment",
+  "toc_examples": [
+    "dump waste",
+    "searing heat",
+    "offset carbon emissions"
+  ],
+  "topics": [
+    "environment_and_climate"
+  ],
+  "unit_key": "ECI-ADV-U031",
+  "unit_number": 31
+}

@@ -1,0 +1,1906 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U017.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: People and relationships",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-001",
+      "collocation_type": "noun + of + noun",
+      "expression": "aspect of someone’s personality",
+      "grammar_pattern": "n + of + n",
+      "headword": "ask",
+      "index_pdf_page": 163,
+      "normalized_expression": "aspect of someone’s personality",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-002",
+      "collocation_type": "verb + noun",
+      "expression": "bear a grudge",
+      "grammar_pattern": "v + np",
+      "headword": "bear",
+      "index_pdf_page": 164,
+      "normalized_expression": "bear a grudge",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-003",
+      "collocation_type": "adverb + adjective",
+      "expression": "brutally honest",
+      "grammar_pattern": "adv + adj",
+      "headword": "brutally",
+      "index_pdf_page": 165,
+      "normalized_expression": "brutally honest",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "confident.   brutally honest^9 and sometimes intelligent with a razor-sharp hurt others’ feelings."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^9] honest in a way that may hurt"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-004",
+      "collocation_type": "verb + noun",
+      "expression": "reveal your true character",
+      "grammar_pattern": "v + n",
+      "headword": "character",
+      "index_pdf_page": 166,
+      "normalized_expression": "reveal your true character",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "reveal your true character   Daniel’s failure to support her has   opposite = conceal/hide your true"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-005",
+      "collocation_type": "noun + of + noun",
+      "expression": "strength of character",
+      "grammar_pattern": "n + of + n",
+      "headword": "character",
+      "index_pdf_page": 166,
+      "normalized_expression": "strength of character",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-006",
+      "collocation_type": "verb + noun",
+      "expression": "come to terms with",
+      "grammar_pattern": "v + n",
+      "headword": "come",
+      "index_pdf_page": 167,
+      "normalized_expression": "come to terms with",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "come to terms with   Nick has found it hard to come to   = accept something psychologically terms with his illness."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-007",
+      "collocation_type": "adjective + noun",
+      "expression": "good company",
+      "grammar_pattern": "adj + n",
+      "headword": "company",
+      "index_pdf_page": 167,
+      "normalized_expression": "good company",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-008",
+      "collocation_type": "adverb + adjective",
+      "expression": "supremely confident",
+      "grammar_pattern": "adv + adj",
+      "headword": "conduct",
+      "index_pdf_page": 167,
+      "normalized_expression": "supremely confident",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-009",
+      "collocation_type": "verb + noun",
+      "expression": "snap decisions",
+      "grammar_pattern": "v + np",
+      "headword": "decision",
+      "index_pdf_page": 169,
+      "normalized_expression": "snap decisions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "August You have a tendency to make snap decisions^4."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] quick decisions"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-010",
+      "collocation_type": "verb + noun",
+      "expression": "hurt someone’s feelings",
+      "grammar_pattern": "v + np",
+      "headword": "feeling",
+      "index_pdf_page": 173,
+      "normalized_expression": "hurt someone’s feelings",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-011",
+      "collocation_type": "adverb + adjective",
+      "expression": "fiercely loyal",
+      "grammar_pattern": "adv + adj",
+      "headword": "fiercely",
+      "index_pdf_page": 173,
+      "normalized_expression": "fiercely loyal",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-012",
+      "collocation_type": "verb + noun",
+      "expression": "put others first",
+      "grammar_pattern": "v + np",
+      "headword": "first",
+      "index_pdf_page": 173,
+      "normalized_expression": "put others first",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "good sense of humour.   put others first."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-013",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "make a fool out of someone",
+      "grammar_pattern": "v + np + prep",
+      "headword": "food",
+      "index_pdf_page": 174,
+      "normalized_expression": "make a fool out of someone",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "imagination, but you tend to   someone is making a fool out of painfully shy in social"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-014",
+      "collocation_type": "verb + noun",
+      "expression": "give the impression",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 175,
+      "normalized_expression": "give the impression",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-015",
+      "collocation_type": "noun + of + noun",
+      "expression": "good sense of humour",
+      "grammar_pattern": "n + of + n",
+      "headword": "good",
+      "index_pdf_page": 175,
+      "normalized_expression": "good sense of humour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "good sense of humour.   put others first."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-016",
+      "collocation_type": "verb + noun",
+      "expression": "have a tendency",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have a tendency",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "August You have a tendency to make snap decisions^4."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] quick decisions"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-017",
+      "collocation_type": "verb + noun",
+      "expression": "have a vivid imagination",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have a vivid imagination",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-018",
+      "collocation_type": "verb + noun",
+      "expression": "set high standards",
+      "grammar_pattern": "v + np",
+      "headword": "high",
+      "index_pdf_page": 177,
+      "normalized_expression": "set high standards",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-019",
+      "collocation_type": "adverb + adjective",
+      "expression": "highly intelligent",
+      "grammar_pattern": "adv + adj",
+      "headword": "highly",
+      "index_pdf_page": 177,
+      "normalized_expression": "highly intelligent",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-020",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "sense of humour",
+      "grammar_pattern": "v + prep + np",
+      "headword": "humour",
+      "index_pdf_page": 177,
+      "normalized_expression": "sense of humour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "good sense of humour.   put others first."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-021",
+      "collocation_type": "verb + noun",
+      "expression": "play a joke on",
+      "grammar_pattern": "v + n",
+      "headword": "joke",
+      "index_pdf_page": 178,
+      "normalized_expression": "play a joke on",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "play a joke/trick   The children played a joke on the   NOT make a joke/trick teacher by hiding under their desks before she came into the room."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-022",
+      "collocation_type": "verb + noun",
+      "expression": "take a joke",
+      "grammar_pattern": "v + n",
+      "headword": "joke",
+      "index_pdf_page": 178,
+      "normalized_expression": "take a joke",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "take a joke   Fortunately, the teacher could take a   = didn’t mind a joke being played"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-023",
+      "collocation_type": "verb + noun",
+      "expression": "keep secrets",
+      "grammar_pattern": "v + np",
+      "headword": "keep",
+      "index_pdf_page": 178,
+      "normalized_expression": "keep secrets",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "February You have an   June The best aspect of your   keeping secrets and never bear a"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-024",
+      "collocation_type": "verb + noun",
+      "expression": "keep your temper",
+      "grammar_pattern": "v + np",
+      "headword": "keep",
+      "index_pdf_page": 178,
+      "normalized_expression": "keep your temper",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "March You have a vivid   to keep your temper^7 if you think July Although you can be"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] not get angry"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-025",
+      "collocation_type": "verb + noun",
+      "expression": "keep your word",
+      "grammar_pattern": "v + np",
+      "headword": "keep",
+      "index_pdf_page": 178,
+      "normalized_expression": "keep your word",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "company^1 but you may have a   standards for yourself and are   and always keep your word^5."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] people enjoy being with you",
+        "[^5] do what you say you will do,"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-026",
+      "collocation_type": "verb + noun",
+      "expression": "lose your patience",
+      "grammar_pattern": "v + n",
+      "headword": "lose",
+      "index_pdf_page": 180,
+      "normalized_expression": "lose your patience",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "lose your patience   Finally I lost my patience and   = lost my temper, became angry shouted at her."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-027",
+      "collocation_type": "verb + noun",
+      "expression": "lose your temper",
+      "grammar_pattern": "v + np",
+      "headword": "lose",
+      "index_pdf_page": 180,
+      "normalized_expression": "lose your temper",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "lose your temper too easily.   you^8."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] trying to deceive or trick you"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-028",
+      "collocation_type": "noun + verb",
+      "expression": "razor-sharp mind",
+      "grammar_pattern": "n + v",
+      "headword": "mind",
+      "index_pdf_page": 181,
+      "normalized_expression": "razor-sharp mind",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-029",
+      "collocation_type": "adjective + noun",
+      "expression": "outgoing personality",
+      "grammar_pattern": "adj + n",
+      "headword": "outgoing",
+      "index_pdf_page": 182,
+      "normalized_expression": "outgoing personality",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "outgoing personality and a   personality is the way you always   grudge^6."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] resent for a long time bad things"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-030",
+      "collocation_type": "adverb + adjective",
+      "expression": "painfully shy",
+      "grammar_pattern": "adv + adj",
+      "headword": "painfully",
+      "index_pdf_page": 183,
+      "normalized_expression": "painfully shy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "imagination, but you tend to   someone is making a fool out of painfully shy in social"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-031",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "play a trick on",
+      "grammar_pattern": "v + np + prep",
+      "headword": "play",
+      "index_pdf_page": 184,
+      "normalized_expression": "play a trick on",
+      "original_examples": [],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-032",
+      "collocation_type": "verb + noun",
+      "expression": "swallow your pride",
+      "grammar_pattern": "v + n",
+      "headword": "pride",
+      "index_pdf_page": 184,
+      "normalized_expression": "swallow your pride",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "swallow your pride   Isabella swallowed her pride and   = she did it even though it was"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-033",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "sense of responsibility",
+      "grammar_pattern": "v + prep + np",
+      "headword": "responsibility",
+      "index_pdf_page": 186,
+      "normalized_expression": "sense of responsibility",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "January You are good   May You set high   strong sense of responsibility"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-034",
+      "collocation_type": "adjective + noun",
+      "expression": "selfish streak",
+      "grammar_pattern": "adj + n",
+      "headword": "selfish",
+      "index_pdf_page": 187,
+      "normalized_expression": "selfish streak",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "A",
+          "text": "selfish streak^2.   fiercely^3 loyal to your friends."
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] you sometimes act in a selfish way",
+        "[^3] stronger than extremely"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-035",
+      "collocation_type": "verb + noun",
+      "expression": "throw a tantrum",
+      "grammar_pattern": "v + n",
+      "headword": "tall",
+      "index_pdf_page": 191,
+      "normalized_expression": "throw a tantrum",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "throw a tantrum   The child threw a tantrum when I   = behaved in a very uncontrolled"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U017-036",
+      "collocation_type": "verb + noun",
+      "expression": "threw a tantrum",
+      "grammar_pattern": "v + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "threw a tantrum",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 42,
+          "printed_page": 38,
+          "section_id": "B",
+          "text": "throw a tantrum   The child threw a tantrum when I   = behaved in a very uncontrolled"
+        }
+      ],
+      "physical_page": 42,
+      "printed_page": 38,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "people_and_relationships"
+      ],
+      "unit_key": "ECI-INT-U017",
+      "unit_number": 17,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U017-17.1",
+        "exercise_number": "17.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 43,
+        "prerequisite_confidence": "high",
+        "printed_page": 39,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U017-002",
+          "COL-ECI-INT-U017-003",
+          "COL-ECI-INT-U017-009",
+          "COL-ECI-INT-U017-010",
+          "COL-ECI-INT-U017-013",
+          "COL-ECI-INT-U017-027",
+          "COL-ECI-INT-U017-030",
+          "COL-ECI-INT-U017-034"
+        ],
+        "required_expressions": [
+          "bear a grudge",
+          "brutally honest",
+          "snap decisions",
+          "hurt someone’s feelings",
+          "make a fool out of someone",
+          "lose your temper",
+          "painfully shy",
+          "selfish streak"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U017-002",
+            "evidence_source": "answer_key",
+            "expression": "bear a grudge",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-003",
+            "evidence_source": "answer_key",
+            "expression": "brutally honest",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-009",
+            "evidence_source": "answer_key",
+            "expression": "snap decisions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-010",
+            "evidence_source": "answer_key",
+            "expression": "hurt someone’s feelings",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-013",
+            "evidence_source": "answer_key",
+            "expression": "make a fool out of someone",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-027",
+            "evidence_source": "answer_key",
+            "expression": "lose your temper",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-030",
+            "evidence_source": "answer_key",
+            "expression": "painfully shy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-034",
+            "evidence_source": "answer_key",
+            "expression": "selfish streak",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U017"
+      },
+      "annotated_content": "",
+      "content": "",
+      "exercise_id": "EX-ECI-INT-U017-17.1",
+      "exercise_number": "17.1",
+      "hidden_key": true,
+      "instructions": "Which of the collocations in A describe negatives aspects of character?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 43,
+      "printed_page": 39,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U017"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U017-17.2",
+        "exercise_number": "17.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 43,
+        "prerequisite_confidence": "high",
+        "printed_page": 39,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U017-001",
+          "COL-ECI-INT-U017-002",
+          "COL-ECI-INT-U017-003",
+          "COL-ECI-INT-U017-007",
+          "COL-ECI-INT-U017-010",
+          "COL-ECI-INT-U017-011",
+          "COL-ECI-INT-U017-012",
+          "COL-ECI-INT-U017-013",
+          "COL-ECI-INT-U017-014",
+          "COL-ECI-INT-U017-015",
+          "COL-ECI-INT-U017-016",
+          "COL-ECI-INT-U017-017",
+          "COL-ECI-INT-U017-019",
+          "COL-ECI-INT-U017-020",
+          "COL-ECI-INT-U017-023",
+          "COL-ECI-INT-U017-024",
+          "COL-ECI-INT-U017-025",
+          "COL-ECI-INT-U017-026",
+          "COL-ECI-INT-U017-027",
+          "COL-ECI-INT-U017-028",
+          "COL-ECI-INT-U017-029",
+          "COL-ECI-INT-U017-030",
+          "COL-ECI-INT-U017-033",
+          "COL-ECI-INT-U017-034"
+        ],
+        "required_expressions": [
+          "aspect of someone’s personality",
+          "bear a grudge",
+          "brutally honest",
+          "good company",
+          "hurt someone’s feelings",
+          "fiercely loyal",
+          "put others first",
+          "make a fool out of someone",
+          "give the impression",
+          "good sense of humour",
+          "have a tendency",
+          "have a vivid imagination",
+          "highly intelligent",
+          "sense of humour",
+          "keep secrets",
+          "keep your temper",
+          "keep your word",
+          "lose your patience",
+          "lose your temper",
+          "razor-sharp mind",
+          "outgoing personality",
+          "painfully shy",
+          "sense of responsibility",
+          "selfish streak"
+        ],
+        "required_target_count": 24,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U017-001",
+            "evidence_source": "answer_key",
+            "expression": "aspect of someone’s personality",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-002",
+            "evidence_source": "answer_key",
+            "expression": "bear a grudge",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-003",
+            "evidence_source": "answer_key",
+            "expression": "brutally honest",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-007",
+            "evidence_source": "answer_key",
+            "expression": "good company",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-010",
+            "evidence_source": "answer_key",
+            "expression": "hurt someone’s feelings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-011",
+            "evidence_source": "answer_key",
+            "expression": "fiercely loyal",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-012",
+            "evidence_source": "answer_key",
+            "expression": "put others first",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-013",
+            "evidence_source": "answer_key",
+            "expression": "make a fool out of someone",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-014",
+            "evidence_source": "answer_key",
+            "expression": "give the impression",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-015",
+            "evidence_source": "answer_key",
+            "expression": "good sense of humour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-016",
+            "evidence_source": "answer_key",
+            "expression": "have a tendency",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-017",
+            "evidence_source": "answer_key",
+            "expression": "have a vivid imagination",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-019",
+            "evidence_source": "answer_key",
+            "expression": "highly intelligent",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-020",
+            "evidence_source": "answer_key",
+            "expression": "sense of humour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-023",
+            "evidence_source": "answer_key",
+            "expression": "keep secrets",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-024",
+            "evidence_source": "answer_key",
+            "expression": "keep your temper",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-025",
+            "evidence_source": "answer_key",
+            "expression": "keep your word",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-026",
+            "evidence_source": "answer_key",
+            "expression": "lose your patience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-027",
+            "evidence_source": "answer_key",
+            "expression": "lose your temper",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-028",
+            "evidence_source": "answer_key",
+            "expression": "razor-sharp mind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-029",
+            "evidence_source": "answer_key",
+            "expression": "outgoing personality",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-030",
+            "evidence_source": "answer_key",
+            "expression": "painfully shy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-033",
+            "evidence_source": "answer_key",
+            "expression": "sense of responsibility",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-034",
+            "evidence_source": "answer_key",
+            "expression": "selfish streak",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U017"
+      },
+      "annotated_content": "1   4\nI know that I.................................................... a tendency to   Should I talk about personal matters to my\n.................................................... a grudge, but I just can’t   closest colleague at work? She is not very\nforget something bad a friend did to me   good at.................................................... secrets and she\nrecently. She has a selfish s....................................................   has a very v.................................................... imagination.\nand doesn’t care sometimes how much   She always promises not to tell other people,\nshe.................................................... my feelings. I am finding   but I’m not sure she\nit increasingly hard to k.................................................... my   always.................................................... her word.\ntemper with her. But perhaps it might be better   Jan H.\nto l.................................................... my temper and let her\nknow how I really feel?\n5\nSilvia M.   My boyfriend has a really friendly,\no.................................................... personality and a great\n.................................................... of humour. He’s..........................................\n2\nI have always tried to....................................................   intelligent and has a....................................................-sharp\nothers first and not to think of myself.   mind. The perfect man. We’ve been together now\nI believe you should not lose your   for a year, and I like him a lot, but don’t love him\np.................................................... with your friends, but if   any more. Should I be b.................................................... honest\nsomeone seems to enjoy.................................................... a   with him and tell him?\nfool out of you in front of other people, do   Lydia T.\nthose rules of friendship still apply?\n6\nStefan P.\nI think a friend is destroying himself with drugs. I\nfeel a.................................................... of responsibility towards\n3   him. He has always been f.................................................... loyal to\nI’m a little shy with new people, though not\np.................................................... shy, but sometimes I   me in good and bad times, which is a wonderful\nthink I.................................................... the impression   a.................................................... of his personality. I feel I ought\nthat I’m unfriendly. How can I convince   to contact the police or social services, but I don’t\npeople that I’m good c.................................................... and   want to make a s.................................................... decision which\nworth getting to know?   I’ll regret later.\nTom W.   Gary J.",
+      "content": "1   4\nI know that I .................................................... a tendency to   Should I talk about personal matters to my\n.................................................... a grudge, but I just can’t   closest colleague at work? She is not very\nforget something bad a friend did to me   good at .................................................... secrets and she\nrecently. She has a selfish s....................................................   has a very v.................................................... imagination.\nand doesn’t care sometimes how much   She always promises not to tell other people,\nshe .................................................... my feelings. I am finding   but I’m not sure she\nit increasingly hard to k.................................................... my   always .................................................... her word.\ntemper with her. But perhaps it might be better   Jan H.\nto l.................................................... my temper and let her\nknow how I really feel?\n5\nSilvia M.   My boyfriend has a really friendly,\no.................................................... personality and a great\n.................................................... of humour. He’s ..........................................\n2\nI have always tried to ....................................................   intelligent and has a ....................................................-sharp\nothers first and not to think of myself.   mind. The perfect man. We’ve been together now\nI believe you should not lose your   for a year, and I like him a lot, but don’t love him\np.................................................... with your friends, but if   any more. Should I be b.................................................... honest\nsomeone seems to enjoy .................................................... a   with him and tell him?\nfool out of you in front of other people, do   Lydia T.\nthose rules of friendship still apply?\n6\nStefan P.\nI think a friend is destroying himself with drugs. I\nfeel a .................................................... of responsibility towards\n3   him. He has always been f.................................................... loyal to\nI’m a little shy with new people, though not\np.................................................... shy, but sometimes I   me in good and bad times, which is a wonderful\nthink I .................................................... the impression   a.................................................... of his personality. I feel I ought\nthat I’m unfriendly. How can I convince   to contact the police or social services, but I don’t\npeople that I’m good c.................................................... and   want to make a s.................................................... decision which\nworth getting to know?   I’ll regret later.\nTom W.   Gary J.",
+      "exercise_id": "EX-ECI-INT-U017-17.2",
+      "exercise_number": "17.2",
+      "hidden_key": true,
+      "instructions": "Add the missing words in these letters to a magazine where readers are discussing their and others’ characters. You are sometimes given the first letter.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 43,
+      "printed_page": 39,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U017"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U017-17.3",
+        "exercise_number": "17.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 43,
+        "prerequisite_confidence": "high",
+        "printed_page": 39,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U017-006",
+          "COL-ECI-INT-U017-018",
+          "COL-ECI-INT-U017-021",
+          "COL-ECI-INT-U017-022",
+          "COL-ECI-INT-U017-035"
+        ],
+        "required_expressions": [
+          "come to terms with",
+          "set high standards",
+          "play a joke on",
+          "take a joke",
+          "throw a tantrum"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U017-006",
+            "evidence_source": "answer_key",
+            "expression": "come to terms with",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-018",
+            "evidence_source": "answer_key",
+            "expression": "set high standards",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-021",
+            "evidence_source": "answer_key",
+            "expression": "play a joke on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-022",
+            "evidence_source": "answer_key",
+            "expression": "take a joke",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U017-035",
+            "evidence_source": "answer_key",
+            "expression": "throw a tantrum",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U017"
+      },
+      "annotated_content": "1 A: Charlie’s found it hard to accept psychologically the fact that he’s now divorced.\nB: Yes, he’s found it hard............................................... with his new situation.\n2 A: Parker’s problem is he can’t laugh when people play jokes on him.\nB: No, it’s true. He just can’t..............................................., can he?\n3 A: Well, Sara’s behaviour last night certainly showed the truth about her.\nB: Yes, it certainly................................................\n4 A: She always has very high expectations of both herself and her children.\nB: Yes, she always................................................\n5 A: Max started screaming and stamping his feet when I tried to put him to bed.\nB: Well, two-year-olds oft en................................................",
+      "content": "1 A: Charlie’s found it hard to accept psychologically the fact that he’s now divorced.\nB: Yes, he’s found it hard ............................................... with his new situation.\n2 A: Parker’s problem is he can’t laugh when people play jokes on him.\nB: No, it’s true. He just can’t ..............................................., can he?\n3 A: Well, Sara’s behaviour last night certainly showed the truth about her.\nB: Yes, it certainly ............................................... .\n4 A: She always has very high expectations of both herself and her children.\nB: Yes, she always ............................................... .\n5 A: Max started screaming and stamping his feet when I tried to put him to bed.\nB: Well, two-year-olds oft en ............................................... .",
+      "exercise_id": "EX-ECI-INT-U017-17.3",
+      "exercise_number": "17.3",
+      "hidden_key": true,
+      "instructions": "Complete B’s remarks in these conversations so that they mean more or less the same as A’s, using collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 43,
+      "printed_page": 39,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U017"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_concept",
+        "exercise_id": "EX-ECI-INT-U017-17.4",
+        "exercise_number": "17.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 43,
+        "prerequisite_confidence": "medium",
+        "printed_page": 39,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U017"
+      },
+      "annotated_content": "1 … where word has the meaning of promise?\n2 … where temper relates to behaviour?\n3 … where sense of … relates to an aspect of character?",
+      "content": "1 … where word has the meaning of promise?\n2 … where temper relates to behaviour?\n3 … where sense of … relates to an aspect of character?",
+      "exercise_id": "EX-ECI-INT-U017-17.4",
+      "exercise_number": "17.4",
+      "hidden_key": true,
+      "instructions": "Look in your dictionary. Can you find any other collocations …",
+      "italic_spans": [
+        "word",
+        "temper",
+        "sense of …"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 43,
+      "printed_page": 39,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U017"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    42,
+    43
+  ],
+  "printed_pages": [
+    38,
+    39
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "people enjoy being with you",
+      "2": "you sometimes act in a selfish way",
+      "3": "stronger than extremely",
+      "4": "quick decisions",
+      "5": "do what you say you will do,",
+      "6": "resent for a long time bad things",
+      "7": "not get angry",
+      "8": "trying to deceive or trick you",
+      "9": "honest in a way that may hurt"
+    },
+    "raw_text": "A  Your month of birth and your character\nAugust You have a tendency\nto make snap decisions^4.\nAstrological Forecast\nSeptember You have a\nJanuary You are good   May You set high   strong sense of responsibility\ncompany^1 but you may have a   standards for yourself and are   and always keep your word^5.\nselfish streak^2.   fiercely^3 loyal to your friends.\nOctober You are good at\nFebruary You have an   June The best aspect of your   keeping secrets and never bear a\noutgoing personality and a   personality is the way you always   grudge^6.\ngood sense of humour.   put others first.\nNovember You find it hard\nMarch You have a vivid   to keep your temper^7 if you think\nJuly Although you can be\nimagination, but you tend to   someone is making a fool out of\npainfully shy in social\nlose your temper too easily.   you^8.\nsituations, at work you give the\nimpression of being supremely   December You can be\nApril You are highly\nconfident.   brutally honest^9 and sometimes\nintelligent with a razor-sharp\nhurt others’ feelings.\nmind.\nothers have done to you\nkeep your promises\n\nB  Behaviour: verb + noun collocations\ncollocation   example   comment\nplay a joke/trick   The children played a joke on the   NOT make a joke/trick\nteacher by hiding under their desks\nbefore she came into the room.\ntake a joke   Fortunately, the teacher could take a   = didn’t mind a joke being played\njoke and didn’t punish them.   on her\nswallow your pride   Isabella swallowed her pride and   = she did it even though it was\nadmitted that she was wrong.   embarrassing for her\nthrow a tantrum   The child threw a tantrum when I   = behaved in a very uncontrolled\nwouldn’t buy him any sweets.   manner\nlose your patience   Finally I lost my patience and   = lost my temper, became angry\nshouted at her.\ncome to terms with   Nick has found it hard to come to   = accept something psychologically\nterms with his illness.\nreveal your true character   Daniel’s failure to support her has   opposite = conceal/hide your true\ncertainly revealed his true character.   character\nTip\nAssociating these collocations with people you know may help you to learn them.\n\nFootnotes:\n^1 people enjoy being with you\n^2 you sometimes act in a selfish way\n^3 stronger than extremely\n^4 quick decisions\n^5 do what you say you will do,\n^6 resent for a long time bad things\n^7 not get angry\n^8 trying to deceive or trick you\n^9 honest in a way that may hurt",
+    "sections": [
+      {
+        "bold_spans": [
+          "have a tendency",
+          "snap decisions",
+          "good",
+          "set high",
+          "sense of responsibility",
+          "company",
+          "standards",
+          "keep your word",
+          "selfish streak",
+          "fiercely",
+          "loyal",
+          "an",
+          "aspect of your",
+          "bear a",
+          "outgoing personality",
+          "personality",
+          "grudge",
+          "good sense of humour",
+          "put others first",
+          "have a vivid",
+          "keep your temper",
+          "imagination",
+          "making a fool out of",
+          "painfully shy",
+          "lose your temper",
+          "you",
+          "give the",
+          "impression of",
+          "supremely",
+          "highly",
+          "confident",
+          "brutally honest",
+          "intelligent",
+          "razor-sharp",
+          "hurt others’ feelings",
+          "mind"
+        ],
+        "content": "August You have a tendency\nto make snap decisions^4.\nAstrological Forecast\nSeptember You have a\nJanuary You are good   May You set high   strong sense of responsibility\ncompany^1 but you may have a   standards for yourself and are   and always keep your word^5.\nselfish streak^2.   fiercely^3 loyal to your friends.\nOctober You are good at\nFebruary You have an   June The best aspect of your   keeping secrets and never bear a\noutgoing personality and a   personality is the way you always   grudge^6.\ngood sense of humour.   put others first.\nNovember You find it hard\nMarch You have a vivid   to keep your temper^7 if you think\nJuly Although you can be\nimagination, but you tend to   someone is making a fool out of\npainfully shy in social\nlose your temper too easily.   you^8.\nsituations, at work you give the\nimpression of being supremely   December You can be\nApril You are highly\nconfident.   brutally honest^9 and sometimes\nintelligent with a razor-sharp\nhurt others’ feelings.\nmind.\nothers have done to you\nkeep your promises",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Your month of birth and your character"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "comment",
+          "played a joke on",
+          "take a",
+          "joke",
+          "swallowed her pride",
+          "threw a tantrum",
+          "lost my patience",
+          "come to",
+          "terms with",
+          "revealed his true character",
+          "Tip"
+        ],
+        "content": "collocation   example   comment\nplay a joke/trick   The children played a joke on the   NOT make a joke/trick\nteacher by hiding under their desks\nbefore she came into the room.\ntake a joke   Fortunately, the teacher could take a   = didn’t mind a joke being played\njoke and didn’t punish them.   on her\nswallow your pride   Isabella swallowed her pride and   = she did it even though it was\nadmitted that she was wrong.   embarrassing for her\nthrow a tantrum   The child threw a tantrum when I   = behaved in a very uncontrolled\nwouldn’t buy him any sweets.   manner\nlose your patience   Finally I lost my patience and   = lost my temper, became angry\nshouted at her.\ncome to terms with   Nick has found it hard to come to   = accept something psychologically\nterms with his illness.\nreveal your true character   Daniel’s failure to support her has   opposite = conceal/hide your true\ncertainly revealed his true character.   character\nTip\nAssociating these collocations with people you know may help you to learn them.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Behaviour: verb + noun collocations"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "people enjoy being with you",
+      "2": "you sometimes act in a selfish way",
+      "3": "stronger than extremely",
+      "4": "quick decisions",
+      "5": "do what you say you will do,",
+      "6": "resent for a long time bad things",
+      "7": "not get angry",
+      "8": "trying to deceive or trick you",
+      "9": "honest in a way that may hurt"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Tip",
+        "section_id": "B",
+        "text": "Tip Associating these collocations with people you know may help you to learn them."
+      }
+    ]
+  },
+  "title": "People: character and behaviour Astrological Forecast",
+  "toc_examples": [
+    "have a vivid imagination",
+    "lose your patience"
+  ],
+  "topics": [
+    "people_and_relationships"
+  ],
+  "unit_key": "ECI-INT-U017",
+  "unit_number": 17
+}

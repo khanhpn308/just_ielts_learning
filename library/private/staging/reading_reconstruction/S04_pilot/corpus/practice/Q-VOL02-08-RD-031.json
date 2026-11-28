@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "932ef12c586bbaa1019199c4ec9c231251df6e3363014277a95eda2bccd9f622",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1184, 4873, 8701, 5007], \"page\": 129}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-08-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "they take decade to teach",
+    "B": "they have been in great demand",
+    "C": "they have aroused the suspicions of some agencies",
+    "D": "they can be used by a limited range of occupations."
+  },
+  "passage_id": "PASSAGE-VOL02-08-RD03",
+  "prompt_text": "what point does the writer make about Ekman’s techniques in the fourth paragraph?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-08-RD-031",
+  "question_number": 31,
+  "question_type": "multiple-choice-single"
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a168b502cc074dd6c2183f9f9ec40fff9925d9e50a2a97eef2b4dd977936b550",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1530, 2377, 8476, 3788], \"page\": 66}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "10 Peter N Stearns believes that the study of history helps people to avoid ...............",
+  "group_id": "QG-VOL02-04-RD01-G03",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL02-04-RD01",
+  "prompt_text": "10 Peter N Stearns believes that the study of history helps people to avoid ...............",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-04-RD-010",
+  "question_number": 10,
+  "question_type": "sentence-completion"
+}

@@ -1,0 +1,62 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "dc724641aa7887ece7cd108e215634820905490fdc5e8fb4594c1073a6f75347",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [16]}, {\"element\": [17]}, {\"element\": [18]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 8,
+  "group_id": "QG-VOL06-01-RD01-G01",
+  "instruction_text": "Questions 1-8 Look at the following theories (Questions 1-8) and the list of researchers below.\nMatch each theory with the correct researcher(s), A-F.\nWrite the correct letter, A-F, in boxes 1-8 on your answer sheet. NB You may use any letter more than once.",
+  "passage_id": "PASSAGE-VOL06-01-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Jim Bowler"
+    },
+    {
+      "label": "B",
+      "text": "Alan Thorne"
+    },
+    {
+      "label": "C",
+      "text": "Tim Flannery"
+    },
+    {
+      "label": "D",
+      "text": "Rainer Grün"
+    },
+    {
+      "label": "E",
+      "text": "Richard Roberts and Tim Flannery"
+    },
+    {
+      "label": "F",
+      "text": "Judith Field and Richard Fullager"
+    }
+  ],
+  "start_question_number": 1,
+  "word_limit_rule": null
+}

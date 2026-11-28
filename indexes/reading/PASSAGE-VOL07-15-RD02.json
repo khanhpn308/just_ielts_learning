@@ -1,0 +1,272 @@
+{
+  "passage_id": "PASSAGE-VOL07-15-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-15-RD02.json",
+  "title": "Should we stop eating meat?",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-15-RD02-G01.json",
+      "context": "A B C D E F G H I",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-014.json",
+          "question_id": "Q-VOL07-15-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-014": "REF-PASSAGE-VOL07-15-RD02-SLOT-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-015.json",
+          "question_id": "Q-VOL07-15-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-015": "REF-PASSAGE-VOL07-15-RD02-SLOT-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-016.json",
+          "question_id": "Q-VOL07-15-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-016": "REF-PASSAGE-VOL07-15-RD02-SLOT-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-017.json",
+          "question_id": "Q-VOL07-15-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-017": "REF-PASSAGE-VOL07-15-RD02-SLOT-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-15-RD02-G02.json",
+      "context": "How does agriculture damage the environment?\nAgriculture causes significant harm to the environment in a number of ways,\nincluding the frequent use of 18………..in modern farming and the cutting down of\ntrees. It is also responsible for the production of many greenhouse gases, more so\nthan 19…………. is. However, it is livestock farming in particular that is most\nharmful, because cows, chickens and sheep, for example, are given vast quantities\nof grain which could be consumed by people instead. A meat-free diet would mean\nthat actually less 20……… could be used for crops. Far less chemical pollution,\nspecifically in the form of 21………would also be released into the environment,\nespecially if consumers cut out dairy and egg products as well as meat. In the US,\nthere is clear evidence that considerable 22……… is caused by the demand for\ngrazing land, although there is no information on this from other countries.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-018.json",
+          "question_id": "Q-VOL07-15-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-018": "REF-PASSAGE-VOL07-15-RD02-SLOT-018"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD02-SLOT-018": {
+              "end": 158,
+              "start": 151,
+              "token": "18……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-019.json",
+          "question_id": "Q-VOL07-15-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-019": "REF-PASSAGE-VOL07-15-RD02-SLOT-019"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD02-SLOT-019": {
+              "end": 295,
+              "start": 288,
+              "token": "19…………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-020.json",
+          "question_id": "Q-VOL07-15-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-020": "REF-PASSAGE-VOL07-15-RD02-SLOT-020"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD02-SLOT-020": {
+              "end": 546,
+              "start": 541,
+              "token": "20………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-021.json",
+          "question_id": "Q-VOL07-15-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-021": "REF-PASSAGE-VOL07-15-RD02-SLOT-021"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD02-SLOT-021": {
+              "end": 634,
+              "start": 629,
+              "token": "21………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-022.json",
+          "question_id": "Q-VOL07-15-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-022": "REF-PASSAGE-VOL07-15-RD02-SLOT-022"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-15-RD02-SLOT-022": {
+              "end": 809,
+              "start": 804,
+              "token": "22………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-15-RD02-G03.json",
+      "context": "List of People",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-023.json",
+          "question_id": "Q-VOL07-15-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-023": "REF-PASSAGE-VOL07-15-RD02-SLOT-023"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-024.json",
+          "question_id": "Q-VOL07-15-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-024": "REF-PASSAGE-VOL07-15-RD02-SLOT-024"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-025.json",
+          "question_id": "Q-VOL07-15-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-025": "REF-PASSAGE-VOL07-15-RD02-SLOT-025"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-15-RD-026.json",
+          "question_id": "Q-VOL07-15-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL07-15-RD-026": "REF-PASSAGE-VOL07-15-RD02-SLOT-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

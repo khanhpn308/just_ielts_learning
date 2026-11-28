@@ -1,0 +1,262 @@
+{
+  "passage_id": "PASSAGE-VOL09-01-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL09-01-RD02.json",
+  "title": "Coins – the first form of money",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL09-01-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x",
+        "xi"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-014.json",
+          "question_id": "Q-VOL09-01-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-014": "REF-PASSAGE-VOL09-01-RD02-SLOT-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-015.json",
+          "question_id": "Q-VOL09-01-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-015": "REF-PASSAGE-VOL09-01-RD02-SLOT-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-016.json",
+          "question_id": "Q-VOL09-01-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-016": "REF-PASSAGE-VOL09-01-RD02-SLOT-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-017.json",
+          "question_id": "Q-VOL09-01-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-017": "REF-PASSAGE-VOL09-01-RD02-SLOT-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-018.json",
+          "question_id": "Q-VOL09-01-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-018": "REF-PASSAGE-VOL09-01-RD02-SLOT-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-019.json",
+          "question_id": "Q-VOL09-01-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-019": "REF-PASSAGE-VOL09-01-RD02-SLOT-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-020.json",
+          "question_id": "Q-VOL09-01-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-020": "REF-PASSAGE-VOL09-01-RD02-SLOT-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL09-01-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 2,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-021.json",
+          "question_id": "Q-VOL09-01-RD-021",
+          "numbers": [
+            21,
+            22
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-021": "REF-PASSAGE-VOL09-01-RD02-SLOT-021",
+            "Q-VOL09-01-RD-022": "REF-PASSAGE-VOL09-01-RD02-SLOT-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL09-01-RD02-G03.json",
+      "context": "Greek traders and coins The ancient Greek 23 ……… was made up of many city-states which were spread over a large area. Many Greeks were seafarers who travelled the seas trading. Before coins, they had to do this through  24 ……….. . This meant that, whenever they set out, they had to carry a lot of goods, which could get damaged on the voyages. The Greeks liked coins; they were made of metal, and the weather and sea had little effect on them. The Greeks had a plentiful supply of 25 ………..     which they mined themselves, but were able to avoid the problem of 26 ……….  which the Spanish encountered much later, after they allowed too much gold from the New World to enter their economy.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-023.json",
+          "question_id": "Q-VOL09-01-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-023": "REF-PASSAGE-VOL09-01-RD02-SLOT-023"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL09-01-RD02-SLOT-023": {
+              "end": 48,
+              "start": 42,
+              "token": "23 ………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-024.json",
+          "question_id": "Q-VOL09-01-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-024": "REF-PASSAGE-VOL09-01-RD02-SLOT-024"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL09-01-RD02-SLOT-024": {
+              "end": 228,
+              "start": 220,
+              "token": "24 ……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-025.json",
+          "question_id": "Q-VOL09-01-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-025": "REF-PASSAGE-VOL09-01-RD02-SLOT-025"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL09-01-RD02-SLOT-025": {
+              "end": 490,
+              "start": 482,
+              "token": "25 ……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-026.json",
+          "question_id": "Q-VOL09-01-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-026": "REF-PASSAGE-VOL09-01-RD02-SLOT-026"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL09-01-RD02-SLOT-026": {
+              "end": 569,
+              "start": 562,
+              "token": "26 ………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

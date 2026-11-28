@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.2.0",
   "skills": {
     "reading": {
       "status": "AVAILABLE",
@@ -29,10 +29,35 @@
           "grading_scope": "QUALITATIVE_SELF_CHECK_ONLY"
         }
       ],
-      "unavailable_notice": "knowledge/reading/unavailable_catalog.md"
+      "unavailable_notice": "knowledge/reading/unavailable_catalog.md",
+      "library": {
+        "availability": "provisional_practice",
+        "academic_verification": "S05_PASS_FOR_PRIVATE_PROVISIONAL_USE",
+        "publication_rights": "operator_confirmation_required",
+        "by_volume": {
+          "VOL01": "indexes/reading/VOL01.json",
+          "VOL02": "indexes/reading/VOL02.json",
+          "VOL03": "indexes/reading/VOL03.json",
+          "VOL06": "indexes/reading/VOL06.json",
+          "VOL07": "indexes/reading/VOL07.json",
+          "VOL09": "indexes/reading/VOL09.json"
+        },
+        "feedback_path_pattern": "indexes/reading/feedback/{passage_id}.json",
+        "key_label_vi": "Khóa tham khảo chưa xác minh",
+        "grading_scope": "qualitative_self_check_only",
+        "automatic_grading": false,
+        "diagnostic_grading": false,
+        "official_answer_authority": false,
+        "band_conversion": false,
+        "default": {
+          "volume": "VOL06",
+          "test": 6,
+          "passage": 1
+        }
+      }
     },
     "listening": {
-      "status": "STRATEGY_ONLY_AUDIO_UNAVAILABLE",
+      "status": "PARTIAL_AUDIO_UNAVAILABLE",
       "items": [
         {
           "guide_id": "LS-AUTH-001",
@@ -47,7 +72,28 @@
       ],
       "unavailable_notice": "knowledge/listening/README.md",
       "audio_available": false,
-      "audio_test_count": 0
+      "audio_test_count": 0,
+      "library": {
+        "by_volume": {
+          "VOL01": "indexes/listening/VOL01.json",
+          "VOL02": "indexes/listening/VOL02.json",
+          "VOL03": "indexes/listening/VOL03.json",
+          "VOL04": "indexes/listening/VOL04.json",
+          "VOL05": "indexes/listening/VOL05.json",
+          "VOL06": "indexes/listening/VOL06.json",
+          "VOL07": "indexes/listening/VOL07.json",
+          "VOL08": "indexes/listening/VOL08.json",
+          "VOL09": "indexes/listening/VOL09.json"
+        },
+        "default": {
+          "volume": "VOL09",
+          "test": 6
+        },
+        "feedback_path_pattern": "indexes/listening/feedback/{test_id}.json",
+        "strategy_file": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+        "academic_verification": "source_status_varies_preserve_item_labels",
+        "publication_rights": "operator_confirmation_required"
+      }
     },
     "writing": {
       "status": "AVAILABLE",
@@ -75,7 +121,28 @@
           }
         }
       ],
-      "rubric_file": "knowledge/writing/rubrics/writing-band-checklists.md"
+      "rubric_file": "knowledge/writing/rubrics/writing-band-checklists.md",
+      "library": {
+        "by_part": {
+          "task-1": "indexes/writing/task-1.json",
+          "task-2": "indexes/writing/task-2.json"
+        },
+        "default_part": "task-2",
+        "default_id": "WR-NB26T2-TASK2-001",
+        "strategy_files": [
+          "library/private/staging/normalized/ngocbach/writing/strategies/STRAT-NB26-PROC-001.md",
+          "library/private/staging/normalized/ngocbach/writing/strategies/STRAT-NB26-WR-001.md"
+        ],
+        "feedback_principles": [
+          "library/private/staging/normalized/ngocbach/principles/NB26-WR-T1-PROCESS-001.md",
+          "library/private/staging/normalized/ngocbach/principles/NB26-WR-SELFSTUDY-001.md",
+          "library/private/staging/normalized/ngocbach/principles/NB26-WR-PROMPT-ANALYSIS-001.md"
+        ],
+        "feedback_path_pattern": "indexes/writing/feedback/{item_id}.json",
+        "academic_verification": "PENDING_A09_REVERIFICATION",
+        "publication_rights": "operator_confirmation_required",
+        "practice_policy": "Open prompt_file only during practice. After submission or a solution request open feedback file for same item."
+      }
     },
     "speaking": {
       "status": "AVAILABLE",
@@ -91,7 +158,33 @@
           }
         }
       ],
-      "rubric_file": "knowledge/speaking/rubrics/speaking-band-checklists.md"
-    }
+      "rubric_file": "knowledge/speaking/rubrics/speaking-band-checklists.md",
+      "library": {
+        "by_part": {
+          "part-1": "indexes/speaking/part-1.json",
+          "part-2": "indexes/speaking/part-2.json",
+          "part-2-pairing": "indexes/speaking/part-2-pairing.json",
+          "part-3": "indexes/speaking/part-3.json"
+        },
+        "default_part": "part-1",
+        "default_part_2_id": "SP-NB26Q3-PART2-001",
+        "feedback_principles": [
+          "library/private/staging/normalized/ngocbach/principles/NB26-SP-PART2-MERGE-001.md"
+        ],
+        "feedback_path_pattern": "indexes/speaking/feedback/{item_id}.json",
+        "academic_verification": "PENDING_A09_REVERIFICATION",
+        "publication_rights": "operator_confirmation_required",
+        "practice_policy": "Open prompt_file only during practice. After submission or a solution request open feedback file for same item."
+      }
+    },
+    "study_guides": [
+      {
+        "material_file": "library/private/staging/normalized/ngocbach/exam_guides/ielts_review_study_guide_nov_dec_2026.md",
+        "assets": [
+          "library/private/staging/normalized/assets/ngocbach/NB26-GUIDE/embedded/NB26-GUIDE_img-000.png"
+        ],
+        "related_strategy_file": "library/private/staging/normalized/ngocbach/principles/NB26-GEN-MULTI-001.md"
+      }
+    ]
   }
 }

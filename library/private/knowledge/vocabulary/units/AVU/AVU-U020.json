@@ -1,0 +1,296 @@
+{
+  "academic_register": "academic_neutral_and_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U020.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "higher_education_curriculum"
+  ],
+  "exercise_pages": [
+    51
+  ],
+  "exercises": [
+    {
+      "content": "1 How many credits is a dissertation worth?\n2 What is special about core modules?\n3 How many students are required for an elective module to run?\n4 On what types of assignment might students be assessed?\n5 What is the maximum number of words allowed in a dissertation?\n6 What do students have to do to get a distinction?",
+      "exercise_id": "EX-AVU-U020-20.1",
+      "exercise_number": "20.1",
+      "hidden_key": true,
+      "instructions": "Read the text in A opposite and answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U020"
+    },
+    {
+      "content": "Diploma dissertation in-sessional MA module PhD project sign\nHi Erika,\nHow are things going with you? I’m sorry not to have written to you sooner but I’ve been desperately\nbusy with the linguistics 1 ______ I have to do for the elective 2 ______ I’m taking this\nterm. It’s really interesting and I think I might decide to do my final 3 ______ on a similar topic.\nAt first I was only planning to do the 4 ______ but now I’ve decided to have a go at an\n5 ______ . I might even 6 ______ up for a 7 ______ if they’ll have me! PhD\nstudents are usually offered some language teaching on the 8 ______ EAP courses they run for\nforeign students, so it would be useful for my CV for the future.\nShoshana",
+      "exercise_id": "EX-AVU-U020-20.2",
+      "exercise_number": "20.2",
+      "hidden_key": true,
+      "instructions": "Complete the email from a student to a friend using words from the box.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U020"
+    },
+    {
+      "content": "1 I started out doing an MA but then decided to upgrade / defer to a PhD.\n2 Students whose first language is not English usually have to attend a(n) in-sessional / pre-sessional\nlanguage course before their main classes start.\n3 Only six students have enrolled / opted, so the MEd programme will not run this year.\n4 Most students decide to sign / proceed to the MA after completing their Diploma course.\n5 Core modules are obligatory / optional.\n6 When I was doing my PhD I had monthly one-to-one seminars / supervisions.\n7 I won’t be able to finish the dissertation this year, so I’ll have to opt / defer till next year.\n8 Assessment / Assignment consists of a three-hour end-of-module exam.",
+      "exercise_id": "EX-AVU-U020-20.3",
+      "exercise_number": "20.3",
+      "hidden_key": true,
+      "instructions": "Choose the correct word to complete each sentence.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U020"
+    },
+    {
+      "content": "verb | noun | adjective\n______ ______ obligatory\nopt ______ optional\n______ supervision + ______\n______ assessment + ______\n______ eligible",
+      "exercise_id": "EX-AVU-U020-20.4",
+      "exercise_number": "20.4",
+      "hidden_key": true,
+      "instructions": "Complete the table. Do not fill the shaded boxes. Use a dictionary if necessary.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U020"
+    },
+    {
+      "content": "1 It’s important to meet your ______ regularly when you’re doing a PhD.\n2 Our tutor has asked us to ______ our own work before she gives us a grade.\n3 Students taking the American history module have two ______ : take an end-of-course test\nor write a 10,000 word essay.\n4 The department secretary has some interesting information about ______ for travel grants.\n5 You’re not ______ to bind your final-year dissertation but many students choose to do so.\n6 Which modules do you plan to ______ for next year?",
+      "exercise_id": "EX-AVU-U020-20.5",
+      "exercise_number": "20.5",
+      "hidden_key": true,
+      "instructions": "Complete the sentences using words from 20.4.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U020"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "classification",
+    "definition_and_explanation"
+  ],
+  "over_to_you": null,
+  "physical_pages": [
+    50,
+    51
+  ],
+  "printed_pages": [
+    48,
+    49
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Academic life",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "Academic courses\nA Course descriptions\nLook at this extract from a university’s web pages.\nDiploma/MA in English Language and Culture\n(cid:127) Qualification: Diploma1 or MA. Duration: One year full-time or two years part-time.\nThe course is a 180-credit2 course, consisting of 120 credits of core3 and elective i.e.\noptional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory.\nCandidates not wishing to proceed to the MA may opt for6 the Diploma (120 credits without\ndissertation).\n(cid:127) Course description: The course covers all the major aspects of present-day English language and\nculture. Topics include grammar, vocabulary, language in society, literature in English (for a full\nlist, see the list of modules). Elective modules only run if a minimum of ten students enrol7.\nThe modules consist of a mixture of lectures, seminars, workshops and tutorials8.\n(cid:127) Assessment9: A 3,000-word assignment10 must be submitted for each core module. Elective\nmodules are assessed through essays, projects and portfolios11. The word limit for the\ndissertation is 12,000 to 15,000 words. Candidates who achieve a grade average of 70% or\nmore over all modules may be eligible12 for a distinction13.\n1 a qualification between a bachelor’s degree and a master’s degree 2 unit which represents\na successfully completed part of a course 3 most important parts of a course of study, that all\nstudents must do 4 which are chosen 5 one of the units which together make a complete\ncourse taught especially at a college or university 6 choose 7 put your name on an official\nlist of course members 8 see Unit 19 for the meaning of these 9 judgements of the quality of\nstudents’ work 10 a piece of written work 11 a collection of documents that represent a person’s\nwork 12 having the necessary qualities or fulfilling the necessary conditions 13 a special mark\ngiven to students who produce work of an excellent standard\nB Other aspects of courses\nDr Ward is holding a question-and-answer session for new MA students.\nReza: Can we defer1 the dissertation if we can’t stay here during the summer?\nDr Ward: Yes, you can defer for a year, but don’t forget, if you do go home, you won’t be able to\nhave face-to-face supervisions2.\nSimon: Are the in-sessional3 language courses compulsory?\nDr Ward: No. Most of you did the pre-sessional, which is the most important. But there are good\nin-sessional courses you can sign up for, especially the EAP4 writing course.\nAngela: If we get the MA, can we go on to do a PhD immediately?\nDr Ward: Not automatically. You have to show you can do PhD standard work first anyway, and then\nupgrade5 to the PhD programme after a year or so.\n1 delay until a later time 2 individual meetings with the teacher who is responsible for the student’s\ndissertation 3 courses held during the main teaching semesters; pre-sessional courses are held\nbefore the main teaching semesters begin 4 English for Academic Purposes 5 become officially\nregistered for a higher level degree\nCommon Mistake\nWhen addressing someone with a PhD, always use their family name, e.g. “Excuse me, Dr Lopez.”\nOnly medical doctors can be addressed simply as Doctor, without using their family name.",
+    "sections": [
+      {
+        "content": "Look at this extract from a university’s web pages.\nDiploma/MA in English Language and Culture\n(cid:127) Qualification: Diploma1 or MA. Duration: One year full-time or two years part-time.\nThe course is a 180-credit2 course, consisting of 120 credits of core3 and elective i.e.\noptional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory.\nCandidates not wishing to proceed to the MA may opt for6 the Diploma (120 credits without\ndissertation).\n(cid:127) Course description: The course covers all the major aspects of present-day English language and\nculture. Topics include grammar, vocabulary, language in society, literature in English (for a full\nlist, see the list of modules). Elective modules only run if a minimum of ten students enrol7.\nThe modules consist of a mixture of lectures, seminars, workshops and tutorials8.\n(cid:127) Assessment9: A 3,000-word assignment10 must be submitted for each core module. Elective\nmodules are assessed through essays, projects and portfolios11. The word limit for the\ndissertation is 12,000 to 15,000 words. Candidates who achieve a grade average of 70% or\nmore over all modules may be eligible12 for a distinction13.\n1 a qualification between a bachelor’s degree and a master’s degree 2 unit which represents\na successfully completed part of a course 3 most important parts of a course of study, that all\nstudents must do 4 which are chosen 5 one of the units which together make a complete\ncourse taught especially at a college or university 6 choose 7 put your name on an official\nlist of course members 8 see Unit 19 for the meaning of these 9 judgements of the quality of\nstudents’ work 10 a piece of written work 11 a collection of documents that represent a person’s\nwork 12 having the necessary qualities or fulfilling the necessary conditions 13 a special mark\ngiven to students who produce work of an excellent standard",
+        "section_id": "A",
+        "title": "Course descriptions"
+      },
+      {
+        "content": "Dr Ward is holding a question-and-answer session for new MA students.\nReza: Can we defer1 the dissertation if we can’t stay here during the summer?\nDr Ward: Yes, you can defer for a year, but don’t forget, if you do go home, you won’t be able to\nhave face-to-face supervisions2.\nSimon: Are the in-sessional3 language courses compulsory?\nDr Ward: No. Most of you did the pre-sessional, which is the most important. But there are good\nin-sessional courses you can sign up for, especially the EAP4 writing course.\nAngela: If we get the MA, can we go on to do a PhD immediately?\nDr Ward: Not automatically. You have to show you can do PhD standard work first anyway, and then\nupgrade5 to the PhD programme after a year or so.\n1 delay until a later time 2 individual meetings with the teacher who is responsible for the student’s\ndissertation 3 courses held during the main teaching semesters; pre-sessional courses are held\nbefore the main teaching semesters begin 4 English for Academic Purposes 5 become officially\nregistered for a higher level degree\nCommon Mistake\nWhen addressing someone with a PhD, always use their family name, e.g. “Excuse me, Dr Lopez.”\nOnly medical doctors can be addressed simply as Doctor, without using their family name.",
+        "section_id": "B",
+        "title": "Other aspects of courses"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "Diploma",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "(cid:127) Qualification: Diploma1 or MA. Duration: One year full-time or two years part-time."
+      },
+      {
+        "expression": "MA",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "(cid:127) Qualification: Diploma1 or MA. Duration: One year full-time or two years part-time."
+      },
+      {
+        "expression": "Duration",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "(cid:127) Qualification: Diploma1 or MA. Duration: One year full-time or two years part-time."
+      },
+      {
+        "expression": "180-credit",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The course is a 180-credit2 course, consisting of 120 credits of core3 and elective i.e."
+      },
+      {
+        "expression": "core",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The course is a 180-credit2 course, consisting of 120 credits of core3 and elective i.e."
+      },
+      {
+        "expression": "elective",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The course is a 180-credit2 course, consisting of 120 credits of core3 and elective i.e."
+      },
+      {
+        "expression": "optional",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "optional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory."
+      },
+      {
+        "expression": "modules",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "optional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory."
+      },
+      {
+        "expression": "dissertation",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "optional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory."
+      },
+      {
+        "expression": "obligatory",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "optional4 modules5 plus a 60-credit dissertation module. Core modules are obligatory."
+      },
+      {
+        "expression": "Candidates",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "Candidates not wishing to proceed to the MA may opt for6 the Diploma (120 credits without"
+      },
+      {
+        "expression": "proceed",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "Candidates not wishing to proceed to the MA may opt for6 the Diploma (120 credits without"
+      },
+      {
+        "expression": "opt for",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "Candidates not wishing to proceed to the MA may opt for6 the Diploma (120 credits without"
+      },
+      {
+        "expression": "enrol",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "list, see the list of modules). Elective modules only run if a minimum of ten students enrol7."
+      },
+      {
+        "expression": "lectures, seminars, workshops",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The modules consist of a mixture of lectures, seminars, workshops and tutorials8."
+      },
+      {
+        "expression": "tutorials",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The modules consist of a mixture of lectures, seminars, workshops and tutorials8."
+      },
+      {
+        "expression": "Assessment",
+        "font": "OfficinaSansStd-BoldItalic",
+        "source_context": "(cid:127) Assessment9: A 3,000-word assignment10 must be submitted for each core module. Elective"
+      },
+      {
+        "expression": "assignment",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "(cid:127) Assessment9: A 3,000-word assignment10 must be submitted for each core module. Elective"
+      },
+      {
+        "expression": "essays, projects",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "modules are assessed through essays, projects and portfolios11. The word limit for the"
+      },
+      {
+        "expression": "portfolios",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "modules are assessed through essays, projects and portfolios11. The word limit for the"
+      },
+      {
+        "expression": "word limit",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "modules are assessed through essays, projects and portfolios11. The word limit for the"
+      },
+      {
+        "expression": "eligible",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "more over all modules may be eligible12 for a distinction13."
+      },
+      {
+        "expression": "distinction",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "more over all modules may be eligible12 for a distinction13."
+      },
+      {
+        "expression": "defer",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Can we defer1 the dissertation if we can’t stay here during the summer?"
+      },
+      {
+        "expression": "Reza",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Reza:"
+      },
+      {
+        "expression": "Dr Ward",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Dr Ward: Yes, you can defer for a year, but don’t forget, if you do go home, you won’t be able to"
+      },
+      {
+        "expression": "supervisions",
+        "font": "SourceSansPro-Bold",
+        "source_context": "have face-to-face supervisions2."
+      },
+      {
+        "expression": "Simon",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Simon: Are the in-sessional3 language courses compulsory?"
+      },
+      {
+        "expression": "in-sessional",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Simon: Are the in-sessional3 language courses compulsory?"
+      },
+      {
+        "expression": "pre-sessional",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Dr Ward: No. Most of you did the pre-sessional, which is the most important. But there are good"
+      },
+      {
+        "expression": "sign up for",
+        "font": "SourceSansPro-Bold",
+        "source_context": "in-sessional courses you can sign up for, especially the EAP4 writing course."
+      },
+      {
+        "expression": "EAP",
+        "font": "SourceSansPro-Bold",
+        "source_context": "in-sessional courses you can sign up for, especially the EAP4 writing course."
+      },
+      {
+        "expression": "Angela",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Angela: If we get the MA, can we go on to do a PhD immediately?"
+      },
+      {
+        "expression": "PhD",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Angela: If we get the MA, can we go on to do a PhD immediately?"
+      },
+      {
+        "expression": "upgrade",
+        "font": "SourceSansPro-Bold",
+        "source_context": "upgrade5 to the PhD programme after a year or so."
+      }
+    ]
+  },
+  "theory_pages": [
+    50
+  ],
+  "title": "Academic courses",
+  "topics": [
+    "education_and_learning",
+    "academic_language"
+  ],
+  "unit_key": "AVU-U020",
+  "unit_number": 20,
+  "unit_role": "core_teaching_unit"
+}

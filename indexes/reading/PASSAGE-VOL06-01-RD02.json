@@ -1,0 +1,258 @@
+{
+  "passage_id": "PASSAGE-VOL06-01-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-01-RD02.json",
+  "title": "The attraction of video games",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-01-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-014.json",
+          "question_id": "Q-VOL06-01-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-014": "SLOT-VOL06-01-RD-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-015.json",
+          "question_id": "Q-VOL06-01-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-015": "SLOT-VOL06-01-RD-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-016.json",
+          "question_id": "Q-VOL06-01-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-016": "SLOT-VOL06-01-RD-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-017.json",
+          "question_id": "Q-VOL06-01-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-017": "SLOT-VOL06-01-RD-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-018.json",
+          "question_id": "Q-VOL06-01-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-018": "SLOT-VOL06-01-RD-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-019.json",
+          "question_id": "Q-VOL06-01-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-019": "SLOT-VOL06-01-RD-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-01-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-020.json",
+          "question_id": "Q-VOL06-01-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-020": "SLOT-VOL06-01-RD-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-021.json",
+          "question_id": "Q-VOL06-01-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-021": "SLOT-VOL06-01-RD-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-022.json",
+          "question_id": "Q-VOL06-01-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-022": "SLOT-VOL06-01-RD-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-023.json",
+          "question_id": "Q-VOL06-01-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-023": "SLOT-VOL06-01-RD-023"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-01-RD02-G03.json",
+      "context": "24 Koster believes that games remove people's fear of ……………………….\n25 Robertson's view is that games feel exciting partly because of the ………………………. that is associated with them. 26 Narrative games are often structured so that the first and last part are both..........",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-024.json",
+          "question_id": "Q-VOL06-01-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-024": "SLOT-VOL06-01-RD-024"
+          },
+          "blanks": {
+            "SLOT-VOL06-01-RD-024": {
+              "end": 64,
+              "start": 0,
+              "token": "24 Koster believes that games remove people's fear of ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-025.json",
+          "question_id": "Q-VOL06-01-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-025": "SLOT-VOL06-01-RD-025"
+          },
+          "blanks": {
+            "SLOT-VOL06-01-RD-025": {
+              "end": 145,
+              "start": 65,
+              "token": "25 Robertson's view is that games feel exciting partly because of the ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-01-RD-026.json",
+          "question_id": "Q-VOL06-01-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL06-01-RD-026": "SLOT-VOL06-01-RD-026"
+          },
+          "blanks": {
+            "SLOT-VOL06-01-RD-026": {
+              "end": 266,
+              "start": 176,
+              "token": "26 Narrative games are often structured so that the first and last part are both.........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

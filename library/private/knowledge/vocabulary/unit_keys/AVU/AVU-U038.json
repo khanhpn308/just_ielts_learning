@@ -1,0 +1,20 @@
+{
+  "answer_key": {
+    "answers": {
+      "38.1": "1 fall | 6 type | 11 devise | 16 occupational\n2 categories | 7 consist | 12 gender | 17 blue collar\n3 distinct | 8 components | 13 class | 18 employment\n4 structure | 9 feature | 14 generations | 19 homemakers\n5 belong | 10 diversity | 15 senior citizens | 20 ethnic",
+      "38.2": "noun | verb | adjective | adverb\nsimilarity | similar | similarly\ndifference | differentiate/differ * | different | differently\nallocation | allocate\ndescription | describe | descriptive | descriptively\n* Differentiate is transitive(i.e. it takes an object) or it can be used with between (to differrentiate\nbetween x and y). Differ is intransitive (it does not take an object).",
+      "38.3": "1 differentiate, similar, differ\n2 allocate\n3 descriptive\n4 similarities, differences",
+      "38.4": "1 devise, structure\n2 allocated\n3 includes\n4 hierarchy",
+      "EX-AVU-U038-38.1": "1 fall | 6 type | 11 devise | 16 occupational\n2 categories | 7 consist | 12 gender | 17 blue collar\n3 distinct | 8 components | 13 class | 18 employment\n4 structure | 9 feature | 14 generations | 19 homemakers\n5 belong | 10 diversity | 15 senior citizens | 20 ethnic",
+      "EX-AVU-U038-38.2": "noun | verb | adjective | adverb\nsimilarity | similar | similarly\ndifference | differentiate/differ * | different | differently\nallocation | allocate\ndescription | describe | descriptive | descriptively\n* Differentiate is transitive(i.e. it takes an object) or it can be used with between (to differrentiate\nbetween x and y). Differ is intransitive (it does not take an object).",
+      "EX-AVU-U038-38.3": "1 differentiate, similar, differ\n2 allocate\n3 descriptive\n4 similarities, differences",
+      "EX-AVU-U038-38.4": "1 devise, structure\n2 allocated\n3 includes\n4 hierarchy"
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "unit_key": "AVU-U038"
+}

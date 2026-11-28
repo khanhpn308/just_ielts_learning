@@ -1,0 +1,1228 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/IVU-60/IVU-60-U001.json",
+    "physical_pages": [
+      134
+    ],
+    "printed_pages": [
+      132
+    ],
+    "status": "extracted_ocr_key",
+    "verification_status": "extracted_ocr_key"
+  },
+  "answer_key_file": "library/private/knowledge/vocabulary/unit_keys/IVU-60/IVU-60-U001.json",
+  "audio_available": false,
+  "audio_dependency_note": "Audio files are missing from the selected source; use recording scripts when present.",
+  "audio_required": true,
+  "audio_track_refs": [],
+  "exercise_pages": [
+    12,
+    13
+  ],
+  "exercises": [
+    {
+      "adjudication_notes": "Personal family/friends/teacher discussion survey (IVU-60 p.8).",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "would discuss them with\n\nA your family 8 your friends Cc ateacher\n1 astudy problem 3 buying something expensive\n2 your favourite music 4 the last film you saw",
+      "exercise_id": "EX-IVU-60-U001-1.1",
+      "exercise_number": "1.1",
+      "exercise_type": "speaking_or_discussion",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "Look at the following topics and decide whether you",
+      "key_adjudication_status": "PERSONAL_RESPONSE_EXERCISE",
+      "key_availability": "personal_opinions_no_textbook_key",
+      "physical_pages": [
+        10
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "astudy problem 3 buying something expensive"
+        },
+        {
+          "item_number": "2",
+          "prompt": "your favourite music 4 the last film you saw"
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "the number of the topic (1-4) from the list above and the person/\npeople the speakers say they would talk to about this. Write the\nwords that helped you decide.\n\nSpeaker | Topic (1-4) | Words that helped you Person/people they W Vocabulary note\nwould talk to Group together words that\n\n4 movies, Latest releases classmates are similar in meaning or form,\ne.g. adulthood, brotherhood,\nfatherhood. NB -hood is used\n\nto form a noun and shows\nsomething belongs to a particular\ngroup or has reached a particular\nP stage (adulthood = the stage of",
+      "exercise_id": "EX-IVU-60-U001-1.2",
+      "exercise_number": "1.2",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "© 14 Listen to four people talking about the topics above. Write",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        10
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "4",
+          "prompt": "movies, Latest releases classmates are similar in meaning or form,"
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "sentences apply to.\n\nofof=]>\n\nThe relationship between my brother and me is very close. ....©....\n\n2 Ihave a lot more in common with my friends than with my family.\n\n3 [have established a close connection with an older member of my family.\n\n4 The relationship between my parents and me has broken down.",
+      "exercise_id": "EX-IVU-60-U001-1.3",
+      "exercise_number": "1.3",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "© 1 Listen again and decide which of the speakers (A-D) the being an adult).",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        10
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "2",
+          "prompt": "Ihave a lot more in common with my friends than with my family."
+        },
+        {
+          "item_number": "4",
+          "prompt": "The relationship between my parents and me has broken down."
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "recording and the statements in 1.3.\n\n1 Mysister and | have totally different tastes. In fact we don’t have much at all.\n\n2 There is a very close between a mother and a newborn baby.\n\n3 Itis important to a good working relationship .. ume Our work colleagues.\n\n4 Arelationship can easily .. if you don't work at it.\n\n5 I really admire the relationship ........... .. my mother and my grandmother.\n\n6 There can be a lot of.....\n\nbetween teenagers and their parents.\nullplybienr Growing up 1\n\nHl Families and early learning\n&",
+      "exercise_id": "EX-IVU-60-U001-1.4",
+      "exercise_number": "1.4",
+      "exercise_type": "listening_completion",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "COLLOCATION Learn words that go together naturally. Complete the sentences using words and phrases from the",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        10,
+        11
+      ],
+      "printed_pages": [
+        8,
+        9
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Mysister and | have totally different tastes. In fact we don’t have much at all."
+        },
+        {
+          "item_number": "2",
+          "prompt": "There is a very close between a mother and a newborn baby."
+        },
+        {
+          "item_number": "3",
+          "prompt": "Itis important to a good working relationship .. ume Our work colleagues."
+        },
+        {
+          "item_number": "4",
+          "prompt": "Arelationship can easily .. if you don't work at it."
+        },
+        {
+          "item_number": "5",
+          "prompt": "I really admire the relationship ........... .. my mother and my grandmother."
+        },
+        {
+          "item_number": "6",
+          "prompt": "There can be a lot of....."
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "adjudication_notes": "Pre-reading word-underline scanning warm-up before 2.2 (IVU-60 p.9).",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "rewarding sibling relate += accommodating adolescence interaction _— nurture\n\nStudy links early friendships with high-quality sibling relationships\n\nChildren who experience a rewarding friendship before the birth of a sibling are likely to have a better relationship\nwith that brother or sister that endures throughout their childhood, said Laurie Kramer in a University of Illinois study\npublished in December's Journal of Family Psychology.\n\n“When early friendships are successful, young children get the chance to master sophisticated social and emotional\nskills, even more than they do with a parent. When parents relate to a child, they do a lot of the work, figuring out\nwhat the child needs and then accommodating those needs,’ says Kramer. However, this is not usually the case when\ntwo children are interacting.\n\nThe research showed that the benefits of early friends are long-lasting. ‘Children who had a positive relationship with\n\na best friend before the birth of a sibling ultimately had a good relationship with their sibling that lasted throughout\nadolescence,’ Kramer said. ‘And children who as preschoolers were able to coordinate play with a friend, manage\nconflicts, and keep an interaction positive in tone were most likely as teenagers to avoid the negative sibling interaction\nthat can sometimes launch children on a path of anti-social behavior,’ she added. ‘From birth, parents can nurture and\nhelp develop these social competencies (or skills) by making eye contact with their babies, offering toys and playing\nwith them,’ she said.",
+      "exercise_id": "EX-IVU-60-U001-2.1",
+      "exercise_number": "2.1",
+      "exercise_type": "reading_comprehension",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "Scan the text below and underline these words:",
+      "key_adjudication_status": "OPEN_ENDED_EXERCISE",
+      "key_availability": "no_textbook_key_pre_reading_scan",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        9
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "1 help someone/something develop\nand grow\n\n(W) Vocabulary note\n\n2 agreeing to a demand Look for familiar words in longer words to work out\n\ntheir meaning, e.g. correlation (one thing is linked\n\nwith another); interrelated (the relationship between\n\ntwo or more things). NB The prefix co-, (correlation or\n\n5 the stage between childhood Cooperate) often means with or together. The prefix\nand adulthood inter- (interact or intercity) often means between\n\n3 brother or sister\n\n4 respond to somebody\n\n6 giving a lot of pleasure\n\n7 communication",
+      "exercise_id": "EX-IVU-60-U001-2.2",
+      "exercise_number": "2.2",
+      "exercise_type": "reading_matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Read the text and match the words you have underlined to the following definitions.",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        9
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "help someone/something develop"
+        },
+        {
+          "item_number": "2",
+          "prompt": "agreeing to a demand Look for familiar words in longer words to work out"
+        },
+        {
+          "item_number": "5",
+          "prompt": "the stage between childhood Cooperate) often means with or together. The prefix"
+        },
+        {
+          "item_number": "3",
+          "prompt": "brother or sister"
+        },
+        {
+          "item_number": "4",
+          "prompt": "respond to somebody"
+        },
+        {
+          "item_number": "6",
+          "prompt": "giving a lot of pleasure"
+        },
+        {
+          "item_number": "7",
+          "prompt": "communication"
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "gave you your answer.\n\n1 Ifyoung children have good friends then they will have a good relationship with their brother or sister...\n\n2 Parents help their children develop more social and emotional skills than friends do.\n\n3 Friends will give you what you want more often than your parents do.\n\n4 Teenagers who fight with their brothers or sisters may behave in a way that is socially unacceptable.\n\n5 If parents play with their children more then they will learn how to be more sociable. ..\nif Growing up\n\nzg",
+      "exercise_id": "EX-IVU-60-U001-2.3",
+      "exercise_number": "2.3",
+      "exercise_type": "reading_true_false_not_given",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Read the text again and say whether these sentences are true (T) or false (F). Underline the part of the text that",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11,
+        12
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Ifyoung children have good friends then they will have a good relationship with their brother or sister..."
+        },
+        {
+          "item_number": "2",
+          "prompt": "Parents help their children develop more social and emotional skills than friends do."
+        },
+        {
+          "item_number": "3",
+          "prompt": "Friends will give you what you want more often than your parents do."
+        },
+        {
+          "item_number": "4",
+          "prompt": "Teenagers who fight with their brothers or sisters may behave in a way that is socially unacceptable."
+        },
+        {
+          "item_number": "5",
+          "prompt": "If parents play with their children more then they will learn how to be more sociable. .."
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "relationships can also be used in a different context.\nComplete the sentences with a word from the box.\n\n1 The wolf is a member of the dog\n\n2 The company decided to ...\napproach to staff recruitment.\n\nanew\n\n3 The study found a strong . between\n\na lack of friends and sibling rivalry.\n\n4 Whether you think the price of goods is high is\nto the amount of money you earn.\n\n5 Studies have shown that stress in adulthood can\nbe... to an unhappy childhood.\n\n6 Good teachers identify the talents of their students\n\nand _. them.\n\n7 This evidence seems to .\nfrom previous studies.\n\n. with the findings\n\n8 lam writing in\nyesterday's paper.\n\n. to the job advertisement in",
+      "exercise_id": "EX-IVU-60-U001-2.4",
+      "exercise_number": "2.4",
+      "exercise_type": "gap_fill",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "j A lot of words connected with families and",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        12
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "The wolf is a member of the dog"
+        },
+        {
+          "item_number": "2",
+          "prompt": "The company decided to ..."
+        },
+        {
+          "item_number": "3",
+          "prompt": "The study found a strong . between"
+        },
+        {
+          "item_number": "4",
+          "prompt": "Whether you think the price of goods is high is"
+        },
+        {
+          "item_number": "5",
+          "prompt": "Studies have shown that stress in adulthood can"
+        },
+        {
+          "item_number": "6",
+          "prompt": "Good teachers identify the talents of their students"
+        },
+        {
+          "item_number": "7",
+          "prompt": "This evidence seems to ."
+        },
+        {
+          "item_number": "8",
+          "prompt": "lam writing in"
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "answer_key_id": "KEY-EX-IVU-60-U001-3.1",
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "the words in box B to make 10 compound nouns.\n\nYou will need to use some words more than once.\n\nA active family maternal sibling _stable\nextended immediate physical striking\n\nB family instinct rivalry upbringing\ngatherings resemblance role\n\nadopt nurture relationship\nconflict related relative\nfamily relation\n\nQ\nError warning @)\n\nNote the following common errors: | am writing in\nrelation to your job advertisement. NOT\ninvretation-of= . My relationship with my parents is\nvery strong. NOT My-tetation-withmy parents\n\nAY Vocabulary note\nNote these collocations with the word relationship.\n\nVerbs: build a relationship, develop a relationship,\nestablish a relationship, form a relationship, have a\nrelationship\n\nAdjectives: a close relationship, a long-standing\nrelationship, a working relationship, a successful\nrelationship\n\nPrepositions: a relationship with someone, a relationship\nbetween two things or people (NOT relationsitip-to-\n\nsomeene)\n\nE 3.2 [| @» Think about your answers to these questions. Then\n\nlisten to a student’s answers and tick the phrases\nyou hear in 3.1.\n\n1 Tell me about your family.\n2 Who are you most similar to in your family?\n3 What do you think it takes to be a good parent?\n\nf\n\n1 caring and supportive\n\nthe emotional connection between people or places\n3 similar\n\n4 a person's nature or character\n\n5 determined to an unreasonable degree\n\n6 received (a characteristic) from a parent or grandparent\n\ni 3.4 j Now practise answering the questions fully. Record your answers, if possible.",
+      "exercise_id": "EX-IVU-60-U001-3.1",
+      "exercise_number": "3.1",
+      "exercise_type": "matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "COMPOUND NOUNS Match the words in box A with",
+      "key_adjudication_status": "CLOSED_EXERCISE_WITH_SOURCE_KEY",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        12
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source_id": "IVU-60",
+      "source_key_ref": "IVU-60-U001#3.1",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Tell me about your family."
+        },
+        {
+          "item_number": "2",
+          "prompt": "Who are you most similar to in your family?"
+        },
+        {
+          "item_number": "3",
+          "prompt": "What do you think it takes to be a good parent?"
+        },
+        {
+          "item_number": "1",
+          "prompt": "caring and supportive"
+        },
+        {
+          "item_number": "3",
+          "prompt": "similar"
+        },
+        {
+          "item_number": "4",
+          "prompt": "a person's nature or character"
+        },
+        {
+          "item_number": "5",
+          "prompt": "determined to an unreasonable degree"
+        },
+        {
+          "item_number": "6",
+          "prompt": "received (a characteristic) from a parent or grandparent"
+        }
+      ],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "Growing up J",
+      "exercise_id": "EX-IVU-60-U001-3.3",
+      "exercise_number": "3.3",
+      "exercise_type": "listening_matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "@ 1 Listen again and find the words that match these definitions.",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        12,
+        13
+      ],
+      "printed_pages": [
+        10,
+        11
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "You may not hear exactly the same words as you see on the question paper, so you need to listen\n\nfor paraphrases. If you miss an answer, go on to the next one. Remember that the questions are in\nthe same order as the information in the recording. For notes completion items make sure you stick\nto the word limit given and check your spelling at the end.\n\nListening Part 1\n@ ic\n\nQuestions 1-10\n\nComplete the form below using NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nAscot Child-Care Centre\nEnrolment form\nPersonal details\n\nFamily name: ...\n\nChild’s first name: (1)...\nAge: (2)\n\nBirthday: (3)\nOther children in the family: a brother aged (4) ....\nAddress: (5)\nEmergency contact number: 3467 8890\nRelationship to child: (6) .\n\n, Maidstone\n\nDevelopment\n* Has difficulty (7)...\n« Is able to (8)...\n\n.. during the day\n. herself\n\nChild-care arrangements\nDays required: (9) ..\nPick-up time: (10)\n\nand\n\n1",
+      "exercise_id": "EX-IVU-60-U001-Test_practice",
+      "exercise_number": "Test practice",
+      "exercise_type": "ielts_test_practice_listening",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Listening Part 1",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        13
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U001"
+    }
+  ],
+  "figures": [
+    {
+      "file": "library/private/knowledge/vocabulary/assets/figures/IVU-60/IVU-60-U001_p011.png",
+      "physical_page": 13,
+      "printed_page": 11,
+      "reason": "Matched visual/table keyword: 'Complete the form'"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "AUDIO_MISSING"
+    ]
+  },
+  "language_functions": [
+    "word_formation"
+  ],
+  "missing_items": [],
+  "ocr_defects_corrected": [
+    "Repaired garbled exercise header '11.2' -> '1.2'",
+    "Repaired garbled exercise header '11.3' -> '1.3'"
+  ],
+  "physical_pages": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "printed_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "processing_version": "2.1.0-A01-r1",
+  "readiness_status": "LEARNING_READY",
+  "recording_scripts": [
+    {
+      "pdf_pages": [
+        159
+      ],
+      "printed_pages": [
+        157
+      ],
+      "recording_code": "1a",
+      "track_id": "Recording 1a",
+      "transcript": "Speaker A: On Mondays at school a group of us always talk about\nwhatever movies we saw at the weekend. On Saturdays | often get\ntogether with my classmates and we see all the latest releases together.\nI can’t remember the last time | saw a film with my parents — we just\ndon't have much in common any more.\nSpeaker B: My parents are both teachers so you'd imagine I'd have no\ntrouble at all academically. When | was little it was great because we\nhad a really great relationship. But nowadays all we seem to do is argue\nand that causes a lot of conflict between us, so | don’t really feel | can\ngo to them for help. My friends aren’t much help either as they've all\ngot the same problem. Thank goodness | get on really well with my\ntutor at university. She’s very approachable and, if I'm struggling with an\nassignment, | find her advice really helps me.\nSpeaker C: My parents are quite old so | feel as though they're out of\ntouch with the modern world. They don’t seem to have any idea of what\nthings cost. I'm hoping to get a car in the next few months but I'll be\ntaking my older brother along to help. We used to fight a lot when we\nwere growing up but there's a really close bond between us now. He's\nalready had a few cars so I'm sure he'll be a great help.\nSpeaker D: | play the violin and the piano and my grandad is a great cello\nplayer. A lot of my friends at school listen to all the popular bands and\nsingers, but my tastes are totally different. | prefer classical music and they\njust don't understand it at all. Luckily Grandad shares my taste, so we\noften buy CDs and talk about them together.",
+      "unit_key": "IVU-60-U001",
+      "unit_number": 1
+    },
+    {
+      "pdf_pages": [
+        159
+      ],
+      "printed_pages": [
+        157
+      ],
+      "recording_code": "1b",
+      "track_id": "Recording 1b",
+      "transcript": "Teacher: Tell me about your family.\nStudent: Well, my immediate family is relatively small, just my parents,\nmy two brothers and me. But both of my parents come from very large\nfamilies so my extended family is very large — | have 25 cousins! Our family\ngatherings are pretty chaotic, but fun. We're a very close-knit family. Even\nthough we don't live together any more, the family ties are still very strong.\nWhen we were little there wasn't very much sibling rivalry between us.\n| think it’s because we had a very stable upbringing. Both of my parents\nplayed a very active role in our school life, and our home life, and they\ntaught us to resolve our conflicts in a very fair way. | consider myself\nvery lucky.\nTeacher: Who are you most similar to in your family?\nStudent: Well, you can see a very clear family resemblance between my\nbrothers and me, but everyone tells me that the physical resemblance\nbetween me and my maternal grandmother is very striking. Sadly, |\nnever got to meet her because she died before | was born. But I've seen\nphotographs of her at my age and we're quite alike. Other than that, |\nthink | have my father’s temperament — we're both very stubborn! But,\nthankfully, | also inherited his mathematical brain!\nTeacher: And what do you think it takes to be a good parent?\nguilplybieny\nStudent: Well, | don’t think just anyone can be a good parent. Not\neveryone has the right instincts. | think | have a very strong maternal\ninstinct, because | love taking care of small children. So | hope to become\na mother one day. | think it takes a great deal of patience and love.",
+      "unit_key": "IVU-60-U001",
+      "unit_number": 1
+    },
+    {
+      "pdf_pages": [
+        159,
+        160
+      ],
+      "printed_pages": [
+        157,
+        158
+      ],
+      "recording_code": "1c",
+      "track_id": "Recording 1c",
+      "transcript": "Narrator: Listening Part 1. You will hear the director of a child-care centre\ntalking to the parent of a new child. Before you listen, you will have a\nchance to look at questions 1 - 10.\n(25 seconds pause)\nNow listen and answer questions 1 to 10.\nDirector: Good morning, my name is Bob Ferguson and I’m the director of\nAscot Child-Care Centre.\nMother: Good morning, I'm Sallyanne Cullen. | made an appointment to\nenrol my daughter.\nDirector: That's right, I've got the application form right here. Now, first |\nneed some personal details. So the family name is Cullen, is that right?\nMother: That's right.\nDirector: Now, what about your daughter? What does she like to be called?\nMother: Oh, her name is Alexandra, but we all just call her Alex, A-L-E-X.\nDirector: Great. As you know, we organise the children into different age\ngroups. There's the babies’ group, the toddlers, aged two to three, and\nthe pre-schoolers — they're aged four to five. How old is your daughter?\nMother: Well, she'd go into the toddler group — she's just turned three.\nDirector: And we always like to make a note of our children’s birthdays\nso we can celebrate it all together if they are at the centre on that day.\nWhen was she born?\nMother: Oh, erm, the eighth of November.\nDirector: Fine. And we also find it’s a great help to know about siblings —\nsometimes, a problem at the centre can be related to problems with a\nsibling. Does she have any brothers or sisters?\nMother: Yes, a brother, Fraser. He’s two years older.\nDirector: So that would make him five, is that right?\nMother: Yes, that’s right.\nDirector: Fine. Now, we also need a contact address. Where do you live?\nMother: It’s 108 Park Road, that’s P-A-R-K, Maidstone.\nDirector: Good. Now, last of all, we need a telephone number we can call\nif there are any problems.\nMother: Oh, well, I'll be at work and so will my husband, so the best\nnumber to call is 34678890.\nDirector: Right, and is that a close relative?\nMother: Yes, it’s my mother-in-law’s number.\nDirector: We prefer to make a note of how the person is related to the\nchild, so I'll write down ‘grandmother’.\nMother: Yes, that does make more sense!\nDirector: Now, that’s all of the personal details. We also like to try and get\na picture of your child’s personal development. Can you tell me if there\nare any specific problems she's having? For example, does she get on well\nwith other children? Is sleeping a problem?\nMother: Oh, she gets on well with others, | think, but she does have\ntrouble sleeping. We gave up her daytime nap a long time ago!\nDirector: That's good to know; I'll make a note of that. She can just have\nsome quiet time while the others are resting if she likes.\nMother: That should be fine. She enjoys drawing quietly.\nDirector: Right. Now what about other skills? We occasionally take the\nchildren swimming, fully supervised of course, and we only go ina\npaddling pool as we don't expect them to swim by themselves yet. Does\nyour daughter need a lot of help getting changed?\nMother: No, not at all. In fact she’s been able to get dressed in the\nmornings for over a year now, so no problems there!\nDirector: That must be a big help for you! Now, what about the child-care\narrangements? Are there any specific days you require?\nMother: Well, | work Monday to Wednesday, but my mother-in-law has\nagreed to look after her on Wednesdays.\nDirector: So does that mean that you'll just need Monday and Tuesday\nfor now?\nMother: That's right.\nDirector: And what about the pick-up time? We offer extended hours for\nparents who work a great distance away.\nMother: Hmm ... | work until 3 o¢lock, but it takes me about half an hour\nto drive home, so ideally I'd like to pick her up at four if that’s OK.\nDirector: That will be fine. Now is there any other information you'd like to ..",
+      "unit_key": "IVU-60-U001",
+      "unit_number": 1
+    }
+  ],
+  "reused_ocr_pages_count": 4,
+  "source_id": "IVU-60",
+  "source_sha256": "9cbf654572ce5f698792df069d16a6b771e05da4f05b004fc4d261cddd599bbe",
+  "subtopics": "Relationships, families and early learning",
+  "test_practice": "Listening Part 1",
+  "theory": {
+    "collocations": [
+      {
+        "context": "COLLOCATION Learn words that go together naturally. Complete the sentences using words and phrases from the\nrecording and the statements in 1.3.\n\n1 Mysister and | have totally different tastes. In fact we don’t have much at all.\n\n2 There is a very close between a mother and a newborn baby.\n\n3 Itis important to a good working relationship .. ume Our work colleagues.\n\n4 Arelationship can easily .. if you don't work at it.\n\n5 I really admire the relationship ........... .. my mother and my grandmot",
+        "exercise_id": "EX-IVU-60-U001-1.4",
+        "exercise_number": "1.4"
+      }
+    ],
+    "error_warnings": [
+      "Error warning @)\n\nNote the following common errors: | am writing in\nrelation to your job advertisement. NOT\ninvretation-of= . My relationship with my parents is\nvery strong. NOT My-tetation-withmy parents\n\nAY Vocabulary note\nNote these collocations with the word relationship.\n\nVerbs: build a relationship, develop a relationship,\nestablish a relationship, form a relationship, have a\nrelationship\n\nAdjectives: a close relationship, a long-standing\nrelationship, a working relationship, a successful\nrelationship\n\nPrepositions: a relationship with someone, a relationship\nbetween two things or people (NOT relationsitip-to-\n\nsomeene)\n\nE 3.2 [| @» Think about your answers to these questions. Then\n\nlisten to a student’s answers and tick the phrases\nyou hear in 3.1.\n\n1 Tell me about your family.\n2 Who are you most similar to in your family?\n3 What do you think it takes to be a good parent?\n\nf\n\n1 caring and supportive\n\nthe emotional connection between people or places\n3 similar\n\n4 a person's nature or character\n\n5 determined to an unreasonable degree\n\n6 received (a characteristic) from a parent or grandparent"
+    ],
+    "examples": [
+      "e.g. adulthood, brotherhood,",
+      "their meaning, e.g. correlation (one thing is linked",
+      "very strong. NOT My-tetation-withmy parents",
+      "between two things or people (NOT relationsitip-to-"
+    ],
+    "grammar_patterns": [
+      {
+        "content": "Error warning @)\n\nNote the following common errors: | am writing in\nrelation to your job advertisement. NOT\ninvretation-of= . My relationship with my parents is\nvery strong. NOT My-tetation-withmy parents\n\nAY Vocabulary note\nNote these collocations with the word relationship.\n\nVerbs: build a relationship, develop a relationship,\nestablish a relationship, form a relationship, have a\nrelationship\n\nAdjectives: a close relationship, a long-standing\nrelationship, a working relationship, a successful\nrelationship\n\nPrepositions: a relationship with someone, a relationship\nbetween two things or people (NOT relationsitip-to-\n\nsomeene)\n\nE 3.2 [| @» Think about your answers to these questions. Then\n\nlisten to a student’s answers and tick the phrases\nyou hear in 3.1.\n\n1 Tell me about your family.\n2 Who are you most similar to in your family?\n3 What do you think it takes to be a good parent?\n\nf\n\n1 caring and supportive\n\nthe emotional connection between people or places\n3 similar\n\n4 a person's nature or character\n\n5 determined to an unreasonable degree\n\n6 received (a characteristic) from a parent or grandparent",
+        "type": "error_warning"
+      }
+    ],
+    "raw_text": "--- PAGE BREAK (Printed p.8 / PDF p.10) ---\n\n1.1. Look at the following topics and decide whether you\nwould discuss them with\n\nA your family 8 your friends Cc ateacher\n1 astudy problem 3 buying something expensive\n2 your favourite music 4 the last film you saw\n\n11.2. © 14 Listen to four people talking about the topics above. Write\nthe number of the topic (1-4) from the list above and the person/\npeople the speakers say they would talk to about this. Write the\nwords that helped you decide.\n\nSpeaker | Topic (1-4) | Words that helped you Person/people they W Vocabulary note\nwould talk to Group together words that\n\n4 movies, Latest releases classmates are similar in meaning or form,\ne.g. adulthood, brotherhood,\nfatherhood. NB -hood is used\n\nto form a noun and shows\nsomething belongs to a particular\ngroup or has reached a particular\nP stage (adulthood = the stage of\n11.3. © 1 Listen again and decide which of the speakers (A-D) the being an adult).\n\nsentences apply to.\n\nofof=]>\n\nThe relationship between my brother and me is very close. ....©....\n\n2 Ihave a lot more in common with my friends than with my family.\n\n3 [have established a close connection with an older member of my family.\n\n4 The relationship between my parents and me has broken down.\n\n1.4 COLLOCATION Learn words that go together naturally. Complete the sentences using words and phrases from the\nrecording and the statements in 1.3.\n\n1 Mysister and | have totally different tastes. In fact we don’t have much at all.\n\n2 There is a very close between a mother and a newborn baby.\n\n3 Itis important to a good working relationship .. ume Our work colleagues.\n\n4 Arelationship can easily .. if you don't work at it.\n\n5 I really admire the relationship ........... .. my mother and my grandmother.\n\n6 There can be a lot of.....\n\nbetween teenagers and their parents.\n\n--- PAGE BREAK (Printed p.9 / PDF p.11) ---\n\nullplybienr Growing up 1\n\nHl Families and early learning\n&\n\n2.1 | Scan the text below and underline these words:\n\nrewarding sibling relate += accommodating adolescence interaction _— nurture\n\nStudy links early friendships with high-quality sibling relationships\n\nChildren who experience a rewarding friendship before the birth of a sibling are likely to have a better relationship\nwith that brother or sister that endures throughout their childhood, said Laurie Kramer in a University of Illinois study\npublished in December's Journal of Family Psychology.\n\n“When early friendships are successful, young children get the chance to master sophisticated social and emotional\nskills, even more than they do with a parent. When parents relate to a child, they do a lot of the work, figuring out\nwhat the child needs and then accommodating those needs,’ says Kramer. However, this is not usually the case when\ntwo children are interacting.\n\nThe research showed that the benefits of early friends are long-lasting. ‘Children who had a positive relationship with\n\na best friend before the birth of a sibling ultimately had a good relationship with their sibling that lasted throughout\nadolescence,’ Kramer said. ‘And children who as preschoolers were able to coordinate play with a friend, manage\nconflicts, and keep an interaction positive in tone were most likely as teenagers to avoid the negative sibling interaction\nthat can sometimes launch children on a path of anti-social behavior,’ she added. ‘From birth, parents can nurture and\nhelp develop these social competencies (or skills) by making eye contact with their babies, offering toys and playing\nwith them,’ she said.\n\n2.2 | Read the text and match the words you have underlined to the following definitions.\n\n1 help someone/something develop\nand grow\n\n(W) Vocabulary note\n\n2 agreeing to a demand Look for familiar words in longer words to work out\n\ntheir meaning, e.g. correlation (one thing is linked\n\nwith another); interrelated (the relationship between\n\ntwo or more things). NB The prefix co-, (correlation or\n\n5 the stage between childhood Cooperate) often means with or together. The prefix\nand adulthood inter- (interact or intercity) often means between\n\n3 brother or sister\n\n4 respond to somebody\n\n6 giving a lot of pleasure\n\n7 communication\n\n2.3 Read the text again and say whether these sentences are true (T) or false (F). Underline the part of the text that\ngave you your answer.\n\n1 Ifyoung children have good friends then they will have a good relationship with their brother or sister...\n\n2 Parents help their children develop more social and emotional skills than friends do.\n\n3 Friends will give you what you want more often than your parents do.\n\n4 Teenagers who fight with their brothers or sisters may behave in a way that is socially unacceptable.\n\n5 If parents play with their children more then they will learn how to be more sociable. ..\n\n--- PAGE BREAK (Printed p.10 / PDF p.12) ---\n\nif Growing up\n\nzg\n\n2.4 j A lot of words connected with families and\nrelationships can also be used in a different context.\nComplete the sentences with a word from the box.\n\n1 The wolf is a member of the dog\n\n2 The company decided to ...\napproach to staff recruitment.\n\nanew\n\n3 The study found a strong . between\n\na lack of friends and sibling rivalry.\n\n4 Whether you think the price of goods is high is\nto the amount of money you earn.\n\n5 Studies have shown that stress in adulthood can\nbe... to an unhappy childhood.\n\n6 Good teachers identify the talents of their students\n\nand _. them.\n\n7 This evidence seems to .\nfrom previous studies.\n\n. with the findings\n\n8 lam writing in\nyesterday's paper.\n\n. to the job advertisement in\n\nf 3.1. | COMPOUND NOUNS Match the words in box A with\nthe words in box B to make 10 compound nouns.\n\nYou will need to use some words more than once.\n\nA active family maternal sibling _stable\nextended immediate physical striking\n\nB family instinct rivalry upbringing\ngatherings resemblance role\n\nadopt nurture relationship\nconflict related relative\nfamily relation\n\nQ\nError warning @)\n\nNote the following common errors: | am writing in\nrelation to your job advertisement. NOT\ninvretation-of= . My relationship with my parents is\nvery strong. NOT My-tetation-withmy parents\n\nAY Vocabulary note\nNote these collocations with the word relationship.\n\nVerbs: build a relationship, develop a relationship,\nestablish a relationship, form a relationship, have a\nrelationship\n\nAdjectives: a close relationship, a long-standing\nrelationship, a working relationship, a successful\nrelationship\n\nPrepositions: a relationship with someone, a relationship\nbetween two things or people (NOT relationsitip-to-\n\nsomeene)\n\nE 3.2 [| @» Think about your answers to these questions. Then\n\nlisten to a student’s answers and tick the phrases\nyou hear in 3.1.\n\n1 Tell me about your family.\n2 Who are you most similar to in your family?\n3 What do you think it takes to be a good parent?\n\nf\n\n1 caring and supportive\n\nthe emotional connection between people or places\n3 similar\n\n4 a person's nature or character\n\n5 determined to an unreasonable degree\n\n6 received (a characteristic) from a parent or grandparent\n\ni 3.4 j Now practise answering the questions fully. Record your answers, if possible.\n\n10\n\n© 3.3 | @ 1 Listen again and find the words that match these definitions.\n\n--- PAGE BREAK (Printed p.11 / PDF p.13) ---\n\nGrowing up J\n\nTest practice\n\nYou may not hear exactly the same words as you see on the question paper, so you need to listen\n\nfor paraphrases. If you miss an answer, go on to the next one. Remember that the questions are in\nthe same order as the information in the recording. For notes completion items make sure you stick\nto the word limit given and check your spelling at the end.\n\nListening Part 1\n@ ic\n\nQuestions 1-10\n\nComplete the form below using NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nAscot Child-Care Centre\nEnrolment form\nPersonal details\n\nFamily name: ...\n\nChild’s first name: (1)...\nAge: (2)\n\nBirthday: (3)\nOther children in the family: a brother aged (4) ....\nAddress: (5)\nEmergency contact number: 3467 8890\nRelationship to child: (6) .\n\n, Maidstone\n\nDevelopment\n* Has difficulty (7)...\n« Is able to (8)...\n\n.. during the day\n. herself\n\nChild-care arrangements\nDays required: (9) ..\nPick-up time: (10)\n\nand\n\n1",
+    "test_tips": [],
+    "vocabulary_notes": [
+      "W Vocabulary note\nwould talk to Group together words that\n\n4 movies, Latest releases classmates are similar in meaning or form,\ne.g. adulthood, brotherhood,\nfatherhood. NB -hood is used\n\nto form a noun and shows\nsomething belongs to a particular\ngroup or has reached a particular\nP stage (adulthood = the stage of",
+      "(W) Vocabulary note\n\n2 agreeing to a demand Look for familiar words in longer words to work out\n\ntheir meaning, e.g. correlation (one thing is linked\n\nwith another); interrelated (the relationship between\n\ntwo or more things). NB The prefix co-, (correlation or\n\n5 the stage between childhood Cooperate) often means with or together. The prefix\nand adulthood inter- (interact or intercity) often means between\n\n3 brother or sister\n\n4 respond to somebody\n\n6 giving a lot of pleasure\n\n7 communication",
+      "AY Vocabulary note\nNote these collocations with the word relationship.\n\nVerbs: build a relationship, develop a relationship,\nestablish a relationship, form a relationship, have a\nrelationship\n\nAdjectives: a close relationship, a long-standing\nrelationship, a working relationship, a successful\nrelationship\n\nPrepositions: a relationship with someone, a relationship\nbetween two things or people (NOT relationsitip-to-\n\nsomeene)\n\nE 3.2 [| @» Think about your answers to these questions. Then\n\nlisten to a student’s answers and tick the phrases\nyou hear in 3.1.\n\n1 Tell me about your family.\n2 Who are you most similar to in your family?\n3 What do you think it takes to be a good parent?\n\nf\n\n1 caring and supportive\n\nthe emotional connection between people or places\n3 similar\n\n4 a person's nature or character\n\n5 determined to an unreasonable degree\n\n6 received (a characteristic) from a parent or grandparent\n\ni 3.4 j Now practise answering the questions fully. Record your answers, if possible.\n\n10\n\n© 3.3 | @ 1 Listen again and find the words that match these definitions."
+    ],
+    "vocabulary_targets": [
+      {
+        "ipa": "/,edal'esons/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "adolescence"
+      },
+      {
+        "ipa": "/‘zedalthud/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "adulthood"
+      },
+      {
+        "ipa": "/bond/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "bond"
+      },
+      {
+        "ipa": "/'bradahud/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "brotherhood"
+      },
+      {
+        "ipa": "/‘keerakto/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "character"
+      },
+      {
+        "ipa": "/'t farldhud/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "childhood"
+      },
+      {
+        "ipa": "/‘konflikt/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "conflict"
+      },
+      {
+        "ipa": "/ka'nekfan/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "connection"
+      },
+      {
+        "ipa": "/'fa:dahud/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "fatherhood"
+      },
+      {
+        "ipa": "/‘frendf1p/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "friendship"
+      },
+      {
+        "ipa": "/‘instinkt/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "instinct"
+      },
+      {
+        "ipa": "/,inta'rekfan/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "interaction"
+      },
+      {
+        "ipa": "/'madahud/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "motherhood"
+      },
+      {
+        "ipa": "/'neit fa/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "nature"
+      },
+      {
+        "ipa": "/‘pearant/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "parent"
+      },
+      {
+        "ipa": "/r1'le1fan/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "relation"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "relationship (between/with)"
+      },
+      {
+        "ipa": "/‘relativ/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "relative"
+      },
+      {
+        "ipa": "/ri'zemblons/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "resemblance"
+      },
+      {
+        "ipa": "/‘ratvalri/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "rivalry"
+      },
+      {
+        "ipa": "/‘stblin/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "sibling"
+      },
+      {
+        "ipa": "/‘ti:n,e1d30/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "teenager"
+      },
+      {
+        "ipa": "/'temparamant/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "temperament"
+      },
+      {
+        "ipa": "/taiz/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "ties"
+      },
+      {
+        "ipa": "/‘apbrinin/",
+        "pos": "Nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "upbringing"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "active role"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "extended family"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "family gathering"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "immediate family"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "maternal instinct"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "sibling rivalry"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "stable upbringing"
+      },
+      {
+        "ipa": null,
+        "pos": "Compound nouns",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "striking resemblance"
+      },
+      {
+        "ipa": "/klous/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "close"
+      },
+      {
+        "ipa": "/,klous'nit/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "close-knit"
+      },
+      {
+        "ipa": "/ma'ts:nol/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "maternal"
+      },
+      {
+        "ipa": "/pa'rental/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "parental"
+      },
+      {
+        "ipa": "/r1'wo:d1n/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "rewarding"
+      },
+      {
+        "ipa": "/'sterbl/",
+        "pos": "Adjectives",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "stable"
+      },
+      {
+        "ipa": "/a'komadeit/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "accommodate"
+      },
+      {
+        "ipa": "/a'dopt/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "adopt"
+      },
+      {
+        "ipa": "/bretk daun/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "break down"
+      },
+      {
+        "ipa": "/di'velop/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "develop"
+      },
+      {
+        "ipa": "/in'djua/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "endure"
+      },
+      {
+        "ipa": "/t'staeblif/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "establish"
+      },
+      {
+        "ipa": null,
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "have sth in common"
+      },
+      {
+        "ipa": "/in'herit/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "inherit"
+      },
+      {
+        "ipa": "/,inte'rekt/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "interact"
+      },
+      {
+        "ipa": "/‘na:tfa/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "nurture"
+      },
+      {
+        "ipa": null,
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "play a role"
+      },
+      {
+        "ipa": "/ri'lert/",
+        "pos": "Verbs",
+        "printed_page": 167,
+        "source_section": "Wordlist",
+        "term": "relate (to)"
+      }
+    ]
+  },
+  "theory_pages": [
+    10,
+    11
+  ],
+  "title": "Growing up",
+  "topics": [
+    "people_and_relationships",
+    "education_and_learning"
+  ],
+  "transcript_available": true,
+  "unit_key": "IVU-60-U001",
+  "unit_number": 1,
+  "wordlist": [
+    {
+      "ipa": "/,edal'esons/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "adolescence"
+    },
+    {
+      "ipa": "/‘zedalthud/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "adulthood"
+    },
+    {
+      "ipa": "/bond/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "bond"
+    },
+    {
+      "ipa": "/'bradahud/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "brotherhood"
+    },
+    {
+      "ipa": "/‘keerakto/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "character"
+    },
+    {
+      "ipa": "/'t farldhud/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "childhood"
+    },
+    {
+      "ipa": "/‘konflikt/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "conflict"
+    },
+    {
+      "ipa": "/ka'nekfan/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "connection"
+    },
+    {
+      "ipa": "/'fa:dahud/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "fatherhood"
+    },
+    {
+      "ipa": "/‘frendf1p/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "friendship"
+    },
+    {
+      "ipa": "/‘instinkt/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "instinct"
+    },
+    {
+      "ipa": "/,inta'rekfan/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "interaction"
+    },
+    {
+      "ipa": "/'madahud/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "motherhood"
+    },
+    {
+      "ipa": "/'neit fa/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "nature"
+    },
+    {
+      "ipa": "/‘pearant/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "parent"
+    },
+    {
+      "ipa": "/r1'le1fan/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "relation"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "relationship (between/with)"
+    },
+    {
+      "ipa": "/‘relativ/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "relative"
+    },
+    {
+      "ipa": "/ri'zemblons/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "resemblance"
+    },
+    {
+      "ipa": "/‘ratvalri/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "rivalry"
+    },
+    {
+      "ipa": "/‘stblin/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "sibling"
+    },
+    {
+      "ipa": "/‘ti:n,e1d30/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "teenager"
+    },
+    {
+      "ipa": "/'temparamant/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "temperament"
+    },
+    {
+      "ipa": "/taiz/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "ties"
+    },
+    {
+      "ipa": "/‘apbrinin/",
+      "pos": "Nouns",
+      "printed_page": 167,
+      "term": "upbringing"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "active role"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "extended family"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "family gathering"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "immediate family"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "maternal instinct"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "sibling rivalry"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "stable upbringing"
+    },
+    {
+      "ipa": null,
+      "pos": "Compound nouns",
+      "printed_page": 167,
+      "term": "striking resemblance"
+    },
+    {
+      "ipa": "/klous/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "close"
+    },
+    {
+      "ipa": "/,klous'nit/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "close-knit"
+    },
+    {
+      "ipa": "/ma'ts:nol/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "maternal"
+    },
+    {
+      "ipa": "/pa'rental/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "parental"
+    },
+    {
+      "ipa": "/r1'wo:d1n/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "rewarding"
+    },
+    {
+      "ipa": "/'sterbl/",
+      "pos": "Adjectives",
+      "printed_page": 167,
+      "term": "stable"
+    },
+    {
+      "ipa": "/a'komadeit/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "accommodate"
+    },
+    {
+      "ipa": "/a'dopt/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "adopt"
+    },
+    {
+      "ipa": "/bretk daun/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "break down"
+    },
+    {
+      "ipa": "/di'velop/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "develop"
+    },
+    {
+      "ipa": "/in'djua/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "endure"
+    },
+    {
+      "ipa": "/t'staeblif/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "establish"
+    },
+    {
+      "ipa": null,
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "have sth in common"
+    },
+    {
+      "ipa": "/in'herit/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "inherit"
+    },
+    {
+      "ipa": "/,inte'rekt/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "interact"
+    },
+    {
+      "ipa": "/‘na:tfa/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "nurture"
+    },
+    {
+      "ipa": null,
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "play a role"
+    },
+    {
+      "ipa": "/ri'lert/",
+      "pos": "Verbs",
+      "printed_page": 167,
+      "term": "relate (to)"
+    }
+  ]
+}

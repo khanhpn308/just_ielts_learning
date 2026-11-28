@@ -1,0 +1,1842 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U014.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Travel and the environment",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-001",
+      "collocation_type": "noun + noun / compound",
+      "expression": "budget accommodation",
+      "grammar_pattern": "n + n",
+      "headword": "accommodation",
+      "index_pdf_page": 162,
+      "normalized_expression": "budget accommodation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "I always have to look for budget accommodation. [very cheap] I’d advise you to make a reservation before you go."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-002",
+      "collocation_type": "verb + noun",
+      "expression": "travel agent",
+      "grammar_pattern": "v + np",
+      "headword": "after-sales",
+      "index_pdf_page": 162,
+      "normalized_expression": "travel agent",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-003",
+      "collocation_type": "noun + noun / compound",
+      "expression": "aisle seat",
+      "grammar_pattern": "n + n",
+      "headword": "aisle",
+      "index_pdf_page": 162,
+      "normalized_expression": "aisle seat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "Domestic flights are often more expensive than international ones. [flights within a country] Do you normally prefer a window seat or an aisle seat when you fly?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-004",
+      "collocation_type": "verb + noun",
+      "expression": "travel arrangements",
+      "grammar_pattern": "v + np",
+      "headword": "arrangements",
+      "index_pdf_page": 163,
+      "normalized_expression": "travel arrangements",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Have you made your travel arrangements for the   I know next week is a business trip, but you must"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-005",
+      "collocation_type": "verb + noun",
+      "expression": "board a plane",
+      "grammar_pattern": "v + np",
+      "headword": "board",
+      "index_pdf_page": 165,
+      "normalized_expression": "board a plane",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-006",
+      "collocation_type": "noun + verb",
+      "expression": "boat trip",
+      "grammar_pattern": "n + v",
+      "headword": "boat",
+      "index_pdf_page": 165,
+      "normalized_expression": "boat trip",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Their number is   we can take a boat trip to the island and have lunch"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-007",
+      "collocation_type": "adverb + adjective",
+      "expression": "fully booked",
+      "grammar_pattern": "adv + adj",
+      "headword": "book",
+      "index_pdf_page": 165,
+      "normalized_expression": "fully booked",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "The hotels near the beach are very popular and get fully booked during the summer."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-008",
+      "collocation_type": "verb + noun",
+      "expression": "travel brochure",
+      "grammar_pattern": "v + np",
+      "headword": "broadly",
+      "index_pdf_page": 165,
+      "normalized_expression": "travel brochure",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "I   I got some travel brochures with details of"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-009",
+      "collocation_type": "adjective + noun",
+      "expression": "bumpy flight",
+      "grammar_pattern": "adj + n",
+      "headword": "bumpy",
+      "index_pdf_page": 165,
+      "normalized_expression": "bumpy flight",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-010",
+      "collocation_type": "noun + verb",
+      "expression": "business travel",
+      "grammar_pattern": "n + v",
+      "headword": "business",
+      "index_pdf_page": 165,
+      "normalized_expression": "business travel",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "specialise in business travel."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-011",
+      "collocation_type": "noun + verb",
+      "expression": "business trip",
+      "grammar_pattern": "n + v",
+      "headword": "business",
+      "index_pdf_page": 165,
+      "normalized_expression": "business trip",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Have you made your travel arrangements for the   I know next week is a business trip, but you must"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-012",
+      "collocation_type": "noun + verb",
+      "expression": "camping trip",
+      "grammar_pattern": "n + v",
+      "headword": "camping",
+      "index_pdf_page": 165,
+      "normalized_expression": "camping trip",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "I’m at the   camping trips."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-013",
+      "collocation_type": "noun + noun / compound",
+      "expression": "charter flight",
+      "grammar_pattern": "n + n",
+      "headword": "charter",
+      "index_pdf_page": 166,
+      "normalized_expression": "charter flight",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U014-14.3",
+          "origin": "original_textbook_exercise",
+          "physical_page": 37,
+          "printed_page": 33,
+          "text": "3 What do we call a flight which is not a charter flight?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-014",
+      "collocation_type": "noun + noun / compound",
+      "expression": "connecting flight",
+      "grammar_pattern": "n + n",
+      "headword": "connecting",
+      "index_pdf_page": 167,
+      "normalized_expression": "connecting flight",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "The passenger boarded the plane on time, but it was delayed taking off and she missed her connecting flight in Amsterdam."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-015",
+      "collocation_type": "noun + verb",
+      "expression": "day trip",
+      "grammar_pattern": "n + v",
+      "headword": "day",
+      "index_pdf_page": 169,
+      "normalized_expression": "day trip",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-016",
+      "collocation_type": "adjective + noun",
+      "expression": "domestic flight",
+      "grammar_pattern": "adj + n",
+      "headword": "domestic",
+      "index_pdf_page": 170,
+      "normalized_expression": "domestic flight",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "Domestic flights are often more expensive than international ones. [flights within a country] Do you normally prefer a window seat or an aisle seat when you fly?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-017",
+      "collocation_type": "adjective + noun",
+      "expression": "in-flight entertainment",
+      "grammar_pattern": "adj + n",
+      "headword": "enter",
+      "index_pdf_page": 171,
+      "normalized_expression": "in-flight entertainment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "Palair offers excellent in-flight entertainment, with the latest films and music."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-018",
+      "collocation_type": "adjective + noun",
+      "expression": "family-run hotel",
+      "grammar_pattern": "adj + n",
+      "headword": "family-run",
+      "index_pdf_page": 172,
+      "normalized_expression": "family-run hotel",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "We stayed in a small, family-run hotel."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-019",
+      "collocation_type": "verb + noun",
+      "expression": "fasten your seatbelt",
+      "grammar_pattern": "v + np",
+      "headword": "fasten",
+      "index_pdf_page": 173,
+      "normalized_expression": "fasten your seatbelt",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "Please fasten your seatbelts."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-020",
+      "collocation_type": "noun + noun / compound",
+      "expression": "scheduled flight",
+      "grammar_pattern": "n + n",
+      "headword": "flight",
+      "index_pdf_page": 173,
+      "normalized_expression": "scheduled flight",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-021",
+      "collocation_type": "adjective + noun",
+      "expression": "smooth flight",
+      "grammar_pattern": "adj + n",
+      "headword": "flight",
+      "index_pdf_page": 173,
+      "normalized_expression": "smooth flight",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "The weather en route is fine, and we anticipate a smooth flight^3 to Stockholm today."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] The opposite is a bumpy flight."
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-022",
+      "collocation_type": "noun + noun / compound",
+      "expression": "luxury hotel",
+      "grammar_pattern": "n + n",
+      "headword": "hotel",
+      "index_pdf_page": 177,
+      "normalized_expression": "luxury hotel",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "The Palace is a luxury hotel on the main square of Porto Alegre."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-023",
+      "collocation_type": "adjective + noun",
+      "expression": "run-down hotel",
+      "grammar_pattern": "adj + n",
+      "headword": "hotel",
+      "index_pdf_page": 177,
+      "normalized_expression": "run-down hotel",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "The Panorama is a rather run-down hotel in a back street near the city centre."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-024",
+      "collocation_type": "adjective + noun",
+      "expression": "smart hotel",
+      "grammar_pattern": "adj + n",
+      "headword": "hotel",
+      "index_pdf_page": 177,
+      "normalized_expression": "smart hotel",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "I can’t afford to stay in smart hotels."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-025",
+      "collocation_type": "adjective + noun",
+      "expression": "in-flight magazine",
+      "grammar_pattern": "adj + n",
+      "headword": "in-flight",
+      "index_pdf_page": 178,
+      "normalized_expression": "in-flight magazine",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "The in-flight magazine includes maps and information about major airports."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-026",
+      "collocation_type": "noun + noun / compound",
+      "expression": "outward journey",
+      "grammar_pattern": "n + n",
+      "headword": "journey",
+      "index_pdf_page": 178,
+      "normalized_expression": "outward journey",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U014-14.3",
+          "origin": "original_textbook_exercise",
+          "physical_page": 37,
+          "printed_page": 33,
+          "text": "6 What is the opposite of outward journey?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-027",
+      "collocation_type": "noun + noun / compound",
+      "expression": "overnight journey",
+      "grammar_pattern": "n + n",
+      "headword": "journey",
+      "index_pdf_page": 178,
+      "normalized_expression": "overnight journey",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Miles   overnight journey from the capital to get there, so maybe we should look nearer home?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-028",
+      "collocation_type": "verb + noun",
+      "expression": "return journey",
+      "grammar_pattern": "v + np",
+      "headword": "journey",
+      "index_pdf_page": 178,
+      "normalized_expression": "return journey",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "hope my return journey^1 is better!"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] The opposite of return journey is outward journey. flight on a plane rented for special use"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-029",
+      "collocation_type": "adjective + noun",
+      "expression": "safe journey",
+      "grammar_pattern": "adj + n",
+      "headword": "journey",
+      "index_pdf_page": 178,
+      "normalized_expression": "safe journey",
+      "original_examples": [],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-030",
+      "collocation_type": "adjective + noun",
+      "expression": "tiring journey",
+      "grammar_pattern": "adj + n",
+      "headword": "journey",
+      "index_pdf_page": 178,
+      "normalized_expression": "tiring journey",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "A",
+          "text": "Reply   Forward I’m finally here after an extremely tiring journey!"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-031",
+      "collocation_type": "verb + noun",
+      "expression": "make a reservation",
+      "grammar_pattern": "v + np",
+      "headword": "make",
+      "index_pdf_page": 180,
+      "normalized_expression": "make a reservation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "C",
+          "text": "I always have to look for budget accommodation. [very cheap] I’d advise you to make a reservation before you go."
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U014-032",
+      "collocation_type": "noun + noun / compound",
+      "expression": "window seat",
+      "grammar_pattern": "n + n",
+      "headword": "seat",
+      "index_pdf_page": 187,
+      "normalized_expression": "window seat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 36,
+          "printed_page": 32,
+          "section_id": "B",
+          "text": "Domestic flights are often more expensive than international ones. [flights within a country] Do you normally prefer a window seat or an aisle seat when you fly?"
+        }
+      ],
+      "physical_page": 36,
+      "printed_page": 32,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "transport_and_travel"
+      ],
+      "unit_key": "ECI-INT-U014",
+      "unit_number": 14,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U014-14.1",
+        "exercise_number": "14.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U014-002",
+          "COL-ECI-INT-U014-004",
+          "COL-ECI-INT-U014-008",
+          "COL-ECI-INT-U014-010",
+          "COL-ECI-INT-U014-011",
+          "COL-ECI-INT-U014-012",
+          "COL-ECI-INT-U014-015",
+          "COL-ECI-INT-U014-027",
+          "COL-ECI-INT-U014-029",
+          "COL-ECI-INT-U014-030"
+        ],
+        "required_expressions": [
+          "travel agent",
+          "travel arrangements",
+          "travel brochure",
+          "business travel",
+          "business trip",
+          "camping trip",
+          "day trip",
+          "overnight journey",
+          "safe journey",
+          "tiring journey"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U014-002",
+            "evidence_source": "answer_key",
+            "expression": "travel agent",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-004",
+            "evidence_source": "answer_key",
+            "expression": "travel arrangements",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-008",
+            "evidence_source": "answer_key",
+            "expression": "travel brochure",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-010",
+            "evidence_source": "answer_key",
+            "expression": "business travel",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-011",
+            "evidence_source": "answer_key",
+            "expression": "business trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-012",
+            "evidence_source": "answer_key",
+            "expression": "camping trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-015",
+            "evidence_source": "answer_key",
+            "expression": "day trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-027",
+            "evidence_source": "answer_key",
+            "expression": "overnight journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-029",
+            "evidence_source": "answer_key",
+            "expression": "safe journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-030",
+            "evidence_source": "answer_key",
+            "expression": "tiring journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U014"
+      },
+      "annotated_content": "Complete each sentence with trip, travel or journey.\n1 I’ll get some............................................... brochures today and we can start planning our holiday.\n2 Tom is away on a business............................................... all week.\n3 It’s a rather difficult overnight............................................... to the mountains but it’s well worth it.\n4 I prefer to arrange my holidays myself rather than use a............................................... agent.\n5 On Saturday we went on a day............................................... to an interesting old castle.\n6 Was it a tiring............................................... from Seoul to Los Angeles?\n7 On summer weekends we often used to go on camping................................................\n8 Do you use a special firm to arrange business............................................... for your staff?\n9 Do you make your own............................................... arrangements or does your secretary do it all?\n10 I hope your flight is on time tomorrow. Safe...............................................! See you at the airport.",
+      "content": "Complete each sentence with trip, travel or journey.\n1 I’ll get some ............................................... brochures today and we can start planning our holiday.\n2 Tom is away on a business ............................................... all week.\n3 It’s a rather difficult overnight ............................................... to the mountains but it’s well worth it.\n4 I prefer to arrange my holidays myself rather than use a ............................................... agent.\n5 On Saturday we went on a day ............................................... to an interesting old castle.\n6 Was it a tiring ............................................... from Seoul to Los Angeles?\n7 On summer weekends we often used to go on camping ............................................... .\n8 Do you use a special firm to arrange business ............................................... for your staff?\n9 Do you make your own ............................................... arrangements or does your secretary do it all?\n10 I hope your flight is on time tomorrow. Safe ...............................................! See you at the airport.",
+      "exercise_id": "EX-ECI-INT-U014-14.1",
+      "exercise_number": "14.1",
+      "hidden_key": true,
+      "instructions": "",
+      "italic_spans": [
+        "trip",
+        "travel",
+        "journey"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U014-14.2",
+        "exercise_number": "14.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U014-001",
+          "COL-ECI-INT-U014-003",
+          "COL-ECI-INT-U014-005",
+          "COL-ECI-INT-U014-007",
+          "COL-ECI-INT-U014-014",
+          "COL-ECI-INT-U014-017",
+          "COL-ECI-INT-U014-020",
+          "COL-ECI-INT-U014-022",
+          "COL-ECI-INT-U014-024",
+          "COL-ECI-INT-U014-031",
+          "COL-ECI-INT-U014-032"
+        ],
+        "required_expressions": [
+          "budget accommodation",
+          "aisle seat",
+          "board a plane",
+          "fully booked",
+          "connecting flight",
+          "in-flight entertainment",
+          "scheduled flight",
+          "luxury hotel",
+          "smart hotel",
+          "make a reservation",
+          "window seat"
+        ],
+        "required_target_count": 11,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U014-001",
+            "evidence_source": "answer_key",
+            "expression": "budget accommodation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-003",
+            "evidence_source": "answer_key",
+            "expression": "aisle seat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-005",
+            "evidence_source": "answer_key",
+            "expression": "board a plane",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-007",
+            "evidence_source": "answer_key",
+            "expression": "fully booked",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-014",
+            "evidence_source": "answer_key",
+            "expression": "connecting flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-017",
+            "evidence_source": "answer_key",
+            "expression": "in-flight entertainment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-020",
+            "evidence_source": "prompt",
+            "expression": "scheduled flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-022",
+            "evidence_source": "answer_key",
+            "expression": "luxury hotel",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-024",
+            "evidence_source": "answer_key",
+            "expression": "smart hotel",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-031",
+            "evidence_source": "answer_key",
+            "expression": "make a reservation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-032",
+            "evidence_source": "answer_key",
+            "expression": "window seat",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U014"
+      },
+      "annotated_content": "1 We couldn’t............................................... a reservation; all the hotels were............................................... booked.\n2 As I’ve got long legs, I usually ask for an............................................... seat on a long flight, but on the flight to\nNew York I had a............................................... seat and I got a great view of Manhattan as we came in, even\nthough I didn’t have much leg-room.\n3 We’re only scheduled to have about half an hour in Dubai, so I hope we don’t miss\nour............................................... flight.\n4 They seem to have much better in-flight............................................... on that airline; they have the latest films\nand you can play video games.\n5 Passengers must............................................... their seatbelts before take-off and landing.\n6 Passengers with seats in rows 1 to 25 are now invited to............................................... the plane.\n7 The Principality Hotel was rather...............................................-down and we were very disappointed.\n8 You can spend a lot of money and stay in a............................................... hotel or you can look for\nbudget................................................",
+      "content": "1 We couldn’t ............................................... a reservation; all the hotels were ............................................... booked.\n2 As I’ve got long legs, I usually ask for an ............................................... seat on a long flight, but on the flight to\nNew York I had a ............................................... seat and I got a great view of Manhattan as we came in, even\nthough I didn’t have much leg-room.\n3 We’re only scheduled to have about half an hour in Dubai, so I hope we don’t miss\nour ............................................... flight.\n4 They seem to have much better in-flight ............................................... on that airline; they have the latest films\nand you can play video games.\n5 Passengers must ............................................... their seatbelts before take-off and landing.\n6 Passengers with seats in rows 1 to 25 are now invited to ............................................... the plane.\n7 The Principality Hotel was rather ...............................................-down and we were very disappointed.\n8 You can spend a lot of money and stay in a ............................................... hotel or you can look for\nbudget ............................................... .",
+      "exercise_id": "EX-ECI-INT-U014-14.2",
+      "exercise_number": "14.2",
+      "hidden_key": true,
+      "instructions": "Complete these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U014-14.3",
+        "exercise_number": "14.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 37,
+        "prerequisite_confidence": "high",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U014-009",
+          "COL-ECI-INT-U014-010",
+          "COL-ECI-INT-U014-011",
+          "COL-ECI-INT-U014-013",
+          "COL-ECI-INT-U014-018",
+          "COL-ECI-INT-U014-020",
+          "COL-ECI-INT-U014-021",
+          "COL-ECI-INT-U014-025",
+          "COL-ECI-INT-U014-026",
+          "COL-ECI-INT-U014-028"
+        ],
+        "required_expressions": [
+          "bumpy flight",
+          "business travel",
+          "business trip",
+          "charter flight",
+          "family-run hotel",
+          "scheduled flight",
+          "smooth flight",
+          "in-flight magazine",
+          "outward journey",
+          "return journey"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U014-009",
+            "evidence_source": "answer_key",
+            "expression": "bumpy flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-010",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "business travel",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-011",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "business trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-013",
+            "evidence_source": "prompt",
+            "expression": "charter flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-018",
+            "evidence_source": "answer_key",
+            "expression": "family-run hotel",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-020",
+            "evidence_source": "answer_key",
+            "expression": "scheduled flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-021",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "smooth flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-025",
+            "evidence_source": "answer_key",
+            "expression": "in-flight magazine",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-026",
+            "evidence_source": "prompt",
+            "expression": "outward journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-028",
+            "evidence_source": "answer_key",
+            "expression": "return journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U014"
+      },
+      "annotated_content": "1 What is the opposite of a smooth flight?\n2 Which of these two kinds of flight do most people prefer and why?\n3 What do we call a flight which is not a charter flight?\n4 What do airlines often provide for passengers to read?\n5 What is the difference between a business trip and business travel?\n6 What is the opposite of outward journey?\n7 If a hotel is family-run, is it especially trying to attract families as guests?",
+      "content": "1 What is the opposite of a smooth flight?\n2 Which of these two kinds of flight do most people prefer and why?\n3 What do we call a flight which is not a charter flight?\n4 What do airlines often provide for passengers to read?\n5 What is the difference between a business trip and business travel?\n6 What is the opposite of outward journey?\n7 If a hotel is family-run, is it especially trying to attract families as guests?",
+      "exercise_id": "EX-ECI-INT-U014-14.3",
+      "exercise_number": "14.3",
+      "hidden_key": true,
+      "instructions": "Answer these questions about travel collocations.",
+      "italic_spans": [
+        "charter",
+        "a business trip",
+        "business travel",
+        "outward journey"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U014"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U014-14.4",
+        "exercise_number": "14.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 37,
+        "prerequisite_confidence": "partial",
+        "printed_page": 33,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U014-001",
+          "COL-ECI-INT-U014-002",
+          "COL-ECI-INT-U014-004",
+          "COL-ECI-INT-U014-006",
+          "COL-ECI-INT-U014-013",
+          "COL-ECI-INT-U014-015",
+          "COL-ECI-INT-U014-021",
+          "COL-ECI-INT-U014-028",
+          "COL-ECI-INT-U014-030"
+        ],
+        "required_expressions": [
+          "budget accommodation",
+          "travel agent",
+          "travel arrangements",
+          "boat trip",
+          "charter flight",
+          "day trip",
+          "smooth flight",
+          "return journey",
+          "tiring journey"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U014-001",
+            "evidence_source": "answer_key",
+            "expression": "budget accommodation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-002",
+            "evidence_source": "answer_key",
+            "expression": "travel agent",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-004",
+            "evidence_source": "answer_key",
+            "expression": "travel arrangements",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-006",
+            "evidence_source": "answer_key",
+            "expression": "boat trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-013",
+            "evidence_source": "answer_key",
+            "expression": "charter flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-015",
+            "evidence_source": "answer_key",
+            "expression": "day trip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-021",
+            "evidence_source": "answer_key",
+            "expression": "smooth flight",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-028",
+            "evidence_source": "answer_key",
+            "expression": "return journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U014-030",
+            "evidence_source": "answer_key",
+            "expression": "tiring journey",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U014"
+      },
+      "annotated_content": "",
+      "content": "",
+      "exercise_id": "EX-ECI-INT-U014-14.4",
+      "exercise_number": "14.4",
+      "hidden_key": true,
+      "instructions": "Write about 100 words describing a recent personal travel experience. Use the collocations from this unit.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 37,
+      "printed_page": 33,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U014"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nNext time you fly, look at the signs at the airports you pass through, which are often in English\nas well as the local language(s). Find and make a note of three useful collocations.",
+  "physical_pages": [
+    36,
+    37
+  ],
+  "printed_pages": [
+    32,
+    33
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "The opposite of return journey is outward journey. flight on a plane rented for special use",
+      "2": "said to someone who is about to make a journey regular flight organised by the company which owns the plane",
+      "3": "The opposite is a bumpy flight."
+    },
+    "raw_text": "A  Travel, journey, trip\nLook at these emails and note the different collocations for travel, journey and trip.\nReply   Forward   Reply   Forward\nClara,   Hi Natalie,\nHave you made your travel arrangements for the   I know next week is a business trip, but you must\nsales conference yet? If you want a good travel   do some sightseeing too. I suggest we take a day\nagent, I can recommend Atlas World. They   trip to Canamuca. It’s about two hours by car, and\nspecialise in business travel. Their number is   we can take a boat trip to the island and have lunch\n2587996. They’re very helpful.   there. Looking forward to seeing you. Safe\nNoah   journey^2.\nDavid\nReply   Forward\nHi Mia,\nReply   Forward\nI’m finally here after an extremely tiring journey!\nThe flight was three hours late, they lost my   Nora,\nluggage, then there were no taxis at the airport. I   I got some travel brochures with details of\nhope my return journey^1 is better! I’m at the   camping trips. Want to meet for lunch to look\nHotel Rex, room 1305, tel: 987745. Give me a call.   at them? One of them is in Chile, but it’s a long\nMiles   overnight journey from the capital to get there,\nso maybe we should look nearer home?\nLorna\n\nB  Flights\nThese collocations are all rather formal ones connected with flying:\nPalair offers excellent in-flight entertainment, with the latest films and music.\nThe in-flight magazine includes maps and information about major airports.\n[announcement by a cabin attendant] Ladies and gentlemen, we’ll shortly be landing at Dublin Airport.\nPlease fasten your seatbelts.\nThe passenger boarded the plane on time, but it was delayed taking off and she missed her\nconnecting flight in Amsterdam.\nDomestic flights are often more expensive than international ones. [flights within a country]\nDo you normally prefer a window seat or an aisle seat when you fly?\nWe managed to get a charter^1 flight; it was half the price of the scheduled^2 flight.\nThe weather en route is fine, and we anticipate a smooth flight^3\nto Stockholm today.\n\nC  Accommodation\nWe stayed in a small, family-run hotel.\nThe Panorama is a rather run-down hotel in a back street near the city centre.\nThe Palace is a luxury hotel on the main square of Porto Alegre.\nI can’t afford to stay in smart hotels. I always have to look for budget accommodation. [very cheap]\nI’d advise you to make a reservation before you go. The hotels near the beach are very popular and\nget fully booked during the summer.\n\nFootnotes:\n^1 The opposite of return journey is outward journey. flight on a plane rented for special use\n^2 said to someone who is about to make a journey regular flight organised by the company which owns the plane\n^3 The opposite is a bumpy flight.",
+    "sections": [
+      {
+        "bold_spans": [
+          "travel arrangements",
+          "business trip",
+          "travel",
+          "day",
+          "agent",
+          "trip",
+          "business travel",
+          "boat trip",
+          "Safe",
+          "journey",
+          "tiring journey",
+          "travel brochures",
+          "return journey",
+          "camping trips",
+          "overnight journey"
+        ],
+        "content": "Look at these emails and note the different collocations for travel, journey and trip.\nReply   Forward   Reply   Forward\nClara,   Hi Natalie,\nHave you made your travel arrangements for the   I know next week is a business trip, but you must\nsales conference yet? If you want a good travel   do some sightseeing too. I suggest we take a day\nagent, I can recommend Atlas World. They   trip to Canamuca. It’s about two hours by car, and\nspecialise in business travel. Their number is   we can take a boat trip to the island and have lunch\n2587996. They’re very helpful.   there. Looking forward to seeing you. Safe\nNoah   journey^2.\nDavid\nReply   Forward\nHi Mia,\nReply   Forward\nI’m finally here after an extremely tiring journey!\nThe flight was three hours late, they lost my   Nora,\nluggage, then there were no taxis at the airport. I   I got some travel brochures with details of\nhope my return journey^1 is better! I’m at the   camping trips. Want to meet for lunch to look\nHotel Rex, room 1305, tel: 987745. Give me a call.   at them? One of them is in Chile, but it’s a long\nMiles   overnight journey from the capital to get there,\nso maybe we should look nearer home?\nLorna",
+        "italic_spans": [
+          "travel",
+          "journey",
+          "trip"
+        ],
+        "section_id": "A",
+        "title": "Travel, journey, trip"
+      },
+      {
+        "bold_spans": [
+          "in-flight entertainment",
+          "in-flight magazine",
+          "fasten your seatbelts",
+          "boarded the plane",
+          "connecting flight",
+          "Domestic flights",
+          "window seat",
+          "aisle seat",
+          "charter flight",
+          "scheduled flight",
+          "smooth flight"
+        ],
+        "content": "These collocations are all rather formal ones connected with flying:\nPalair offers excellent in-flight entertainment, with the latest films and music.\nThe in-flight magazine includes maps and information about major airports.\n[announcement by a cabin attendant] Ladies and gentlemen, we’ll shortly be landing at Dublin Airport.\nPlease fasten your seatbelts.\nThe passenger boarded the plane on time, but it was delayed taking off and she missed her\nconnecting flight in Amsterdam.\nDomestic flights are often more expensive than international ones. [flights within a country]\nDo you normally prefer a window seat or an aisle seat when you fly?\nWe managed to get a charter^1 flight; it was half the price of the scheduled^2 flight.\nThe weather en route is fine, and we anticipate a smooth flight^3\nto Stockholm today.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Flights"
+      },
+      {
+        "bold_spans": [
+          "family-run hotel",
+          "run-down hotel",
+          "luxury hotel",
+          "smart hotels",
+          "budget accommodation",
+          "make a reservation",
+          "fully booked"
+        ],
+        "content": "We stayed in a small, family-run hotel.\nThe Panorama is a rather run-down hotel in a back street near the city centre.\nThe Palace is a luxury hotel on the main square of Porto Alegre.\nI can’t afford to stay in smart hotels. I always have to look for budget accommodation. [very cheap]\nI’d advise you to make a reservation before you go. The hotels near the beach are very popular and\nget fully booked during the summer.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Accommodation"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "The opposite of return journey is outward journey. flight on a plane rented for special use",
+      "2": "said to someone who is about to make a journey regular flight organised by the company which owns the plane",
+      "3": "The opposite is a bumpy flight."
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Travel",
+  "toc_examples": [
+    "tiring journey",
+    "aisle seat",
+    "family-run hotel"
+  ],
+  "topics": [
+    "transport_and_travel"
+  ],
+  "unit_key": "ECI-INT-U014",
+  "unit_number": 14
+}

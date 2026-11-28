@@ -1,0 +1,22 @@
+{
+  "answer_key": {
+    "answers": {
+      "20.1": "1 60\n2 They are obligatory – all students must take them.\n3 10\n4 Assignment types include essays, projects, portfolios, or dissertations\n5 15,000\n6 Get an average mark of 70% for all modules",
+      "20.2": "1 project | 5 MA\n2 module | 6 sign\n3 dissertation | 7 PhD\n4 Diploma | 8 in-sessional",
+      "20.3": "1 upgrade | 5 obligatory\n2 pre-sesssional | 6 supervisions\n3 enrolled | 7 defer\n4 proceed | 8 Assessment",
+      "20.4": "verb | noun | adjective\noblige | obligation | obligatory\nopt | option | optional\nsupervise | supervision + supervisor | supervisory\nassess | assessment + assessor\neligibility | eligible",
+      "20.5": "1 supervisor | 4 eligibility\n2 assess | 5 obliged\n3 options | 6 opt",
+      "EX-AVU-U020-20.1": "1 60\n2 They are obligatory – all students must take them.\n3 10\n4 Assignment types include essays, projects, portfolios, or dissertations\n5 15,000\n6 Get an average mark of 70% for all modules",
+      "EX-AVU-U020-20.2": "1 project | 5 MA\n2 module | 6 sign\n3 dissertation | 7 PhD\n4 Diploma | 8 in-sessional",
+      "EX-AVU-U020-20.3": "1 upgrade | 5 obligatory\n2 pre-sesssional | 6 supervisions\n3 enrolled | 7 defer\n4 proceed | 8 Assessment",
+      "EX-AVU-U020-20.4": "verb | noun | adjective\noblige | obligation | obligatory\nopt | option | optional\nsupervise | supervision + supervisor | supervisory\nassess | assessment + assessor\neligibility | eligible",
+      "EX-AVU-U020-20.5": "1 supervisor | 4 eligibility\n2 assess | 5 obliged\n3 options | 6 opt"
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "unit_key": "AVU-U020"
+}

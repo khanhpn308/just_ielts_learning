@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "abffe0101b601cea9c801a4a8ccedc439d71e790664680089fa894b55b2a4f55",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1209, 5389, 7032, 6060], \"native_chars\": [783, 882], \"page\": 17}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 13,
+  "group_id": "QG-VOL07-12-RD01-G03",
+  "instruction_text": "Questions 11–13\nComplete the sentences below.\nWrite ONE WORD ONLY from the passage for each answer.",
+  "passage_id": "PASSAGE-VOL07-12-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "sentence-completion",
+  "shared_options": null,
+  "start_question_number": 11,
+  "word_limit_rule": "one_word_only"
+}

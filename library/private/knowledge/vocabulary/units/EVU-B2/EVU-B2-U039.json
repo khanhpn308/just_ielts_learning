@@ -1,0 +1,886 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U039.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    86
+  ],
+  "exercises": [
+    {
+      "content": "Zoe is accused of shoplifting.\n1 Zoe stole a chocolate bar from a shop.\n2 Harry took a film star’s son and said she could only have him back if she paid a large sum\nof money.\n3 Ophelia shot her husband in the heart.\n4 Noah tried to take a large amount of cigarettes into his country without paying the due tax.\n5 Tom broke into someone’s house and stole a TV and a computer.\n6 Mike used a website to sell people holiday homes that didn’t really exist.",
+      "exercise_id": "EX-EVU-B2-U039-39.1",
+      "exercise_number": "39.1",
+      "hidden_key": true,
+      "instructions": "Which crime is each person accused of?",
+      "physical_page": 86,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U039",
+      "visual_dependency": false
+    },
+    {
+      "content": "A man has been 1 by police and 2\nwith burglary after a\nhouse in the city centre was broken into last night. Experts have searched the\n3 and found several items which they have taken away to be used\nas 4\nin court. The police believe the burglar may have had an\n5 , so they are calling for anyone who 6\nthe crime to come\nforward and help them catch the second burglar.",
+      "exercise_id": "EX-EVU-B2-U039-39.2",
+      "exercise_number": "39.2",
+      "hidden_key": true,
+      "instructions": "Fill in the gaps in the newspaper article below with words from B opposite. CRIME WATCH",
+      "physical_page": 86,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U039",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 The judge sentenced the accusedto\n>ten years in prison.\n2 Many prisoners end up getting time for good behaviour.\n3 The police have charged the driver of the red sports car speeding.\n4 The two girls are suspected taking sweets from the shop without paying.\n5 Sam was found guilty today but the judge will decide his sentence tomorrow.\n6 The jury passed a verdict of guilty the accused.",
+      "exercise_id": "EX-EVU-B2-U039-39.3",
+      "exercise_number": "39.3",
+      "hidden_key": true,
+      "instructions": "A preposition is missing in each of these sentences. Add it.",
+      "physical_page": 86,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U039",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 The judge gave the accused six months in prison as punishment. (sentenced)\nThe judge sentenced the accused to six months in prison.\n2 The police think Bert is guilty but they cannot show this to be true. (proof)\n3 In court the accused said he did not commit the crime. (pleaded)\n4 The murder case is still being looked into by the police. (investigation)\n5 Anyone suffering because of a crime can join this support group. (victim)\n6 The detective thought the jealous lover killed the woman. (suspected)\n7 The bank robbers are currently being tried at a court in London. (trial)\n8 Nathan is hoping to be let out of prison soon. (released)",
+      "exercise_id": "EX-EVU-B2-U039-39.4",
+      "exercise_number": "39.4",
+      "hidden_key": true,
+      "instructions": "Rewrite each sentence using the word in brackets.",
+      "physical_page": 86,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U039",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Find out about how criminals are caught and punished in your country. Answer the questions.\n1 Who decides if someone is guilty or innocent?\n2 Who decides on their sentence?\n3 Can criminals get time off their sentence for good behaviour?\n4 How are victims of crime helped?",
+  "physical_pages": [
+    85,
+    86
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Crimes and criminals\ncrime definition criminal verb\nmurder killing someone murderer murder\nshoplifting stealing something from a shop shoplifter shoplift\nburglary stealing something from someone’s home burglar burgle\nsmuggling taking something illegally into another country smuggler smuggle\nkidnapping taking a person hostage in exchange for money or other kidnapper kidnap\nfavours, etc.\nterrorism violent action for political purposes terrorist (terrorise)\nfraud deceiving people in order to take money from them fraudster defraud\ntaking someone, especially a child, usually in order to abductor abduct\nabduction harm them\nAll the verbs in the table above are regular. Note that the verb terrorise is mainly used in a general\nway, meaning to make others very frightened, rather than just relating to the crime.\n\nB Investigating crime\nRoss committed a crime when he robbed a bank. Someone witnessed the crime and told the police.\nThe police arrested Ross and charged him with bank robbery. They also accused his twin brother,\nBen, of being his accomplice1. The police investigated the case2 and collected evidence3 at the\ncrime scene. They found Ross’s fingerprints and they also found DNA evidence4 that linked him to\nthe crime, so they were confident they had proof5 that the two men were guilty.\n\nC Trial and punishment\nThe case came to court1, and Ross and Ben were tried2. The trial3 did not last very long. Ross\nand Ben both pleaded not guilty4 in court. Their lawyer did her best to defend them, but the\nprosecuting lawyer produced a very strong case against them. After brief deliberations5, the\njury passed verdict on them. They decided that Ross was guilty, and he was convicted of6\nrobbery, but Ben was innocent7. The judge acquitted Ben of any involvement in the robbery,\nbut sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to\npay a large fine. Ross served two years in prison, but was released from prison a year early.\nHe got time off for good behaviour.\n\nD People connected with crime and the legal process\noffender: someone who commits an illegal act (an offence)\njudge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone\nis found guilty\njury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the\naccused is guilty or not\nvictim: a person who suffers as the result of a crime\nsuspect: a person who is suspected of committing an offence\nwitness: a person who sees a crime being committed",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "crime definition criminal verb\nmurder killing someone murderer murder\nshoplifting stealing something from a shop shoplifter shoplift\nburglary stealing something from someone’s home burglar burgle\nsmuggling taking something illegally into another country smuggler smuggle\nkidnapping taking a person hostage in exchange for money or other kidnapper kidnap\nfavours, etc.\nterrorism violent action for political purposes terrorist (terrorise)\nfraud deceiving people in order to take money from them fraudster defraud\ntaking someone, especially a child, usually in order to abductor abduct\nabduction harm them\nAll the verbs in the table above are regular. Note that the verb terrorise is mainly used in a general\nway, meaning to make others very frightened, rather than just relating to the crime.",
+        "examples": [
+          "way, meaning to make others very frightened, rather than just relating to the crime."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Crimes and criminals",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "crime definition",
+            "expression": "crime",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "crime definition",
+            "expression": "definition",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "criminal verb",
+            "expression": "criminal",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Ross committed a crime when he robbed a bank. Someone witnessed the crime and told the police.\nThe police arrested Ross and charged him with bank robbery. They also accused his twin brother,\nBen, of being his accomplice1. The police investigated the case2 and collected evidence3 at the\ncrime scene. They found Ross’s fingerprints and they also found DNA evidence4 that linked him to\nthe crime, so they were confident they had proof5 that the two men were guilty.",
+        "examples": [
+          "Ross committed a crime when he robbed a bank. Someone witnessed the crime and told the police.",
+          "the crime, so they were confident they had proofthat the two men were guilty."
+        ],
+        "footnotes": [
+          {
+            "definition": "someone who helps someone commit a crime",
+            "number": "1"
+          },
+          {
+            "definition": "a crime that is being investigated",
+            "number": "2"
+          },
+          {
+            "definition": "information used in a court of law to decide whether the accused is guilty or not",
+            "number": "3"
+          },
+          {
+            "definition": "evidence from hair or skin that can be analysed scientifically and be shown to come from a particular person",
+            "number": "4"
+          },
+          {
+            "definition": "evidence that shows conclusively whether something is a fact or not",
+            "number": "5"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Investigating crime",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Ross committed a crime when he robbed a bank. Someone witnessed the crime and told the police.",
+            "expression": "committed",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "Ross committed a crime when he robbed a bank. Someone witnessed the crime and told the police.",
+            "expression": "witnessed",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "arrested",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "charged",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "robbery",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "accused",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "accomplice",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "someone who helps someone commit a crime",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "case",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "a crime that is being investigated",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "evidence",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "information used in a court of law to decide whether the accused is guilty or not",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "crime scene",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "fingerprints",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "DNA evidence",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "evidence from hair or skin that can be analysed scientifically and be shown to come from a particular person",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The police arrested Ross and charged him with bank robbery. They also accused his twin brother, Ben, of being his accomplice. The police investigated the caseand collected evidenceat the crime scene. They found Ross’s fingerprints and they also found DNA evidencethat linked him to the crime, so they were confident they had proofthat the two men were guilty.",
+            "expression": "proof",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "evidence that shows conclusively whether something is a fact or not",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "The case came to court1, and Ross and Ben were tried2. The trial3 did not last very long. Ross\nand Ben both pleaded not guilty4 in court. Their lawyer did her best to defend them, but the\nprosecuting lawyer produced a very strong case against them. After brief deliberations5, the\njury passed verdict on them. They decided that Ross was guilty, and he was convicted of6\nrobbery, but Ben was innocent7. The judge acquitted Ben of any involvement in the robbery,\nbut sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to\npay a large fine. Ross served two years in prison, but was released from prison a year early.\nHe got time off for good behaviour.",
+        "examples": [
+          "pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+          "He got time off for good behaviour."
+        ],
+        "footnotes": [
+          {
+            "definition": "the place where a judge makes legal decisions",
+            "number": "1"
+          },
+          {
+            "definition": "were put through a legal process to decide whether they committed the crime or not",
+            "number": "2"
+          },
+          {
+            "definition": "the legal process in court whereby an accused person is investigated and tried",
+            "number": "3"
+          },
+          {
+            "definition": "said they did not commit the crime",
+            "number": "4"
+          },
+          {
+            "definition": "discussions",
+            "number": "5"
+          },
+          {
+            "definition": "found to be guilty of a crime",
+            "number": "6"
+          },
+          {
+            "definition": "not guilty of a crime",
+            "number": "7"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Trial and punishment",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "case",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "court",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "the place where a judge makes legal decisions",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "were tried",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "were put through a legal process to decide whether they committed the crime or not",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "trial",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "the legal process in court whereby an accused person is investigated and tried",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "pleaded not guilty",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "said they did not commit the crime",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "defend",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "prosecuting",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "deliberations",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "discussions",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "passed verdict",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "guilty",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "convicted of",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "found to be guilty of a crime",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "innocent",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "not guilty of a crime",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "acquitted",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "sentenced",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "prison/jail",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "sentence",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "pay",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "fine",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "served",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "The case came to court, and Ross and Ben were tried. The trialdid not last very long. Ross and Ben both pleaded not guiltyin court. Their lawyer did her best to defend them, but the prosecuting lawyer produced a very strong case against them. After brief deliberations, the jury passed verdict on them. They decided that Ross was guilty, and he was convicted of robbery, but Ben was innocent. The judge acquitted Ben of any involvement in the robbery, but sentenced Ross to three years in prison/jail. As well as a prison sentence, Ross also had to pay a large fine. Ross served two years in prison, but was released from prison a year early.",
+            "expression": "was released from",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "He got time off for good behaviour.",
+            "expression": "got time off",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "offender: someone who commits an illegal act (an offence)\njudge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone\nis found guilty\njury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the\naccused is guilty or not\nvictim: a person who suffers as the result of a crime\nsuspect: a person who is suspected of committing an offence\nwitness: a person who sees a crime being committed",
+        "examples": [],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "D",
+        "semantic_distinctions": [],
+        "title": "People connected with crime and the legal process",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "offender: someone who commits an illegal act (an offence)",
+            "expression": "offender",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "offender: someone who commits an illegal act (an offence)",
+            "expression": "offence",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "judge",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "jury",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "victim",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "suspect",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "suspected of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          },
+          {
+            "example": "judge: the person who leads a trial and decides on the sentence, i.e. the punishment when someone is found guilty jury: group of citizens (12 in the UK and, usually, the US) who decide on the verdict, i.e. whether the accused is guilty or not victim: a person who suffers as the result of a crime suspect: a person who is suspected of committing an offence witness: a person who sees a crime being committed",
+            "expression": "witness",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 85,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U039"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    85
+  ],
+  "title": "Crime",
+  "topics": [
+    "crime_and_law"
+  ],
+  "unit_key": "EVU-B2-U039",
+  "unit_number": 39,
+  "visual_dependency_notes": []
+}

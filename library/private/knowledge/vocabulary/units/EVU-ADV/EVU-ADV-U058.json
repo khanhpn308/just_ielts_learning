@@ -1,0 +1,668 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-ADV/EVU-ADV-U058.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    212,
+    277
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    125
+  ],
+  "exercises": [
+    {
+      "content": "solar panels       wind farm     pipeline       offshore drilling platform       coal mine\n1 2 3\n4 5",
+      "exercise_id": "EX-EVU-ADV-U058-58.1",
+      "exercise_number": "58.1",
+      "hidden_key": true,
+      "instructions": "Choose words from the box to write labels for these pictures.",
+      "physical_page": 125,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U058",
+      "visual_dependency": true
+    },
+    {
+      "content": "1  A new 100-kilometre metal tube has been built to bring oil from the holes in the ground for\nextracting oil in the north of the country to a refinery on the coast.\n2  The power station is one that uses coal, but it will soon be replaced by a plant that uses atomic\nscience.\n3  Fire has broken out on a drilling platform in the sea.\n4  Power from the tide or from waves could solve the energy problems of countries with extensive\ncoastlines. Other parts of the world may be able to use energy from the heat inside the earth.\n5  ‘Energy sources that can be renewed are important,’ the Prime Minister said. ‘We intend to\ngive grants for people to install devices that turn the heat of the sun into electricity, as well as\ndeveloping groups of turbines based on the land that use wind.’\n6  The country is developing two main energy sources: the use of dead plant material and power\nstations that use the force of rivers. At the same time, inefficient deep holes for extracting coal will\ngradually be closed.",
+      "exercise_id": "EX-EVU-ADV-U058-58.2",
+      "exercise_number": "58.2",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined parts of the sentences using words from A and B opposite. Make any other changes necessary.",
+      "physical_page": 125,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U058",
+      "visual_dependency": false
+    },
+    {
+      "content": "1  We should consider the issue of when shopping for fruit and vegetables and try to\nbuy local produce.\n2  Most recent models of washing machines and other domestic use less power than\nolder comparable models and are quite - .\n3  The company is trying to reduce its by allowing fewer foreign trips and encouraging\nthe use of video-conferencing.\n4  This car is a real - . It has a very high fuel .\n5  We’re our energy use at home and trying to less power.\n6  The planet only contains a amount of oil and coal. One day the will\nrun out.",
+      "exercise_id": "EX-EVU-ADV-U058-58.3",
+      "exercise_number": "58.3",
+      "hidden_key": true,
+      "instructions": "Complete the sentences with words from C opposite.",
+      "physical_page": 125,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U058",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
+    ]
+  },
+  "language_functions": [],
+  "over_to_you": "Write a short composition of about 75–100 words on the present and future energy sources your\ncountry uses now and is likely to develop in the future. Use words and expressions from this unit.",
+  "physical_pages": [
+    124,
+    125
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "theory": {
+    "raw_text": "A Fossil fuels\nFossil fuels are sources of energy which were formed underground from plant and animal remains\nmillions of years ago.\nSeveral new oil wells1 were constructed in the desert last year.\nOff  shore2 drilling platforms explore the ocean bed for oil and gas.\nOlder, coal-fired3 power stations generally cause high levels of pollution.\nThe coal mines4 in the north of the country are no longer profitable.\nA new gas pipeline5 was built to bring cheaper energy to the capital city.\n\nB Renewable energy\nRenewable energy is energy that can be produced again as quickly as it is used. Renewable energy is energy that can be produced again as quickly as it is used.\nBiomass5 not\nOnshore1 wind farms2 to get Solar panels3 to\nHydroelectric4 power the answer,\nnew government subsidies be installed on all\nstation to be closed down claims Energy\ngovernment buildings Minister\nTidal power6 and\nwave power7 may Government to focus on Three new nuclear9\nmeet future energy renewables8, Minister power stations to be\nneeds announces built\nGeothermal10 energy will last 1,000 years, says scientist\nof fast-moving water such as rivers or waterfalls       5 dead plant\nand animal material suitable for using as fuel      6 using the force\nof the sea tide to produce energy      7 using the force of waves in\nthe sea to produce energy      8 note that renewable can also be\nused as a countable noun      9 using the power produced when\nthe nucleus of an atom is divided or joined to another nucleus\n\nC Using energy\nTake care with the spelling of\nenergy (NOT energie or energi).\nWhat can ordinary citizens do to reduce energy consumption1?\nSome simple things include using fewer power-hungry2\nappliances3 around the home, monitoring4 your use of electricity and consuming5 less energy by\nswitching off  unnecessary lights and entertainment systems that use power while on standby. Is your\ncar a gas-guzzler6? Think about changing to a more energy-efficient7 model. Think more about food\nmiles8 and buy local products, so that fuel consumption in the transporting of goods is reduced. We\ncan also reduce our carbon footprint9 by planning travel more carefully and cutting out unnecessary\njourneys. Remember, the world’s coal, oil and gas deposits10 are finite11; one day they will run out, so\nthink now about what you can do to consume less.",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "Fossil fuels are sources of energy which were formed underground from plant and animal remains\nmillions of years ago.\nSeveral new oil wells1 were constructed in the desert last year.\nOff  shore2 drilling platforms explore the ocean bed for oil and gas.\nOlder, coal-fired3 power stations generally cause high levels of pollution.\nThe coal mines4 in the north of the country are no longer profitable.\nA new gas pipeline5 was built to bring cheaper energy to the capital city.",
+        "examples": [
+          "Several new oil wells were constructed in the desert last year.",
+          "Off  shore drilling platforms explore the ocean bed for oil and gas.",
+          "Older, coal-fired power stations generally cause high levels of pollution.",
+          "The coal mines in the north of the country are no longer profitable.",
+          "A new gas pipeline was built to bring cheaper energy to the capital city."
+        ],
+        "footnotes": [
+          {
+            "definition": "hole made in the ground for the removal of oil",
+            "number": "1"
+          },
+          {
+            "definition": "away from or at a distance from the coast",
+            "number": "2"
+          },
+          {
+            "definition": "using coal as a fuel",
+            "number": "3"
+          },
+          {
+            "definition": "deep hole or system of holes under the ground from which coal is removed",
+            "number": "4"
+          },
+          {
+            "definition": "very large tube through which liquid or gas can flow for long distances",
+            "number": "5"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Fossil fuels",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Fossil fuels are sources of energy which were formed underground from plant and animal remains millions of years ago.",
+            "expression": "Fossil fuels",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Several new oil wells were constructed in the desert last year.",
+            "expression": "oil wells",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "hole made in the ground for the removal of oil",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Off shore drilling platforms explore the ocean bed for oil and gas.",
+            "expression": "Off shore",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "away from or at a distance from the coast",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Older, coal-fired power stations generally cause high levels of pollution.",
+            "expression": "coal-fired",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "using coal as a fuel",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "The coal mines in the north of the country are no longer profitable.",
+            "expression": "coal mines",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "deep hole or system of holes under the ground from which coal is removed",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "A new gas pipeline was built to bring cheaper energy to the capital city.",
+            "expression": "pipeline",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "very large tube through which liquid or gas can flow for long distances",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Renewable energy is energy that can be produced again as quickly as it is used. Renewable energy is energy that can be produced again as quickly as it is used.\nBiomass5 not\nOnshore1 wind farms2 to get Solar panels3 to\nHydroelectric4 power the answer,\nnew government subsidies be installed on all\nstation to be closed down claims Energy\ngovernment buildings Minister\nTidal power6 and\nwave power7 may Government to focus on Three new nuclear9\nmeet future energy renewables8, Minister power stations to be\nneeds announces built\nGeothermal10 energy will last 1,000 years, says scientist\nof fast-moving water such as rivers or waterfalls       5 dead plant\nand animal material suitable for using as fuel      6 using the force\nof the sea tide to produce energy      7 using the force of waves in\nthe sea to produce energy      8 note that renewable can also be\nused as a countable noun      9 using the power produced when\nthe nucleus of an atom is divided or joined to another nucleus",
+        "examples": [
+          "Renewable energy is energy that can be produced again as quickly as it is used. Renewable energy is energy that can be produced again as quickly as it is used."
+        ],
+        "footnotes": [
+          {
+            "definition": "on the land ( opp . = off shore )",
+            "number": "1"
+          },
+          {
+            "definition": "group of wind turbines that are used for producing electricity",
+            "number": "2"
+          },
+          {
+            "definition": "devices that change energy from the sun into electricity",
+            "number": "3"
+          },
+          {
+            "definition": "producing electricity by the force",
+            "number": "4"
+          },
+          {
+            "definition": "using the heat inside the earth",
+            "number": "10"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Renewable energy",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Renewable energy is energy that can be produced again as quickly as it is used. Renewable energy is energy that can be produced again as quickly as it is used.",
+            "expression": "Renewable energy",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Biomass not",
+            "expression": "Biomass",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Onshore wind farms to get Solar panels to new government subsidies be installed on all",
+            "expression": "Onshore",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "on the land ( opp . = off shore )",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Onshore wind farms to get Solar panels to new government subsidies be installed on all",
+            "expression": "wind farms",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "group of wind turbines that are used for producing electricity",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Onshore wind farms to get Solar panels to new government subsidies be installed on all",
+            "expression": "Solar panels",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "devices that change energy from the sun into electricity",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Hydroelectric power the answer, claims Energy",
+            "expression": "Hydroelectric",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "producing electricity by the force",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Tidal power and",
+            "expression": "Tidal power",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "wave power may meet future energy",
+            "expression": "wave power",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Government to focus on renewables, Minister announces",
+            "expression": "renewables",
+            "footnote_ref": "8",
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Three new nuclear power stations to be built",
+            "expression": "nuclear",
+            "footnote_ref": "9",
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Geothermal energy will last 1,000 years, says scientist of fast-moving water such as rivers or waterfalls dead plant and animal material suitable for using as fuel using the force of the sea tide to produce energy using the force of waves in the sea to produce energy note that renewable can also be used as a countable noun using the power produced when the nucleus of an atom is divided or joined to another nucleus",
+            "expression": "Geothermal",
+            "footnote_ref": "10",
+            "ipa": null,
+            "meaning_or_gloss": "using the heat inside the earth",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Geothermal energy will last 1,000 years, says scientist of fast-moving water such as rivers or waterfalls dead plant and animal material suitable for using as fuel using the force of the sea tide to produce energy using the force of waves in the sea to produce energy note that renewable can also be used as a countable noun using the power produced when the nucleus of an atom is divided or joined to another nucleus",
+            "expression": "renewable",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Take care with the spelling of\nenergy (NOT energie or energi).\nWhat can ordinary citizens do to reduce energy consumption1?\nSome simple things include using fewer power-hungry2\nappliances3 around the home, monitoring4 your use of electricity and consuming5 less energy by\nswitching off  unnecessary lights and entertainment systems that use power while on standby. Is your\ncar a gas-guzzler6? Think about changing to a more energy-efficient7 model. Think more about food\nmiles8 and buy local products, so that fuel consumption in the transporting of goods is reduced. We\ncan also reduce our carbon footprint9 by planning travel more carefully and cutting out unnecessary\njourneys. Remember, the world’s coal, oil and gas deposits10 are finite11; one day they will run out, so\nthink now about what you can do to consume less.",
+        "examples": [
+          "energy (NOT energie or energi).",
+          "What can ordinary citizens do to reduce energy consumption?",
+          "think now about what you can do to consume less."
+        ],
+        "footnotes": [
+          {
+            "definition": "how much is used of something",
+            "number": "1"
+          },
+          {
+            "definition": "using a great amount of energy",
+            "number": "2"
+          },
+          {
+            "definition": "equipment, especially electrical equipment, used in the home, e.g. washing machines, fridges",
+            "number": "3"
+          },
+          {
+            "definition": "regularly watching and checking something over a period of time",
+            "number": "4"
+          },
+          {
+            "definition": "using (e.g. energy, time), especially in large amounts",
+            "number": "5"
+          },
+          {
+            "definition": "one that uses a lot of fuel; informal",
+            "number": "6"
+          },
+          {
+            "definition": "using only a little electricity, gas, etc.",
+            "number": "7"
+          },
+          {
+            "definition": "distance food is transported from where it is produced to when it reaches the consumer",
+            "number": "8"
+          },
+          {
+            "definition": "measurement of the amount of carbon dioxide that your activities create",
+            "number": "9"
+          },
+          {
+            "definition": "layer formed under the ground, especially over a very long period",
+            "number": "10"
+          },
+          {
+            "definition": "having an end or lasting a limited time",
+            "number": "11"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Using energy",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "What can ordinary citizens do to reduce energy consumption?",
+            "expression": "consumption",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "how much is used of something",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "power-hungry",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "using a great amount of energy",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "appliances",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "equipment, especially electrical equipment, used in the home, e.g. washing machines, fridges",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "monitoring",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "regularly watching and checking something over a period of time",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "consuming",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "using (e.g. energy, time), especially in large amounts",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "gas-guzzler",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "one that uses a lot of fuel; informal",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "informal"
+            ],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "energy-efficient",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "using only a little electricity, gas, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "food miles",
+            "footnote_ref": "8",
+            "ipa": null,
+            "meaning_or_gloss": "distance food is transported from where it is produced to when it reaches the consumer",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "carbon footprint",
+            "footnote_ref": "9",
+            "ipa": null,
+            "meaning_or_gloss": "measurement of the amount of carbon dioxide that your activities create",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "deposits",
+            "footnote_ref": "10",
+            "ipa": null,
+            "meaning_or_gloss": "layer formed under the ground, especially over a very long period",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          },
+          {
+            "example": "Some simple things include using fewer power-hungry appliances around the home, monitoring your use of electricity and consuming less energy by switching off unnecessary lights and entertainment systems that use power while on standby. Is your car a gas-guzzler? Think about changing to a more energy-efficient model. Think more about food miles and buy local products, so that fuel consumption in the transporting of goods is reduced. We can also reduce our carbon footprint by planning travel more carefully and cutting out unnecessary journeys. Remember, the world’s coal, oil and gas deposits are finite; one day they will run out, so think now about what you can do to consume less.",
+            "expression": "finite",
+            "footnote_ref": "11",
+            "ipa": null,
+            "meaning_or_gloss": "having an end or lasting a limited time",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 124,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U058"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    124
+  ],
+  "title": "Energy: from fossil fuels to windmills",
+  "topics": [
+    "environment_and_climate"
+  ],
+  "unit_key": "EVU-ADV-U058",
+  "unit_number": 58,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

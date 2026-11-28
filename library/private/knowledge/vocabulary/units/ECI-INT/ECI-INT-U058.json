@@ -1,0 +1,2065 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U058.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-001",
+      "collocation_type": "adverb + verb",
+      "expression": "fully accept",
+      "grammar_pattern": "adv + v",
+      "headword": "accept",
+      "index_pdf_page": 162,
+      "normalized_expression": "fully accept",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "B",
+          "text": "Fully accepting the fact that different learners find different methods useful, Jones makes the point^3 that motivation is the key factor in most learners’ success."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] made a number of obvious suggestions presents an argument"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-002",
+      "collocation_type": "verb + noun",
+      "expression": "deny an accusation",
+      "grammar_pattern": "v + np",
+      "headword": "accusation",
+      "index_pdf_page": 162,
+      "normalized_expression": "deny an accusation",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-003",
+      "collocation_type": "verb + noun",
+      "expression": "face an accusation",
+      "grammar_pattern": "v + np",
+      "headword": "accusation",
+      "index_pdf_page": 162,
+      "normalized_expression": "face an accusation",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-004",
+      "collocation_type": "adverb + adjective",
+      "expression": "openly accuse",
+      "grammar_pattern": "adv + adj",
+      "headword": "accuse",
+      "index_pdf_page": 162,
+      "normalized_expression": "openly accuse",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "A leaked document^4 published in today’s Moon, however, makes a number of serious allegations^5, which openly accuse the Minister of corruption."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] an official document unoff icially given accepted by many people",
+        "[^5] makes serious claims of criminal behaviour supporting"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-005",
+      "collocation_type": "adverb + adjective",
+      "expression": "wrongly accuse",
+      "grammar_pattern": "adv + adj",
+      "headword": "accuse",
+      "index_pdf_page": 162,
+      "normalized_expression": "wrongly accuse",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "He claims that he has been wrongly accused by The Moon because of its long-running battle^8 with the government."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] an argument that has been going on for a"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-006",
+      "collocation_type": "adverb + adjective",
+      "expression": "widely acknowledged",
+      "grammar_pattern": "adv + adj",
+      "headword": "acknowledge",
+      "index_pdf_page": 162,
+      "normalized_expression": "widely acknowledged",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "B",
+          "text": "Although this has been widely acknowledged^4 in general terms for some time, Jones is more precise than most, stating clearly that motivation is more important than all other factors, and substantiating^5 this claim with impressive data."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] an official document unoff icially given accepted by many people",
+        "[^5] makes serious claims of criminal behaviour supporting"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "contradictory advice",
+      "grammar_pattern": "n + n",
+      "headword": "advice",
+      "index_pdf_page": 162,
+      "normalized_expression": "contradictory advice",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-008",
+      "collocation_type": "verb + noun",
+      "expression": "deny an allegation",
+      "grammar_pattern": "v + np",
+      "headword": "allegation",
+      "index_pdf_page": 162,
+      "normalized_expression": "deny an allegation",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-009",
+      "collocation_type": "verb + noun",
+      "expression": "make an allegation",
+      "grammar_pattern": "v + np",
+      "headword": "allegation",
+      "index_pdf_page": 162,
+      "normalized_expression": "make an allegation",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-010",
+      "collocation_type": "adjective + noun",
+      "expression": "serious allegation",
+      "grammar_pattern": "adj + n",
+      "headword": "allegation",
+      "index_pdf_page": 162,
+      "normalized_expression": "serious allegation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "A leaked document^4 published in today’s Moon, however, makes a number of serious allegations^5, which openly accuse the Minister of corruption."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] an official document unoff icially given accepted by many people",
+        "[^5] makes serious claims of criminal behaviour supporting"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-011",
+      "collocation_type": "collocational phrase",
+      "expression": "back up an argument",
+      "grammar_pattern": "multiword phrase",
+      "headword": "argument",
+      "index_pdf_page": 163,
+      "normalized_expression": "back up an argument",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-012",
+      "collocation_type": "adjective + noun",
+      "expression": "long-running battle",
+      "grammar_pattern": "adj + n",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "long-running battle",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "He claims that he has been wrongly accused by The Moon because of its long-running battle^8 with the government."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] an argument that has been going on for a"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-013",
+      "collocation_type": "adjective + noun",
+      "expression": "broad hint",
+      "grammar_pattern": "adj + n",
+      "headword": "broad",
+      "index_pdf_page": 165,
+      "normalized_expression": "broad hint",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "An article in The Moon last week clearly implied^2 that a top political figure was involved in a scandal and dropped a number of broad hints^3 as to who it was."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] suggested clearly but indirectly supporting",
+        "[^3] made a number of obvious suggestions presents an argument"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-014",
+      "collocation_type": "verb + noun",
+      "expression": "deny charges",
+      "grammar_pattern": "v + np",
+      "headword": "charge",
+      "index_pdf_page": 166,
+      "normalized_expression": "deny charges",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "deny charges / an accusation   Despite the evidence against him, the accused denied the charges."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-015",
+      "collocation_type": "verb + noun",
+      "expression": "claims are unfounded",
+      "grammar_pattern": "v + np",
+      "headword": "claim",
+      "index_pdf_page": 166,
+      "normalized_expression": "claims are unfounded",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "The Minister has issued a statement^6, saying the claims are unfounded^7."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] made a formal statement",
+        "[^7] the claims are untrue, have no basis in reality"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-016",
+      "collocation_type": "verb + noun",
+      "expression": "deny a claim",
+      "grammar_pattern": "v + np",
+      "headword": "claim",
+      "index_pdf_page": 166,
+      "normalized_expression": "deny a claim",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-017",
+      "collocation_type": "verb + noun",
+      "expression": "reject a claim",
+      "grammar_pattern": "v + np",
+      "headword": "claim",
+      "index_pdf_page": 166,
+      "normalized_expression": "reject a claim",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "Common mistakes Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-018",
+      "collocation_type": "collocational phrase",
+      "expression": "substantiate a claim",
+      "grammar_pattern": "multiword phrase",
+      "headword": "claim",
+      "index_pdf_page": 166,
+      "normalized_expression": "substantiate a claim",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-019",
+      "collocation_type": "adverb + verb",
+      "expression": "clearly imply",
+      "grammar_pattern": "adv + v",
+      "headword": "clearly",
+      "index_pdf_page": 166,
+      "normalized_expression": "clearly imply",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-020",
+      "collocation_type": "verb + adverb",
+      "expression": "state clearly",
+      "grammar_pattern": "v + adv",
+      "headword": "clearly",
+      "index_pdf_page": 166,
+      "normalized_expression": "state clearly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "B",
+          "text": "Although this has been widely acknowledged^4 in general terms for some time, Jones is more precise than most, stating clearly that motivation is more important than all other factors, and substantiating^5 this claim with impressive data."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] an official document unoff icially given accepted by many people",
+        "[^5] makes serious claims of criminal behaviour supporting"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-021",
+      "collocation_type": "noun + noun / compound",
+      "expression": "contradictory evidence",
+      "grammar_pattern": "n + n",
+      "headword": "contradictory",
+      "index_pdf_page": 168,
+      "normalized_expression": "contradictory evidence",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "contradictory evidence/advice   Contradictory evidence made it hard for the jury to reach a verdict."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-022",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "run contrary to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "contradictory",
+      "index_pdf_page": 168,
+      "normalized_expression": "run contrary to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "run contrary to   The research findings run contrary to popular belief."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-023",
+      "collocation_type": "verb + noun",
+      "expression": "deny a rumour",
+      "grammar_pattern": "v + np",
+      "headword": "deny",
+      "index_pdf_page": 169,
+      "normalized_expression": "deny a rumour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "deny a rumour / an allegation   The pop star has denied all the rumours about her marriage."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "Common mistakes Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-024",
+      "collocation_type": "adverb + verb",
+      "expression": "strongly deny",
+      "grammar_pattern": "adv + v",
+      "headword": "deny",
+      "index_pdf_page": 169,
+      "normalized_expression": "strongly deny",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "strongly deny   The PM strongly denied claims of corruption made against him."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-025",
+      "collocation_type": "noun + noun / compound",
+      "expression": "disclaim responsibility",
+      "grammar_pattern": "n + n",
+      "headword": "disclaim",
+      "index_pdf_page": 170,
+      "normalized_expression": "disclaim responsibility",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "disclaim responsibility   The hotel disclaims all responsibility for guests’ vehicles."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-026",
+      "collocation_type": "verb + noun",
+      "expression": "leak a document",
+      "grammar_pattern": "v + np",
+      "headword": "do up",
+      "index_pdf_page": 170,
+      "normalized_expression": "leak a document",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-027",
+      "collocation_type": "verb + noun",
+      "expression": "drop a hint",
+      "grammar_pattern": "v + np",
+      "headword": "drop",
+      "index_pdf_page": 171,
+      "normalized_expression": "drop a hint",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-028",
+      "collocation_type": "adjective + noun",
+      "expression": "heavy hint",
+      "grammar_pattern": "adj + n",
+      "headword": "heavy",
+      "index_pdf_page": 177,
+      "normalized_expression": "heavy hint",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "There have been heavy hints^1 about this for some time."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] strong suggestions proposes a theory"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-029",
+      "collocation_type": "verb + noun",
+      "expression": "reject an idea",
+      "grammar_pattern": "v + np",
+      "headword": "idea",
+      "index_pdf_page": 177,
+      "normalized_expression": "reject an idea",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "reject an idea / a suggestion   Ann rejected all Joe’s suggestions about how to decorate their flat."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "Common mistakes Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-030",
+      "collocation_type": "verb + noun",
+      "expression": "refuse an invitation",
+      "grammar_pattern": "v + np",
+      "headword": "introduce",
+      "index_pdf_page": 178,
+      "normalized_expression": "refuse an invitation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "Common mistakes Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-031",
+      "collocation_type": "verb + noun",
+      "expression": "issue a statement",
+      "grammar_pattern": "v + np",
+      "headword": "issue",
+      "index_pdf_page": 178,
+      "normalized_expression": "issue a statement",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "The Minister has issued a statement^6, saying the claims are unfounded^7."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] made a formal statement",
+        "[^7] the claims are untrue, have no basis in reality"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-032",
+      "collocation_type": "verb + noun",
+      "expression": "make a point",
+      "grammar_pattern": "v + np",
+      "headword": "make",
+      "index_pdf_page": 180,
+      "normalized_expression": "make a point",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-033",
+      "collocation_type": "verb + noun",
+      "expression": "refuse an offer",
+      "grammar_pattern": "v + np",
+      "headword": "offer",
+      "index_pdf_page": 182,
+      "normalized_expression": "refuse an offer",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-034",
+      "collocation_type": "verb + noun",
+      "expression": "put forward a theory",
+      "grammar_pattern": "v + np",
+      "headword": "put forward",
+      "index_pdf_page": 185,
+      "normalized_expression": "put forward a theory",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-035",
+      "collocation_type": "verb + noun",
+      "expression": "reject a suggestion",
+      "grammar_pattern": "v + np",
+      "headword": "reject",
+      "index_pdf_page": 186,
+      "normalized_expression": "reject a suggestion",
+      "original_examples": [],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-036",
+      "collocation_type": "adverb + adjective",
+      "expression": "clearly implied",
+      "grammar_pattern": "adv + adj",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "clearly implied",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "A",
+          "text": "An article in The Moon last week clearly implied^2 that a top political figure was involved in a scandal and dropped a number of broad hints^3 as to who it was."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] suggested clearly but indirectly supporting",
+        "[^3] made a number of obvious suggestions presents an argument"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-037",
+      "collocation_type": "adverb + adjective",
+      "expression": "strongly denied",
+      "grammar_pattern": "adv + adj",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "strongly denied",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "strongly deny   The PM strongly denied claims of corruption made against him."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-038",
+      "collocation_type": "collocational phrase",
+      "expression": "denied all the rumours",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "denied all the rumours",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "deny a rumour / an allegation   The pop star has denied all the rumours about her marriage."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-039",
+      "collocation_type": "noun + noun / compound",
+      "expression": "reject/refuse something",
+      "grammar_pattern": "n + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "reject/refuse something",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "reject an idea / a suggestion   Ann rejected all Joe’s suggestions about how to decorate their flat."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "Common mistakes Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "You deny/ reject/refuse something."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-040",
+      "collocation_type": "verb + noun",
+      "expression": "deny that something",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "deny that something",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "You deny that something is true."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-041",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "refuse to do",
+      "grammar_pattern": "v + prep + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "refuse to do",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "You can also refuse to do something (in the future) but deny doing something (in the past)."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U058-042",
+      "collocation_type": "verb + noun",
+      "expression": "deny doing something",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "deny doing something",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 124,
+          "printed_page": 120,
+          "section_id": "C",
+          "text": "You can also refuse to do something (in the future) but deny doing something (in the past)."
+        }
+      ],
+      "physical_page": 124,
+      "printed_page": 120,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U058",
+      "unit_number": 58,
+      "usage_conditions": [
+        "[Note] Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U058-58.1",
+        "exercise_number": "58.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 125,
+        "prerequisite_confidence": "high",
+        "printed_page": 121,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U058-010",
+          "COL-ECI-INT-U058-012",
+          "COL-ECI-INT-U058-013",
+          "COL-ECI-INT-U058-026",
+          "COL-ECI-INT-U058-028",
+          "COL-ECI-INT-U058-031",
+          "COL-ECI-INT-U058-036"
+        ],
+        "required_expressions": [
+          "serious allegation",
+          "long-running battle",
+          "broad hint",
+          "leak a document",
+          "heavy hint",
+          "issue a statement",
+          "clearly implied"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U058-010",
+            "evidence_source": "answer_key",
+            "expression": "serious allegation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-012",
+            "evidence_source": "answer_key",
+            "expression": "long-running battle",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-013",
+            "evidence_source": "answer_key",
+            "expression": "broad hint",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-026",
+            "evidence_source": "answer_key",
+            "expression": "leak a document",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-028",
+            "evidence_source": "answer_key",
+            "expression": "heavy hint",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-031",
+            "evidence_source": "answer_key",
+            "expression": "issue a statement",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-036",
+            "evidence_source": "answer_key",
+            "expression": "clearly implied",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U058"
+      },
+      "annotated_content": "1 A................................................ provided the press with information about the government’s secret plans.\n2 Management has been having a................................................ with trade union representatives over a number\nof aspects of employees’ rights.\n3 I’m going to get my son a racing bike for his birthday. He’s been dropping................................................ about\nwhat he wants for some time.\n4 At the end of the three-day meeting a spokesperson will................................................ to inform the press\nabout any agreements that have been signed.\n5 A front-page article in today’s paper is making some................................................ about the behaviour of\nsome top international bankers.\n6 The article did not name anyone directly but it................................................ who was involved.",
+      "content": "1 A ................................................ provided the press with information about the government’s secret plans.\n2 Management has been having a ................................................ with trade union representatives over a number\nof aspects of employees’ rights.\n3 I’m going to get my son a racing bike for his birthday. He’s been dropping ................................................ about\nwhat he wants for some time.\n4 At the end of the three-day meeting a spokesperson will ................................................ to inform the press\nabout any agreements that have been signed.\n5 A front-page article in today’s paper is making some ................................................ about the behaviour of\nsome top international bankers.\n6 The article did not name anyone directly but it ................................................ who was involved.",
+      "exercise_id": "EX-ECI-INT-U058-58.1",
+      "exercise_number": "58.1",
+      "hidden_key": true,
+      "instructions": "Complete the sentences, using collocations from A.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 125,
+      "printed_page": 121,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U058"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U058-58.2",
+        "exercise_number": "58.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 125,
+        "prerequisite_confidence": "high",
+        "printed_page": 121,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U058-006",
+          "COL-ECI-INT-U058-017",
+          "COL-ECI-INT-U058-018",
+          "COL-ECI-INT-U058-029",
+          "COL-ECI-INT-U058-032"
+        ],
+        "required_expressions": [
+          "widely acknowledged",
+          "reject a claim",
+          "substantiate a claim",
+          "reject an idea",
+          "make a point"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U058-006",
+            "evidence_source": "answer_key",
+            "expression": "widely acknowledged",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-017",
+            "evidence_source": "answer_key",
+            "expression": "reject a claim",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-018",
+            "evidence_source": "answer_key",
+            "expression": "substantiate a claim",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-029",
+            "evidence_source": "answer_key",
+            "expression": "reject an idea",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-032",
+            "evidence_source": "answer_key",
+            "expression": "make a point",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U058"
+      },
+      "annotated_content": "In his latest article on the free market Milton King puts\n(1).......................... some original theories. He (2)..........................\nearlier ideas which up until now most economists have accepted\nwithout question. He (3).......................... some fascinating points\nbased on his own extensive research which is widely\n(4).......................... as an important contribution to economic\nthought. The data from his research (5).......................... up his\ntheories and help to (6).......................... his claim that modern\neconomies would benefit from major reforms.",
+      "content": "In his latest article on the free market Milton King puts\n(1) .......................... some original theories. He (2) ..........................\nearlier ideas which up until now most economists have accepted\nwithout question. He (3) .......................... some fascinating points\nbased on his own extensive research which is widely\n(4) .......................... as an important contribution to economic\nthought. The data from his research (5) .......................... up his\ntheories and help to (6) .......................... his claim that modern\neconomies would benefit from major reforms.",
+      "exercise_id": "EX-ECI-INT-U058-58.2",
+      "exercise_number": "58.2",
+      "hidden_key": true,
+      "instructions": "Fill each gap in this extract from a scientific article.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 125,
+      "printed_page": 121,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U058"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U058-58.3",
+        "exercise_number": "58.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 125,
+        "prerequisite_confidence": "high",
+        "printed_page": 121,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U058-008",
+          "COL-ECI-INT-U058-030",
+          "COL-ECI-INT-U058-033",
+          "COL-ECI-INT-U058-039"
+        ],
+        "required_expressions": [
+          "deny an allegation",
+          "refuse an invitation",
+          "refuse an offer",
+          "reject/refuse something"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U058-008",
+            "evidence_source": "prompt",
+            "expression": "deny an allegation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-030",
+            "evidence_source": "answer_key",
+            "expression": "refuse an invitation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-033",
+            "evidence_source": "answer_key",
+            "expression": "refuse an offer",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-039",
+            "evidence_source": "prompt",
+            "expression": "reject/refuse something",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U058"
+      },
+      "annotated_content": "Replace the underlined words with an appropriate form of either deny, reject or refuse to give\nthe sentences the opposite meaning.\n1 The politician _agreed_ that the allegations made against him were true.\n2 I think we should _accept_ Jill’s invitation to their New Year’s Party, don’t you?\n3 Hill _accepts_ the theories put forward by Jackson.\n4 Katie _agreed_ that she had been present at the meeting.\n5 I hope they will _accept_ my offer of help.",
+      "content": "Replace the underlined words with an appropriate form of either deny, reject or refuse to give\nthe sentences the opposite meaning.\n1 The politician agreed that the allegations made against him were true.\n2 I think we should accept Jill’s invitation to their New Year’s Party, don’t you?\n3 Hill accepts the theories put forward by Jackson.\n4 Katie agreed that she had been present at the meeting.\n5 I hope they will accept my offer of help.",
+      "exercise_id": "EX-ECI-INT-U058-58.3",
+      "exercise_number": "58.3",
+      "hidden_key": true,
+      "instructions": "",
+      "italic_spans": [
+        "deny",
+        "reject",
+        "refuse"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 125,
+      "printed_page": 121,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "agreed",
+        "accept",
+        "accepts",
+        "agreed",
+        "accept"
+      ],
+      "unit_key": "ECI-INT-U058"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U058-58.4",
+        "exercise_number": "58.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 125,
+        "prerequisite_confidence": "high",
+        "printed_page": 121,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U058-007",
+          "COL-ECI-INT-U058-013",
+          "COL-ECI-INT-U058-015",
+          "COL-ECI-INT-U058-017",
+          "COL-ECI-INT-U058-022",
+          "COL-ECI-INT-U058-025",
+          "COL-ECI-INT-U058-028",
+          "COL-ECI-INT-U058-029",
+          "COL-ECI-INT-U058-034"
+        ],
+        "required_expressions": [
+          "contradictory advice",
+          "broad hint",
+          "claims are unfounded",
+          "reject a claim",
+          "run contrary to",
+          "disclaim responsibility",
+          "heavy hint",
+          "reject an idea",
+          "put forward a theory"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U058-007",
+            "evidence_source": "answer_key",
+            "expression": "contradictory advice",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-013",
+            "evidence_source": "answer_key",
+            "expression": "broad hint",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-015",
+            "evidence_source": "answer_key",
+            "expression": "claims are unfounded",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-017",
+            "evidence_source": "answer_key",
+            "expression": "reject a claim",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-022",
+            "evidence_source": "answer_key",
+            "expression": "run contrary to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-025",
+            "evidence_source": "answer_key",
+            "expression": "disclaim responsibility",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-028",
+            "evidence_source": "answer_key",
+            "expression": "heavy hint",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-029",
+            "evidence_source": "answer_key",
+            "expression": "reject an idea",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U058-034",
+            "evidence_source": "answer_key",
+            "expression": "put forward a theory",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U058"
+      },
+      "annotated_content": "1 We are not responsible for valuables that are not left in the hotel safe. (disclaim)\n2 The pop star insisted that there was no basis to the claims made against him. (unfounded)\n3 Jones’s views do not accord with the facts. (run)\n4 The newspaper clearly suggested who the actor’s new partner was. (dropped)\n5 John insisted that what people were saying about him was untrue. (denied)\n6 Whatever idea I suggest, Daniel says it is no good. (rejects)\n7 I don’t know what to do, as everyone keeps suggesting I do something different.\n(contradictory)\n8 The student is being accused of cheating in the exam. (facing)\n9 In her new book the writer presents an interesting theory of art. (forward)\n10 Recent research supports McIntyre’s theory. (up)",
+      "content": "1 We are not responsible for valuables that are not left in the hotel safe. (disclaim)\n2 The pop star insisted that there was no basis to the claims made against him. (unfounded)\n3 Jones’s views do not accord with the facts. (run)\n4 The newspaper clearly suggested who the actor’s new partner was. (dropped)\n5 John insisted that what people were saying about him was untrue. (denied)\n6 Whatever idea I suggest, Daniel says it is no good. (rejects)\n7 I don’t know what to do, as everyone keeps suggesting I do something different.\n(contradictory)\n8 The student is being accused of cheating in the exam. (facing)\n9 In her new book the writer presents an interesting theory of art. (forward)\n10 Recent research supports McIntyre’s theory. (up)",
+      "exercise_id": "EX-ECI-INT-U058-58.4",
+      "exercise_number": "58.4",
+      "hidden_key": true,
+      "instructions": "Rewrite each sentence using the word in brackets, so that it keeps the same meaning.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 125,
+      "printed_page": 121,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U058"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    124,
+    125
+  ],
+  "printed_pages": [
+    120,
+    121
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "strong suggestions proposes a theory",
+      "2": "suggested clearly but indirectly supporting",
+      "3": "made a number of obvious suggestions presents an argument",
+      "4": "an official document unoff icially given accepted by many people",
+      "5": "makes serious claims of criminal behaviour supporting",
+      "6": "made a formal statement",
+      "7": "the claims are untrue, have no basis in reality",
+      "8": "an argument that has been going on for a"
+    },
+    "raw_text": "A  Making accusations   Making accusations\nA government minister is today facing accusations of taking bribes.\nThere have been heavy hints^1 about this for some time. An article in The\nMoon last week clearly implied^2 that a top political figure was involved in\na scandal and dropped a number of broad hints^3 as to who it was. A\nleaked document^4 published in today’s Moon, however, makes a number\nof serious allegations^5, which openly accuse the Minister of corruption.\nThe Minister has issued a statement^6, saying the claims are\nunfounded^7. He claims that he has been wrongly accused by The Moon\nbecause of its long-running battle^8 with the government.\nto the press   long time\n\nB  Putting forward a point of view\nJones puts forward an interesting theory^1 of language learning, backing up^2 his\nargument with thorough data. Fully accepting the fact that different learners find\ndifferent methods useful, Jones makes the point^3 that motivation is the key factor in\nmost learners’ success. Although this has been widely acknowledged^4 in general terms\nfor some time, Jones is more precise than most, stating clearly that motivation is more\nimportant than all other factors, and substantiating^5 this claim with impressive data.\n\nC  Denying\ncollocation   example\nstrongly deny   The PM strongly denied claims of corruption made against him.\ndeny charges / an accusation   Despite the evidence against him, the accused denied the charges.\ndeny a rumour / an allegation   The pop star has denied all the rumours about her marriage.\ndisclaim responsibility   The hotel disclaims all responsibility for guests’ vehicles.\nreject an idea / a suggestion   Ann rejected all Joe’s suggestions about how to decorate their flat.\nrun contrary to   The research findings run contrary to popular belief.\ncontradictory evidence/advice   Contradictory evidence made it hard for the jury to reach a verdict.\nCommon mistakes\nNote these collocations: deny/reject a claim, deny a rumour / an allegation /\nan accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/\nreject/refuse something. You deny that something is true. You can also refuse to do\nsomething (in the future) but deny doing something (in the past).\n\nFootnotes:\n^1 strong suggestions proposes a theory\n^2 suggested clearly but indirectly supporting\n^3 made a number of obvious suggestions presents an argument\n^4 an official document unoff icially given accepted by many people\n^5 makes serious claims of criminal behaviour supporting\n^6 made a formal statement\n^7 the claims are untrue, have no basis in reality\n^8 an argument that has been going on for a",
+    "sections": [
+      {
+        "bold_spans": [
+          "facing accusations",
+          "heavy hints",
+          "clearly implied",
+          "dropped",
+          "broad",
+          "hints",
+          "leaked document",
+          "makes",
+          "serious allegations",
+          "openly accuse",
+          "issued a statement",
+          "the claims are",
+          "unfounded",
+          "wrongly accused",
+          "long-running battle"
+        ],
+        "content": "A government minister is today facing accusations of taking bribes.\nThere have been heavy hints^1 about this for some time. An article in The\nMoon last week clearly implied^2 that a top political figure was involved in\na scandal and dropped a number of broad hints^3 as to who it was. A\nleaked document^4 published in today’s Moon, however, makes a number\nof serious allegations^5, which openly accuse the Minister of corruption.\nThe Minister has issued a statement^6, saying the claims are\nunfounded^7. He claims that he has been wrongly accused by The Moon\nbecause of its long-running battle^8 with the government.\nto the press   long time",
+        "italic_spans": [
+          "The",
+          "Moon",
+          "The Moon"
+        ],
+        "section_id": "A",
+        "title": "Making accusations   Making accusations"
+      },
+      {
+        "bold_spans": [
+          "puts forward",
+          "theory",
+          "backing up",
+          "argument",
+          "Fully accepting",
+          "makes the point",
+          "widely acknowledged",
+          "stating clearly",
+          "substantiating",
+          "claim"
+        ],
+        "content": "Jones puts forward an interesting theory^1 of language learning, backing up^2 his\nargument with thorough data. Fully accepting the fact that different learners find\ndifferent methods useful, Jones makes the point^3 that motivation is the key factor in\nmost learners’ success. Although this has been widely acknowledged^4 in general terms\nfor some time, Jones is more precise than most, stating clearly that motivation is more\nimportant than all other factors, and substantiating^5 this claim with impressive data.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Putting forward a point of view"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "strongly denied",
+          "denied the",
+          "charges",
+          "denied all the rumours",
+          "disclaims all responsibility",
+          "rejected",
+          "suggestions",
+          "run contrary",
+          "to",
+          "Contradictory evidence",
+          "Common mistakes",
+          "deny/reject a claim, deny a rumour / an allegation /",
+          "an accusation",
+          "reject an idea",
+          "a suggestion",
+          "refuse an invitation/offer",
+          "deny/",
+          "reject/refuse something",
+          "deny that something",
+          "refuse to do",
+          "something",
+          "deny doing something"
+        ],
+        "content": "collocation   example\nstrongly deny   The PM strongly denied claims of corruption made against him.\ndeny charges / an accusation   Despite the evidence against him, the accused denied the charges.\ndeny a rumour / an allegation   The pop star has denied all the rumours about her marriage.\ndisclaim responsibility   The hotel disclaims all responsibility for guests’ vehicles.\nreject an idea / a suggestion   Ann rejected all Joe’s suggestions about how to decorate their flat.\nrun contrary to   The research findings run contrary to popular belief.\ncontradictory evidence/advice   Contradictory evidence made it hard for the jury to reach a verdict.\nCommon mistakes\nNote these collocations: deny/reject a claim, deny a rumour / an allegation /\nan accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/\nreject/refuse something. You deny that something is true. You can also refuse to do\nsomething (in the future) but deny doing something (in the past).",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Denying"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "strong suggestions proposes a theory",
+      "2": "suggested clearly but indirectly supporting",
+      "3": "made a number of obvious suggestions presents an argument",
+      "4": "an official document unoff icially given accepted by many people",
+      "5": "makes serious claims of criminal behaviour supporting",
+      "6": "made a formal statement",
+      "7": "the claims are untrue, have no basis in reality",
+      "8": "an argument that has been going on for a"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Note",
+        "section_id": "C",
+        "text": "Note these collocations: deny/reject a claim, deny a rumour / an allegation / an accusation but reject an idea / a suggestion and refuse an invitation/offer. You deny/ reject/refuse something. You deny that something is true. You can also refuse to do something (in the future) but deny doing something (in the past)."
+      }
+    ]
+  },
+  "title": "Claiming and denying",
+  "toc_examples": [
+    "make the point that",
+    "contradictory evidence"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U058",
+  "unit_number": 58
+}

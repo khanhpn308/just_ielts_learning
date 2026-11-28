@@ -1,0 +1,265 @@
+{
+  "academic_register": "academic_data_reporting",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-T1-GEN.json",
+    "status": "not_applicable",
+    "verification_status": "theory_and_examples_section"
+  },
+  "audio_required": false,
+  "component_type": "theory_general",
+  "disciplinary_contexts": [
+    "ielts_task1_academic",
+    "data_reporting"
+  ],
+  "exercises": [],
+  "exercises_expected": false,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "describing_trends",
+    "quantity_and_degree",
+    "register"
+  ],
+  "paraphrase_groups": [
+    {
+      "group_topic": "Subject refers to figures – Verb refers to increases/ decreases",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Số lượng/ Số liệu/ Tỉ lệ/ Phần trăm những người + who (mệnh đề quan hệ) | Số lượng/ Số liệu những người + Ving (mệnh đề quan hệ rút gọn) | Có một sự tăng lên trong số lượng của ….+ danh từ + Ving/ Ved | Có một sự giảm trong số lượng của…+ danh từ + Ving/ Ved",
+      "origin_type": "original_source",
+      "original_expression": "Subject refers to figures – Verb refers to increases/ decreases",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "The number of/ The figure for/ The proportion of/ The percentage of people who … (relative clause)",
+        "The number of/ The figure for people + V-ing/ (reduced relative clause)",
+        "There was an increase/ rise/ growth….in the number of… noun + V-ing or V-ed",
+        "There was a decrease/ drop/ fall/ decline…in the number of…noun +V-ing or V-ed"
+      ],
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "clause_polarity_or_pos_shift",
+        "nominalisation_or_pos_shift",
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Subject refers to the chart",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Biểu đồ/ hình minh họa/ bảng…thể hiện/ minh họa/ cung cấp thông tin/ so sánh…",
+      "origin_type": "original_source",
+      "original_expression": "Subject refers to the chart",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "The chart/ graph/ illustration/ map/ table…shows/ illustrates/ gives information about/ provides information about/ compares…"
+      ],
+      "transformation_mechanisms": [
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Subject refers to what is shown in the chart",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Mọi người có xu hướng + động từ (làm gì đó) | X là …phổ biến nhất | Công ty A đã giảm lượng nước thải của công ty | …là cao nhất | Mọi người cho thấy sự yêu thích với… | Mọi người có xu hướng làm gì",
+      "origin_type": "original_source",
+      "original_expression": "Subject refers to what is shown in the chart",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "People tend to + V",
+        "X is the most popular ….",
+        "Company A reduced its waste production",
+        "The …(noun: consumption, spending…) is highest",
+        "People show their preference for…",
+        "People have a tendency to do sth"
+      ],
+      "transformation_mechanisms": [
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ]
+    }
+  ],
+  "physical_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_pages": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "raw_text": "A – TASK 1\n\n1. In general\n\nYou can try using different subjects to make your writing more flexible. For example,\ninstead of saying “the number of people who learned English increased in 1950s”, you can\nsay that “in the 1950s, more people tended to learn English than in the past.”\nIt is very important to note that the words and expressions below are not lists of synonyms.\nA few examples are given here, but look for these expressions when you are reading, to see\nhow they are used. To take just one example: made = produced sometimes, but not all the\ntime. We can say that Rice is produced in India, but we cannot say that Rice is made in India.\nIn other words, always notice how and when words and expressions can be used.\nYou should also note that you can repeat key words from the task 1 diagram in your\nreport, but try to avoid doing this too often. If you study the vocabulary, you will be able to\nmake the vocabulary and structure of your reports more varied.\nDịch đại ý\n1. Khái quát\n\nBạn có thể sử dụng chủ ngữ khác nhau để làm bài viết trở nên linh hoạt. Ví dụ, thay vì viết\n“sô lượng người học Tiếng Anh đã tăng lên trong những năm 1950”, bạn có thể viết là\n“trong những năm 1950, nhiều người có xu hướng học Tiếng Anh hơn trước đây.”\nChúng ta cần chú ý rằng các từ vựng và cụm từ dưới đây không phải là một danh sách các\ntừ đồng nghĩa. Mình có đưa ra một số ví dụ ở đây, nhưng bạn hãy cố gắng tìm những cụm\ntừ này khi bạn đọc tiếng anh để xem chúng được dung như thế này. Ví dụ, made có thể sử\ndụng như produced, nhưng không phải lúc nào cũng như vậy. Ta có thể viết Rice is\nproduced in India, nhưng không thể viết Rice is made in India. Nói cách khác, hãy luôn chú\ný cách dùng từ và cụm từ khi có thể.\nBạn cũng cần lưu ý rằng bạn có thể lặp lại từ khóa khi miêu tả biểu đồ ở Task 1, nhưng cố\ngắng tránh lạm dụng. Nếu bạn học từ vựng, bạn có thể linh hoạt hơn và khiến từ vựng\ncũng như cấu trúc bài viết của bạn đa dạng hơn.\n- Subject refers to figures – Verb refers to increases/ decreases\n+ The number of/ The figure for/ The proportion of/ The percentage of people who … (relative\nclause)\n+ The number of/ The figure for people + V-ing/ (reduced relative clause)\n+ There was an increase/ rise/ growth….in the number of… noun + V-ing or V-ed\n+ There was a decrease/ drop/ fall/ decline…in the number of…noun +V-ing or V-\ned Dịch đại ý\n+ Số lượng/ Số liệu/ Tỉ lệ/ Phần trăm những người + who (mệnh đề quan hệ)\n+ Số lượng/ Số liệu những người + Ving (mệnh đề quan hệ rút gọn)\n+ Có một sự tăng lên trong số lượng của ….+ danh từ + Ving/ Ved\n+ Có một sự giảm trong số lượng của…+ danh từ + Ving/ Ved\n\nExample: (Phần ví dụ em bổ sung thêm nhiều ví dụ nữa nhé)\n+ In 1999, the proportion of people using the Internet in the USA was about 20%.\n+ There has been an increase in the cost of coffee.\n+ The number of people going to college rose to 5 million.\n+ The proportion of people shopping at Wal Mart was 5%.\n+ The figure for people who like to go to Mexico in the summer increased last year.\n+ There was a rise in the percentage of children born by C-section.\n+ There has been a growth in the number of countries affected by drought this year.\n+ There was a decrease in the number of hospitals.\nDịch đại ý\nVí dụ\n+ Năm 1999, phần trăm những người sử dụng Internet tại Mỹ là khoảng 20%.\n+ Có sự tăng lên trong giá cà phê.\n+ Số lượng những người học đại học tăng lên đến 5 triệu người.\n+ Phần trăm những người mua sắm tại Wal Mart là khoảng 5%.\n+ Số lượng những người thích đến Mexico vào mùa hè đã tăng lên.\n+ Có một sự tăng lên trong phần trăm những đứa trẻ được sinh bằng cách sinh mổ. (C-section =\nCaeserean section – sinh mổ)\n+ Có một sự tăng lên trong số lượng những quốc gia bị ảnh hưởng bởi hạn hán năm nay.\n+ Có một sự tăng lên trong số lượng bệnh viện.\n\n- Subject refers to the chart\n- Sử dụng chủ ngữ chỉ biểu đồ\n+ The chart/ graph/ illustration/ map/ table…shows/ illustrates/ gives information about/ provides\ninformation about/ compares…\nExample: The chart shows a change in the percentage of international students among university\ngraduates in different Canadian provinces between 2001 and 2006.\nDịch đại ý\n+ Biểu đồ/ hình minh họa/ bảng…thể hiện/ minh họa/ cung cấp thông tin/ so sánh…\n+ Ví dụ: Biểu đồ trên cho thấy một sự thay đổi trong phần trăm những sinh viên quốc tế trong số\nnhững người tôt nghiệp đại học tại các vùng khác nhau của Canada tu 2001 đên 2006.\n\n- Subject refers to what is shown in the chart\n+ People tend to + V\n+ X is the most popular ….\n+ Company A reduced its waste production\n+ The …(noun: consumption, spending…) is highest\n+ People show their preference for…\n+ People have a tendency to do sth\nDịch đại ý\n+ Mọi người có xu hướng + động từ (làm gì đó)\n+ X là …phổ biến nhất\n+ Công ty A đã giảm lượng nước thải của công ty\n+ …là cao nhất\n+ Mọi người cho thấy sự yêu thích với…\n+ Mọi người có xu hướng làm gì\nExample: (bổ sung ví dụ)\n+ In 2005, Internet usage in both the USA and Canada rose to around 70% of the population,\nwhile the figure for Mexico reached just over 25%.\n+ People in Britain spent just over £170,000 on photographic film, which is the highest figure\nshown on the chart. By contrast, Germans were the lowest overall spenders, with roughly the\nsame figures (just under £150,000) for each of the six products.\n+ Corn was the most popular food in Texas during the 60s.\n+ The consumption of chocolate in the Middle East was higher than in India.\n+ During the 1950s, the consumption of alcohol was highest in the USA, followed by Russia and\nGermany.\n+ People showed their preference for travelling to work by car, rather than by bus or train.\n+ People have a tendency to shop in their neighborhood, which often benefits the local grocery\nstores more than it does supermarkets.\nDịch đại ý\n+ Năm 2005, việc sử dụng Internet tại Mỹ và Canada đều tăng lên khoảng 70% dân số, trong khi\nsố liệu này của Mexico chỉ khoảng hơn 25%.\n+ Người dân ở Anh tiêu khoảng hơn 170000 bảng cho phim ảnh, số liệu cao nhất được thể hiện\ntrên biểu đồ. Ngược lại, người Đức là những người chi tiêu ít nhất cho tất cả các sản phẩm, với\nsố liệu như nhau, dưới 150000 bảng cho mỗi sản phẩm trong số 6 sản phẩm trên.\n+ Ngô là thực phẩm phổ biến nhất tại Texas những năm 60.\n+ Lượng tiêu thụ socola ở vùng Trung Đông cao hơn ở Ấn Độ.\n+ Trong những năm 1950, lượng tiêu thụ rượu tại Mỹ là cao nhất, theo sau là Nga và Đức.\n+ Người dân cho thấy sự ưa thích dùng ô tô để đi làm hơn là bus hay tàu.\n+ Người dân thường có xu hướng đi mua sắm ngay gần nhà, điều này có lợi hơn cho các cửa\nhang tạp hóa thông thường hơn là các siêu thị.",
+  "sentence_paraphrases": [
+    {
+      "origin_type": "original_source",
+      "original_sentence": "the number of people who learned English increased in 1950s",
+      "paraphrase_type": "sentence_level_paraphrase",
+      "paraphrased_sentence": "in the 1950s, more people tended to learn English than in the past.",
+      "sentence_id": "NB-PARA-T1-GEN-EX1",
+      "transformation_mechanisms": [
+        "subject_shift",
+        "tendency_verb_framing"
+      ]
+    }
+  ],
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 1",
+  "theory": {
+    "examples_en": [
+      "In 1999, the proportion of people using the Internet in the USA was about 20%.",
+      "There has been an increase in the cost of coffee.",
+      "The number of people going to college rose to 5 million.",
+      "The proportion of people shopping at Wal Mart was 5%.",
+      "The figure for people who like to go to Mexico in the summer increased last year.",
+      "There was a rise in the percentage of children born by C-section.",
+      "There has been a growth in the number of countries affected by drought this year.",
+      "There was a decrease in the number of hospitals.",
+      "The chart shows a change in the percentage of international students among university graduates in different Canadian provinces between 2001 and 2006.",
+      "In 2005, Internet usage in both the USA and Canada rose to around 70% of the population, while the figure for Mexico reached just over 25%.",
+      "People in Britain spent just over £170,000 on photographic film, which is the highest figure shown on the chart. By contrast, Germans were the lowest overall spenders, with roughly the same figures (just under £150,000) for each of the six products.",
+      "Corn was the most popular food in Texas during the 60s.",
+      "The consumption of chocolate in the Middle East was higher than in India.",
+      "During the 1950s, the consumption of alcohol was highest in the USA, followed by Russia and Germany.",
+      "People showed their preference for travelling to work by car, rather than by bus or train.",
+      "People have a tendency to shop in their neighborhood, which often benefits the local grocery stores more than it does supermarkets."
+    ],
+    "examples_vi": [
+      "Năm 1999, phần trăm những người sử dụng Internet tại Mỹ là khoảng 20%.",
+      "Có sự tăng lên trong giá cà phê.",
+      "Số lượng những người học đại học tăng lên đến 5 triệu người.",
+      "Phần trăm những người mua sắm tại Wal Mart là khoảng 5%.",
+      "Số lượng những người thích đến Mexico vào mùa hè đã tăng lên.",
+      "Có một sự tăng lên trong phần trăm những đứa trẻ được sinh bằng cách sinh mổ. (C-section = Caeserean section – sinh mổ)",
+      "Có một sự tăng lên trong số lượng những quốc gia bị ảnh hưởng bởi hạn hán năm nay.",
+      "Có một sự tăng lên trong số lượng bệnh viện.",
+      "Biểu đồ trên cho thấy một sự thay đổi trong phần trăm những sinh viên quốc tế trong số những người tôt nghiệp đại học tại các vùng khác nhau của Canada tu 2001 đên 2006.",
+      "Năm 2005, việc sử dụng Internet tại Mỹ và Canada đều tăng lên khoảng 70% dân số, trong khi số liệu này của Mexico chỉ khoảng hơn 25%.",
+      "Người dân ở Anh tiêu khoảng hơn 170000 bảng cho phim ảnh, số liệu cao nhất được thể hiện trên biểu đồ. Ngược lại, người Đức là những người chi tiêu ít nhất cho tất cả các sản phẩm, với số liệu như nhau, dưới 150000 bảng cho mỗi sản phẩm trong số 6 sản phẩm trên.",
+      "Ngô là thực phẩm phổ biến nhất tại Texas những năm 60.",
+      "Lượng tiêu thụ socola ở vùng Trung Đông cao hơn ở Ấn Độ.",
+      "Trong những năm 1950, lượng tiêu thụ rượu tại Mỹ là cao nhất, theo sau là Nga và Đức.",
+      "Người dân cho thấy sự ưa thích dùng ô tô để đi làm hơn là bus hay tàu.",
+      "Người dân thường có xu hướng đi mua sắm ngay gần nhà, điều này có lợi hơn cho các cửa hang tạp hóa thông thường hơn là các siêu thị."
+    ],
+    "raw_text": "A – TASK 1\n\n1. In general\n\nYou can try using different subjects to make your writing more flexible. For example,\ninstead of saying “the number of people who learned English increased in 1950s”, you can\nsay that “in the 1950s, more people tended to learn English than in the past.”\nIt is very important to note that the words and expressions below are not lists of synonyms.\nA few examples are given here, but look for these expressions when you are reading, to see\nhow they are used. To take just one example: made = produced sometimes, but not all the\ntime. We can say that Rice is produced in India, but we cannot say that Rice is made in India.\nIn other words, always notice how and when words and expressions can be used.\nYou should also note that you can repeat key words from the task 1 diagram in your\nreport, but try to avoid doing this too often. If you study the vocabulary, you will be able to\nmake the vocabulary and structure of your reports more varied.\nDịch đại ý\n1. Khái quát\n\nBạn có thể sử dụng chủ ngữ khác nhau để làm bài viết trở nên linh hoạt. Ví dụ, thay vì viết\n“sô lượng người học Tiếng Anh đã tăng lên trong những năm 1950”, bạn có thể viết là\n“trong những năm 1950, nhiều người có xu hướng học Tiếng Anh hơn trước đây.”\nChúng ta cần chú ý rằng các từ vựng và cụm từ dưới đây không phải là một danh sách các\ntừ đồng nghĩa. Mình có đưa ra một số ví dụ ở đây, nhưng bạn hãy cố gắng tìm những cụm\ntừ này khi bạn đọc tiếng anh để xem chúng được dung như thế này. Ví dụ, made có thể sử\ndụng như produced, nhưng không phải lúc nào cũng như vậy. Ta có thể viết Rice is\nproduced in India, nhưng không thể viết Rice is made in India. Nói cách khác, hãy luôn chú\ný cách dùng từ và cụm từ khi có thể.\nBạn cũng cần lưu ý rằng bạn có thể lặp lại từ khóa khi miêu tả biểu đồ ở Task 1, nhưng cố\ngắng tránh lạm dụng. Nếu bạn học từ vựng, bạn có thể linh hoạt hơn và khiến từ vựng\ncũng như cấu trúc bài viết của bạn đa dạng hơn.\n- Subject refers to figures – Verb refers to increases/ decreases\n+ The number of/ The figure for/ The proportion of/ The percentage of people who … (relative\nclause)\n+ The number of/ The figure for people + V-ing/ (reduced relative clause)\n+ There was an increase/ rise/ growth….in the number of… noun + V-ing or V-ed\n+ There was a decrease/ drop/ fall/ decline…in the number of…noun +V-ing or V-\ned Dịch đại ý\n+ Số lượng/ Số liệu/ Tỉ lệ/ Phần trăm những người + who (mệnh đề quan hệ)\n+ Số lượng/ Số liệu những người + Ving (mệnh đề quan hệ rút gọn)\n+ Có một sự tăng lên trong số lượng của ….+ danh từ + Ving/ Ved\n+ Có một sự giảm trong số lượng của…+ danh từ + Ving/ Ved\n\nExample: (Phần ví dụ em bổ sung thêm nhiều ví dụ nữa nhé)\n+ In 1999, the proportion of people using the Internet in the USA was about 20%.\n+ There has been an increase in the cost of coffee.\n+ The number of people going to college rose to 5 million.\n+ The proportion of people shopping at Wal Mart was 5%.\n+ The figure for people who like to go to Mexico in the summer increased last year.\n+ There was a rise in the percentage of children born by C-section.\n+ There has been a growth in the number of countries affected by drought this year.\n+ There was a decrease in the number of hospitals.\nDịch đại ý\nVí dụ\n+ Năm 1999, phần trăm những người sử dụng Internet tại Mỹ là khoảng 20%.\n+ Có sự tăng lên trong giá cà phê.\n+ Số lượng những người học đại học tăng lên đến 5 triệu người.\n+ Phần trăm những người mua sắm tại Wal Mart là khoảng 5%.\n+ Số lượng những người thích đến Mexico vào mùa hè đã tăng lên.\n+ Có một sự tăng lên trong phần trăm những đứa trẻ được sinh bằng cách sinh mổ. (C-section =\nCaeserean section – sinh mổ)\n+ Có một sự tăng lên trong số lượng những quốc gia bị ảnh hưởng bởi hạn hán năm nay.\n+ Có một sự tăng lên trong số lượng bệnh viện.\n\n- Subject refers to the chart\n- Sử dụng chủ ngữ chỉ biểu đồ\n+ The chart/ graph/ illustration/ map/ table…shows/ illustrates/ gives information about/ provides\ninformation about/ compares…\nExample: The chart shows a change in the percentage of international students among university\ngraduates in different Canadian provinces between 2001 and 2006.\nDịch đại ý\n+ Biểu đồ/ hình minh họa/ bảng…thể hiện/ minh họa/ cung cấp thông tin/ so sánh…\n+ Ví dụ: Biểu đồ trên cho thấy một sự thay đổi trong phần trăm những sinh viên quốc tế trong số\nnhững người tôt nghiệp đại học tại các vùng khác nhau của Canada tu 2001 đên 2006.\n\n- Subject refers to what is shown in the chart\n+ People tend to + V\n+ X is the most popular ….\n+ Company A reduced its waste production\n+ The …(noun: consumption, spending…) is highest\n+ People show their preference for…\n+ People have a tendency to do sth\nDịch đại ý\n+ Mọi người có xu hướng + động từ (làm gì đó)\n+ X là …phổ biến nhất\n+ Công ty A đã giảm lượng nước thải của công ty\n+ …là cao nhất\n+ Mọi người cho thấy sự yêu thích với…\n+ Mọi người có xu hướng làm gì\nExample: (bổ sung ví dụ)\n+ In 2005, Internet usage in both the USA and Canada rose to around 70% of the population,\nwhile the figure for Mexico reached just over 25%.\n+ People in Britain spent just over £170,000 on photographic film, which is the highest figure\nshown on the chart. By contrast, Germans were the lowest overall spenders, with roughly the\nsame figures (just under £150,000) for each of the six products.\n+ Corn was the most popular food in Texas during the 60s.\n+ The consumption of chocolate in the Middle East was higher than in India.\n+ During the 1950s, the consumption of alcohol was highest in the USA, followed by Russia and\nGermany.\n+ People showed their preference for travelling to work by car, rather than by bus or train.\n+ People have a tendency to shop in their neighborhood, which often benefits the local grocery\nstores more than it does supermarkets.\nDịch đại ý\n+ Năm 2005, việc sử dụng Internet tại Mỹ và Canada đều tăng lên khoảng 70% dân số, trong khi\nsố liệu này của Mexico chỉ khoảng hơn 25%.\n+ Người dân ở Anh tiêu khoảng hơn 170000 bảng cho phim ảnh, số liệu cao nhất được thể hiện\ntrên biểu đồ. Ngược lại, người Đức là những người chi tiêu ít nhất cho tất cả các sản phẩm, với\nsố liệu như nhau, dưới 150000 bảng cho mỗi sản phẩm trong số 6 sản phẩm trên.\n+ Ngô là thực phẩm phổ biến nhất tại Texas những năm 60.\n+ Lượng tiêu thụ socola ở vùng Trung Đông cao hơn ở Ấn Độ.\n+ Trong những năm 1950, lượng tiêu thụ rượu tại Mỹ là cao nhất, theo sau là Nga và Đức.\n+ Người dân cho thấy sự ưa thích dùng ô tô để đi làm hơn là bus hay tàu.\n+ Người dân thường có xu hướng đi mua sắm ngay gần nhà, điều này có lợi hơn cho các cửa\nhang tạp hóa thông thường hơn là các siêu thị.",
+    "sections": [
+      {
+        "content": "A – TASK 1\n1. In general\nYou can try using different subjects to make your writing more flexible. For example, instead of saying “the number of people who learned English increased in 1950s”, you can say that “in the 1950s, more people tended to learn English than in the past.” It is very important to note that the words and expressions below are not lists of synonyms. A few examples are given here, but look for these expressions when you are reading, to see how they are used. To take just one example: made = produced sometimes, but not all the time. We can say that Rice is produced in India, but we cannot say that Rice is made in India. In other words, always notice how and when words and expressions can be used. You should also note that you can repeat key words from the task 1 diagram in your report, but try to avoid doing this too often. If you study the vocabulary, you will be able to make the vocabulary and structure of your reports more varied.\nDịch đại ý\n1. Khái quát\nBạn có thể sử dụng chủ ngữ khác nhau để làm bài viết trở nên linh hoạt. Ví dụ, thay vì viết “sô lượng người học Tiếng Anh đã tăng lên trong những năm 1950”, bạn có thể viết là “trong những năm 1950, nhiều người có xu hướng học Tiếng Anh hơn trước đây.” Chúng ta cần chú ý rằng các từ vựng và cụm từ dưới đây không phải là một danh sách các từ đồng nghĩa. Mình có đưa ra một số ví dụ ở đây, nhưng bạn hãy cố gắng tìm những cụm từ này khi bạn đọc tiếng anh để xem chúng được dung như thế này. Ví dụ, made có thể sử dụng như produced, nhưng không phải lúc nào cũng như vậy. Ta có thể viết Rice is produced in India, nhưng không thể viết Rice is made in India. Nói cách khác, hãy luôn chú ý cách dùng từ và cụm từ khi có thể. Bạn cũng cần lưu ý rằng bạn có thể lặp lại từ khóa khi miêu tả biểu đồ ở Task 1, nhưng cố gắng tránh lạm dụng. Nếu bạn học từ vựng, bạn có thể linh hoạt hơn và khiến từ vựng cũng như cấu trúc bài viết của bạn đa dạng hơn.",
+        "origin_type": "original_source",
+        "section_id": "S1",
+        "title": "General Overview"
+      },
+      {
+        "content": "+ The number of/ The figure for/ The proportion of/ The percentage of people who … (relative clause)\n+ The number of/ The figure for people + V-ing/ (reduced relative clause)\n+ There was an increase/ rise/ growth….in the number of… noun + V-ing or V-ed\n+ There was a decrease/ drop/ fall/ decline…in the number of…noun +V-ing or V-ed\nDịch đại ý\n+ Số lượng/ Số liệu/ Tỉ lệ/ Phần trăm những người + who (mệnh đề quan hệ)\n+ Số lượng/ Số liệu những người + Ving (mệnh đề quan hệ rút gọn)\n+ Có một sự tăng lên trong số lượng của ….+ danh từ + Ving/ Ved\n+ Có một sự giảm trong số lượng của…+ danh từ + Ving/ Ved\nExample: (Phần ví dụ em bổ sung thêm nhiều ví dụ nữa nhé)\n+ In 1999, the proportion of people using the Internet in the USA was about 20%.\n+ There has been an increase in the cost of coffee.\n+ The number of people going to college rose to 5 million.\n+ The proportion of people shopping at Wal Mart was 5%.\n+ The figure for people who like to go to Mexico in the summer increased last year.\n+ There was a rise in the percentage of children born by C-section.\n+ There has been a growth in the number of countries affected by drought this year.\n+ There was a decrease in the number of hospitals.\nDịch đại ý\nVí dụ\n+ Năm 1999, phần trăm những người sử dụng Internet tại Mỹ là khoảng 20%.\n+ Có sự tăng lên trong giá cà phê.\n+ Số lượng những người học đại học tăng lên đến 5 triệu người.\n+ Phần trăm những người mua sắm tại Wal Mart là khoảng 5%.\n+ Số lượng những người thích đến Mexico vào mùa hè đã tăng lên.\n+ Có một sự tăng lên trong phần trăm những đứa trẻ được sinh bằng cách sinh mổ. (C-section = Caeserean section – sinh mổ)\n+ Có một sự tăng lên trong số lượng những quốc gia bị ảnh hưởng bởi hạn hán năm nay.\n+ Có một sự tăng lên trong số lượng bệnh viện.",
+        "origin_type": "original_source",
+        "section_id": "S2",
+        "title": "Subject refers to figures – Verb refers to increases/ decreases"
+      },
+      {
+        "content": "- Sử dụng chủ ngữ chỉ biểu đồ\n+ The chart/ graph/ illustration/ map/ table…shows/ illustrates/ gives information about/ provides information about/ compares…\nExample: The chart shows a change in the percentage of international students among university graduates in different Canadian provinces between 2001 and 2006.\nDịch đại ý\n+ Biểu đồ/ hình minh họa/ bảng…thể hiện/ minh họa/ cung cấp thông tin/ so sánh…\n+ Ví dụ: Biểu đồ trên cho thấy một sự thay đổi trong phần trăm những sinh viên quốc tế trong số những người tôt nghiệp đại học tại các vùng khác nhau của Canada tu 2001 đên 2006.",
+        "origin_type": "original_source",
+        "section_id": "S3",
+        "title": "Subject refers to the chart"
+      },
+      {
+        "content": "+ People tend to + V\n+ X is the most popular ….\n+ Company A reduced its waste production\n+ The …(noun: consumption, spending…) is highest\n+ People show their preference for…\n+ People have a tendency to do sth\nDịch đại ý\n+ Mọi người có xu hướng + động từ (làm gì đó)\n+ X là …phổ biến nhất\n+ Công ty A đã giảm lượng nước thải của công ty\n+ …là cao nhất\n+ Mọi người cho thấy sự yêu thích với…\n+ Mọi người có xu hướng làm gì\nExample: (bổ sung ví dụ)\n+ In 2005, Internet usage in both the USA and Canada rose to around 70% of the population, while the figure for Mexico reached just over 25%.\n+ People in Britain spent just over £170,000 on photographic film, which is the highest figure shown on the chart. By contrast, Germans were the lowest overall spenders, with roughly the same figures (just under £150,000) for each of the six products.\n+ Corn was the most popular food in Texas during the 60s.\n+ The consumption of chocolate in the Middle East was higher than in India.\n+ During the 1950s, the consumption of alcohol was highest in the USA, followed by Russia and Germany.\n+ People showed their preference for travelling to work by car, rather than by bus or train.\n+ People have a tendency to shop in their neighborhood, which often benefits the local grocery stores more than it does supermarkets.\nDịch đại ý\n+ Năm 2005, việc sử dụng Internet tại Mỹ và Canada đều tăng lên khoảng 70% dân số, trong khi số liệu này của Mexico chỉ khoảng hơn 25%.\n+ Người dân ở Anh tiêu khoảng hơn 170000 bảng cho phim ảnh, số liệu cao nhất được thể hiện trên biểu đồ. Ngược lại, người Đức là những người chi tiêu ít nhất cho tất cả các sản phẩm, với số liệu như nhau, dưới 150000 bảng cho mỗi sản phẩm trong số 6 sản phẩm trên.\n+ Ngô là thực phẩm phổ biến nhất tại Texas những năm 60.\n+ Lượng tiêu thụ socola ở vùng Trung Đông cao hơn ở Ấn Độ.\n+ Trong những năm 1950, lượng tiêu thụ rượu tại Mỹ là cao nhất, theo sau là Nga và Đức.\n+ Người dân cho thấy sự ưa thích dùng ô tô để đi làm hơn là bus hay tàu.\n+ Người dân thường có xu hướng đi mua sắm ngay gần nhà, điều này có lợi hơn cho các cửa hang tạp hóa thông thường hơn là các siêu thị.",
+        "origin_type": "original_source",
+        "section_id": "S4",
+        "title": "Subject refers to what is shown in the chart"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "The words and expressions are NOT lists of interchangeable synonyms; always check how and when each expression can be used.",
+      "Example restriction from source: 'made = produced' sometimes, not always — 'Rice is produced in India' is valid, whereas 'Rice is made in India' is incorrect.",
+      "Key words from the Task 1 diagram may be repeated occasionally, but avoid over-repetition by varying subject framing and vocabulary."
+    ],
+    "structural_patterns": [
+      {
+        "group": "Subject refers to figures – Verb refers to increases/ decreases",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "The number of/ The figure for/ The proportion of/ The percentage of people who … (relative clause)"
+      },
+      {
+        "group": "Subject refers to figures – Verb refers to increases/ decreases",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "The number of/ The figure for people + V-ing/ (reduced relative clause)"
+      },
+      {
+        "group": "Subject refers to figures – Verb refers to increases/ decreases",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "There was an increase/ rise/ growth….in the number of… noun + V-ing or V-ed"
+      },
+      {
+        "group": "Subject refers to figures – Verb refers to increases/ decreases",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "There was a decrease/ drop/ fall/ decline…in the number of…noun +V-ing or V-ed"
+      },
+      {
+        "group": "Subject refers to the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "The chart/ graph/ illustration/ map/ table…shows/ illustrates/ gives information about/ provides information about/ compares…"
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "People tend to + V"
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "X is the most popular …."
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "Company A reduced its waste production"
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "grammatical_transformation",
+        "pattern": "The …(noun: consumption, spending…) is highest"
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "People show their preference for…"
+      },
+      {
+        "group": "Subject refers to what is shown in the chart",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "People have a tendency to do sth"
+      }
+    ]
+  },
+  "title": "Task 1 Paraphrasing: General Principles",
+  "topics": [
+    "academic_language"
+  ],
+  "tutor_notes": [
+    {
+      "note": "Distinguish lexical substitution (swapping headwords/collocations within the same syntactic slot) from grammatical transformation (changing subject framing, voice, clause reduction, or nominalisation) before combining them into sentence-level paraphrases.",
+      "origin_type": "tutor_generated"
+    }
+  ],
+  "unit_key": "NB-PARA-T1-GEN",
+  "unit_number": "NB-PARA-T1-GEN"
+}

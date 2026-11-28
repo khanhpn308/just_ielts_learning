@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ee444ee9e9f057278aadf7d97e6592ef5092b20aa4e097d3019fa88da8ff3e5d",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [130]}]",
+    "relative_path": "private/raw/VOL 9/reading/FULL READING VOL 9.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-c54188920e98",
+    "source_legacy_id": "SRC-203",
+    "source_sha256": "c1f5b5c167f121a731594784ea2c58d257dca7e3967919cdbd00af575b67ea7f",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": "34 …………",
+  "group_id": "QG-VOL09-01-RD03-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL09-01-RD03",
+  "prompt_text": "34 …………",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL09-01-RD-034",
+  "question_number": 34,
+  "question_type": "sentence-completion"
+}

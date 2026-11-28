@@ -1,0 +1,131 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "176cfcf03d398302d5352942a6f63d6287bd078d0c5779d0ca17edebfe3c0c26",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:52",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0026"
+    },
+    "card_number": 52,
+    "cue_card_bullet_points": [
+      "What the decision was",
+      "How you made your decision",
+      "What the results of the decision were",
+      "And explain why it was important"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-05",
+        "group_title": "QUYẾT ĐỊNH, THAY ĐỔI & MỤC TIÊU",
+        "sample_codes": [
+          "5.1",
+          "5.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-052",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "What decisions do people usually make in their daily lives?",
+      "Which is easier, making a decision by yourself or making a decision after group discussion?",
+      "Why are many young people unwilling to follow their parents’ advice?",
+      "Why would middle-aged people tend to second-guess their own decisions?"
+    ],
+    "prompt_questions": [
+      "An important decision that you made"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-05 (5.1 - Đổi ngành học sang Thiết kế - Quyết định/Mục tiêu)]\nI want to talk about a very important decision I made recently. A few months ago, I decided to change my university major from Accounting to Graphic Design. Originally, my parents wanted me to study Accounting because it is a stable job. I agreed with them at first. However, I soon realized that my true passion was art and design. Changing my major was a tough choice, but I had to follow my dream. My long-term goal is to become a successful designer. To do this, I had to change my study plans completely and work extra hard to catch up. Looking back, I am very proud of this decision. I feel much more motivated and passionate about my future now. It taught me that it is okay to change your mind if it leads to true happiness.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      26
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-052",
+    "target_vocabulary": [
+      "Tough choice",
+      "Proud of",
+      "Passionate",
+      "Happiness",
+      "Healthier lifestyle",
+      "Energetic",
+      "Transformed",
+      "Well-being"
+    ],
+    "topic": "An important decision that you made"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "d757736e84beb8aa55ca4ea5e2eb019cd38c0f385320e3950df69e696506706a",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:52",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0026"
+    },
+    "card_number": 52,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-05",
+        "group_title": "QUYẾT ĐỊNH, THAY ĐỔI & MỤC TIÊU",
+        "sample_codes": [
+          "5.1",
+          "5.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-052",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "What decisions do people usually make in their daily lives?",
+      "Which is easier, making a decision by yourself or making a decision after group discussion?",
+      "Why are many young people unwilling to follow their parents’ advice?",
+      "Why would middle-aged people tend to second-guess their own decisions?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      26
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-052",
+    "target_vocabulary": [],
+    "topic": "An important decision that you made"
+  }
+}

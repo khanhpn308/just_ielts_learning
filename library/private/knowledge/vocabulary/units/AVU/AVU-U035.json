@@ -1,0 +1,402 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U035.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "data_visualisation",
+    "ielts_task1_academic"
+  ],
+  "exercise_pages": [
+    81
+  ],
+  "exercises": [
+    {
+      "content": "Cars entering downtown West City\n270,000 ______\nnumber\nThe chart 1 ______ the number of cars entering the ______ of cars\n260,000 | per day\ndowntown area of West City each day over an eight-year | s ______\nr a 250,000\nperiod (years 1-8). The totals are listed on the 2 ______ c f\no r ______\naxis (give two answers), while the years are listed on the | e b 240,000\nm u\n3 ______ axis (give two answers). To the top right of n ______\n230,000\nthe graph we see the 4 ______ .The number of cars ______\n220,000\n5v ______ over the period. The total rose in the first\nfew years and 6r ______ a 7p ______ 210,000\nin year | 1 2 3 4 5 6 7 8\nyear\n5, after which the numbers started to 8 ______ . This\ndecline can be 9 ______ by the 10 ______ that a new mass transit railway was opened in\nyear 6, which is a clear illustration of how good public transport can dramatically affect car use.",
+      "exercise_id": "EX-AVU-U035-35.1",
+      "exercise_number": "35.1",
+      "hidden_key": true,
+      "instructions": "Look at the chart and complete the text with the missing words. Cars entering downtown West City",
+      "source_id": "AVU",
+      "unit_key": "AVU-U035"
+    },
+    {
+      "content": "1 Draw examples of a pie chart and a bar chart.\n2 What is the best type of diagram to present the different layers of rock in the Grand Canyon?\n3 In a table, what is the difference between columns and rows?\n4 What would be the best type of diagram to present the different stages in a research project you did?\n5 How many segments are there in the pie chart in A opposite?\n6 If you look at two adjacent columns in a table, are they next to each other or separated?\n7 What is another name for a legend in a diagram?\n8 What type of data collection are you doing if you survey the first 50 people you come across?\n9 What do two lines on a graph do if (a) they intersect and (b) they run parallel to each other?\n10 Choose the correct sentence: (a) There was an increase in 12% of smart phone sales last year.\n(b) There was an increase of 12% in smart phone sales last year.",
+      "exercise_id": "EX-AVU-U035-35.2",
+      "exercise_number": "35.2",
+      "hidden_key": true,
+      "instructions": "Answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U035"
+    },
+    {
+      "content": "1 The different bits of the pie chart show the numbers of people in each age group. ______\n2 She kept a record by marking the midday temperature on a graph for a month. ______\n3 People’s salaries usually reach their highest point when they are in their late 40s. ______\n4 This flowchart shows the different bits of our project over the next five years. ______\n5 The two lines on the graph cross each other at point A. ______\n6 Draw a line connecting the points that are next to each other. ______\n7 The government’s popularity in the opinion polls is beginning to go down. ______\n8 If you look along the third line of the table you can see the figures for the 1950s. ______",
+      "exercise_id": "EX-AVU-U035-35.3",
+      "exercise_number": "35.3",
+      "hidden_key": true,
+      "instructions": "Replace the underlined words with more precise, academic words.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U035"
+    },
+    {
+      "content": "1 Populations of some bird species in South Asia have crashed by 97% in recent years. The number ______\nof cases of death by poisoning has increased sharply. ______\n2 In 2007 the child mortality rate fell to lower than 60 deaths per 1,000. ______\n3 The average family car in the UK goes down in value by 20% per year. This means its value has ______\nfallen by more than half after just three years. ______\n4 A typical piece of land on the edge of the city will go up in value by 15% per year, and house prices ______\nhave gone up rapidly by a large amount in the last six months. ______\n5 Business courses have increased greatly in number while science programmes have gone down. ______ ______\n6 The temperature rose higher than 45°C in some parts of the country. See the figure 3. ______\n7 Between 1983 and 2006, the number of this species of eagle went up from 22 pairs to 58. Other ______\nbird populations have gone up to twice the number in the same period. ______\n8 The numbers of old soldiers attending regimental reunions are becoming smaller each year. ______",
+      "exercise_id": "EX-AVU-U035-35.4",
+      "exercise_number": "35.4",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined words and phrases using words from B opposite. There is also a deliberate mistake in one of the sentences. Can you find it and correct it?",
+      "source_id": "AVU",
+      "unit_key": "AVU-U035"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_LAYOUT_FLATTENED_UPSTREAM"
+    ]
+  },
+  "language_functions": [
+    "describing_trends",
+    "classification"
+  ],
+  "over_to_you": null,
+  "physical_pages": [
+    80,
+    81
+  ],
+  "printed_pages": [
+    78,
+    79
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Ways of talking about ...",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [
+      "The verbs increase and decrease are followed by by (e.g. The population of the city has increased by 10%.). The nouns increase, rise, growth, fall, drop and decline, decrease, are followed by in (to explain what is rising) or of (to explain the size of the change), e.g. a rise / an increase of 15% in the number of cars."
+    ],
+    "raw_text": "Graphs and diagrams\nA Types of diagrams\nDiagrams are visual ways of presenting data concisely. They are often also called figures.\nIn an academic article they are usually labelled Fig. (Figure) 1, Fig. 2, etc.\nA pie chart is a circle divided into | A bar chart is a diagram in which\nsegments from the middle (like slices of | different amounts are represented by\na cake) to show how the total is divided | thin vertical or horizontal bars which\nup. A key or legend shows what each | have the same width but vary in\nsegment represents. | height or length.\nNumber Amount\nA histogram is a kind of bar chart | A table is a grid with columns and\n1 | 10\nbut the bar width also varies to | 2 | 5 | rows of numbers.\nindicate different values. | 3 | 20\nA cross-section is something, or a model of something, cut across the middle so that\nyou can see the inside. A cross-section of the earth’s crust, for example, shows the\ndifferent layers that make it up. A label gives the name of each part of the cross-section.\nCross-section can also be used to mean a small group that is representative of all the\ndifferent types within the total group (e.g. the survey looked at a cross-section of society).\nA flowchart is a diagram which\nindicates the stages of a process.\nCommon Mistake\nDon’t use the definite article (the) when referring to a specific diagram. See Table 4 below.\n(NOT See the table 4 …)\nB A graph | Weekly\ns 30 | pocket\n£ | money\nn i 25\nd | received by\nThe graph presents data relating to teenagers and pocket money. A random | e v 20 | teenagers\ni e\nsample of 1,000 teenagers were surveyed and the average pocket money | c e 15 | in the UK\nr t\nn 10\nreceived at each age has been plotted on the graph. The x axis or horizontal | u o\nm 5\naxis indicates age and the y axis or vertical axis shows the amount of money a 0\nreceived per week. The graph shows that 15-year-olds receive twice as much | 13 14 15 16 17 18 19\npocket money as 13-year-olds. From the graph we can see that the amount | age\nreceived reaches a peak at the age of 18 and then starts to decline. This decline can perhaps be explained\nby the fact that many teenagers start earning and stop receiving pocket money at the age of 18.\nGraphs are drawn by plotting points on them and then drawing a line to join adjacent points.\nIf there are two separate lines on a graph, the lines can cross or intersect at various points.\nLines that run parallel to one another never intersect.\nGraphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,\ndrop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and\nexceed5 [another number].\n1 increase to twice the number or amount; opposite = halve 2 increase very quickly and by a large\namount; opposite = plummet 3 increase to a very large number 4 increase in value; opposite =\ndepreciate 5 increase to greater than a particular number or amount; opposite = fall below\nLanguage help\nThe verbs increase and decrease are followed by by (e.g. The population of the city has increased by 10%.).\nThe nouns increase, rise, growth, fall, drop and decline, decrease, are followed by in (to explain what is\nrising) or of (to explain the size of the change), e.g. a rise / an increase of 15% in the number of cars.",
+    "sections": [
+      {
+        "content": "Diagrams are visual ways of presenting data concisely. They are often also called figures.\nIn an academic article they are usually labelled Fig. (Figure) 1, Fig. 2, etc.\nA pie chart is a circle divided into | A bar chart is a diagram in which\nsegments from the middle (like slices of | different amounts are represented by\na cake) to show how the total is divided | thin vertical or horizontal bars which\nup. A key or legend shows what each | have the same width but vary in\nsegment represents. | height or length.\nNumber Amount\nA histogram is a kind of bar chart | A table is a grid with columns and\n1 | 10\nbut the bar width also varies to | 2 | 5 | rows of numbers.\nindicate different values. | 3 | 20\nA cross-section is something, or a model of something, cut across the middle so that\nyou can see the inside. A cross-section of the earth’s crust, for example, shows the\ndifferent layers that make it up. A label gives the name of each part of the cross-section.\nCross-section can also be used to mean a small group that is representative of all the\ndifferent types within the total group (e.g. the survey looked at a cross-section of society).\nA flowchart is a diagram which\nindicates the stages of a process.\nCommon Mistake\nDon’t use the definite article (the) when referring to a specific diagram. See Table 4 below.\n(NOT See the table 4 …)",
+        "section_id": "A",
+        "title": "Types of diagrams"
+      },
+      {
+        "content": "Weekly\ns 30 | pocket\n£ | money\nn i 25\nd | received by\nThe graph presents data relating to teenagers and pocket money. A random | e v 20 | teenagers\ni e\nsample of 1,000 teenagers were surveyed and the average pocket money | c e 15 | in the UK\nr t\nn 10\nreceived at each age has been plotted on the graph. The x axis or horizontal | u o\nm 5\naxis indicates age and the y axis or vertical axis shows the amount of money a 0\nreceived per week. The graph shows that 15-year-olds receive twice as much | 13 14 15 16 17 18 19\npocket money as 13-year-olds. From the graph we can see that the amount | age\nreceived reaches a peak at the age of 18 and then starts to decline. This decline can perhaps be explained\nby the fact that many teenagers start earning and stop receiving pocket money at the age of 18.\nGraphs are drawn by plotting points on them and then drawing a line to join adjacent points.\nIf there are two separate lines on a graph, the lines can cross or intersect at various points.\nLines that run parallel to one another never intersect.\nGraphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,\ndrop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and\nexceed5 [another number].\n1 increase to twice the number or amount; opposite = halve 2 increase very quickly and by a large\namount; opposite = plummet 3 increase to a very large number 4 increase in value; opposite =\ndepreciate 5 increase to greater than a particular number or amount; opposite = fall below",
+        "section_id": "B",
+        "title": "A graph"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "presenting data",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Diagrams are visual ways of presenting data concisely. They are often also called figures."
+      },
+      {
+        "expression": "figures",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Diagrams are visual ways of presenting data concisely. They are often also called figures."
+      },
+      {
+        "expression": "labelled",
+        "font": "SourceSansPro-Bold",
+        "source_context": "In an academic article they are usually labelled Fig. (Figure) 1, Fig. 2, etc."
+      },
+      {
+        "expression": "bar chart",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A bar chart is a diagram in which"
+      },
+      {
+        "expression": "pie chart",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A pie chart is a circle divided into"
+      },
+      {
+        "expression": "segments",
+        "font": "SourceSansPro-Bold",
+        "source_context": "segments from the middle (like slices of"
+      },
+      {
+        "expression": "vary",
+        "font": "SourceSansPro-Bold",
+        "source_context": "have the same width but vary in"
+      },
+      {
+        "expression": "key",
+        "font": "SourceSansPro-Bold",
+        "source_context": "up. A key or legend shows what each"
+      },
+      {
+        "expression": "legend",
+        "font": "SourceSansPro-Bold",
+        "source_context": "up. A key or legend shows what each"
+      },
+      {
+        "expression": "histogram",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A histogram is a kind of bar chart"
+      },
+      {
+        "expression": "table",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A table is a grid with columns and"
+      },
+      {
+        "expression": "columns",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A table is a grid with columns and"
+      },
+      {
+        "expression": "rows",
+        "font": "SourceSansPro-Bold",
+        "source_context": "rows of numbers."
+      },
+      {
+        "expression": "cross-section",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A cross-section is something, or a model of something, cut across the middle so that"
+      },
+      {
+        "expression": "layers",
+        "font": "SourceSansPro-Bold",
+        "source_context": "different layers that make it up. A label gives the name of each part of the cross-section."
+      },
+      {
+        "expression": "label",
+        "font": "SourceSansPro-Bold",
+        "source_context": "different layers that make it up. A label gives the name of each part of the cross-section."
+      },
+      {
+        "expression": "flowchart",
+        "font": "SourceSansPro-Bold",
+        "source_context": "A flowchart is a diagram which"
+      },
+      {
+        "expression": "stages",
+        "font": "SourceSansPro-Bold",
+        "source_context": "indicates the stages of a process."
+      },
+      {
+        "expression": "graph presents",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The graph presents data relating to teenagers and pocket money. A random"
+      },
+      {
+        "expression": "random",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "The graph presents data relating to teenagers and pocket money. A random"
+      },
+      {
+        "expression": "sample",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "sample of 1,000 teenagers were surveyed and the average pocket money"
+      },
+      {
+        "expression": "x axis",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received at each age has been plotted on the graph. The x axis or horizontal"
+      },
+      {
+        "expression": "horizontal",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received at each age has been plotted on the graph. The x axis or horizontal"
+      },
+      {
+        "expression": "axis",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "axis indicates age and the y axis or vertical axis shows the amount of money"
+      },
+      {
+        "expression": "indicates",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "axis indicates age and the y axis or vertical axis shows the amount of money"
+      },
+      {
+        "expression": "y axis",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "axis indicates age and the y axis or vertical axis shows the amount of money"
+      },
+      {
+        "expression": "vertical axis",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "axis indicates age and the y axis or vertical axis shows the amount of money"
+      },
+      {
+        "expression": "shows",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "axis indicates age and the y axis or vertical axis shows the amount of money"
+      },
+      {
+        "expression": "graph shows",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received per week. The graph shows that 15-year-olds receive twice as much"
+      },
+      {
+        "expression": "From the",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "pocket money as 13-year-olds. From the graph we can see that the amount"
+      },
+      {
+        "expression": "we can see",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "pocket money as 13-year-olds. From the graph we can see that the amount"
+      },
+      {
+        "expression": "reaches a peak",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received reaches a peak at the age of 18 and then starts to decline. This decline can perhaps be explained"
+      },
+      {
+        "expression": "decline",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received reaches a peak at the age of 18 and then starts to decline. This decline can perhaps be explained"
+      },
+      {
+        "expression": "be explained",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "received reaches a peak at the age of 18 and then starts to decline. This decline can perhaps be explained"
+      },
+      {
+        "expression": "by the fact that",
+        "font": "OfficinaSansStd-Bold",
+        "source_context": "by the fact that many teenagers start earning and stop receiving pocket money at the age of 18."
+      },
+      {
+        "expression": "plotting",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs are drawn by plotting points on them and then drawing a line to join adjacent points."
+      },
+      {
+        "expression": "adjacent",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs are drawn by plotting points on them and then drawing a line to join adjacent points."
+      },
+      {
+        "expression": "cross",
+        "font": "SourceSansPro-Bold",
+        "source_context": "If there are two separate lines on a graph, the lines can cross or intersect at various points."
+      },
+      {
+        "expression": "intersect",
+        "font": "SourceSansPro-Bold",
+        "source_context": "If there are two separate lines on a graph, the lines can cross or intersect at various points."
+      },
+      {
+        "expression": "run parallel",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Lines that run parallel to one another never intersect."
+      },
+      {
+        "expression": "increase",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,"
+      },
+      {
+        "expression": "decrease",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,"
+      },
+      {
+        "expression": "rise",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,"
+      },
+      {
+        "expression": "grow",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,"
+      },
+      {
+        "expression": "fall",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Graphs show how numbers increase or decrease. Numbers can also be said to rise or grow and fall,"
+      },
+      {
+        "expression": "drop",
+        "font": "SourceSansPro-Bold",
+        "source_context": "drop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and"
+      },
+      {
+        "expression": "double",
+        "font": "SourceSansPro-Bold",
+        "source_context": "drop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and"
+      },
+      {
+        "expression": "soar",
+        "font": "SourceSansPro-Bold",
+        "source_context": "drop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and"
+      },
+      {
+        "expression": "multiply",
+        "font": "SourceSansPro-Bold",
+        "source_context": "drop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and"
+      },
+      {
+        "expression": "appreciate",
+        "font": "SourceSansPro-Bold",
+        "source_context": "drop or decline. Other verbs used about growth include double1, soar2, multiply3, appreciate4 and"
+      },
+      {
+        "expression": "exceed",
+        "font": "SourceSansPro-Bold",
+        "source_context": "exceed5 [another number]."
+      },
+      {
+        "expression": "halve",
+        "font": "SourceSansPro-Bold",
+        "source_context": "1 increase to twice the number or amount; opposite = halve"
+      },
+      {
+        "expression": "plummet",
+        "font": "SourceSansPro-Bold",
+        "source_context": "amount; opposite = plummet"
+      },
+      {
+        "expression": "fall below",
+        "font": "SourceSansPro-Bold",
+        "source_context": "5 increase to greater than a particular number or amount; opposite = fall below"
+      },
+      {
+        "expression": "depreciate",
+        "font": "SourceSansPro-Bold",
+        "source_context": "depreciate"
+      },
+      {
+        "expression": "of",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "rising) or of (to explain the size of the change), e.g. a rise / an increase of 15% in the number of cars."
+      },
+      {
+        "expression": "in",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "rising) or of (to explain the size of the change), e.g. a rise / an increase of 15% in the number of cars."
+      }
+    ]
+  },
+  "theory_pages": [
+    80
+  ],
+  "title": "Graphs and diagrams",
+  "topics": [
+    "academic_language",
+    "abstract_concepts"
+  ],
+  "unit_key": "AVU-U035",
+  "unit_number": 35,
+  "unit_role": "core_teaching_unit"
+}

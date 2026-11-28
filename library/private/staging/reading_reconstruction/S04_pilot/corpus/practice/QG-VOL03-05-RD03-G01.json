@@ -1,0 +1,58 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "032fde4d28f8fa5257797e7eac3a4a02d611db459a99a3909951b767c26da1c3",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 2511, 6922, 3171], \"page\": 52}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 29,
+  "group_id": "QG-VOL03-05-RD03-G01",
+  "instruction_text": "Questions 27 - 29\nComplete each sentence with the correct ending, A-E, below.\nWrite the correct letter, A-E, in boxes 27-29 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL03-05-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-sentence-endings",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "requires more detailed study by psychologists."
+    },
+    {
+      "label": "B",
+      "text": "means people bave no time to challenge the significance of the new technology."
+    },
+    {
+      "label": "C",
+      "text": "may reduce inventiveness and innovation."
+    },
+    {
+      "label": "D",
+      "text": "suggests computers will take over the workplace."
+    },
+    {
+      "label": "E",
+      "text": "results from increased electronic supervision."
+    }
+  ],
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

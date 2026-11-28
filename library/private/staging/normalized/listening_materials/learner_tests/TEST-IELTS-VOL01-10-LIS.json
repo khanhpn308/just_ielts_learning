@@ -1,0 +1,678 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL01-10-SEC03",
+      "duration_sec": 371.148,
+      "file_path": "private/raw/VOL 1/TEST 10/Part 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL01-10-SEC04",
+      "duration_sec": 402.155,
+      "file_path": "private/raw/VOL 1/TEST 10/Part 4.mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 6,
+          "group_id": "QG-VOL01-10-LS-G01",
+          "instruction_text": "Questions 1-6 Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "* Model: 1.......... Mount",
+          "question_id": "Q-VOL01-10-LS-001",
+          "question_number": 1,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "* Colour: 2..........",
+          "question_id": "Q-VOL01-10-LS-002",
+          "question_number": 2,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "* Date of purchase: 3..........",
+          "question_id": "Q-VOL01-10-LS-003",
+          "question_number": 3,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "* Problems: the non-stop 4..........",
+          "question_id": "Q-VOL01-10-LS-004",
+          "question_number": 4,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": ".........",
+          "options": null,
+          "prompt_text": "5 ......... degrees * The repair shop: Ken's appliance (near to the 6...)",
+          "question_id": "Q-VOL01-10-LS-005",
+          "question_number": 5,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "* The repair shop: Ken's appliance (near to the 6...)",
+          "question_id": "Q-VOL01-10-LS-006",
+          "question_number": 6,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "* The customer needs to store food for her 7.......... shop.",
+          "question_id": "Q-VOL01-10-LS-007",
+          "question_number": 7,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "* Total value of loss: 8 $....",
+          "question_id": "Q-VOL01-10-LS-008",
+          "question_number": 8,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "* Ask the 9.... To call back",
+          "question_id": "Q-VOL01-10-LS-009",
+          "question_number": 9,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "* Replace the damaged 10......",
+          "question_id": "Q-VOL01-10-LS-010",
+          "question_number": 10,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL01-10-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 10 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL01-10-LS-G02",
+          "instruction_text": "Questions 11-16 What tourist attraction does each of the following locations have? Choose six answers from the box and write the corrct letter, A- |, next to Questions 11-",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "farming life in the past"
+            },
+            {
+              "label": "B",
+              "text": "Nature reserve"
+            },
+            {
+              "label": "C",
+              "text": "canoes"
+            },
+            {
+              "label": "D",
+              "text": "old ruins"
+            },
+            {
+              "label": "E",
+              "text": "newly born deer"
+            },
+            {
+              "label": "F",
+              "text": "birds"
+            },
+            {
+              "label": "G",
+              "text": "waterfalls"
+            },
+            {
+              "label": "H",
+              "text": "wild flowers"
+            },
+            {
+              "label": "I",
+              "text": "hills"
+            }
+          ],
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 18,
+          "group_id": "QG-VOL01-10-LS-G03",
+          "instruction_text": "Questions 17 and 18 Choose TWO letters, A-E Which TWO types of accommodation are available on a weekly basis?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL01-10-LS-G04",
+          "instruction_text": "Questions 19 and 20 Choose TWO letter, A- E. Which TWO benefits can all the members get?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 19,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds"
+          },
+          "prompt_text": "11 Tourist Attractions",
+          "question_id": "Q-VOL01-10-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds",
+            "G": "waterfalls",
+            "H": "wild flowers",
+            "I": "hills"
+          },
+          "prompt_text": "12 Brown Mare saat",
+          "question_id": "Q-VOL01-10-LS-012",
+          "question_number": 12,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "...",
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds",
+            "G": "waterfalls",
+            "H": "wild flowers",
+            "I": "hills"
+          },
+          "prompt_text": "13 doris cee 14Lodge Estate ow...",
+          "question_id": "Q-VOL01-10-LS-013",
+          "question_number": 13,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "...",
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds",
+            "G": "waterfalls",
+            "H": "wild flowers",
+            "I": "hills"
+          },
+          "prompt_text": "14 Lodge Estate ow...",
+          "question_id": "Q-VOL01-10-LS-014",
+          "question_number": 14,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds",
+            "G": "waterfalls",
+            "H": "wild flowers",
+            "I": "hills"
+          },
+          "prompt_text": "15 Aurden bee eeee eee eee",
+          "question_id": "Q-VOL01-10-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "farming life in the past",
+            "B": "Nature reserve",
+            "C": "canoes",
+            "D": "old ruins",
+            "E": "newly born deer",
+            "F": "birds",
+            "G": "waterfalls",
+            "H": "wild flowers",
+            "I": "hills"
+          },
+          "prompt_text": "16 Eastlake beets eeeee eens",
+          "question_id": "Q-VOL01-10-LS-016",
+          "question_number": 16,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "lighthouse",
+            "B": "hostel",
+            "C": "castle",
+            "D": "cottages",
+            "E": "bed and breakfast"
+          },
+          "prompt_text": "Questions 17 and 18 Choose TWO letters, A-E Which TWO types of accommodation are available on a weekly basis?",
+          "question_id": "Q-VOL01-10-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "lighthouse",
+            "B": "hostel",
+            "C": "castle",
+            "D": "cottages",
+            "E": "bed and breakfast"
+          },
+          "prompt_text": "Questions 17 and 18 Choose TWO letters, A-E Which TWO types of accommodation are available on a weekly basis?",
+          "question_id": "Q-VOL01-10-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "free entry to some castles",
+            "B": "subscription of Scottish magazines",
+            "C": "discount of apartment rent",
+            "D": "free visitor guide",
+            "E": "free parking."
+          },
+          "prompt_text": "Questions 19 and 20 Choose TWO letter, A- E. Which TWO benefits can all the members get?",
+          "question_id": "Q-VOL01-10-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "free entry to some castles",
+            "B": "subscription of Scottish magazines",
+            "C": "discount of apartment rent",
+            "D": "free visitor guide",
+            "E": "free parking."
+          },
+          "prompt_text": "Questions 19 and 20 Choose TWO letter, A- E. Which TWO benefits can all the members get?",
+          "question_id": "Q-VOL01-10-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-10-LS02",
+      "section_number": 2,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 10 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-10-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL01-10-LS-G05",
+          "instruction_text": "Questions 21-30 Complete the notes belows Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "21............",
+          "options": null,
+          "prompt_text": "e Now often found in 21.............",
+          "question_id": "Q-VOL01-10-LS-021",
+          "question_number": 21,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "22............",
+          "options": null,
+          "prompt_text": "e Available for 22 ............. Purpose",
+          "question_id": "Q-VOL01-10-LS-022",
+          "question_number": 22,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "23............",
+          "options": null,
+          "prompt_text": "e Larger 23............. Capacity",
+          "question_id": "Q-VOL01-10-LS-023",
+          "question_number": 23,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "24............",
+          "options": null,
+          "prompt_text": "e Seenas 24............. By mothers",
+          "question_id": "Q-VOL01-10-LS-024",
+          "question_number": 24,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": null,
+          "prompt_text": "e Drivers like their 25 .............",
+          "question_id": "Q-VOL01-10-LS-025",
+          "question_number": 25,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": null,
+          "prompt_text": "e SUVs can be 26.............in urban centres beacause of their 27 .............",
+          "question_id": "Q-VOL01-10-LS-026",
+          "question_number": 26,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": null,
+          "prompt_text": "e SUVs can be 26.............in urban centres beacause of their 27 .............",
+          "question_id": "Q-VOL01-10-LS-027",
+          "question_number": 27,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": null,
+          "prompt_text": "e They are liable to 28 .............",
+          "question_id": "Q-VOL01-10-LS-028",
+          "question_number": 28,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": null,
+          "prompt_text": "e Limit use to those people who need them ( e.g. 29 .............)",
+          "question_id": "Q-VOL01-10-LS-029",
+          "question_number": 29,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": null,
+          "prompt_text": "e Raise cost of 30 ............. For drivers",
+          "question_id": "Q-VOL01-10-LS-030",
+          "question_number": 30,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-10-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 1 Test 10 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-10-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 32,
+          "group_id": "QG-VOL01-10-LS-G06",
+          "instruction_text": "Questions 31 and 32 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL01-10-LS-G07",
+          "instruction_text": "Question 38-40 Complete the notes below Write ONE WORD ONLY for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 38,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "age",
+            "B": "geographical area",
+            "C": "socio-economic level"
+          },
+          "prompt_text": "31 participants in the learner persistence study were all drawn from the same",
+          "question_id": "Q-VOL01-10-LS-031",
+          "question_number": 31,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "effects on their home life",
+            "B": "implications for their future career",
+            "C": "financial constraints"
+          },
+          "prompt_text": "32 the study showed that when starting their course, older students were worried about",
+          "question_id": "Q-VOL01-10-LS-032",
+          "question_number": 32,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "First level of importance: Effective support | Perceived success in study | Enjoyment of a 33..................",
+          "question_id": "Q-VOL01-10-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "Second level of importance: Positive experience at 34..................",
+          "question_id": "Q-VOL01-10-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "Good 35..................",
+          "question_id": "Q-VOL01-10-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "Many 36.................. in daily life",
+          "question_id": "Q-VOL01-10-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "Third level of importance: Good interaction with the 37.................. | No family problems | Capacity for multi-tasking",
+          "question_id": "Q-VOL01-10-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "* Ask new students to complete questionaires to gauge their level of 38..................",
+          "question_id": "Q-VOL01-10-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "* Train the selected students to act as 39..................",
+          "question_id": "Q-VOL01-10-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "* Outside office hours, offer 40.................. help",
+          "question_id": "Q-VOL01-10-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-10-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 1 Test 10 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL01-10-LIS",
+  "test_number": 10,
+  "title": "IELTS VOL 1 Listening Test 10",
+  "track": "academic",
+  "volume": "VOL 1"
+}

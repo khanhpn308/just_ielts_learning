@@ -1,0 +1,70 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5d81d7ba86fcb417ab5ea5070db100ede0531c9a9d7906ead560c4bb08d537f2",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1194, 1652, 8339, 2587], \"page\": 59}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 18,
+  "group_id": "QG-VOL03-06-RD02-G01",
+  "instruction_text": "Questions 14-18\nReading Passage 2 has seven paragraphs, A-G\nChoose the correct heading for paragraphs A, B, D, E and F from the list of headings below.\nWrite the correct number, i-viii, in boxes 14-18 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL03-06-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "Parallels between bee and human activities"
+    },
+    {
+      "label": "ii",
+      "text": "An evolutionary turning point"
+    },
+    {
+      "label": "iii",
+      "text": "A lack of total co-operation"
+    },
+    {
+      "label": "iv",
+      "text": "The preservation of individual plant species"
+    },
+    {
+      "label": "v",
+      "text": "The commercial value of bees"
+    },
+    {
+      "label": "vi",
+      "text": "The structure of flowering plants"
+    },
+    {
+      "label": "vii",
+      "text": "The pursuit of self-interest"
+    },
+    {
+      "label": "viii",
+      "text": "The need for further research"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

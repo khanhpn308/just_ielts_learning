@@ -1,0 +1,44 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c867594cab695f4229d349ce0464facc24df10ff32b2ffad10be105cc13c84d9",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 3966, 7792, 4177], \"native_chars\": [426, 485], \"page\": 37}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL07-13-RD02-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "His depiction of royalty was typical of the time.",
+    "B": "He was meticulous about the details when painting clothes.",
+    "C": "He generally avoided using the same pose.",
+    "D": "He paid very close attention to the background in his paintings.",
+    "E": "He did not believe in using the works of other artists as inspiration."
+  },
+  "passage_id": "PASSAGE-VOL07-13-RD02",
+  "prompt_text": "21-22 Which TWO statements are true about Goya's portraits?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL07-13-RD-021",
+  "question_number": 21,
+  "question_type": "multiple-choice-multi"
+}

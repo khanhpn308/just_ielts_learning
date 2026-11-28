@@ -1,0 +1,89 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "6c60cc25d098e7a193fd103a34daf2dd0132917ced56768e9aa43b648b60db75",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [57]}, {\"element\": [58]}, {\"element\": [59]}, {\"element\": [60]}, {\"element\": [61]}, {\"element\": [62]}, {\"element\": [63]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Picture the following and prepare to be amazed. You're walking across a college campus when a stranger asks you for directions. While you're talking to him, two men pass between you carrying a wooden door. You feel a moment's irritation, but you carry on describing the route. When you've finished, you're told you've just taken part in a psychology experiment. 'Did you notice anything after the two men passed with the door?' the stranger asks. 'No,' you reply uneasily. He explains that the man who initially approached you walked off behind the door leaving him in his place. The first man now rejoins you. Comparing them, you notice that they are of different height and build and are dressed very differently.\nDaniel Simons of Harvard University found that 50% of participants missed the substitution because of what is called 'change blindness'. When considered with a large number of recent experimental results, this phenomenon suggests we 'see' far less than we think we do. Rather than logging every detail of the visual scene, says Simons, we are actually highly selective. Our impression of seeing everything is just that. In fact, we extract a few details and rely on memory, or even our imagination, for the rest.\n\nUntil recently, scientists believed that vision involved creating images within the brain. By forming detailed internal representations of our surroundings and comparing them over time, we could detect any alterations. However, in his book Consciousness Explained, philosopher Daniel Dennett argued that our brains only store a few key details about the world, which is why we can function effectively. According to Dennett, creating elaborate images in short-term memory would consume valuable cognitive resources. Instead, we record what has changed and assume everything else remains unchanged. As a result, we inevitably overlook some details. Experiments had demonstrated that we tend to ignore elements in our visual field that seem unimportant, such as a repeated word or line in a text. But even Dennett didn't fully realize just how little we actually 'see.'\n\nA year later, John Grimes from the University of Illinois drew attention by showing that people who were presented with computer-generated images of natural scenes failed to notice changes made while their eyes were, for example, scanning the scene or blinking. Dennett was pleased: \"In hindsight, I wish I had been bolder, as the effects are more pronounced than I originally claimed.\"\nSubsequently, it was discovered that our eyes don't even need to be moving to be deceived. A typical laboratory experiment might display an image on a computer screen, like a couple dining on a terrace. The image would briefly disappear, replaced by a blank screen, then reappear with a significant change, such as a raised railing behind the couple. Many people search the screen for up to a minute before spotting the alteration, and some never see it.\n\nThis is disconcerting. However, 'change blindness' is somewhat artificial because, in real-life scenarios, a visible motion usually signals a change. Yet, not always. As Simons points out, \"We all know the experience of missing a traffic signal change because we briefly looked away. 'Inattentional blindness' refers to not noticing a feature of a scene when you aren't paying attention to it.\"\nLast year, Simons showed people a video of a basketball game and asked them to count the passes made by one of the teams. After 45 seconds, a man in a gorilla suit slowly walked behind the players. Forty percent didn't notice him. When the tape was replayed, and they were simply told to watch it, they easily saw the gorilla. Some even doubted it was the same video.\n\nNow, consider if the viewers had been driving a car, and the man in the gorilla suit had been a pedestrian. Some estimates suggest that nearly half of all fatal motor vehicle accidents in the US result from driver error, including attention lapses. It's more than just academic interest that has spurred research into these cognitive errors.\nThese errors prompt critical questions: how can we reconcile such significant lapses with our subjective experience of continuously perceiving a rich visual environment? Last year, Stephen Kosslyn from Harvard University demonstrated that imagining a scene activates parts of the visual cortex similarly to actually seeing it. He argues that this supports the idea that we only absorb the information we consider important and mentally fill in the gaps where details are less crucial. \"The illusion that we see 'everything' is partly due to filling in gaps with memory,\" he says. \"These memories can be shaped by beliefs and expectations.\"\n\nRonald Rensink from the University of British Columbia in Canada believes our perception of a detailed visual world comes from constructing internal representations. He suggests that the brain first creates a temporary layout of the visual scene, and then our attention enhances the resolution of the scene. \"What attention does,\" he explains, \"is stabilize these representations so they form distinct objects. Once attention shifts, they revert to an unstable, unresolved state.\" While Rensink or Kosslyn propose that internal images or memory play some role, others argue that we can perceive visual richness without storing any of that richness in our brains. Kevin O'Regan, an experimental psychologist, contends that our brains do not store a visual image of the world. Instead, we rely on the external visual environment as different parts of a scene become relevant.\n\nAccording to O'Regan, our sense of controlling what we see is also an illusion. \"We believe that when something flickers outside the window, we choose to look,\" says Susan Blackmore from the University of the West of England, who supports O'Regan's view. \"In reality,\" she explains, \"our change detection mechanisms automatically drag our attention to various stimuli.\"",
+  "paragraphs": [
+    {
+      "char_end": 1228,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "Picture the following and prepare to be amazed. You're walking across a college campus when a stranger asks you for directions. While you're talking to him, two men pass between you carrying a wooden door. You feel a moment's irritation, but you carry on describing the route. When you've finished, you're told you've just taken part in a psychology experiment. 'Did you notice anything after the two men passed with the door?' the stranger asks. 'No,' you reply uneasily. He explains that the man who initially approached you walked off behind the door leaving him in his place. The first man now rejoins you. Comparing them, you notice that they are of different height and build and are dressed very differently.\nDaniel Simons of Harvard University found that 50% of participants missed the substitution because of what is called 'change blindness'. When considered with a large number of recent experimental results, this phenomenon suggests we 'see' far less than we think we do. Rather than logging every detail of the visual scene, says Simons, we are actually highly selective. Our impression of seeing everything is just that. In fact, we extract a few details and rely on memory, or even our imagination, for the rest."
+    },
+    {
+      "char_end": 2097,
+      "char_start": 1230,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "Until recently, scientists believed that vision involved creating images within the brain. By forming detailed internal representations of our surroundings and comparing them over time, we could detect any alterations. However, in his book Consciousness Explained, philosopher Daniel Dennett argued that our brains only store a few key details about the world, which is why we can function effectively. According to Dennett, creating elaborate images in short-term memory would consume valuable cognitive resources. Instead, we record what has changed and assume everything else remains unchanged. As a result, we inevitably overlook some details. Experiments had demonstrated that we tend to ignore elements in our visual field that seem unimportant, such as a repeated word or line in a text. But even Dennett didn't fully realize just how little we actually 'see.'"
+    },
+    {
+      "char_end": 2940,
+      "char_start": 2099,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "A year later, John Grimes from the University of Illinois drew attention by showing that people who were presented with computer-generated images of natural scenes failed to notice changes made while their eyes were, for example, scanning the scene or blinking. Dennett was pleased: \"In hindsight, I wish I had been bolder, as the effects are more pronounced than I originally claimed.\"\nSubsequently, it was discovered that our eyes don't even need to be moving to be deceived. A typical laboratory experiment might display an image on a computer screen, like a couple dining on a terrace. The image would briefly disappear, replaced by a blank screen, then reappear with a significant change, such as a raised railing behind the couple. Many people search the screen for up to a minute before spotting the alteration, and some never see it."
+    },
+    {
+      "char_end": 3704,
+      "char_start": 2942,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "This is disconcerting. However, 'change blindness' is somewhat artificial because, in real-life scenarios, a visible motion usually signals a change. Yet, not always. As Simons points out, \"We all know the experience of missing a traffic signal change because we briefly looked away. 'Inattentional blindness' refers to not noticing a feature of a scene when you aren't paying attention to it.\"\nLast year, Simons showed people a video of a basketball game and asked them to count the passes made by one of the teams. After 45 seconds, a man in a gorilla suit slowly walked behind the players. Forty percent didn't notice him. When the tape was replayed, and they were simply told to watch it, they easily saw the gorilla. Some even doubted it was the same video."
+    },
+    {
+      "char_end": 4687,
+      "char_start": 3706,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "Now, consider if the viewers had been driving a car, and the man in the gorilla suit had been a pedestrian. Some estimates suggest that nearly half of all fatal motor vehicle accidents in the US result from driver error, including attention lapses. It's more than just academic interest that has spurred research into these cognitive errors.\nThese errors prompt critical questions: how can we reconcile such significant lapses with our subjective experience of continuously perceiving a rich visual environment? Last year, Stephen Kosslyn from Harvard University demonstrated that imagining a scene activates parts of the visual cortex similarly to actually seeing it. He argues that this supports the idea that we only absorb the information we consider important and mentally fill in the gaps where details are less crucial. \"The illusion that we see 'everything' is partly due to filling in gaps with memory,\" he says. \"These memories can be shaped by beliefs and expectations.\""
+    },
+    {
+      "char_end": 5562,
+      "char_start": 4689,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "Ronald Rensink from the University of British Columbia in Canada believes our perception of a detailed visual world comes from constructing internal representations. He suggests that the brain first creates a temporary layout of the visual scene, and then our attention enhances the resolution of the scene. \"What attention does,\" he explains, \"is stabilize these representations so they form distinct objects. Once attention shifts, they revert to an unstable, unresolved state.\" While Rensink or Kosslyn propose that internal images or memory play some role, others argue that we can perceive visual richness without storing any of that richness in our brains. Kevin O'Regan, an experimental psychologist, contends that our brains do not store a visual image of the world. Instead, we rely on the external visual environment as different parts of a scene become relevant."
+    },
+    {
+      "char_end": 5933,
+      "char_start": 5564,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "According to O'Regan, our sense of controlling what we see is also an illusion. \"We believe that when something flickers outside the window, we choose to look,\" says Susan Blackmore from the University of the West of England, who supports O'Regan's view. \"In reality,\" she explains, \"our change detection mechanisms automatically drag our attention to various stimuli.\""
+    }
+  ],
+  "passage_id": "PASSAGE-VOL06-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": "How much of the world around you do you really see?",
+  "test_id": "TEST-IELTS-VOL06-01-ACAD",
+  "title": "Blind to Change",
+  "word_count": 954
+}

@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "439fbb17b6caee4ac416e7ba363ca2a4f44f7bd1d46494f1f892aa0c055e6e8c",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [335, 2, 1]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL06-04-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "illustrate a problem that was later solved by modern technology.",
+    "B": "give an example of poor decisions made about urban planning.",
+    "C": "show that urban issues were misunderstood in the past.",
+    "D": "indicate the disregard at the time for public health concerns."
+  },
+  "passage_id": "PASSAGE-VOL06-04-RD03",
+  "prompt_text": " The writer refers to an urban planning conference held in 1898 in order to",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL06-04-RD-030",
+  "question_number": 30,
+  "question_type": "multiple-choice-single"
+}

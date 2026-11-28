@@ -1,0 +1,229 @@
+{
+  "passage_id": "PASSAGE-VOL06-04-RD03",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-04-RD03.json",
+  "title": "Petrol power: an eco-revolution?",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-04-RD03-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-027.json",
+          "question_id": "Q-VOL06-04-RD-027",
+          "numbers": [
+            27
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-027": "SLOT-VOL06-04-RD-027"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-028.json",
+          "question_id": "Q-VOL06-04-RD-028",
+          "numbers": [
+            28
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-028": "SLOT-VOL06-04-RD-028"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-029.json",
+          "question_id": "Q-VOL06-04-RD-029",
+          "numbers": [
+            29
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-029": "SLOT-VOL06-04-RD-029"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-030.json",
+          "question_id": "Q-VOL06-04-RD-030",
+          "numbers": [
+            30
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-030": "SLOT-VOL06-04-RD-030"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-04-RD03-G02.json",
+      "context": "Problems caused by urban workhorses\nIn cities, the large amounts of horse manure led to 31………………………. in the streets and was also linked to the spread of 32………………………. . In certain situations, the horses might even cause 33………………………. to passers-by. There were also the problems of noise and congestion caused by horse-drawn vehicles. In the countryside, there were problems too. The 34………………………. was damaged because of the need to provide 35………………………. for urban workhorses.",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-031.json",
+          "question_id": "Q-VOL06-04-RD-031",
+          "numbers": [
+            31
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-031": "SLOT-VOL06-04-RD-031"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-031": {
+              "end": 100,
+              "start": 88,
+              "token": "31………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-032.json",
+          "question_id": "Q-VOL06-04-RD-032",
+          "numbers": [
+            32
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-032": "SLOT-VOL06-04-RD-032"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-032": {
+              "end": 165,
+              "start": 153,
+              "token": "32………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-033.json",
+          "question_id": "Q-VOL06-04-RD-033",
+          "numbers": [
+            33
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-033": "SLOT-VOL06-04-RD-033"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-033": {
+              "end": 231,
+              "start": 219,
+              "token": "33………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-034.json",
+          "question_id": "Q-VOL06-04-RD-034",
+          "numbers": [
+            34
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-034": "SLOT-VOL06-04-RD-034"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-034": {
+              "end": 393,
+              "start": 381,
+              "token": "34………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-035.json",
+          "question_id": "Q-VOL06-04-RD-035",
+          "numbers": [
+            35
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-035": "SLOT-VOL06-04-RD-035"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-035": {
+              "end": 449,
+              "start": 437,
+              "token": "35………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "practice_slot_count": 9
+}

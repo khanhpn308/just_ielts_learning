@@ -1,0 +1,197 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e8236d239359af058d8e8ca64467291dc32ffb129b3608319f6bf3a743e748a6",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:4",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0003"
+  },
+  "applicable_prompts": [
+    "Describe a noisy place you have been to",
+    "Describe an activity you do regularly that you think is a waste of time",
+    "Describe a crowded place you went to",
+    "Describe a place where you don't like the music they play",
+    "Describe a long trip that you often take but do not like",
+    "Describe a boring place",
+    "A time when you were stuck in a traffic jam for a very long time"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-04",
+  "group_number": 4,
+  "matched_part2_ids": [
+    {
+      "card_number": 20,
+      "cue_prompt": "Describe a noisy place you have been to",
+      "matched_applicable_prompt": "Describe a noisy place you have been to",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-020"
+    },
+    {
+      "card_number": 22,
+      "cue_prompt": "Describe an activity you do regularly that you think is a waste of time",
+      "matched_applicable_prompt": "Describe an activity you do regularly that you think is a waste of time",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-022"
+    },
+    {
+      "card_number": 23,
+      "cue_prompt": "Describe a crowded place you went to",
+      "matched_applicable_prompt": "Describe a crowded place you went to",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-023"
+    },
+    {
+      "card_number": 26,
+      "cue_prompt": "Describe a place where you don't like the music they play",
+      "matched_applicable_prompt": "Describe a place where you don't like the music they play",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-026"
+    },
+    {
+      "card_number": 29,
+      "cue_prompt": "Describe a long trip that you often take but do not like.",
+      "matched_applicable_prompt": "Describe a long trip that you often take but do not like",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-029"
+    },
+    {
+      "card_number": 49,
+      "cue_prompt": "Describe a boring place",
+      "matched_applicable_prompt": "Describe a boring place",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-049"
+    },
+    {
+      "card_number": 54,
+      "cue_prompt": "A time when you were stuck in a traffic jam for a very long time",
+      "matched_applicable_prompt": "A time when you were stuck in a traffic jam for a very long time",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-054"
+    }
+  ],
+  "pages": [
+    3,
+    4
+  ],
+  "samples": [
+    {
+      "label": "Khu chợ đêm - Ồn ào, đông đúc, nhạc dở",
+      "pages": [
+        4
+      ],
+      "sample_code": "4.1",
+      "sample_transcript": "I am going to talk about a very crowded and noisy place I went to recently. It was a popular night market in my city. I went there with my friends last weekend to buy some clothes. However, the experience was quite frustrating. The market was packed with thousands of people, making it hard to even walk. Moreover, the shops were playing very loud, bad electronic music that gave me a terrible headache. I really didn't like the music because it was deafening and annoying. We couldn't even hear each other talking. Honestly, walking around that chaotic place felt like a total waste of time. We left after just 30 minutes. It was a very boring and exhausting evening, and I don't think I will ever go back there.",
+      "vocabulary": [
+        {
+          "expression": "Frustrating",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Gây bực mình, nản lòng",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Deafening",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Đinh tai nhức óc",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Waste of time",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Sự lãng phí thời gian",
+          "pages": [
+            4
+          ],
+          "pos": "n",
+          "sample_code": "4.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Exhausting",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Gây kiệt sức, mệt nhọc",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 129
+    },
+    {
+      "label": "Chuyến đi xe buýt dài - Kẹt xe, tẻ nhạt",
+      "pages": [
+        4
+      ],
+      "sample_code": "4.2",
+      "sample_transcript": "Let me tell you about a long trip that I usually take but really dislike. It is the bus trip from my city to my hometown. I have to take this trip every holiday to visit my grandparents. The distance is not too far, but I always get stuck in a terrible traffic jam. Last time, I was stuck on the highway for over 4 hours. Sitting in a small, crowded bus doing nothing is extremely monotonous. While waiting in the traffic jam, I tried to listen to music and sleep, but I couldn't because it was too noisy. I felt very tired and irritated. I think spending hours on a bus like that is a huge waste of time. I wish the government would improve the roads so that traveling would be more convenient.",
+      "vocabulary": [
+        {
+          "expression": "Traffic jam",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Kẹt xe",
+          "pages": [
+            4
+          ],
+          "pos": "n",
+          "sample_code": "4.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Monotonous",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Đơn điệu, tẻ nhạt",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Irritated",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Tức tối, cáu kỉnh",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Convenient",
+          "group_id": "SP-NB26PAIR-GRP-04",
+          "meaning_vi": "Tiện lợi, thuận tiện",
+          "pages": [
+            4
+          ],
+          "pos": "adj",
+          "sample_code": "4.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 135
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "TRẢI NGHIỆM & ĐỊA ĐIỂM TỒI TỆ"
+}

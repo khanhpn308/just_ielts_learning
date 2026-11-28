@@ -1,0 +1,548 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U062.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    132
+  ],
+  "exercises": [
+    {
+      "content": "as long as\n1 You can come to the party you don’t bring that awful friend of yours.\n2 emergency in the machine room, sound the alarm and notify\nthe supervisor at once.\n3 I hear from you, I’ll assume you are coming.\n4 A person may take the driving test again they have not already taken a test\nwithin the previous 14 days.\n5 I lent you my car, would that help?",
+      "exercise_id": "EX-EVU-B2-U062-62.1",
+      "exercise_number": "62.1",
+      "hidden_key": true,
+      "instructions": "Fill the gaps with a suitable word or phrase from A and B opposite.",
+      "physical_page": 132,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U062",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 Wherever she goes, she always takes that dog of hers.\nNo matter where she goes, she always takes that dog of hers.\n2 If anyone rings, I don’t want to speak to them, no matter who it is.\n3 No matter what I do, I always seem to do the wrong thing.\n4 It’ll probably have meat in it, whichever dish you choose. They don’t cater for\nvegetarians here.\n5 No matter how I do it, that recipe never seems to work.\n6 However hard you try, you’ll never be able to do it all on your own.",
+      "exercise_id": "EX-EVU-B2-U062-62.2",
+      "exercise_number": "62.2",
+      "hidden_key": true,
+      "instructions": "Change the sentences with -ever to no matter, and vice versa.",
+      "physical_page": 132,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U062",
+      "visual_dependency": false
+    },
+    {
+      "content": "EXAMPLE 1 You can have a passenger on a motorbike provided they wear a helmet. / Unless you wear a helmet,\nyou can't ride on a motorbike.\n1 2 3\n4 5 6",
+      "exercise_id": "EX-EVU-B2-U062-62.3",
+      "exercise_number": "62.3",
+      "hidden_key": true,
+      "instructions": "The pictures show conditions that must be met to do certain things. Make different sentences using words and phrases from the opposite page.",
+      "physical_page": 132,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U062",
+      "visual_dependency": true
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
+    ]
+  },
+  "language_functions": [],
+  "over_to_you": "What would your answers be to these questions?\n1 Are there any prerequisites for the job you do or would like to do in the future?\n2 Under what circumstances would you move from where you’re living at the moment?\n3 What are the normal entry requirements for university in your country?\n4 On what condition would you lend a friend your house/flat?",
+  "physical_pages": [
+    131,
+    132
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Words connecting sentence parts\nIn addition to if, there are several other words and phrases for expressing condition.\n1 You can’t come in unless you have a ticket. 2 You can borrow the bike on condition that\n[… if you do not have a ticket] you return it by five o’clock.\n3 In case of fire, dial 112. [When there is …; usually seen on notices; you can also say in the event of]\n4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as\nand less formal and not so strong as on condition that)\n5 Provided/Providing you don’t mind cats, you can stay with us. (providing (that) or provided (that) can\nalso be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and\nmore restricting than as/so long as)\n\nB Supposing ... and What if ...\nNote the use of supposing and what if (both usually found in spoken language) for possible situations in\nthe future. What if is more direct.\nMick: Ethan’s coming tomorrow. He’ll help us.\nAlice: Supposing / What if he doesn’t turn up - what shall we do then?\n\nC Conditions with -ever\nThe -ever su ix means ‘it does not matter which …’. The stress is normally on ever.\nWhat’s the best way to travel in your country?\nHowever you decide to travel in this country, it’ll cost you a lot of money.\nFor example, you’ll end up paying at least 70 euros, whichever means of\ntransport you take from the airport to the city centre - train or bus. Public\ntransport is expensive wherever you go here. Whoever wins the next\nelection should try to lower fares.\nThese sentences can also be expressed using no matter. Note the stress.\nNo matter how you decide to travel in this country, it will cost you a lot of money.\nNo matter who wins the next election, they should try to lower fares.\n\nD Some nouns which express condition\nCertain conditions must be met before the peace talks can begin. (rather formal)\nA good standard of English is a prerequisite /priːˈrekwɪzɪt/ for studying at a British university.\n[absolutely necessary; very formal] What are the entry requirements /rəˈkwaɪəmənts/ for doing\na diploma in Management at your college? [o icial conditions; rather formal] I would not move to\nLondon under any circumstances. (fairly formal)",
+    "register_notes": [
+      "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as",
+      "and less formal and not so strong as on condition that)",
+      "also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and",
+      "Note the use of supposing and what if (both usually found in spoken language) for possible situations in",
+      "Certain conditions must be met before the peace talks can begin. (rather formal)",
+      "[absolutely necessary; very formal] What are the entry requirements /rəˈkwaɪəmənts/ for doing",
+      "a diploma in Management at your college? [o icial conditions; rather formal] I would not move to",
+      "London under any circumstances. (fairly formal)"
+    ],
+    "sections": [
+      {
+        "content": "In addition to if, there are several other words and phrases for expressing condition.\n1 You can’t come in unless you have a ticket. 2 You can borrow the bike on condition that\n[… if you do not have a ticket] you return it by five o’clock.\n3 In case of fire, dial 112. [When there is …; usually seen on notices; you can also say in the event of]\n4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as\nand less formal and not so strong as on condition that)\n5 Provided/Providing you don’t mind cats, you can stay with us. (providing (that) or provided (that) can\nalso be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and\nmore restricting than as/so long as)",
+        "examples": [
+          "In addition to if, there are several other words and phrases for expressing condition.",
+          "[… if you do not have a ticket] you return it by five o’clock."
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as",
+          "and less formal and not so strong as on condition that)",
+          "also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and"
+        ],
+        "section_id": "A",
+        "semantic_distinctions": [
+          "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as",
+          "and less formal and not so strong as on condition that)",
+          "also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and"
+        ],
+        "title": "Words connecting sentence parts",
+        "usage_notes": [
+          {
+            "box_type": "Language help",
+            "raw_lines": [
+              "Don’t confuse in case of with in case. Take your umbrella in case it rains means ‘It isn’t",
+              "raining but it might rain.’"
+            ],
+            "text": "Don’t confuse in case of with in case. Take your umbrella in case it rains means ‘It isn’t raining but it might rain.’"
+          }
+        ],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "1 You can’t come in unless you have a ticket.",
+            "expression": "unless",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "2 You can borrow the bike on condition that you return it by five o’clock.",
+            "expression": "on condition that",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "3 In case of fire, dial 112. [When there is …; usually seen on notices; you can also say in the event of]",
+            "expression": "In case of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "3 In case of fire, dial 112. [When there is …; usually seen on notices; you can also say in the event of]",
+            "expression": "in the event of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "When there is …; usually seen on notices; you can also say in the event of",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as and less formal and not so strong as on condition that)",
+            "expression": "as/so long as",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as and less formal and not so strong as on condition that)",
+            "expression": "as long as",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as and less formal and not so strong as on condition that)",
+            "expression": "so long as",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "5 Provided/Providing you don’t mind cats, you can stay with us. (providing (that) or provided (that) can also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and more restricting than as/so long as)",
+            "expression": "Provided/Providing",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "5 Provided/Providing you don’t mind cats, you can stay with us. (providing (that) or provided (that) can also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and more restricting than as/so long as)",
+            "expression": "providing (that)",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "5 Provided/Providing you don’t mind cats, you can stay with us. (providing (that) or provided (that) can also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and more restricting than as/so long as)",
+            "expression": "provided (that)",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Note the use of supposing and what if (both usually found in spoken language) for possible situations in\nthe future. What if is more direct.\nMick: Ethan’s coming tomorrow. He’ll help us.\nAlice: Supposing / What if he doesn’t turn up - what shall we do then?",
+        "examples": [
+          "the future. What if is more direct.",
+          "Mick: Ethan’s coming tomorrow. He’ll help us.",
+          "Alice: Supposing / What if he doesn’t turn up - what shall we do then?"
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "Note the use of supposing and what if (both usually found in spoken language) for possible situations in"
+        ],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Supposing ... and What if ...",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Note the use of supposing and what if (both usually found in spoken language) for possible situations in the future. What if is more direct.",
+            "expression": "supposing",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "spoken"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "Note the use of supposing and what if (both usually found in spoken language) for possible situations in the future. What if is more direct.",
+            "expression": "what if",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "spoken"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "Mick: Ethan’s coming tomorrow. He’ll help us.",
+            "expression": "Mick",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "Ethan’s coming tomorrow. He’ll help us.",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "Alice: Supposing / What if he doesn’t turn up - what shall we do then?",
+            "expression": "Alice: Supposing / What if",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "The -ever su ix means ‘it does not matter which …’. The stress is normally on ever.\nWhat’s the best way to travel in your country?\nHowever you decide to travel in this country, it’ll cost you a lot of money.\nFor example, you’ll end up paying at least 70 euros, whichever means of\ntransport you take from the airport to the city centre - train or bus. Public\ntransport is expensive wherever you go here. Whoever wins the next\nelection should try to lower fares.\nThese sentences can also be expressed using no matter. Note the stress.\nNo matter how you decide to travel in this country, it will cost you a lot of money.\nNo matter who wins the next election, they should try to lower fares.",
+        "examples": [
+          "The -ever su ix means ‘it does not matter which …’. The stress is normally on ever.",
+          "What’s the best way to travel in your country?",
+          "However you decide to travel in this country, it’ll cost you a lot of money.",
+          "election should try to lower fares.",
+          "These sentences can also be expressed using no matter. Note the stress.",
+          "No matter how you decide to travel in this country, it will cost you a lot of money.",
+          "No matter who wins the next election, they should try to lower fares."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Conditions with -ever",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "The -ever su ix means ‘it does not matter which …’. The stress is normally on ever.",
+            "expression": "ever",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "These sentences can also be expressed using no matter. Note the stress.",
+            "expression": "no matter",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "box_type": "Common mistakes",
+            "raw_lines": [
+              "With the condition phrases in A, B and C the present tense is used in the conditional clause. Take a",
+              "jacket in case it gets cold later on. (NOT Take a jacket in case it will get cold later on.)"
+            ],
+            "text": "With the condition phrases in A, B and C the present tense is used in the conditional clause. Take a jacket in case it gets cold later on. (NOT Take a jacket in case it will get cold later on.)"
+          }
+        ]
+      },
+      {
+        "content": "Certain conditions must be met before the peace talks can begin. (rather formal)\nA good standard of English is a prerequisite /priːˈrekwɪzɪt/ for studying at a British university.\n[absolutely necessary; very formal] What are the entry requirements /rəˈkwaɪəmənts/ for doing\na diploma in Management at your college? [o icial conditions; rather formal] I would not move to\nLondon under any circumstances. (fairly formal)",
+        "examples": [
+          "A good standard of English is a prerequisite /priːˈrekwɪzɪt/ for studying at a British university."
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "Certain conditions must be met before the peace talks can begin. (rather formal)",
+          "[absolutely necessary; very formal] What are the entry requirements /rəˈkwaɪəmənts/ for doing",
+          "a diploma in Management at your college? [o icial conditions; rather formal] I would not move to",
+          "London under any circumstances. (fairly formal)"
+        ],
+        "section_id": "D",
+        "semantic_distinctions": [],
+        "title": "Some nouns which express condition",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Certain conditions must be met before the peace talks can begin. (rather formal)",
+            "expression": "conditions",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "A good standard of English is a prerequisite /priːˈrekwɪzɪt/ for studying at a British university.",
+            "expression": "prerequisite",
+            "footnote_ref": null,
+            "ipa": "/priːˈrekwɪzɪt/",
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "What are the entry requirements /rəˈkwaɪəmənts/ for doing",
+            "expression": "requirements",
+            "footnote_ref": null,
+            "ipa": "/rəˈkwaɪəmənts/",
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          },
+          {
+            "example": "London under any circumstances. (fairly formal)",
+            "expression": "under any circumstances",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 131,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U062"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [
+      "4 You can stay, as/so long as you don’t mind sleeping on the sofa. (as long as is less formal than so long as",
+      "and less formal and not so strong as on condition that)",
+      "also be used in examples 2 and 4; they are less formal and not so strong as on condition that but stronger and"
+    ],
+    "usage_notes": [
+      {
+        "box_type": "Language help",
+        "raw_lines": [
+          "Don’t confuse in case of with in case. Take your umbrella in case it rains means ‘It isn’t",
+          "raining but it might rain.’"
+        ],
+        "text": "Don’t confuse in case of with in case. Take your umbrella in case it rains means ‘It isn’t raining but it might rain.’"
+      }
+    ],
+    "warnings": [
+      {
+        "box_type": "Common mistakes",
+        "raw_lines": [
+          "With the condition phrases in A, B and C the present tense is used in the conditional clause. Take a",
+          "jacket in case it gets cold later on. (NOT Take a jacket in case it will get cold later on.)"
+        ],
+        "text": "With the condition phrases in A, B and C the present tense is used in the conditional clause. Take a jacket in case it gets cold later on. (NOT Take a jacket in case it will get cold later on.)"
+      }
+    ],
+    "word_families": []
+  },
+  "theory_pages": [
+    131
+  ],
+  "title": "Condition",
+  "topics": [
+    "crime_and_law",
+    "media_and_communication"
+  ],
+  "unit_key": "EVU-B2-U062",
+  "unit_number": 62,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

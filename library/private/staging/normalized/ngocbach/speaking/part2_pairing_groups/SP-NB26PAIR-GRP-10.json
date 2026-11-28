@@ -1,0 +1,189 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "0a7beffc713f9704a31314fd60b182705b85d22e9ddb79c7c6d324c73098d3f1",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:10",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0009"
+  },
+  "applicable_prompts": [
+    "Describe a time when you interviewed a famous person",
+    "Describe your least favourite movie",
+    "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+    "Describe a live sports event you watched and liked",
+    "A home that you like to visit but do not want to live in",
+    "Describe a friend's home you visited and liked but didn't want to live there"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-10",
+  "group_number": 10,
+  "matched_part2_ids": [
+    {
+      "card_number": 13,
+      "cue_prompt": "Describe a time when you interviewed a famous person",
+      "matched_applicable_prompt": "Describe a time when you interviewed a famous person",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-013"
+    },
+    {
+      "card_number": 15,
+      "cue_prompt": "Describe your least favourite movie",
+      "matched_applicable_prompt": "Describe your least favourite movie",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-015"
+    },
+    {
+      "card_number": 35,
+      "cue_prompt": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+      "matched_applicable_prompt": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-035"
+    },
+    {
+      "card_number": 42,
+      "cue_prompt": "Describe a live sports event you watched and liked",
+      "matched_applicable_prompt": "Describe a live sports event you watched and liked",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-042"
+    },
+    {
+      "card_number": 62,
+      "cue_prompt": "A home that you like to visit but do not want to live in",
+      "matched_applicable_prompt": "A home that you like to visit but do not want to live in",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-062"
+    },
+    {
+      "card_number": 66,
+      "cue_prompt": "Describe a friend's home you visited and liked but didn't want to live there",
+      "matched_applicable_prompt": "Describe a friend's home you visited and liked but didn't want to live there",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-066"
+    }
+  ],
+  "pages": [
+    9,
+    10
+  ],
+  "samples": [
+    {
+      "label": "Đến nhà bạn xem thể thao/phim - Nhà người khác, Thể thao trực tiếp",
+      "pages": [
+        10
+      ],
+      "sample_code": "10.1",
+      "sample_transcript": "I want to talk about a time I visited my friend's new house in the suburbs. It is a very big and beautiful home, but honestly, I wouldn't want to live there because it is too far from the city center and quite isolated. I went there last Sunday to watch a live football match on his big TV. The match was the final of the World Cup. It was incredibly thrilling to watch it live with my friends. We cheered loudly every time a goal was scored. After the match, we tried to watch a movie, but it turned out to be my least favorite movie ever because the plot was so boring. Despite the bad movie, watching the exciting sports event in his spacious house was a very memorable experience for me.",
+      "vocabulary": [
+        {
+          "expression": "Isolated",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Hẻo lánh, xa xôi",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Thrilling",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Kịch tính, hồi hộp",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Spacious",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Rộng rãi",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Memorable",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Đáng nhớ",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 134
+    },
+    {
+      "label": "Chờ tin nhắn & Xem phỏng vấn/Phim - Tin nhắn, Phỏng vấn, Phim dở",
+      "pages": [
+        10
+      ],
+      "sample_code": "10.2",
+      "sample_transcript": "I am going to talk about an experience when I sent a message to a friend and waited a long time for a reply. Last month, I texted my friend to invite him to watch a movie. He didn't reply for three days, which made me feel a bit anxious. When he finally replied, he apologized and said he was busy watching an interview of a famous actor. He invited me to watch it with him online. The interview was very inspiring, as the actor talked about his hard work. After that, we went to the cinema to watch a new action movie. Unfortunately, it was terrible and became my least favorite movie. The acting was bad and the story was confusing. Even though the movie was disappointing, I was still glad that my friend finally replied and we could catch up with each other.",
+      "vocabulary": [
+        {
+          "expression": "Anxious",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Sốt ruột, lo lắng",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Inspiring",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Truyền cảm hứng",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Disappointing",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Đáng thất vọng",
+          "pages": [
+            10
+          ],
+          "pos": "adj",
+          "sample_code": "10.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Catch up",
+          "group_id": "SP-NB26PAIR-GRP-10",
+          "meaning_vi": "Cập nhật tình hình, hàn huyên tâm sự",
+          "pages": [
+            10
+          ],
+          "pos": "v",
+          "sample_code": "10.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 145
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "CHUYẾN THĂM & GIẢI TRÍ"
+}

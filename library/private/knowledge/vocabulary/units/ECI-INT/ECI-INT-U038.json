@@ -1,0 +1,2085 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U038.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Society and institutions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-001",
+      "collocation_type": "collocational phrase",
+      "expression": "army goes into action",
+      "grammar_pattern": "multiword phrase",
+      "headword": "action",
+      "index_pdf_page": 162,
+      "normalized_expression": "army goes into action",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-002",
+      "collocation_type": "noun + noun / compound",
+      "expression": "peace activist",
+      "grammar_pattern": "n + n",
+      "headword": "action",
+      "index_pdf_page": 162,
+      "normalized_expression": "peace activist",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "peace activist   Peace activists around the world staged a series of massive demonstrations against the war."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-003",
+      "collocation_type": "verb + noun",
+      "expression": "negotiate a peace agreement",
+      "grammar_pattern": "v + np",
+      "headword": "agreement",
+      "index_pdf_page": 162,
+      "normalized_expression": "negotiate a peace agreement",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "negotiate a peace   It can be useful to invite a neutral country to help negotiate a peace agreement."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "neutral",
+      "register_tags": [
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-004",
+      "collocation_type": "adjective + noun",
+      "expression": "all-out war",
+      "grammar_pattern": "adj + n",
+      "headword": "all-out",
+      "index_pdf_page": 162,
+      "normalized_expression": "all-out war",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "At first there were just minor incidents but soon it developed into all-out war^2."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] a complete/total war"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-005",
+      "collocation_type": "verb + noun",
+      "expression": "join the army",
+      "grammar_pattern": "v + np",
+      "headword": "army",
+      "index_pdf_page": 163,
+      "normalized_expression": "join the army",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "When war broke out^1, my grandfather joined the army."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] suddenly started suddenly started"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "avert war",
+      "grammar_pattern": "n + n",
+      "headword": "avert",
+      "index_pdf_page": 163,
+      "normalized_expression": "avert war",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "battle rages",
+      "grammar_pattern": "n + n",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "battle rages",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-008",
+      "collocation_type": "adjective + noun",
+      "expression": "decisive battle",
+      "grammar_pattern": "adj + n",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "decisive battle",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "After several months, our army went into action in the first decisive battle of the war."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-009",
+      "collocation_type": "verb + noun",
+      "expression": "lose a battle",
+      "grammar_pattern": "v + np",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "lose a battle",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-010",
+      "collocation_type": "noun + noun / compound",
+      "expression": "running battle",
+      "grammar_pattern": "n + n",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "running battle",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "The police fought a running battle with football hooligans in the town centre."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-011",
+      "collocation_type": "noun + phrasal verb",
+      "expression": "war breaks out",
+      "grammar_pattern": "n + v + part",
+      "headword": "break into",
+      "index_pdf_page": 165,
+      "normalized_expression": "war breaks out",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-012",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "bring about peace",
+      "grammar_pattern": "v + prep + np",
+      "headword": "bring about",
+      "index_pdf_page": 165,
+      "normalized_expression": "bring about peace",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "bring about peace   It will be no easy task to bring about peace in the area."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-013",
+      "collocation_type": "verb + noun",
+      "expression": "call a ceasefire",
+      "grammar_pattern": "v + np",
+      "headword": "call",
+      "index_pdf_page": 165,
+      "normalized_expression": "call a ceasefire",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-014",
+      "collocation_type": "verb + noun",
+      "expression": "call a truce",
+      "grammar_pattern": "v + np",
+      "headword": "call",
+      "index_pdf_page": 165,
+      "normalized_expression": "call a truce",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "call a truce/ceasefire   Although a ceasefire has been called for the duration of the peace negotiations, hopes of its success are not high."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-015",
+      "collocation_type": "verb + noun",
+      "expression": "fight crime",
+      "grammar_pattern": "v + np",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "fight crime",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": [
+        "[Tip] Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-016",
+      "collocation_type": "collocational phrase",
+      "expression": "war on crime",
+      "grammar_pattern": "multiword phrase",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "war on crime",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": [
+        "[Tip] Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-017",
+      "collocation_type": "verb + noun",
+      "expression": "declare war",
+      "grammar_pattern": "v + np",
+      "headword": "declare",
+      "index_pdf_page": 169,
+      "normalized_expression": "declare war",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-018",
+      "collocation_type": "adjective + noun",
+      "expression": "fierce fighting",
+      "grammar_pattern": "adj + n",
+      "headword": "fierce",
+      "index_pdf_page": 173,
+      "normalized_expression": "fierce fighting",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "The government were sending troops to the south, where they expected fierce fighting."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "fight for life",
+      "grammar_pattern": "v + prep + np",
+      "headword": "fight",
+      "index_pdf_page": 173,
+      "normalized_expression": "fight for life",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "The President is fighting for his life tonight in the City hospital aft er a major operation."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-020",
+      "collocation_type": "verb + noun",
+      "expression": "fight a war",
+      "grammar_pattern": "v + np",
+      "headword": "fight",
+      "index_pdf_page": 173,
+      "normalized_expression": "fight a war",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": [
+        "[Tip] Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-021",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "put up a fight against",
+      "grammar_pattern": "v + prep + np",
+      "headword": "fight",
+      "index_pdf_page": 173,
+      "normalized_expression": "put up a fight against",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "The people of the village put up a heroic fight against the construction of the new motorway, but finally lost the battle."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-022",
+      "collocation_type": "verb + noun",
+      "expression": "open fire",
+      "grammar_pattern": "v + np",
+      "headword": "fire",
+      "index_pdf_page": 173,
+      "normalized_expression": "open fire",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "They saw him and opened fire^4 but he was able to escape."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] started shooting"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-023",
+      "collocation_type": "prepositional phrase",
+      "expression": "within firing range",
+      "grammar_pattern": "prep + np",
+      "headword": "fire",
+      "index_pdf_page": 173,
+      "normalized_expression": "within firing range",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "My grandfather has told me how terrified he was the first time he came within firing range^3 of the enemy."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] the distance within which the enemy could hit him by firing their guns"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-024",
+      "collocation_type": "noun + verb",
+      "expression": "peacekeeping forces",
+      "grammar_pattern": "n + v",
+      "headword": "football",
+      "index_pdf_page": 174,
+      "normalized_expression": "peacekeeping forces",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "My grandfather said he hated being involved in fighting the war and that the only armies we should have should be peacekeeping forces."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-025",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "go to war",
+      "grammar_pattern": "v + prep + np",
+      "headword": "go",
+      "index_pdf_page": 175,
+      "normalized_expression": "go to war",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "He didn’t want to go to war but he had no choice."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-026",
+      "collocation_type": "noun + of + noun",
+      "expression": "horrors of war",
+      "grammar_pattern": "n + of + n",
+      "headword": "horrors",
+      "index_pdf_page": 177,
+      "normalized_expression": "horrors of war",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "He can never forget the horrors of war, and he believes that we must do everything we can to avert^6 war in the future."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] prevent something bad from happening"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-027",
+      "collocation_type": "adjective + noun",
+      "expression": "minor incident",
+      "grammar_pattern": "adj + n",
+      "headword": "incessant",
+      "index_pdf_page": 178,
+      "normalized_expression": "minor incident",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "At first there were just minor incidents but soon it developed into all-out war^2."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] a complete/total war"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-028",
+      "collocation_type": "verb + noun",
+      "expression": "keep the peace",
+      "grammar_pattern": "v + np",
+      "headword": "keep",
+      "index_pdf_page": 178,
+      "normalized_expression": "keep the peace",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "keep the peace   Aft er the war was over, UN troops were sent into the troubled area to help keep the peace there."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-029",
+      "collocation_type": "adjective + noun",
+      "expression": "lasting peace",
+      "grammar_pattern": "adj + n",
+      "headword": "lasting",
+      "index_pdf_page": 179,
+      "normalized_expression": "lasting peace",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "lasting peace   Hopes for a lasting peace are, unfortunately, fading fast."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-030",
+      "collocation_type": "verb + noun",
+      "expression": "offer resistance",
+      "grammar_pattern": "v + np",
+      "headword": "offer",
+      "index_pdf_page": 182,
+      "normalized_expression": "offer resistance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "The bank robbers didn’t offer any resistance when the police surrounded them."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-031",
+      "collocation_type": "verb + noun",
+      "expression": "restore order",
+      "grammar_pattern": "v + np",
+      "headword": "option",
+      "index_pdf_page": 182,
+      "normalized_expression": "restore order",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "restore order   Soldiers were sent in to restore order aft er the uprising."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-032",
+      "collocation_type": "noun + noun / compound",
+      "expression": "peace treaty",
+      "grammar_pattern": "n + n",
+      "headword": "peace",
+      "index_pdf_page": 183,
+      "normalized_expression": "peace treaty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "sign a (peace) treaty   At the end of the war, all the countries involved signed a peace treaty in Paris."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-033",
+      "collocation_type": "noun + noun / compound",
+      "expression": "price war",
+      "grammar_pattern": "n + n",
+      "headword": "price",
+      "index_pdf_page": 184,
+      "normalized_expression": "price war",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "C",
+          "text": "Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": [
+        "[Tip] Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-034",
+      "collocation_type": "verb + noun",
+      "expression": "take prisoner",
+      "grammar_pattern": "v + np",
+      "headword": "prisoner",
+      "index_pdf_page": 184,
+      "normalized_expression": "take prisoner",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "A couple of his friends, though, were killed or taken prisoner."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-035",
+      "collocation_type": "verb + noun",
+      "expression": "sign a treaty",
+      "grammar_pattern": "v + np",
+      "headword": "sign",
+      "index_pdf_page": 188,
+      "normalized_expression": "sign a treaty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "sign a (peace) treaty   At the end of the war, all the countries involved signed a peace treaty in Paris."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-036",
+      "collocation_type": "collocational phrase",
+      "expression": "war broke out",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "war broke out",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "When war broke out^1, my grandfather joined the army."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] suddenly started suddenly started"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-037",
+      "collocation_type": "collocational phrase",
+      "expression": "War was declared",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "war was declared",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "War was declared on his 25th birthday."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-038",
+      "collocation_type": "collocational phrase",
+      "expression": "army went into action",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "army went into action",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "After several months, our army went into action in the first decisive battle of the war."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-039",
+      "collocation_type": "noun + noun / compound",
+      "expression": "battle raged",
+      "grammar_pattern": "n + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "battle raged",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "The battle raged^5 for several days."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] the battle was very violent"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U038-040",
+      "collocation_type": "collocational phrase",
+      "expression": "a ceasefire has been called",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "a ceasefire has been called",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "call a truce/ceasefire   Although a ceasefire has been called for the duration of the peace negotiations, hopes of its success are not high."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U038-38.1",
+        "exercise_number": "38.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U038-005",
+          "COL-ECI-INT-U038-006",
+          "COL-ECI-INT-U038-020",
+          "COL-ECI-INT-U038-022",
+          "COL-ECI-INT-U038-026",
+          "COL-ECI-INT-U038-039"
+        ],
+        "required_expressions": [
+          "join the army",
+          "avert war",
+          "fight a war",
+          "open fire",
+          "horrors of war",
+          "battle raged"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U038-005",
+            "evidence_source": "answer_key",
+            "expression": "join the army",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-006",
+            "evidence_source": "answer_key",
+            "expression": "avert war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-020",
+            "evidence_source": "answer_key",
+            "expression": "fight a war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-022",
+            "evidence_source": "answer_key",
+            "expression": "open fire",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-026",
+            "evidence_source": "answer_key",
+            "expression": "horrors of war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-039",
+            "evidence_source": "answer_key",
+            "expression": "battle raged",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U038"
+      },
+      "annotated_content": "go horrors join avert fight open rage\n1   The president said he is ready to   3   The army will continue to........................\n........................ to war against the enemy.   the war against the drug barons.\nHe said he had done everything\npossible to........................ war, but now   4\nthere was no alternative.   The president said that young\npersons who........................ the army\nmust expect to fight to defend their\n2   A two hour battle........................ in the   country. They would experience\nnorthern district today after troops   the........................ of war, but they must\n........................ fire on rebel positions.   be brave.",
+      "content": "go horrors join avert fight open rage\n1   The president said he is ready to   3   The army will continue to ........................\n........................ to war against the enemy.   the war against the drug barons.\nHe said he had done everything\npossible to ........................ war, but now   4\nthere was no alternative.   The president said that young\npersons who ........................ the army\nmust expect to fight to defend their\n2   A two hour battle ........................ in the   country. They would experience\nnorthern district today after troops   the ........................ of war, but they must\n........................ fire on rebel positions.   be brave.",
+      "exercise_id": "EX-ECI-INT-U038-38.1",
+      "exercise_number": "38.1",
+      "hidden_key": true,
+      "instructions": "Use a word from the box in the correct form to complete the extracts from news broadcasts.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U038-38.2",
+        "exercise_number": "38.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U038-002",
+          "COL-ECI-INT-U038-003",
+          "COL-ECI-INT-U038-004",
+          "COL-ECI-INT-U038-008",
+          "COL-ECI-INT-U038-012",
+          "COL-ECI-INT-U038-013",
+          "COL-ECI-INT-U038-017",
+          "COL-ECI-INT-U038-018",
+          "COL-ECI-INT-U038-020",
+          "COL-ECI-INT-U038-021",
+          "COL-ECI-INT-U038-023",
+          "COL-ECI-INT-U038-024",
+          "COL-ECI-INT-U038-027",
+          "COL-ECI-INT-U038-028",
+          "COL-ECI-INT-U038-029",
+          "COL-ECI-INT-U038-031",
+          "COL-ECI-INT-U038-032",
+          "COL-ECI-INT-U038-034",
+          "COL-ECI-INT-U038-035",
+          "COL-ECI-INT-U038-036",
+          "COL-ECI-INT-U038-037"
+        ],
+        "required_expressions": [
+          "peace activist",
+          "negotiate a peace agreement",
+          "all-out war",
+          "decisive battle",
+          "bring about peace",
+          "call a ceasefire",
+          "declare war",
+          "fierce fighting",
+          "fight a war",
+          "put up a fight against",
+          "within firing range",
+          "peacekeeping forces",
+          "minor incident",
+          "keep the peace",
+          "lasting peace",
+          "restore order",
+          "peace treaty",
+          "take prisoner",
+          "sign a treaty",
+          "war broke out",
+          "War was declared"
+        ],
+        "required_target_count": 21,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U038-002",
+            "evidence_source": "answer_key",
+            "expression": "peace activist",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-003",
+            "evidence_source": "answer_key",
+            "expression": "negotiate a peace agreement",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-004",
+            "evidence_source": "answer_key",
+            "expression": "all-out war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-008",
+            "evidence_source": "answer_key",
+            "expression": "decisive battle",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-012",
+            "evidence_source": "answer_key",
+            "expression": "bring about peace",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-013",
+            "evidence_source": "answer_key",
+            "expression": "call a ceasefire",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-017",
+            "evidence_source": "answer_key",
+            "expression": "declare war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-018",
+            "evidence_source": "answer_key",
+            "expression": "fierce fighting",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-020",
+            "evidence_source": "answer_key",
+            "expression": "fight a war",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-021",
+            "evidence_source": "answer_key",
+            "expression": "put up a fight against",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-023",
+            "evidence_source": "answer_key",
+            "expression": "within firing range",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-024",
+            "evidence_source": "answer_key",
+            "expression": "peacekeeping forces",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-027",
+            "evidence_source": "answer_key",
+            "expression": "minor incident",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-028",
+            "evidence_source": "answer_key",
+            "expression": "keep the peace",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-029",
+            "evidence_source": "answer_key",
+            "expression": "lasting peace",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-031",
+            "evidence_source": "answer_key",
+            "expression": "restore order",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-032",
+            "evidence_source": "answer_key",
+            "expression": "peace treaty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-034",
+            "evidence_source": "answer_key",
+            "expression": "take prisoner",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-035",
+            "evidence_source": "answer_key",
+            "expression": "sign a treaty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-036",
+            "evidence_source": "answer_key",
+            "expression": "war broke out",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-037",
+            "evidence_source": "answer_key",
+            "expression": "War was declared",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U038"
+      },
+      "annotated_content": "1 The war between the two countries (started) in 1983 after a dispute over territory in the northern\nprovince. At first there were just (small events) but it soon turned into (a full-scale war). The war\nended after (a battle which finally decided the course of events) in 1987.\n2 There was (very violent fighting) in the capital city yesterday. United Nations (forces who will maintain\npeace) are expected to enter the city as soon as (the armies say they will stop firing at each other).\n3 Forces sent in to (make the peace continue) in the troubled region of the island had to retreat after\nthey came (within the firing distance) of rebel artillery.\n4 The military forces today (officially stated that they were at war) against the guerillas.\n5 Armed troops were sent in to (bring order again) after the riots and violence of last week.\n6 Even though the two sides (put their names to a document officially stating that the war was at an\nend) last July, fighting has started again and hopes for (a peace which might continue for a long\ntime) are fading.\n7 As more of our soldiers were killed or (captured and put in prison), (people who were actively\npromoting peace) organised demonstrations against the unpopular war.\n8 Representatives of the two sides are meeting in Zurich in an attempt to (make peace) in the\ntroubled region. It is hoped that they will (have negotiations and agree the details for peace) which\nboth governments can accept.",
+      "content": "1 The war between the two countries (started) in 1983 after a dispute over territory in the northern\nprovince. At first there were just (small events) but it soon turned into (a full-scale war). The war\nended after (a battle which finally decided the course of events) in 1987.\n2 There was (very violent fighting) in the capital city yesterday. United Nations (forces who will maintain\npeace) are expected to enter the city as soon as (the armies say they will stop firing at each other).\n3 Forces sent in to (make the peace continue) in the troubled region of the island had to retreat after\nthey came (within the firing distance) of rebel artillery.\n4 The military forces today (officially stated that they were at war) against the guerillas.\n5 Armed troops were sent in to (bring order again) after the riots and violence of last week.\n6 Even though the two sides (put their names to a document officially stating that the war was at an\nend) last July, fighting has started again and hopes for (a peace which might continue for a long\ntime) are fading.\n7 As more of our soldiers were killed or (captured and put in prison), (people who were actively\npromoting peace) organised demonstrations against the unpopular war.\n8 Representatives of the two sides are meeting in Zurich in an attempt to (make peace) in the\ntroubled region. It is hoped that they will (have negotiations and agree the details for peace) which\nboth governments can accept.",
+      "exercise_id": "EX-ECI-INT-U038-38.2",
+      "exercise_number": "38.2",
+      "hidden_key": true,
+      "instructions": "Rewrite the sentences, replacing the words in brackets with collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U038-38.3",
+        "exercise_number": "38.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U038-010",
+          "COL-ECI-INT-U038-019",
+          "COL-ECI-INT-U038-021",
+          "COL-ECI-INT-U038-030"
+        ],
+        "required_expressions": [
+          "running battle",
+          "fight for life",
+          "put up a fight against",
+          "offer resistance"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U038-010",
+            "evidence_source": "answer_key",
+            "expression": "running battle",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-019",
+            "evidence_source": "answer_key",
+            "expression": "fight for life",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-021",
+            "evidence_source": "answer_key",
+            "expression": "put up a fight against",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U038-030",
+            "evidence_source": "answer_key",
+            "expression": "offer resistance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U038"
+      },
+      "annotated_content": "1 The police fought a walking battle with a group of violent demonstrators.\n2 I feel we are missing the battle to persuade the management to increase our salaries.\n3 The students made up a heroic fight against the plan to increase course fees.\n4 I was surprised that the Management Committee sent no resistance to our demands.\n5 A tiny baby with a rare heart condition is fighting her life in the General Hospital tonight.",
+      "content": "1 The police fought a walking battle with a group of violent demonstrators.\n2 I feel we are missing the battle to persuade the management to increase our salaries.\n3 The students made up a heroic fight against the plan to increase course fees.\n4 I was surprised that the Management Committee sent no resistance to our demands.\n5 A tiny baby with a rare heart condition is fighting her life in the General Hospital tonight.",
+      "exercise_id": "EX-ECI-INT-U038-38.3",
+      "exercise_number": "38.3",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U038-38.4",
+        "exercise_number": "38.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 85,
+        "prerequisite_confidence": "partial",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U038-009"
+        ],
+        "required_expressions": [
+          "lose a battle"
+        ],
+        "required_target_count": 1,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U038-009",
+            "evidence_source": "answer_key",
+            "expression": "lose a battle",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U038"
+      },
+      "annotated_content": "army soldier battle weapon to fight peace",
+      "content": "army soldier battle weapon to fight peace",
+      "exercise_id": "EX-ECI-INT-U038-38.4",
+      "exercise_number": "38.4",
+      "hidden_key": true,
+      "instructions": "Use your dictionary to find two more collocations for each of these words.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U038"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nLook at the International Peace and Security section of the United Nations website:\nhttp://www.un.org/en/sections/priorities/international-peace-and-security/index.html\nMake a note of any interesting collocations that you find there.",
+  "physical_pages": [
+    84,
+    85
+  ],
+  "printed_pages": [
+    80,
+    81
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "suddenly started suddenly started",
+      "2": "a complete/total war",
+      "3": "the distance within which the enemy could hit him by firing their guns",
+      "4": "started shooting",
+      "5": "the battle was very violent",
+      "6": "prevent something bad from happening"
+    },
+    "raw_text": "A  War\nWhen war broke out^1, my grandfather joined the army. War was declared on his 25th\nbirthday. He didn’t want to go to war but he had no choice. The government were\nsending troops to the south, where they expected fierce fighting. At first there were just\nminor incidents but soon it developed into all-out war^2. My grandfather has told me how\nterrified he was the first time he came within firing range^3 of the enemy. They saw him\nand opened fire^4 but he was able to escape. A couple of his friends, though, were killed\nor taken prisoner. After several months, our army went into action in the first decisive\nbattle of the war. The battle raged^5 for several days. My grandfather said he hated\nbeing involved in fighting the war and that the only armies we should have should be\npeacekeeping forces. He can never forget the horrors of war, and he believes\nthat we must do everything we can to avert^6 war in the future. I agree.\n\nB  Peace\ncollocation   example\nbring about peace   It will be no easy task to bring about peace in the area.\nnegotiate a peace   It can be useful to invite a neutral country to help negotiate a peace agreement.\nagreement\ncall a truce/ceasefire   Although a ceasefire has been called for the duration of the peace\nnegotiations, hopes of its success are not high.\nsign a (peace) treaty   At the end of the war, all the countries involved signed a peace treaty in Paris.\nlasting peace   Hopes for a lasting peace are, unfortunately, fading fast.\npeace activist   Peace activists around the world staged a series of massive demonstrations\nagainst the war.\nkeep the peace   Aft er the war was over, UN troops were sent into the troubled area to help\nkeep the peace there.\nrestore order   Soldiers were sent in to restore order aft er the uprising.\n\nC  War expressions in everyday language\nThe police fought a running battle with football hooligans in the town centre.\nThe people of the village put up a heroic fight against the construction of the new motorway, but\nfinally lost the battle.\nThe bank robbers didn’t offer any resistance when the police surrounded them.\nThe President is fighting for his life tonight in the City hospital aft er a major operation.\nTip\nSome collocations connected with war and military action are also used in a business or political\ncontext, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty.\n\nFootnotes:\n^1 suddenly started suddenly started\n^2 a complete/total war\n^3 the distance within which the enemy could hit him by firing their guns\n^4 started shooting\n^5 the battle was very violent\n^6 prevent something bad from happening",
+    "sections": [
+      {
+        "bold_spans": [
+          "war broke out",
+          "joined the army",
+          "War was declared",
+          "go to war",
+          "fierce fighting",
+          "minor incidents",
+          "all-out war",
+          "within firing range",
+          "opened fire",
+          "taken prisoner",
+          "army went into action",
+          "decisive",
+          "battle",
+          "battle raged",
+          "fighting the war",
+          "peacekeeping forces",
+          "the horrors of war",
+          "avert",
+          "war"
+        ],
+        "content": "When war broke out^1, my grandfather joined the army. War was declared on his 25th\nbirthday. He didn’t want to go to war but he had no choice. The government were\nsending troops to the south, where they expected fierce fighting. At first there were just\nminor incidents but soon it developed into all-out war^2. My grandfather has told me how\nterrified he was the first time he came within firing range^3 of the enemy. They saw him\nand opened fire^4 but he was able to escape. A couple of his friends, though, were killed\nor taken prisoner. After several months, our army went into action in the first decisive\nbattle of the war. The battle raged^5 for several days. My grandfather said he hated\nbeing involved in fighting the war and that the only armies we should have should be\npeacekeeping forces. He can never forget the horrors of war, and he believes\nthat we must do everything we can to avert^6 war in the future. I agree.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "War"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "bring about peace",
+          "negotiate a peace",
+          "agreement",
+          "a ceasefire has been called",
+          "signed a peace treaty",
+          "lasting peace",
+          "Peace activists",
+          "keep the peace",
+          "restore order"
+        ],
+        "content": "collocation   example\nbring about peace   It will be no easy task to bring about peace in the area.\nnegotiate a peace   It can be useful to invite a neutral country to help negotiate a peace agreement.\nagreement\ncall a truce/ceasefire   Although a ceasefire has been called for the duration of the peace\nnegotiations, hopes of its success are not high.\nsign a (peace) treaty   At the end of the war, all the countries involved signed a peace treaty in Paris.\nlasting peace   Hopes for a lasting peace are, unfortunately, fading fast.\npeace activist   Peace activists around the world staged a series of massive demonstrations\nagainst the war.\nkeep the peace   Aft er the war was over, UN troops were sent into the troubled area to help\nkeep the peace there.\nrestore order   Soldiers were sent in to restore order aft er the uprising.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Peace"
+      },
+      {
+        "bold_spans": [
+          "running battle",
+          "put up a heroic fight against",
+          "lost the battle",
+          "offer",
+          "resistance",
+          "fighting for his life",
+          "Tip",
+          "price war",
+          "war on crime",
+          "fight crime",
+          "fight a war"
+        ],
+        "content": "The police fought a running battle with football hooligans in the town centre.\nThe people of the village put up a heroic fight against the construction of the new motorway, but\nfinally lost the battle.\nThe bank robbers didn’t offer any resistance when the police surrounded them.\nThe President is fighting for his life tonight in the City hospital aft er a major operation.\nTip\nSome collocations connected with war and military action are also used in a business or political\ncontext, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "War expressions in everyday language"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "suddenly started suddenly started",
+      "2": "a complete/total war",
+      "3": "the distance within which the enemy could hit him by firing their guns",
+      "4": "started shooting",
+      "5": "the battle was very violent",
+      "6": "prevent something bad from happening"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Tip",
+        "section_id": "C",
+        "text": "Tip Some collocations connected with war and military action are also used in a business or political context, e.g. a price war, a war on crime, to fight crime, to fight a war against poverty."
+      }
+    ]
+  },
+  "title": "War and peace",
+  "toc_examples": [
+    "war breaks out",
+    "restore order",
+    "call a truce"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U038",
+  "unit_number": 38
+}

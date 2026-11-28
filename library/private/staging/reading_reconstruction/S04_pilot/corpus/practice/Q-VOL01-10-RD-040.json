@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ceb44d3631df8d494fa1fdd7ab3a90fa47f2941d053a3afe99528e5120308c9a",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1183, 2243, 6262, 2389], \"page\": 19}]",
+    "relative_path": "private/raw/VOL 1/TEST 10/test_10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-fb18a747804f",
+    "source_legacy_id": "SRC-016",
+    "source_sha256": "0d04e1d03851cb74bb011a89f65ea5ed2317061f3243d153b055a5bc2385e768",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-10-RD03-G03",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-10-RD03",
+  "prompt_text": "40. A feature of some modern marketing campaigns is that",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-10-RD-040",
+  "question_number": 40,
+  "question_type": "matching-sentence-endings"
+}

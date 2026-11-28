@@ -1,0 +1,113 @@
+{
+  "passage_id": "PASSAGE-VOL09-01-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL09-01-RD01.json",
+  "title": "The Baobabs of Madagascar",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL09-01-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-001.json",
+          "question_id": "Q-VOL09-01-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-001": "REF-PASSAGE-VOL09-01-RD01-SLOT-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-002.json",
+          "question_id": "Q-VOL09-01-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-002": "REF-PASSAGE-VOL09-01-RD01-SLOT-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-003.json",
+          "question_id": "Q-VOL09-01-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-003": "REF-PASSAGE-VOL09-01-RD01-SLOT-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-004.json",
+          "question_id": "Q-VOL09-01-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-004": "REF-PASSAGE-VOL09-01-RD01-SLOT-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-005.json",
+          "question_id": "Q-VOL09-01-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-005": "REF-PASSAGE-VOL09-01-RD01-SLOT-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL09-01-RD-006.json",
+          "question_id": "Q-VOL09-01-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL09-01-RD-006": "REF-PASSAGE-VOL09-01-RD01-SLOT-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "practice_slot_count": 6
+}
