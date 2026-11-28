@@ -1,0 +1,78 @@
+{
+  "topic_id": "academic_language",
+  "patterns": [
+    {
+      "pattern": "test empirically",
+      "item_id": "VOC-AUTH-ACA-001",
+      "expression": "empirically",
+      "meaning_vi": "một cách thực nghiệm / dựa trên quan sát và bằng chứng thực tế"
+    },
+    {
+      "pattern": "demonstrate empirically",
+      "item_id": "VOC-AUTH-ACA-001",
+      "expression": "empirically",
+      "meaning_vi": "một cách thực nghiệm / dựa trên quan sát và bằng chứng thực tế"
+    },
+    {
+      "pattern": "disparity between A and B",
+      "item_id": "VOC-AUTH-ACA-002",
+      "expression": "disparity",
+      "meaning_vi": "sự chênh lệch, bất bình đẳng rõ rệt"
+    },
+    {
+      "pattern": "widening disparity in sth",
+      "item_id": "VOC-AUTH-ACA-002",
+      "expression": "disparity",
+      "meaning_vi": "sự chênh lệch, bất bình đẳng rõ rệt"
+    },
+    {
+      "pattern": "exacerbate a problem",
+      "item_id": "VOC-AUTH-ACA-003",
+      "expression": "exacerbate",
+      "meaning_vi": "làm trầm trọng thêm (một vấn đề vốn đã xấu)"
+    },
+    {
+      "pattern": "exacerbate inequalities",
+      "item_id": "VOC-AUTH-ACA-003",
+      "expression": "exacerbate",
+      "meaning_vi": "làm trầm trọng thêm (một vấn đề vốn đã xấu)"
+    },
+    {
+      "pattern": "attain + target or level",
+      "item_id": "VOC-AUTH-ACA-004",
+      "expression": "attain",
+      "meaning_vi": "đạt tới mục tiêu hoặc mức độ"
+    },
+    {
+      "pattern": "bestow + honour or award + on + recipient",
+      "item_id": "VOC-AUTH-ACA-005",
+      "expression": "bestow on",
+      "meaning_vi": "trang trọng trao tặng cho ai"
+    },
+    {
+      "pattern": "demolish + structure",
+      "item_id": "VOC-AUTH-ACA-006",
+      "expression": "demolish",
+      "meaning_vi": "phá dỡ một công trình"
+    },
+    {
+      "pattern": "adjoining + place noun",
+      "item_id": "VOC-AUTH-ACA-007",
+      "expression": "adjoining",
+      "meaning_vi": "tiếp giáp trực tiếp"
+    },
+    {
+      "pattern": "the undersigned + verb",
+      "item_id": "VOC-AUTH-ACA-008",
+      "expression": "the undersigned",
+      "meaning_vi": "người ký tên dưới đây trong văn bản"
+    },
+    {
+      "pattern": "the aforementioned + previously mentioned noun",
+      "item_id": "VOC-AUTH-ACA-009",
+      "expression": "aforementioned",
+      "meaning_vi": "được nhắc đến ở trên trong văn bản"
+    }
+  ],
+  "example_file": "knowledge/vocabulary/topics/academic_language.json"
+}

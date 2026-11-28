@@ -1,0 +1,42 @@
+{
+  "topic_id": "environment_and_climate",
+  "patterns": [
+    {
+      "pattern": "mitigate the effects of sth",
+      "item_id": "VOC-AUTH-ENV-001",
+      "expression": "mitigate",
+      "meaning_vi": "giảm nhẹ, làm dịu bớt (tác động tiêu cực/thiệt hại)"
+    },
+    {
+      "pattern": "mitigate climate risks",
+      "item_id": "VOC-AUTH-ENV-001",
+      "expression": "mitigate",
+      "meaning_vi": "giảm nhẹ, làm dịu bớt (tác động tiêu cực/thiệt hại)"
+    },
+    {
+      "pattern": "reduce one's carbon footprint",
+      "item_id": "VOC-AUTH-ENV-002",
+      "expression": "carbon footprint",
+      "meaning_vi": "dấu chân carbon (tổng lượng khí thải nhà kính phát sinh)"
+    },
+    {
+      "pattern": "measure the carbon footprint of sth",
+      "item_id": "VOC-AUTH-ENV-002",
+      "expression": "carbon footprint",
+      "meaning_vi": "dấu chân carbon (tổng lượng khí thải nhà kính phát sinh)"
+    },
+    {
+      "pattern": "deplete finite resources",
+      "item_id": "VOC-AUTH-ENV-003",
+      "expression": "finite resources",
+      "meaning_vi": "tài nguyên hữu hạn (có giới hạn và có thể cạn kiệt)"
+    },
+    {
+      "pattern": "conserve finite resources",
+      "item_id": "VOC-AUTH-ENV-003",
+      "expression": "finite resources",
+      "meaning_vi": "tài nguyên hữu hạn (có giới hạn và có thể cạn kiệt)"
+    }
+  ],
+  "example_file": "knowledge/vocabulary/topics/environment_and_climate.json"
+}

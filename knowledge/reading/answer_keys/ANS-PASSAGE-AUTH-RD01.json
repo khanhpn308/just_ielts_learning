@@ -1,7 +1,7 @@
 {
   "question_set_id": "QSET-AUTH-RD01",
   "passage_id": "PASSAGE-AUTH-RD01",
-  "verification_status": "tutor_verified",
+  "verification_status": "tutor_authored_reference",
   "answers": {
     "Q-AUTH-RD01-001": {
       "number": 1,
@@ -100,5 +100,8 @@
       ],
       "explanation_vi": "Đoạn C dùng đúng cụm 'cooling nearby air through evapotranspiration' (1 từ, thỏa giới hạn NO MORE THAN TWO WORDS)."
     }
-  }
+  },
+  "answer_reference_label_vi": "Đáp án tham khảo tự biên soạn",
+  "official_answer_authority": false,
+  "band_conversion_authorized": false
 }

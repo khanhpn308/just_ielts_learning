@@ -1,0 +1,132 @@
+{
+  "topic_id": "education_and_learning",
+  "patterns": [
+    {
+      "pattern": "cram for an exam",
+      "item_id": "VOC-AUTH-EDU-001",
+      "expression": "cram",
+      "meaning_vi": "học nhồi nhét (học dồn dập trong thời gian ngắn trước kỳ thi)"
+    },
+    {
+      "pattern": "cram sth into sth",
+      "item_id": "VOC-AUTH-EDU-001",
+      "expression": "cram",
+      "meaning_vi": "học nhồi nhét (học dồn dập trong thời gian ngắn trước kỳ thi)"
+    },
+    {
+      "pattern": "learn by rote",
+      "item_id": "VOC-AUTH-EDU-002",
+      "expression": "rote learning",
+      "meaning_vi": "học vẹt (học thuộc lòng máy móc mà không hiểu bản chất)"
+    },
+    {
+      "pattern": "rely on rote learning",
+      "item_id": "VOC-AUTH-EDU-002",
+      "expression": "rote learning",
+      "meaning_vi": "học vẹt (học thuộc lòng máy móc mà không hiểu bản chất)"
+    },
+    {
+      "pattern": "acquire knowledge of sth",
+      "item_id": "VOC-AUTH-EDU-003",
+      "expression": "acquire knowledge",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức qua học tập và trải nghiệm"
+    },
+    {
+      "pattern": "acquire in-depth knowledge",
+      "item_id": "VOC-AUTH-EDU-003",
+      "expression": "acquire knowledge",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức qua học tập và trải nghiệm"
+    },
+    {
+      "pattern": "no prior knowledge is required",
+      "item_id": "VOC-AUTH-EDU-004",
+      "expression": "prior knowledge",
+      "meaning_vi": "kiến thức có trước / kiến thức nền tảng đã tích lũy"
+    },
+    {
+      "pattern": "build on prior knowledge",
+      "item_id": "VOC-AUTH-EDU-004",
+      "expression": "prior knowledge",
+      "meaning_vi": "kiến thức có trước / kiến thức nền tảng đã tích lũy"
+    },
+    {
+      "pattern": "on the curriculum",
+      "item_id": "VOC-AUTH-EDU-005",
+      "expression": "curriculum",
+      "meaning_vi": "chương trình giảng dạy / khung chương trình học"
+    },
+    {
+      "pattern": "in the curriculum",
+      "item_id": "VOC-AUTH-EDU-005",
+      "expression": "curriculum",
+      "meaning_vi": "chương trình giảng dạy / khung chương trình học"
+    },
+    {
+      "pattern": "compulsory for sb",
+      "item_id": "VOC-AUTH-EDU-006",
+      "expression": "compulsory",
+      "meaning_vi": "bắt buộc (theo luật định hoặc quy định)"
+    },
+    {
+      "pattern": "compulsory education",
+      "item_id": "VOC-AUTH-EDU-006",
+      "expression": "compulsory",
+      "meaning_vi": "bắt buộc (theo luật định hoặc quy định)"
+    },
+    {
+      "pattern": "vocational training",
+      "item_id": "VOC-AUTH-EDU-007",
+      "expression": "vocational",
+      "meaning_vi": "thuộc về học nghề / đào tạo kỹ năng nghề thực hành"
+    },
+    {
+      "pattern": "vocational qualification",
+      "item_id": "VOC-AUTH-EDU-007",
+      "expression": "vocational",
+      "meaning_vi": "thuộc về học nghề / đào tạo kỹ năng nghề thực hành"
+    },
+    {
+      "pattern": "based on continuous assessment",
+      "item_id": "VOC-AUTH-EDU-008",
+      "expression": "continuous assessment",
+      "meaning_vi": "đánh giá quá trình (chấm điểm liên tục qua bài tập suốt khóa học)"
+    },
+    {
+      "pattern": "system of continuous assessment",
+      "item_id": "VOC-AUTH-EDU-008",
+      "expression": "continuous assessment",
+      "meaning_vi": "đánh giá quá trình (chấm điểm liên tục qua bài tập suốt khóa học)"
+    },
+    {
+      "pattern": "secure a place at university",
+      "item_id": "VOC-AUTH-EDU-009",
+      "expression": "secure a place",
+      "meaning_vi": "giành được một suất trúng tuyển (vào đại học/chương trình học)"
+    },
+    {
+      "pattern": "secure a place on a course",
+      "item_id": "VOC-AUTH-EDU-009",
+      "expression": "secure a place",
+      "meaning_vi": "giành được một suất trúng tuyển (vào đại học/chương trình học)"
+    },
+    {
+      "pattern": "in higher education",
+      "item_id": "VOC-AUTH-EDU-010",
+      "expression": "higher education",
+      "meaning_vi": "giáo dục đại học và sau đại học (bậc cao đẳng, đại học)"
+    },
+    {
+      "pattern": "enter higher education",
+      "item_id": "VOC-AUTH-EDU-010",
+      "expression": "higher education",
+      "meaning_vi": "giáo dục đại học và sau đại học (bậc cao đẳng, đại học)"
+    },
+    {
+      "pattern": "pursue higher education",
+      "item_id": "VOC-AUTH-EDU-010",
+      "expression": "higher education",
+      "meaning_vi": "giáo dục đại học và sau đại học (bậc cao đẳng, đại học)"
+    }
+  ],
+  "example_file": "knowledge/vocabulary/topics/education_and_learning.json"
+}

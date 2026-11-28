@@ -1,360 +1,179 @@
 {
-  "generated_at": "2026-11-25T15:19:29.057849+00:00",
-  "summary_counts": {
-    "READY_FOR_EXPORT": 8,
-    "PARTIAL": 1,
-    "INDEX_ONLY": 1,
-    "BLOCKED": 2,
-    "EXCLUDED": 3
-  },
+  "release_version": "1.1.0",
+  "generated_at": "2026-11-28T15:11:29.511791+00:00",
   "items": [
     {
       "id": "principles",
-      "category": "methodology",
-      "source_location": "principles/",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_authored",
-      "provenance": "repo_authored",
-      "authorization": "authorized_repo_content",
+      "classification": "AVAILABLE",
+      "index_file": "principles/INDEX.md",
       "counts": {
-        "atomic_principles": 7,
-        "has_index": true,
-        "has_eight_golden_principles": true
-      },
-      "answer_keys": "not_applicable",
-      "reason": "Repository-authored methodology and atomic IELTS principles validated by build_principles_index.py."
+        "atomic_principles": 22
+      }
     },
     {
-      "id": "tutor_rules_and_templates",
-      "category": "runtime_rules",
-      "source_location": "AGENTS.md, .agents/skills/ielts-tutor/, progress/templates/",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_authored",
-      "provenance": "repo_authored",
-      "authorization": "authorized_repo_content",
+      "id": "tutor_rules",
+      "classification": "AVAILABLE",
+      "index_file": "indexes/request_router.json",
       "counts": {
-        "progress_templates": 3,
-        "taxonomy_topics": 20,
-        "language_functions": 14,
-        "tracks": 9
-      },
-      "answer_keys": "not_applicable",
-      "reason": "Adapted into cloud-native TUTOR.md, ROADMAP.md, rules/, and curriculum/ without local CLI/WSL dependencies."
+        "core_rule_files": 3
+      }
     },
     {
-      "id": "authorized_vocabulary",
-      "category": "vocabulary",
-      "source_location": "data/vocabulary/authorized_vocabulary.jsonl",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_enriched",
-      "provenance": "tutor_created_with_source_ref",
-      "authorization": "authorized_original",
-      "counts": {
-        "items": 20,
-        "exercises": 4,
-        "answer_keys": 4
-      },
-      "answer_keys": "separated_verified",
-      "reason": "Clean, deduplicated lexical entries with IPA, Vietnamese meaning, collocations, common mistakes, and separated answer keys."
-    },
-    {
-      "id": "authorized_collocations",
-      "category": "collocations",
-      "source_location": "data/collocations/authorized_collocations.jsonl",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_enriched",
-      "provenance": "tutor_created_with_source_ref",
-      "authorization": "authorized_original",
-      "counts": {
-        "items": 12,
-        "exercises": 2,
-        "answer_keys": 2
-      },
-      "answer_keys": "separated_verified",
-      "reason": "Verified collocation modules with usage warnings and aligned learner exercises separated from keys."
-    },
-    {
-      "id": "authorized_paraphrases",
-      "category": "paraphrases",
-      "source_location": "data/paraphrases/authorized_paraphrases.jsonl",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_enriched",
-      "provenance": "tutor_created_with_source_ref",
-      "authorization": "authorized_original",
-      "counts": {
-        "items": 10,
-        "exercises": 3,
-        "answer_keys": 3
-      },
-      "answer_keys": "separated_verified",
-      "reason": "Authorized paraphrase sets with register nuances and separated transformation answer keys."
-    },
-    {
-      "id": "authorized_reading",
-      "category": "reading",
-      "source_location": "data/questions/authorized_reading_*.json",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_authored",
-      "provenance": "tutor_created",
-      "authorization": "authorized_original",
+      "id": "reading",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/skills_index.json",
       "counts": {
         "passages": 1,
-        "question_sets": 1,
         "questions": 8,
-        "verified_keys": 8
-      },
-      "answer_keys": "separated_verified",
-      "reason": "Original IELTS Academic Reading passage with TFNG, Matching Information, and Completion questions separated from evidence-backed keys."
+        "separate_reference_files": 1
+      }
     },
     {
-      "id": "authorized_writing",
-      "category": "writing",
-      "source_location": "data/questions/authorized_writing_tasks.json",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_authored",
-      "provenance": "tutor_created",
-      "authorization": "authorized_original",
+      "id": "listening",
+      "classification": "STRATEGY_ONLY_AUDIO_UNAVAILABLE",
+      "index_file": "indexes/skills_index.json",
       "counts": {
-        "tasks": 2
-      },
-      "answer_keys": "criteria_rubric",
-      "reason": "Original Writing Task 1 data table and Task 2 prompt with band-descriptor evaluation checklists."
+        "guides": 1,
+        "audio": 0,
+        "tests": 0
+      }
     },
     {
-      "id": "authorized_speaking",
-      "category": "speaking",
-      "source_location": "data/questions/authorized_speaking_tasks.json",
-      "classification": "READY_FOR_EXPORT",
-      "content_depth": "semantically_authored",
-      "provenance": "tutor_created",
-      "authorization": "authorized_original",
+      "id": "writing",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/skills_index.json",
       "counts": {
-        "sets": 1
-      },
-      "answer_keys": "criteria_rubric",
-      "reason": "Original Speaking Part 1–3 set with Knowledge Transfer scaffolding and explicit text-only pronunciation boundary."
+        "tasks": 2,
+        "checklists": 1
+      }
     },
     {
-      "id": "private_vocab_kb_enrichment",
-      "category": "vocabulary_staging",
-      "source_location": "local_kb:vocabulary_jsonl_and_enriched_cache",
-      "classification": "PARTIAL",
-      "content_depth": "mixed_enriched_and_noisy_candidates",
-      "provenance": "authoritative_textbook + tutor_agent",
-      "authorization": "private_mixed",
+      "id": "speaking",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/skills_index.json",
       "counts": {
-        "total_records": 19,
-        "defect_records": 2,
-        "enriched_unit_files": 2
-      },
-      "answer_keys": "partial_separated",
-      "reason": "Only 2/433 unit files have enriched caches; raw KB contains 5 EVU-ADV-U101 items with 'knock down' extraction noise and 1 duplicate ECI-INT-U030 entry. Clean authorized records exported via data/."
+        "sets": 1,
+        "parts_per_set": 3,
+        "checklists": 1
+      }
     },
     {
-      "id": "textbook_scanned_index_only_units",
-      "category": "vocabulary_books",
-      "source_location": "local_kb:unit_index (IVU-60 U003-U025, IVU-65 U001-U004 & U006-U025)",
-      "classification": "INDEX_ONLY",
-      "content_depth": "metadata_index_only",
-      "provenance": "Cambridge Vocabulary for IELTS (Pauline Cullen)",
-      "authorization": "private_copyrighted",
+      "id": "vocabulary",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/vocabulary_index.json",
       "counts": {
-        "index_only_units": 47
-      },
-      "answer_keys": "not_extracted",
-      "reason": "47 scanned units exist only as bibliographic entries in unit_index.json (not OCR-parsed on disk); never reported as available learning units."
+        "topics": 4,
+        "items": 26,
+        "exercises": 5,
+        "exercise_files": 4,
+        "separate_key_files": 4
+      }
     },
     {
-      "id": "private_normalized_reading_vol06",
-      "category": "reading_staging",
-      "source_location": "local_normalized_staging:VOL06-05,VOL06-06",
-      "classification": "BLOCKED",
-      "content_depth": "structurally_parsed_unverified",
-      "provenance": "VOL 6 Academic Reading DOCX (SRC-138)",
-      "authorization": "private_copyrighted",
+      "id": "collocations",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/collocations_index.json",
       "counts": {
-        "tests": 2,
-        "passages": 2,
-        "answers": 26,
-        "missing_keys": 9
-      },
-      "answer_keys": "unverified_and_missing",
-      "reason": "Blocked by UNVERIFIED_ANSWER_KEYS (9/26 missing_key), review_required status, and publication_permission=private_copyrighted; also EXCLUDED from cloud export."
+        "topics": 4,
+        "items": 12,
+        "exercises": 2,
+        "exercise_files": 2,
+        "separate_key_files": 2
+      }
     },
     {
-      "id": "private_normalized_listening_vol01",
-      "category": "listening_staging",
-      "source_location": "local_normalized_staging:VOL01-01,VOL01-02",
-      "classification": "BLOCKED",
-      "content_depth": "structurally_parsed_missing_audio",
-      "provenance": "VOL 1 Listening Test 1-2 (SRC-011)",
-      "authorization": "private_copyrighted",
+      "id": "paraphrases",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/paraphrases_index.json",
       "counts": {
-        "tests": 2,
-        "questions": 80,
-        "audio_assets": 8
-      },
-      "answer_keys": "unverified",
-      "reason": "Blocked by AUDIO_SOURCE_MISSING, UNVERIFIED_ANSWER_KEYS, MISSING_PERSISTED_REVIEW_RECORD, and publication_permission=private_copyrighted; also EXCLUDED from cloud export."
+        "topics": 6,
+        "items": 10,
+        "exercises": 3,
+        "exercise_files": 3,
+        "separate_key_files": 3
+      }
     },
     {
-      "id": "copyrighted_verbatim_textbook_units",
-      "category": "vocabulary_books",
-      "source_location": "local_raw_and_kb:vocabulary_books_and_parsed_units",
-      "classification": "EXCLUDED",
-      "content_depth": "structurally_parsed_verbatim_copyrighted",
-      "provenance": "Cambridge University Press & ngocbach.com",
-      "authorization": "private_copyrighted",
+      "id": "grammar",
+      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
+      "index_file": "indexes/grammar_index.json",
       "counts": {
-        "raw_pdfs": 8,
-        "parsed_unit_files": 386
-      },
-      "answer_keys": "extracted_local_only_excluded",
-      "reason": "Verbatim commercial textbook pages and answer keys excluded from cloud storage because private GitHub visibility does not grant copyright redistribution rights."
-    },
-    {
-      "id": "copyrighted_raw_exam_and_ngocbach_pdfs",
-      "category": "raw_exams_and_handbooks",
-      "source_location": "local_raw:VOL_1_to_9_and_NGOCBACH_2026",
-      "classification": "EXCLUDED",
-      "content_depth": "raw_binary_unverified",
-      "provenance": "Commercial exam papers & NgocBach 2026 PDFs",
-      "authorization": "private_copyrighted",
-      "counts": {
-        "vol_directories": 9,
-        "ngocbach_pdfs": 7
-      },
-      "answer_keys": "excluded",
-      "reason": "Unlicensed/commercial raw PDFs, DOCXs, and MP3s excluded from cloud release."
-    },
-    {
-      "id": "development_runtime_and_private_logs",
-      "category": "dev_and_private",
-      "source_location": "local_dev_runtime_and_private_logs",
-      "classification": "EXCLUDED",
-      "content_depth": "runtime_artifacts",
-      "provenance": "local_environment",
-      "authorization": "excluded_private_runtime",
-      "counts": {
-        "has_private_progress": false,
-        "has_sqlite_dbs": true
-      },
-      "answer_keys": "not_applicable",
-      "reason": "Local databases, Python environment, internal reports, and private learner logs are never exported."
+        "topics": 4,
+        "patterns": 47
+      }
     }
   ],
-  "textbooks": {
-    "IVU-60": {
-      "source_id": "IVU-60",
-      "title": "Cambridge Vocabulary for IELTS with answers (Band 6.0)",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 25,
-      "structurally_parsed_units": 2,
-      "index_only_units": 23,
-      "units_with_answer_keys": 2,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 0,
-      "development_status": "PARTIAL",
-      "export_classification": "EXCLUDED",
-      "note": "2/25 units OCR-parsed locally; 23 units are INDEX_ONLY (scanned PDF). Parsed textbook text is EXCLUDED from cloud export due to commercial copyright."
+  "summary_counts": {
+    "AVAILABLE": 2,
+    "AVAILABLE_ORIGINAL_PRACTICE": 7,
+    "STRATEGY_ONLY_AUDIO_UNAVAILABLE": 1
+  },
+  "curriculum_catalog": {
+    "classification": "BIBLIOGRAPHIC_ONLY",
+    "index_file": "curriculum/catalog_units.json",
+    "records": 444,
+    "sources": 8,
+    "topics": 20,
+    "tracks": 9,
+    "actual_textbook_lessons": 0,
+    "independent_unit_supplements": 1,
+    "record_status_counts": {
+      "EXCLUDED_COPYRIGHT": 444
+    }
+  },
+  "excluded_local_material": {
+    "reading": {
+      "policy_source": "S05 final acceptance and S06 GitHub sync policy",
+      "local_verdict": "PASS_FOR_PRIVATE_PROVISIONAL_USE",
+      "local_release_id": "S03D-20261128-r01",
+      "publication_authorized": false,
+      "approved_locks": 0,
+      "official_s04_scope": 0,
+      "exported_passages": 0,
+      "exported_questions": 0,
+      "exported_keys": 0,
+      "excluded_local_counts": {
+        "private_provisional_passages": 101,
+        "private_provisional_practice_slots": 1238,
+        "held_passages": 10,
+        "withheld_slots": 229,
+        "quarantined_orphan_keys": 438,
+        "unverified_self_check_slots": 598,
+        "grading_disabled_practice_slots": 640
+      },
+      "provisional_answer_reference_label_vi": "Khóa tham khảo chưa xác minh",
+      "automatic_grading": false,
+      "diagnostic_grading": false,
+      "official_answer_authority": false,
+      "band_conversion_authorized": false,
+      "governance_flags": [
+        "INDEPENDENT_BATCH_REVIEW_SKIPPED",
+        "PUBLICATION_AUTHORIZATION_NOT_ESTABLISHED",
+        "CHATGPT_PROJECT_E2E_NOT_EXECUTED",
+        "RUNTIME_CONTAINMENT_NOT_ENFORCED"
+      ],
+      "notice_file": "knowledge/reading/unavailable_catalog.md"
     },
-    "IVU-65": {
-      "source_id": "IVU-65",
-      "title": "Cambridge Vocabulary for IELTS Advanced with answers (Band 6.5 and above)",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 25,
-      "structurally_parsed_units": 1,
-      "index_only_units": 24,
-      "units_with_answer_keys": 1,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 0,
-      "development_status": "PARTIAL",
-      "export_classification": "EXCLUDED",
-      "note": "1/25 units OCR-parsed locally; 24 units are INDEX_ONLY (scanned PDF). Parsed textbook text is EXCLUDED from cloud export due to commercial copyright."
+    "non_reading": {
+      "policy_source": "S06 active runtime index metadata for local records only",
+      "listening_tests": 76,
+      "listening_question_records": 1560,
+      "listening_key_records": 1200,
+      "writing_records": 99,
+      "speaking_records": 188,
+      "cloud_material_files_from_these_indexes": 0,
+      "distribution_status": "PRIVATE_LOCAL_ONLY"
     },
-    "EVU-B2": {
-      "source_id": "EVU-B2",
-      "title": "English Vocabulary in Use Upper-intermediate",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 101,
-      "structurally_parsed_units": 101,
-      "index_only_units": 0,
-      "units_with_answer_keys": 101,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 0,
-      "development_status": "STRUCTURALLY_PARSED",
-      "export_classification": "EXCLUDED",
-      "note": "101/101 units structurally parsed (101 with extracted answer keys, 0 semantically enriched files). Verbatim textbook pages EXCLUDED from cloud export due to publisher copyright without redistribution authorization."
-    },
-    "EVU-ADV": {
-      "source_id": "EVU-ADV",
-      "title": "English Vocabulary in Use Advanced",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 101,
-      "structurally_parsed_units": 101,
-      "index_only_units": 0,
-      "units_with_answer_keys": 101,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 1,
-      "development_status": "STRUCTURALLY_PARSED",
-      "export_classification": "EXCLUDED",
-      "note": "101/101 units structurally parsed (101 with extracted answer keys, 1 semantically enriched files). Verbatim textbook pages EXCLUDED from cloud export due to publisher copyright without redistribution authorization."
-    },
-    "ECI-INT": {
-      "source_id": "ECI-INT",
-      "title": "English Collocations in Use Intermediate",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 60,
-      "structurally_parsed_units": 60,
-      "index_only_units": 0,
-      "units_with_answer_keys": 59,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 1,
-      "development_status": "STRUCTURALLY_PARSED",
-      "export_classification": "EXCLUDED",
-      "note": "60/60 units structurally parsed (59 with extracted answer keys, 1 semantically enriched files). Verbatim textbook pages EXCLUDED from cloud export due to publisher copyright without redistribution authorization."
-    },
-    "ECI-ADV": {
-      "source_id": "ECI-ADV",
-      "title": "English Collocations in Use Advanced",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 60,
-      "structurally_parsed_units": 60,
-      "index_only_units": 0,
-      "units_with_answer_keys": 60,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 0,
-      "development_status": "STRUCTURALLY_PARSED",
-      "export_classification": "EXCLUDED",
-      "note": "60/60 units structurally parsed (60 with extracted answer keys, 0 semantically enriched files). Verbatim textbook pages EXCLUDED from cloud export due to publisher copyright without redistribution authorization."
-    },
-    "AVU": {
-      "source_id": "AVU",
-      "title": "Academic Vocabulary in Use",
-      "publisher": "Cambridge University Press",
-      "indexed_units": 51,
-      "structurally_parsed_units": 51,
-      "index_only_units": 0,
-      "units_with_answer_keys": 51,
-      "units_empty_theory": 0,
-      "semantically_enriched_units": 0,
-      "development_status": "STRUCTURALLY_PARSED",
-      "export_classification": "EXCLUDED",
-      "note": "51/51 units structurally parsed (51 with extracted answer keys, 0 semantically enriched files). Verbatim textbook pages EXCLUDED from cloud export due to publisher copyright without redistribution authorization."
-    },
-    "NB-PARA": {
-      "source_id": "NB-PARA",
-      "title": "How to Paraphrase in the IELTS Test (Sách Hướng Dẫn Paraphrase Trong IELTS Test)",
-      "publisher": "ngocbach.com",
-      "indexed_units": 10,
-      "structurally_parsed_units": 10,
-      "index_only_units": 0,
-      "units_with_answer_keys": 0,
-      "units_empty_theory": 10,
-      "semantically_enriched_units": 0,
-      "development_status": "PARTIAL",
-      "export_classification": "EXCLUDED",
-      "note": "10/10 sections on disk, but theory=null, exercises=0, answer_key=null, and paraphrase_groups contain split noise. Verbatim text EXCLUDED from cloud export due to commercial copyright."
+    "vocabulary_knowledge_base": {
+      "textbook_unit_bodies_excluded": 444,
+      "private_bank_records_not_exported_as_records": {
+        "vocabulary": 10792,
+        "collocations": 4464,
+        "paraphrases": 235,
+        "word_patterns": 704
+      },
+      "distribution_status": "PRIVATE_LOCAL_ONLY_OR_UNCONFIRMED",
+      "independent_explanations_and_usage_patterns_exported": true
     }
   }
 }

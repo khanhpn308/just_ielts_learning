@@ -12,21 +12,27 @@
       "vocabulary_index": "indexes/vocabulary_index.json",
       "topics": "curriculum/topics.json",
       "progress_journal": "progress/vocabulary.jsonl",
-      "progress_curriculum": "progress/curriculum.json"
+      "progress_curriculum": "progress/curriculum.json",
+      "resume_protocol": "rules/github-progress-sync.md",
+      "catalog": "curriculum/catalog_units.json",
+      "default_topic": "education_and_learning"
     },
     "LEARN_COLLOCATION": {
       "collocations_index": "indexes/collocations_index.json",
-      "topics": "curriculum/topics.json"
+      "topics": "curriculum/topics.json",
+      "default_topic": "work_and_careers"
     },
     "LEARN_PARAPHRASE": {
       "paraphrases_index": "indexes/paraphrases_index.json",
-      "topics": "curriculum/topics.json"
+      "topics": "curriculum/topics.json",
+      "default_topic": "education_and_learning"
     },
     "VIEW_PROGRESS": {
       "curriculum_state": "progress/curriculum.json",
       "vocabulary_journal": "progress/vocabulary.jsonl",
       "sessions_dir": "progress/sessions/README.md",
-      "errors_dir": "progress/errors/README.md"
+      "errors_dir": "progress/errors/README.md",
+      "resume_protocol": "rules/github-progress-sync.md"
     },
     "VIEW_ROADMAP": {
       "roadmap": "ROADMAP.md",
@@ -43,7 +49,123 @@
         "session": "progress/templates/session.md",
         "error": "progress/templates/error.md",
         "weekly_review": "progress/templates/weekly-review.md"
+      },
+      "destination": "private_chatgpt_project",
+      "github_write": false
+    },
+    "LEARN_TOPIC": {
+      "topics": "curriculum/topics.json",
+      "module_indexes": [
+        "indexes/vocabulary_index.json",
+        "indexes/collocations_index.json",
+        "indexes/paraphrases_index.json"
+      ],
+      "topic_aliases": {
+        "Environment": "environment_and_climate"
       }
+    },
+    "LEARN_TEXTBOOK_UNIT": {
+      "catalog": "curriculum/catalog_units.json",
+      "topics": "curriculum/topics.json"
+    },
+    "LEARN_GRAMMAR": {
+      "grammar_index": "indexes/grammar_index.json",
+      "default_topic": "academic_language"
+    },
+    "RESUME": {
+      "protocol": "rules/github-progress-sync.md",
+      "curriculum_state": "progress/curriculum.json",
+      "vocabulary_journal": "progress/vocabulary.jsonl",
+      "fallback": "ROADMAP.md"
+    },
+    "SUBMIT_ANSWERS": {
+      "skills": "indexes/skills_index.json",
+      "principles_index": "principles/INDEX.md",
+      "read_key": "only_after_submission_or_solution_request"
+    },
+    "REVIEW_DUE_VOCABULARY": {
+      "legacy_journal": "progress/vocabulary.jsonl",
+      "rules": "rules/pedagogy-and-srs.md",
+      "protocol": "rules/github-progress-sync.md"
+    },
+    "FLUENCY_ROUTINE": {
+      "principles_index": "principles/INDEX.md",
+      "skills": "indexes/skills_index.json"
+    }
+  },
+  "release_version": "1.1.0",
+  "routing_rules": "rules/intent-routing.md",
+  "commands": {
+    "Học từ vựng": {
+      "intent": "LEARN_VOCABULARY"
+    },
+    "Học collocation": {
+      "intent": "LEARN_COLLOCATION"
+    },
+    "Học paraphrase": {
+      "intent": "LEARN_PARAPHRASE"
+    },
+    "Học theo chủ đề Environment": {
+      "intent": "LEARN_TOPIC",
+      "topic_id": "environment_and_climate"
+    },
+    "Học EVU-B2 Unit 1": {
+      "intent": "LEARN_TEXTBOOK_UNIT",
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U001"
+    },
+    "Học EVU-ADV Unit 101": {
+      "intent": "LEARN_TEXTBOOK_UNIT",
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U101"
+    },
+    "Học ngữ pháp": {
+      "intent": "LEARN_GRAMMAR"
+    },
+    "Luyện Reading": {
+      "intent": "START_PRACTICE",
+      "skill": "reading"
+    },
+    "Luyện Listening": {
+      "intent": "START_PRACTICE",
+      "skill": "listening"
+    },
+    "Luyện Writing": {
+      "intent": "START_PRACTICE",
+      "skill": "writing",
+      "part": "task-2"
+    },
+    "Luyện Speaking": {
+      "intent": "START_PRACTICE",
+      "skill": "speaking",
+      "part": "part-1"
+    },
+    "Xem lộ trình": {
+      "intent": "VIEW_ROADMAP"
+    },
+    "Xem tiến độ": {
+      "intent": "VIEW_PROGRESS"
+    },
+    "Tiếp tục học": {
+      "intent": "RESUME"
+    },
+    "Lưu kết quả buổi học": {
+      "intent": "SAVE_PROGRESS"
+    },
+    "Nộp đáp án": {
+      "intent": "SUBMIT_ANSWERS"
+    },
+    "Giải thích câu": {
+      "intent": "REVIEW_ERRORS"
+    },
+    "Ôn từ vựng hôm nay": {
+      "intent": "REVIEW_DUE_VOCABULARY"
+    },
+    "Xem lịch học IELTS": {
+      "intent": "FLUENCY_ROUTINE"
+    },
+    "Luyện Speaking 4/3/2": {
+      "intent": "FLUENCY_ROUTINE"
     }
   }
 }

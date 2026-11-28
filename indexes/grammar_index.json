@@ -1,0 +1,21 @@
+{
+  "publication_scope": "patterns_from_authorized_lessons",
+  "topics": {
+    "academic_language": {
+      "material_file": "knowledge/grammar/topics/academic_language.json",
+      "pattern_count": 12
+    },
+    "education_and_learning": {
+      "material_file": "knowledge/grammar/topics/education_and_learning.json",
+      "pattern_count": 21
+    },
+    "environment_and_climate": {
+      "material_file": "knowledge/grammar/topics/environment_and_climate.json",
+      "pattern_count": 6
+    },
+    "work_and_careers": {
+      "material_file": "knowledge/grammar/topics/work_and_careers.json",
+      "pattern_count": 8
+    }
+  }
+}

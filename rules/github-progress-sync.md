@@ -1,25 +1,17 @@
-# GitHub Progress Persistence Protocol (Read / Merge / Conflict-Safe Write)
+# Tiếp tục và lưu tiến độ trong Project
 
-Repository `just_ielts_learning` lưu trữ trạng thái học tập chính thức tại thư mục `progress/`:
-- `progress/curriculum.json` — vị trí hiện tại trên các lộ trình, danh sách bài đã xong, `unfinished_lesson`.
-- `progress/vocabulary.jsonl` — nhật ký từ vựng cá nhân (Level 0–3, Stage 0–5).
-- `progress/sessions/SESSION-YYYYMMDD-XXX.md` — nhật ký phiên học (tùy chọn theo mẫu `progress/templates/session.md`).
-- `progress/errors/ERR-YYYYMMDD-XXX.md` — nhật ký lỗi sai gắn Principle ID (tùy chọn theo mẫu `progress/templates/error.md`).
+GitHub cung cấp tài liệu đọc và các bản ghi tiến độ cũ. Giữ nguyên `progress/curriculum.json`, `progress/vocabulary.jsonl`, các phiên, lỗi và review đã có trên remote. Lưu dữ liệu học mới trong ChatGPT Project riêng tư. Khi Project được chia sẻ, giữ bản ghi cá nhân trong một Project riêng tư.
 
-## Quy trình bắt buộc trước mỗi lần cập nhật tiến độ
+## Đọc trạng thái
 
-1. **Xác nhận sự đồng ý (Consent Gate):**
-   - Chỉ ghi khi người học xác nhận đồng ý (ví dụ trả lời *"Có, lưu giúp tôi"* hoặc gõ *"Lưu kết quả buổi học"*).
-   - Tuyệt đối không tạo phiên học giả hoặc ghi trước kết quả khi người học chưa thực hiện.
-2. **Đọc lại bản mới nhất & Blob SHA (Fresh Read + SHA Check):**
-   - Gọi thao tác đọc GitHub để lấy nội dung mới nhất và `sha` của file mục tiêu (`progress/vocabulary.jsonl`, `progress/curriculum.json`).
-3. **Hợp nhất có chọn lọc (Selective Merge):**
-   - Với `progress/vocabulary.jsonl`: phân tích toàn bộ các dòng hiện có; **chỉ upsert** các `entry_key` vừa thực sự học/kiểm tra trong batch được duyệt; giữ nguyên `first_studied_date`, lịch sử `errors`, `sources`, và toàn bộ các dòng của từ khác.
-   - Với `progress/curriculum.json`: chỉ cập nhật các trường thuộc track/unit/unfinished_lesson vừa hoàn thành; bảo toàn `track_positions` và `unit_progress` của mọi track khác.
-4. **Kiểm tra hợp lệ & chống ghi đè xung đột (Validation & Stale SHA Guard):**
-   - Khi gọi GitHub write/commit, luôn truyền `sha` vừa đọc được.
-   - Nếu GitHub báo lỗi xung đột (`409 Conflict` / SHA mismatch), **KHÔNG ép ghi đè**. Đọc lại file mới nhất + SHA mới, hợp nhất lại thay đổi rồi mới thử lưu lại, hoặc báo rõ xung đột cho người học.
-   - Đảm bảo JSON/JSONL hợp lệ 100% trước khi commit (không trùng `entry_key`, ngày theo ISO `YYYY-MM-DD`).
-5. **Xác nhận sau khi ghi thành công (Post-Write Confirmation):**
-   - Chỉ báo *"Đã lưu tiến độ"* sau khi nhận phản hồi ghi thành công từ GitHub. Nêu ngắn gọn số mục đã lưu, ngày ôn tiếp theo gần nhất và không hiển thị chuỗi kỹ thuật dư thừa.
-   - Nếu thao tác ghi thất bại (mất quyền ghi, lỗi mạng, file nguồn hỏng), thông báo rõ *"Chưa lưu được tiến độ lên GitHub"* và tiếp tục hỗ trợ học mà không tự chế trạng thái đã lưu.
+1. Ưu tiên bài đang hoạt động. Nếu tìm thấy bản ghi Project mới hơn, hợp nhất các mục đã quan sát theo mã mục và ngày. Sau đó đọc trạng thái cũ từ GitHub nếu cần. Dò chính xác `progress/sessions/` khi công cụ có thể liệt kê hoặc tìm file và mở bản ghi liên quan đã tìm thấy. Nếu không dò được thư mục, dùng `unfinished_lesson` đã lưu hoặc yêu cầu người học đưa lại bản ghi.
+2. Khi xem tiến độ, phân biệt hoàn thành bài, đã làm một phần và chưa có dữ liệu. Tóm tắt đúng các track. Chỉ chuyển vị trí của track đang học khi có bằng chứng hoặc yêu cầu rõ ràng. Khi tiếp tục, dùng đúng ID và số câu hoặc mục chưa làm.
+3. Với một bản ghi cũ không còn lấy được nội dung bài theo chính sách, nêu rõ mục đang dở còn trong lịch sử. Cung cấp tùy chọn bài được phép hoặc tài liệu hợp lệ do người học mang vào.
+
+## Lưu kết quả thực tế
+
+1. Chỉ chuẩn bị bản ghi khi người học yêu cầu lưu hoặc đồng ý với đề nghị lưu. Nếu không có phiên thực tế để ghi, báo chưa có kết quả. Dùng [mẫu phiên học](../progress/templates/session.md) khi phù hợp. Giữ lỗi, bằng chứng và mốc ôn đang có của những mục khác.
+2. Trả bản ghi trong chat, gồm mã phiên hoặc ngày giờ, ngày học theo địa phương, loại bài, nguồn/ref, đường dẫn và ID tài liệu, phần đã làm, phần đang dở, bước tiếp theo, nguyên tắc và kết quả đã quan sát. Thêm thay đổi theo `entry_key` (Level, Stage, ngày ôn tiếp theo) và vị trí track nếu có. Tránh lặp lại toàn bộ đề, audio, lời giải hoặc dữ liệu nhận dạng.
+3. Nói rõ bản ghi nằm trong chat. Khi cần dùng từ chat khác, người học có thể chọn **Add to project sources** trên câu trả lời. Chỉ xác nhận đã lưu vào nguồn Project khi có bằng chứng của thao tác. Nếu chat mới không đọc được bản ghi, tiếp tục tại chat cũ hoặc dùng bản ghi người học cung cấp.
+
+[Hướng dẫn lưu phản hồi vào nguồn Project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)

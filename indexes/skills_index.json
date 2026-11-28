@@ -19,7 +19,14 @@
             "RD-MI-004",
             "RD-MI-005"
           ],
-          "authorization": "authorized_original"
+          "authorization": "authorized_original",
+          "source": {
+            "kind": "tutor_created",
+            "source_id": "PASSAGE-AUTH-RD01"
+          },
+          "key_status": "TUTOR_AUTHORED_REFERENCE",
+          "key_label_vi": "Đáp án tham khảo tự biên soạn",
+          "grading_scope": "QUALITATIVE_SELF_CHECK_ONLY"
         }
       ],
       "unavailable_notice": "knowledge/reading/unavailable_catalog.md"
@@ -31,10 +38,16 @@
           "guide_id": "LS-AUTH-001",
           "title": "Active Listening & Distractor Awareness Guide",
           "material_file": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
-          "authorization": "authorized_original"
+          "authorization": "authorized_original",
+          "source": {
+            "kind": "tutor_created",
+            "source_id": "LS-AUTH-001"
+          }
         }
       ],
-      "unavailable_notice": "knowledge/listening/README.md"
+      "unavailable_notice": "knowledge/listening/README.md",
+      "audio_available": false,
+      "audio_test_count": 0
     },
     "writing": {
       "status": "AVAILABLE",
@@ -44,14 +57,22 @@
           "part": "task-1",
           "title": "Academic Writing Task 1 — Municipal Electricity Generation Mix (2010 vs 2025)",
           "material_file": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
-          "authorization": "authorized_original"
+          "authorization": "authorized_original",
+          "source": {
+            "kind": "tutor_created",
+            "source_id": "WR-AUTH-T1-001"
+          }
         },
         {
           "task_id": "WR-AUTH-T2-001",
           "part": "task-2",
           "title": "Academic Writing Task 2 — Vocational Training vs University Degrees",
           "material_file": "knowledge/writing/tasks/WR-AUTH-T2-001.json",
-          "authorization": "authorized_original"
+          "authorization": "authorized_original",
+          "source": {
+            "kind": "tutor_created",
+            "source_id": "WR-AUTH-T2-001"
+          }
         }
       ],
       "rubric_file": "knowledge/writing/rubrics/writing-band-checklists.md"
@@ -63,7 +84,11 @@
           "speaking_set_id": "SP-AUTH-001",
           "title": "Speaking Practice Set 1 — Study, Practical Skills, and Lifelong Learning",
           "material_file": "knowledge/speaking/tasks/SP-AUTH-001.json",
-          "authorization": "authorized_original"
+          "authorization": "authorized_original",
+          "source": {
+            "kind": "tutor_created",
+            "source_id": "SP-AUTH-001"
+          }
         }
       ],
       "rubric_file": "knowledge/speaking/rubrics/speaking-band-checklists.md"

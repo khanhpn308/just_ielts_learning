@@ -34,7 +34,7 @@ Quy tắc chống sai lệch lịch ôn:
 - **Mục mới học & đánh giá lần đầu:** `review_stage = 0`, `next_review_date = ngày mai`.
 - **Ôn đúng hạn (`today >= next_review_date`) đạt Level 2 hoặc 3:** `review_stage = min(5, stage + 1)` và cộng khoảng cách tương ứng với stage mới.
 - **Ôn thất bại (`failed`, Level 0):** reset `review_stage = 0`, `next_review_date = ngày mai`, tăng `lapse_count + 1`.
-- **Ôn cần gợi ý (`assisted`, Level 1):** giữ nguyên `review_stage`, `next_review_date = min(ngày mai, next_review_date cũ)`.
+- **Ôn cần gợi ý (`assisted`, Level 1):** giữ nguyên `review_stage`. Nếu đã đến hạn, hẹn ngày mai. Nếu ôn sớm, dùng ngày sớm hơn giữa ngày cũ và ngày mai.
 - **Ôn sớm (`today < next_review_date`) thành công:** KHÔNG tăng `review_stage` và KHÔNG lùi `next_review_date`.
 - **Thử lại trong cùng ngày (`last_review_date == today`):** không tăng `review_count` hay `review_stage`; nếu lần sau trong ngày bị sai thì reset stage về `0`.
 
@@ -43,3 +43,9 @@ Quy tắc chống sai lệch lịch ôn:
 Mỗi dòng là 1 JSON object UTF-8, duy nhất 1 dòng cho mỗi `entry_key = normalize(expression)|pos|sense_key` (escape `%` thành `%25`, `|` thành `%7C`):
 
 Các trường bắt buộc: `entry_key`, `expression`, `pos`, `sense_key`, `meaning_vi`, `sources`, `level`, `review_stage`, `first_studied_date`, `last_review_date`, `next_review_date`, `last_outcome` (`not_assessed|failed|assisted|recalled|productive`), `review_count`, `lapse_count`, `errors`.
+
+## 5. Tiến độ và vận dụng
+
+Ôn mục đến hạn trước khi học từ mới, trừ khi người học yêu cầu nhiệm vụ khác. Giới hạn mặc định 10 mục ôn, ưu tiên ngày đến hạn cũ nhất. Tách rõ từ đã giới thiệu, từ đã gợi nhớ được và từ đã dùng đúng trong ngữ cảnh mới. Khi luyện điền từ, chỉ hiển thị chỉ dẫn và câu hỏi. Giữ danh sách mục tiêu trong phần lập kế hoạch nếu bài yêu cầu không có word bank.
+
+Với từ mới, hướng dẫn người học tự đặt hai câu gắn với trải nghiệm của mình và luyện nói khi phù hợp. Chờ sản phẩm thật và sửa lỗi quan sát được trước khi lặp lại. Với mục Level 1 đã đến hạn, xếp ôn lại vào ngày mai. Khi Level 1 xảy ra trước hạn, giữ ngày cũ nếu đến sớm hơn. Chỉ lần đánh giá độc lập đầu tiên trong ngày có thể tăng Stage. Ghi thời điểm và tiến độ theo bản ghi Project được phép lưu.

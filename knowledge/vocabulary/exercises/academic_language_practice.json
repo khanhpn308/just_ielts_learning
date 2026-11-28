@@ -30,6 +30,49 @@
         }
       ],
       "hidden_key": true
+    },
+    {
+      "exercise_id": "EX-AUTH-VOC-ACA-FORMAL-01",
+      "category": "vocabulary",
+      "topic": "academic_language",
+      "exercise_type": "contextual_cloze",
+      "target_items": [
+        "attain",
+        "bestow on",
+        "demolish",
+        "adjoining",
+        "the undersigned",
+        "aforementioned"
+      ],
+      "origin_type": "tutor_created",
+      "hidden_key": true,
+      "instructions": "Complete each sentence with a formal English expression you have just studied. Use the form the sentence requires.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Only two pilot sites managed to ______ the highest efficiency rating."
+        },
+        {
+          "num": 2,
+          "prompt": "A medal was ______ the volunteer at the closing ceremony."
+        },
+        {
+          "num": 3,
+          "prompt": "The developer plans to ______ the old loading bay before construction starts."
+        },
+        {
+          "num": 4,
+          "prompt": "We stored paint in the room ______ the workshop."
+        },
+        {
+          "num": 5,
+          "prompt": "The ______ agrees to return the borrowed equipment by Friday."
+        },
+        {
+          "num": 6,
+          "prompt": "The valve failed twice. Replacing the ______ valve resolved the issue."
+        }
+      ]
     }
   ]
 }

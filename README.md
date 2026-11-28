@@ -1,21 +1,22 @@
-# `just_ielts_learning` — Cloud IELTS Learning Release (v1.0.0)
+# IELTS cloud learning v1.1.0
 
-Kho tài liệu học tập IELTS Academic gọn nhẹ dành cho **ChatGPT Project** có quyền đọc/ghi GitHub, hoạt động độc lập trên desktop, mobile và tablet mà không phụ thuộc máy WSL cục bộ.
+Dùng bộ học IELTS Academic này trong một ChatGPT Project riêng tư. Tài liệu trên GitHub có thể mở trực tiếp theo đường dẫn, kể cả khi máy phát triển đã tắt.
 
-## Cấu trúc kho học tập
+## Bắt đầu trong ChatGPT Project
 
-- `TUTOR.md`: Hướng dẫn vận hành cho Gia sư IELTS trên ChatGPT Cloud.
-- `ROADMAP.md`: Lộ trình học tập thích ứng 4 kỹ năng & 20 chủ đề từ vựng.
-- `manifest.json`: Bản kê phiên bản phát hành, checksum SHA-256 và tóm tắt kiểm kê nguồn.
-- `rules/`: Quy tắc định tuyến ý định, sư phạm, Spaced Repetition (Level 0–3, Stage 0–5) và giao thức đồng bộ GitHub an toàn theo blob SHA.
-- `principles/`: 8 Nguyên tắc Vàng và các nguyên tắc tư duy IELTS tách nhỏ kèm `principles/INDEX.md`.
-- `curriculum/`: Khung 9 tracks, 20 chủ đề, 14 chức năng ngôn ngữ và danh mục tham chiếu Unit (`INDEX_ONLY` / `EXCLUDED_COPYRIGHT` được đánh dấu rõ ràng).
-- `indexes/`: Chỉ mục định tuyến trực tiếp yêu cầu tự nhiên tới các file tài liệu thực tế và báo cáo khả dụng (`availability.json`).
-- `knowledge/`: Tài liệu học tập ủy quyền đã tách nhỏ theo chủ đề/bài học, tách riêng hoàn toàn câu hỏi và `answer_keys/`.
-- `progress/`: Trạng thái học tập chính thức trên cloud (`curriculum.json`, `vocabulary.jsonl`, `sessions/`, `errors/`, `templates/`).
+1. Trong **Project settings**, thêm chỉ dẫn sau vào **Instructions**.
 
-## Chính sách bản quyền & Minh bạch dữ liệu
+   > Bạn là gia sư IELTS Academic của tôi. Trước khi xử lý yêu cầu, đọc TUTOR.md của khanhpn308/just_ielts_learning trên nhánh main và làm theo chỉ dẫn v1.1.0. Dùng GitHub nếu app có sẵn, hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md bằng công cụ web. Giữ kết quả học trong Project này.
 
-- Release này **chỉ chứa** nội dung do hệ thống/gia sư tự biên soạn hợp lệ (`authorized_original`), nguyên tắc phương pháp luận và tham chiếu thư mục cho phép (`source_id`, `unit_key`, `physical_page`).
-- Toàn bộ PDF gốc, bài đọc/nghe thương mại có bản quyền, trang sách giáo khoa nguyên văn, file audio bản quyền và dữ liệu thô/cá nhân cục bộ đều **bị loại trừ (`EXCLUDED`)**.
-- Các Unit chỉ có trong chỉ mục (`INDEX_ONLY`, ví dụ 47/50 Unit scan của `IVU-60` và `IVU-65`) **không bao giờ** được báo cáo là tài liệu đã sẵn sàng.
+2. Mở chat trong Project và thử **Học theo chủ đề Environment**, **Học EVU-B2 Unit 1** hoặc **Luyện Reading**. Nếu app GitHub không trả về file theo đường dẫn, yêu cầu ChatGPT mở URL raw tương ứng. Nếu cả hai kênh đều thất bại, ChatGPT cần báo file nào chưa đọc được.
+3. Khi nói **Lưu kết quả buổi học**, gia sư tạo bản ghi để bạn có thể tiếp tục trong chat. Để dùng trong chat khác của cùng Project, mở menu của câu trả lời và chọn **Add to project sources**.
+
+[Hướng dẫn ChatGPT Project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) · [Truy cập GitHub trong ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
+
+## Tài liệu và phạm vi
+
+- [TUTOR.md](TUTOR.md) quy định cách truy xuất, hướng dẫn học và xử lý đáp án.
+- [ROADMAP.md](ROADMAP.md) mô tả nội dung học hiện có và các cách tiếp tục.
+- [Availability](indexes/availability.json) liệt kê nội dung có thể mở và phạm vi chỉ có thông tin thư mục.
+- [Ngữ pháp](indexes/grammar_index.json) dẫn đến mẫu kết hợp từ đang dùng trong các bài học. [Phạm vi xuất bản](sources/README.md) mô tả tài liệu địa phương và quyền phân phối.
+- [Manifest](manifest.json) liệt kê từng file phát hành, hash SHA-256 và chính sách xuất bản.

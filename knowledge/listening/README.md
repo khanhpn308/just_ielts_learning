@@ -1,7 +1,5 @@
-# Listening Materials — Cloud Availability Notice
+# Luyện Listening
 
-Hiện tại **không có file audio hay đề thi Listening thương mại nào** được phát hành lên kho cloud:
-- `VOL 1` Listening Test 1 & Test 2 (và `VOL 1`–`VOL 9` audio MP3): **`EXCLUDED` / `BLOCKED`** do bản quyền (`private_copyrighted`), thiếu audio chuẩn hóa (`AUDIO_SOURCE_MISSING`), và đáp án chưa xác minh (`UNVERIFIED_ANSWER_KEYS`).
-- Các audio track tham chiếu trong `IVU-60` (Tracks 1a–38b) và `IVU-65` (Tracks 1–26): thiếu file audio cục bộ.
+Bắt đầu với [hướng dẫn nghe chủ động](strategies/LS-AUTH-001-active-listening-guide.md). Nếu có đoạn audio phù hợp do bạn cung cấp và gia sư nghe được, chọn một đoạn ngắn, nghe lấy ý chính, rồi nghe lại để bắt thông tin cụ thể. Mở transcript sau khi bạn đã thử nghe và ghi đáp án.
 
-Trong khi chưa có nguồn audio tự do bản quyền, bạn có thể luyện phương pháp xử lý bẫy nghe qua hướng dẫn tại `knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md`.
+Nếu chưa có audio, luyện nhận diện loại thông tin cần điền, giới hạn từ, cách loại phương án nhiễu và cách đối chiếu sau khi nghe. Cloud có một hướng dẫn và 0 đề/audio Listening. Các đề và file audio thương mại địa phương thuộc phạm vi loại trừ.

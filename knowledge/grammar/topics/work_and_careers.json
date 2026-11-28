@@ -1,0 +1,54 @@
+{
+  "topic_id": "work_and_careers",
+  "patterns": [
+    {
+      "pattern": "hold a high-powered job",
+      "item_id": "VOC-AUTH-WRK-001",
+      "expression": "high-powered job",
+      "meaning_vi": "công việc có vị thế cao / vị trí quản lý cấp cao nhiều trách nhiệm"
+    },
+    {
+      "pattern": "give up a high-powered job",
+      "item_id": "VOC-AUTH-WRK-001",
+      "expression": "high-powered job",
+      "meaning_vi": "công việc có vị thế cao / vị trí quản lý cấp cao nhiều trách nhiệm"
+    },
+    {
+      "pattern": "embark on a career in [field]",
+      "item_id": "VOC-AUTH-WRK-002",
+      "expression": "embark on a career",
+      "meaning_vi": "bắt đầu dấn thân vào một con đường sự nghiệp"
+    },
+    {
+      "pattern": "embark on an academic career",
+      "item_id": "VOC-AUTH-WRK-002",
+      "expression": "embark on a career",
+      "meaning_vi": "bắt đầu dấn thân vào một con đường sự nghiệp"
+    },
+    {
+      "pattern": "opportunities to climb the career ladder",
+      "item_id": "VOC-AUTH-WRK-003",
+      "expression": "climb the career ladder",
+      "meaning_vi": "từng bước thăng tiến trên nấc thang sự nghiệp"
+    },
+    {
+      "pattern": "quickly climb the career ladder",
+      "item_id": "VOC-AUTH-WRK-003",
+      "expression": "climb the career ladder",
+      "meaning_vi": "từng bước thăng tiến trên nấc thang sự nghiệp"
+    },
+    {
+      "pattern": "derive job satisfaction from sth",
+      "item_id": "VOC-AUTH-WRK-004",
+      "expression": "job satisfaction",
+      "meaning_vi": "sự hài lòng với công việc"
+    },
+    {
+      "pattern": "high levels of job satisfaction",
+      "item_id": "VOC-AUTH-WRK-004",
+      "expression": "job satisfaction",
+      "meaning_vi": "sự hài lòng với công việc"
+    }
+  ],
+  "example_file": "knowledge/vocabulary/topics/work_and_careers.json"
+}

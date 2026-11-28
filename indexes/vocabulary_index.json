@@ -10,9 +10,15 @@
       "item_ids": [
         "VOC-AUTH-ACA-001",
         "VOC-AUTH-ACA-002",
-        "VOC-AUTH-ACA-003"
+        "VOC-AUTH-ACA-003",
+        "VOC-AUTH-ACA-004",
+        "VOC-AUTH-ACA-005",
+        "VOC-AUTH-ACA-006",
+        "VOC-AUTH-ACA-007",
+        "VOC-AUTH-ACA-008",
+        "VOC-AUTH-ACA-009"
       ],
-      "item_count": 3
+      "item_count": 9
     },
     "education_and_learning": {
       "topic_id": "education_and_learning",
@@ -235,6 +241,60 @@
       "expression": "exacerbate",
       "pos": "verb",
       "sense_key": "worsen an existing problem",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-004": {
+      "expression": "attain",
+      "pos": "verb",
+      "sense_key": "đạt tới mục tiêu hoặc mức độ",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-005": {
+      "expression": "bestow on",
+      "pos": "verb",
+      "sense_key": "trang trọng trao tặng cho ai",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-006": {
+      "expression": "demolish",
+      "pos": "verb",
+      "sense_key": "phá dỡ một công trình",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-007": {
+      "expression": "adjoining",
+      "pos": "adjective",
+      "sense_key": "tiếp giáp trực tiếp",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-008": {
+      "expression": "the undersigned",
+      "pos": "noun phrase",
+      "sense_key": "người ký tên dưới đây trong văn bản",
+      "topic": "academic_language",
+      "material_file": "knowledge/vocabulary/topics/academic_language.json",
+      "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "answer_key_file": "knowledge/vocabulary/answer_keys/academic_language_keys.json"
+    },
+    "VOC-AUTH-ACA-009": {
+      "expression": "aforementioned",
+      "pos": "adjective",
+      "sense_key": "được nhắc đến ở trên trong văn bản",
       "topic": "academic_language",
       "material_file": "knowledge/vocabulary/topics/academic_language.json",
       "exercise_file": "knowledge/vocabulary/exercises/academic_language_practice.json",

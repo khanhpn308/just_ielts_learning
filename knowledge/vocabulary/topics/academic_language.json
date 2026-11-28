@@ -3,7 +3,7 @@
   "topic_id": "academic_language",
   "topic_name": "Academic Language",
   "authorization": "authorized_original",
-  "item_count": 3,
+  "item_count": 9,
   "items": [
     {
       "item_id": "VOC-AUTH-ACA-001",
@@ -50,8 +50,8 @@
           "kind": "tutor_created_with_source_ref",
           "source_id": "AVU",
           "unit_key": "AVU-U042",
-          "unit_title": "Evidence and reasoning",
-          "physical_page": 92
+          "unit_title": "Facts, evidence and data",
+          "locator_status": "ITEM_PAGE_UNCONFIRMED"
         }
       ],
       "topics": [
@@ -111,8 +111,8 @@
           "kind": "tutor_created_with_source_ref",
           "source_id": "AVU",
           "unit_key": "AVU-U046",
-          "unit_title": "Comparison and contrast",
-          "physical_page": 100
+          "unit_title": "Comparing and contrasting",
+          "locator_status": "ITEM_PAGE_UNCONFIRMED"
         }
       ],
       "topics": [
@@ -172,7 +172,7 @@
           "source_id": "AVU",
           "unit_key": "AVU-U037",
           "unit_title": "Cause and effect",
-          "physical_page": 82
+          "locator_status": "ITEM_PAGE_UNCONFIRMED"
         }
       ],
       "topics": [
@@ -185,6 +185,144 @@
       "learning_priority": "high",
       "productive_target": true,
       "verification_status": "tutor_verified"
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-004",
+      "expression": "attain",
+      "pos": "verb",
+      "sense_key": "đạt tới mục tiêu hoặc mức độ",
+      "meaning_vi": "đạt tới mục tiêu hoặc mức độ",
+      "grammar_patterns": [
+        "attain + target or level"
+      ],
+      "example_en": "The clinic attained its vaccination target a month early.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-005",
+      "expression": "bestow on",
+      "pos": "verb",
+      "sense_key": "trang trọng trao tặng cho ai",
+      "meaning_vi": "trang trọng trao tặng cho ai",
+      "grammar_patterns": [
+        "bestow + honour or award + on + recipient"
+      ],
+      "example_en": "The council bestowed an award on the volunteer team.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-006",
+      "expression": "demolish",
+      "pos": "verb",
+      "sense_key": "phá dỡ một công trình",
+      "meaning_vi": "phá dỡ một công trình",
+      "grammar_patterns": [
+        "demolish + structure"
+      ],
+      "example_en": "The town demolished the empty depot before building a bus station.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-007",
+      "expression": "adjoining",
+      "pos": "adjective",
+      "sense_key": "tiếp giáp trực tiếp",
+      "meaning_vi": "tiếp giáp trực tiếp",
+      "grammar_patterns": [
+        "adjoining + place noun"
+      ],
+      "example_en": "The adjoining gardens share a low stone wall.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-008",
+      "expression": "the undersigned",
+      "pos": "noun phrase",
+      "sense_key": "người ký tên dưới đây trong văn bản",
+      "meaning_vi": "người ký tên dưới đây trong văn bản",
+      "grammar_patterns": [
+        "the undersigned + verb"
+      ],
+      "example_en": "The undersigned confirms receipt of the replacement keys.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
+    },
+    {
+      "item_id": "VOC-AUTH-ACA-009",
+      "expression": "aforementioned",
+      "pos": "adjective",
+      "sense_key": "được nhắc đến ở trên trong văn bản",
+      "meaning_vi": "được nhắc đến ở trên trong văn bản",
+      "grammar_patterns": [
+        "the aforementioned + previously mentioned noun"
+      ],
+      "example_en": "The invoice omits the aforementioned delivery fee.",
+      "verification_status": "tutor_authored",
+      "topics": [
+        "academic_language"
+      ],
+      "sources": [
+        {
+          "kind": "tutor_created_with_source_ref",
+          "source_id": "EVU-ADV",
+          "unit_key": "EVU-ADV-U101",
+          "locator_status": "TOPIC_SUGGESTION_ONLY"
+        }
+      ]
     }
   ]
 }
