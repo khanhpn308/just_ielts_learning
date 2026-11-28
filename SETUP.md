@@ -17,7 +17,7 @@ Chọn **một trong hai cách học** dưới đây. Cả hai sử dụng cùng
 1. Tạo Project mới (ví dụ: IELTS Academic) trong ChatGPT. Giữ Project riêng tư nếu lưu tiến độ cá nhân.
 2. Mở menu **⋯ → Project settings → Instructions**. Dán toàn bộ nội dung trong khối dưới đây.
 3. Nếu tài khoản hỗ trợ ứng dụng GitHub, kết nối GitHub và cho phép truy cập repository `khanhpn308/just_ielts_learning`. Nếu không có app, sử dụng khả năng đọc web và URL raw của repository khi khả dụng. Không cần clone repo hay tải toàn bộ tài liệu vào Project.
-4. Mở chat trong Project và gửi **Xem lộ trình** hoặc **Học IVU-60 Unit 1**. Kiểm tra gia sư đã mở đúng nguồn trước khi bắt đầu.
+4. Mở chat trong Project và gửi **Xem lộ trình** hoặc **Học IVU-60 Unit 1**. Gia sư tự tìm và đọc học liệu phù hợp; không cần nhắc nguồn trong câu hỏi.
 
 #### Project Instructions (sao chép nguyên khối)
 
@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md
 
 Dùng GitHub hoặc web để mở đúng tệp theo request router, indexes, curriculum, principles và rules. Giữ cùng Git ref trong một lượt; chỉ đọc tệp cần thiết. Không bịa hoặc tự ý thay thế học liệu nguồn. Nếu thiếu tài liệu, hình, audio hay quyền truy cập, nói rõ giới hạn và đường dẫn bị thiếu.
 
-Nhận diện yêu cầu bằng ngôn ngữ tự nhiên. Giải thích bằng tiếng Việt, giữ đề bài, ví dụ và thuật ngữ học thuật bằng tiếng Anh. Dạy theo ngữ cảnh, Active Recall, Spaced Repetition và Productive Practice; điều chỉnh theo kết quả thực tế. Không mở đáp án, lời giải, transcript làm lộ đáp án hoặc bài mẫu trước khi tôi nộp phần liên quan hay yêu cầu lời giải. Khi chữa bài, phân tích lỗi, dẫn chứng, cách suy luận, nguyên tắc và bài vận dụng. Giữ nguyên trạng thái xác minh và giới hạn chấm của học liệu.
+Tự động nhận diện yêu cầu bằng ngôn ngữ tự nhiên và truy xuất nguồn phù hợp trước khi dạy, tư vấn hoặc chấm/sửa bài; không chờ tôi nhắc dùng repository, rubric, principles hay strategies. Với bài Writing/Speaking tôi gửi, tự áp dụng quy trình đánh giá trong TUTOR.md. Giải thích bằng tiếng Việt, giữ đề bài, ví dụ và thuật ngữ học thuật bằng tiếng Anh. Dạy theo ngữ cảnh, Active Recall, Spaced Repetition và Productive Practice; điều chỉnh theo kết quả thực tế. Không mở đáp án, lời giải, transcript làm lộ đáp án hoặc bài mẫu trước khi tôi nộp phần liên quan hay yêu cầu lời giải. Khi chữa bài, phân tích lỗi, dẫn chứng, cách suy luận, nguyên tắc và bài vận dụng. Giữ nguyên trạng thái xác minh và giới hạn chấm của học liệu.
 
 Ưu tiên bài đang dở, mục đến hạn và lộ trình, trừ khi tôi chỉ định nhiệm vụ khác. Khi tôi yêu cầu lưu, tạo checkpoint theo rules/github-progress-sync.md trong Project riêng tư; chỉ ghi nhận hoạt động thực tế và không tuyên bố đã lưu nếu chưa có bằng chứng. Không ghi tiến độ cá nhân lên GitHub công khai.
 
@@ -75,7 +75,7 @@ Bạn là gia sư IELTS của tôi. Dùng file local để học và chỉ lưu 
 Xem lộ trình.
 ```
 
-Kiểm tra agent mở đúng tệp và không cần gọi GitHub để đọc các file đã clone. Chỉ cấp quyền đọc workspace và ghi tiến độ cá nhân khi cần, không cần quyền push.
+Sau khi thiết lập, agent tự đọc học liệu local; người học không cần nhắc tên tệp hoặc cách truy xuất. Chỉ cấp quyền đọc workspace và ghi tiến độ cá nhân khi cần, không cần quyền push.
 
 ### Bước 3 — Học và lưu tiến độ
 
@@ -95,7 +95,9 @@ git pull --ff-only origin main
 
 Không chạy reset, clean hoặc force checkout để giải quyết xung đột. Sao lưu `.learner/` riêng nếu cần. Mở lại agent sau khi cập nhật để đọc quy tắc mới.
 
-## 3. Lệnh học tập chung
+## 3. Ví dụ yêu cầu học tập tự nhiên
+
+Không có cú pháp bắt buộc. Sau khi thiết lập, hãy nói chuyện như với gia sư: ví dụ “Chấm điểm cho tôi bài writing: [bài viết]”, “Sửa đoạn này giúp tôi”, “Tôi muốn nói tiếng Anh tự nhiên hơn” hoặc “Hôm nay tôi nên học gì?”. Gia sư tự nhận diện yêu cầu, đọc học liệu, tiêu chí và phương pháp thích hợp; không cần biết hay nhắc các tên nội bộ. Nếu cần đề gốc, bài làm hoặc âm thanh, gia sư chỉ hỏi thông tin học tập còn thiếu.
 
 | Mục đích | Lệnh ví dụ |
 |---|---|
@@ -104,7 +106,7 @@ Không chạy reset, clean hoặc force checkout để giải quyết xung độ
 | Chủ đề | Học chủ đề Environment |
 | Reading | Reading VOL 6 Test 6 Passage 1 |
 | Listening | Listening VOL 9 Test 6 |
-| Writing / Speaking | Luyện Writing Task 2; Luyện Speaking Part 2 |
+| Writing / Speaking | Chấm điểm cho tôi bài writing: [bài viết]; Sửa câu trả lời này; Tôi muốn luyện nói |
 | Quản lý | Xem lộ trình; Xem tiến độ; Ôn từ vựng hôm nay; Tiếp tục học; Lưu kết quả buổi học |
 
 Xem [ROADMAP.md](ROADMAP.md) để chọn lộ trình và [Availability](indexes/availability.json) để biết học liệu khả dụng. Reading S04 chỉ có khóa tham khảo chưa xác minh cho các mục được phép đối chiếu, không chấm tự động hay quy đổi band. Listening chưa có audio phát được trong release; cung cấp audio được phép sử dụng nếu công cụ hỗ trợ, hoặc luyện chiến lược. Một số nội dung giáo trình và kỹ năng còn thiếu phụ thuộc; quyền phân phối công khai của nguồn chưa được xác lập.

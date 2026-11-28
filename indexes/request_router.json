@@ -151,7 +151,9 @@
         "speaking"
       ],
       "evidence_required": true,
-      "read_key": "only_after_relevant_submission_or_explicit_solution_request"
+      "read_key": "only_after_relevant_submission_or_explicit_solution_request",
+      "activation": "Automatically when the learner asks to grade, review, correct, improve, estimate band or provides a productive response for feedback in context, including pasted or attached Writing/Speaking. No explicit repository reference required.",
+      "missing_evidence": "Infer skill/part from active context or supplied prompt where supported. Assess available language; ask only for missing essay/prompt/figure/audio when needed. Never silently assign a default source prompt to user-supplied work."
     }
   },
   "release_version": "1.2.0",
@@ -309,5 +311,58 @@
     "feedback_read": "after_relevant_submission_or_explicit_solution_request",
     "transport": "GitHub exact path at fixed ref, then https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>"
   },
-  "intent_selection": "Semantic routing: method/strategy questions -> LEARN_METHOD/LEARN_STRATEGY; submitted Writing/Speaking or assessment request -> ASSESS_RESPONSE; practice request -> START_PRACTICE. No answer material for method-only requests. Follow evidence-first policy."
+  "intent_selection": "Semantic routing on every learning turn, not exact command matching. Commands are non-exhaustive examples, never required syntax. Resolve context, attached submissions, pasted text and follow-up answers automatically; method/strategy -> LEARN_METHOD/LEARN_STRATEGY; assessment/correction or productive submission for feedback -> ASSESS_RESPONSE; explicit practice -> START_PRACTICE. Run evidence-first retrieval without any learner request to use repository sources. Never require internal terms, IDs or paths.",
+  "learner_interface": {
+    "requires_special_prompt": false,
+    "requires_internal_knowledge": false,
+    "automatic_retrieval": true,
+    "clarify_only_missing_learning_evidence": true,
+    "missing_source_policy": "Report actual blocker; never ask learner to select internal files or fabricate source-based assessment.",
+    "output": "Learning answer first; concise actual sources when required; no internal routing narration."
+  },
+  "semantic_examples": [
+    {
+      "utterance": "Chấm điểm cho tôi bài writing: [essay]",
+      "intent": "ASSESS_RESPONSE",
+      "skill": "writing"
+    },
+    {
+      "utterance": "Bài này được mấy band?",
+      "context": "submitted writing essay",
+      "intent": "ASSESS_RESPONSE",
+      "skill": "writing"
+    },
+    {
+      "utterance": "Sửa câu này giúp tôi",
+      "context": "active speaking response",
+      "intent": "ASSESS_RESPONSE",
+      "skill": "speaking"
+    },
+    {
+      "utterance": "I went to the park with my friend.",
+      "context": "answer to active Speaking question",
+      "intent": "ASSESS_RESPONSE",
+      "skill": "speaking"
+    },
+    {
+      "utterance": "Tôi muốn luyện nói tiếng Anh",
+      "intent": "LEARN_METHOD",
+      "skill": "speaking"
+    },
+    {
+      "utterance": "Tôi hay bị bí từ khi nói",
+      "intent": "DIAGNOSE_WEAKNESS",
+      "skill": "speaking"
+    },
+    {
+      "utterance": "Hôm nay tôi nên học gì?",
+      "intent": "RESUME"
+    },
+    {
+      "utterance": "Cho tôi một đề Speaking Part 2",
+      "intent": "START_PRACTICE",
+      "skill": "speaking",
+      "part": "part-2"
+    }
+  ]
 }

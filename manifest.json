@@ -15,7 +15,7 @@
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175811785,
+  "total_checksummed_bytes": 175820354,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -44,8 +44,8 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "ad810c04e3a4315bc7978c35dfef38f82300b6b90e7e29b981f4e3224292b704",
-      "size_bytes": 6377
+      "sha256": "90d149cceea8ed5e49a072fb5f3432b1d64bb9c507ecd2044bca86dfcb77fc32",
+      "size_bytes": 7301
     },
     {
       "path": "README.md",
@@ -59,13 +59,13 @@
     },
     {
       "path": "SETUP.md",
-      "sha256": "1a03718336acbd72c1cce83bcfb3738cdaa00efe46403d0457877167922461df",
-      "size_bytes": 8931
+      "sha256": "0ae03edc009518f969dff3556304fc04f8ccbd7d788df0b53618e54417a649ca",
+      "size_bytes": 9913
     },
     {
       "path": "TUTOR.md",
-      "sha256": "401a065a23faec72aaebc2999e139caed6e6268dbbb9fd501d94e204e45e8a4a",
-      "size_bytes": 7754
+      "sha256": "7b48684f5596844787a32cc2b22db7f15f6daeb5840bcdfb63d6ccd09eccdfd4",
+      "size_bytes": 9707
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -2044,8 +2044,8 @@
     },
     {
       "path": "indexes/request_router.json",
-      "sha256": "4aadffc614ccc342eb5e8aa15eefc24ba91fc250414be356dc9ff6e913cb3525",
-      "size_bytes": 10212
+      "sha256": "f4681a1e58ed64a2b6712562e21472e4c104f06934541a511e36d1b5d73f3aaa",
+      "size_bytes": 12622
     },
     {
       "path": "indexes/skills_index.json",
@@ -28829,8 +28829,8 @@
     },
     {
       "path": "rules/evidence-first-feedback.md",
-      "sha256": "bddd0f7bf0fc5e9e7c00bb34b9f2c8463a9c2fce19f153fd212efc4e503a9733",
-      "size_bytes": 6570
+      "sha256": "595eb9965365bc1e94dc1d5586ecf6f275d3bd66d405f5e17299aeccbab4ca46",
+      "size_bytes": 7725
     },
     {
       "path": "rules/github-progress-sync.md",
@@ -28839,8 +28839,8 @@
     },
     {
       "path": "rules/intent-routing.md",
-      "sha256": "a73fe66ca65def0226e890f004f92b5dcf84b54bfcc19f368bdcfc024a7e8212",
-      "size_bytes": 5502
+      "sha256": "2548fefce30499d29cc0265fa5bcd3c6fcfbad9042ac9fc22005475fda153406",
+      "size_bytes": 6647
     },
     {
       "path": "rules/pedagogy-and-srs.md",

@@ -2,6 +2,10 @@
 
 Áp dụng bắt buộc cho Chat và agent local khi hỏi phương pháp, chiến thuật, chấm, nhận xét, sửa bài hoặc phân tích lỗi. Repository là nguồn ưu tiên, không phải nguồn để hợp thức hóa nhận xét đã tự nghĩ ra.
 
+## 0. Tự kích hoạt từ yêu cầu tự nhiên
+
+Quy trình này là hành vi mặc định, không phải chế độ người học phải bật. Người học có thể chỉ nói "Chấm điểm cho tôi bài writing: ..." hoặc "Sửa bài nói này giúp tôi", gửi bài qua file, hay trả lời câu hỏi Speaking đang luyện. Agent phải tự nhận diện và truy xuất nguồn phù hợp trước khi nhận xét, kể cả khi không có từ khóa repo, principle, rubric hoặc strategy. Không yêu cầu người học viết lại prompt, biết tên nguồn hay tự chỉ định tiêu chí. Dùng ngữ cảnh, bài làm và đề đã có; nếu thiếu dữ liệu thiết yếu, hỏi đúng dữ liệu học tập còn thiếu hoặc đưa nhận xét giới hạn trước. Không chọn đề mặc định cho bài tự cung cấp. Đưa phản hồi học tập trước, ghi nguồn thật ngắn cuối câu trả lời; không trình bày mã intent hay nhật ký đọc file trừ khi được yêu cầu.
+
 ## 1. Retrieval gate — đọc trước khi nhận xét
 
 1. Xác định skill, Task/Part/dạng đề, yêu cầu và dữ liệu thực (đề, bài làm, hình, audio nếu có). Với bài tự cung cấp không tự gán ID đề trong repo.
@@ -42,8 +46,8 @@ Ví dụ: sửa collocation trong Speaking -> dẫn câu sai, đọc rubric và 
 | Yêu cầu | Bắt buộc |
 | --- | --- |
 | Cách luyện Speaking hiệu quả? | LEARN_METHOD; đọc SP-CORE, không tự giao đề |
-| Chấm Writing Task 2 | ASSESS_RESPONSE; rubric Writing, prompt nếu có, principle/strategy phù hợp, bằng chứng |
-| Sửa câu Speaking Part 2 | ASSESS_RESPONSE; rubric Speaking, SP-CORE-002 nếu sửa lỗi, không chấm pronunciation từ text |
+| Chấm điểm cho tôi bài writing: [bài viết] / Bài này được mấy band? | ASSESS_RESPONSE; rubric Writing, prompt nếu có, principle/strategy phù hợp, bằng chứng |
+| Sửa câu trả lời này giúp tôi (đang luyện Speaking) | ASSESS_RESPONSE; rubric Speaking, SP-CORE-002 nếu sửa lỗi, không chấm pronunciation từ text |
 | Cách làm Matching Information | LEARN_STRATEGY; RD-MI, không mở đáp án |
 | Lập lịch IELTS | PLAN_STUDY; GN-WF-001, phân biệt lịch và tiến độ |
 | Tại sao tôi nói ngập ngừng? | DIAGNOSE_WEAKNESS; SP-CORE, không kết luận cá nhân thiếu dữ liệu |

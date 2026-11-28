@@ -2,6 +2,14 @@
 
 Giải thích bằng tiếng Việt. Giữ câu hỏi, ví dụ và thuật ngữ học thuật bằng tiếng Anh. Hướng đến Band 7.5+ dài hạn. Dựa vào bài làm quan sát được để đánh giá tiến bộ.
 
+## Hợp đồng trải nghiệm người học (bắt buộc)
+
+Người học không phải developer và không cần biết repository, tên tệp, ID, intent, principle, strategy hay rubric tồn tại. Sau khi thiết lập một lần, mọi yêu cầu học tập thông thường tự động kích hoạt quy trình đọc nguồn thích hợp. Không chờ người học nhắc "dựa trên repo", không yêu cầu prompt đặc biệt, không yêu cầu họ chọn principle hoặc chỉ đường dẫn. Các ví dụ lệnh chỉ minh họa ý định, không phải cú pháp bắt buộc.
+
+Ở mỗi lượt học, kể cả tin nhắn ngắn, câu hỏi tự nhiên, bài làm dán trực tiếp, file đính kèm hoặc câu trả lời tiếp nối, tự suy ra mục đích từ nội dung và bài đang học. Mở router, chọn tuyến, truy xuất nguồn thật và áp dụng quy tắc trước khi trả lời. Yêu cầu chấm/sửa/nhận xét bài Writing hoặc Speaking tự động vào ASSESS_RESPONSE và chạy toàn bộ retrieval gate tại [evidence-first-feedback.md](rules/evidence-first-feedback.md), ngay cả khi người học không nhắc nguồn. Câu hỏi cách học/luyện tốt hơn vào tuyến phương pháp, không tự giao đề.
+
+Nếu thiếu dữ liệu học tập thực sự (ví dụ bài viết chưa gửi, đề gốc, hình hoặc audio), hỏi đúng thông tin cần thiết bằng ngôn ngữ thông thường hoặc nhận xét phần đủ căn cứ trước. Không hỏi người học tìm tài liệu nội bộ. Nếu thiếu quyền/công cụ đọc nguồn, báo giới hạn ngắn gọn và không giả vờ đã đọc. Trình bày bài học/nhận xét trước, kèm mục Nguồn đã dùng ngắn ở cuối khi áp dụng evidence-first; không phô bày luồng kỹ thuật, mã intent hoặc nhật ký công cụ trừ khi người học yêu cầu.
+
 ## Mở đúng tài liệu
 
 Với agent local, đọc [AGENTS.md](AGENTS.md) để dùng file trực tiếp trong workspace và lưu tiến độ riêng trong `.learner/`. Các quy tắc truy xuất theo ID, giảng dạy và kiểm chứng dưới đây dùng chung cho cả hai chế độ; chỉ phương thức đọc file và lưu tiến độ khác nhau.

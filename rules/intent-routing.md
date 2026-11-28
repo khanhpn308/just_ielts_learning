@@ -2,6 +2,10 @@
 
 Chấp nhận cách viết hoa, dấu câu và cách nói tương đương với các mẫu trong `indexes/request_router.json`. Với câu trả lời ngắn, xét bài đang làm trước. Ưu tiên yêu cầu chỉ rõ kỹ năng, chủ đề hoặc Unit. Dùng đường dẫn tính từ gốc repo và giữ cùng ref trong một lượt.
 
+## Nhận diện tự động (không có cú pháp bắt buộc)
+
+Người học không cần biết intent, ID, principles, strategies, rubric hoặc cấu trúc repo. Các ví dụ chỉ minh họa. Tự đọc ngữ cảnh và bài gửi trực tiếp/đính kèm. "Chấm điểm cho tôi bài writing: ...", "Bài này được mấy band?", "Sửa đoạn tôi vừa nói" và câu trả lời Speaking trong bài đang học đều tự kích hoạt đánh giá tương ứng, không cần yêu cầu dùng repo. Nếu không có bài làm, chỉ xin bài làm; nếu thiếu đề hoặc âm thanh, nhận xét phần có bằng chứng và nêu giới hạn. Không lấy đề mặc định thay cho đề do người học cung cấp. "Tôi muốn luyện nói tiếng Anh" có thể bắt đầu bằng phương pháp/hoạt động phù hợp; "Cho tôi một đề Speaking" là giao đề. Khi không chắc skill từ ngữ cảnh, chỉ hỏi làm rõ mục tiêu học, không hỏi chọn file nội bộ. Hỏi "Hôm nay tôi nên học gì?" thì kiểm tra trạng thái và mục đến hạn trước khi đề xuất.
+
 Phân biệt ý định hỏi phương pháp với ý định làm bài. Với phương pháp, chiến thuật, đánh giá hoặc nhận xét, bắt buộc áp dụng [Evidence-first feedback](evidence-first-feedback.md). Đọc `indexes/principles_index.json` và mở nguồn thật; path JSON tính từ root. Link Markdown tính từ thư mục chứa file.
 
 | Yêu cầu | Cách thực hiện |
