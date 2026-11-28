@@ -10,12 +10,12 @@
   "publication_rights": "operator_confirmation_required_for_selected_source_materials",
   "academic_verification": "separate_per_module_and_item",
   "release_paths": "deployment-paths.txt",
-  "file_count": 5766,
-  "checksummed_file_count": 5765,
+  "file_count": 5767,
+  "checksummed_file_count": 5766,
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175820354,
+  "total_checksummed_bytes": 175818766,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -64,8 +64,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "7b48684f5596844787a32cc2b22db7f15f6daeb5840bcdfb63d6ccd09eccdfd4",
-      "size_bytes": 9707
+      "sha256": "68a6509c89777b9cd7a84a95dff6cb744de20429976de3edabec6f2fc5520960",
+      "size_bytes": 4019
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -129,8 +129,8 @@
     },
     {
       "path": "deployment-paths.txt",
-      "sha256": "0241cf0a143a06d0a751d51c6d25d262b6b3392f025927ad17c4cc14725e4d49",
-      "size_bytes": 452027
+      "sha256": "a38435400e738fb2ecbf0d430d886fc1e3428287437e2db3c0389aac7ee2dd4a",
+      "size_bytes": 452055
     },
     {
       "path": "indexes/availability.json",
@@ -28841,6 +28841,11 @@
       "path": "rules/intent-routing.md",
       "sha256": "2548fefce30499d29cc0265fa5bcd3c6fcfbad9042ac9fc22005475fda153406",
       "size_bytes": 6647
+    },
+    {
+      "path": "rules/material-retrieval.md",
+      "sha256": "8a477317835145e1c1fcd591090c1b173492d5a58fcb845c58f6474682f91b7b",
+      "size_bytes": 4072
     },
     {
       "path": "rules/pedagogy-and-srs.md",
