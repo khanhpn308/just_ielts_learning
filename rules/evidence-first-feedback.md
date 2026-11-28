@@ -9,9 +9,9 @@ Quy trình này là hành vi mặc định, không phải chế độ người h
 ## 1. Retrieval gate — đọc trước khi nhận xét
 
 1. Xác định skill, Task/Part/dạng đề, yêu cầu và dữ liệu thực (đề, bài làm, hình, audio nếu có). Với bài tự cung cấp không tự gán ID đề trong repo.
-2. Mở `indexes/principles_index.json` và `indexes/skills_index.json`. Path JSON tính từ root. Nếu JSON thiếu, dùng `principles/INDEX.md`; link Markdown tính từ thư mục chứa INDEX.md (thêm `principles/` khi mở từ root). Không đoán đường dẫn.
+2. Mở [indexes/principles_index.json](../indexes/principles_index.json) và [indexes/skills_index.json](../indexes/skills_index.json). Path JSON tính từ root. Nếu JSON thiếu, dùng [principles/INDEX.md](../principles/INDEX.md); link Markdown tính từ thư mục chứa INDEX.md (thêm `principles/` khi mở từ root). Không đoán đường dẫn.
 3. Writing/Speaking: bắt buộc mở đúng `rubric_file` trước khi chấm; chọn nguyên tắc theo Task/Part, lỗi quan sát, triggers và dependencies cần thiết; đọc **nội dung thật**, không chỉ ID/tiêu đề. Mở strategy/feedback_principle liên quan từ skills index và supplementary_sources. Nếu biết ID bài, mở đúng đề và feedback route cùng ID sau khi đã nộp phần liên quan hoặc yêu cầu lời giải. Không dùng mẫu đề khác như đáp án chuẩn.
-4. Reading/Listening: mở đúng đề, bằng chứng và khóa đủ điều kiện của phần đã nộp, đọc principle/strategy phù hợp; giữ nguyên giới hạn grading tại TUTOR.md.
+4. Reading/Listening: mở đúng đề, bằng chứng và khóa đủ điều kiện của phần đã nộp, đọc principle/strategy phù hợp; giữ nguyên giới hạn grading tại [TUTOR.md](../TUTOR.md).
 5. Tư vấn phương pháp: chọn skill/dạng bài; dùng method_defaults cho câu hỏi rộng, đọc các file phù hợp. Lịch fluency đọc GN-WF-001 và dependencies liên quan. Không tự giao đề, không mở đáp án hoặc mẫu của bài đang làm.
 6. Nếu không đọc được nguồn, thử đúng path và phương thức đọc của môi trường. Nêu nguồn thiếu hoặc khoảng trống corpus. Không tạo ID, đường dẫn, trích dẫn, quy tắc hoặc điểm giả. Thiếu rubric bắt buộc thì không chấm band; có thể sửa ngôn ngữ giới hạn và ghi rõ chưa có rubric. Không ép gán principle không liên quan. Kiến thức ngôn ngữ bổ sung phải ghi rõ là nhận xét bổ sung của Tutor, không gán cho repo.
 

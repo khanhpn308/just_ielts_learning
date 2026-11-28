@@ -1,12 +1,12 @@
 # Định tuyến yêu cầu học
 
-Chấp nhận cách viết hoa, dấu câu và cách nói tương đương với các mẫu trong `indexes/request_router.json`. Với câu trả lời ngắn, xét bài đang làm trước. Ưu tiên yêu cầu chỉ rõ kỹ năng, chủ đề hoặc Unit. Dùng đường dẫn tính từ gốc repo và giữ cùng ref trong một lượt.
+Chấp nhận cách viết hoa, dấu câu và cách nói tương đương với các mẫu trong [indexes/request_router.json](../indexes/request_router.json). Với câu trả lời ngắn, xét bài đang làm trước. Ưu tiên yêu cầu chỉ rõ kỹ năng, chủ đề hoặc Unit. Dùng đường dẫn tính từ gốc repo và giữ cùng ref trong một lượt.
 
 ## Nhận diện tự động (không có cú pháp bắt buộc)
 
 Người học không cần biết intent, ID, principles, strategies, rubric hoặc cấu trúc repo. Các ví dụ chỉ minh họa. Tự đọc ngữ cảnh và bài gửi trực tiếp/đính kèm. "Chấm điểm cho tôi bài writing: ...", "Bài này được mấy band?", "Sửa đoạn tôi vừa nói" và câu trả lời Speaking trong bài đang học đều tự kích hoạt đánh giá tương ứng, không cần yêu cầu dùng repo. Nếu không có bài làm, chỉ xin bài làm; nếu thiếu đề hoặc âm thanh, nhận xét phần có bằng chứng và nêu giới hạn. Không lấy đề mặc định thay cho đề do người học cung cấp. "Tôi muốn luyện nói tiếng Anh" có thể bắt đầu bằng phương pháp/hoạt động phù hợp; "Cho tôi một đề Speaking" là giao đề. Khi không chắc skill từ ngữ cảnh, chỉ hỏi làm rõ mục tiêu học, không hỏi chọn file nội bộ. Hỏi "Hôm nay tôi nên học gì?" thì kiểm tra trạng thái và mục đến hạn trước khi đề xuất.
 
-Phân biệt ý định hỏi phương pháp với ý định làm bài. Với phương pháp, chiến thuật, đánh giá hoặc nhận xét, bắt buộc áp dụng [Evidence-first feedback](evidence-first-feedback.md). Đọc `indexes/principles_index.json` và mở nguồn thật; path JSON tính từ root. Link Markdown tính từ thư mục chứa file.
+Phân biệt ý định hỏi phương pháp với ý định làm bài. Với phương pháp, chiến thuật, đánh giá hoặc nhận xét, bắt buộc áp dụng [Evidence-first feedback](evidence-first-feedback.md). Đọc [indexes/principles_index.json](../indexes/principles_index.json) và mở nguồn thật; path JSON tính từ root. Link Markdown tính từ thư mục chứa file.
 
 | Yêu cầu | Cách thực hiện |
 | --- | --- |
@@ -19,7 +19,7 @@ Phân biệt ý định hỏi phương pháp với ý định làm bài. Với p
 | Học collocation / Học paraphrase / Học ngữ pháp | Mở chỉ mục tương ứng. Dùng chủ đề người học muốn, chủ đề đang học nếu có tài liệu hoặc `default_record_file`. Dạy bằng bản ghi có ngữ cảnh và ví dụ đọc được |
 | Học chủ đề Environment | Dùng `environment_and_climate`. Đọc `topics_file` của mô-đun để lấy Unit có bản ghi. Mở tệp bản ghi của một Unit. Có thể tra thêm Unit theo `unit_topics` |
 | Tra từ hoặc cụm từ | Dùng `expression_directory` trong chỉ mục của mô-đun. Chuẩn hóa theo `expression_normalization`, chọn trang bằng ký tự đầu và khoảng `first`–`last`, rồi tra biểu thức hoặc ID. Với `entry_key` của SRS, lấy biểu thức trước dấu gạch đứng đầu tiên và xác nhận khóa đầy đủ trong tệp bản ghi. Dùng `record_path_pattern` và lọc đúng ID |
-| Học theo giáo trình | Tra mã nguồn trong `indexes/library_units.json`. Dùng `line_by_unit_key` nếu có hoặc số Unit làm số dòng nếu nguồn khai báo quy tắc đó. Với yêu cầu có số Unit, ưu tiên mã `<source>-U<ba chữ số>` nếu mã tồn tại trong danh mục. Đọc dòng, kiểm tra ID rồi mở tài liệu, bài tập hoặc hình của đúng Unit |
+| Học theo giáo trình | Tra mã nguồn trong [indexes/library_units.json](../indexes/library_units.json). Dùng `line_by_unit_key` nếu có hoặc số Unit làm số dòng nếu nguồn khai báo quy tắc đó. Với yêu cầu có số Unit, ưu tiên mã `<source>-U<ba chữ số>` nếu mã tồn tại trong danh mục. Đọc dòng, kiểm tra ID rồi mở tài liệu, bài tập hoặc hình của đúng Unit |
 | Reading VOL 6 Test 6 Passage 1 | Chuẩn hóa Volume thành `VOL06`. Theo `reading.library.by_volume`, Test `6`, Passage `1` rồi mở file của Passage và nhóm, câu, hình cần dùng. Khi người học chỉ nêu kỹ năng, dùng bài đang dở hoặc bài mặc định của mô-đun |
 | Listening VOL 9 Test 6 | Theo `listening.library.by_volume`, `VOL09`, Test `6`. Mở `learner_file`, xem các Section và trạng thái audio của từng Section. Nếu người học chỉ nêu kỹ năng, dùng bài đang dở hoặc bài mặc định |
 | Luyện Writing Task 2 | Tra `writing.library.by_part` rồi chọn `task-2`, mở `prompt_file`. Mặc định dùng `default_id` nếu người học chưa chỉ định đề hoặc chủ đề. Với Task 1 chọn ảnh đúng đề |

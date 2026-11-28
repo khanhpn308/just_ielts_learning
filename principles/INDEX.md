@@ -2,6 +2,8 @@
 
 > Chỉ mục của 22 nguyên tắc. Đọc trạng thái và chọn theo dạng câu hỏi hoặc lỗi quan sát được.
 
+Machine-readable routing: [indexes/principles_index.json](../indexes/principles_index.json). Markdown links below are relative to this index; JSON paths are repository-root-relative.
+
 Legacy reference: [eight golden principles](general/8_golden_principles) (not yet atomized).
 
 | ID | Title | Skill | Question type(s) | Triggers | Status | File |

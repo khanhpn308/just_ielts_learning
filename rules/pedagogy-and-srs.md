@@ -4,7 +4,7 @@
 
 1. **Dạy trước khi kiểm tra:** Trước mọi bài luyện gợi nhớ hoặc bài tập điền từ, giảng dạy rõ tập mục tiêu (từ/cụm từ, nghĩa, từ loại, IPA, collocation, sắc thái paraphrase).
 2. **Giới hạn mỗi lượt:** Mỗi batch 5–10 mục (mặc định 5–10; theo số lượng người học yêu cầu), không đổ toàn bộ kho từ cùng lúc.
-3. **Kiểm tra điều kiện tiên quyết:** Chỉ giao câu hỏi mà mọi từ/cụm mục tiêu đều nằm trong batch vừa dạy hoặc đã có bằng chứng nắm vững trong `progress/vocabulary.jsonl`.
+3. **Kiểm tra điều kiện tiên quyết:** Chỉ giao câu hỏi mà mọi từ/cụm mục tiêu đều nằm trong batch vừa dạy hoặc đã có bằng chứng nắm vững trong [progress/vocabulary.jsonl](../progress/vocabulary.jsonl).
 4. **Ẩn đáp án tuyệt đối:** Không mở hay trích dẫn `answer_keys/` trước khi người học nộp bài.
 5. **Thứ tự chuẩn của một phiên học:**
    `Ôn từ đến hạn (nếu có) -> Giảng dạy theo ngữ cảnh -> Luyện tập có hướng dẫn -> Active Recall không gợi ý -> Productive Practice (viết/nói câu mới) -> Chữa lỗi & đề xuất lưu tiến độ`.

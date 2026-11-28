@@ -15,7 +15,7 @@
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175818766,
+  "total_checksummed_bytes": 175819895,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -44,8 +44,8 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "90d149cceea8ed5e49a072fb5f3432b1d64bb9c507ecd2044bca86dfcb77fc32",
-      "size_bytes": 7301
+      "sha256": "7fb88f515f50cfe87ed7e94fd7e0db05e75617e2d69bb46345d95a401af2e670",
+      "size_bytes": 7446
     },
     {
       "path": "README.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "68a6509c89777b9cd7a84a95dff6cb744de20429976de3edabec6f2fc5520960",
-      "size_bytes": 4019
+      "sha256": "7f45967c06bb5807367b957c3fdb9b4d4449dd892b7a5d8eea176781c8767493",
+      "size_bytes": 4377
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -28609,8 +28609,8 @@
     },
     {
       "path": "principles/INDEX.md",
-      "sha256": "3f116793e6542a53d8c5c85f4491c7f4999bb56ecc09fd1bf6820743d76d3477",
-      "size_bytes": 4613
+      "sha256": "0b51d4dad6c94de65d53c57304df22866c9d0bf1eff08ddb4dcd66afb66bb24c",
+      "size_bytes": 4797
     },
     {
       "path": "principles/README.md",
@@ -28829,28 +28829,28 @@
     },
     {
       "path": "rules/evidence-first-feedback.md",
-      "sha256": "595eb9965365bc1e94dc1d5586ecf6f275d3bd66d405f5e17299aeccbab4ca46",
-      "size_bytes": 7725
+      "sha256": "ee58fedd1cdb7895727eca9ed2ae798ea02772cb6251c72a1fa4610bb731292e",
+      "size_bytes": 7828
     },
     {
       "path": "rules/github-progress-sync.md",
-      "sha256": "d1be7372db266496d5b1a9874280b0bcae9c56ea7ce1108967434f02adb4d170",
-      "size_bytes": 2740
+      "sha256": "758eb258bfe2fa7290eeccddf16c7554c82ac77408489726a2c9f01a9b647bd1",
+      "size_bytes": 2822
     },
     {
       "path": "rules/intent-routing.md",
-      "sha256": "2548fefce30499d29cc0265fa5bcd3c6fcfbad9042ac9fc22005475fda153406",
-      "size_bytes": 6647
+      "sha256": "d918d9b41d28acb175b3dee56f59d4f1d7fb15f70888f703bee59317c8613064",
+      "size_bytes": 6744
     },
     {
       "path": "rules/material-retrieval.md",
-      "sha256": "8a477317835145e1c1fcd591090c1b173492d5a58fcb845c58f6474682f91b7b",
-      "size_bytes": 4072
+      "sha256": "ab6d54eaffc8e705e6b285771364c073308603734644370fde0eec2e92c69594",
+      "size_bytes": 4202
     },
     {
       "path": "rules/pedagogy-and-srs.md",
-      "sha256": "cf61fd0d0093074882eabd6ac8a1641b173cee256b3db1269678a81651364a45",
-      "size_bytes": 4918
+      "sha256": "711db12e1e6dc0d762782c91f1e07f240c17eda5a32c02a1e6ee4d05ef18fc97",
+      "size_bytes": 4948
     },
     {
       "path": "sources/README.md",

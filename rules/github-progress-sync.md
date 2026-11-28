@@ -1,10 +1,10 @@
 # Tiếp tục và lưu tiến độ trong Project
 
-GitHub cung cấp tài liệu đọc và các bản ghi tiến độ cũ. Giữ nguyên `progress/curriculum.json`, `progress/vocabulary.jsonl`, các phiên, lỗi và review đã có trên remote. Lưu dữ liệu học mới trong ChatGPT Project riêng tư. Khi Project được chia sẻ, giữ bản ghi cá nhân trong một Project riêng tư.
+GitHub cung cấp tài liệu đọc và các bản ghi tiến độ cũ. Giữ nguyên [progress/curriculum.json](../progress/curriculum.json), [progress/vocabulary.jsonl](../progress/vocabulary.jsonl), các phiên, lỗi và review đã có trên remote. Lưu dữ liệu học mới trong ChatGPT Project riêng tư. Khi Project được chia sẻ, giữ bản ghi cá nhân trong một Project riêng tư.
 
 ## Đọc trạng thái
 
-1. Ưu tiên bài đang hoạt động. Nếu tìm thấy bản ghi Project mới hơn, hợp nhất các mục đã quan sát theo mã mục và ngày. Sau đó đọc trạng thái cũ từ GitHub nếu cần. Dò chính xác `progress/sessions/` khi công cụ có thể liệt kê hoặc tìm file và mở bản ghi liên quan đã tìm thấy. Nếu không dò được thư mục, dùng `unfinished_lesson` đã lưu hoặc yêu cầu người học đưa lại bản ghi.
+1. Ưu tiên bài đang hoạt động. Nếu tìm thấy bản ghi Project mới hơn, hợp nhất các mục đã quan sát theo mã mục và ngày. Sau đó đọc trạng thái cũ từ GitHub nếu cần. Dò chính xác [progress/sessions/](../progress/sessions/) khi công cụ có thể liệt kê hoặc tìm file và mở bản ghi liên quan đã tìm thấy. Nếu không dò được thư mục, dùng `unfinished_lesson` đã lưu hoặc yêu cầu người học đưa lại bản ghi.
 2. Khi xem tiến độ, phân biệt hoàn thành bài, đã làm một phần và chưa có dữ liệu. Tóm tắt đúng các track. Chỉ chuyển vị trí của track đang học khi có bằng chứng hoặc yêu cầu rõ ràng. Khi tiếp tục, dùng đúng ID và số câu hoặc mục chưa làm.
 3. Với bản ghi cũ, tra đúng ID trong chỉ mục mới. Nếu thiếu tệp hoặc phụ thuộc, nêu mục còn dở và có thể dùng tài liệu người học cung cấp.
 
