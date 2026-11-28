@@ -1,0 +1,594 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL09-06-FULL",
+      "duration_sec": 1506.8,
+      "file_path": "private/raw/VOL 9/listening/audio/TEST 6.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL09_T06_image1.png"
+  ],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL09-06-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL09-06-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the form below Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Name: Janet 1 ..............",
+          "question_id": "Q-VOL09-06-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "(Wellington to Christchurch) – four 2 ............... tickets",
+          "question_id": "Q-VOL09-06-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Time: departing at 3 ............ a.m.",
+          "question_id": "Q-VOL09-06-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "• the website keep giving the customer 4 ..............  messages",
+          "question_id": "Q-VOL09-06-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "• allows no more than 5 ............ child fares per adult",
+          "question_id": "Q-VOL09-06-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "• none of her children are 6 ........... years old or older",
+          "question_id": "Q-VOL09-06-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "• child passengers require less 7 .................",
+          "question_id": "Q-VOL09-06-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "• the rule is unfair for large families and 8 .............. groups",
+          "question_id": "Q-VOL09-06-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "• letter to go to the 9 ...............",
+          "question_id": "Q-VOL09-06-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "• reference number: 10 ..............",
+          "question_id": "Q-VOL09-06-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL09-06-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 6 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-06-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL09-06-LS-G02",
+          "instruction_text": "Questions 11–14 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL09-06-LS-G03",
+          "instruction_text": "Questions 15–20 Label the map below Choose the correct letter, A - K, next to questions 15 -",
+          "question_type": "diagram-label-completion",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "- K, next to questions 15 -"
+            },
+            {
+              "label": "I",
+              "text": "| J | K"
+            }
+          ],
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "1 year ago",
+            "B": "3 years ago",
+            "C": "5 years ago"
+          },
+          "prompt_text": "11 When was the first apartment complex completed?",
+          "question_id": "Q-VOL09-06-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "resolving problems between residents",
+            "B": "dealing with financial matters",
+            "C": "organizing building maintenance"
+          },
+          "prompt_text": "12 What does the manager say he enjoys most about the job?",
+          "question_id": "Q-VOL09-06-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "only some types of flowers can be planted",
+            "B": "only the interiors of apartments can be painted",
+            "C": "only certain colors can be used on the walls"
+          },
+          "prompt_text": "13 Regarding restrictions in the complex, the manager says",
+          "question_id": "Q-VOL09-06-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "bring food",
+            "B": "prepare name tags",
+            "C": "decorate the hall"
+          },
+          "prompt_text": "14 What does the manager ask residents to do for the welcome party?",
+          "question_id": "Q-VOL09-06-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "15 Shop",
+          "question_id": "Q-VOL09-06-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "16 Barbecue area",
+          "question_id": "Q-VOL09-06-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "17 Childcare center",
+          "question_id": "Q-VOL09-06-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "18 Laundry",
+          "question_id": "Q-VOL09-06-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "19 Recreation room",
+          "question_id": "Q-VOL09-06-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "- K, next to questions 15 -",
+            "I": "| J | K"
+          },
+          "prompt_text": "20 Hall",
+          "question_id": "Q-VOL09-06-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-06-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 6 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-06-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL09-06-LS-G04",
+          "instruction_text": "Questions 21–24 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL09-06-LS-G05",
+          "instruction_text": "Questions 25–30 Which reason did each of the following people give for using a bike?",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 25,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "specifically made for children to use.",
+            "B": "the first bicycle to be similar to modern bicycles.",
+            "C": "designed to travel at higher speeds than previous models."
+          },
+          "prompt_text": "21 Izzy believes the ‘safety bicycle’ is significant because it was",
+          "question_id": "Q-VOL09-06-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "how people spent their free time",
+            "B": "where people were employed",
+            "C": "the way people found romantic partners"
+          },
+          "prompt_text": "22 What effect of bicycles on the 19th-century working classes does Max want to highlight?",
+          "question_id": "Q-VOL09-06-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "The popularity of cars reduced the status of bicycles in the 1950s.",
+            "B": "New designs led to an increase in sales of bicycles in the 1960s.",
+            "C": "An interest in fitness promoted demand for bicycles in the 1980s."
+          },
+          "prompt_text": "23 What will Max and Izzy stress about attitudes to bicycles in the 20th century?",
+          "question_id": "Q-VOL09-06-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He wants to see more evidence of its benefits.",
+            "B": "He thinks it could cost the government a lot of money.",
+            "C": "He questions whether all parents would support it."
+          },
+          "prompt_text": "24 What does Max say about a scheme to provide free bikes to school pupils?",
+          "question_id": "Q-VOL09-06-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": null,
+          "prompt_text": "David 25 ...................",
+          "question_id": "Q-VOL09-06-LS-025",
+          "question_number": 25,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": null,
+          "prompt_text": "Marlene 26 ................",
+          "question_id": "Q-VOL09-06-LS-026",
+          "question_number": 26,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": null,
+          "prompt_text": "Annabelle 27 .............",
+          "question_id": "Q-VOL09-06-LS-027",
+          "question_number": 27,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": null,
+          "prompt_text": "Rashid 28 .................",
+          "question_id": "Q-VOL09-06-LS-028",
+          "question_number": 28,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": null,
+          "prompt_text": "Saira 29 ...................",
+          "question_id": "Q-VOL09-06-LS-029",
+          "question_number": 29,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": null,
+          "prompt_text": "Giovanni 30 ..............",
+          "question_id": "Q-VOL09-06-LS-030",
+          "question_number": 30,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-06-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 6 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-06-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL09-06-LS-G06",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "•    Young guanaco were used to make the coats because of their 31 ......... skin.",
+          "question_id": "Q-VOL09-06-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "•    Scrapers made from 32 ...........  are today displayed in museums.",
+          "question_id": "Q-VOL09-06-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "•    Colours from natural 33 ............. were used.",
+          "question_id": "Q-VOL09-06-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "•    More guanaco were caught because of the use of the 34 ............  for hunting.",
+          "question_id": "Q-VOL09-06-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "•    Coats played a 35 ......... role rather than just being for personal use.",
+          "question_id": "Q-VOL09-06-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "•    New materials such as 36 ........... improved the scraping process.",
+          "question_id": "Q-VOL09-06-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "•    Coat designs date from pre-historic times – similar designs are found inside 37 ................",
+          "question_id": "Q-VOL09-06-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "•    Coat designs may have been a link with people's 38 ............",
+          "question_id": "Q-VOL09-06-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "•    Large Patagon settlements were not built on the 39 .............",
+          "question_id": "Q-VOL09-06-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "•    Shepherds still make 40 .............. using similar techniques.",
+          "question_id": "Q-VOL09-06-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL09-06-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 6 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL09-06-LIS",
+  "test_number": 6,
+  "title": "IELTS VOL 9 Listening Test 6",
+  "track": "academic",
+  "volume": "VOL 9"
+}

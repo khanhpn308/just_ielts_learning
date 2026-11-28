@@ -1,0 +1,662 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL01-01-SEC01",
+      "duration_sec": 464.457,
+      "file_path": "private/raw/VOL 1/TEST 1/AUDIO LIS/AudioTrack 01.mp3",
+      "format": "mp3",
+      "section_number": 1,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL01-01-SEC02",
+      "duration_sec": 396.121,
+      "file_path": "private/raw/VOL 1/TEST 1/AUDIO LIS/AudioTrack 02.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL01-01-SEC03",
+      "duration_sec": 402.678,
+      "file_path": "private/raw/VOL 1/TEST 1/AUDIO LIS/AudioTrack 03.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL01-01-SEC01",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 6,
+          "group_id": "QG-VOL01-01-LS-G01",
+          "instruction_text": "Questions 1-6 (ONE WORD AND/OR A NUMBER)",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL01-01-LS-G02",
+          "instruction_text": "Questions 7-10 (ONE WORD AND/OR A NUMBER)",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 7,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "the 1.............",
+          "options": null,
+          "prompt_text": "June 19th | 7 p.m. Concert the 1.............",
+          "question_id": "Q-VOL01-01-LS-001",
+          "question_number": 1,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2---------",
+          "options": null,
+          "prompt_text": "June 20th | 2--------- p.m. tour meet at the station",
+          "question_id": "Q-VOL01-01-LS-002",
+          "question_number": 2,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "the 3 seesse",
+          "options": null,
+          "prompt_text": "meet at the 3 seesse includes a visit to an old flour mill",
+          "question_id": "Q-VOL01-01-LS-003",
+          "question_number": 3,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4.............. competition",
+          "options": null,
+          "prompt_text": "June 21st | all day 4.............. competition Beechen Community Centre",
+          "question_id": "Q-VOL01-01-LS-004",
+          "question_number": 4,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5..............",
+          "options": null,
+          "prompt_text": "Beechen Community Centre bring a 5..............",
+          "question_id": "Q-VOL01-01-LS-005",
+          "question_number": 5,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "by the 6..........",
+          "options": null,
+          "prompt_text": "June 21st | evening fireworks by the 6..........",
+          "question_id": "Q-VOL01-01-LS-006",
+          "question_number": 6,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7.................... p.m.",
+          "options": null,
+          "prompt_text": "This year, activities end by 7.................... p.m.",
+          "question_id": "Q-VOL01-01-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8.......................",
+          "options": null,
+          "prompt_text": "There won't be any 8....................... in the town centre this year.",
+          "question_id": "Q-VOL01-01-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "www. 9................... com.",
+          "options": null,
+          "prompt_text": "The festival's web address is www. 9................... com.",
+          "question_id": "Q-VOL01-01-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10...............",
+          "options": null,
+          "prompt_text": "Festival organisers would like to receive 10............... online.",
+          "question_id": "Q-VOL01-01-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL01-01-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "Beechen Festival"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-01-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL01-01-LS-G03",
+          "instruction_text": "Questions 11-14",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 17,
+          "group_id": "QG-VOL01-01-LS-G04",
+          "instruction_text": "Questions 15-17 (NO MORE THAN THREE WORDS)",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 15,
+          "word_limit_rule": "no_more_than_three_words"
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL01-01-LS-G05",
+          "instruction_text": "Questions 18-20",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 18,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "160",
+            "B": "600",
+            "C": "2000"
+          },
+          "prompt_text": "Approximately how many passengers does the ferry hold?",
+          "question_id": "Q-VOL01-01-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "food",
+            "B": "reading material",
+            "C": "medicines"
+          },
+          "prompt_text": "Which items should the tourists pack in a separate bag?",
+          "question_id": "Q-VOL01-01-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "good washing facilities.",
+            "B": "a games room.",
+            "C": "a number of single bedroom"
+          },
+          "prompt_text": "The hostel in La Vega de Liebana has",
+          "question_id": "Q-VOL01-01-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "take furniture out of the hostel building.",
+            "B": "enter the hostel after a certain time",
+            "C": "smoke in the hostel gardens."
+          },
+          "prompt_text": "Residents at the hostel are not allowed to",
+          "question_id": "Q-VOL01-01-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15.....................",
+          "options": null,
+          "prompt_text": "Bring: boots with thick soles light waterproofs 15.....................",
+          "question_id": "Q-VOL01-01-LS-015",
+          "question_number": 15,
+          "question_type": "note-completion",
+          "word_limit": "NO MORE THAN THREE WORDS",
+          "word_limit_rule": "no_more_than_three_words"
+        },
+        {
+          "blank_target": "16 ................",
+          "options": null,
+          "prompt_text": "suncream: strength - 16 ................",
+          "question_id": "Q-VOL01-01-LS-016",
+          "question_number": 16,
+          "question_type": "note-completion",
+          "word_limit": "NO MORE THAN THREE WORDS",
+          "word_limit_rule": "no_more_than_three_words"
+        },
+        {
+          "blank_target": "17............. folder",
+          "options": null,
+          "prompt_text": "a 17............. folder for map, etc.",
+          "question_id": "Q-VOL01-01-LS-017",
+          "question_number": 17,
+          "question_type": "note-completion",
+          "word_limit": "NO MORE THAN THREE WORDS",
+          "word_limit_rule": "no_more_than_three_words"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "altitude",
+            "B": "coastline",
+            "C": "economy",
+            "D": "forests",
+            "E": "temperatures",
+            "F": "vegetation",
+            "G": "wildlife"
+          },
+          "prompt_text": "Which THREE of the following features of the area in Spain does the speaker talk about? [18]",
+          "question_id": "Q-VOL01-01-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "altitude",
+            "B": "coastline",
+            "C": "economy",
+            "D": "forests",
+            "E": "temperatures",
+            "F": "vegetation",
+            "G": "wildlife"
+          },
+          "prompt_text": "Which THREE of the following features of the area in Spain does the speaker talk about? [19]",
+          "question_id": "Q-VOL01-01-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "altitude",
+            "B": "coastline",
+            "C": "economy",
+            "D": "forests",
+            "E": "temperatures",
+            "F": "vegetation",
+            "G": "wildlife"
+          },
+          "prompt_text": "Which THREE of the following features of the area in Spain does the speaker talk about? [20]",
+          "question_id": "Q-VOL01-01-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-01-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "Walking Holiday"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-01-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL01-01-LS-G06",
+          "instruction_text": "Questions 21-24",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL01-01-LS-G07",
+          "instruction_text": "Questions 25-30",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "They gave higher marks."
+            },
+            {
+              "label": "B",
+              "text": "They gave lower marks."
+            },
+            {
+              "label": "C",
+              "text": "Their marks were not significantly different"
+            }
+          ],
+          "start_question_number": 25,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a way for tutors to save time.",
+            "B": "a useful learning tool.",
+            "C": "a valuable form of assessment."
+          },
+          "prompt_text": "Sally says many students see peer assessment as",
+          "question_id": "Q-VOL01-01-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It's more reliable than self-assessment.",
+            "B": "It increases students' self-awareness,",
+            "C": "It builds rapport between students."
+          },
+          "prompt_text": "What do Steve and Sally agree is an advantage of peer assessment?",
+          "question_id": "Q-VOL01-01-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "students should mark the assignments again.",
+            "B": "the tutor should check those assignments.",
+            "C": "the marking criteria should be rewritten."
+          },
+          "prompt_text": "If the peer assessment marks seem incorrect,",
+          "question_id": "Q-VOL01-01-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Students and lecturers marked all the presentations.",
+            "B": "Students chose which presentations they wanted to mark,",
+            "C": "Lecturers marked a selection of presentations."
+          },
+          "prompt_text": "How were the presentations in the research project marked?",
+          "question_id": "Q-VOL01-01-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "male students marking female presenters",
+          "question_id": "Q-VOL01-01-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "female students marking male presenters",
+          "question_id": "Q-VOL01-01-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "female students marking female presenters",
+          "question_id": "Q-VOL01-01-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "younger students marking older presenters",
+          "question_id": "Q-VOL01-01-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "students marking presenters from a different university",
+          "question_id": "Q-VOL01-01-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30",
+          "options": {
+            "A": "They gave higher marks.",
+            "B": "They gave lower marks.",
+            "C": "Their marks were not significantly different"
+          },
+          "prompt_text": "students who had helped set criteria",
+          "question_id": "Q-VOL01-01-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-01-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "Peer Assessment"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL01-01-LS-G08",
+          "instruction_text": "Questions 31-40 (ONE WORD ONLY)",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31 .................... languages",
+          "options": null,
+          "prompt_text": "Languages in Vanuatu: Declining languages: 17; 31 .................... languages 8",
+          "question_id": "Q-VOL01-01-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32........................",
+          "options": null,
+          "prompt_text": "English is used in the 32........................ system",
+          "question_id": "Q-VOL01-01-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33........................",
+          "options": null,
+          "prompt_text": "In the past this language was described as 33........................",
+          "question_id": "Q-VOL01-01-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34 .....................",
+          "options": null,
+          "prompt_text": "After 1860 Vanuatu people worked in Australian 34 .....................",
+          "question_id": "Q-VOL01-01-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35........................",
+          "options": null,
+          "prompt_text": "After 1950 people moved to the 35........................",
+          "question_id": "Q-VOL01-01-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36 ..................",
+          "options": null,
+          "prompt_text": "Bislama should be called a 36 .................. ' pidgin.",
+          "question_id": "Q-VOL01-01-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37 .................",
+          "options": null,
+          "prompt_text": "Words such as “from” may have more 37 ................. in Bislama.",
+          "question_id": "Q-VOL01-01-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38..................",
+          "options": null,
+          "prompt_text": "Less than 10% of words are of 38.................. origin.",
+          "question_id": "Q-VOL01-01-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39.................",
+          "options": null,
+          "prompt_text": "Pacific words describe the natural world and also local 39.................",
+          "question_id": "Q-VOL01-01-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40 ...............",
+          "options": null,
+          "prompt_text": "The word “long” acts as an important 40 ............... in Bislama.",
+          "question_id": "Q-VOL01-01-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-01-LS04",
+      "section_number": 4,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "Bislama - The Pidgin English Language of Vanuatu"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL01-01-LIS",
+  "test_number": 1,
+  "title": "IELTS VOL 1 Listening Practice Test 1",
+  "track": "academic",
+  "volume": "VOL 1"
+}

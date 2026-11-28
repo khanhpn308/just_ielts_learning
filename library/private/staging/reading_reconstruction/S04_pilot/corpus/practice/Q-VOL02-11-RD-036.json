@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "380d88c3e7ac07cb33ac57495618df6192719519fc5c2061892840d17b9cd73b",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1184, 2876, 7752, 3015], \"page\": 14}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-11-RD03-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL02-11-RD03",
+  "prompt_text": "Theuses of cuneiform writing were narrow at first, and later widened.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-11-RD-036",
+  "question_number": 36,
+  "question_type": "matching-features"
+}

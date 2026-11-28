@@ -1,0 +1,127 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "d5a8fc6c7c9523846f58b60e63dc4b8b84a15234d88d4b3a1c640ce95dbb5147",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:23",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0016"
+    },
+    "card_number": 23,
+    "cue_card_bullet_points": [
+      "Where it was",
+      "When you went there",
+      "Who you went there with",
+      "What you did there",
+      "And how you felt about it"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-04",
+        "group_title": "TRẢI NGHIỆM & ĐỊA ĐIỂM TỒI TỆ",
+        "sample_codes": [
+          "4.1",
+          "4.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-023",
+    "part": 2,
+    "part3_questions_in_source": false,
+    "part3_questions_preview": [],
+    "prompt_questions": [
+      "Describe a crowded place you went to"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "segmented_imperfect",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "PART3_EMPTY_IN_SOURCE"
+      ]
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-04 (4.1 - Khu chợ đêm - Ồn ào, đông đúc, nhạc dở)]\nI am going to talk about a very crowded and noisy place I went to recently. It was a popular night market in my city. I went there with my friends last weekend to buy some clothes. However, the experience was quite frustrating. The market was packed with thousands of people, making it hard to even walk. Moreover, the shops were playing very loud, bad electronic music that gave me a terrible headache. I really didn't like the music because it was deafening and annoying. We couldn't even hear each other talking. Honestly, walking around that chaotic place felt like a total waste of time. We left after just 30 minutes. It was a very boring and exhausting evening, and I don't think I will ever go back there.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      16
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-023",
+    "target_vocabulary": [
+      "Frustrating",
+      "Deafening",
+      "Waste of time",
+      "Exhausting",
+      "Traffic jam",
+      "Monotonous",
+      "Irritated",
+      "Convenient"
+    ],
+    "topic": "Describe a crowded place you went to"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "83c9e1eabff1f2365f9f2c5d6e700696934ec5079fddcd2c36d568bdfba6713e",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:23",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0016"
+    },
+    "card_number": 23,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-04",
+        "group_title": "TRẢI NGHIỆM & ĐỊA ĐIỂM TỒI TỆ",
+        "sample_codes": [
+          "4.1",
+          "4.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-023",
+    "part": 3,
+    "part3_questions_in_source": false,
+    "prompt_questions": [
+      "[NO PART 3 QUESTIONS IN SOURCE PDF — Card #23 omits Part 3]"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "segmented_imperfect",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "PART3_EMPTY_IN_SOURCE",
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      16
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-023",
+    "target_vocabulary": [],
+    "topic": "Describe a crowded place you went to"
+  }
+}

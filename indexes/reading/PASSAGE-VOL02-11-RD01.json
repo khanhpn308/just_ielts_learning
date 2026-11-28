@@ -1,0 +1,259 @@
+{
+  "passage_id": "PASSAGE-VOL02-11-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-11-RD01.json",
+  "title": "VOL02 Test 11 Passage 1",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-11-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-001.json",
+          "question_id": "Q-VOL02-11-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-001": "SLOT-VOL02-11-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-002.json",
+          "question_id": "Q-VOL02-11-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-002": "SLOT-VOL02-11-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-003.json",
+          "question_id": "Q-VOL02-11-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-003": "SLOT-VOL02-11-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-004.json",
+          "question_id": "Q-VOL02-11-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-004": "SLOT-VOL02-11-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-005.json",
+          "question_id": "Q-VOL02-11-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-005": "SLOT-VOL02-11-RD01-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-11-RD01-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-006.json",
+          "question_id": "Q-VOL02-11-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-006": "SLOT-VOL02-11-RD01-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-007.json",
+          "question_id": "Q-VOL02-11-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-007": "SLOT-VOL02-11-RD01-007"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-008.json",
+          "question_id": "Q-VOL02-11-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-008": "SLOT-VOL02-11-RD01-008"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-009.json",
+          "question_id": "Q-VOL02-11-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-009": "SLOT-VOL02-11-RD01-009"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-11-RD01-G03.json",
+      "context": "10 The iceman has been placed in a............... room since 1998.\n11 The iceman might get .............. for eggs of the whipworm parasite were found in his gut. 12 There are a variety of mosses and liverworts found around the iceman such as...............\n13 The route of the iceman's last movement might not be.........",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-010.json",
+          "question_id": "Q-VOL02-11-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-010": "SLOT-VOL02-11-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD01-010": {
+              "end": 49,
+              "start": 0,
+              "token": "10 The iceman has been placed in a..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-011.json",
+          "question_id": "Q-VOL02-11-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-011": "SLOT-VOL02-11-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD01-011": {
+              "end": 105,
+              "start": 67,
+              "token": "11 The iceman might get .............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-012.json",
+          "question_id": "Q-VOL02-11-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-012": "SLOT-VOL02-11-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD01-012": {
+              "end": 257,
+              "start": 163,
+              "token": "12 There are a variety of mosses and liverworts found around the iceman such as..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-013.json",
+          "question_id": "Q-VOL02-11-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-013": "SLOT-VOL02-11-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD01-013": {
+              "end": 322,
+              "start": 258,
+              "token": "13 The route of the iceman's last movement might not be........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

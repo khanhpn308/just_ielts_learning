@@ -1,0 +1,50 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "aabfcaffe2a66bdf9583d40a89ffd79741110e7403b1e80d0f04025e05ce2e39",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 889, 6540, 2444], \"page\": 57}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 6,
+  "group_id": "QG-VOL03-06-RD01-G01",
+  "instruction_text": "Questions 1-6\nClassify the following developments as characterising\nWrite the correct letter, A, B or C, in boxes 1-6 on your answer sheet",
+  "passage_id": "PASSAGE-VOL03-06-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "early adolescence"
+    },
+    {
+      "label": "B",
+      "text": "middle adolescence"
+    },
+    {
+      "label": "C",
+      "text": "late adolescence"
+    }
+  ],
+  "start_question_number": 1,
+  "word_limit_rule": null
+}

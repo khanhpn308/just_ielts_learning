@@ -1,0 +1,1204 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/IVU-60/IVU-60-U006.json",
+    "physical_pages": [
+      138,
+      139
+    ],
+    "printed_pages": [
+      136,
+      137
+    ],
+    "status": "extracted_ocr_key",
+    "verification_status": "extracted_ocr_key"
+  },
+  "answer_key_file": "library/private/knowledge/vocabulary/unit_keys/IVU-60/IVU-60-U006.json",
+  "audio_available": false,
+  "audio_dependency_note": "Audio files are missing from the selected source; use recording scripts when present.",
+  "audio_required": true,
+  "audio_track_refs": [],
+  "exercise_pages": [
+    36,
+    37,
+    38,
+    39
+  ],
+  "exercises": [
+    {
+      "adjudication_notes": "Personal self-assessment of English difficulties (A-G).",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "A_ vocabulary B grammar Cc reading D_ writing — pronunciation\n\nF speaking G_ listening",
+      "exercise_id": "EX-IVU-60-U006-1.1",
+      "exercise_number": "1.1",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "Which of the following aspects of English do you find the most difficult?",
+      "key_adjudication_status": "PERSONAL_RESPONSE_EXERCISE",
+      "key_availability": "personal_opinions_no_textbook_key",
+      "physical_pages": [
+        34
+      ],
+      "printed_pages": [
+        32
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "difficulty with. ....",
+      "exercise_id": "EX-IVU-60-U006-1.2",
+      "exercise_number": "1.2",
+      "exercise_type": "listening_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "© Listen to somebody talking about learning a language and say which THREE things in 1.1 she had",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        34
+      ],
+      "printed_pages": [
+        32
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "1 change words from one language to another\n\n2. the ability to do something without making mistakes......\n\n3 something that prevents successful communication .....\n\n4 aperson who has spoken the language from birth «0.0»\n\n5 the ability to speak without hesitation ..........\n\n6 work or carry out daily tasks .\n\n: aval",
+      "exercise_id": "EX-IVU-60-U006-1.3",
+      "exercise_number": "1.3",
+      "exercise_type": "listening_matching",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "@ Listen again and find words that match these definitions.",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        34
+      ],
+      "printed_pages": [
+        32
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "change words from one language to another"
+        },
+        {
+          "item_number": "3",
+          "prompt": "something that prevents successful communication ....."
+        },
+        {
+          "item_number": "4",
+          "prompt": "aperson who has spoken the language from birth «0.0»"
+        },
+        {
+          "item_number": "5",
+          "prompt": "the ability to speak without hesitation .........."
+        },
+        {
+          "item_number": "6",
+          "prompt": "work or carry out daily tasks ."
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "the correct phrase.\nThere is something to be said for You can say that again! having said that have a say\nWhen all is said and done Needless to say That is to say to say the least\n\n1 Bill Hello, Sam, what a surprise meeting you here!\nSAM reeenonnnn !\n\n2 Nuclear power has its problems. Howevet....... many people believe it is the energy source of the future.\n\n3 .. switching to solar energy, although it is still too expensive for many people.\n\n4 Life without a constant supply of water can be difficult,\n\n5 es cummny there is little we can do to save the environment without the full support of industry and the\ngovernment.\n\nuy this had a devastating effect on marine\n\n6 The tanker spilled 5,000 megalitres of oil into the ocean...\n\nlife in the area.\n7 There is a clear link between humans and environmental problems. .... .., wherever humans live, they damage\n\nthe environment in some way.\n\n8 | think it’s important for everyone to .. in how the government is elected.\n\nEffective communication 6\n\nError warning\n\nNote the following common errors with say, speak, talk, tell.\n\nsometing. NB Tell can be used to refer to a chart /graph: The chart tells us how many students were enrolled. However, it is\n\nbetter to use language that is more impersonal: The chart shows how many students were enrolled. NB You should not use say\n\nto talk about charts: A",
+      "exercise_id": "EX-IVU-60-U006-2.1",
+      "exercise_number": "2.1",
+      "exercise_type": "gap_fill",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "dioms ‘J Use a dictionary to check the meaning of the phrases in the box. Then complete sentences 1-8 with",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        34,
+        35
+      ],
+      "printed_pages": [
+        32,
+        33
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Bill Hello, Sam, what a surprise meeting you here!"
+        },
+        {
+          "item_number": "2",
+          "prompt": "Nuclear power has its problems. Howevet....... many people believe it is the energy source of the future."
+        },
+        {
+          "item_number": "4",
+          "prompt": "Life without a constant supply of water can be difficult,"
+        },
+        {
+          "item_number": "5",
+          "prompt": "es cummny there is little we can do to save the environment without the full support of industry and the"
+        },
+        {
+          "item_number": "6",
+          "prompt": "The tanker spilled 5,000 megalitres of oil into the ocean..."
+        },
+        {
+          "item_number": "7",
+          "prompt": "There is a clear link between humans and environmental problems. .... .., wherever humans live, they damage"
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "1 The chart tates us how many students were studying in the college im 1990. .o-4 US. muun\n\n2 I can’t understand what he is speaking. He’s almost incoherent. .....\n\n3 Today I'm going to tell about my last holiday in America. .....\n\n4 Ican talk three languages fluently, but Italian is my mother tongue.\n\n5 learned English from a textbook, so | don’t really understand it when it is said. ..\n\n6 The table says the percentage of people moving into urban areas between 1960 and 1990...........",
+      "exercise_id": "EX-IVU-60-U006-2.2",
+      "exercise_number": "2.2",
+      "exercise_type": "error_correction",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Correct the mistakes in these sentences. ulplybieny",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        35
+      ],
+      "printed_pages": [
+        33
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "The chart tates us how many students were studying in the college im 1990. .o-4 US. muun"
+        },
+        {
+          "item_number": "2",
+          "prompt": "I can’t understand what he is speaking. He’s almost incoherent. ....."
+        },
+        {
+          "item_number": "3",
+          "prompt": "Today I'm going to tell about my last holiday in America. ....."
+        },
+        {
+          "item_number": "4",
+          "prompt": "Ican talk three languages fluently, but Italian is my mother tongue."
+        },
+        {
+          "item_number": "5",
+          "prompt": "learned English from a textbook, so | don’t really understand it when it is said. .."
+        },
+        {
+          "item_number": "6",
+          "prompt": "The table says the percentage of people moving into urban areas between 1960 and 1990..........."
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Cross out the odd word in each group.\n\nasst | (6 Sir ctseseter cutee lesen seo |\ncontact correspond Gecaanee interact\nclose summarise recap __recall\n\n2_ewlan\n3_mean\n\n6 suggest imply intimate propose state\n\nZa tell gesture narrate recount relate\n\nappreciate\n\ncomprehend contradict follow",
+      "exercise_id": "EX-IVU-60-U006-2.3",
+      "exercise_number": "2.3",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "The words in column B should be similar in meaning to those in column A.",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        35
+      ],
+      "printed_pages": [
+        33
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "6",
+          "prompt": "suggest imply intimate propose state"
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "adjudication_notes": "Reading passage text; comprehension items follow in 3.2.",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Signs of success\nDeaf people are making a profound contribution to the study of language\n\nJust as biologists rarely see a new species arise, linguists rarely get to discover an unknown dialect or, even better, to see\nanew language being born. But the past few decades have seen an exception. Academics have been able to follow the\nformation of a new language in Nicaragua. The catch is that it is not a spoken language but, rather, a sign language which\narose spontaneously in deaf children.\n\nThe thing that makes language different from other means of communication is that it is made of units that can be\ncombined in different ways to create different meanings. In a spoken language these units are words; in a sign language\nthese units are gestures. Ann Senghas, of Columbia University, in New York, is one of the linguists who have been studying\nthe way these have gradually evolved in Nicaraguan Sign Language (NSL).\n\n6 Effective communication\n\nThe language emerged in the late 1970s, at a new school for deaf children. Initially, the children were instructed by teachers\nwho could hear. No one taught them how to sign; they simply worked it out for themselves. By conducting experiments\n\non people who attended the school at various points in its history, Dr Senghas has shown how NSL has become more\nsophisticated over time. For example, concepts that an older signer uses a single sign for, such as rolling and falling, have\nbeen unpacked into separate signs by youngsters. Early users, too, did not develop a way of distinguishing left from right.\nDr Senghas showed this by asking signers of different ages to converse about a set of photographs that each cauld see. One\nsigner had to pick a photograph and describe it. The other had to guess which photograph he was referring to.\n\nWhen all the photographs contained the same elements, merely arranged differently, older people, who had learned the early\nform of the language, could neither signal which photo they meant, nor understand the signals of their younger partners. Nor\ncould their younger partners teach them the signs that indicate left and right. The older people clearly understood the concept of\nleft and right, they just could not express it. What intrigues the linguists is that, for a sign language to emerge spontaneously, deaf\nchildren must have some inherent tendency to link gestures to meaning.\n\n£3.24 on Say whether the following statements are true or false. Give an explanation for each answer using words from\n\n1\n\n2\n\n3\n\nthe text. Then use your dictionary to check the meaning of any words in bold that you do not know.\nAnn Senghas studies languages.\nI hhe’s..a. linguist,\n\nTeachers taught the Nicaraguan deaf children how to use sign language.\n\nThe earliest form of the sign language was very basic.\n\nThe older signers were able to show the difference between left and right.\n\nLinguists believe that deaf children are born with the ability to link gestures to meaning.\n\n© Think about your answers to these questions.\nWhat do you need to do to be a good language learner?\nWhat do you think makes a good language teacher?\n\nWhat problems do people experience when they learn your language?",
+      "exercise_id": "EX-IVU-60-U006-3.1",
+      "exercise_number": "3.1",
+      "exercise_type": "reading_comprehension",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "Read the text.",
+      "key_adjudication_status": "OPEN_ENDED_EXERCISE",
+      "key_availability": "reading_passage_prompt_only",
+      "physical_pages": [
+        35,
+        36
+      ],
+      "printed_pages": [
+        33,
+        34
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "6",
+          "prompt": "Effective communication"
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "to the recording to check your answers.\n\nWell, you need to be able to put down your textbooks from time to time and forget about (1).\nonly way to become more (2)... . in a language. You also need to (3)... to (4)\nlanguage as much as you can.\n\n.. another language themselves. They also need to be able\n\nI think the best language teachers are those who can (5)..\nto (6). ... things clearly and in a way that is easy to (7)...\n\nMY (8) cnecnn language is very difficult to learn because of the (9)..\nto other nationalities and difficult for them to (10).\n\n. . The individual sounds are very strange\nEffective communication 6",
+      "exercise_id": "EX-IVU-60-U006-4.2",
+      "exercise_number": "4.2",
+      "exercise_type": "listening_completion",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "@ & Look at these answers to the questions in 4.1 and complete them with a suitable word from this unit. Listen",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        36,
+        37
+      ],
+      "printed_pages": [
+        34,
+        35
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [],
+      "unit_key": "IVU-60-U006"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Academic Reading\n\nFirst words\nThere are over 6,000 different languages today, but how did language evolve in the first place?\n\nPinpointing the origin of language might seem like idle speculation, because sound does not fossilise. However,\nmusic, chit-chat and even humour may have been driving forces in the evolution of language, and gossip possibly\nfreed our ancestors from sitting around wondering what to say next.\n\nThere are over 6,000 different languages today, and the main language families are thought to have arisen as\nmodern humans wandered about the globe in four great migrations beginning 100,000 years ago. But how did\nlanguage evolve in the first place? Potential indicators of early language are written in our genetic code, behaviour\nand culture. The genetic evidence is a gene called FOXP2, in which mutations appear to be responsible for speech\ndefects. FOXP2 in humans differs only slightly from the gene in chimpanzees, and may be about 200,000 years\nold, slightly older than the earliest modern humans. Such a recent origin for language seems at first rather silly.\nHow could our speechless Homo sapiens ancestors colonise the ancient world, spreading from Africa to Asia, and\nperhaps making a short sea-crossing to Indonesia, without language? Well, language can have two meanings: the\n\ninfinite variety of sentences that we string together, and the pointing and grunting communication that we share\nwith other animals.\n\nMarc Hauser (Harvard University) and colleagues argue that the study of animal behaviour and communication\n\ncan teach us how the faculty of language in the narrow human sense evolved. Other animals don’t come close to\nunderstanding our sophisticated thought processes. Nevertheless, the complexity of human expression may have\nstarted off as simple stages in animal ‘thinking’ or problem-solving — for example, number processing (how many\nlions are we up against?), navigation (time to fly south for the winter), or social relations (we need teamwork to build\nthis shelter). In other words, we can potentially track language by looking at the behaviour of other animals.\n\nWilliam Noble and lain Davidson (University of New England) look for the origin of language in early symbolic\nbehaviour and the evolutionary selection in fine motor control. For example, throwing and making stone tools\ncould have developed into simple gestures like pointing that eventually entailed a sense of self-awareness. They\nargue that language is a form of symbolic communication that has its roots in behavioural evolution. Even if archaic\nhumans were physically capable of speech (a hyoid bone for supporting the larynx and tongue has been found in\n\na Neanderthal skeleton), we cannot assume symbolic communication. They conclude that language is a feature of\nanatomically modern humans, and an essential precursor of the earliest symbolic pictures in rock art, ritual burial,\nmajor sea-crossings, structured shelters and hearths - all dating, they argue, to the last 100,000 years.\n\nBut the archaeological debate of when does not really help us with what was occurring in those first chats. Robin Dunbar\n(University of Liverpool) believes they were probably talking about each other — in other words, gossiping. He discovered\narelationship between an animal's group size and its neocortex (the thinking part of the brain), and tried to reconstruct\ngrooming times and group sizes for early humans based on overall size of fossil skulls. Dunbar argues that gossip\nprovides the social glue permitting humans to live in cohesive groups up to the size of about 150, found in population\nstudies among hunter-gatherers, personal networks and corporate organisations. Apes are reliant on grooming’ to stick\ntogether, and that basically constrains their social complexity to groups of 50. Gelada baboons stroke and groom each\nother for several hours per day. Dunbar thus concludes that, if humans had no speech faculty, we would need to devote\n40 per cent of the day to physical grooming, just to meet our social needs.\n\nHumans manage large social networks by ‘verbal grooming’ or gossiping — chatting with friends over coffee, for\nexample. So the ‘audience’ can be much bigger than for grooming or one-on-one massage. Giselle Bastion, who\n\nGrooming: (in animals) cleaning the fur; (in humans) brushing the hair, making your appearance clean and neat\n\n6 Effective communication\n\nrecently completed her PhD at Flinders University, argues that gossip has acquired a bad name, being particularly\nassociated with women and opposed by men who are defending their supposedly objective world. Yet it’s no secret\nthat men gossip too. We are all bent on keeping track of other people and maintaining alliances. But how did we\ngraduate from grooming to gossip? Dunbar notes that just as grooming releases opiates that create a feeling of\nwellbeing in monkeys and apes, so do the smiles and laughter associated with human banter.\n\nDean Falk (Florida State University) suggests that before the first smattering of language there was motherese, that\nmusical gurgling between a mother and her baby, along with a lot of eye contact and touching. Early human babies\ncould not cling on to their mother as she walked on two feet, so motherese evolved to soothe and control infants.\nMotherese is a small social step up from the contact calls of primates, but at this stage grooming probably still did\nmost of the bonding.\n\nSo when did archaic human groups get too big to groom each other? Dunbar suggests that nomadic expansion\nout of Africa, maybe 500,000 years ago, demanded larger group sizes and language sophistication to form the\nvarious alliances necessary for survival. Davidson and Noble, who reject Dunbar’s gossip theory, suggest that there\nwas a significant increase in brain size from about 400,000 years ago, and this may correlate with increasing infant\ndependence. Still, it probably took a long time before a mother delivered humanity's maiden speech. Nevertheless,\nonce the words were out, and eventually put on paper, they acquired an existence of their own. Reading gossip\nmagazines and newspapers today is essentially one-way communication with total strangers — a far cry from the\nroots of language.\n\nQuestions 1-5\nChoose the correct answer, A, B, C or D.\n\n1 In paragraph 1, the writer uses the term ‘idle speculation’ to refer to the study of\nA It cannot be separated from other forms of expression.\nB_ It may be impossible to identify with any certainty.\nC It shows that our need to talk is greater than any other.\nD It most likely occurred as a way to relieve boredom.\n\n2 What does the writer tell us about FOXP2?\nA tis the main difference between chimpanzees and humans.\nB It explains why early man was unable to talk.\nC It was first discovered when diagnosing speech problems.\nD It may have first appeared just before modern humans did.\n\n3 In the second paragraph, what notion does the writer refer to as being ‘rather silly’?\nA that language began such a long time ago\nB_ that man could travel around the world unable to talk\nC that chimpanzees might ever be able to talk\nD_ that communication between chimpanzees pre-dates man\n\n4 Inthe third paragraph, the writer refers to ‘lions’ in order to?\nA illustrate the type of communication needs faced by early man.\nB_ indicate how vulnerable early man was to predators.\nC provide evidence of other species existing at the same time.\nD_ show the relationship between early humans and other animals.\n\n5 Gelada baboons are mentioned in order to show that\nA _ using grooming to form social bonds limits the size of a social group.\nB_ early humans would probably have lived in groups of up to 50.\nC baboons’ social groups are larger than those of early humans.\nD_ baboons spend 40 per cent of their time grooming each other.\nEffective communication 6\n\nTest tip ulilplybiery>\n\nFor matching items, first locate all the people listed in the text. Read all the views\nthey express and then find the statement which matches this. NB The ideas or\n\nstatements in the questions will not be expressed in exactly the same words as in the\ntext and they will not be in the same order as in the text. You may not need to use all\nof the people in the list.\n\nQuestions 6-14\n\nLook at the following statements (questions 6-14) below and the list of people.\nMatch each statement with the correct person or people, A-E.\n\nWrite the correct letter, A-E, next to questions 6-14.\n\nNB You may use any letter more than once.\n\n6 There is physical evidence of increased human intelligence up to 400,000 years ago.\n\n7 Inthe modern world, gossiping is seen in a negative way. .\n\n8 Language must have developed before art and travel. ...\n\n9 The development of human language can be gauged by studying other species.\n\n10 Gossiping makes humans feel good. ...\n\n11 The actions of early humans could have evolved into a form of communication. ...\n\n12 The first language emerged through a parent talking to an infant.\n\n13 Gossip was the first purpose of human communication.\n\n14 Early humans used language to help them live together.\n\nList of people\nHauser\nNoble and Davidson\n\nDunbar\nBastion\nFalk",
+      "exercise_id": "EX-IVU-60-U006-Test_practice",
+      "exercise_number": "Test practice",
+      "exercise_type": "ielts_test_practice_reading",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "i",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        37,
+        38,
+        39
+      ],
+      "printed_pages": [
+        35,
+        36,
+        37
+      ],
+      "source_id": "IVU-60",
+      "sub_items": [
+        {
+          "item_number": "40",
+          "prompt": "per cent of the day to physical grooming, just to meet our social needs."
+        },
+        {
+          "item_number": "6",
+          "prompt": "Effective communication"
+        },
+        {
+          "item_number": "1",
+          "prompt": "In paragraph 1, the writer uses the term ‘idle speculation’ to refer to the study of"
+        },
+        {
+          "item_number": "2",
+          "prompt": "What does the writer tell us about FOXP2?"
+        },
+        {
+          "item_number": "3",
+          "prompt": "In the second paragraph, what notion does the writer refer to as being ‘rather silly’?"
+        },
+        {
+          "item_number": "4",
+          "prompt": "Inthe third paragraph, the writer refers to ‘lions’ in order to?"
+        },
+        {
+          "item_number": "5",
+          "prompt": "Gelada baboons are mentioned in order to show that"
+        },
+        {
+          "item_number": "6",
+          "prompt": "There is physical evidence of increased human intelligence up to 400,000 years ago."
+        },
+        {
+          "item_number": "7",
+          "prompt": "Inthe modern world, gossiping is seen in a negative way. ."
+        },
+        {
+          "item_number": "8",
+          "prompt": "Language must have developed before art and travel. ..."
+        },
+        {
+          "item_number": "9",
+          "prompt": "The development of human language can be gauged by studying other species."
+        },
+        {
+          "item_number": "10",
+          "prompt": "Gossiping makes humans feel good. ..."
+        },
+        {
+          "item_number": "11",
+          "prompt": "The actions of early humans could have evolved into a form of communication. ..."
+        },
+        {
+          "item_number": "12",
+          "prompt": "The first language emerged through a parent talking to an infant."
+        },
+        {
+          "item_number": "13",
+          "prompt": "Gossip was the first purpose of human communication."
+        },
+        {
+          "item_number": "14",
+          "prompt": "Early humans used language to help them live together."
+        }
+      ],
+      "unit_key": "IVU-60-U006"
+    }
+  ],
+  "figures": [
+    {
+      "file": "library/private/knowledge/vocabulary/assets/figures/IVU-60/IVU-60-U006_p033.png",
+      "physical_page": 35,
+      "printed_page": 33,
+      "reason": "Matched visual/table keyword: 'chart'"
+    },
+    {
+      "file": "library/private/knowledge/vocabulary/assets/figures/IVU-60/IVU-60-U006_p035.png",
+      "physical_page": 37,
+      "printed_page": 35,
+      "reason": "Matched visual/table keyword: 'per cent'"
+    },
+    {
+      "file": "library/private/knowledge/vocabulary/assets/figures/IVU-60/IVU-60-U006_p036.png",
+      "physical_page": 38,
+      "printed_page": 36,
+      "reason": "Matched visual/table keyword: 'per cent'"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "AUDIO_MISSING"
+    ]
+  },
+  "language_functions": [
+    "definition_and_explanation"
+  ],
+  "missing_items": [],
+  "ocr_defects_corrected": [
+    "Removed scan watermark/artifact in line: irlanguage",
+    "Repaired dropped-dot exercise header '13' -> '1.3'"
+  ],
+  "physical_pages": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "printed_pages": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "processing_version": "2.1.0-A01-r1",
+  "readiness_status": "LEARNING_READY",
+  "recording_scripts": [
+    {
+      "pdf_pages": [
+        162
+      ],
+      "printed_pages": [
+        160
+      ],
+      "recording_code": "6a",
+      "track_id": "Recording 6a",
+      "transcript": "I'm a French teacher, but | remember when | first started to learn the\nlanguage | really struggled with it. | didn't really have a problem with the\npronunciation like the other kids in my class; | was just overwhelmed by\nall of the vocabulary. But | persevered and soon | was scoring ten out of\nten in all of the tests. By the time | got to university | could produce essays\nirllanguage\nand translate eighteenth century texts without much difficulty and |\nactually enjoyed learning the grammar rules. Then, as part of my university\ncourse | had to go and live in France for a year. That's when | learned that\ncommunication was more important than accuracy. As soon as | arrived\n| realised | didn’t know how to order the type of coffee | liked, and trying\nto find accommodation was a nightmare. | called people about ads in\nthe paper, but | had to keep putting the phone down because | couldn't\nunderstand a word they were saying — they all spoke so quickly! There\nwas a very real language barrier. | could see then that there's no point in\njust knowing words if you can't hold a conversation with a native speaker.\nFluency is what helps you to function properly — it’s what helps you get a\njob, hold a conversation or just buy the things you need.",
+      "unit_key": "IVU-60-U006",
+      "unit_number": 6
+    },
+    {
+      "pdf_pages": [
+        162
+      ],
+      "printed_pages": [
+        160
+      ],
+      "recording_code": "6b",
+      "track_id": "Recording 6b",
+      "transcript": "Teacher: What do you think you need to do to be a good language\nlearner?\nStudent: Well, you need to be able to put down your textbooks from time\nto time and forget about accuracy. That's the only way to become more\nfluent in a language. You also need to speak to native speakers of the\nlanguage as much as you can.\nTeacher: What do you think makes a good language teacher?\nStudent: | think the best language teachers are those who can speak\nanother language themselves. Teachers also need to be able to explain\nthings clearly and in a way that is easy to follow.\nTeacher: What problems do people experience when learning your\nlanguage?\nStudent: My first language is very difficult to learn because of the\npronunciation. The individual sounds are very strange to other\nnationalities and often difficult for them to pronounce.",
+      "unit_key": "IVU-60-U006",
+      "unit_number": 6
+    }
+  ],
+  "reused_ocr_pages_count": 0,
+  "source_id": "IVU-60",
+  "source_sha256": "9cbf654572ce5f698792df069d16a6b771e05da4f05b004fc4d261cddd599bbe",
+  "subtopics": "Language, linguistics",
+  "test_practice": "Academic Reading",
+  "theory": {
+    "collocations": [],
+    "error_warnings": [
+      "Error warning\n\nNote the following common errors with say, speak, talk, tell.\n\nsometing. NB Tell can be used to refer to a chart /graph: The chart tells us how many students were enrolled. However, it is\n\nbetter to use language that is more impersonal: The chart shows how many students were enrolled. NB You should not use say\n\nto talk about charts: A"
+    ],
+    "examples": [],
+    "grammar_patterns": [
+      {
+        "content": "Error warning\n\nNote the following common errors with say, speak, talk, tell.\n\nsometing. NB Tell can be used to refer to a chart /graph: The chart tells us how many students were enrolled. However, it is\n\nbetter to use language that is more impersonal: The chart shows how many students were enrolled. NB You should not use say\n\nto talk about charts: A",
+        "type": "error_warning"
+      }
+    ],
+    "raw_text": "--- PAGE BREAK (Printed p.32 / PDF p.34) ---\n\nEffective communication\n\nLanguage, linguistics\n\nMB ianguage\n\n1.1 | Which of the following aspects of English do you find the most difficult?\nA_ vocabulary B grammar Cc reading D_ writing — pronunciation\n\nF speaking G_ listening\n\n1.2 © Listen to somebody talking about learning a language and say which THREE things in 1.1 she had\ndifficulty with. ....\n\n13. @ Listen again and find words that match these definitions.\n\n1 change words from one language to another\n\n2. the ability to do something without making mistakes......\n\n3 something that prevents successful communication .....\n\n4 aperson who has spoken the language from birth «0.0»\n\n5 the ability to speak without hesitation ..........\n\n6 work or carry out daily tasks .\n\n: aval\n2.1 idioms ‘J Use a dictionary to check the meaning of the phrases in the box. Then complete sentences 1-8 with\nthe correct phrase.\nThere is something to be said for You can say that again! having said that have a say\nWhen all is said and done Needless to say That is to say to say the least\n\n1 Bill Hello, Sam, what a surprise meeting you here!\nSAM reeenonnnn !\n\n2 Nuclear power has its problems. Howevet....... many people believe it is the energy source of the future.\n\n3 .. switching to solar energy, although it is still too expensive for many people.\n\n4 Life without a constant supply of water can be difficult,\n\n5 es cummny there is little we can do to save the environment without the full support of industry and the\ngovernment.\n\nuy this had a devastating effect on marine\n\n6 The tanker spilled 5,000 megalitres of oil into the ocean...\n\nlife in the area.\n7 There is a clear link between humans and environmental problems. .... .., wherever humans live, they damage\n\nthe environment in some way.\n\n8 | think it’s important for everyone to .. in how the government is elected.\n\n32\n\n--- PAGE BREAK (Printed p.33 / PDF p.35) ---\n\nEffective communication 6\n\nError warning\n\nNote the following common errors with say, speak, talk, tell.\n\nsometing. NB Tell can be used to refer to a chart /graph: The chart tells us how many students were enrolled. However, it is\n\nbetter to use language that is more impersonal: The chart shows how many students were enrolled. NB You should not use say\n\nto talk about charts: A\n\n2.2 | Correct the mistakes in these sentences. ulplybieny\n1 The chart tates us how many students were studying in the college im 1990. .o-4 US. muun\n\n2 I can’t understand what he is speaking. He’s almost incoherent. .....\n\n3 Today I'm going to tell about my last holiday in America. .....\n\n4 Ican talk three languages fluently, but Italian is my mother tongue.\n\n5 learned English from a textbook, so | don’t really understand it when it is said. ..\n\n6 The table says the percentage of people moving into urban areas between 1960 and 1990...........\n\n2.3 | The words in column B should be similar in meaning to those in column A.\nCross out the odd word in each group.\n\nasst | (6 Sir ctseseter cutee lesen seo |\ncontact correspond Gecaanee interact\nclose summarise recap __recall\n\n2_ewlan\n3_mean\n\n6 suggest imply intimate propose state\n\nZa tell gesture narrate recount relate\n\nappreciate\n\ncomprehend contradict follow\n\n3.1 Read the text.\n\nSigns of success\nDeaf people are making a profound contribution to the study of language\n\nJust as biologists rarely see a new species arise, linguists rarely get to discover an unknown dialect or, even better, to see\nanew language being born. But the past few decades have seen an exception. Academics have been able to follow the\nformation of a new language in Nicaragua. The catch is that it is not a spoken language but, rather, a sign language which\narose spontaneously in deaf children.\n\nThe thing that makes language different from other means of communication is that it is made of units that can be\ncombined in different ways to create different meanings. In a spoken language these units are words; in a sign language\nthese units are gestures. Ann Senghas, of Columbia University, in New York, is one of the linguists who have been studying\nthe way these have gradually evolved in Nicaraguan Sign Language (NSL).\n\n33\n\n--- PAGE BREAK (Printed p.34 / PDF p.36) ---\n\n6 Effective communication\n\nThe language emerged in the late 1970s, at a new school for deaf children. Initially, the children were instructed by teachers\nwho could hear. No one taught them how to sign; they simply worked it out for themselves. By conducting experiments\n\non people who attended the school at various points in its history, Dr Senghas has shown how NSL has become more\nsophisticated over time. For example, concepts that an older signer uses a single sign for, such as rolling and falling, have\nbeen unpacked into separate signs by youngsters. Early users, too, did not develop a way of distinguishing left from right.\nDr Senghas showed this by asking signers of different ages to converse about a set of photographs that each cauld see. One\nsigner had to pick a photograph and describe it. The other had to guess which photograph he was referring to.\n\nWhen all the photographs contained the same elements, merely arranged differently, older people, who had learned the early\nform of the language, could neither signal which photo they meant, nor understand the signals of their younger partners. Nor\ncould their younger partners teach them the signs that indicate left and right. The older people clearly understood the concept of\nleft and right, they just could not express it. What intrigues the linguists is that, for a sign language to emerge spontaneously, deaf\nchildren must have some inherent tendency to link gestures to meaning.\n\n£3.24 on Say whether the following statements are true or false. Give an explanation for each answer using words from\n\n1\n\n2\n\n3\n\nthe text. Then use your dictionary to check the meaning of any words in bold that you do not know.\nAnn Senghas studies languages.\nI hhe’s..a. linguist,\n\nTeachers taught the Nicaraguan deaf children how to use sign language.\n\nThe earliest form of the sign language was very basic.\n\nThe older signers were able to show the difference between left and right.\n\nLinguists believe that deaf children are born with the ability to link gestures to meaning.\n\n© Think about your answers to these questions.\nWhat do you need to do to be a good language learner?\nWhat do you think makes a good language teacher?\n\nWhat problems do people experience when they learn your language?\n\nE 4.2 | |@ & Look at these answers to the questions in 4.1 and complete them with a suitable word from this unit. Listen\n\n34\n\nto the recording to check your answers.\n\nWell, you need to be able to put down your textbooks from time to time and forget about (1).\nonly way to become more (2)... . in a language. You also need to (3)... to (4)\nlanguage as much as you can.\n\n.. another language themselves. They also need to be able\n\nI think the best language teachers are those who can (5)..\nto (6). ... things clearly and in a way that is easy to (7)...\n\nMY (8) cnecnn language is very difficult to learn because of the (9)..\nto other nationalities and difficult for them to (10).\n\n. . The individual sounds are very strange\n\n--- PAGE BREAK (Printed p.35 / PDF p.37) ---\n\nEffective communication 6\nTest practice i\n\nAcademic Reading\n\nFirst words\nThere are over 6,000 different languages today, but how did language evolve in the first place?\n\nPinpointing the origin of language might seem like idle speculation, because sound does not fossilise. However,\nmusic, chit-chat and even humour may have been driving forces in the evolution of language, and gossip possibly\nfreed our ancestors from sitting around wondering what to say next.\n\nThere are over 6,000 different languages today, and the main language families are thought to have arisen as\nmodern humans wandered about the globe in four great migrations beginning 100,000 years ago. But how did\nlanguage evolve in the first place? Potential indicators of early language are written in our genetic code, behaviour\nand culture. The genetic evidence is a gene called FOXP2, in which mutations appear to be responsible for speech\ndefects. FOXP2 in humans differs only slightly from the gene in chimpanzees, and may be about 200,000 years\nold, slightly older than the earliest modern humans. Such a recent origin for language seems at first rather silly.\nHow could our speechless Homo sapiens ancestors colonise the ancient world, spreading from Africa to Asia, and\nperhaps making a short sea-crossing to Indonesia, without language? Well, language can have two meanings: the\n\ninfinite variety of sentences that we string together, and the pointing and grunting communication that we share\nwith other animals.\n\nMarc Hauser (Harvard University) and colleagues argue that the study of animal behaviour and communication\n\ncan teach us how the faculty of language in the narrow human sense evolved. Other animals don’t come close to\nunderstanding our sophisticated thought processes. Nevertheless, the complexity of human expression may have\nstarted off as simple stages in animal ‘thinking’ or problem-solving — for example, number processing (how many\nlions are we up against?), navigation (time to fly south for the winter), or social relations (we need teamwork to build\nthis shelter). In other words, we can potentially track language by looking at the behaviour of other animals.\n\nWilliam Noble and lain Davidson (University of New England) look for the origin of language in early symbolic\nbehaviour and the evolutionary selection in fine motor control. For example, throwing and making stone tools\ncould have developed into simple gestures like pointing that eventually entailed a sense of self-awareness. They\nargue that language is a form of symbolic communication that has its roots in behavioural evolution. Even if archaic\nhumans were physically capable of speech (a hyoid bone for supporting the larynx and tongue has been found in\n\na Neanderthal skeleton), we cannot assume symbolic communication. They conclude that language is a feature of\nanatomically modern humans, and an essential precursor of the earliest symbolic pictures in rock art, ritual burial,\nmajor sea-crossings, structured shelters and hearths - all dating, they argue, to the last 100,000 years.\n\nBut the archaeological debate of when does not really help us with what was occurring in those first chats. Robin Dunbar\n(University of Liverpool) believes they were probably talking about each other — in other words, gossiping. He discovered\narelationship between an animal's group size and its neocortex (the thinking part of the brain), and tried to reconstruct\ngrooming times and group sizes for early humans based on overall size of fossil skulls. Dunbar argues that gossip\nprovides the social glue permitting humans to live in cohesive groups up to the size of about 150, found in population\nstudies among hunter-gatherers, personal networks and corporate organisations. Apes are reliant on grooming’ to stick\ntogether, and that basically constrains their social complexity to groups of 50. Gelada baboons stroke and groom each\nother for several hours per day. Dunbar thus concludes that, if humans had no speech faculty, we would need to devote\n40 per cent of the day to physical grooming, just to meet our social needs.\n\nHumans manage large social networks by ‘verbal grooming’ or gossiping — chatting with friends over coffee, for\nexample. So the ‘audience’ can be much bigger than for grooming or one-on-one massage. Giselle Bastion, who\n\nGrooming: (in animals) cleaning the fur; (in humans) brushing the hair, making your appearance clean and neat\n\n35\n\n--- PAGE BREAK (Printed p.36 / PDF p.38) ---\n\n6 Effective communication\n\nrecently completed her PhD at Flinders University, argues that gossip has acquired a bad name, being particularly\nassociated with women and opposed by men who are defending their supposedly objective world. Yet it’s no secret\nthat men gossip too. We are all bent on keeping track of other people and maintaining alliances. But how did we\ngraduate from grooming to gossip? Dunbar notes that just as grooming releases opiates that create a feeling of\nwellbeing in monkeys and apes, so do the smiles and laughter associated with human banter.\n\nDean Falk (Florida State University) suggests that before the first smattering of language there was motherese, that\nmusical gurgling between a mother and her baby, along with a lot of eye contact and touching. Early human babies\ncould not cling on to their mother as she walked on two feet, so motherese evolved to soothe and control infants.\nMotherese is a small social step up from the contact calls of primates, but at this stage grooming probably still did\nmost of the bonding.\n\nSo when did archaic human groups get too big to groom each other? Dunbar suggests that nomadic expansion\nout of Africa, maybe 500,000 years ago, demanded larger group sizes and language sophistication to form the\nvarious alliances necessary for survival. Davidson and Noble, who reject Dunbar’s gossip theory, suggest that there\nwas a significant increase in brain size from about 400,000 years ago, and this may correlate with increasing infant\ndependence. Still, it probably took a long time before a mother delivered humanity's maiden speech. Nevertheless,\nonce the words were out, and eventually put on paper, they acquired an existence of their own. Reading gossip\nmagazines and newspapers today is essentially one-way communication with total strangers — a far cry from the\nroots of language.\n\nQuestions 1-5\nChoose the correct answer, A, B, C or D.\n\n1 In paragraph 1, the writer uses the term ‘idle speculation’ to refer to the study of\nA It cannot be separated from other forms of expression.\nB_ It may be impossible to identify with any certainty.\nC It shows that our need to talk is greater than any other.\nD It most likely occurred as a way to relieve boredom.\n\n2 What does the writer tell us about FOXP2?\nA tis the main difference between chimpanzees and humans.\nB It explains why early man was unable to talk.\nC It was first discovered when diagnosing speech problems.\nD It may have first appeared just before modern humans did.\n\n3 In the second paragraph, what notion does the writer refer to as being ‘rather silly’?\nA that language began such a long time ago\nB_ that man could travel around the world unable to talk\nC that chimpanzees might ever be able to talk\nD_ that communication between chimpanzees pre-dates man\n\n4 Inthe third paragraph, the writer refers to ‘lions’ in order to?\nA illustrate the type of communication needs faced by early man.\nB_ indicate how vulnerable early man was to predators.\nC provide evidence of other species existing at the same time.\nD_ show the relationship between early humans and other animals.\n\n5 Gelada baboons are mentioned in order to show that\nA _ using grooming to form social bonds limits the size of a social group.\nB_ early humans would probably have lived in groups of up to 50.\nC baboons’ social groups are larger than those of early humans.\nD_ baboons spend 40 per cent of their time grooming each other.\n\n--- PAGE BREAK (Printed p.37 / PDF p.39) ---\n\nEffective communication 6\n\nTest tip ulilplybiery>\n\nFor matching items, first locate all the people listed in the text. Read all the views\nthey express and then find the statement which matches this. NB The ideas or\n\nstatements in the questions will not be expressed in exactly the same words as in the\ntext and they will not be in the same order as in the text. You may not need to use all\nof the people in the list.\n\nQuestions 6-14\n\nLook at the following statements (questions 6-14) below and the list of people.\nMatch each statement with the correct person or people, A-E.\n\nWrite the correct letter, A-E, next to questions 6-14.\n\nNB You may use any letter more than once.\n\n6 There is physical evidence of increased human intelligence up to 400,000 years ago.\n\n7 Inthe modern world, gossiping is seen in a negative way. .\n\n8 Language must have developed before art and travel. ...\n\n9 The development of human language can be gauged by studying other species.\n\n10 Gossiping makes humans feel good. ...\n\n11 The actions of early humans could have evolved into a form of communication. ...\n\n12 The first language emerged through a parent talking to an infant.\n\n13 Gossip was the first purpose of human communication.\n\n14 Early humans used language to help them live together.\n\nList of people\nHauser\nNoble and Davidson\n\nDunbar\nBastion\nFalk\n\n37",
+    "test_tips": [],
+    "vocabulary_notes": [],
+    "vocabulary_targets": [
+      {
+        "ipa": "/‘ekjaresi/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "accuracy"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "communication"
+      },
+      {
+        "ipa": "/‘konsept/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "concept"
+      },
+      {
+        "ipa": "/kan'd3ektfo/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "conjecture"
+      },
+      {
+        "ipa": "/‘daralekt/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "dialect"
+      },
+      {
+        "ipa": "/'flu:ansi/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "fluency"
+      },
+      {
+        "ipa": "/‘dzestfa/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "gesture"
+      },
+      {
+        "ipa": "/,hezi'te1fan/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "hesitation"
+      },
+      {
+        "ipa": "/‘lengwid3/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "language"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "language barrier"
+      },
+      {
+        "ipa": "/‘Iuggwist/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "linguist"
+      },
+      {
+        "ipa": "/lip'gwistiks/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "linguistics"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "means of communication"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "mother tongue"
+      },
+      {
+        "ipa": null,
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "native speaker"
+      },
+      {
+        "ipa": "/pra,nansi'e1fan/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "pronunciation"
+      },
+      {
+        "ipa": "/sain ‘lengwid3/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "sign language"
+      },
+      {
+        "ipa": "/va'keebjalari/",
+        "pos": "Nouns",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "vocabulary"
+      },
+      {
+        "ipa": "/,inkou'hierent/",
+        "pos": "Adjectives",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "incoherent"
+      },
+      {
+        "ipa": "/in'herant/",
+        "pos": "Adjectives",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "inherent"
+      },
+      {
+        "ipa": "/so'fistikeitid/",
+        "pos": "Adjectives",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "sophisticated"
+      },
+      {
+        "ipa": "/spon'teinias/",
+        "pos": "Adjectives",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "spontaneous"
+      },
+      {
+        "ipa": "/‘kleerifai/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "clarify"
+      },
+      {
+        "ipa": "/ka'mju:nikert/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "communicate"
+      },
+      {
+        "ipa": "/,kpmpri'hend/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "comprehend"
+      },
+      {
+        "ipa": "/kan'klu:d/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "conclude"
+      },
+      {
+        "ipa": "/kan'fa:m/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "confirm"
+      },
+      {
+        "ipa": "/kpn'v3:s/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "converse"
+      },
+      {
+        "ipa": "/di'fain/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "define"
+      },
+      {
+        "ipa": "/‘demonstreit/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "demonstrate"
+      },
+      {
+        "ipa": "/di'stipgw1f/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "distinguish"
+      },
+      {
+        "ipa": "/t'm3:d3/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "emerge"
+      },
+      {
+        "ipa": "/t'volv/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "evolve"
+      },
+      {
+        "ipa": "/tk'splein/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "explain"
+      },
+      {
+        "ipa": "/1k'spres/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "express"
+      },
+      {
+        "ipa": "/‘tlastrert/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "illustrate"
+      },
+      {
+        "ipa": "/im'plat/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "imply"
+      },
+      {
+        "ipa": "/‘indikert/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "indicate"
+      },
+      {
+        "ipa": "/pra'nauns/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "pronounce"
+      },
+      {
+        "ipa": "/r1'koxI/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "recall"
+      },
+      {
+        "ipa": "/r1'f3:/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "refer (to)"
+      },
+      {
+        "ipa": "/‘signifai/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "signify"
+      },
+      {
+        "ipa": "/steit/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "state"
+      },
+      {
+        "ipa": "/'stata/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "stutter"
+      },
+      {
+        "ipa": "/sa'dzest/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "suggest"
+      },
+      {
+        "ipa": "/treenz'lert/",
+        "pos": "Verbs",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "translate"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "have a say"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "having said that"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "needless to say"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "that is to say"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "there is something to be said for"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "to say the least"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "when all is said and done"
+      },
+      {
+        "ipa": null,
+        "pos": "Idioms",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "you can say that again!"
+      }
+    ]
+  },
+  "theory_pages": [
+    34,
+    35
+  ],
+  "title": "Effective communication",
+  "topics": [
+    "media_and_communication",
+    "academic_language"
+  ],
+  "transcript_available": true,
+  "unit_key": "IVU-60-U006",
+  "unit_number": 6,
+  "wordlist": [
+    {
+      "ipa": "/‘ekjaresi/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "accuracy"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "communication"
+    },
+    {
+      "ipa": "/‘konsept/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "concept"
+    },
+    {
+      "ipa": "/kan'd3ektfo/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "conjecture"
+    },
+    {
+      "ipa": "/‘daralekt/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "dialect"
+    },
+    {
+      "ipa": "/'flu:ansi/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "fluency"
+    },
+    {
+      "ipa": "/‘dzestfa/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "gesture"
+    },
+    {
+      "ipa": "/,hezi'te1fan/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "hesitation"
+    },
+    {
+      "ipa": "/‘lengwid3/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "language"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "language barrier"
+    },
+    {
+      "ipa": "/‘Iuggwist/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "linguist"
+    },
+    {
+      "ipa": "/lip'gwistiks/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "linguistics"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "means of communication"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "mother tongue"
+    },
+    {
+      "ipa": null,
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "native speaker"
+    },
+    {
+      "ipa": "/pra,nansi'e1fan/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "pronunciation"
+    },
+    {
+      "ipa": "/sain ‘lengwid3/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "sign language"
+    },
+    {
+      "ipa": "/va'keebjalari/",
+      "pos": "Nouns",
+      "printed_page": 168,
+      "term": "vocabulary"
+    },
+    {
+      "ipa": "/,inkou'hierent/",
+      "pos": "Adjectives",
+      "printed_page": 168,
+      "term": "incoherent"
+    },
+    {
+      "ipa": "/in'herant/",
+      "pos": "Adjectives",
+      "printed_page": 168,
+      "term": "inherent"
+    },
+    {
+      "ipa": "/so'fistikeitid/",
+      "pos": "Adjectives",
+      "printed_page": 168,
+      "term": "sophisticated"
+    },
+    {
+      "ipa": "/spon'teinias/",
+      "pos": "Adjectives",
+      "printed_page": 168,
+      "term": "spontaneous"
+    },
+    {
+      "ipa": "/‘kleerifai/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "clarify"
+    },
+    {
+      "ipa": "/ka'mju:nikert/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "communicate"
+    },
+    {
+      "ipa": "/,kpmpri'hend/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "comprehend"
+    },
+    {
+      "ipa": "/kan'klu:d/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "conclude"
+    },
+    {
+      "ipa": "/kan'fa:m/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "confirm"
+    },
+    {
+      "ipa": "/kpn'v3:s/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "converse"
+    },
+    {
+      "ipa": "/di'fain/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "define"
+    },
+    {
+      "ipa": "/‘demonstreit/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "demonstrate"
+    },
+    {
+      "ipa": "/di'stipgw1f/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "distinguish"
+    },
+    {
+      "ipa": "/t'm3:d3/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "emerge"
+    },
+    {
+      "ipa": "/t'volv/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "evolve"
+    },
+    {
+      "ipa": "/tk'splein/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "explain"
+    },
+    {
+      "ipa": "/1k'spres/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "express"
+    },
+    {
+      "ipa": "/'d3estfo/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "gesture"
+    },
+    {
+      "ipa": "/‘tlastrert/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "illustrate"
+    },
+    {
+      "ipa": "/im'plat/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "imply"
+    },
+    {
+      "ipa": "/‘indikert/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "indicate"
+    },
+    {
+      "ipa": "/pra'nauns/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "pronounce"
+    },
+    {
+      "ipa": "/r1'koxI/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "recall"
+    },
+    {
+      "ipa": "/r1'f3:/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "refer (to)"
+    },
+    {
+      "ipa": "/‘signifai/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "signify"
+    },
+    {
+      "ipa": "/steit/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "state"
+    },
+    {
+      "ipa": "/'stata/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "stutter"
+    },
+    {
+      "ipa": "/sa'dzest/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "suggest"
+    },
+    {
+      "ipa": "/treenz'lert/",
+      "pos": "Verbs",
+      "printed_page": 168,
+      "term": "translate"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "have a say"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "having said that"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "needless to say"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "that is to say"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "there is something to be said for"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "to say the least"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "when all is said and done"
+    },
+    {
+      "ipa": null,
+      "pos": "Idioms",
+      "printed_page": 168,
+      "term": "you can say that again!"
+    }
+  ]
+}

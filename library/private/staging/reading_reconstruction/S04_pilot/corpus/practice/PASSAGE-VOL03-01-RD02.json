@@ -1,0 +1,82 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "3f592d71bd0a043b6e6050c6daec9b6ca4585cc6d40eaccf9d55e93bf3bd23df",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [726, 929, 9266, 2382], \"page\": 6}, {\"box\": [726, 2598, 9266, 4952], \"page\": 6}, {\"box\": [726, 5185, 9290, 6610], \"page\": 6}, {\"box\": [726, 6849, 9258, 8279], \"page\": 6}, {\"box\": [734, 8519, 9266, 9390], \"page\": 6}, {\"box\": [734, 558, 9000, 872], \"page\": 7}, {\"box\": [726, 1111, 9177, 2912], \"page\": 7}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "It has long been held that decision made collectively by large groups of people are more likely to turn out to be accurate than decisions made by individuals. The idea goes back to the ‘jury theorem’ of Nicolas de Condorcet, an 18th-century French philosopher who was one of the first to apply mathematics to the social sciences. Condorcet’s theory describes collective decisions , outlining how democratic decisions tend to outperform dictatorial ones. If, for example , each member of a jury has only partial information ,the majority decision is more likely to be correct than a decision arrived at by a single juror. Moreover, the probability of a correct decision increases with the size of the jury.\n\nNow it is becoming clear that group decisions are also extremely valuable for the success of social animals, such as ants ,bees ,birds and dolphins .Bees make collective decisions ,and they do it rather well, according to Christian List of the London School of Economics ,who has studied group decision-making in humans and animals. Researchers led by Dr List looked at colonies once the original colony reaches a certain size. The queen goes off with about two-thirds of the worker bees to live in a new home or nest , leaving a daughter queen in the old nest with the remaining workers. Among the bees that depart are some that have searched for and found some new nest sites , and reported back using a characteristic body movement known as a ‘waggle dance’ to indicate to the other bees the suitable places they have located. The longer the dance, the better the site. After a while , other bees start to visit the sites signaled by their companions to see for themselves and, on their return, also perform more waggle dances. The process eventually leads to a consensus on the best site and the breakaway swarm migrates. The decision is remarkably reliable ,with the bees choosing the best site even when there are only small difference between alternative sites.\n\nBut exactly how do bees reach such a robust consensus? To find out ,Dr List and his colleagues used a computer generated model of the decision-making process. By experimenting with it they found that, when bees in the model were very good at finding nesting sites but did not share their information, this dramatically slowed down the migration ,leaving the swarm homelss and vulnerable .Conversely ,bees in the model blindly following the waggle dances of others without first checking. The researchers concluded that the ability of bees to identify successfully and quickly the best site depends on both the bees ‘interdependence in communicating the whereabouts of the bees site, and their independence in confirming this information for themselves.\n\nAnother situation in which collective decisions are taken occurs when animals are either isolated from crucial sources of information or dominated by other members of the group. José Halloy of the Free University of Brussels in Belgium used robotic cockroaches to subvert the behaviour of living cockroaches and control their decision-making process. In his experiment, the artificial bugs were introduced to the live ones and soon became sufficiently socially integrated that they were perceived by the real cockroaches as equals. By manipulating the robots , which were in the minority , Halloy was able to persuade the living cockroaches to choose an inappropriate shelter-even one which they had rejected before being infiltrated by the robots.\n\nThe way insects put into effect collective decisions can be complex and as important as the decisions themselves .At the University of Bristol, in the UK, Nigel Franks and his colleagues studied how a species of ant establishes a new nest. Franks and his associates reported how the insects reduce the problems associated with making a necessarily swift choice. If the ants’ existing nest become suddenly threatened, the insects choose certain ants to act as scouts to find a new nest. How quickly they accomplish the transfer to a new home depends not only on how soon the best available site is found, but also on how quickly the migration there can be achieved.\n\nOnce the suitable new nest is identified , the chosen ants begin to lead others , which have made it to the new site or which may simply be in the vicinity , back to the original threatened nest. In this way, those ants which are familiar with the route can help transport ,for example ,the queen and young ants to the new site, and simultaneously show the way to those ants which have been left behind to guard the old nest. In this way moving processes are accomplished faster and more efficiently. Thus the dynamics of collective decision-making are closely related to the efficient implementation of those decisions .How this might apply to choices that humans make is , as yet ,unclear. But it does suggest , even for humans ,the importance of recruiting dynamic leaders to a cause ,because the most important thing about collective decision-making ,as shown by these insect experiments, is to get others to follow.",
+  "paragraphs": [
+    {
+      "char_end": 705,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "It has long been held that decision made collectively by large groups of people are more likely to turn out to be accurate than decisions made by individuals. The idea goes back to the ‘jury theorem’ of Nicolas de Condorcet, an 18th-century French philosopher who was one of the first to apply mathematics to the social sciences. Condorcet’s theory describes collective decisions , outlining how democratic decisions tend to outperform dictatorial ones. If, for example , each member of a jury has only partial information ,the majority decision is more likely to be correct than a decision arrived at by a single juror. Moreover, the probability of a correct decision increases with the size of the jury."
+    },
+    {
+      "char_end": 1975,
+      "char_start": 707,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "Now it is becoming clear that group decisions are also extremely valuable for the success of social animals, such as ants ,bees ,birds and dolphins .Bees make collective decisions ,and they do it rather well, according to Christian List of the London School of Economics ,who has studied group decision-making in humans and animals. Researchers led by Dr List looked at colonies once the original colony reaches a certain size. The queen goes off with about two-thirds of the worker bees to live in a new home or nest , leaving a daughter queen in the old nest with the remaining workers. Among the bees that depart are some that have searched for and found some new nest sites , and reported back using a characteristic body movement known as a ‘waggle dance’ to indicate to the other bees the suitable places they have located. The longer the dance, the better the site. After a while , other bees start to visit the sites signaled by their companions to see for themselves and, on their return, also perform more waggle dances. The process eventually leads to a consensus on the best site and the breakaway swarm migrates. The decision is remarkably reliable ,with the bees choosing the best site even when there are only small difference between alternative sites."
+    },
+    {
+      "char_end": 2729,
+      "char_start": 1977,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "But exactly how do bees reach such a robust consensus? To find out ,Dr List and his colleagues used a computer generated model of the decision-making process. By experimenting with it they found that, when bees in the model were very good at finding nesting sites but did not share their information, this dramatically slowed down the migration ,leaving the swarm homelss and vulnerable .Conversely ,bees in the model blindly following the waggle dances of others without first checking. The researchers concluded that the ability of bees to identify successfully and quickly the best site depends on both the bees ‘interdependence in communicating the whereabouts of the bees site, and their independence in confirming this information for themselves."
+    },
+    {
+      "char_end": 3479,
+      "char_start": 2731,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "Another situation in which collective decisions are taken occurs when animals are either isolated from crucial sources of information or dominated by other members of the group. José Halloy of the Free University of Brussels in Belgium used robotic cockroaches to subvert the behaviour of living cockroaches and control their decision-making process. In his experiment, the artificial bugs were introduced to the live ones and soon became sufficiently socially integrated that they were perceived by the real cockroaches as equals. By manipulating the robots , which were in the minority , Halloy was able to persuade the living cockroaches to choose an inappropriate shelter-even one which they had rejected before being infiltrated by the robots."
+    },
+    {
+      "char_end": 4145,
+      "char_start": 3481,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "The way insects put into effect collective decisions can be complex and as important as the decisions themselves .At the University of Bristol, in the UK, Nigel Franks and his colleagues studied how a species of ant establishes a new nest. Franks and his associates reported how the insects reduce the problems associated with making a necessarily swift choice. If the ants’ existing nest become suddenly threatened, the insects choose certain ants to act as scouts to find a new nest. How quickly they accomplish the transfer to a new home depends not only on how soon the best available site is found, but also on how quickly the migration there can be achieved."
+    },
+    {
+      "char_end": 5067,
+      "char_start": 4147,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "Once the suitable new nest is identified , the chosen ants begin to lead others , which have made it to the new site or which may simply be in the vicinity , back to the original threatened nest. In this way, those ants which are familiar with the route can help transport ,for example ,the queen and young ants to the new site, and simultaneously show the way to those ants which have been left behind to guard the old nest. In this way moving processes are accomplished faster and more efficiently. Thus the dynamics of collective decision-making are closely related to the efficient implementation of those decisions .How this might apply to choices that humans make is , as yet ,unclear. But it does suggest , even for humans ,the importance of recruiting dynamic leaders to a cause ,because the most important thing about collective decision-making ,as shown by these insect experiments, is to get others to follow."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL03-01-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL03-01-ACAD",
+  "title": "Insect decision -making",
+  "word_count": 843
+}

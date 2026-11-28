@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e5d67e2ac475187a22c034a0e3b0c7f351ba97a5917821be2562afece9d378cc",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [74]}, {\"element\": [75]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL06-01-RD03-G03",
+  "instruction_text": "Questions 36-40 Complete each sentence with the correct ending, A-G, below. Write the correct letter, A-G, in boxes 36-40 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-sentence-endings",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "is not backed by scientific evidence."
+    },
+    {
+      "label": "B",
+      "text": "is provided by memory."
+    },
+    {
+      "label": "C",
+      "text": "has been especially fruitful in recent times."
+    },
+    {
+      "label": "D",
+      "text": "causes us to overlook other details."
+    },
+    {
+      "label": "E",
+      "text": "has sparked significant public debate."
+    },
+    {
+      "label": "F",
+      "text": "is challenging for us to accept."
+    },
+    {
+      "label": "G",
+      "text": "helps us see the overall picture more clearly."
+    }
+  ],
+  "start_question_number": 36,
+  "word_limit_rule": null
+}

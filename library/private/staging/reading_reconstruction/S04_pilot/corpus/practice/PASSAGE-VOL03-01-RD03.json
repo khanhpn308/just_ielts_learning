@@ -1,0 +1,96 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ce81f0c7b019ac3ca1e0ac8d39b37db402984e5a15af541b1fe19c510dce0b7f",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [726, 2228, 9210, 3812], \"page\": 9}, {\"box\": [734, 4057, 9290, 4952], \"page\": 9}, {\"box\": [726, 5185, 9290, 6450], \"page\": 9}, {\"box\": [726, 6667, 9202, 7721], \"page\": 9}, {\"box\": [734, 7937, 9129, 9202], \"page\": 9}, {\"box\": [726, 558, 9250, 1954], \"page\": 10}, {\"box\": [726, 2228, 9218, 3652], \"page\": 10}, {\"box\": [726, 3892, 9210, 4764], \"page\": 10}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "In the small Umagic office in midtown Manhattan, a team of 30 computer programmers are working on setting up websites that will allow subscribers to feed in details about themselves and their problems and to receive advice from ‘virtual’ versions of personalities regarded as experts in their fields: for example , a well-known dietician, a celebrity fitness trainer, a psychologist well known in the media for here work on parent-child relationships . Umagic Systems is a young firm and it’s hard to predict how far they’ll go .In ten years’ time , consulting a computer about your diet problems might seem natural or it might seem absurd. But the company and others like it are beginning to seriously worry large American firms, who see such half-crazy new and innovative ideas as a threat to their own future success.\n\nInnovation has become a major concern of American management . Firms have found that it is increasingly difficult to redesign existing products or to produce them more economically. The stars of American business tend today to be innovators such as Amazon (the internet bookstore) and Wal-Mart (the supermarket chain) which have produced completely new ideas or products that have changed their industries.\n\nOver the past 15 years, the firms which have achieved the greatest profits have been the ones which have had the most innovations . But such profits aren’t easy to come by .One of the reasons for the increasing number of mergers between companies is a desperate search for new ideas. And a fortune is spent nowadays on identifying and protecting intellectual property: other people’s ideas. According to the Pasadena-based Patent & License Exchange in the United States , trading in intangible assets such as intellectual property rose from$15 billion in 1990 to $ 100 billion in 1998,with an increasing proportion of the rewards going to small firms and individuals.\n\nAnd therein lies the terror for big companies : that innovation seems to work best outside them. Many of the large established companies have been struggling to come up with new products recently.’ In the management of creativity ,size is your enemy ,’ argues Peter Chemin ,who runs Fox TV and film empire for News Corporation. “One person managing 20 movies is never going to be as involved as one doing five movies .’He has thus tried to break down the studio into smaller units ,even at the risk of incurring higher costs.\n\nIt is easier for ideas to develop outside big firms these days. In the past, if a clever scientist had an idea he wanted to commercialise ,he would take it first to a big company. Now, with the banks encouraging individuals to set up new businesses through offering special loans, innovators are more likely to set up on their own. Umagic has already raised $5 million and is about to raise $25 million more. Even in capital-intensive businesses such as pharmaceuticals, entrepreneurs can conduct profitable , early- stage research ,selling out to the big firms when they reach expensive ,risky clinical trials.\n\nSome giants, including General Electric and Cisco, have been remarkably successful at buying up and integrating scores of small companies. But many others worry about the prices they have to pay and the difficulty in keeping hold of the people who dreamt up the ideas . Everybody would like to develop more ideas in-house. Procter & Gamble is now changing the entire direction of its business from global expansion to product development ; one of its new aims is to get innovations accepted across the company .Elsewhere ,the search for innovation had led to a craze for ‘intrapreneurship’ -giving more power to individuals in the company and setting up internal ideas -factories so that talents staff will not leave.\n\nAnd yet innovation does not happen just because the chief executive wills it. Indeed ,it is extremely difficult to come up with new ideas year in, year out , especially brilliant ones. Underneath all experts’ diagrams , lists and charts ,most of the available answers seem to focus on two strengths that are difficult to impose: a culture that looks for new ideas, and leaders who know which ones to back. Companies have to discredit the widespread view that jobs working on new products are for ‘those who can’t cope in the real business’. They have to change the culture by introducing hard incentives , such as giving more generous bonuses to those who come up with successful new ideas and, particularly not punishing those whose experiments fail.\n\nWill all this reorganization and culture tweaking make big firms more creative? David Post, the founder of Umagic, isn’t so sure:’ He also recalls with glee the looks of total incomprehension when he tried to sell his ‘virtual experts ‘ idea three years ago to firms such IBM , though ,as he cheerfully adds,’ of course, they could have been right ‘. Apperently , innovation -unlike diet ,fitness and parenting -is one area where a computer cannot tell you what to do.",
+  "paragraphs": [
+    {
+      "char_end": 820,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "In the small Umagic office in midtown Manhattan, a team of 30 computer programmers are working on setting up websites that will allow subscribers to feed in details about themselves and their problems and to receive advice from ‘virtual’ versions of personalities regarded as experts in their fields: for example , a well-known dietician, a celebrity fitness trainer, a psychologist well known in the media for here work on parent-child relationships . Umagic Systems is a young firm and it’s hard to predict how far they’ll go .In ten years’ time , consulting a computer about your diet problems might seem natural or it might seem absurd. But the company and others like it are beginning to seriously worry large American firms, who see such half-crazy new and innovative ideas as a threat to their own future success."
+    },
+    {
+      "char_end": 1228,
+      "char_start": 822,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "Innovation has become a major concern of American management . Firms have found that it is increasingly difficult to redesign existing products or to produce them more economically. The stars of American business tend today to be innovators such as Amazon (the internet bookstore) and Wal-Mart (the supermarket chain) which have produced completely new ideas or products that have changed their industries."
+    },
+    {
+      "char_end": 1897,
+      "char_start": 1230,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Over the past 15 years, the firms which have achieved the greatest profits have been the ones which have had the most innovations . But such profits aren’t easy to come by .One of the reasons for the increasing number of mergers between companies is a desperate search for new ideas. And a fortune is spent nowadays on identifying and protecting intellectual property: other people’s ideas. According to the Pasadena-based Patent & License Exchange in the United States , trading in intangible assets such as intellectual property rose from$15 billion in 1990 to $ 100 billion in 1998,with an increasing proportion of the rewards going to small firms and individuals."
+    },
+    {
+      "char_end": 2424,
+      "char_start": 1899,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "And therein lies the terror for big companies : that innovation seems to work best outside them. Many of the large established companies have been struggling to come up with new products recently.’ In the management of creativity ,size is your enemy ,’ argues Peter Chemin ,who runs Fox TV and film empire for News Corporation. “One person managing 20 movies is never going to be as involved as one doing five movies .’He has thus tried to break down the studio into smaller units ,even at the risk of incurring higher costs."
+    },
+    {
+      "char_end": 3037,
+      "char_start": 2426,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "It is easier for ideas to develop outside big firms these days. In the past, if a clever scientist had an idea he wanted to commercialise ,he would take it first to a big company. Now, with the banks encouraging individuals to set up new businesses through offering special loans, innovators are more likely to set up on their own. Umagic has already raised $5 million and is about to raise $25 million more. Even in capital-intensive businesses such as pharmaceuticals, entrepreneurs can conduct profitable , early- stage research ,selling out to the big firms when they reach expensive ,risky clinical trials."
+    },
+    {
+      "char_end": 3756,
+      "char_start": 3039,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "Some giants, including General Electric and Cisco, have been remarkably successful at buying up and integrating scores of small companies. But many others worry about the prices they have to pay and the difficulty in keeping hold of the people who dreamt up the ideas . Everybody would like to develop more ideas in-house. Procter & Gamble is now changing the entire direction of its business from global expansion to product development ; one of its new aims is to get innovations accepted across the company .Elsewhere ,the search for innovation had led to a craze for ‘intrapreneurship’ -giving more power to individuals in the company and setting up internal ideas -factories so that talents staff will not leave."
+    },
+    {
+      "char_end": 4509,
+      "char_start": 3758,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "And yet innovation does not happen just because the chief executive wills it. Indeed ,it is extremely difficult to come up with new ideas year in, year out , especially brilliant ones. Underneath all experts’ diagrams , lists and charts ,most of the available answers seem to focus on two strengths that are difficult to impose: a culture that looks for new ideas, and leaders who know which ones to back. Companies have to discredit the widespread view that jobs working on new products are for ‘those who can’t cope in the real business’. They have to change the culture by introducing hard incentives , such as giving more generous bonuses to those who come up with successful new ideas and, particularly not punishing those whose experiments fail."
+    },
+    {
+      "char_end": 4979,
+      "char_start": 4511,
+      "label": "8",
+      "sequence_index": 7,
+      "text": "Will all this reorganization and culture tweaking make big firms more creative? David Post, the founder of Umagic, isn’t so sure:’ He also recalls with glee the looks of total incomprehension when he tried to sell his ‘virtual experts ‘ idea three years ago to firms such IBM , though ,as he cheerfully adds,’ of course, they could have been right ‘. Apperently , innovation -unlike diet ,fitness and parenting -is one area where a computer cannot tell you what to do."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL03-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": "American companies fear that innovation is the secret of success-and that they cannot innovate",
+  "test_id": "TEST-IELTS-VOL03-01-ACAD",
+  "title": "Fear of the Unkonwn",
+  "word_count": 834
+}

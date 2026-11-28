@@ -1,0 +1,2263 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U050.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Basic concepts",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-001",
+      "collocation_type": "noun + noun / compound",
+      "expression": "inordinate amount",
+      "grammar_pattern": "n + n",
+      "headword": "amount",
+      "index_pdf_page": 164,
+      "normalized_expression": "inordinate amount",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "I visited a lot of different relatives yesterday and drank an inordinate amount of tea."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-002",
+      "collocation_type": "adjective + noun",
+      "expression": "large amount",
+      "grammar_pattern": "adj + n",
+      "headword": "amount",
+      "index_pdf_page": 164,
+      "normalized_expression": "large amount",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "The expressions in the table all mean quite a large number or amount."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A",
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-003",
+      "collocation_type": "adjective + noun",
+      "expression": "significant amount (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "amount",
+      "index_pdf_page": 164,
+      "normalized_expression": "significant amount (of)",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-004",
+      "collocation_type": "adjective + noun",
+      "expression": "small amount",
+      "grammar_pattern": "adj + n",
+      "headword": "amount",
+      "index_pdf_page": 164,
+      "normalized_expression": "small amount",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-005",
+      "collocation_type": "adjective + noun",
+      "expression": "substantial amount (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "amount",
+      "index_pdf_page": 164,
+      "normalized_expression": "substantial amount (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a substantial/significant   He’ll get a substantial amount of   (formal) used with uncountable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-006",
+      "collocation_type": "adjective + noun",
+      "expression": "astronomical fees",
+      "grammar_pattern": "adj + n",
+      "headword": "astronomical",
+      "index_pdf_page": 165,
+      "normalized_expression": "astronomical fees",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "They charge astronomical fees for the course. [very high] We had a bumper crop of tomatoes last year and I gave masses away to our neighbours. [informal; very large crop] Unemployment reached epic proportions and this led to social instability."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "bumper crop",
+      "grammar_pattern": "n + n",
+      "headword": "bumper",
+      "index_pdf_page": 166,
+      "normalized_expression": "bumper crop",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "They charge astronomical fees for the course. [very high] We had a bumper crop of tomatoes last year and I gave masses away to our neighbours. [informal; very large crop] Unemployment reached epic proportions and this led to social instability."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-008",
+      "collocation_type": "adjective + noun",
+      "expression": "wide choice",
+      "grammar_pattern": "adj + n",
+      "headword": "childhood",
+      "index_pdf_page": 167,
+      "normalized_expression": "wide choice",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-009",
+      "collocation_type": "noun + verb",
+      "expression": "endless supply",
+      "grammar_pattern": "n + v",
+      "headword": "endless",
+      "index_pdf_page": 171,
+      "normalized_expression": "endless supply",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-010",
+      "collocation_type": "noun + noun / compound",
+      "expression": "unbounded enthusiasm",
+      "grammar_pattern": "n + n",
+      "headword": "entertainment",
+      "index_pdf_page": 171,
+      "normalized_expression": "unbounded enthusiasm",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-011",
+      "collocation_type": "noun + noun / compound",
+      "expression": "epic proportions",
+      "grammar_pattern": "n + n",
+      "headword": "epic",
+      "index_pdf_page": 171,
+      "normalized_expression": "epic proportions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "They charge astronomical fees for the course. [very high] We had a bumper crop of tomatoes last year and I gave masses away to our neighbours. [informal; very large crop] Unemployment reached epic proportions and this led to social instability."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-012",
+      "collocation_type": "adjective + noun",
+      "expression": "fair few",
+      "grammar_pattern": "adj + n",
+      "headword": "fair",
+      "index_pdf_page": 172,
+      "normalized_expression": "fair few",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a good/fair few   A good few students are likely to get a   (informal) used with countable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-013",
+      "collocation_type": "adjective + noun",
+      "expression": "fair number (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "fair",
+      "index_pdf_page": 172,
+      "normalized_expression": "fair number (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a good/fair number   We spent a good number of weeks   (informal) used with countable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-014",
+      "collocation_type": "adjective + noun",
+      "expression": "good few",
+      "grammar_pattern": "adj + n",
+      "headword": "few",
+      "index_pdf_page": 172,
+      "normalized_expression": "good few",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a good/fair few   A good few students are likely to get a   (informal) used with countable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "finite number",
+      "grammar_pattern": "n + n",
+      "headword": "finite",
+      "index_pdf_page": 172,
+      "normalized_expression": "finite number",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-016",
+      "collocation_type": "adjective + noun",
+      "expression": "good number (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "good",
+      "index_pdf_page": 174,
+      "normalized_expression": "good number (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a good/fair number   We spent a good number of weeks   (informal) used with countable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-017",
+      "collocation_type": "adjective + noun",
+      "expression": "good size",
+      "grammar_pattern": "adj + n",
+      "headword": "good",
+      "index_pdf_page": 174,
+      "normalized_expression": "good size",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-018",
+      "collocation_type": "adjective + noun",
+      "expression": "great significance",
+      "grammar_pattern": "adj + n",
+      "headword": "great",
+      "index_pdf_page": 174,
+      "normalized_expression": "great significance",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-019",
+      "collocation_type": "adjective + noun",
+      "expression": "(of) great importance",
+      "grammar_pattern": "adj + n",
+      "headword": "great",
+      "index_pdf_page": 174,
+      "normalized_expression": "(of) great importance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "C",
+          "text": "great   importance, significance   high, big"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-020",
+      "collocation_type": "adjective + noun",
+      "expression": "high percentage",
+      "grammar_pattern": "adj + n",
+      "headword": "high",
+      "index_pdf_page": 175,
+      "normalized_expression": "high percentage",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "C",
+          "text": "large, high   percentage   great"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-021",
+      "collocation_type": "adjective + noun",
+      "expression": "infinite patience",
+      "grammar_pattern": "adj + n",
+      "headword": "infinite",
+      "index_pdf_page": 176,
+      "normalized_expression": "infinite patience",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-022",
+      "collocation_type": "adjective + noun",
+      "expression": "large number",
+      "grammar_pattern": "adj + n",
+      "headword": "large",
+      "index_pdf_page": 177,
+      "normalized_expression": "large number",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "The expressions in the table all mean quite a large number or amount."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-023",
+      "collocation_type": "adjective + noun",
+      "expression": "large percentage",
+      "grammar_pattern": "adj + n",
+      "headword": "large",
+      "index_pdf_page": 177,
+      "normalized_expression": "large percentage",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-024",
+      "collocation_type": "adjective + noun",
+      "expression": "large quantity",
+      "grammar_pattern": "adj + n",
+      "headword": "large",
+      "index_pdf_page": 177,
+      "normalized_expression": "large quantity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "C",
+          "text": "large   quantity, amount, number, majority   great, big, high"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-025",
+      "collocation_type": "adjective + noun",
+      "expression": "overwhelming majority",
+      "grammar_pattern": "adj + n",
+      "headword": "majority",
+      "index_pdf_page": 178,
+      "normalized_expression": "overwhelming majority",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "I was amazed by the sheer size An overwhelming majority of the population are in favour of of his office."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-026",
+      "collocation_type": "adjective + noun",
+      "expression": "massive overdose",
+      "grammar_pattern": "adj + n",
+      "headword": "massive",
+      "index_pdf_page": 178,
+      "normalized_expression": "massive overdose",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "The rock star died from a massive overdose of barbiturates."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-027",
+      "collocation_type": "adjective + noun",
+      "expression": "small minority",
+      "grammar_pattern": "adj + n",
+      "headword": "minor",
+      "index_pdf_page": 179,
+      "normalized_expression": "small minority",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "C",
+          "text": "small   minority, amount, number, quantity, percentage   little"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-028",
+      "collocation_type": "adjective + noun",
+      "expression": "significant number (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "number",
+      "index_pdf_page": 179,
+      "normalized_expression": "significant number (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a substantial/significant   A significant number of people pledged   (formal) used with countable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-029",
+      "collocation_type": "adjective + noun",
+      "expression": "small number",
+      "grammar_pattern": "adj + n",
+      "headword": "number",
+      "index_pdf_page": 179,
+      "normalized_expression": "small number",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-030",
+      "collocation_type": "adjective + noun",
+      "expression": "substantial number (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "number",
+      "index_pdf_page": 179,
+      "normalized_expression": "substantial number (of)",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-031",
+      "collocation_type": "adjective + noun",
+      "expression": "small percentage",
+      "grammar_pattern": "adj + n",
+      "headword": "percentage",
+      "index_pdf_page": 180,
+      "normalized_expression": "small percentage",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-032",
+      "collocation_type": "adjective + noun",
+      "expression": "sheer quantity",
+      "grammar_pattern": "adj + n",
+      "headword": "quantity",
+      "index_pdf_page": 182,
+      "normalized_expression": "sheer quantity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount] There’s only a finite number of days until the exam. [limited number] The room is a good size. [quite large] A teacher needs to possess unbounded enthusiasm as well as infinite patience and an endless supply of good jokes."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-033",
+      "collocation_type": "adjective + noun",
+      "expression": "significant quantity (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "quantity",
+      "index_pdf_page": 182,
+      "normalized_expression": "significant quantity (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a substantial/significant   We took a significant quantity of   (formal) used with uncountable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-034",
+      "collocation_type": "adjective + noun",
+      "expression": "small quantity",
+      "grammar_pattern": "adj + n",
+      "headword": "quantity",
+      "index_pdf_page": 182,
+      "normalized_expression": "small quantity",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-035",
+      "collocation_type": "adjective + noun",
+      "expression": "substantial quantity (of)",
+      "grammar_pattern": "adj + n",
+      "headword": "quantity",
+      "index_pdf_page": 182,
+      "normalized_expression": "substantial quantity (of)",
+      "original_examples": [],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-036",
+      "collocation_type": "adjective + noun",
+      "expression": "unknown quantity",
+      "grammar_pattern": "adj + n",
+      "headword": "quantity",
+      "index_pdf_page": 182,
+      "normalized_expression": "unknown quantity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "The new maths teacher is an unknown quantity."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-037",
+      "collocation_type": "noun + verb",
+      "expression": "wide range",
+      "grammar_pattern": "n + v",
+      "headword": "range",
+      "index_pdf_page": 182,
+      "normalized_expression": "wide range",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "Try to use a wide range of vocabulary in your essay."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-038",
+      "collocation_type": "adjective + noun",
+      "expression": "sheer size",
+      "grammar_pattern": "adj + n",
+      "headword": "sheer",
+      "index_pdf_page": 185,
+      "normalized_expression": "sheer size",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "I was amazed by the sheer size An overwhelming majority of the population are in favour of of his office."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-039",
+      "collocation_type": "adjective + noun",
+      "expression": "wide variety",
+      "grammar_pattern": "adj + n",
+      "headword": "value",
+      "index_pdf_page": 189,
+      "normalized_expression": "wide variety",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "B",
+          "text": "There is a wide variety/choice of things to do here in the evenings."
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U050-040",
+      "collocation_type": "collocational phrase",
+      "expression": "a substantial amount",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "a substantial amount",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 108,
+          "printed_page": 104,
+          "section_id": "A",
+          "text": "a substantial/significant   He’ll get a substantial amount of   (formal) used with uncountable"
+        }
+      ],
+      "physical_page": 108,
+      "printed_page": 104,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U050",
+      "unit_number": 50,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U050-50.1",
+        "exercise_number": "50.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 109,
+        "prerequisite_confidence": "high",
+        "printed_page": 105,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U050-002",
+          "COL-ECI-ADV-U050-003",
+          "COL-ECI-ADV-U050-005",
+          "COL-ECI-ADV-U050-007",
+          "COL-ECI-ADV-U050-012",
+          "COL-ECI-ADV-U050-013",
+          "COL-ECI-ADV-U050-014",
+          "COL-ECI-ADV-U050-015",
+          "COL-ECI-ADV-U050-016",
+          "COL-ECI-ADV-U050-017",
+          "COL-ECI-ADV-U050-022",
+          "COL-ECI-ADV-U050-024",
+          "COL-ECI-ADV-U050-028",
+          "COL-ECI-ADV-U050-030",
+          "COL-ECI-ADV-U050-032",
+          "COL-ECI-ADV-U050-033",
+          "COL-ECI-ADV-U050-035",
+          "COL-ECI-ADV-U050-036",
+          "COL-ECI-ADV-U050-038",
+          "COL-ECI-ADV-U050-040"
+        ],
+        "required_expressions": [
+          "large amount",
+          "significant amount (of)",
+          "substantial amount (of)",
+          "bumper crop",
+          "fair few",
+          "fair number (of)",
+          "good few",
+          "finite number",
+          "good number (of)",
+          "good size",
+          "large number",
+          "large quantity",
+          "significant number (of)",
+          "substantial number (of)",
+          "sheer quantity",
+          "significant quantity (of)",
+          "substantial quantity (of)",
+          "unknown quantity",
+          "sheer size",
+          "a substantial amount"
+        ],
+        "required_target_count": 20,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U050-002",
+            "evidence_source": "answer_key",
+            "expression": "large amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-003",
+            "evidence_source": "answer_key",
+            "expression": "significant amount (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-005",
+            "evidence_source": "answer_key",
+            "expression": "substantial amount (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-007",
+            "evidence_source": "answer_key",
+            "expression": "bumper crop",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-012",
+            "evidence_source": "answer_key",
+            "expression": "fair few",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-013",
+            "evidence_source": "answer_key",
+            "expression": "fair number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-014",
+            "evidence_source": "answer_key",
+            "expression": "good few",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-015",
+            "evidence_source": "answer_key",
+            "expression": "finite number",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-016",
+            "evidence_source": "answer_key",
+            "expression": "good number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-017",
+            "evidence_source": "answer_key",
+            "expression": "good size",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-022",
+            "evidence_source": "prompt",
+            "expression": "large number",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-024",
+            "evidence_source": "answer_key",
+            "expression": "large quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-028",
+            "evidence_source": "answer_key",
+            "expression": "significant number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-030",
+            "evidence_source": "answer_key",
+            "expression": "substantial number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-032",
+            "evidence_source": "answer_key",
+            "expression": "sheer quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-033",
+            "evidence_source": "answer_key",
+            "expression": "significant quantity (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-035",
+            "evidence_source": "answer_key",
+            "expression": "substantial quantity (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-036",
+            "evidence_source": "answer_key",
+            "expression": "unknown quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-038",
+            "evidence_source": "answer_key",
+            "expression": "sheer size",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-040",
+            "evidence_source": "answer_key",
+            "expression": "a substantial amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U050"
+      },
+      "annotated_content": "1 We had a large number of apples from our trees last year.\n(bumper)\n2 A lot of their income comes from the apartments they rent\nout. (substantial)\n3 I feel confident that quite a few people will vote for Mac.\n(number)\n4 Sofia’s room at college is quite big. (good)\n5 We don’t have an unlimited number of tickets, so we’re\noffering them on a first-come-first-served basis. (finite)\n6 I was terrified when I saw how big the dog was. (sheer)\n7 I still don’t know what my new colleague is like. (Quantity)\n8 There were rather a lot of careless mistakes in your homework.\n(fair)",
+      "content": "1 We had a large number of apples from our trees last year.\n(bumper)\n2 A lot of their income comes from the apartments they rent\nout. (substantial)\n3 I feel confident that quite a few people will vote for Mac.\n(number)\n4 Sofia’s room at college is quite big. (good)\n5 We don’t have an unlimited number of tickets, so we’re\noffering them on a first-come-first-served basis. (finite)\n6 I was terrified when I saw how big the dog was. (sheer)\n7 I still don’t know what my new colleague is like. (Quantity)\n8 There were rather a lot of careless mistakes in your homework.\n(fair)",
+      "exercise_id": "EX-ECI-ADV-U050-50.1",
+      "exercise_number": "50.1",
+      "hidden_key": true,
+      "instructions": "Rewrite each sentence using the word in brackets.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 109,
+      "printed_page": 105,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U050"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U050-50.2",
+        "exercise_number": "50.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 109,
+        "prerequisite_confidence": "high",
+        "printed_page": 105,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U050-005",
+          "COL-ECI-ADV-U050-006",
+          "COL-ECI-ADV-U050-007",
+          "COL-ECI-ADV-U050-011",
+          "COL-ECI-ADV-U050-014",
+          "COL-ECI-ADV-U050-016",
+          "COL-ECI-ADV-U050-021",
+          "COL-ECI-ADV-U050-025",
+          "COL-ECI-ADV-U050-026",
+          "COL-ECI-ADV-U050-030",
+          "COL-ECI-ADV-U050-040"
+        ],
+        "required_expressions": [
+          "substantial amount (of)",
+          "astronomical fees",
+          "bumper crop",
+          "epic proportions",
+          "good few",
+          "good number (of)",
+          "infinite patience",
+          "overwhelming majority",
+          "massive overdose",
+          "substantial number (of)",
+          "a substantial amount"
+        ],
+        "required_target_count": 11,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U050-005",
+            "evidence_source": "answer_key",
+            "expression": "substantial amount (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-006",
+            "evidence_source": "answer_key",
+            "expression": "astronomical fees",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-007",
+            "evidence_source": "answer_key",
+            "expression": "bumper crop",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-011",
+            "evidence_source": "answer_key",
+            "expression": "epic proportions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-014",
+            "evidence_source": "answer_key",
+            "expression": "good few",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-016",
+            "evidence_source": "answer_key",
+            "expression": "good number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-021",
+            "evidence_source": "answer_key",
+            "expression": "infinite patience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-025",
+            "evidence_source": "answer_key",
+            "expression": "overwhelming majority",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-026",
+            "evidence_source": "answer_key",
+            "expression": "massive overdose",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-030",
+            "evidence_source": "answer_key",
+            "expression": "substantial number (of)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-040",
+            "evidence_source": "answer_key",
+            "expression": "a substantial amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U050"
+      },
+      "annotated_content": "1 The Green Party won the election with an overwhelming   .\n2 He did not realise how strong the tablets were and died of a massive   .\n3 Some lawyers are known to charge astronomical   .\n4 The government didn’t take action until inflation had reached epic   .\n5 I have a profound admiration for your sister’s infinite   .\n6 We didn’t have many plums last year but this year we enjoyed a bumper   .\n7 Paul doesn’t really like coffee but I drink a substantial   .\n8 There never used to be any nightclubs here but now there are a good   .",
+      "content": "1 The Green Party won the election with an overwhelming   .\n2 He did not realise how strong the tablets were and died of a massive   .\n3 Some lawyers are known to charge astronomical   .\n4 The government didn’t take action until inflation had reached epic   .\n5 I have a profound admiration for your sister’s infinite   .\n6 We didn’t have many plums last year but this year we enjoyed a bumper   .\n7 Paul doesn’t really like coffee but I drink a substantial   .\n8 There never used to be any nightclubs here but now there are a good   .",
+      "exercise_id": "EX-ECI-ADV-U050-50.2",
+      "exercise_number": "50.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 109,
+      "printed_page": 105,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U050"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U050-50.3",
+        "exercise_number": "50.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 109,
+        "prerequisite_confidence": "high",
+        "printed_page": 105,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U050-001",
+          "COL-ECI-ADV-U050-006",
+          "COL-ECI-ADV-U050-007",
+          "COL-ECI-ADV-U050-009",
+          "COL-ECI-ADV-U050-010",
+          "COL-ECI-ADV-U050-012",
+          "COL-ECI-ADV-U050-021",
+          "COL-ECI-ADV-U050-032"
+        ],
+        "required_expressions": [
+          "inordinate amount",
+          "astronomical fees",
+          "bumper crop",
+          "endless supply",
+          "unbounded enthusiasm",
+          "fair few",
+          "infinite patience",
+          "sheer quantity"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U050-001",
+            "evidence_source": "answer_key",
+            "expression": "inordinate amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-006",
+            "evidence_source": "answer_key",
+            "expression": "astronomical fees",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-007",
+            "evidence_source": "answer_key",
+            "expression": "bumper crop",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-009",
+            "evidence_source": "answer_key",
+            "expression": "endless supply",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-010",
+            "evidence_source": "answer_key",
+            "expression": "unbounded enthusiasm",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-012",
+            "evidence_source": "answer_key",
+            "expression": "fair few",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-021",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "infinite patience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-032",
+            "evidence_source": "answer_key",
+            "expression": "sheer quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U050"
+      },
+      "annotated_content": "1 unbounded   quantity\n2 bumper   amount\n3 astronomical   enthusiasm\n4 infinite   patience\n5 fair   fees\n6 endless   few\n7 inordinate   supply\n8 sheer   crop",
+      "content": "1 unbounded   quantity\n2 bumper   amount\n3 astronomical   enthusiasm\n4 infinite   patience\n5 fair   fees\n6 endless   few\n7 inordinate   supply\n8 sheer   crop",
+      "exercise_id": "EX-ECI-ADV-U050-50.3",
+      "exercise_number": "50.3",
+      "hidden_key": true,
+      "instructions": "Match the two parts of these collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 109,
+      "printed_page": 105,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U050"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U050-50.4",
+        "exercise_number": "50.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 109,
+        "prerequisite_confidence": "high",
+        "printed_page": 105,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U050-002",
+          "COL-ECI-ADV-U050-004",
+          "COL-ECI-ADV-U050-018",
+          "COL-ECI-ADV-U050-019",
+          "COL-ECI-ADV-U050-020",
+          "COL-ECI-ADV-U050-022",
+          "COL-ECI-ADV-U050-023",
+          "COL-ECI-ADV-U050-024",
+          "COL-ECI-ADV-U050-027",
+          "COL-ECI-ADV-U050-029",
+          "COL-ECI-ADV-U050-031",
+          "COL-ECI-ADV-U050-034"
+        ],
+        "required_expressions": [
+          "large amount",
+          "small amount",
+          "great significance",
+          "(of) great importance",
+          "high percentage",
+          "large number",
+          "large percentage",
+          "large quantity",
+          "small minority",
+          "small number",
+          "small percentage",
+          "small quantity"
+        ],
+        "required_target_count": 12,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U050-002",
+            "evidence_source": "answer_key",
+            "expression": "large amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-004",
+            "evidence_source": "answer_key",
+            "expression": "small amount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-018",
+            "evidence_source": "answer_key",
+            "expression": "great significance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-019",
+            "evidence_source": "answer_key",
+            "expression": "(of) great importance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-020",
+            "evidence_source": "answer_key",
+            "expression": "high percentage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-022",
+            "evidence_source": "answer_key",
+            "expression": "large number",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-023",
+            "evidence_source": "answer_key",
+            "expression": "large percentage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-024",
+            "evidence_source": "answer_key",
+            "expression": "large quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-027",
+            "evidence_source": "answer_key",
+            "expression": "small minority",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-029",
+            "evidence_source": "answer_key",
+            "expression": "small number",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-031",
+            "evidence_source": "answer_key",
+            "expression": "small percentage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U050-034",
+            "evidence_source": "answer_key",
+            "expression": "small quantity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U050"
+      },
+      "annotated_content": "_small_\n_little_\n_large_\n_great_\n_big_\n_high_\n_wide_",
+      "content": "small\nlittle\nlarge\ngreat\nbig\nhigh\nwide",
+      "exercise_id": "EX-ECI-ADV-U050-50.4",
+      "exercise_number": "50.4",
+      "hidden_key": true,
+      "instructions": "Put a tick in the box if the collocation is possible. minority   majority   amount   number   percentage quantity   importance   significance",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 109,
+      "printed_page": 105,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "small",
+        "little",
+        "large",
+        "great",
+        "big",
+        "high",
+        "wide"
+      ],
+      "unit_key": "ECI-ADV-U050"
+    },
+    {
+      "alignment": {
+        "alignment_status": "prerequisite_uncertain",
+        "exercise_id": "EX-ECI-ADV-U050-50.5",
+        "exercise_number": "50.5",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 109,
+        "prerequisite_confidence": "uncertain",
+        "printed_page": 105,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U050"
+      },
+      "annotated_content": "1 infinite 2 epic 3 overwhelming 4 endless 5 massive\ndictionary.cambridge.org",
+      "content": "1 infinite 2 epic 3 overwhelming 4 endless 5 massive\ndictionary.cambridge.org",
+      "exercise_id": "EX-ECI-ADV-U050-50.5",
+      "exercise_number": "50.5",
+      "hidden_key": true,
+      "instructions": "Use a dictionary such as the Cambridge Online Dictionary to find two other collocations for each of these words.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 109,
+      "printed_page": 105,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U050"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    108,
+    109
+  ],
+  "printed_pages": [
+    104,
+    105
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {},
+    "raw_text": "A  Countable and uncountable expressions of quantity\nThe expressions in the table all mean quite a large number or amount.\ncollocation   example   comment\na good/fair few   A good few students are likely to get a   (informal) used with countable\nfirst-class degree.   nouns\na good/fair number   We spent a good number of weeks   (informal) used with countable\nplanning the project.   nouns\na substantial/significant   A significant number of people pledged   (formal) used with countable\nnumber   their support.   nouns\na substantial/significant   We took a significant quantity of   (formal) used with uncountable\nquantity   provisions with us.   nouns\na substantial/significant   He’ll get a substantial amount of   (formal) used with uncountable\namount   money when his father dies.   nouns\n\nB  Other expressions about size and quantity\nWe couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount]\nThere’s only a finite number of days until the exam. [limited number]\nThe room is a good size. [quite large]\nA teacher needs to possess unbounded enthusiasm as well\nas infinite patience and an endless supply of\ngood jokes.\nThey charge astronomical fees for the course. [very high]\nWe had a bumper crop of tomatoes last year and I gave\nmasses away to our neighbours. [informal; very large crop]\nUnemployment reached epic proportions and this led to\nsocial instability.\nThe rock star died from a massive overdose of barbiturates.\nI was amazed by the sheer size\nAn overwhelming majority of the population are in favour of\nof his office.\nreform.\nI visited a lot of different relatives yesterday and drank an inordinate amount of tea.\nTry to use a wide range of vocabulary in your essay.\nThere is a wide variety/choice of things to do here in the evenings.\nThe new maths teacher is an unknown quantity. I hope she’ll get on well with the students.\n[a person or thing whose characteristics are not yet clear]\n\nC  Common errors\nThere are a number of errors often made by learners when talking about quantity or size.\ncorrect word(s)   collocates with ...   wrong word(s)\nsmall   minority, amount, number, quantity, percentage   little\nlarge   quantity, amount, number, majority   great, big, high\nlarge, high   percentage   great\ngreat   importance, significance   high, big",
+    "sections": [
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "comment",
+          "good few",
+          "good number",
+          "of",
+          "significant number of",
+          "significant quantity",
+          "a substantial amount"
+        ],
+        "content": "The expressions in the table all mean quite a large number or amount.\ncollocation   example   comment\na good/fair few   A good few students are likely to get a   (informal) used with countable\nfirst-class degree.   nouns\na good/fair number   We spent a good number of weeks   (informal) used with countable\nplanning the project.   nouns\na substantial/significant   A significant number of people pledged   (formal) used with countable\nnumber   their support.   nouns\na substantial/significant   We took a significant quantity of   (formal) used with uncountable\nquantity   provisions with us.   nouns\na substantial/significant   He’ll get a substantial amount of   (formal) used with uncountable\namount   money when his father dies.   nouns",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Countable and uncountable expressions of quantity"
+      },
+      {
+        "bold_spans": [
+          "the sheer quantity",
+          "finite number",
+          "good size",
+          "unbounded enthusiasm",
+          "infinite patience",
+          "endless supply",
+          "astronomical fees",
+          "bumper crop",
+          "epic proportions",
+          "massive overdose",
+          "sheer size",
+          "overwhelming majority",
+          "inordinate amount",
+          "wide range",
+          "wide variety",
+          "choice",
+          "an unknown quantity"
+        ],
+        "content": "We couldn’t believe the sheer quantity of food on the table. [the surprisingly large amount]\nThere’s only a finite number of days until the exam. [limited number]\nThe room is a good size. [quite large]\nA teacher needs to possess unbounded enthusiasm as well\nas infinite patience and an endless supply of\ngood jokes.\nThey charge astronomical fees for the course. [very high]\nWe had a bumper crop of tomatoes last year and I gave\nmasses away to our neighbours. [informal; very large crop]\nUnemployment reached epic proportions and this led to\nsocial instability.\nThe rock star died from a massive overdose of barbiturates.\nI was amazed by the sheer size\nAn overwhelming majority of the population are in favour of\nof his office.\nreform.\nI visited a lot of different relatives yesterday and drank an inordinate amount of tea.\nTry to use a wide range of vocabulary in your essay.\nThere is a wide variety/choice of things to do here in the evenings.\nThe new maths teacher is an unknown quantity. I hope she’ll get on well with the students.\n[a person or thing whose characteristics are not yet clear]",
+        "italic_spans": [
+          "I was amazed by the sheer size",
+          "of his office"
+        ],
+        "section_id": "B",
+        "title": "Other expressions about size and quantity"
+      },
+      {
+        "bold_spans": [
+          "correct word(s",
+          "collocates with",
+          "wrong word(s"
+        ],
+        "content": "There are a number of errors often made by learners when talking about quantity or size.\ncorrect word(s)   collocates with ...   wrong word(s)\nsmall   minority, amount, number, quantity, percentage   little\nlarge   quantity, amount, number, majority   great, big, high\nlarge, high   percentage   great\ngreat   importance, significance   high, big",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Common errors"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {},
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Quantity and size",
+  "toc_examples": [
+    "finite number",
+    "endless supply",
+    "unknown quantity"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U050",
+  "unit_number": 50
+}

@@ -1,0 +1,132 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "e679020c3f38b55db9b2919c0964d6e8b4158948bc8dc9ef678d53692f906dd0",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:41",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0022"
+    },
+    "card_number": 41,
+    "cue_card_bullet_points": [
+      "What the special event/occasion is",
+      "How it is cooked/made",
+      "And explain why people eat it on that special occasion/event"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-09",
+        "group_title": "MUA SẮM, QUÀ TẶNG & ẨM THỰC",
+        "sample_codes": [
+          "9.1",
+          "9.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-041",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Do Vietnamese people grow plants?",
+      "Which food is generally popular in your country?",
+      "Why do some people prefer planting food themselves?",
+      "Will there be more and more people planting food in the future?"
+    ],
+    "prompt_questions": [
+      "Describe a food that people eat on special occasions/events"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-09 (9.1 - Tiết kiệm mua Đồng hồ/Bánh kem - Quà tặng, Tiết kiệm, Bánh)]\nI would like to talk about a time I saved money to buy a special gift for my best friend. It was her 20th birthday, and I wanted to buy her a beautiful watch and a custom-made birthday cake. As a student, I didn't have much money, so I had to save up for a whole month by not drinking milk tea and cooking at home. I bought the watch and the cake at a very nice store in the mall. The cake was very special because it was shaped like her favorite book. When I gave her the gift, she was totally surprised and happy. Seeing her smile made all my effort worthwhile. It made me feel proud that I could manage my money well to buy something valuable for a person I love.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      22,
+      23
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-041",
+    "target_vocabulary": [
+      "Surprised",
+      "Worthwhile",
+      "Proud",
+      "Valuable",
+      "Welcoming",
+      "Delicious",
+      "Impressed",
+      "Delightful"
+    ],
+    "topic": "Describe a food that people eat on special occasions/events"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "85c2319bbebbb57ccd81ff5e963e1056dc60e6d4824c4c0d9ddfb676b09486b9",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:41",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0022"
+    },
+    "card_number": 41,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-09",
+        "group_title": "MUA SẮM, QUÀ TẶNG & ẨM THỰC",
+        "sample_codes": [
+          "9.1",
+          "9.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-041",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Do Vietnamese people grow plants?",
+      "Which food is generally popular in your country?",
+      "Why do some people prefer planting food themselves?",
+      "Will there be more and more people planting food in the future?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      22,
+      23
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-041",
+    "target_vocabulary": [],
+    "topic": "Describe a food that people eat on special occasions/events"
+  }
+}

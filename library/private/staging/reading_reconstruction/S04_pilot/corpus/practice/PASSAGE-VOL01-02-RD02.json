@@ -1,0 +1,96 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c69afcc16dfd487d1f0f083c949e88c3e50b1e0f2f44fb3d0bd9326a52f46f13",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1436, 2104, 6307, 3364], \"page\": 11}, {\"box\": [1447, 3911, 9048, 5331], \"page\": 11}, {\"box\": [1415, 5368, 9048, 7981], \"page\": 11}, {\"box\": [1441, 8167, 9043, 8963], \"page\": 11}, {\"box\": [2036, 1019, 9043, 1621], \"page\": 12}, {\"box\": [1441, 1673, 9037, 3126], \"page\": 12}, {\"box\": [1441, 3316, 9032, 4271], \"page\": 12}, {\"box\": [1436, 4461, 9043, 6071], \"page\": 12}, {\"box\": [1441, 6253, 9048, 7219], \"page\": 12}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A For many of us, the way birds are able to orientate is both astounding and difficult to appreciate fully. For instance, the annual migration of tire golden plover of the Pacific takes it from Alaska to Hawaii on a flight of well over 3000 kilometres, and if it were to deviate by only one degree, it would miss the island on which it nests.\n\nB The first systematic studies on orientation in birds were made possible by the ‘homing instinct’ exhibited by so many species. Birds are caught at a time when they show an attachment to their territory, especially during the nesting season. They are taken to some spot, released, and the percentage of returns is recorded. The distance can be varied, and the direction, as well as the method of transporting them, and then the influence of climatic and other factors on their ability to find their way home can be studied. These experiments have shown a wide variation in ability to home, and three types of homing behaviour have been identified.\n\nCc In the first type, birds methodically explore the area in which they are released until they pick up some familiar feature, and then they quickly find their way back to the nest. Such birds possess a highly developed visual memory, as experiments with pigeons have shown. Domestic pigeons have been trained to peck at a certain point on an aerial photograph, with a system of rewards, and four years later the birds were still able to respond to this training when placed on the aerial photograph. Birds’ eyes have a power of resolution two to three times greater than ours, enabling them to pick up very fine details. If a bird uses only this type of homing behaviour, however, it can only succeed if the point of release is not too far away. If the birds are transported 800 kilometres from their nest, it is only by good fortune that they find their way back as a result of long exploratory flights. Usually, the area known to a bird is its feeding territory. Released within this area, the birds soon make their return; release them outside it and far fewer return. However, if a bird is released for a second time in the same place, its visual memory comes into play, and the bird, no longer requiring tedious exploratory flights, will return much more quickly.\n\nD The second type of homing behaviour is shown by birds that are capable of choosing their flight direction and holding to it for the rest of their journey. How do they decide what direction to take? They appear to choose their normal migration direction even if they are released in a different place from their usual stalling point. If, for example, birds which normally fly to the north-east to reach latitude 45 degrees north are released at that latitude, they will immediately start flying north-east anyway. So if they’re released further to the west, they'll maintain the correct direction, but fly west of their destination, and so fail to arrive.\n\nE The third type of homing behaviour shows the highest degree of orientation. Released at one point, the birds immediately take stock of it, compare its position with that of the nest, decide on the direction and fly off. This happens even if the birds are in a country right off their migration routes, where they have never been before. In one example, a laysan albatross returned to its nesting area on Midway Island in the middle of the Pacific, having flown over 5000 kilometres from the west coastal of the USA in just over ten days. This is a perfect example of the third type of homing, for the albatross clearly couldn't rely on any landmarks over the vast expanse of the Pacific Ocean.\n\nF The percentage of successful birds varies greatly, being highest in those species with a strong migratory behaviour. Thus the lesser black-backed gull is more migratory than the herring gull and more often reaches ‘home’. Great migrants such as the swift have the highest percentage of returns. In one case, seven out of nine alpine swifts were recaptured at their nests after being displaced some 1400 kilometres; one made the journey in three days.\n\nG What part does heredity play in all this? Two research studies suggest that instinctive, i.e. genetically inherited, behaviour patterns play a part in navigation. The first was carried out by Ernst Schuz and it is highly significant. Schuz caught first year European storks and released them later, after the departure of the adult storks at a time when they normally make their south-west autumn migration to Africa. The recaptures showed that, in spite of thefact that there were no adults to guide them, the birds unanimously headed south-west. This was a most striking finding, for it showed that the birds had an innate and unlearned attraction for the African wintering area that they have occupied for thousands of years.\n\nH The case of starlings is a little different. These birds have a great aptitude for homing, but this behaviour differs in the different age groups. Birds that were shifted to the south-east of their normal migration route split into two lots. The adults, in full possession of their gift for orientation, found their wintering area by modifying their direction by 90 degrees, whereas the juveniles sought their winter quarters to the south-east of their real position.",
+  "paragraphs": [
+    {
+      "char_end": 342,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A For many of us, the way birds are able to orientate is both astounding and difficult to appreciate fully. For instance, the annual migration of tire golden plover of the Pacific takes it from Alaska to Hawaii on a flight of well over 3000 kilometres, and if it were to deviate by only one degree, it would miss the island on which it nests."
+    },
+    {
+      "char_end": 992,
+      "char_start": 344,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B The first systematic studies on orientation in birds were made possible by the ‘homing instinct’ exhibited by so many species. Birds are caught at a time when they show an attachment to their territory, especially during the nesting season. They are taken to some spot, released, and the percentage of returns is recorded. The distance can be varied, and the direction, as well as the method of transporting them, and then the influence of climatic and other factors on their ability to find their way home can be studied. These experiments have shown a wide variation in ability to home, and three types of homing behaviour have been identified."
+    },
+    {
+      "char_end": 2263,
+      "char_start": 994,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "Cc In the first type, birds methodically explore the area in which they are released until they pick up some familiar feature, and then they quickly find their way back to the nest. Such birds possess a highly developed visual memory, as experiments with pigeons have shown. Domestic pigeons have been trained to peck at a certain point on an aerial photograph, with a system of rewards, and four years later the birds were still able to respond to this training when placed on the aerial photograph. Birds’ eyes have a power of resolution two to three times greater than ours, enabling them to pick up very fine details. If a bird uses only this type of homing behaviour, however, it can only succeed if the point of release is not too far away. If the birds are transported 800 kilometres from their nest, it is only by good fortune that they find their way back as a result of long exploratory flights. Usually, the area known to a bird is its feeding territory. Released within this area, the birds soon make their return; release them outside it and far fewer return. However, if a bird is released for a second time in the same place, its visual memory comes into play, and the bird, no longer requiring tedious exploratory flights, will return much more quickly."
+    },
+    {
+      "char_end": 2921,
+      "char_start": 2265,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D The second type of homing behaviour is shown by birds that are capable of choosing their flight direction and holding to it for the rest of their journey. How do they decide what direction to take? They appear to choose their normal migration direction even if they are released in a different place from their usual stalling point. If, for example, birds which normally fly to the north-east to reach latitude 45 degrees north are released at that latitude, they will immediately start flying north-east anyway. So if they’re released further to the west, they'll maintain the correct direction, but fly west of their destination, and so fail to arrive."
+    },
+    {
+      "char_end": 3618,
+      "char_start": 2923,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E The third type of homing behaviour shows the highest degree of orientation. Released at one point, the birds immediately take stock of it, compare its position with that of the nest, decide on the direction and fly off. This happens even if the birds are in a country right off their migration routes, where they have never been before. In one example, a laysan albatross returned to its nesting area on Midway Island in the middle of the Pacific, having flown over 5000 kilometres from the west coastal of the USA in just over ten days. This is a perfect example of the third type of homing, for the albatross clearly couldn't rely on any landmarks over the vast expanse of the Pacific Ocean."
+    },
+    {
+      "char_end": 4072,
+      "char_start": 3620,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "F The percentage of successful birds varies greatly, being highest in those species with a strong migratory behaviour. Thus the lesser black-backed gull is more migratory than the herring gull and more often reaches ‘home’. Great migrants such as the swift have the highest percentage of returns. In one case, seven out of nine alpine swifts were recaptured at their nests after being displaced some 1400 kilometres; one made the journey in three days."
+    },
+    {
+      "char_end": 4804,
+      "char_start": 4074,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "G What part does heredity play in all this? Two research studies suggest that instinctive, i.e. genetically inherited, behaviour patterns play a part in navigation. The first was carried out by Ernst Schuz and it is highly significant. Schuz caught first year European storks and released them later, after the departure of the adult storks at a time when they normally make their south-west autumn migration to Africa. The recaptures showed that, in spite of thefact that there were no adults to guide them, the birds unanimously headed south-west. This was a most striking finding, for it showed that the birds had an innate and unlearned attraction for the African wintering area that they have occupied for thousands of years."
+    },
+    {
+      "char_end": 5275,
+      "char_start": 4806,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "H The case of starlings is a little different. These birds have a great aptitude for homing, but this behaviour differs in the different age groups. Birds that were shifted to the south-east of their normal migration route split into two lots. The adults, in full possession of their gift for orientation, found their wintering area by modifying their direction by 90 degrees, whereas the juveniles sought their winter quarters to the south-east of their real position."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL01-02-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL01-02-ACAD",
+  "title": "Orientation of birds",
+  "word_count": 908
+}

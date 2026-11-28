@@ -1,0 +1,1840 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U016.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Travel and the environment",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-001",
+      "collocation_type": "noun + noun / compound",
+      "expression": "conservation area",
+      "grammar_pattern": "n + n",
+      "headword": "area",
+      "index_pdf_page": 163,
+      "normalized_expression": "conservation area",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "The old town is a conservation area and it has a lot of quaint^2 old buildings dating back to the city’s foundation in the 1500s."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] where the police and other authorities are afraid to enter"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-002",
+      "collocation_type": "adjective + noun",
+      "expression": "deprived area",
+      "grammar_pattern": "adj + n",
+      "headword": "area",
+      "index_pdf_page": 163,
+      "normalized_expression": "deprived area",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U016-16.3",
+          "origin": "original_textbook_exercise",
+          "physical_page": 41,
+          "printed_page": 37,
+          "text": "4 What kind of area with poor, home-made houses could certainly be called a deprived area?"
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-003",
+      "collocation_type": "adjective + noun",
+      "expression": "inner-city area",
+      "grammar_pattern": "adj + n",
+      "headword": "area",
+      "index_pdf_page": 163,
+      "normalized_expression": "inner-city area",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "Some of the inner-city areas are an urban wasteland^1 and are somewhat dangerous for visitors."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-004",
+      "collocation_type": "adjective + noun",
+      "expression": "no-go area",
+      "grammar_pattern": "adj + n",
+      "headword": "area",
+      "index_pdf_page": 163,
+      "normalized_expression": "no-go area",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U016-16.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 41,
+          "printed_page": 37,
+          "text": "relaxed atmosphere lively bar over-priced restaurants urban wasteland no-go area imposing building shanty town fashionable club run-down buildings"
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-005",
+      "collocation_type": "adjective + noun",
+      "expression": "residential area",
+      "grammar_pattern": "adj + n",
+      "headword": "area",
+      "index_pdf_page": 163,
+      "normalized_expression": "residential area",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "As you drive into the city, the tree-lined avenues of the residential areas are soon replaced by the high-rise flats of the inner city^5."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-006",
+      "collocation_type": "adjective + noun",
+      "expression": "relaxed atmosphere",
+      "grammar_pattern": "adj + n",
+      "headword": "atmosphere",
+      "index_pdf_page": 163,
+      "normalized_expression": "relaxed atmosphere",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Doradella Street has a lot of upmarket^3 shops and rather pricey^4, sometimes overpriced, restaurants, but not far away is the Genasia district, where you’ll find restaurants which offer good value and a more relaxed atmosphere."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] for people with expensive tastes ^4 expensive, in a negative sense in very bad condition",
+        "[^4] not having the things that are necessary for a pleasant life, e.g. enough money, good living conditions"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-007",
+      "collocation_type": "noun + verb",
+      "expression": "avenue runs",
+      "grammar_pattern": "n + v",
+      "headword": "avenue",
+      "index_pdf_page": 163,
+      "normalized_expression": "avenue runs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Royal Avenue runs from north to south, and is lined with shops."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-008",
+      "collocation_type": "adjective + noun",
+      "expression": "tree-lined avenue",
+      "grammar_pattern": "adj + n",
+      "headword": "avenue",
+      "index_pdf_page": 163,
+      "normalized_expression": "tree-lined avenue",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "As you drive into the city, the tree-lined avenues of the residential areas are soon replaced by the high-rise flats of the inner city^5."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-009",
+      "collocation_type": "adverb + adjective",
+      "expression": "lively bar",
+      "grammar_pattern": "adv + adj",
+      "headword": "bang",
+      "index_pdf_page": 164,
+      "normalized_expression": "lively bar",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U016-16.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 41,
+          "printed_page": 37,
+          "text": "relaxed atmosphere lively bar over-priced restaurants urban wasteland no-go area imposing building shanty town fashionable club run-down buildings"
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-010",
+      "collocation_type": "noun + noun / compound",
+      "expression": "imposing building",
+      "grammar_pattern": "n + n",
+      "headword": "building",
+      "index_pdf_page": 165,
+      "normalized_expression": "imposing building",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Then come the imposing buildings of the Parliament and government departments."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-011",
+      "collocation_type": "collocational phrase",
+      "expression": "quaint old building",
+      "grammar_pattern": "multiword phrase",
+      "headword": "building",
+      "index_pdf_page": 165,
+      "normalized_expression": "quaint old building",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-012",
+      "collocation_type": "adjective + noun",
+      "expression": "run-down building",
+      "grammar_pattern": "adj + n",
+      "headword": "building",
+      "index_pdf_page": 165,
+      "normalized_expression": "run-down building",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U016-16.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 41,
+          "printed_page": 37,
+          "text": "relaxed atmosphere lively bar over-priced restaurants urban wasteland no-go area imposing building shanty town fashionable club run-down buildings"
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-013",
+      "collocation_type": "adjective + noun",
+      "expression": "bumper-to-bumper traffic",
+      "grammar_pattern": "adj + n",
+      "headword": "bumper-to-bumper",
+      "index_pdf_page": 165,
+      "normalized_expression": "bumper-to-bumper traffic",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-014",
+      "collocation_type": "noun + noun / compound",
+      "expression": "pavement café",
+      "grammar_pattern": "n + n",
+      "headword": "business",
+      "index_pdf_page": 165,
+      "normalized_expression": "pavement café",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "The pavement cafés and shops of Luna Square are pleasant but very expensive."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "city skyline",
+      "grammar_pattern": "n + n",
+      "headword": "city",
+      "index_pdf_page": 166,
+      "normalized_expression": "city skyline",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "The city skyline is a wonderful mix of old and new, and the city itself has a lot of busy, narrow cobbled^1 streets."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-016",
+      "collocation_type": "adjective + noun",
+      "expression": "inner city",
+      "grammar_pattern": "adj + n",
+      "headword": "city",
+      "index_pdf_page": 166,
+      "normalized_expression": "inner city",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "As you drive into the city, the tree-lined avenues of the residential areas are soon replaced by the high-rise flats of the inner city^5."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-017",
+      "collocation_type": "adjective + noun",
+      "expression": "sprawling city",
+      "grammar_pattern": "adj + n",
+      "headword": "city",
+      "index_pdf_page": 166,
+      "normalized_expression": "sprawling city",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-018",
+      "collocation_type": "adjective + noun",
+      "expression": "fashionable club",
+      "grammar_pattern": "adj + n",
+      "headword": "cloud",
+      "index_pdf_page": 167,
+      "normalized_expression": "fashionable club",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Behind it, the streets are full of lively bars and fashionable clubs."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-019",
+      "collocation_type": "noun + noun / compound",
+      "expression": "cobbled street",
+      "grammar_pattern": "n + n",
+      "headword": "cobbled",
+      "index_pdf_page": 167,
+      "normalized_expression": "cobbled street",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-020",
+      "collocation_type": "adjective + noun",
+      "expression": "comfortable suburbs",
+      "grammar_pattern": "adj + n",
+      "headword": "comfortable",
+      "index_pdf_page": 167,
+      "normalized_expression": "comfortable suburbs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The comfortable suburbs^8 away from the city centre contrast sharply with the poor shanty towns^9 one sees on the way to the airport."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] a place from which many people travel in order to work in a bigger town or city",
+        "[^9] very poor houses made of discarded materials (e.g. tin, cardboard, plastic, etc.)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-021",
+      "collocation_type": "verb + noun",
+      "expression": "exhaust fumes",
+      "grammar_pattern": "v + np",
+      "headword": "exhaust",
+      "index_pdf_page": 172,
+      "normalized_expression": "exhaust fumes",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The exhaust fumes can be a nightmare."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-022",
+      "collocation_type": "adjective + noun",
+      "expression": "high-rise flats",
+      "grammar_pattern": "adj + n",
+      "headword": "flat",
+      "index_pdf_page": 173,
+      "normalized_expression": "high-rise flats",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "As you drive into the city, the tree-lined avenues of the residential areas are soon replaced by the high-rise flats of the inner city^5."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-023",
+      "collocation_type": "noun + verb",
+      "expression": "good value",
+      "grammar_pattern": "n + v",
+      "headword": "good",
+      "index_pdf_page": 175,
+      "normalized_expression": "good value",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Doradella Street has a lot of upmarket^3 shops and rather pricey^4, sometimes overpriced, restaurants, but not far away is the Genasia district, where you’ll find restaurants which offer good value and a more relaxed atmosphere."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] for people with expensive tastes ^4 expensive, in a negative sense in very bad condition",
+        "[^4] not having the things that are necessary for a pleasant life, e.g. enough money, good living conditions"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-024",
+      "collocation_type": "adjective + noun",
+      "expression": "incessant roar",
+      "grammar_pattern": "adj + n",
+      "headword": "incessant",
+      "index_pdf_page": 178,
+      "normalized_expression": "incessant roar",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The volume of traffic has increased in recent years and the incessant roar^7 of trucks and buses makes the city centre an extremely noisy place."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] very loud noise which never stops"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-025",
+      "collocation_type": "adjective + noun",
+      "expression": "industrial zone",
+      "grammar_pattern": "adj + n",
+      "headword": "industrial",
+      "index_pdf_page": 178,
+      "normalized_expression": "industrial zone",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The industrial zones which lie on the edge of the city are grey and polluted."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-026",
+      "collocation_type": "collocational phrase",
+      "expression": "lined with shops",
+      "grammar_pattern": "multiword phrase",
+      "headword": "lined",
+      "index_pdf_page": 179,
+      "normalized_expression": "lined with shops",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "Royal Avenue runs from north to south, and is lined with shops."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-027",
+      "collocation_type": "collocational phrase",
+      "expression": "strewn with litter",
+      "grammar_pattern": "multiword phrase",
+      "headword": "listen",
+      "index_pdf_page": 179,
+      "normalized_expression": "strewn with litter",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "Many streets are strewn with litter and there are numerous run-down^3 buildings."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] for people with expensive tastes ^4 expensive, in a negative sense in very bad condition"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-028",
+      "collocation_type": "noun + noun / compound",
+      "expression": "overpriced restaurant",
+      "grammar_pattern": "n + n",
+      "headword": "overpriced",
+      "index_pdf_page": 182,
+      "normalized_expression": "overpriced restaurant",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-029",
+      "collocation_type": "adjective + noun",
+      "expression": "pricey restaurant",
+      "grammar_pattern": "adj + n",
+      "headword": "pricey",
+      "index_pdf_page": 184,
+      "normalized_expression": "pricey restaurant",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-030",
+      "collocation_type": "noun + noun / compound",
+      "expression": "shanty town",
+      "grammar_pattern": "n + n",
+      "headword": "shanty",
+      "index_pdf_page": 187,
+      "normalized_expression": "shanty town",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The comfortable suburbs^8 away from the city centre contrast sharply with the poor shanty towns^9 one sees on the way to the airport."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] a place from which many people travel in order to work in a bigger town or city",
+        "[^9] very poor houses made of discarded materials (e.g. tin, cardboard, plastic, etc.)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-031",
+      "collocation_type": "noun + verb",
+      "expression": "upmarket shops",
+      "grammar_pattern": "n + v",
+      "headword": "shop",
+      "index_pdf_page": 188,
+      "normalized_expression": "upmarket shops",
+      "original_examples": [],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-032",
+      "collocation_type": "noun + of + noun",
+      "expression": "volume of traffic",
+      "grammar_pattern": "n + of + n",
+      "headword": "traffic",
+      "index_pdf_page": 192,
+      "normalized_expression": "volume of traffic",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "The volume of traffic has increased in recent years and the incessant roar^7 of trucks and buses makes the city centre an extremely noisy place."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] very loud noise which never stops"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-033",
+      "collocation_type": "adjective + noun",
+      "expression": "urban wasteland",
+      "grammar_pattern": "adj + n",
+      "headword": "urban",
+      "index_pdf_page": 192,
+      "normalized_expression": "urban wasteland",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "B",
+          "text": "Some of the inner-city areas are an urban wasteland^1 and are somewhat dangerous for visitors."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U016-034",
+      "collocation_type": "adjective + noun",
+      "expression": "old buildings",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "old buildings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 40,
+          "printed_page": 36,
+          "section_id": "A",
+          "text": "The old town is a conservation area and it has a lot of quaint^2 old buildings dating back to the city’s foundation in the 1500s."
+        }
+      ],
+      "physical_page": 40,
+      "printed_page": 36,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] where the police and other authorities are afraid to enter"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "housing_and_urbanisation"
+      ],
+      "unit_key": "ECI-INT-U016",
+      "unit_number": 16,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U016-16.1",
+        "exercise_number": "16.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 41,
+        "prerequisite_confidence": "high",
+        "printed_page": 37,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U016-008",
+          "COL-ECI-INT-U016-011",
+          "COL-ECI-INT-U016-015",
+          "COL-ECI-INT-U016-022",
+          "COL-ECI-INT-U016-034"
+        ],
+        "required_expressions": [
+          "tree-lined avenue",
+          "quaint old building",
+          "city skyline",
+          "high-rise flats",
+          "old buildings"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U016-008",
+            "evidence_source": "answer_key",
+            "expression": "tree-lined avenue",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-011",
+            "evidence_source": "answer_key",
+            "expression": "quaint old building",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-015",
+            "evidence_source": "answer_key",
+            "expression": "city skyline",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-022",
+            "evidence_source": "answer_key",
+            "expression": "high-rise flats",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-034",
+            "evidence_source": "answer_key",
+            "expression": "old buildings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U016"
+      },
+      "annotated_content": "1   3\n2   4",
+      "content": "1   3\n2   4",
+      "exercise_id": "EX-ECI-INT-U016-16.1",
+      "exercise_number": "16.1",
+      "hidden_key": true,
+      "instructions": "Which of the collocations in A opposite do these photos illustrate?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 41,
+      "printed_page": 37,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U016"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U016-16.2",
+        "exercise_number": "16.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 41,
+        "prerequisite_confidence": "high",
+        "printed_page": 37,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U016-004",
+          "COL-ECI-INT-U016-006",
+          "COL-ECI-INT-U016-009",
+          "COL-ECI-INT-U016-010",
+          "COL-ECI-INT-U016-012",
+          "COL-ECI-INT-U016-018",
+          "COL-ECI-INT-U016-030",
+          "COL-ECI-INT-U016-033"
+        ],
+        "required_expressions": [
+          "no-go area",
+          "relaxed atmosphere",
+          "lively bar",
+          "imposing building",
+          "run-down building",
+          "fashionable club",
+          "shanty town",
+          "urban wasteland"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U016-004",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "no-go area",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-006",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "relaxed atmosphere",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-009",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "lively bar",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-010",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "imposing building",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-012",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "run-down building",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-018",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "fashionable club",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-030",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "shanty town",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-033",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "urban wasteland",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U016"
+      },
+      "annotated_content": "relaxed atmosphere lively bar over-priced restaurants urban wasteland\nno-go area imposing building shanty town fashionable club run-down buildings",
+      "content": "relaxed atmosphere lively bar over-priced restaurants urban wasteland\nno-go area imposing building shanty town fashionable club run-down buildings",
+      "exercise_id": "EX-ECI-INT-U016-16.2",
+      "exercise_number": "16.2",
+      "hidden_key": true,
+      "instructions": "Which of the collocations in the box have a positive meaning (+) and which have a negative meaning (–)?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 41,
+      "printed_page": 37,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U016"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U016-16.3",
+        "exercise_number": "16.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 41,
+        "prerequisite_confidence": "high",
+        "printed_page": 37,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U016-001",
+          "COL-ECI-INT-U016-002",
+          "COL-ECI-INT-U016-011",
+          "COL-ECI-INT-U016-021",
+          "COL-ECI-INT-U016-022",
+          "COL-ECI-INT-U016-023",
+          "COL-ECI-INT-U016-024",
+          "COL-ECI-INT-U016-029",
+          "COL-ECI-INT-U016-030",
+          "COL-ECI-INT-U016-032"
+        ],
+        "required_expressions": [
+          "conservation area",
+          "deprived area",
+          "quaint old building",
+          "exhaust fumes",
+          "high-rise flats",
+          "good value",
+          "incessant roar",
+          "pricey restaurant",
+          "shanty town",
+          "volume of traffic"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U016-001",
+            "evidence_source": "answer_key",
+            "expression": "conservation area",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-002",
+            "evidence_source": "prompt",
+            "expression": "deprived area",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-011",
+            "evidence_source": "answer_key",
+            "expression": "quaint old building",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-021",
+            "evidence_source": "prompt",
+            "expression": "exhaust fumes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-022",
+            "evidence_source": "answer_key",
+            "expression": "high-rise flats",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-023",
+            "evidence_source": "prompt",
+            "expression": "good value",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-024",
+            "evidence_source": "answer_key",
+            "expression": "incessant roar",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-029",
+            "evidence_source": "answer_key",
+            "expression": "pricey restaurant",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-030",
+            "evidence_source": "answer_key",
+            "expression": "shanty town",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-032",
+            "evidence_source": "answer_key",
+            "expression": "volume of traffic",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U016"
+      },
+      "annotated_content": "1 What might prevent you from sleeping in a house near a busy motorway?\n2 Exhaust fumes will get worse if what increases?\n3 What is the opposite of a restaurant which is good value?\n4 What kind of area with poor, home-made houses could certainly be called a deprived area?\n5 If an area is very interesting historically, what may it officially be called?\n6 What is another way of saying an expensive restaurant?\n7 What do we call blocks of flats which have many storeys, perhaps 20 or more?\n8 What adjective could be used about an attractive and perhaps slightly unusual old building?",
+      "content": "1 What might prevent you from sleeping in a house near a busy motorway?\n2 Exhaust fumes will get worse if what increases?\n3 What is the opposite of a restaurant which is good value?\n4 What kind of area with poor, home-made houses could certainly be called a deprived area?\n5 If an area is very interesting historically, what may it officially be called?\n6 What is another way of saying an expensive restaurant?\n7 What do we call blocks of flats which have many storeys, perhaps 20 or more?\n8 What adjective could be used about an attractive and perhaps slightly unusual old building?",
+      "exercise_id": "EX-ECI-INT-U016-16.3",
+      "exercise_number": "16.3",
+      "hidden_key": true,
+      "instructions": "Answer these questions using collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 41,
+      "printed_page": 37,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U016"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U016-16.4",
+        "exercise_number": "16.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 41,
+        "prerequisite_confidence": "high",
+        "printed_page": 37,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U016-002",
+          "COL-ECI-INT-U016-005",
+          "COL-ECI-INT-U016-013",
+          "COL-ECI-INT-U016-017",
+          "COL-ECI-INT-U016-021",
+          "COL-ECI-INT-U016-025",
+          "COL-ECI-INT-U016-026",
+          "COL-ECI-INT-U016-027",
+          "COL-ECI-INT-U016-031"
+        ],
+        "required_expressions": [
+          "deprived area",
+          "residential area",
+          "bumper-to-bumper traffic",
+          "sprawling city",
+          "exhaust fumes",
+          "industrial zone",
+          "lined with shops",
+          "strewn with litter",
+          "upmarket shops"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U016-002",
+            "evidence_source": "answer_key",
+            "expression": "deprived area",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-005",
+            "evidence_source": "answer_key",
+            "expression": "residential area",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-013",
+            "evidence_source": "answer_key",
+            "expression": "bumper-to-bumper traffic",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-017",
+            "evidence_source": "answer_key",
+            "expression": "sprawling city",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-021",
+            "evidence_source": "answer_key",
+            "expression": "exhaust fumes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-025",
+            "evidence_source": "answer_key",
+            "expression": "industrial zone",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-026",
+            "evidence_source": "answer_key",
+            "expression": "lined with shops",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-027",
+            "evidence_source": "answer_key",
+            "expression": "strewn with litter",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U016-031",
+            "evidence_source": "answer_key",
+            "expression": "upmarket shops",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U016"
+      },
+      "annotated_content": "1 It is a sprawling   traffic all the way to the airport.\n2 It is full of upmarket   runs from the castle to the river.\n3 There was bumper-to-bumper   zones and some large supermarkets.\n4 I get asthma from the terrible exhaust   with shops and cafés.\n5 I live in a residential   city covering an enormous area.\n6 Some of the more deprived   with litter.\n7 The main street in town   area but work in the city centre.\n8 The main street is lined   areas are not far from the city centre.\n9 On the outskirts are some industrial   fumes in the city centre.\n10 The streets were strewn   shops, which are too expensive for me.",
+      "content": "1 It is a sprawling   traffic all the way to the airport.\n2 It is full of upmarket   runs from the castle to the river.\n3 There was bumper-to-bumper   zones and some large supermarkets.\n4 I get asthma from the terrible exhaust   with shops and cafés.\n5 I live in a residential   city covering an enormous area.\n6 Some of the more deprived   with litter.\n7 The main street in town   area but work in the city centre.\n8 The main street is lined   areas are not far from the city centre.\n9 On the outskirts are some industrial   fumes in the city centre.\n10 The streets were strewn   shops, which are too expensive for me.",
+      "exercise_id": "EX-ECI-INT-U016-16.4",
+      "exercise_number": "16.4",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence on the left with its ending on the right.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 41,
+      "printed_page": 37,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U016"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nFind a description in an encyclopaedia, tourist brochure or guide book of a city that you know well or\nare interested in. Make a note of any interesting collocations that you find there.",
+  "physical_pages": [
+    40,
+    41
+  ],
+  "printed_pages": [
+    36,
+    37
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition",
+      "2": "where the police and other authorities are afraid to enter",
+      "3": "for people with expensive tastes ^4 expensive, in a negative sense in very bad condition",
+      "4": "not having the things that are necessary for a pleasant life, e.g. enough money, good living conditions",
+      "5": "central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)",
+      "6": "so many cars and so close that they are almost touching each other",
+      "7": "very loud noise which never stops",
+      "8": "a place from which many people travel in order to work in a bigger town or city",
+      "9": "very poor houses made of discarded materials (e.g. tin, cardboard, plastic, etc.)"
+    },
+    "raw_text": "A  Describing towns and cities for visitors\nLook at these extracts from a magazine article about tourist cities.\nThe city skyline is a wonderful mix of old and new, and the city itself has a lot of\nbusy, narrow cobbled^1 streets. The old town is a conservation area and it has a\nlot of quaint^2 old buildings dating back to the city’s foundation in the 1500s.\nDoradella Street has a lot of upmarket^3 shops and rather pricey^4, sometimes\noverpriced, restaurants, but not far away is the Genasia district, where you’ll find\nrestaurants which offer good value and a more relaxed atmosphere.\nRoyal Avenue runs from north to south, and is lined with shops. Behind it, the\nstreets are full of lively bars and fashionable clubs. The pavement cafés and\nshops of Luna Square are pleasant but very expensive.\nAs you drive into the city, the tree-lined avenues of the residential areas are\nsoon replaced by the high-rise flats of the inner city^5. Then come the imposing\nbuildings of the Parliament and government departments.\n\nB  Towns and cities and their problems\nHere are some descriptions of the more negative aspects of towns and cities.\nSome of the inner-city areas are an urban wasteland^1 and are somewhat dangerous\nfor visitors. In fact some streets have become no-go^2 areas, with high crime. Many streets\nare strewn with litter and there are numerous run-down^3 buildings. There are some\ndeprived^4 areas round the city centre with huge social problems. The industrial zones\nwhich lie on the edge of the city are grey and polluted.\nTriope is a sprawling^5 city with bumper-to-bumper^6 traffic all day long. The exhaust fumes can\nbe a nightmare. The volume of traffic has increased in recent years and the incessant roar^7 of trucks\nand buses makes the city centre an extremely noisy place. The comfortable suburbs^8 away from the\ncity centre contrast sharply with the poor shanty towns^9 one sees on the way to the airport.\n\nFootnotes:\n^1 made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition\n^2 where the police and other authorities are afraid to enter\n^3 for people with expensive tastes ^4 expensive, in a negative sense in very bad condition\n^4 not having the things that are necessary for a pleasant life, e.g. enough money, good living conditions\n^5 central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)\n^6 so many cars and so close that they are almost touching each other\n^7 very loud noise which never stops\n^8 a place from which many people travel in order to work in a bigger town or city\n^9 very poor houses made of discarded materials (e.g. tin, cardboard, plastic, etc.)",
+    "sections": [
+      {
+        "bold_spans": [
+          "city skyline",
+          "cobbled",
+          "streets",
+          "conservation area",
+          "quaint",
+          "old buildings",
+          "upmarket",
+          "shops",
+          "pricey",
+          "overpriced",
+          "restaurants",
+          "good value",
+          "relaxed atmosphere",
+          "Royal Avenue runs",
+          "lined with shops",
+          "lively bars",
+          "fashionable clubs",
+          "pavement cafés",
+          "tree-lined avenues",
+          "residential areas",
+          "high-rise flats",
+          "inner city",
+          "imposing",
+          "buildings"
+        ],
+        "content": "Look at these extracts from a magazine article about tourist cities.\nThe city skyline is a wonderful mix of old and new, and the city itself has a lot of\nbusy, narrow cobbled^1 streets. The old town is a conservation area and it has a\nlot of quaint^2 old buildings dating back to the city’s foundation in the 1500s.\nDoradella Street has a lot of upmarket^3 shops and rather pricey^4, sometimes\noverpriced, restaurants, but not far away is the Genasia district, where you’ll find\nrestaurants which offer good value and a more relaxed atmosphere.\nRoyal Avenue runs from north to south, and is lined with shops. Behind it, the\nstreets are full of lively bars and fashionable clubs. The pavement cafés and\nshops of Luna Square are pleasant but very expensive.\nAs you drive into the city, the tree-lined avenues of the residential areas are\nsoon replaced by the high-rise flats of the inner city^5. Then come the imposing\nbuildings of the Parliament and government departments.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Describing towns and cities for visitors"
+      },
+      {
+        "bold_spans": [
+          "inner-city areas are",
+          "urban wasteland",
+          "no-go",
+          "areas",
+          "strewn with litter",
+          "run-down",
+          "buildings",
+          "deprived",
+          "industrial zones",
+          "sprawling",
+          "city",
+          "bumper-to-bumper",
+          "traffic",
+          "exhaust fumes",
+          "volume of traffic",
+          "incessant roar",
+          "comfortable suburbs",
+          "shanty towns"
+        ],
+        "content": "Here are some descriptions of the more negative aspects of towns and cities.\nSome of the inner-city areas are an urban wasteland^1 and are somewhat dangerous\nfor visitors. In fact some streets have become no-go^2 areas, with high crime. Many streets\nare strewn with litter and there are numerous run-down^3 buildings. There are some\ndeprived^4 areas round the city centre with huge social problems. The industrial zones\nwhich lie on the edge of the city are grey and polluted.\nTriope is a sprawling^5 city with bumper-to-bumper^6 traffic all day long. The exhaust fumes can\nbe a nightmare. The volume of traffic has increased in recent years and the incessant roar^7 of trucks\nand buses makes the city centre an extremely noisy place. The comfortable suburbs^8 away from the\ncity centre contrast sharply with the poor shanty towns^9 one sees on the way to the airport.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Towns and cities and their problems"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "made of a regular pattern of stones ^2 attractive because of being unusual and especially old-fashioned a city area which is empty and in a bad condition",
+      "2": "where the police and other authorities are afraid to enter",
+      "3": "for people with expensive tastes ^4 expensive, in a negative sense in very bad condition",
+      "4": "not having the things that are necessary for a pleasant life, e.g. enough money, good living conditions",
+      "5": "central part of a city where poorer people live and where there are oft en social problems spread over a large area (slightly negative)",
+      "6": "so many cars and so close that they are almost touching each other",
+      "7": "very loud noise which never stops",
+      "8": "a place from which many people travel in order to work in a bigger town or city",
+      "9": "very poor houses made of discarded materials (e.g. tin, cardboard, plastic, etc.)"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Towns and cities",
+  "toc_examples": [
+    "lined with shops",
+    "sprawling city",
+    "volume of traffic"
+  ],
+  "topics": [
+    "housing_and_urbanisation"
+  ],
+  "unit_key": "ECI-INT-U016",
+  "unit_number": 16
+}

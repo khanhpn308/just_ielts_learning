@@ -1,0 +1,917 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U003.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Learning about collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-001",
+      "collocation_type": "verb + noun",
+      "expression": "accept an offer",
+      "grammar_pattern": "v + np",
+      "headword": "accept",
+      "index_pdf_page": 162,
+      "normalized_expression": "accept an offer",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 14,
+          "printed_page": 10,
+          "section_id": "A",
+          "text": "For example, CALD indicates that to take somebody up on an offer is an informal collocation (accept an offer would be a more formal alternative)."
+        }
+      ],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-002",
+      "collocation_type": "collocational phrase",
+      "expression": "aches and pains",
+      "grammar_pattern": "multiword phrase",
+      "headword": "aches",
+      "index_pdf_page": 162,
+      "normalized_expression": "aches and pains",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-003",
+      "collocation_type": "noun + noun / compound",
+      "expression": "alleviate pain",
+      "grammar_pattern": "n + n",
+      "headword": "alleviate",
+      "index_pdf_page": 162,
+      "normalized_expression": "alleviate pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-004",
+      "collocation_type": "verb + noun",
+      "expression": "cause pain",
+      "grammar_pattern": "v + np",
+      "headword": "cause",
+      "index_pdf_page": 166,
+      "normalized_expression": "cause pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-005",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "complain of pain",
+      "grammar_pattern": "v + prep + np",
+      "headword": "complain",
+      "index_pdf_page": 167,
+      "normalized_expression": "complain of pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-006",
+      "collocation_type": "adjective + noun",
+      "expression": "constant pain",
+      "grammar_pattern": "adj + n",
+      "headword": "constant",
+      "index_pdf_page": 168,
+      "normalized_expression": "constant pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-007",
+      "collocation_type": "verb + noun",
+      "expression": "ease pain",
+      "grammar_pattern": "v + np",
+      "headword": "ease",
+      "index_pdf_page": 171,
+      "normalized_expression": "ease pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-008",
+      "collocation_type": "verb + noun",
+      "expression": "experience pain",
+      "grammar_pattern": "v + np",
+      "headword": "experience",
+      "index_pdf_page": 172,
+      "normalized_expression": "experience pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-009",
+      "collocation_type": "verb + noun",
+      "expression": "feel pain",
+      "grammar_pattern": "v + np",
+      "headword": "feel",
+      "index_pdf_page": 173,
+      "normalized_expression": "feel pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-010",
+      "collocation_type": "verb + noun",
+      "expression": "inflict pain",
+      "grammar_pattern": "v + np",
+      "headword": "inflict",
+      "index_pdf_page": 178,
+      "normalized_expression": "inflict pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-011",
+      "collocation_type": "verb + noun",
+      "expression": "lessen pain",
+      "grammar_pattern": "v + np",
+      "headword": "lessen",
+      "index_pdf_page": 179,
+      "normalized_expression": "lessen pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-012",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "take someone up on an offer",
+      "grammar_pattern": "v + np + prep",
+      "headword": "offer",
+      "index_pdf_page": 182,
+      "normalized_expression": "take someone up on an offer",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 14,
+          "printed_page": 10,
+          "section_id": "A",
+          "text": "For example, CALD indicates that to take somebody up on an offer is an informal collocation (accept an offer would be a more formal alternative)."
+        }
+      ],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-013",
+      "collocation_type": "noun + verb",
+      "expression": "pain subsides",
+      "grammar_pattern": "n + v",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "pain subsides",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-014",
+      "collocation_type": "collocational phrase",
+      "expression": "racked with pain",
+      "grammar_pattern": "multiword phrase",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "racked with pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-015",
+      "collocation_type": "verb + noun",
+      "expression": "relieve pain",
+      "grammar_pattern": "v + np",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "relieve pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-016",
+      "collocation_type": "adjective + noun",
+      "expression": "sharp pain",
+      "grammar_pattern": "adj + n",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "sharp pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-017",
+      "collocation_type": "verb + noun",
+      "expression": "soothe pain",
+      "grammar_pattern": "v + np",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "soothe pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "suffer from pain",
+      "grammar_pattern": "v + prep + np",
+      "headword": "pain",
+      "index_pdf_page": 182,
+      "normalized_expression": "suffer from pain",
+      "original_examples": [],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U003-019",
+      "collocation_type": "adjective + noun",
+      "expression": "bold type",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "bold type",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 14,
+          "printed_page": 10,
+          "section_id": "A",
+          "text": "In the Cambridge Advanced Learner’s Dictionary (CALD), common and useful collocations are given in bold type."
+        }
+      ],
+      "physical_page": 14,
+      "printed_page": 10,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U003",
+      "unit_number": 3,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U003-3.1",
+        "exercise_number": "3.1",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task",
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 15,
+        "prerequisite_confidence": "partial",
+        "printed_page": 11,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U003-002",
+          "COL-ECI-INT-U003-006",
+          "COL-ECI-INT-U003-007",
+          "COL-ECI-INT-U003-016",
+          "COL-ECI-INT-U003-019"
+        ],
+        "required_expressions": [
+          "aches and pains",
+          "constant pain",
+          "ease pain",
+          "sharp pain",
+          "bold type"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U003-002",
+            "evidence_source": "answer_key",
+            "expression": "aches and pains",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-006",
+            "evidence_source": "answer_key",
+            "expression": "constant pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-007",
+            "evidence_source": "answer_key",
+            "expression": "ease pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-016",
+            "evidence_source": "answer_key",
+            "expression": "sharp pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-019",
+            "evidence_source": "answer_key",
+            "expression": "bold type",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U003"
+      },
+      "annotated_content": "1 How does the Cambridge Advanced Learner’s Dictionary show collocations?\n2 Which five collocations can you see in the top box on the opposite page?\n3 Why is an online dictionary particularly useful?\n4 What information does the online Thesaurus usually show?\n5 How does the Cambridge Advanced Learner’s Dictionary indicate that a collocation is informal?\n6 Look at the dictionary that you normally use. Does it indicate collocations? If so, how?\n7 Look up pain in your own dictionary. Which of the collocations on the left-hand page does it either\nhighlight or illustrate in example sentences?\n8 Look up the noun offer in your own dictionary. What collocations can you find? Does the dictionary\nindicate whether the collocations are formal or informal? If so, how?",
+      "content": "1 How does the Cambridge Advanced Learner’s Dictionary show collocations?\n2 Which five collocations can you see in the top box on the opposite page?\n3 Why is an online dictionary particularly useful?\n4 What information does the online Thesaurus usually show?\n5 How does the Cambridge Advanced Learner’s Dictionary indicate that a collocation is informal?\n6 Look at the dictionary that you normally use. Does it indicate collocations? If so, how?\n7 Look up pain in your own dictionary. Which of the collocations on the left-hand page does it either\nhighlight or illustrate in example sentences?\n8 Look up the noun offer in your own dictionary. What collocations can you find? Does the dictionary\nindicate whether the collocations are formal or informal? If so, how?",
+      "exercise_id": "EX-ECI-INT-U003-3.1",
+      "exercise_number": "3.1",
+      "hidden_key": true,
+      "instructions": "Answer these questions about collocations and dictionaries.",
+      "italic_spans": [
+        "Cambridge Advanced Learner’s Dictionary",
+        "pain",
+        "offer"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 15,
+      "printed_page": 11,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U003"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U003-3.2",
+        "exercise_number": "3.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 15,
+        "prerequisite_confidence": "high",
+        "printed_page": 11,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U003-003",
+          "COL-ECI-INT-U003-004",
+          "COL-ECI-INT-U003-005",
+          "COL-ECI-INT-U003-007",
+          "COL-ECI-INT-U003-008",
+          "COL-ECI-INT-U003-009",
+          "COL-ECI-INT-U003-010",
+          "COL-ECI-INT-U003-011",
+          "COL-ECI-INT-U003-013",
+          "COL-ECI-INT-U003-014",
+          "COL-ECI-INT-U003-015",
+          "COL-ECI-INT-U003-017"
+        ],
+        "required_expressions": [
+          "alleviate pain",
+          "cause pain",
+          "complain of pain",
+          "ease pain",
+          "experience pain",
+          "feel pain",
+          "inflict pain",
+          "lessen pain",
+          "pain subsides",
+          "racked with pain",
+          "relieve pain",
+          "soothe pain"
+        ],
+        "required_target_count": 12,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U003-003",
+            "evidence_source": "prompt",
+            "expression": "alleviate pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-004",
+            "evidence_source": "prompt",
+            "expression": "cause pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-005",
+            "evidence_source": "prompt",
+            "expression": "complain of pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-007",
+            "evidence_source": "prompt",
+            "expression": "ease pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-008",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "experience pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-009",
+            "evidence_source": "prompt",
+            "expression": "feel pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-010",
+            "evidence_source": "prompt",
+            "expression": "inflict pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-011",
+            "evidence_source": "prompt",
+            "expression": "lessen pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-013",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "pain subsides",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-014",
+            "evidence_source": "prompt",
+            "expression": "racked with pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-015",
+            "evidence_source": "prompt",
+            "expression": "relieve pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U003-017",
+            "evidence_source": "prompt",
+            "expression": "soothe pain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U003"
+      },
+      "annotated_content": "to alleviate pain   to cause pain   to complain of pain\nto ease pain   to experience pain   to feel pain   to inflict pain\nto lessen pain   to be racked with pain   to relieve pain\nto soothe pain pain subsides   to suffer pain\n_making_ _others_ _experience_ _pain_   _the_ _experience_ _of_ _being_ _in_ _pain_   _making_ _pain_ _go_ _away_",
+      "content": "to alleviate pain   to cause pain   to complain of pain\nto ease pain   to experience pain   to feel pain   to inflict pain\nto lessen pain   to be racked with pain   to relieve pain\nto soothe pain pain subsides   to suffer pain\nmaking others experience pain   the experience of being in pain   making pain go away",
+      "exercise_id": "EX-ECI-INT-U003-3.2",
+      "exercise_number": "3.2",
+      "hidden_key": true,
+      "instructions": "Put the expressions from the box into the correct category in the table below.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 15,
+      "printed_page": 11,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "making",
+        "others",
+        "experience",
+        "pain",
+        "the",
+        "experience",
+        "of",
+        "being",
+        "in",
+        "pain",
+        "making",
+        "pain",
+        "go",
+        "away"
+      ],
+      "unit_key": "ECI-INT-U003"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U003-3.3",
+        "exercise_number": "3.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 15,
+        "prerequisite_confidence": "medium",
+        "printed_page": 11,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U003-002"
+        ],
+        "required_expressions": [
+          "aches and pains"
+        ],
+        "required_target_count": 1,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U003-002",
+            "evidence_source": "answer_key",
+            "expression": "aches and pains",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U003"
+      },
+      "annotated_content": "Look in a good learner’s dictionary. What collocations do you find there for the word ache?",
+      "content": "Look in a good learner’s dictionary. What collocations do you find there for the word ache?",
+      "exercise_id": "EX-ECI-INT-U003-3.3",
+      "exercise_number": "3.3",
+      "hidden_key": true,
+      "instructions": "",
+      "italic_spans": [
+        "ache"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 15,
+      "printed_page": 11,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U003"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nLook up two or three words that you have recently learnt, using a good learner’s dictionary.\nWrite down any interesting collocations that are shown for those words.",
+  "physical_pages": [
+    14,
+    15
+  ],
+  "printed_pages": [
+    10,
+    11
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {},
+    "raw_text": "A  \nA good learner’s dictionary will give you information on collocations. Sometimes the information is\nhighlighted in some special way. In other cases, the examples used in the dictionary include the most\ncommon collocations.\nIn the Cambridge Advanced Learner’s Dictionary (CALD), common and useful collocations are given in\nbold type. Look at the CALD entry for the word pain and note how useful collocations are highlighted\nin bold.\npain\nOnline dictionaries are very useful\nbecause you can search for a lot more\ninformation very quickly. The Cambridge\nDictionary (dictionary.cambridge.org)\nprovides definitions as well as more\nexamples including the key word and\nlinks to the SMART Thesaurus. The SMART\nThesaurus gives synonyms, related words\nand phrases of the word you are looking\nup. Here is the entry for ‘advice’ in the\nCambridge online dictionary.\nA good dictionary will also tell you if a collocation is formal or informal. For example, CALD indicates\nthat to take somebody up on an offer is an informal collocation (accept an offer would be a more\nformal alternative).\noffer\nTip\nWhen you buy a dictionary, make sure it gives good, clear information about collocations. When\nyou look up words, if you don’t know the collocations, highlight them in your dictionary or transfer\nthem to your vocabulary notebook.",
+    "sections": [
+      {
+        "bold_spans": [
+          "bold type",
+          "pain",
+          "to take somebody up on an offer",
+          "accept an offer",
+          "offer",
+          "Tip"
+        ],
+        "content": "A good learner’s dictionary will give you information on collocations. Sometimes the information is\nhighlighted in some special way. In other cases, the examples used in the dictionary include the most\ncommon collocations.\nIn the Cambridge Advanced Learner’s Dictionary (CALD), common and useful collocations are given in\nbold type. Look at the CALD entry for the word pain and note how useful collocations are highlighted\nin bold.\npain\nOnline dictionaries are very useful\nbecause you can search for a lot more\ninformation very quickly. The Cambridge\nDictionary (dictionary.cambridge.org)\nprovides definitions as well as more\nexamples including the key word and\nlinks to the SMART Thesaurus. The SMART\nThesaurus gives synonyms, related words\nand phrases of the word you are looking\nup. Here is the entry for ‘advice’ in the\nCambridge online dictionary.\nA good dictionary will also tell you if a collocation is formal or informal. For example, CALD indicates\nthat to take somebody up on an offer is an informal collocation (accept an offer would be a more\nformal alternative).\noffer\nTip\nWhen you buy a dictionary, make sure it gives good, clear information about collocations. When\nyou look up words, if you don’t know the collocations, highlight them in your dictionary or transfer\nthem to your vocabulary notebook.",
+        "italic_spans": [
+          "Cambridge Advanced Learner’s Dictionary",
+          "pain"
+        ],
+        "section_id": "A",
+        "title": ""
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {},
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Tip",
+        "section_id": "A",
+        "text": "Tip When you buy a dictionary, make sure it gives good, clear information about collocations. When you look up words, if you don’t know the collocations, highlight them in your dictionary or transfer them to your vocabulary notebook."
+      }
+    ]
+  },
+  "title": "Using your dictionary",
+  "toc_examples": [],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U003",
+  "unit_number": 3
+}

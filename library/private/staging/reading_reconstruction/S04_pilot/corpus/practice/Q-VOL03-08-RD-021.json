@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "3d3a4b7178b76b4cf61eb3b827eeb9733113b12f5ed2dcf1763b579a47fcec4d",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 6872, 5935, 7009], \"page\": 86}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-08-RD02-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "They are longer than those of other birds",
+    "B": "They are made of a unique material",
+    "C": "They are used more efficiently than those of other species",
+    "D": "They are specially adapted to suit the diet"
+  },
+  "passage_id": "PASSAGE-VOL03-08-RD02",
+  "prompt_text": "21 What does the Writer say about parrot’s beak?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-08-RD-021",
+  "question_number": 21,
+  "question_type": "multiple-choice-single"
+}

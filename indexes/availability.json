@@ -1,179 +1,139 @@
 {
-  "release_version": "1.1.0",
-  "generated_at": "2026-11-28T15:11:29.511791+00:00",
+  "release_version": "1.2.0",
+  "retrieval_status": "prepared_for_github_ref",
+  "deployment_ref": "expand-learning-corpus",
+  "publication_rights": "operator_confirmation_required_for_selected_source_materials",
+  "academic_verification": "see_module_or_item_status",
+  "counts_scope": "Selected integrated source files. Original AUTH practice remains independently available.",
   "items": [
     {
-      "id": "principles",
-      "classification": "AVAILABLE",
-      "index_file": "principles/INDEX.md",
-      "counts": {
-        "atomic_principles": 22
-      }
-    },
-    {
-      "id": "tutor_rules",
-      "classification": "AVAILABLE",
-      "index_file": "indexes/request_router.json",
-      "counts": {
-        "core_rule_files": 3
-      }
-    },
-    {
-      "id": "reading",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
-      "index_file": "indexes/skills_index.json",
-      "counts": {
-        "passages": 1,
-        "questions": 8,
-        "separate_reference_files": 1
-      }
-    },
-    {
-      "id": "listening",
-      "classification": "STRATEGY_ONLY_AUDIO_UNAVAILABLE",
-      "index_file": "indexes/skills_index.json",
-      "counts": {
-        "guides": 1,
-        "audio": 0,
-        "tests": 0
-      }
-    },
-    {
-      "id": "writing",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
-      "index_file": "indexes/skills_index.json",
-      "counts": {
-        "tasks": 2,
-        "checklists": 1
-      }
-    },
-    {
-      "id": "speaking",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
-      "index_file": "indexes/skills_index.json",
-      "counts": {
-        "sets": 1,
-        "parts_per_set": 3,
-        "checklists": 1
-      }
-    },
-    {
       "id": "vocabulary",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
       "index_file": "indexes/vocabulary_index.json",
       "counts": {
-        "topics": 4,
-        "items": 26,
-        "exercises": 5,
-        "exercise_files": 4,
-        "separate_key_files": 4
+        "records": 10792,
+        "unit_or_task_files": 353,
+        "max_record_file_bytes": 105202
       }
     },
     {
       "id": "collocations",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
       "index_file": "indexes/collocations_index.json",
       "counts": {
-        "topics": 4,
-        "items": 12,
-        "exercises": 2,
-        "exercise_files": 2,
-        "separate_key_files": 2
+        "records": 4464,
+        "unit_or_task_files": 123,
+        "max_record_file_bytes": 66598
       }
     },
     {
       "id": "paraphrases",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
       "index_file": "indexes/paraphrases_index.json",
       "counts": {
-        "topics": 6,
-        "items": 10,
-        "exercises": 3,
-        "exercise_files": 3,
-        "separate_key_files": 3
+        "records": 235,
+        "unit_or_task_files": 10,
+        "max_record_file_bytes": 50581
       }
     },
     {
       "id": "grammar",
-      "classification": "AVAILABLE_ORIGINAL_PRACTICE",
       "index_file": "indexes/grammar_index.json",
       "counts": {
-        "topics": 4,
-        "patterns": 47
+        "records": 704,
+        "unit_or_task_files": 56,
+        "max_record_file_bytes": 19088
+      }
+    },
+    {
+      "id": "textbook_units",
+      "index_file": "indexes/library_units.json",
+      "counts": {
+        "units": 444,
+        "separate_key_files": 444,
+        "keys_with_content": 434,
+        "units_with_exercises": 434,
+        "audio_required_missing": 42,
+        "visual_limitations": 39,
+        "review_tests": 10
+      },
+      "academic_verification": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "reading",
+      "index_file": "indexes/skills_index.json",
+      "counts": {
+        "tests": 38,
+        "passages": 101,
+        "question_groups": 257,
+        "question_files": 1230,
+        "practice_slots": 1238,
+        "assets": 19,
+        "key_enabled_slots_upstream": 598,
+        "key_files_retrievable": 595,
+        "slots_with_retrievable_reference": 598,
+        "slots_covered_by_shared_pair_instead_of_second_key": 3,
+        "grading_disabled_slots": 640,
+        "held_passages_excluded_upstream": 10,
+        "withheld_slots_excluded_upstream": 229,
+        "orphan_keys_excluded_upstream": 438
+      },
+      "academic_verification": "S05_PASS_FOR_PRIVATE_PROVISIONAL_USE"
+    },
+    {
+      "id": "listening",
+      "index_file": "indexes/skills_index.json",
+      "counts": {
+        "indexed_tests": 76,
+        "referenced_file_missing": 157,
+        "no_audio_reference": 147,
+        "tests_with_questions": 39,
+        "questions": 1560,
+        "tests_with_all_required_audio": 0,
+        "sections": 304,
+        "tests_with_keys": 30,
+        "key_records": 1200,
+        "tests_with_transcripts": 14,
+        "transcript_sections": 56,
+        "transcript_segments": 1023,
+        "tests_without_questions": 37,
+        "distinct_missing_audio_references": 115,
+        "missing_evidence_records_reported_upstream": 480
+      },
+      "academic_verification": "source_status_varies_preserve_item_labels"
+    },
+    {
+      "id": "writing",
+      "index_file": "indexes/skills_index.json",
+      "counts": {
+        "records": 99,
+        "prompt_files": 99,
+        "records_with_model_answer": 94,
+        "partial_records": 6,
+        "task-1": 47,
+        "task-2": 52
+      },
+      "academic_verification": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "speaking",
+      "index_file": "indexes/skills_index.json",
+      "counts": {
+        "records": 188,
+        "partial_records": 6,
+        "records_with_model_or_group_samples": 76,
+        "part-1": 46,
+        "part-2": 66,
+        "part-3": 66,
+        "part-2-pairing": 10
+      },
+      "academic_verification": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "principles",
+      "index_file": "principles/INDEX.md",
+      "counts": {
+        "indexed_atomic_principles": 22,
+        "academic_status": "draft"
       }
     }
   ],
-  "summary_counts": {
-    "AVAILABLE": 2,
-    "AVAILABLE_ORIGINAL_PRACTICE": 7,
-    "STRATEGY_ONLY_AUDIO_UNAVAILABLE": 1
-  },
-  "curriculum_catalog": {
-    "classification": "BIBLIOGRAPHIC_ONLY",
-    "index_file": "curriculum/catalog_units.json",
-    "records": 444,
-    "sources": 8,
-    "topics": 20,
-    "tracks": 9,
-    "actual_textbook_lessons": 0,
-    "independent_unit_supplements": 1,
-    "record_status_counts": {
-      "EXCLUDED_COPYRIGHT": 444
-    }
-  },
-  "excluded_local_material": {
-    "reading": {
-      "policy_source": "S05 final acceptance and S06 GitHub sync policy",
-      "local_verdict": "PASS_FOR_PRIVATE_PROVISIONAL_USE",
-      "local_release_id": "S03D-20261128-r01",
-      "publication_authorized": false,
-      "approved_locks": 0,
-      "official_s04_scope": 0,
-      "exported_passages": 0,
-      "exported_questions": 0,
-      "exported_keys": 0,
-      "excluded_local_counts": {
-        "private_provisional_passages": 101,
-        "private_provisional_practice_slots": 1238,
-        "held_passages": 10,
-        "withheld_slots": 229,
-        "quarantined_orphan_keys": 438,
-        "unverified_self_check_slots": 598,
-        "grading_disabled_practice_slots": 640
-      },
-      "provisional_answer_reference_label_vi": "Khóa tham khảo chưa xác minh",
-      "automatic_grading": false,
-      "diagnostic_grading": false,
-      "official_answer_authority": false,
-      "band_conversion_authorized": false,
-      "governance_flags": [
-        "INDEPENDENT_BATCH_REVIEW_SKIPPED",
-        "PUBLICATION_AUTHORIZATION_NOT_ESTABLISHED",
-        "CHATGPT_PROJECT_E2E_NOT_EXECUTED",
-        "RUNTIME_CONTAINMENT_NOT_ENFORCED"
-      ],
-      "notice_file": "knowledge/reading/unavailable_catalog.md"
-    },
-    "non_reading": {
-      "policy_source": "S06 active runtime index metadata for local records only",
-      "listening_tests": 76,
-      "listening_question_records": 1560,
-      "listening_key_records": 1200,
-      "writing_records": 99,
-      "speaking_records": 188,
-      "cloud_material_files_from_these_indexes": 0,
-      "distribution_status": "PRIVATE_LOCAL_ONLY"
-    },
-    "vocabulary_knowledge_base": {
-      "textbook_unit_bodies_excluded": 444,
-      "private_bank_records_not_exported_as_records": {
-        "vocabulary": 10792,
-        "collocations": 4464,
-        "paraphrases": 235,
-        "word_patterns": 704
-      },
-      "distribution_status": "PRIVATE_LOCAL_ONLY_OR_UNCONFIRMED",
-      "independent_explanations_and_usage_patterns_exported": true
-    }
-  }
+  "dependencies": "sources/library-integration.md"
 }

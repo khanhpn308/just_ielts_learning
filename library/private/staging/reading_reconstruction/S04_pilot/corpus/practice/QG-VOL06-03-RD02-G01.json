@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "cb89a283bc9dd61578e5b9701eaab0b0dd7a7cb2365afb2276d162d76b72c1c8",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [214]}, {\"element\": [215]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 19,
+  "group_id": "QG-VOL06-03-RD02-G01",
+  "instruction_text": "Questions 14-19 Reading Passage 2 has six paragraphs, A-F.\nChoose the correct heading for each paragraph from the list of headings below.\nWrite the correct number, i-vii, in boxes 14-19 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-03-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "The earliest attempts to achieve human flight"
+    },
+    {
+      "label": "ii",
+      "text": "Public reaction to the pioneers of flight"
+    },
+    {
+      "label": "iii",
+      "text": "A practical demonstration of an aeronautical principle"
+    },
+    {
+      "label": "iv",
+      "text": "The importance of angles in achieving lift"
+    },
+    {
+      "label": "v",
+      "text": "A misunderstanding about the nature of air"
+    },
+    {
+      "label": "vi",
+      "text": "The discovery of several key factors affecting wing design"
+    },
+    {
+      "label": "vii",
+      "text": "Additional wing features that help control flight"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

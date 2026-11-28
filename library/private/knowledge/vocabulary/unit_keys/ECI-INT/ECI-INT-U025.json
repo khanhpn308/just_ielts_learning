@@ -1,0 +1,74 @@
+{
+  "answer_key": {
+    "answers": {
+      "25.1": "You can do judo!    You can do circuit training!\nYou can play badminton!    You can play table tennis!\nYou can go swimming!    You can go skateboarding!\nYou can do weight lifting!    You can even play darts!\nIn fact, you can do/play almost any sport you can think of.",
+      "25.2": "personal best\nblow a whistle\nbring on a substitute\nfail a drugs test\nenter a competition\nset a record\nachieve your ambitions\ntrain hard\nenhance your performance\ntake the lead (take a drugs test is also possible)",
+      "25.3": "Hi José,\nDo you fancy coming on a sporting weekend with me next month? It sounds great – would make\na change from playing computer games. You can do lots of different activities. You could even\ngo fishing, I think. You can’t go skiing at this time of year but you can go water skiing, if you like.\nEveryone has to do general exercises first thing in the morning and then you can do/play whatever\nsport you like, more or less. I’ve never played badminton so I think I’m going to do that. Then in\nthe afternoon I’m looking forward to the chance to practise my tennis serve with their professional\ncoach. Please try to come!\nGiorgio",
+      "25.4": "1 win    6 gained/got\n2 fight    7 stage/round\n3 deserved    8 competition\n4 tackling    9 set (possibly beat, if there was an existing record for a team with\n5 possession    several family members in it)"
+    },
+    "exercises": {
+      "25.1": {
+        "annotated_answer_text": "You can do judo!    You can do circuit training!\nYou can play badminton!    You can play table tennis!\nYou can go swimming!    You can go skateboarding!\nYou can do weight lifting!    You can even play darts!\nIn fact, you can do/play almost any sport you can think of.",
+        "answer_text": "You can do judo!    You can do circuit training!\nYou can play badminton!    You can play table tennis!\nYou can go swimming!    You can go skateboarding!\nYou can do weight lifting!    You can even play darts!\nIn fact, you can do/play almost any sport you can think of.",
+        "exercise_id": "EX-ECI-INT-U025-25.1",
+        "exercise_number": "25.1",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "25.2": {
+        "annotated_answer_text": "personal best\nblow a whistle\nbring on a substitute\nfail a drugs test\nenter a competition\nset a record\nachieve your ambitions\ntrain hard\nenhance your performance\ntake the lead (take a drugs test is also possible)",
+        "answer_text": "personal best\nblow a whistle\nbring on a substitute\nfail a drugs test\nenter a competition\nset a record\nachieve your ambitions\ntrain hard\nenhance your performance\ntake the lead (take a drugs test is also possible)",
+        "exercise_id": "EX-ECI-INT-U025-25.2",
+        "exercise_number": "25.2",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "25.3": {
+        "annotated_answer_text": "Hi José,\nDo you fancy coming on a sporting weekend with me next month? It sounds great – would make\na change from playing computer games. You can do lots of different activities. You could even\ngo fishing, I think. You can’t go skiing at this time of year but you can go water skiing, if you like.\nEveryone has to do general exercises first thing in the morning and then you can do/play whatever\nsport you like, more or less. I’ve never played badminton so I think I’m going to do that. Then in\nthe afternoon I’m looking forward to the chance to practise my tennis serve with their professional\ncoach. Please try to come!\nGiorgio",
+        "answer_text": "Hi José,\nDo you fancy coming on a sporting weekend with me next month? It sounds great – would make\na change from playing computer games. You can do lots of different activities. You could even\ngo fishing, I think. You can’t go skiing at this time of year but you can go water skiing, if you like.\nEveryone has to do general exercises first thing in the morning and then you can do/play whatever\nsport you like, more or less. I’ve never played badminton so I think I’m going to do that. Then in\nthe afternoon I’m looking forward to the chance to practise my tennis serve with their professional\ncoach. Please try to come!\nGiorgio",
+        "exercise_id": "EX-ECI-INT-U025-25.3",
+        "exercise_number": "25.3",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "25.4": {
+        "annotated_answer_text": "1 win    6 gained/got\n2 fight    7 stage/round\n3 deserved    8 competition\n4 tackling    9 set (possibly beat, if there was an existing record for a team with\n5 possession    several family members in it)",
+        "answer_text": "1 win    6 gained/got\n2 fight    7 stage/round\n3 deserved    8 competition\n4 tackling    9 set (possibly beat, if there was an existing record for a team with\n5 possession    several family members in it)",
+        "exercise_id": "EX-ECI-INT-U025-25.4",
+        "exercise_number": "25.4",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U025"
+}

@@ -1,0 +1,644 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL09-07-FULL",
+      "duration_sec": 1515.433,
+      "file_path": "private/raw/VOL 9/listening/audio/TEST 7.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL09_T07_image1.png"
+  ],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL09-07-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL09-07-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Registration number: 1 ...................",
+          "question_id": "Q-VOL09-07-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Number of miles 2 ................",
+          "question_id": "Q-VOL09-07-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "· needs two new 3 ..............",
+          "question_id": "Q-VOL09-07-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "· the inside 4 .............. needs fixing",
+          "question_id": "Q-VOL09-07-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "· one passage seat 5 ............ is stuck",
+          "question_id": "Q-VOL09-07-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "· the 6 ................ needs replacing",
+          "question_id": "Q-VOL09-07-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "· the 7 ............ brakes of the car need attention",
+          "question_id": "Q-VOL09-07-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "· needs a spare 8 ..................",
+          "question_id": "Q-VOL09-07-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Courtesy car? 9 ............ Yes, preferably",
+          "question_id": "Q-VOL09-07-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Phone: 10 ...................",
+          "question_id": "Q-VOL09-07-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL09-07-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 7 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-07-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL09-07-LS-G02",
+          "instruction_text": "Questions 11–15 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL09-07-LS-G03",
+          "instruction_text": "Questions 16–20 Label the map below Choose FIVE correct letters from the map, A-H, next to the questions 16-20.",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Penny Williams is not well recently",
+            "B": "David Laws is the director now",
+            "C": "The meeting will be postponed"
+          },
+          "prompt_text": "11 Why David Laws leading the meeting instead of Penny Williams today?",
+          "question_id": "Q-VOL09-07-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "expensive tickets",
+            "B": "lack of publicity",
+            "C": "inconvenient time"
+          },
+          "prompt_text": "12 What does David say has been a problem with guest speaker talks?",
+          "question_id": "Q-VOL09-07-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the building was destroyed to some damage",
+            "B": "some valuable items were stolen",
+            "C": "the thieves had a good preparation"
+          },
+          "prompt_text": "13 What did the man say about break-in at library?",
+          "question_id": "Q-VOL09-07-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "it has no renovation since founded",
+            "B": "it need to double the number of computers",
+            "C": "increased number of visiting people"
+          },
+          "prompt_text": "14 Why they want to make an extension of the library?",
+          "question_id": "Q-VOL09-07-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "extra staff recruitment",
+            "B": "buy more computers",
+            "C": "improve the lighting"
+          },
+          "prompt_text": "15 The investment from the city council will be deployed for",
+          "question_id": "Q-VOL09-07-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 Children’s room",
+          "question_id": "Q-VOL09-07-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Community room",
+          "question_id": "Q-VOL09-07-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 Café",
+          "question_id": "Q-VOL09-07-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 Academic study room",
+          "question_id": "Q-VOL09-07-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 Multimedia room",
+          "question_id": "Q-VOL09-07-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-07-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 7 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-07-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL09-07-LS-G04",
+          "instruction_text": "Questions 21–25 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL09-07-LS-G05",
+          "instruction_text": "Questions 26–30 What information do the speakers give about each of the following pictures? Choose FIVE corect answers, A-G, next to questions 26-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "one of several paintings of the same view"
+            },
+            {
+              "label": "B",
+              "text": "probably an inaccurate title"
+            },
+            {
+              "label": "C",
+              "text": "may not be genuine"
+            },
+            {
+              "label": "D",
+              "text": "was never finished"
+            },
+            {
+              "label": "E",
+              "text": "typical subject matter for Prout"
+            },
+            {
+              "label": "F",
+              "text": "skillful painting of light and dark"
+            },
+            {
+              "label": "G",
+              "text": "shows an event that never took place"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "His output was very limited.",
+            "B": "He has seen as out-fashioned.",
+            "C": "His work never had a major exhibition."
+          },
+          "prompt_text": "21 According to Jack, why did Samuel Prout never become very famous?",
+          "question_id": "Q-VOL09-07-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "poor health.",
+            "B": "jealous colleagues.",
+            "C": "an unhappy marriage."
+          },
+          "prompt_text": "22 Dr Rubin and Jack agree that many of Prout’s problems were caused by",
+          "question_id": "Q-VOL09-07-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "His father taught him.",
+            "B": "He went to art galleries.",
+            "C": "He copied pictures."
+          },
+          "prompt_text": "23 How did Prout learn painting?",
+          "question_id": "Q-VOL09-07-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Prout used different styles simultaneously.",
+            "B": "Many other artists had a similar style.",
+            "C": "Prout’s style developed throughout his career."
+          },
+          "prompt_text": "24 What point does Jack make about Prout’s style?",
+          "question_id": "Q-VOL09-07-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "their realism",
+            "B": "their presentation of buildings",
+            "C": "their wide range of subject matters"
+          },
+          "prompt_text": "25 What did John Ruskin admire about Prout’s paintings?",
+          "question_id": "Q-VOL09-07-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": {
+            "A": "one of several paintings of the same view",
+            "B": "probably an inaccurate title",
+            "C": "may not be genuine",
+            "D": "was never finished",
+            "E": "typical subject matter for Prout",
+            "F": "skillful painting of light and dark",
+            "G": "shows an event that never took place"
+          },
+          "prompt_text": "A view in Germany: at Wurzburg 26 ............",
+          "question_id": "Q-VOL09-07-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": {
+            "A": "one of several paintings of the same view",
+            "B": "probably an inaccurate title",
+            "C": "may not be genuine",
+            "D": "was never finished",
+            "E": "typical subject matter for Prout",
+            "F": "skillful painting of light and dark",
+            "G": "shows an event that never took place"
+          },
+          "prompt_text": "Bridge on the Ouse, near York 27 ................",
+          "question_id": "Q-VOL09-07-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "A": "one of several paintings of the same view",
+            "B": "probably an inaccurate title",
+            "C": "may not be genuine",
+            "D": "was never finished",
+            "E": "typical subject matter for Prout",
+            "F": "skillful painting of light and dark",
+            "G": "shows an event that never took place"
+          },
+          "prompt_text": "Wooden scene 28 ............",
+          "question_id": "Q-VOL09-07-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "A": "one of several paintings of the same view",
+            "B": "probably an inaccurate title",
+            "C": "may not be genuine",
+            "D": "was never finished",
+            "E": "typical subject matter for Prout",
+            "F": "skillful painting of light and dark",
+            "G": "shows an event that never took place"
+          },
+          "prompt_text": "Venice 29 ...............",
+          "question_id": "Q-VOL09-07-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "A": "one of several paintings of the same view",
+            "B": "probably an inaccurate title",
+            "C": "may not be genuine",
+            "D": "was never finished",
+            "E": "typical subject matter for Prout",
+            "F": "skillful painting of light and dark",
+            "G": "shows an event that never took place"
+          },
+          "prompt_text": "Entrance to a harbor 30 .............",
+          "question_id": "Q-VOL09-07-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-07-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 7 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-07-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL09-07-LS-G06",
+          "instruction_text": "Questions 31–40 Complete the notes below Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "•    Smith and his colleagues noticed the spread of mass-customisation in many US 31 .............",
+          "question_id": "Q-VOL09-07-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "•    A European retailer wanted 15,000 chocolate bars to use as a 32 ........... for customers.",
+          "question_id": "Q-VOL09-07-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "•    The deal could improve their sales and provide 33 .............. .",
+          "question_id": "Q-VOL09-07-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "•    If they failed, it could affect their finances and their 34 ..............",
+          "question_id": "Q-VOL09-07-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "•    They only had three 35 ........... , which was not enough.",
+          "question_id": "Q-VOL09-07-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "•    At first they couldn’t find a subcontract with the right 36 ..........",
+          "question_id": "Q-VOL09-07-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "•    Many students said it would be a 37 ........ to do the deal.",
+          "question_id": "Q-VOL09-07-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "•    One student had a 38 .......... in the chocolate industry.",
+          "question_id": "Q-VOL09-07-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "•    But this subcontract had trouble with the unusual 39 ......... of the chocolate bar.",
+          "question_id": "Q-VOL09-07-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "•    Accepting 40 ............ orders has created severe problems for many new businesses.",
+          "question_id": "Q-VOL09-07-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL09-07-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 9 Test 7 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL09-07-LIS",
+  "test_number": 7,
+  "title": "IELTS VOL 9 Listening Test 7",
+  "track": "academic",
+  "volume": "VOL 9"
+}

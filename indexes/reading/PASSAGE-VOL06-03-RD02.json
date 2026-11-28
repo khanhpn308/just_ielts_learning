@@ -1,0 +1,264 @@
+{
+  "passage_id": "PASSAGE-VOL06-03-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-03-RD02.json",
+  "title": "The aerofoil",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-03-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-014.json",
+          "question_id": "Q-VOL06-03-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-014": "SLOT-VOL06-03-RD-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-015.json",
+          "question_id": "Q-VOL06-03-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-015": "SLOT-VOL06-03-RD-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-016.json",
+          "question_id": "Q-VOL06-03-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-016": "SLOT-VOL06-03-RD-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-017.json",
+          "question_id": "Q-VOL06-03-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-017": "SLOT-VOL06-03-RD-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-018.json",
+          "question_id": "Q-VOL06-03-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-018": "SLOT-VOL06-03-RD-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-019.json",
+          "question_id": "Q-VOL06-03-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-019": "SLOT-VOL06-03-RD-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-03-RD02-G02.json",
+      "context": "Designing aeroplane wings\nHang-gliders, microlights, small planes and birds share the same wing shape - a curve which provides the maximum amount of 20 ………………………. . But while these wings can support an individual person, they cannot support the weight of a huge aircraft. In fact, the enormous wings of a modern plane look like a thin 21 ………………………. when viewed from the side. Space is not wasted because the 22 ………………………. needed to power a flight is kept inside each wing. The pilot can adjust the 23 ………………………. which are located at the 24 ………………………. of the wings. This changes the aerofoil's curvature as well as the angle of attack and causes the plane to rise or descend.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-020.json",
+          "question_id": "Q-VOL06-03-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-020": "SLOT-VOL06-03-RD-020"
+          },
+          "blanks": {
+            "SLOT-VOL06-03-RD-020": {
+              "end": 162,
+              "start": 149,
+              "token": "20 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-021.json",
+          "question_id": "Q-VOL06-03-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-021": "SLOT-VOL06-03-RD-021"
+          },
+          "blanks": {
+            "SLOT-VOL06-03-RD-021": {
+              "end": 348,
+              "start": 335,
+              "token": "21 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-022.json",
+          "question_id": "Q-VOL06-03-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-022": "SLOT-VOL06-03-RD-022"
+          },
+          "blanks": {
+            "SLOT-VOL06-03-RD-022": {
+              "end": 421,
+              "start": 408,
+              "token": "22 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-023.json",
+          "question_id": "Q-VOL06-03-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-023": "SLOT-VOL06-03-RD-023"
+          },
+          "blanks": {
+            "SLOT-VOL06-03-RD-023": {
+              "end": 511,
+              "start": 498,
+              "token": "23 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-024.json",
+          "question_id": "Q-VOL06-03-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-024": "SLOT-VOL06-03-RD-024"
+          },
+          "blanks": {
+            "SLOT-VOL06-03-RD-024": {
+              "end": 550,
+              "start": 537,
+              "token": "24 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-03-RD02-G03.json",
+      "context": null,
+      "required_answer_count": 2,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-03-RD-025.json",
+          "question_id": "Q-VOL06-03-RD-025",
+          "numbers": [
+            25,
+            26
+          ],
+          "slots": {
+            "Q-VOL06-03-RD-025": "SLOT-VOL06-03-RD-025",
+            "Q-VOL06-03-RD-026": "SLOT-VOL06-03-RD-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

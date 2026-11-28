@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "9f3fa3374cd1864402e6b002ee15e53b27984fb469456e749bc57f1667afeceb",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1511, 7114, 8301, 9350], \"page\": 37}, {\"box\": [1886, 1368, 9498, 7935], \"page\": 38}, {\"box\": [1947, 1321, 8501, 9064], \"page\": 39}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-02-RD02-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL02-02-RD02",
+  "prompt_text": "Paragraph G\nTurn over > ed\n~@~LY The economic effect of climate\nag the\nLatitude is crucial to a nation’s strength, says Anjana Ahuja\nDr William Masters was reading a book about mosquitoes when an idea struck him. '\n‘There was this anecdote about the yellow fever epidemic that hit Philadelphia in\n1793,’ Masters recalls. ‘This epidemic decimated the city until the first frost came.’\nThe sub-zero temperatures froze out the insects, allowing Philadelphia to recover.\nlf weather could be the key to a city's fortunes, Masters thought, then why not to the\nhistorical fortunes of nations? And could frost lie at the heart of one of the most\nenduring economic mysteries of all — why are almost all the wealthy, industrialised\nnations to be found where the climate is cooler?\nAfter two years of research, he thinks that he has found a piece of the puzzle.\nMasters, an agricultural economist from Purdue University in Indiana, and Margaret\nMcMillan at Tufts University, Boston, show that annual frosts are among the factors\nthat distinguish rich nations from poor ones. Their study is published this month in\nthe Journal of Economic Growth. The pair speculate that cold snaps have two main\nbenefits — they freeze pests that would otherwise destroy crops, and also freeze\norganisms, such as those carried by mosquitoes, that carry disease. The result is\nagricultural abundance and a big workforce.\nThe academics took two sets of information. The first was average income for\ncountries, the second was climate data provided by the University of East Anglia.\nThey found a curious tally between the sets. Countries having five or more frosty\ndays in the winter months are uniformly rich; those with fewer than five are\nimpoverished. The authors speculate that the five-day figure is important: it could\nbe the minimum time needed to kill pests in the soil. To illustrate this, Masters\nnotes: ‘Finland is a small country that is growing quickly, but Bolivia is a small\ncountry that isn’t growing at all. Perhaps climate has something to do with that.’\nOther minds have applied themselves to the split between poor and rich nations,\nciting anthropological, climatic and zoological reasons for why temperate nations\nare the most affluent. Jared Diamond, from the University of California at Los\nAngeles, pointed out in his book Guns, Germs and Stee/ that Eurasia is broadly\naligned east-west, while Africa and the Americas are aligned north-south. So in .\nEurope crops could move quickly across latitudes because climates are similar. 1\nOne of the first domesticated crops, einkorn wheat, extended quickly from the\nMiddle East into Europe; it took twice as long for it to get from Mexico to what is now\nthe eastern United States. This easy movement along similar latitudes in Eurasia\nwould also have meant a faster dissemination of other technologies, such as the\nwheel and writing, Diamond speculates. There are exceptions to the ‘cold equals rich’ argument. There are well-heeled\ntropical countries such as Singapore, a result of its superior trading position.\nLikewise, not all European countries are moneyed. Masters stresses that climate\nwill never be the overriding factor — the wealth of nations is too complicated to be\nattributable to just one factor. Climate, he feels, somehow combines with other\nfactors — such as the presence of institutions, including governments, and access to\ntrading routes — to determine whether a country will do well.\nIn the past, Masters says, economists thought that institutions had the biggest effect\non the economy, because they brought order to a country in the form of, for\nexample, laws and property rights. With order, so the thinking went, came\naffluence. ‘But there are some problems that even countries with institutions have\nnot been able to get around,’ he says. ‘My feeling is that, as countries get richer,\nthey get better institutions. And the accumulation of wealth and improvement in\ngoverning institutions are both helped by a favourable environment, including\nclimate.’\nThis does not mean, he insists, that tropical countries are beyond economic help\nand destined to remain penniless. Instead of aid being geared towards improving\nadministrative systems, it should be spent on technology to improve agriculture and\nto combat disease. Masters cites one example: ‘There are regions in India that\nhave been provided with irrigation — agricultural productivity has gone up and there\nhas been an improvement in health.’ Supplying vaccines against tropical diseases\nand developing crop varieties that can grow in the tropics would break the poverty\ncycle.\nTurn over »",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-02-RD-020",
+  "question_number": 20,
+  "question_type": "matching-headings"
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e5653f0c9081097f3abd54377fde5c0a421874ebe7c0be08d651d9e808f95435",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [7840, 3966, 8701, 4177], \"native_chars\": [650, 656], \"page\": 4}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "11……..",
+  "group_id": "QG-VOL07-11-RD01-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL07-11-RD01",
+  "prompt_text": "11……..",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL07-11-RD-011",
+  "question_number": 11,
+  "question_type": "note-completion"
+}

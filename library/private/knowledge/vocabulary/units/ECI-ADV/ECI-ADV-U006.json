@@ -1,0 +1,1525 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U006.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Varieties of collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-001",
+      "collocation_type": "verb + noun",
+      "expression": "foot the bill",
+      "grammar_pattern": "v + np",
+      "headword": "bill",
+      "index_pdf_page": 166,
+      "normalized_expression": "foot the bill",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "A",
+          "text": "foot the bill   Choose what you like from the menu – the   paying company is footing the bill."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-002",
+      "collocation_type": "verb + noun",
+      "expression": "shoulder the blame",
+      "grammar_pattern": "v + np",
+      "headword": "blame",
+      "index_pdf_page": 166,
+      "normalized_expression": "shoulder the blame",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "A",
+          "text": "shoulder the blame   Although others were also responsible for the   take responsibility for"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "A",
+          "text": "problem, Alice decided to shoulder the blame.   something bad"
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-003",
+      "collocation_type": "noun + verb",
+      "expression": "heavy book",
+      "grammar_pattern": "n + v",
+      "headword": "bone",
+      "index_pdf_page": 166,
+      "normalized_expression": "heavy book",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "A heavy burden can be either something heavy to carry or a difficult responsibility to deal with, while a heavy book can be either one that weighs a lot or one with difficult content."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-004",
+      "collocation_type": "adjective + noun",
+      "expression": "heavy burden",
+      "grammar_pattern": "adj + n",
+      "headword": "bumper",
+      "index_pdf_page": 166,
+      "normalized_expression": "heavy burden",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "A heavy burden can be either something heavy to carry or a difficult responsibility to deal with, while a heavy book can be either one that weighs a lot or one with difficult content."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-005",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "cast light on a situation",
+      "grammar_pattern": "v + np + prep",
+      "headword": "cast",
+      "index_pdf_page": 167,
+      "normalized_expression": "cast light on a situation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "INTRO",
+          "text": "For example, when we say a writer casts light on a situation, we mean that the writer helps us understand it more clearly, in the same way that putting a light on in a dark room helps us see more clearly."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "fat chance",
+      "grammar_pattern": "n + n",
+      "headword": "chance",
+      "index_pdf_page": 167,
+      "normalized_expression": "fat chance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "Fat chance (very informal) means almost no chance."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-007",
+      "collocation_type": "adjective + noun",
+      "expression": "slim chance",
+      "grammar_pattern": "adj + n",
+      "headword": "chance",
+      "index_pdf_page": 167,
+      "normalized_expression": "slim chance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "If someone has a slim chance of doing something, there is a chance, but it is small."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-008",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "jump to a conclusion",
+      "grammar_pattern": "v + prep + np",
+      "headword": "conclusion",
+      "index_pdf_page": 168,
+      "normalized_expression": "jump to a conclusion",
+      "original_examples": [],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-009",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have an eye for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "extremely",
+      "index_pdf_page": 172,
+      "normalized_expression": "have an eye for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "A",
+          "text": "have an eye for   Gina has an eye for detail, so ask her to check the   is good at noticing report."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-010",
+      "collocation_type": "verb + noun",
+      "expression": "face (up to) the facts",
+      "grammar_pattern": "v + np",
+      "headword": "face",
+      "index_pdf_page": 172,
+      "normalized_expression": "face (up to) the facts",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U006-6.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 21,
+          "printed_page": 17,
+          "text": "6 If you talk about facing the facts, are the facts more likely to be pleasant or unpleasant?"
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-011",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "go hand in hand with",
+      "grammar_pattern": "v + np + prep",
+      "headword": "go",
+      "index_pdf_page": 174,
+      "normalized_expression": "go hand in hand with",
+      "original_examples": [],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-012",
+      "collocation_type": "verb + noun",
+      "expression": "head a team",
+      "grammar_pattern": "v + np",
+      "headword": "head",
+      "index_pdf_page": 175,
+      "normalized_expression": "head a team",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "A",
+          "text": "head a team   Jo heads a team working on crime prevention.   leads a project group"
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-013",
+      "collocation_type": "prepositional phrase",
+      "expression": "with a light heart",
+      "grammar_pattern": "prep + np",
+      "headword": "heart",
+      "index_pdf_page": 175,
+      "normalized_expression": "with a light heart",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "If you do something with a light heart, you feel carefree and happy."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-014",
+      "collocation_type": "adjective + noun",
+      "expression": "heavy responsibility",
+      "grammar_pattern": "adj + n",
+      "headword": "heavy",
+      "index_pdf_page": 175,
+      "normalized_expression": "heavy responsibility",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "Heavy can be used to mean serious or difficult, as in heavy responsibility."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-015",
+      "collocation_type": "verb + noun",
+      "expression": "hit the rocks",
+      "grammar_pattern": "v + np",
+      "headword": "hit",
+      "index_pdf_page": 175,
+      "normalized_expression": "hit the rocks",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "C",
+          "text": "His mother worried that, if their relationship hit the rocks^3, he would run into trouble at work too."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] ended (metaphor based on a boat being destroyed on rocks)"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-016",
+      "collocation_type": "noun + noun / compound",
+      "expression": "hopping mad",
+      "grammar_pattern": "n + n",
+      "headword": "hopping",
+      "index_pdf_page": 175,
+      "normalized_expression": "hopping mad",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "C",
+          "text": "His father was hopping mad^1 when he only just managed to get his degree."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (informal) extremely angry"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-017",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "walk straight into a job",
+      "grammar_pattern": "v + np + prep",
+      "headword": "job",
+      "index_pdf_page": 176,
+      "normalized_expression": "walk straight into a job",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "C",
+          "text": "However, when he left university he walked straight into a job^2 in an excellent company."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] got a job very easily"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-018",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "keep someone on their toes",
+      "grammar_pattern": "v + np + prep",
+      "headword": "keep",
+      "index_pdf_page": 177,
+      "normalized_expression": "keep someone on their toes",
+      "original_examples": [],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-019",
+      "collocation_type": "verb + noun",
+      "expression": "light reading",
+      "grammar_pattern": "v + np",
+      "headword": "light",
+      "index_pdf_page": 177,
+      "normalized_expression": "light reading",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "So light reading is reading material that is not serious."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-020",
+      "collocation_type": "noun + verb",
+      "expression": "weighty matters",
+      "grammar_pattern": "n + v",
+      "headword": "maternity",
+      "index_pdf_page": 178,
+      "normalized_expression": "weighty matters",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "Similarly in weighty matters or weighty problems, weighty means difficult and serious."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-021",
+      "collocation_type": "noun + noun / compound",
+      "expression": "weighty problems",
+      "grammar_pattern": "n + n",
+      "headword": "problem",
+      "index_pdf_page": 181,
+      "normalized_expression": "weighty problems",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "Similarly in weighty matters or weighty problems, weighty means difficult and serious."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-022",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "run into difficulties",
+      "grammar_pattern": "v + prep + np",
+      "headword": "run",
+      "index_pdf_page": 184,
+      "normalized_expression": "run into difficulties",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "C",
+          "text": "James did a lot of partying in his final year and ran into difficulties with his course."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-023",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "run into trouble",
+      "grammar_pattern": "v + prep + np",
+      "headword": "run",
+      "index_pdf_page": 184,
+      "normalized_expression": "run into trouble",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "C",
+          "text": "His mother worried that, if their relationship hit the rocks^3, he would run into trouble at work too."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] ended (metaphor based on a boat being destroyed on rocks)"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U006-024",
+      "collocation_type": "noun + noun / compound",
+      "expression": "weighty tome",
+      "grammar_pattern": "n + n",
+      "headword": "time",
+      "index_pdf_page": 188,
+      "normalized_expression": "weighty tome",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 20,
+          "printed_page": 16,
+          "section_id": "B",
+          "text": "A weighty tome, however, would only be used to mean a book with difficult content."
+        }
+      ],
+      "physical_page": 20,
+      "printed_page": 16,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U006",
+      "unit_number": 6,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U006-6.1",
+        "exercise_number": "6.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 21,
+        "prerequisite_confidence": "high",
+        "printed_page": 17,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U006-001",
+          "COL-ECI-ADV-U006-002",
+          "COL-ECI-ADV-U006-009",
+          "COL-ECI-ADV-U006-010",
+          "COL-ECI-ADV-U006-012",
+          "COL-ECI-ADV-U006-018"
+        ],
+        "required_expressions": [
+          "foot the bill",
+          "shoulder the blame",
+          "have an eye for",
+          "face (up to) the facts",
+          "head a team",
+          "keep someone on their toes"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U006-001",
+            "evidence_source": "answer_key",
+            "expression": "foot the bill",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-002",
+            "evidence_source": "answer_key",
+            "expression": "shoulder the blame",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-009",
+            "evidence_source": "answer_key",
+            "expression": "have an eye for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-010",
+            "evidence_source": "answer_key",
+            "expression": "face (up to) the facts",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-012",
+            "evidence_source": "answer_key",
+            "expression": "head a team",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-018",
+            "evidence_source": "answer_key",
+            "expression": "keep someone on their toes",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U006"
+      },
+      "annotated_content": "1 The presidential visit _meant_ _no_ _one_ _had_ _time_ _to_ _relax_.\n2 Rosetta _took_ _full_ _responsibility_ for the failure of the project.\n3 I don’t think Greg will ever win Rosie’s heart; it’s time he _accepted_ _that_.\n4 The company had done so well that year that it agreed to _pay_ for a staff night out.\n5 I’m glad I’m not _in_ _charge_ of this team.\n6 Eva _is_ _very_ _good_ _at_ _finding_ a bargain.",
+      "content": "1 The presidential visit meant no one had time to relax.\n2 Rosetta took full responsibility for the failure of the project.\n3 I don’t think Greg will ever win Rosie’s heart; it’s time he accepted that.\n4 The company had done so well that year that it agreed to pay for a staff night out.\n5 I’m glad I’m not in charge of this team.\n6 Eva is very good at finding a bargain.",
+      "exercise_id": "EX-ECI-ADV-U006-6.1",
+      "exercise_number": "6.1",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined part of each sentence using a metaphor from A.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 21,
+      "printed_page": 17,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "meant",
+        "no",
+        "one",
+        "had",
+        "time",
+        "to",
+        "relax",
+        "took",
+        "full",
+        "responsibility",
+        "accepted",
+        "that",
+        "pay",
+        "in",
+        "charge",
+        "is",
+        "very",
+        "good",
+        "at",
+        "finding"
+      ],
+      "unit_key": "ECI-ADV-U006"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U006-6.2",
+        "exercise_number": "6.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 21,
+        "prerequisite_confidence": "high",
+        "printed_page": 17,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U006-010",
+          "COL-ECI-ADV-U006-011",
+          "COL-ECI-ADV-U006-015",
+          "COL-ECI-ADV-U006-016",
+          "COL-ECI-ADV-U006-019",
+          "COL-ECI-ADV-U006-022",
+          "COL-ECI-ADV-U006-023",
+          "COL-ECI-ADV-U006-024"
+        ],
+        "required_expressions": [
+          "face (up to) the facts",
+          "go hand in hand with",
+          "hit the rocks",
+          "hopping mad",
+          "light reading",
+          "run into difficulties",
+          "run into trouble",
+          "weighty tome"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U006-010",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "face (up to) the facts",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-011",
+            "evidence_source": "answer_key",
+            "expression": "go hand in hand with",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-015",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "hit the rocks",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-016",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "hopping mad",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-019",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "light reading",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-022",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "run into difficulties",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-023",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "run into trouble",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-024",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "weighty tome",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U006"
+      },
+      "annotated_content": "1 What usually goes hand in hand with inflation: an increase or a decrease in savings?\n2 If a relationship hits the rocks, is it the end or the beginning of that relationship?\n3 If you say that someone is hopping mad, do you mean that they are good at athletics or that\nthey are very angry?\n4 If you run into difficulties or trouble, does that mean that they happen quickly?\n5 Would you be more likely to call a magazine article featuring gossip about celebrities light\nreading or a weighty tome?\n6 If you talk about facing the facts, are the facts more likely to be pleasant or unpleasant?",
+      "content": "1 What usually goes hand in hand with inflation: an increase or a decrease in savings?\n2 If a relationship hits the rocks, is it the end or the beginning of that relationship?\n3 If you say that someone is hopping mad, do you mean that they are good at athletics or that\nthey are very angry?\n4 If you run into difficulties or trouble, does that mean that they happen quickly?\n5 Would you be more likely to call a magazine article featuring gossip about celebrities light\nreading or a weighty tome?\n6 If you talk about facing the facts, are the facts more likely to be pleasant or unpleasant?",
+      "exercise_id": "EX-ECI-ADV-U006-6.2",
+      "exercise_number": "6.2",
+      "hidden_key": true,
+      "instructions": "Answer these questions about the metaphors on the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 21,
+      "printed_page": 17,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U006"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U006-6.3",
+        "exercise_number": "6.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 21,
+        "prerequisite_confidence": "high",
+        "printed_page": 17,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U006-006",
+          "COL-ECI-ADV-U006-007",
+          "COL-ECI-ADV-U006-008",
+          "COL-ECI-ADV-U006-012",
+          "COL-ECI-ADV-U006-013"
+        ],
+        "required_expressions": [
+          "fat chance",
+          "slim chance",
+          "jump to a conclusion",
+          "head a team",
+          "with a light heart"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U006-006",
+            "evidence_source": "prompt",
+            "expression": "fat chance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-007",
+            "evidence_source": "prompt",
+            "expression": "slim chance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-008",
+            "evidence_source": "answer_key",
+            "expression": "jump to a conclusion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-012",
+            "evidence_source": "answer_key",
+            "expression": "head a team",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-013",
+            "evidence_source": "prompt",
+            "expression": "with a light heart",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U006"
+      },
+      "annotated_content": "1a Jess walked into a well-paid job in the City.   1b Jess got a well-paid job in the City.\n2a Rafael is heading the project team.   2b Rafael is backing the project team.\n3a Dad jumped to the wrong conclusion.   3b Dad came to the wrong conclusion.\n4a Jan left the room with a light heart.   4b Jan left the room with a heavy heart.\n5a Fat chance I’ve got of winning!   5b I’ve got a slim chance of winning.",
+      "content": "1a Jess walked into a well-paid job in the City.   1b Jess got a well-paid job in the City.\n2a Rafael is heading the project team.   2b Rafael is backing the project team.\n3a Dad jumped to the wrong conclusion.   3b Dad came to the wrong conclusion.\n4a Jan left the room with a light heart.   4b Jan left the room with a heavy heart.\n5a Fat chance I’ve got of winning!   5b I’ve got a slim chance of winning.",
+      "exercise_id": "EX-ECI-ADV-U006-6.3",
+      "exercise_number": "6.3",
+      "hidden_key": true,
+      "instructions": "Explain the difference in meaning between the sentences in each pair.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 21,
+      "printed_page": 17,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U006"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U006-6.4",
+        "exercise_number": "6.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 21,
+        "prerequisite_confidence": "high",
+        "printed_page": 17,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U006-004",
+          "COL-ECI-ADV-U006-007",
+          "COL-ECI-ADV-U006-020"
+        ],
+        "required_expressions": [
+          "heavy burden",
+          "slim chance",
+          "weighty matters"
+        ],
+        "required_target_count": 3,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U006-004",
+            "evidence_source": "answer_key",
+            "expression": "heavy burden",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-007",
+            "evidence_source": "answer_key",
+            "expression": "slim chance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-020",
+            "evidence_source": "answer_key",
+            "expression": "weighty matters",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U006"
+      },
+      "annotated_content": "1 Kieran’s constant whistling is riding / getting / driving me crazy.\n2 Sylvia is a first-class designer as she has a good eye / nose / hand for detail.\n3 You mustn’t shoulder the heavy weight / burden / task of redecorating the house all by\nyourself.\n4 There is just a thin / slim / skinny chance that Marek might pop in today.\n5 The committee has some fat / weighty / heavy matters to discuss on today’s agenda.\n6 When the results came out, Marco was thrilled to see his name footing / facing / heading the\nlist of successful candidates.",
+      "content": "1 Kieran’s constant whistling is riding / getting / driving me crazy.\n2 Sylvia is a first-class designer as she has a good eye / nose / hand for detail.\n3 You mustn’t shoulder the heavy weight / burden / task of redecorating the house all by\nyourself.\n4 There is just a thin / slim / skinny chance that Marek might pop in today.\n5 The committee has some fat / weighty / heavy matters to discuss on today’s agenda.\n6 When the results came out, Marco was thrilled to see his name footing / facing / heading the\nlist of successful candidates.",
+      "exercise_id": "EX-ECI-ADV-U006-6.4",
+      "exercise_number": "6.4",
+      "hidden_key": true,
+      "instructions": "Choose the correct collocation.",
+      "italic_spans": [
+        "riding",
+        "getting",
+        "driving",
+        "eye",
+        "nose",
+        "hand",
+        "weight",
+        "burden",
+        "task",
+        "thin",
+        "slim",
+        "skinny",
+        "fat",
+        "weighty",
+        "heavy",
+        "footing",
+        "facing",
+        "heading"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 21,
+      "printed_page": 17,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U006"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U006-6.5",
+        "exercise_number": "6.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 21,
+        "prerequisite_confidence": "high",
+        "printed_page": 17,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U006-001",
+          "COL-ECI-ADV-U006-006",
+          "COL-ECI-ADV-U006-016",
+          "COL-ECI-ADV-U006-018",
+          "COL-ECI-ADV-U006-023"
+        ],
+        "required_expressions": [
+          "foot the bill",
+          "fat chance",
+          "hopping mad",
+          "keep someone on their toes",
+          "run into trouble"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U006-001",
+            "evidence_source": "prompt",
+            "expression": "foot the bill",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-006",
+            "evidence_source": "answer_key",
+            "expression": "fat chance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-016",
+            "evidence_source": "prompt",
+            "expression": "hopping mad",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-018",
+            "evidence_source": "answer_key",
+            "expression": "keep someone on their toes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U006-023",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "run into trouble",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U006"
+      },
+      "annotated_content": "1   4   SHOEWORLD CO.\nATHLETE RUNS INTO TROUBLE\nTO FOOT THE BILL\n2   DIET PILLS HAVE FAT   5   NEW LAW MAKES RABBIT\nCHANCE OF SUCCESS   OWNERS HOPPING MAD\n3\nNEW DIRECTOR KEEPS\nROYAL BALLET ON ITS TOES\nTip\nYou may find it useful to draw little pictures in your vocabulary notebook – or imagine\nthem in your mind – to help you remember some collocations.",
+      "content": "1   4   SHOEWORLD CO.\nATHLETE RUNS INTO TROUBLE\nTO FOOT THE BILL\n2   DIET PILLS HAVE FAT   5   NEW LAW MAKES RABBIT\nCHANCE OF SUCCESS   OWNERS HOPPING MAD\n3\nNEW DIRECTOR KEEPS\nROYAL BALLET ON ITS TOES\nTip\nYou may find it useful to draw little pictures in your vocabulary notebook – or imagine\nthem in your mind – to help you remember some collocations.",
+      "exercise_id": "EX-ECI-ADV-U006-6.5",
+      "exercise_number": "6.5",
+      "hidden_key": true,
+      "instructions": "Explain what the play on words is based on in each of these headlines.",
+      "italic_spans": [
+        "NEW DIRECTOR KEEPS",
+        "ROYAL BALLET ON ITS TOES"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 21,
+      "printed_page": 17,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U006"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    20,
+    21
+  ],
+  "printed_pages": [
+    16,
+    17
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "(informal) extremely angry",
+      "2": "got a job very easily",
+      "3": "ended (metaphor based on a boat being destroyed on rocks)"
+    },
+    "raw_text": "When we speak metaphorically, we use words in a non-literal sense. For example, when we\nsay a writer casts light on a situation, we mean that the writer helps us understand it more\nclearly, in the same way that putting a light on in a dark room helps us see more clearly.\n\nA  Metaphors based on the body\ncollocation   example   meaning\nface (up to) the facts   You’re never going to run in the Olympics. It’s time   accepted reality\nyou faced (up to) the facts.\nshoulder the blame   Although others were also responsible for the   take responsibility for\nproblem, Alice decided to shoulder the blame.   something bad\nfoot the bill   Choose what you like from the menu – the   paying\ncompany is footing the bill.\nhead a team   Jo heads a team working on crime prevention.   leads a project group\nkeep someone on   Having three sons under the age of five keeps   makes her stay active and\ntheir toes   Jana on her toes.   concentrated\nhave an eye for   Gina has an eye for detail, so ask her to check the   is good at noticing\nreport.\ngo hand in hand   Unemployment goes hand in hand with social   happens at the same time\nwith   unrest.   or as a result of\n\nB  Metaphors based on weight\nHeavy can be used to mean serious or difficult, as in heavy responsibility. A heavy\nburden can be either something heavy to carry or a difficult responsibility to deal with,\nwhile a heavy book can be either one that weighs\na lot or one with difficult content. A weighty tome,\nhowever, would only be used to mean a book with\ndifficult content. Similarly in weighty matters or\nweighty problems, weighty means difficult and\nserious.\nLight, the opposite of heavy, can also be used metaphorically to mean carefree or lacking\nin seriousness. So light reading is reading material that is not serious. If you do something\nwith a light heart, you feel carefree and happy.\nIf someone has a slim chance of doing something, there is a chance, but it is small. Fat\nchance (very informal) means almost no chance.\n\nC  Metaphors based on movement\nJames did a lot of partying in his final year and ran into difficulties\nwith his course. His father was hopping mad^1 when he only just\nmanaged to get his degree. However, when he left university he walked\nstraight into a job^2 in an excellent company. Some people jumped\nto the conclusion that this was because he’d started going out with\nthe managing director’s daughter. His mother worried that, if their\nrelationship hit the rocks^3, he would run into trouble at work too.\n\nFootnotes:\n^1 (informal) extremely angry\n^2 got a job very easily\n^3 ended (metaphor based on a boat being destroyed on rocks)",
+    "sections": [
+      {
+        "bold_spans": [
+          "casts light on a situation"
+        ],
+        "content": "When we speak metaphorically, we use words in a non-literal sense. For example, when we\nsay a writer casts light on a situation, we mean that the writer helps us understand it more\nclearly, in the same way that putting a light on in a dark room helps us see more clearly.",
+        "italic_spans": [],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "meaning",
+          "faced (up to) the facts",
+          "shoulder the blame",
+          "footing the bill",
+          "heads a team",
+          "keeps",
+          "on her toes",
+          "has an eye for",
+          "goes hand in hand with"
+        ],
+        "content": "collocation   example   meaning\nface (up to) the facts   You’re never going to run in the Olympics. It’s time   accepted reality\nyou faced (up to) the facts.\nshoulder the blame   Although others were also responsible for the   take responsibility for\nproblem, Alice decided to shoulder the blame.   something bad\nfoot the bill   Choose what you like from the menu – the   paying\ncompany is footing the bill.\nhead a team   Jo heads a team working on crime prevention.   leads a project group\nkeep someone on   Having three sons under the age of five keeps   makes her stay active and\ntheir toes   Jana on her toes.   concentrated\nhave an eye for   Gina has an eye for detail, so ask her to check the   is good at noticing\nreport.\ngo hand in hand   Unemployment goes hand in hand with social   happens at the same time\nwith   unrest.   or as a result of",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Metaphors based on the body"
+      },
+      {
+        "bold_spans": [
+          "heavy responsibility",
+          "A heavy",
+          "burden",
+          "heavy book",
+          "weighty tome",
+          "weighty matters",
+          "weighty problems",
+          "light reading",
+          "light heart",
+          "slim chance",
+          "Fat",
+          "chance"
+        ],
+        "content": "Heavy can be used to mean serious or difficult, as in heavy responsibility. A heavy\nburden can be either something heavy to carry or a difficult responsibility to deal with,\nwhile a heavy book can be either one that weighs\na lot or one with difficult content. A weighty tome,\nhowever, would only be used to mean a book with\ndifficult content. Similarly in weighty matters or\nweighty problems, weighty means difficult and\nserious.\nLight, the opposite of heavy, can also be used metaphorically to mean carefree or lacking\nin seriousness. So light reading is reading material that is not serious. If you do something\nwith a light heart, you feel carefree and happy.\nIf someone has a slim chance of doing something, there is a chance, but it is small. Fat\nchance (very informal) means almost no chance.",
+        "italic_spans": [
+          "Heavy",
+          "weighty",
+          "Light",
+          "heavy"
+        ],
+        "section_id": "B",
+        "title": "Metaphors based on weight"
+      },
+      {
+        "bold_spans": [
+          "ran into difficulties",
+          "hopping mad",
+          "walked",
+          "straight into a job",
+          "jumped",
+          "to the conclusion",
+          "hit the rocks",
+          "run into trouble"
+        ],
+        "content": "James did a lot of partying in his final year and ran into difficulties\nwith his course. His father was hopping mad^1 when he only just\nmanaged to get his degree. However, when he left university he walked\nstraight into a job^2 in an excellent company. Some people jumped\nto the conclusion that this was because he’d started going out with\nthe managing director’s daughter. His mother worried that, if their\nrelationship hit the rocks^3, he would run into trouble at work too.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Metaphors based on movement"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "(informal) extremely angry",
+      "2": "got a job very easily",
+      "3": "ended (metaphor based on a boat being destroyed on rocks)"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Metaphor",
+  "toc_examples": [
+    "foot the bill",
+    "heavy burden",
+    "run into trouble"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U006",
+  "unit_number": 6
+}

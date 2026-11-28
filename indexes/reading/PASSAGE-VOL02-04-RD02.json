@@ -1,0 +1,225 @@
+{
+  "passage_id": "PASSAGE-VOL02-04-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-04-RD02.json",
+  "title": "Violins and very cold weather —a hypothesis",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-04-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-014.json",
+          "question_id": "Q-VOL02-04-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-014": "SLOT-VOL02-04-RD02-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-015.json",
+          "question_id": "Q-VOL02-04-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-015": "SLOT-VOL02-04-RD02-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-016.json",
+          "question_id": "Q-VOL02-04-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-016": "SLOT-VOL02-04-RD02-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-017.json",
+          "question_id": "Q-VOL02-04-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-017": "SLOT-VOL02-04-RD02-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-018.json",
+          "question_id": "Q-VOL02-04-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-018": "SLOT-VOL02-04-RD02-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-019.json",
+          "question_id": "Q-VOL02-04-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-019": "SLOT-VOL02-04-RD02-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-020.json",
+          "question_id": "Q-VOL02-04-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-020": "SLOT-VOL02-04-RD02-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-04-RD02-G02.json",
+      "context": "The Cremonese violins: fine artistry-but what else?\nThere is no doubt that the superior quality of the late 17th-and early 18th-century\nCremonese violins is due in large part to the 21 ............... of the people who crafted\nthem. But it has long been felt that other factors were involved.\nThere has been extensive research into whether the composition of the varnish that\nwas put on the wood could account for the unique sound of the Cremonese violins. Some\npeople have also put forward the idea that Stradivari made his instruments from wood\nwhich had already been used in old buildings such as 22 ................ Scientific analysis\nhas proved this not to be the case.\nOther theories have focused on the violin-makers’ method of using 23 ............... to\ndry their wood before use, or using water to remove dangerous 24 ............... from the\nwood. A further suggestion concerns the amount of time taken for the process known as\nseasoning. However, craftsmen differed in the time they allowed for this.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-021.json",
+          "question_id": "Q-VOL02-04-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-021": "SLOT-VOL02-04-RD02-021"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD02-021": {
+              "end": 200,
+              "start": 182,
+              "token": "21 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-022.json",
+          "question_id": "Q-VOL02-04-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-022": "SLOT-VOL02-04-RD02-022"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD02-022": {
+              "end": 619,
+              "start": 600,
+              "token": "22 ................"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-023.json",
+          "question_id": "Q-VOL02-04-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-023": "SLOT-VOL02-04-RD02-023"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD02-023": {
+              "end": 760,
+              "start": 742,
+              "token": "23 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-04-RD-024.json",
+          "question_id": "Q-VOL02-04-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL02-04-RD-024": "SLOT-VOL02-04-RD02-024"
+          },
+          "blanks": {
+            "SLOT-VOL02-04-RD02-024": {
+              "end": 844,
+              "start": 826,
+              "token": "24 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    25,
+    26
+  ],
+  "practice_slot_count": 11
+}

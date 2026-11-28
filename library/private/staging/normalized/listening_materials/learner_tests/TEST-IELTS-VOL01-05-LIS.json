@@ -1,0 +1,659 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL01-05-SEC02",
+      "duration_sec": 406.073,
+      "file_path": "private/raw/VOL 1/TEST 5/Part 2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL01-05-SEC03",
+      "duration_sec": 433.789,
+      "file_path": "private/raw/VOL 1/TEST 5/Part 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 4,
+          "group_id": "QG-VOL01-05-LS-G01",
+          "instruction_text": "Questions 1-4 Complete the sentences below. Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "sentence-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL01-05-LS-G02",
+          "instruction_text": "Questions 5-10 Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 5,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "The Eastern side of the island of New Guinea, Papua New Guinea, became an 1.................. in 1975.",
+          "question_id": "Q-VOL01-05-LS-001",
+          "question_number": 1,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Only 18% of the inhabitants of Papua New Guinea reside in 2..................",
+          "question_id": "Q-VOL01-05-LS-002",
+          "question_number": 2,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Papua New Guinea tribes should be seen as separate 3..................",
+          "question_id": "Q-VOL01-05-LS-003",
+          "question_number": 3,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "There are a small number of tribes who have had 4.................. no with neighbouring groups and the world beyond.",
+          "question_id": "Q-VOL01-05-LS-004",
+          "question_number": 4,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "* decorate their faces with 5..................",
+          "question_id": "Q-VOL01-05-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "* cover their bodies in mud to resemble 6.................. order to frighten off other tribes in",
+          "question_id": "Q-VOL01-05-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "* put on 7.................. to make themselves look fiercer",
+          "question_id": "Q-VOL01-05-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "* Now perform dances for the benefit of 8..................",
+          "question_id": "Q-VOL01-05-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "* Begun by 9.................. in 1961 to bring together tribes in peace.",
+          "question_id": "Q-VOL01-05-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "* Some loss of authenticity, such as the replacement 10.................. of dyes on their wonderful costumes with artificial ones.",
+          "question_id": "Q-VOL01-05-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-05-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 5 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-05-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL01-05-LS-G03",
+          "instruction_text": "Questions 11-15 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL01-05-LS-G04",
+          "instruction_text": "Questions 16-20 Complete the notes below. Write NO MORE THAN THREE WORDS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "it is suitable for this species",
+            "B": "it is meaningless",
+            "C": "It is an amusing description"
+          },
+          "prompt_text": "11 what does Darren now think about the Latin name of the red squirrel?",
+          "question_id": "Q-VOL01-05-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the invasion of an exotic species",
+            "B": "a disease brought by the exotic species",
+            "C": "the declining food supply"
+          },
+          "prompt_text": "12 The number of red squirrels is reduced due to",
+          "question_id": "Q-VOL01-05-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "their food category",
+            "B": "how the food was eaten",
+            "C": "the way they stored food"
+          },
+          "prompt_text": "13 Darren differentiates red squirrels from rats by",
+          "question_id": "Q-VOL01-05-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "he could only take photos of one species at a time",
+            "B": "he could only use one camera.",
+            "C": "he could only take photographs in a cetain locatin"
+          },
+          "prompt_text": "14 what was the restriction for Darren’s photography?",
+          "question_id": "Q-VOL01-05-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "he practiced a lot",
+            "B": "his teacher prepared him well",
+            "C": "he had high- qualty equipment"
+          },
+          "prompt_text": "15 why is Darren confident about his phototgraphs?",
+          "question_id": "Q-VOL01-05-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 the photos will be exhibited in a |",
+          "question_id": "Q-VOL01-05-LS-016",
+          "question_number": 16,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Darren’s photos once won a competition held by a | Ways to improve phot@graphy skills:",
+          "question_id": "Q-VOL01-05-LS-017",
+          "question_number": 17,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 some picture need a so- called | in the scene",
+          "question_id": "Q-VOL01-05-LS-018",
+          "question_number": 18,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 Darren thinks the lighting is best late in the az",
+          "question_id": "Q-VOL01-05-LS-019",
+          "question_number": 19,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 To take better photos, photographers should make ||",
+          "question_id": "Q-VOL01-05-LS-020",
+          "question_number": 20,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-05-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 1 Test 5 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL01-05-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 22,
+          "group_id": "QG-VOL01-05-LS-G05",
+          "instruction_text": "Questions 21-22 Choose Two letters, A- E Which two problems are caused by water hyacinth?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL01-05-LS-G06",
+          "instruction_text": "Questions 21-24 Choose the correct letter, A.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL01-05-LS-G07",
+          "instruction_text": "Question 27-30 What is the benefit of the cut down water hyacinth to each of the following aspects? Choose Four answers from the box an write the correct letter, A-F next to Questions 27-30",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "can reduce the effect of global warming"
+            },
+            {
+              "label": "B",
+              "text": "can be used an alternative energy resource"
+            },
+            {
+              "label": "C",
+              "text": "can make quick profits"
+            },
+            {
+              "label": "D",
+              "text": "can produce materials for plants to grow in"
+            },
+            {
+              "label": "E",
+              "text": "can be good for human health"
+            },
+            {
+              "label": "F",
+              "text": "can produce fertiliser"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "plants and fish are poisoned",
+            "B": "Farmers cannot fish",
+            "C": "the dam’s structure is damaged",
+            "D": "Electricity production is affected.",
+            "E": "electricity production is affected."
+          },
+          "prompt_text": "Questions 21-22 Choose Two letters, A- E Which two problems are caused by water hyacinth?",
+          "question_id": "Q-VOL01-05-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "plants and fish are poisoned",
+            "B": "Farmers cannot fish",
+            "C": "the dam’s structure is damaged",
+            "D": "Electricity production is affected.",
+            "E": "electricity production is affected."
+          },
+          "prompt_text": "Questions 21-22 Choose Two letters, A- E Which two problems are caused by water hyacinth?",
+          "question_id": "Q-VOL01-05-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "latin America",
+            "B": "Africa",
+            "C": "Europe"
+          },
+          "prompt_text": "23 where was water htacinth originally from?",
+          "question_id": "Q-VOL01-05-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "soil erosion",
+            "B": "achange of rainfall",
+            "C": "loss or tress"
+          },
+          "prompt_text": "24 what is the primary cause of the decrease in nutrients from th soil?",
+          "question_id": "Q-VOL01-05-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "immediately",
+            "B": "6 monts later",
+            "C": "many years later"
+          },
+          "prompt_text": "25 when will the biological solution bring risks to the enviroment?",
+          "question_id": "Q-VOL01-05-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ineffective",
+            "B": "dangerous",
+            "C": "expensive"
+          },
+          "prompt_text": "26 what does John say about the mechanical solution?",
+          "question_id": "Q-VOL01-05-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "can reduce the effect of global warming",
+            "B": "enefits of the cut- down water hyacinth",
+            "C": "hoose Four answers from the box an write the correct letter, A-F next to Questions 27-30"
+          },
+          "prompt_text": "27 What is the benefit of the cut down water hyacinth to each of the following aspects?",
+          "question_id": "Q-VOL01-05-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "can reduce the effect of global warming",
+            "B": "can be used an alternative energy resource",
+            "C": "can make quick profits",
+            "D": "can produce materials for plants to grow in",
+            "E": "can be good for human health",
+            "F": "can produce fertiliser"
+          },
+          "prompt_text": "28 mushroom farmers beeeeeeeeaes",
+          "question_id": "Q-VOL01-05-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............",
+          "options": {
+            "A": "can reduce the effect of global warming",
+            "B": "can be used an alternative energy resource",
+            "C": "can make quick profits",
+            "D": "can produce materials for plants to grow in",
+            "E": "can be good for human health",
+            "F": "can produce fertiliser"
+          },
+          "prompt_text": "29 oyster and straw mushrooms ............",
+          "question_id": "Q-VOL01-05-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "can reduce the effect of global warming",
+            "B": "can be used an alternative energy resource",
+            "C": "can make quick profits",
+            "D": "can produce materials for plants to grow in",
+            "E": "can be good for human health",
+            "F": "can produce fertiliser"
+          },
+          "prompt_text": "30 cows beeteeeneeees",
+          "question_id": "Q-VOL01-05-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-05-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 1 Test 5 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL01-05-LS-G08",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "e The development in nanotechnology is the result of a new type of 31.........",
+          "question_id": "Q-VOL01-05-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "e People are worried that nanotech products are 32.............",
+          "question_id": "Q-VOL01-05-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "e =The availability of 33 ......... in our diet ( e.g in potatoes) is great improved",
+          "question_id": "Q-VOL01-05-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "e The packaging cost 34 ........... is particularly reduced",
+          "question_id": "Q-VOL01-05-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "e Nanotechnology can increase the 35...... of food.",
+          "question_id": "Q-VOL01-05-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "e ©The efficiency of 36...... is increased",
+          "question_id": "Q-VOL01-05-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "e Nanotubes allow more 37........ to enter veins",
+          "question_id": "Q-VOL01-05-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "e As the most popular material, 38............. [s used to kill bacteria",
+          "question_id": "Q-VOL01-05-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "e Nanotechnology is also helpful in 39.......... Loss program",
+          "question_id": "Q-VOL01-05-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "e Nanoparticles protect skin from the 40......... an help to improve the ability against",
+          "question_id": "Q-VOL01-05-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-05-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 5 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL01-05-LIS",
+  "test_number": 5,
+  "title": "IELTS VOL 1 Listening Test 5",
+  "track": "academic",
+  "volume": "VOL 1"
+}

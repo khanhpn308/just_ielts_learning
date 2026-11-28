@@ -1,0 +1,2776 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U013.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Travel and the environment",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-001",
+      "collocation_type": "collocational phrase",
+      "expression": "river bursts its banks",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bang",
+      "index_pdf_page": 164,
+      "normalized_expression": "river bursts its banks",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-002",
+      "collocation_type": "noun + verb",
+      "expression": "biting wind",
+      "grammar_pattern": "n + v",
+      "headword": "biting",
+      "index_pdf_page": 164,
+      "normalized_expression": "biting wind",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "high/strong/light/biting winds   The wind was light this morning but   biting winds = very cold winds"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-003",
+      "collocation_type": "noun + of + noun",
+      "expression": "blanket of fog",
+      "grammar_pattern": "n + of + n",
+      "headword": "blanket",
+      "index_pdf_page": 164,
+      "normalized_expression": "blanket of fog",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "a blanket of fog [literary]   areas of fog/mist, whereas a There are patches of fog on the blanket of fog/mist is thicker"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "literary",
+      "register_tags": [
+        "literary"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-004",
+      "collocation_type": "noun + of + noun",
+      "expression": "blanket of mist",
+      "grammar_pattern": "n + of + n",
+      "headword": "blanket",
+      "index_pdf_page": 164,
+      "normalized_expression": "blanket of mist",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-005",
+      "collocation_type": "verb + noun",
+      "expression": "wind blows",
+      "grammar_pattern": "v + np",
+      "headword": "blow",
+      "index_pdf_page": 165,
+      "normalized_expression": "wind blows",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "the wind blows/whistles   was whistling through the trees."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-006",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "blow down fences",
+      "grammar_pattern": "v + prep + np",
+      "headword": "blow down",
+      "index_pdf_page": 165,
+      "normalized_expression": "blow down fences",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "break in the clouds",
+      "grammar_pattern": "v + prep + np",
+      "headword": "break",
+      "index_pdf_page": 165,
+      "normalized_expression": "break in the clouds",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "Have had unbroken sunshine^1   for a break in the clouds."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] only sunshine, no clouds in the sky very unusual or unexpected"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-008",
+      "collocation_type": "verb + noun",
+      "expression": "destroy buildings",
+      "grammar_pattern": "v + np",
+      "headword": "building",
+      "index_pdf_page": 165,
+      "normalized_expression": "destroy buildings",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-009",
+      "collocation_type": "verb + noun",
+      "expression": "cause damage",
+      "grammar_pattern": "v + np",
+      "headword": "cause",
+      "index_pdf_page": 166,
+      "normalized_expression": "cause damage",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-010",
+      "collocation_type": "adjective + noun",
+      "expression": "thick cloud",
+      "grammar_pattern": "adj + n",
+      "headword": "cloud",
+      "index_pdf_page": 167,
+      "normalized_expression": "thick cloud",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "There's thick cloud, though, and it certainly looks like rain^5."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-011",
+      "collocation_type": "adjective + noun",
+      "expression": "freezing cold",
+      "grammar_pattern": "adj + n",
+      "headword": "cold",
+      "index_pdf_page": 167,
+      "normalized_expression": "freezing cold",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "Reply   Forward   freezing cold in the tent - we all got soaked."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-012",
+      "collocation_type": "noun + phrasal verb",
+      "expression": "fog comes down",
+      "grammar_pattern": "n + v + part",
+      "headword": "come down",
+      "index_pdf_page": 167,
+      "normalized_expression": "fog comes down",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-013",
+      "collocation_type": "noun + phrasal verb",
+      "expression": "mist comes down",
+      "grammar_pattern": "n + v + part",
+      "headword": "come down",
+      "index_pdf_page": 167,
+      "normalized_expression": "mist comes down",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "fog/mist comes down [opposite: lift s]   east coast but these should lift by and more extensive."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-014",
+      "collocation_type": "collocational phrase",
+      "expression": "freak weather conditions",
+      "grammar_pattern": "multiword phrase",
+      "headword": "conditions",
+      "index_pdf_page": 167,
+      "normalized_expression": "freak weather conditions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "FREAK1 STORMS DEVASTATE SW Yesterday freak weather conditions hit^2 the south-west of England."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] extremely hot struck, badly affected"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-015",
+      "collocation_type": "noun + verb",
+      "expression": "crisp snow",
+      "grammar_pattern": "n + v",
+      "headword": "criminal",
+      "index_pdf_page": 168,
+      "normalized_expression": "crisp snow",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "heavy/fresh/crisp/thick/driving   The snow is lovely and crisp   crisp snow = snow that is fresh"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-016",
+      "collocation_type": "adjective + noun",
+      "expression": "dense fog",
+      "grammar_pattern": "adj + n",
+      "headword": "dense",
+      "index_pdf_page": 169,
+      "normalized_expression": "dense fog",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "thick/dense fog patches of fog/mist   There is thick fog on the motorway."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-017",
+      "collocation_type": "adjective + noun",
+      "expression": "weather deteriorates",
+      "grammar_pattern": "adj + n",
+      "headword": "destroy",
+      "index_pdf_page": 169,
+      "normalized_expression": "weather deteriorates",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "weather deteriorates [opposite:   The weather is likely to deteriorate   Deteriorate is quite formal –"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-018",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "wind dies down",
+      "grammar_pattern": "v + np + prep",
+      "headword": "diagnosed",
+      "index_pdf_page": 170,
+      "normalized_expression": "wind dies down",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-019",
+      "collocation_type": "noun + verb",
+      "expression": "driving rain",
+      "grammar_pattern": "n + v",
+      "headword": "driving",
+      "index_pdf_page": 171,
+      "normalized_expression": "driving rain",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "heavy rain (NOT strong rain)   Road conditions are difficult   driving rain = rain falling fast"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "driving rain   because of the driving rain.   and heavily"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-020",
+      "collocation_type": "noun + verb",
+      "expression": "driving snow",
+      "grammar_pattern": "n + v",
+      "headword": "driving",
+      "index_pdf_page": 171,
+      "normalized_expression": "driving snow",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "heavy/fresh/crisp/thick/driving   The snow is lovely and crisp   crisp snow = snow that is fresh"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-021",
+      "collocation_type": "noun + verb",
+      "expression": "fog lifts",
+      "grammar_pattern": "n + v",
+      "headword": "fog",
+      "index_pdf_page": 173,
+      "normalized_expression": "fog lifts",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-022",
+      "collocation_type": "noun + of + noun",
+      "expression": "patches of fog",
+      "grammar_pattern": "n + of + n",
+      "headword": "fog",
+      "index_pdf_page": 173,
+      "normalized_expression": "patches of fog",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "thick/dense fog patches of fog/mist   There is thick fog on the motorway."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "Patches of fog/mist are small"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "a blanket of fog [literary]   areas of fog/mist, whereas a There are patches of fog on the blanket of fog/mist is thicker"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "literary",
+      "register_tags": [
+        "literary"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-023",
+      "collocation_type": "adjective + noun",
+      "expression": "thick fog",
+      "grammar_pattern": "adj + n",
+      "headword": "fog",
+      "index_pdf_page": 173,
+      "normalized_expression": "thick fog",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "thick/dense fog patches of fog/mist   There is thick fog on the motorway."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-024",
+      "collocation_type": "collocational phrase",
+      "expression": "gale force winds",
+      "grammar_pattern": "multiword phrase",
+      "headword": "football",
+      "index_pdf_page": 174,
+      "normalized_expression": "gale force winds",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-025",
+      "collocation_type": "noun + verb",
+      "expression": "freak storms",
+      "grammar_pattern": "n + v",
+      "headword": "freak",
+      "index_pdf_page": 174,
+      "normalized_expression": "freak storms",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-026",
+      "collocation_type": "noun + verb",
+      "expression": "fresh snow",
+      "grammar_pattern": "n + v",
+      "headword": "fresh",
+      "index_pdf_page": 174,
+      "normalized_expression": "fresh snow",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-027",
+      "collocation_type": "adjective + noun",
+      "expression": "hard frost",
+      "grammar_pattern": "adj + n",
+      "headword": "frost",
+      "index_pdf_page": 174,
+      "normalized_expression": "hard frost",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "hard frost   There will be a hard frost tonight.   opposite of a hard frost = a light frost (NOT a soft frost)"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [
+        "a soft frost"
+      ],
+      "collocation_id": "COL-ECI-INT-U013-028",
+      "collocation_type": "verb + noun",
+      "expression": "light frost",
+      "grammar_pattern": "v + np",
+      "headword": "frost",
+      "index_pdf_page": 174,
+      "normalized_expression": "light frost",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "hard frost   There will be a hard frost tonight.   opposite of a hard frost = a light frost (NOT a soft frost)"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": [
+        "Use 'light frost' rather than 'a soft frost' (source NOT contrast)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-029",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "weather gets worse",
+      "grammar_pattern": "adj + np",
+      "headword": "get",
+      "index_pdf_page": 174,
+      "normalized_expression": "weather gets worse",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-030",
+      "collocation_type": "verb + adverb",
+      "expression": "rain heavily",
+      "grammar_pattern": "v + adv",
+      "headword": "heated",
+      "index_pdf_page": 177,
+      "normalized_expression": "rain heavily",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "It rained heavily all day yesterday but Anna it's dry at the moment."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [
+        "strong rain"
+      ],
+      "collocation_id": "COL-ECI-INT-U013-031",
+      "collocation_type": "noun + verb",
+      "expression": "heavy rain",
+      "grammar_pattern": "n + v",
+      "headword": "heavy",
+      "index_pdf_page": 177,
+      "normalized_expression": "heavy rain",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "heavy rain (NOT strong rain)   Road conditions are difficult   driving rain = rain falling fast"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": [
+        "Use 'heavy rain' rather than 'strong rain' (source NOT contrast)."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-032",
+      "collocation_type": "noun + verb",
+      "expression": "heavy snow",
+      "grammar_pattern": "n + v",
+      "headword": "heavy",
+      "index_pdf_page": 177,
+      "normalized_expression": "heavy snow",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-033",
+      "collocation_type": "noun + verb",
+      "expression": "high wind",
+      "grammar_pattern": "n + v",
+      "headword": "high",
+      "index_pdf_page": 177,
+      "normalized_expression": "high wind",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-034",
+      "collocation_type": "noun + verb",
+      "expression": "weather hits",
+      "grammar_pattern": "n + v",
+      "headword": "hit",
+      "index_pdf_page": 177,
+      "normalized_expression": "weather hits",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-035",
+      "collocation_type": "noun + noun / compound",
+      "expression": "scorching hot",
+      "grammar_pattern": "n + n",
+      "headword": "horrors",
+      "index_pdf_page": 177,
+      "normalized_expression": "scorching hot",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "wonderful time – though in the middle of the day it’s just too scorching hot^2 to do anything Reply"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] extremely hot struck, badly affected"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-036",
+      "collocation_type": "noun + verb",
+      "expression": "weather improves",
+      "grammar_pattern": "n + v",
+      "headword": "improvement",
+      "index_pdf_page": 178,
+      "normalized_expression": "weather improves",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-037",
+      "collocation_type": "noun + verb",
+      "expression": "mist lifts",
+      "grammar_pattern": "n + v",
+      "headword": "lift",
+      "index_pdf_page": 179,
+      "normalized_expression": "mist lifts",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-038",
+      "collocation_type": "verb + noun",
+      "expression": "light wind",
+      "grammar_pattern": "v + np",
+      "headword": "light",
+      "index_pdf_page": 179,
+      "normalized_expression": "light wind",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U013-13.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 35,
+          "printed_page": 31,
+          "text": "1 There was a light wind yesterday."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-039",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "looks like rain",
+      "grammar_pattern": "v + prep + np",
+      "headword": "look",
+      "index_pdf_page": 180,
+      "normalized_expression": "looks like rain",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "There's thick cloud, though, and it certainly looks like rain^5."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-040",
+      "collocation_type": "noun + of + noun",
+      "expression": "patches of mist",
+      "grammar_pattern": "n + of + n",
+      "headword": "mist",
+      "index_pdf_page": 181,
+      "normalized_expression": "patches of mist",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-041",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "wind picks up",
+      "grammar_pattern": "v + np + prep",
+      "headword": "pick up",
+      "index_pdf_page": 183,
+      "normalized_expression": "wind picks up",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "it’s picking up now and will be very   If the wind picks up, it gets the wind picks up [opposite: dies down]"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-042",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "pour with rain",
+      "grammar_pattern": "v + prep + np",
+      "headword": "pour",
+      "index_pdf_page": 184,
+      "normalized_expression": "pour with rain",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "It’s been pouring with rain all day."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-043",
+      "collocation_type": "noun + verb",
+      "expression": "torrential rain",
+      "grammar_pattern": "n + v",
+      "headword": "rain",
+      "index_pdf_page": 185,
+      "normalized_expression": "torrential rain",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "In fact I’ve never seen such torrential rain^4!"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] heavy rain ^5 looks as if it is going to rain rivers flooded"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-044",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "tear off roofs",
+      "grammar_pattern": "v + prep + np",
+      "headword": "role",
+      "index_pdf_page": 186,
+      "normalized_expression": "tear off roofs",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-045",
+      "collocation_type": "noun + verb",
+      "expression": "thick snow",
+      "grammar_pattern": "n + v",
+      "headword": "snow",
+      "index_pdf_page": 188,
+      "normalized_expression": "thick snow",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-046",
+      "collocation_type": "collocational phrase",
+      "expression": "soak up the sunshine",
+      "grammar_pattern": "multiword phrase",
+      "headword": "soak up",
+      "index_pdf_page": 188,
+      "normalized_expression": "soak up the sunshine",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "but lie on the beach soaking up the   Forward sunshine^3."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] enjoying the sunshine extremely strong winds"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-047",
+      "collocation_type": "adjective + noun",
+      "expression": "strong sun",
+      "grammar_pattern": "adj + n",
+      "headword": "strong",
+      "index_pdf_page": 190,
+      "normalized_expression": "strong sun",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "strong sun [opposite: weak]   Avoid going on the beach at midday when the sun is strongest."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-048",
+      "collocation_type": "noun + verb",
+      "expression": "strong wind",
+      "grammar_pattern": "n + v",
+      "headword": "strong",
+      "index_pdf_page": 190,
+      "normalized_expression": "strong wind",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "Quite a strong wind is blowing too!"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-049",
+      "collocation_type": "noun + noun / compound",
+      "expression": "unbroken sunshine",
+      "grammar_pattern": "n + n",
+      "headword": "sunshine",
+      "index_pdf_page": 190,
+      "normalized_expression": "unbroken sunshine",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "Have had unbroken sunshine^1   for a break in the clouds."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] only sunshine, no clouds in the sky very unusual or unexpected"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-050",
+      "collocation_type": "verb + noun",
+      "expression": "wind whistles",
+      "grammar_pattern": "v + np",
+      "headword": "whisper",
+      "index_pdf_page": 193,
+      "normalized_expression": "wind whistles",
+      "original_examples": [],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-051",
+      "collocation_type": "noun + noun / compound",
+      "expression": "got soaked",
+      "grammar_pattern": "n + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "got soaked",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "A",
+          "text": "Reply   Forward   freezing cold in the tent - we all got soaked."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-052",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "weather is getting worse",
+      "grammar_pattern": "adj + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "weather is getting worse",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "improves]   later on today.   the weather is getting worse is more informal."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-053",
+      "collocation_type": "collocational phrase",
+      "expression": "sun is strongest",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "sun is strongest",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "strong sun [opposite: weak]   Avoid going on the beach at midday when the sun is strongest."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-054",
+      "collocation_type": "collocational phrase",
+      "expression": "picking up",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "picking up",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "B",
+          "text": "it’s picking up now and will be very   If the wind picks up, it gets the wind picks up [opposite: dies down]"
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-055",
+      "collocation_type": "noun + verb",
+      "expression": "Gale-force winds",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "gale-force winds",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "Gale-force winds^3 caused a lot of damage to property."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] enjoying the sunshine extremely strong winds"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-056",
+      "collocation_type": "collocational phrase",
+      "expression": "buildings were destroyed",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "buildings were destroyed",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "A number of buildings were destroyed, roofs were torn off and fences were blown down."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-057",
+      "collocation_type": "collocational phrase",
+      "expression": "roofs were torn off",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "roofs were torn off",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "A number of buildings were destroyed, roofs were torn off and fences were blown down."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-058",
+      "collocation_type": "collocational phrase",
+      "expression": "fences were blown down",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "fences were blown down",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "A number of buildings were destroyed, roofs were torn off and fences were blown down."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U013-059",
+      "collocation_type": "verb + noun",
+      "expression": "burst their banks",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "burst their banks",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 34,
+          "printed_page": 30,
+          "section_id": "C",
+          "text": "Several rivers burst their banks^4."
+        }
+      ],
+      "physical_page": 34,
+      "printed_page": 30,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] heavy rain ^5 looks as if it is going to rain rivers flooded"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "environment_and_climate"
+      ],
+      "unit_key": "ECI-INT-U013",
+      "unit_number": 13,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U013-13.1",
+        "exercise_number": "13.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 35,
+        "prerequisite_confidence": "high",
+        "printed_page": 31,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U013-002",
+          "COL-ECI-INT-U013-003",
+          "COL-ECI-INT-U013-004",
+          "COL-ECI-INT-U013-015",
+          "COL-ECI-INT-U013-022",
+          "COL-ECI-INT-U013-027",
+          "COL-ECI-INT-U013-040",
+          "COL-ECI-INT-U013-043",
+          "COL-ECI-INT-U013-047",
+          "COL-ECI-INT-U013-048",
+          "COL-ECI-INT-U013-049"
+        ],
+        "required_expressions": [
+          "biting wind",
+          "blanket of fog",
+          "blanket of mist",
+          "crisp snow",
+          "patches of fog",
+          "hard frost",
+          "patches of mist",
+          "torrential rain",
+          "strong sun",
+          "strong wind",
+          "unbroken sunshine"
+        ],
+        "required_target_count": 11,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U013-002",
+            "evidence_source": "answer_key",
+            "expression": "biting wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-003",
+            "evidence_source": "answer_key",
+            "expression": "blanket of fog",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-004",
+            "evidence_source": "answer_key",
+            "expression": "blanket of mist",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-015",
+            "evidence_source": "answer_key",
+            "expression": "crisp snow",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-022",
+            "evidence_source": "answer_key",
+            "expression": "patches of fog",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-027",
+            "evidence_source": "answer_key",
+            "expression": "hard frost",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-040",
+            "evidence_source": "answer_key",
+            "expression": "patches of mist",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-043",
+            "evidence_source": "answer_key",
+            "expression": "torrential rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-047",
+            "evidence_source": "answer_key",
+            "expression": "strong sun",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-048",
+            "evidence_source": "answer_key",
+            "expression": "strong wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-049",
+            "evidence_source": "answer_key",
+            "expression": "unbroken sunshine",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U013"
+      },
+      "annotated_content": "1 crisp...............................................   5 a hard...............................................\n2 patches of...............................................   6 torrential...............................................\n3 strong...............................................   7 unbroken...............................................\n4 a biting...............................................   8 a blanket of...............................................",
+      "content": "1 crisp ...............................................   5 a hard ...............................................\n2 patches of ...............................................   6 torrential ...............................................\n3 strong ...............................................   7 unbroken ...............................................\n4 a biting ...............................................   8 a blanket of ...............................................",
+      "exercise_id": "EX-ECI-INT-U013-13.1",
+      "exercise_number": "13.1",
+      "hidden_key": true,
+      "instructions": "Look at A and B opposite and complete these weather collocations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 35,
+      "printed_page": 31,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U013"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U013-13.2",
+        "exercise_number": "13.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 35,
+        "prerequisite_confidence": "high",
+        "printed_page": 31,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U013-011",
+          "COL-ECI-INT-U013-019",
+          "COL-ECI-INT-U013-031",
+          "COL-ECI-INT-U013-035",
+          "COL-ECI-INT-U013-038",
+          "COL-ECI-INT-U013-048"
+        ],
+        "required_expressions": [
+          "freezing cold",
+          "driving rain",
+          "heavy rain",
+          "scorching hot",
+          "light wind",
+          "strong wind"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U013-011",
+            "evidence_source": "answer_key",
+            "expression": "freezing cold",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-019",
+            "evidence_source": "answer_key",
+            "expression": "driving rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-031",
+            "evidence_source": "answer_key",
+            "expression": "heavy rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-035",
+            "evidence_source": "prompt",
+            "expression": "scorching hot",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-038",
+            "evidence_source": "prompt",
+            "expression": "light wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-048",
+            "evidence_source": "answer_key",
+            "expression": "strong wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U013"
+      },
+      "annotated_content": "1 There was a _light_ wind yesterday.\n2 The wind _picked_ _up_ in the evening.\n3 The weather is likely to _improve_ tomorrow.\n4 It was _scorching_ _hot_ here yesterday.\n5 There may be some _light_ rain later on today.\n6 The mist _came_ _down_ at about midday.",
+      "content": "1 There was a light wind yesterday.\n2 The wind picked up in the evening.\n3 The weather is likely to improve tomorrow.\n4 It was scorching hot here yesterday.\n5 There may be some light rain later on today.\n6 The mist came down at about midday.",
+      "exercise_id": "EX-ECI-INT-U013-13.2",
+      "exercise_number": "13.2",
+      "hidden_key": true,
+      "instructions": "Look at A and B opposite. Change the underlined words so that each sentence has the opposite meaning.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 35,
+      "printed_page": 31,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "light",
+        "picked",
+        "up",
+        "improve",
+        "scorching",
+        "hot",
+        "light",
+        "came",
+        "down"
+      ],
+      "unit_key": "ECI-INT-U013"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U013-13.3",
+        "exercise_number": "13.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 35,
+        "prerequisite_confidence": "high",
+        "printed_page": 31,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U013-002",
+          "COL-ECI-INT-U013-011",
+          "COL-ECI-INT-U013-030",
+          "COL-ECI-INT-U013-031",
+          "COL-ECI-INT-U013-042",
+          "COL-ECI-INT-U013-043",
+          "COL-ECI-INT-U013-046"
+        ],
+        "required_expressions": [
+          "biting wind",
+          "freezing cold",
+          "rain heavily",
+          "heavy rain",
+          "pour with rain",
+          "torrential rain",
+          "soak up the sunshine"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U013-002",
+            "evidence_source": "answer_key",
+            "expression": "biting wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-011",
+            "evidence_source": "answer_key",
+            "expression": "freezing cold",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-030",
+            "evidence_source": "prompt",
+            "expression": "rain heavily",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-031",
+            "evidence_source": "prompt",
+            "expression": "heavy rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-042",
+            "evidence_source": "answer_key",
+            "expression": "pour with rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-043",
+            "evidence_source": "answer_key",
+            "expression": "torrential rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-046",
+            "evidence_source": "answer_key",
+            "expression": "soak up the sunshine",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U013"
+      },
+      "annotated_content": "I wish I’d worn a warmer jacket. There’s a _very_ _cold_ wind. At least it’s not\n_raining_ _heavily_ today. We had such _heavy_ _rain_ yesterday. I wish I was\n_sunbathing_ on a Mediterranean beach.\n12   3",
+      "content": "I wish I’d worn a warmer jacket. There’s a very cold wind. At least it’s not\nraining heavily today. We had such heavy rain yesterday. I wish I was\nsunbathing on a Mediterranean beach.\n12   3",
+      "exercise_id": "EX-ECI-INT-U013-13.3",
+      "exercise_number": "13.3",
+      "hidden_key": true,
+      "instructions": "Replace the underlined words in this message with collocations from the opposite page. Jill Hadfield 26 May at 12:59",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 35,
+      "printed_page": 31,
+      "source_id": "ECI-INT",
+      "underlined_spans": [
+        "very",
+        "cold",
+        "raining",
+        "heavily",
+        "heavy",
+        "rain",
+        "sunbathing"
+      ],
+      "unit_key": "ECI-INT-U013"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U013-13.4",
+        "exercise_number": "13.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 35,
+        "prerequisite_confidence": "high",
+        "printed_page": 31,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U013-014",
+          "COL-ECI-INT-U013-016",
+          "COL-ECI-INT-U013-019",
+          "COL-ECI-INT-U013-020",
+          "COL-ECI-INT-U013-022",
+          "COL-ECI-INT-U013-031",
+          "COL-ECI-INT-U013-032",
+          "COL-ECI-INT-U013-039",
+          "COL-ECI-INT-U013-048",
+          "COL-ECI-INT-U013-059"
+        ],
+        "required_expressions": [
+          "freak weather conditions",
+          "dense fog",
+          "driving rain",
+          "driving snow",
+          "patches of fog",
+          "heavy rain",
+          "heavy snow",
+          "looks like rain",
+          "strong wind",
+          "burst their banks"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U013-014",
+            "evidence_source": "prompt",
+            "expression": "freak weather conditions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-016",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "dense fog",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-019",
+            "evidence_source": "prompt",
+            "expression": "driving rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-020",
+            "evidence_source": "answer_key",
+            "expression": "driving snow",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-022",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "patches of fog",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-031",
+            "evidence_source": "answer_key",
+            "expression": "heavy rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-032",
+            "evidence_source": "answer_key",
+            "expression": "heavy snow",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-039",
+            "evidence_source": "prompt",
+            "expression": "looks like rain",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-048",
+            "evidence_source": "answer_key",
+            "expression": "strong wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-059",
+            "evidence_source": "answer_key",
+            "expression": "burst their banks",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U013"
+      },
+      "annotated_content": "1 What might make a river burst its banks?\n2 What can you probably see if someone says, ‘It looks like rain’?\n3 What kind of wind is a freak wind?\n4 Is it harder to drive if there’s dense fog or if there are patches of fog?\n5 What kind of weather conditions have you got if the rain is described as driving rain?\n6 If we talk about severe weather conditions hitting or striking an area, what kind of image is\ncreated?\n7 What, apart from wind, can blow or whistle?\n8 Which of these verbs suggests most destruction and which least?\nThe storm destroyed / damaged / devastated the town.",
+      "content": "1 What might make a river burst its banks?\n2 What can you probably see if someone says, ‘It looks like rain’?\n3 What kind of wind is a freak wind?\n4 Is it harder to drive if there’s dense fog or if there are patches of fog?\n5 What kind of weather conditions have you got if the rain is described as driving rain?\n6 If we talk about severe weather conditions hitting or striking an area, what kind of image is\ncreated?\n7 What, apart from wind, can blow or whistle?\n8 Which of these verbs suggests most destruction and which least?\nThe storm destroyed / damaged / devastated the town.",
+      "exercise_id": "EX-ECI-INT-U013-13.4",
+      "exercise_number": "13.4",
+      "hidden_key": true,
+      "instructions": "Answer these questions about the collocations on the opposite page.",
+      "italic_spans": [
+        "hitting",
+        "striking",
+        "destroyed",
+        "damaged",
+        "devastated"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 35,
+      "printed_page": 31,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U013"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U013-13.5",
+        "exercise_number": "13.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 35,
+        "prerequisite_confidence": "medium",
+        "printed_page": 31,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U013-030",
+          "COL-ECI-INT-U013-038"
+        ],
+        "required_expressions": [
+          "rain heavily",
+          "light wind"
+        ],
+        "required_target_count": 2,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U013-030",
+            "evidence_source": "answer_key",
+            "expression": "rain heavily",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U013-038",
+            "evidence_source": "answer_key",
+            "expression": "light wind",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U013"
+      },
+      "annotated_content": "wind   rain   snow",
+      "content": "wind   rain   snow",
+      "exercise_id": "EX-ECI-INT-U013-13.5",
+      "exercise_number": "13.5",
+      "hidden_key": true,
+      "instructions": "Look up these words in your dictionary. Note down two more collocations for each one.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 35,
+      "printed_page": 31,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U013"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nEither listen to the weather forecast on an English-language TV or radio channel or go to the website\nwww.bbc.co.uk/weather. (You can enter the name of your own country to get information about\nthe weather there.)\nMake a note of any other useful weather collocations that you find.",
+  "physical_pages": [
+    34,
+    35
+  ],
+  "printed_pages": [
+    30,
+    31
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "only sunshine, no clouds in the sky very unusual or unexpected",
+      "2": "extremely hot struck, badly affected",
+      "3": "enjoying the sunshine extremely strong winds",
+      "4": "heavy rain ^5 looks as if it is going to rain rivers flooded"
+    },
+    "raw_text": "Reply   Forward\n\nA  \nIt’s been pouring with rain all day. In fact\nI’ve never seen such torrential rain^4! It’s\nReply   Forward   freezing cold in the tent - we all got soaked.\nEvery half hour we look out of the tent hoping\nIt’s great here. Have had unbroken sunshine^1   for a break in the clouds. In vain! We’re\never since we arrived. We’re having a   going to a hotel next year!\nwonderful time – though in the middle of the\nday it’s just too scorching hot^2 to do anything\nReply\nbut lie on the beach soaking up the   Forward\nsunshine^3. This is the life!\nIt rained heavily all day yesterday but\nAnna\nit's dry at the moment. There's thick cloud,\nthough, and it certainly looks like rain^5.\nQuite a strong wind is blowing too! Am\nglad we brought warm clothes!\n\nB  Weather conditions\ncollocation   example   comment\nweather deteriorates [opposite:   The weather is likely to deteriorate   Deteriorate is quite formal –\nimproves]   later on today.   the weather is getting worse\nis more informal.\nthick/dense fog patches of fog/mist   There is thick fog on the motorway.   Patches of fog/mist are small\na blanket of fog [literary]   areas of fog/mist, whereas a\nThere are patches of fog on the\nblanket of fog/mist is thicker\nfog/mist comes down [opposite: lift s]   east coast but these should lift by\nand more extensive.\nmidday.\nstrong sun [opposite: weak]   Avoid going on the beach at midday\nwhen the sun is strongest.\nheavy rain (NOT strong rain)   Road conditions are difficult   driving rain = rain falling fast\ndriving rain   because of the driving rain.   and heavily\nheavy/fresh/crisp/thick/driving   The snow is lovely and crisp   crisp snow = snow that is fresh\nsnow   this morning.   and hard\nhard frost   There will be a hard frost tonight.   opposite of a hard frost = a\nlight frost (NOT a soft frost)\nhigh/strong/light/biting winds   The wind was light this morning but   biting winds = very cold winds\nit’s picking up now and will be very   If the wind picks up, it gets\nthe wind picks up [opposite: dies down]\nstrong by the evening. The wind   stronger.\nthe wind blows/whistles   was whistling through the trees.\n\nC  Extreme weather\nFREAK1 STORMS DEVASTATE SW\nYesterday freak weather conditions hit^2 the south-west of\nEngland. Gale-force winds^3 caused a lot of damage\nto property. A number of buildings were destroyed,\nroofs were torn off and fences were blown down.\nSeveral rivers burst their banks^4.\n\nFootnotes:\n^1 only sunshine, no clouds in the sky very unusual or unexpected\n^2 extremely hot struck, badly affected\n^3 enjoying the sunshine extremely strong winds\n^4 heavy rain ^5 looks as if it is going to rain rivers flooded",
+    "sections": [
+      {
+        "bold_spans": [],
+        "content": "Reply   Forward",
+        "italic_spans": [],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "pouring with rain",
+          "torrential rain",
+          "freezing cold",
+          "got soaked",
+          "unbroken sunshine",
+          "a break in the clouds",
+          "scorching hot",
+          "soaking up the",
+          "sunshine",
+          "rained heavily",
+          "thick cloud",
+          "looks like rain",
+          "a strong wind is blowing"
+        ],
+        "content": "It’s been pouring with rain all day. In fact\nI’ve never seen such torrential rain^4! It’s\nReply   Forward   freezing cold in the tent - we all got soaked.\nEvery half hour we look out of the tent hoping\nIt’s great here. Have had unbroken sunshine^1   for a break in the clouds. In vain! We’re\never since we arrived. We’re having a   going to a hotel next year!\nwonderful time – though in the middle of the\nday it’s just too scorching hot^2 to do anything\nReply\nbut lie on the beach soaking up the   Forward\nsunshine^3. This is the life!\nIt rained heavily all day yesterday but\nAnna\nit's dry at the moment. There's thick cloud,\nthough, and it certainly looks like rain^5.\nQuite a strong wind is blowing too! Am\nglad we brought warm clothes!",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": ""
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "comment",
+          "weather",
+          "deteriorate",
+          "weather is getting worse",
+          "thick fog",
+          "patches of fog",
+          "lift",
+          "sun is strongest",
+          "driving rain",
+          "snow",
+          "crisp",
+          "hard frost",
+          "wind",
+          "light",
+          "picking up",
+          "strong",
+          "was whistling"
+        ],
+        "content": "collocation   example   comment\nweather deteriorates [opposite:   The weather is likely to deteriorate   Deteriorate is quite formal –\nimproves]   later on today.   the weather is getting worse\nis more informal.\nthick/dense fog patches of fog/mist   There is thick fog on the motorway.   Patches of fog/mist are small\na blanket of fog [literary]   areas of fog/mist, whereas a\nThere are patches of fog on the\nblanket of fog/mist is thicker\nfog/mist comes down [opposite: lift s]   east coast but these should lift by\nand more extensive.\nmidday.\nstrong sun [opposite: weak]   Avoid going on the beach at midday\nwhen the sun is strongest.\nheavy rain (NOT strong rain)   Road conditions are difficult   driving rain = rain falling fast\ndriving rain   because of the driving rain.   and heavily\nheavy/fresh/crisp/thick/driving   The snow is lovely and crisp   crisp snow = snow that is fresh\nsnow   this morning.   and hard\nhard frost   There will be a hard frost tonight.   opposite of a hard frost = a\nlight frost (NOT a soft frost)\nhigh/strong/light/biting winds   The wind was light this morning but   biting winds = very cold winds\nit’s picking up now and will be very   If the wind picks up, it gets\nthe wind picks up [opposite: dies down]\nstrong by the evening. The wind   stronger.\nthe wind blows/whistles   was whistling through the trees.",
+        "italic_spans": [
+          "Deteriorate",
+          "Patches of fog/mist",
+          "blanket of fog/mist",
+          "driving rain",
+          "crisp snow",
+          "a hard frost",
+          "light frost",
+          "biting winds"
+        ],
+        "section_id": "B",
+        "title": "Weather conditions"
+      },
+      {
+        "bold_spans": [
+          "FREAK1 STORMS DEVASTATE SW",
+          "freak weather conditions hit",
+          "Gale-force winds",
+          "caused",
+          "damage",
+          "buildings were destroyed",
+          "roofs were torn off",
+          "fences were blown down",
+          "burst their banks"
+        ],
+        "content": "FREAK1 STORMS DEVASTATE SW\nYesterday freak weather conditions hit^2 the south-west of\nEngland. Gale-force winds^3 caused a lot of damage\nto property. A number of buildings were destroyed,\nroofs were torn off and fences were blown down.\nSeveral rivers burst their banks^4.",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Extreme weather"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "only sunshine, no clouds in the sky very unusual or unexpected",
+      "2": "extremely hot struck, badly affected",
+      "3": "enjoying the sunshine extremely strong winds",
+      "4": "heavy rain ^5 looks as if it is going to rain rivers flooded"
+    },
+    "not_warnings": [
+      {
+        "avoid_expression": "strong rain",
+        "preferred_context": "heavy rain"
+      },
+      {
+        "avoid_expression": "a soft frost",
+        "preferred_context": "light frost"
+      }
+    ],
+    "special_boxes": []
+  },
+  "title": "Weather",
+  "toc_examples": [
+    "strong wind",
+    "blanket of fog",
+    "river bursts its banks"
+  ],
+  "topics": [
+    "environment_and_climate"
+  ],
+  "unit_key": "ECI-INT-U013",
+  "unit_number": 13
+}

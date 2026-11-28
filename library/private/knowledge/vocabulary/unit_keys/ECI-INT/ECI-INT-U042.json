@@ -1,0 +1,80 @@
+{
+  "answer_key": {
+    "answers": {
+      "42.1": "1 neighbouring    3 far; off\n2 cover; considerable    4 walking; close",
+      "42.2": "Although we had a ~~little~~ increase in our    _small_\npay last month, we still earn very ~~small~~ wages. We    _low_\nhave not had a ~~big~~ deal of help from the union,\n_great_\nand ~~tall~~ prices mean that life is not easy. Luckily,\n_high_\nwe only have a ~~small~~ level of inflation at the\nmoment.    low",
+      "42.3": "1 major difficulties    5 slim book\n2 high heels    6 large quantities\n3 on a large scale    7 little brother\n4 high interest rates    8 taller than",
+      "42.4": "1 painfully\n2 No (a fat book, or a plump person)\n3 high tide\n4 tall\n5 little\n6 deal\n7 small\n8 No. We’d say, ‘Could you help me do some little things before dinner?’\n9 You’d prefer low interest rates (not high interest rates) because then you wouldn’t need to pay so\nmuch extra money back to the bank."
+    },
+    "exercises": {
+      "42.1": {
+        "annotated_answer_text": "1 neighbouring    3 far; off\n2 cover; considerable    4 walking; close",
+        "answer_text": "1 neighbouring    3 far; off\n2 cover; considerable    4 walking; close",
+        "exercise_id": "EX-ECI-INT-U042-42.1",
+        "exercise_number": "42.1",
+        "physical_pages": [
+          152
+        ],
+        "printed_pages": [
+          148
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "42.2": {
+        "annotated_answer_text": "Although we had a ~~little~~ increase in our    _small_\npay last month, we still earn very ~~small~~ wages. We    _low_\nhave not had a ~~big~~ deal of help from the union,\n_great_\nand ~~tall~~ prices mean that life is not easy. Luckily,\n_high_\nwe only have a ~~small~~ level of inflation at the\nmoment.    low",
+        "answer_text": "Although we had a little increase in our    small\npay last month, we still earn very small wages. We    low\nhave not had a big deal of help from the union,\ngreat\nand tall prices mean that life is not easy. Luckily,\nhigh\nwe only have a small level of inflation at the\nmoment.    low",
+        "exercise_id": "EX-ECI-INT-U042-42.2",
+        "exercise_number": "42.2",
+        "physical_pages": [
+          152
+        ],
+        "printed_pages": [
+          148
+        ],
+        "strikethrough_corrections": [
+          "little",
+          "small",
+          "big",
+          "tall",
+          "small"
+        ],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "42.3": {
+        "annotated_answer_text": "1 major difficulties    5 slim book\n2 high heels    6 large quantities\n3 on a large scale    7 little brother\n4 high interest rates    8 taller than",
+        "answer_text": "1 major difficulties    5 slim book\n2 high heels    6 large quantities\n3 on a large scale    7 little brother\n4 high interest rates    8 taller than",
+        "exercise_id": "EX-ECI-INT-U042-42.3",
+        "exercise_number": "42.3",
+        "physical_pages": [
+          152
+        ],
+        "printed_pages": [
+          148
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "42.4": {
+        "annotated_answer_text": "1 painfully\n2 No (a fat book, or a plump person)\n3 high tide\n4 tall\n5 little\n6 deal\n7 small\n8 No. We’d say, ‘Could you help me do some little things before dinner?’\n9 You’d prefer low interest rates (not high interest rates) because then you wouldn’t need to pay so\nmuch extra money back to the bank.",
+        "answer_text": "1 painfully\n2 No (a fat book, or a plump person)\n3 high tide\n4 tall\n5 little\n6 deal\n7 small\n8 No. We’d say, ‘Could you help me do some little things before dinner?’\n9 You’d prefer low interest rates (not high interest rates) because then you wouldn’t need to pay so\nmuch extra money back to the bank.",
+        "exercise_id": "EX-ECI-INT-U042-42.4",
+        "exercise_number": "42.4",
+        "physical_pages": [
+          152
+        ],
+        "printed_pages": [
+          148
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U042"
+}

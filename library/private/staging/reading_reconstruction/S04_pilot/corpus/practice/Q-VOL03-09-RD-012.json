@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "290c7cad5c5bb35e08fbd7c3c6bb3f0d2824ed061ff6b12724593edbbf35fba9",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1444, 8376, 8395, 8507], \"page\": 96}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-09-RD01-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-09-RD01",
+  "prompt_text": "12 The rate of internet use in Brooklyn is unlikely to increase in the near future",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-09-RD-012",
+  "question_number": 12,
+  "question_type": "true-false-not-given"
+}

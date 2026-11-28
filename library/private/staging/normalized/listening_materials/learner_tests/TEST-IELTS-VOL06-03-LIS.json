@@ -1,0 +1,659 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL06-03-SEC02",
+      "duration_sec": 379.843,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 3/02 Track 2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-03-SEC03",
+      "duration_sec": 447.032,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 3/03 Track 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION",
+    "MISSING_FIGURE_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 5,
+          "group_id": "QG-VOL06-03-LS-G01",
+          "instruction_text": "Questions 1-5 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL06-03-LS-G02",
+          "instruction_text": "Questions 6-10 Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 6,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "• Cost of cheapest tour per person is 1 $............................ (this month only)",
+          "question_id": "Q-VOL06-03-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "• The number of bicycle trips to choose from is 2............................",
+          "question_id": "Q-VOL06-03-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "• Most tours last a 3............................",
+          "question_id": "Q-VOL06-03-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "• This company offers 4............................ holidays as well as bicycling",
+          "question_id": "Q-VOL06-03-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "• Travellers start their trips on 5............................",
+          "question_id": "Q-VOL06-03-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": ".....",
+          "options": null,
+          "prompt_text": "6 ..... Riverside and 7............................trails",
+          "question_id": "Q-VOL06-03-LS-006",
+          "question_number": 6,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Riverside and 7............................trails",
+          "question_id": "Q-VOL06-03-LS-007",
+          "question_number": 7,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Beautiful homes and 8...........................",
+          "question_id": "Q-VOL06-03-LS-008",
+          "question_number": 8,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Mountain trail and 9............................ roads",
+          "question_id": "Q-VOL06-03-LS-009",
+          "question_number": 9,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Hotels and a 10.....................",
+          "question_id": "Q-VOL06-03-LS-010",
+          "question_number": 10,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL06-03-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 3 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-03-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL06-03-LS-G03",
+          "instruction_text": "Questions 11-14 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL06-03-LS-G04",
+          "instruction_text": "Questions 15-20 Label the map below. Write the correct letter. A-I, next to questions 15-20.",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the overall interest in sport has grown.",
+            "B": "certain parents have given up these roles.",
+            "C": "new types of sport are being introduced."
+          },
+          "prompt_text": "11 The school is looking for new team coaches and managers because",
+          "question_id": "Q-VOL06-03-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "confidence about the rules of a particular sport",
+            "B": "the ability to make children enthusiastic about a sport",
+            "C": "commitment to training the team for a full season"
+          },
+          "prompt_text": "12 What does the speaker say is the most important thing a coach needs?",
+          "question_id": "Q-VOL06-03-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "attend an upcoming registration event.",
+            "B": "can commit to two coaching sessions per week.",
+            "C": "have their own child in the team."
+          },
+          "prompt_text": "13 For parents who would like to coach rugby, one requirement is that they",
+          "question_id": "Q-VOL06-03-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "pay a deposit at school.",
+            "B": "ask the team manager for one.",
+            "C": "visit the recommended local sports store"
+          },
+          "prompt_text": "14 In order to get a netball uniform, parents will need to",
+          "question_id": "Q-VOL06-03-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "15 Drinks station ............................",
+          "question_id": "Q-VOL06-03-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "16 Crossing point ............................",
+          "question_id": "Q-VOL06-03-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "17 Halfway point ............................",
+          "question_id": "Q-VOL06-03-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "18 First aid ............................",
+          "question_id": "Q-VOL06-03-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "19 Rest area ............................",
+          "question_id": "Q-VOL06-03-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "20 Filming area ............................",
+          "question_id": "Q-VOL06-03-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-03-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_incomplete_stimulus",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 3 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-03-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL06-03-LS-G05",
+          "instruction_text": "Questions 21-24 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL06-03-LS-G06",
+          "instruction_text": "Questions 25-30 What description applies to each of the following structures? Choose SIX answers from the box and write the correct letter, A-G, next to questions 25-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "easy to transport"
+            },
+            {
+              "label": "B",
+              "text": "not much room inside"
+            },
+            {
+              "label": "C",
+              "text": "made from recycled materials"
+            },
+            {
+              "label": "D",
+              "text": "designed to promote technology"
+            },
+            {
+              "label": "E",
+              "text": "never actually built"
+            },
+            {
+              "label": "F",
+              "text": "easy to keep clean"
+            },
+            {
+              "label": "G",
+              "text": "very strong construction"
+            }
+          ],
+          "start_question_number": 25,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "People didn’t think they were good for the environment.",
+            "B": "People didn’t want to live in them.",
+            "C": "People didn’t find them visually appealing."
+          },
+          "prompt_text": "21 Why did buildings made of plastic fail to please the public in the 1960s?",
+          "question_id": "Q-VOL06-03-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "damage caused in the production process.",
+            "B": "the effects of light and water.",
+            "C": "the potential danger of wind."
+          },
+          "prompt_text": "22 In the 1960s and 1970s, engineers were unable to overcome the problem of",
+          "question_id": "Q-VOL06-03-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "journals.",
+            "B": "a PhD student.",
+            "C": "websites."
+          },
+          "prompt_text": "23 Luke and Millie agree to try to get more information about present-day plastics f rom",
+          "question_id": "Q-VOL06-03-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It provided useful examples.",
+            "B": "It was easy to understand.",
+            "C": "It was a good introduction to the topic."
+          },
+          "prompt_text": "24 What do Luke and Millie agree about the article by Peterson?",
+          "question_id": "Q-VOL06-03-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "hoose SIX answers from the box and write the correct letter, A-G, next to questions 25-30.",
+            "D": "escriptions"
+          },
+          "prompt_text": "25 What description applies to each of the following structures?",
+          "question_id": "Q-VOL06-03-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "made from recycled materials",
+            "D": "designed to promote technology",
+            "E": "never actually built",
+            "F": "easy to keep clean",
+            "G": "very strong construction"
+          },
+          "prompt_text": "26 the ‘wonderhouse’ (1964) ............................",
+          "question_id": "Q-VOL06-03-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "made from recycled materials",
+            "D": "designed to promote technology",
+            "E": "never actually built",
+            "F": "easy to keep clean",
+            "G": "very strong construction"
+          },
+          "prompt_text": "27 spaceship houses (1968-78) ............................",
+          "question_id": "Q-VOL06-03-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "made from recycled materials",
+            "D": "designed to promote technology",
+            "E": "never actually built",
+            "F": "easy to keep clean",
+            "G": "very strong construction"
+          },
+          "prompt_text": "28 foam houses (1979-83) ............................",
+          "question_id": "Q-VOL06-03-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "made from recycled materials",
+            "D": "designed to promote technology",
+            "E": "never actually built",
+            "F": "easy to keep clean",
+            "G": "very strong construction"
+          },
+          "prompt_text": "29 plastic exhibition hall ............................",
+          "question_id": "Q-VOL06-03-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": {
+            "A": "easy to transport",
+            "B": "not much room inside",
+            "C": "made from recycled materials",
+            "D": "designed to promote technology",
+            "E": "never actually built",
+            "F": "easy to keep clean",
+            "G": "very strong construction"
+          },
+          "prompt_text": "30 New Zealand house ............................",
+          "question_id": "Q-VOL06-03-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-03-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 3 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL06-03-LS-G07",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• Daguerreotype had a problem: the use of copper made it 31............................",
+          "question_id": "Q-VOL06-03-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• Talbot was not originally a photographer but an artist who specialised in 32............................ .",
+          "question_id": "Q-VOL06-03-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• These calotype photographs were more 33............................ because they weren’t so sharp.",
+          "question_id": "Q-VOL06-03-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• He carried out experiments and produced the first 34............................ using a camera.",
+          "question_id": "Q-VOL06-03-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• He developed equipment that was easier to use outside the 35............................ .",
+          "question_id": "Q-VOL06-03-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• Calotype became famous because Le Gray produced 36............................ about it.",
+          "question_id": "Q-VOL06-03-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• It was used to record the work done on old 37............................ .",
+          "question_id": "Q-VOL06-03-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• Photography was not ‘art’, according to 38............................",
+          "question_id": "Q-VOL06-03-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• Photography was thought of as a 39............................ so reflected the culture of the 1850s.",
+          "question_id": "Q-VOL06-03-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "• The use of new materials, particularly 40............................, led to new techniques.",
+          "question_id": "Q-VOL06-03-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-03-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 3 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL06-03-LIS",
+  "test_number": 3,
+  "title": "IELTS VOL 6 Listening Test 3",
+  "track": "academic",
+  "volume": "VOL 6"
+}

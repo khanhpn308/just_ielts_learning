@@ -1,0 +1,1900 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U005.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Learning about collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-001",
+      "collocation_type": "verb + noun",
+      "expression": "board an aircraft",
+      "grammar_pattern": "v + np",
+      "headword": "aim",
+      "index_pdf_page": 162,
+      "normalized_expression": "board an aircraft",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-002",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "alight from a bus",
+      "grammar_pattern": "v + prep + np",
+      "headword": "alight",
+      "index_pdf_page": 162,
+      "normalized_expression": "alight from a bus",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-003",
+      "collocation_type": "adjective + noun",
+      "expression": "pretty awful",
+      "grammar_pattern": "adj + n",
+      "headword": "away",
+      "index_pdf_page": 164,
+      "normalized_expression": "pretty awful",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "INTRO",
+          "text": "For example, phrases using pretty meaning fairly sound informal when used with negative adjectives (pretty awful, pretty dreadful, pretty dull), and are typical of spoken English."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal",
+        "spoken"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-004",
+      "collocation_type": "noun + noun / compound",
+      "expression": "axe jobs",
+      "grammar_pattern": "n + n",
+      "headword": "axe",
+      "index_pdf_page": 164,
+      "normalized_expression": "axe jobs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "TO AXE JOBS   rocket this year [cuts prices drastically] [make staff redundant] POLICE QUIZ 16-YEAR- POLICE CRACK DOWN ON SPEEDING OLD IN MURDER ENQUIRY [start dealing with it in a more severe way] [ask questions] FLU OUTBREAK HITS SOUTHERN EUROPE"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-005",
+      "collocation_type": "adverb + verb",
+      "expression": "badly need",
+      "grammar_pattern": "adv + v",
+      "headword": "badly",
+      "index_pdf_page": 164,
+      "normalized_expression": "badly need",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "A",
+          "text": "I’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "spoken",
+      "register_tags": [
+        "spoken"
+      ],
+      "semantic_distinctions": [
+        "[^1] extremely bored throw away",
+        "[^2] give me a phone call container used for storing"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-006",
+      "collocation_type": "collocational phrase",
+      "expression": "battle against floods",
+      "grammar_pattern": "multiword phrase",
+      "headword": "battle",
+      "index_pdf_page": 164,
+      "normalized_expression": "battle against floods",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-007",
+      "collocation_type": "verb + noun",
+      "expression": "bear the cost",
+      "grammar_pattern": "v + np",
+      "headword": "bear",
+      "index_pdf_page": 164,
+      "normalized_expression": "bear the cost",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-008",
+      "collocation_type": "adjective + noun",
+      "expression": "bored stiff",
+      "grammar_pattern": "adj + n",
+      "headword": "bored",
+      "index_pdf_page": 165,
+      "normalized_expression": "bored stiff",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "A",
+          "text": "I’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "spoken",
+      "register_tags": [
+        "spoken"
+      ],
+      "semantic_distinctions": [
+        "[^1] extremely bored throw away",
+        "[^2] give me a phone call container used for storing"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-009",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "start up a business",
+      "grammar_pattern": "v + prep + np",
+      "headword": "business",
+      "index_pdf_page": 165,
+      "normalized_expression": "start up a business",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "D",
+          "text": "to submit a tender [present a document offering to do a job and stating the price] to raise capital [get money to put into a business] to go into partnership with someone [agree to start or run a business with someone] to start up a business"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-010",
+      "collocation_type": "verb + noun",
+      "expression": "raise capital",
+      "grammar_pattern": "v + np",
+      "headword": "candle",
+      "index_pdf_page": 165,
+      "normalized_expression": "raise capital",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "D",
+          "text": "to submit a tender [present a document offering to do a job and stating the price] to raise capital [get money to put into a business] to go into partnership with someone [agree to start or run a business with someone] to start up a business"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-011",
+      "collocation_type": "adjective + noun",
+      "expression": "major companies",
+      "grammar_pattern": "adj + n",
+      "headword": "common",
+      "index_pdf_page": 167,
+      "normalized_expression": "major companies",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-012",
+      "collocation_type": "collocational phrase",
+      "expression": "police crack down",
+      "grammar_pattern": "multiword phrase",
+      "headword": "crack",
+      "index_pdf_page": 168,
+      "normalized_expression": "police crack down",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "TO AXE JOBS   rocket this year [cuts prices drastically] [make staff redundant] POLICE QUIZ 16-YEAR- POLICE CRACK DOWN ON SPEEDING OLD IN MURDER ENQUIRY [start dealing with it in a more severe way] [ask questions] FLU OUTBREAK HITS SOUTHERN EUROPE"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-013",
+      "collocation_type": "noun + noun / compound",
+      "expression": "cyclists dismount",
+      "grammar_pattern": "n + n",
+      "headword": "cyclists",
+      "index_pdf_page": 169,
+      "normalized_expression": "cyclists dismount",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-014",
+      "collocation_type": "adjective + noun",
+      "expression": "dead keen",
+      "grammar_pattern": "adj + n",
+      "headword": "dead",
+      "index_pdf_page": 169,
+      "normalized_expression": "dead keen",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-015",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "dispose of items",
+      "grammar_pattern": "v + prep + np",
+      "headword": "dispose",
+      "index_pdf_page": 170,
+      "normalized_expression": "dispose of items",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-016",
+      "collocation_type": "adjective + noun",
+      "expression": "pretty dreadful",
+      "grammar_pattern": "adj + n",
+      "headword": "draw",
+      "index_pdf_page": 171,
+      "normalized_expression": "pretty dreadful",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "INTRO",
+          "text": "For example, phrases using pretty meaning fairly sound informal when used with negative adjectives (pretty awful, pretty dreadful, pretty dull), and are typical of spoken English."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal",
+        "spoken"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-017",
+      "collocation_type": "adjective + noun",
+      "expression": "pretty dull",
+      "grammar_pattern": "adj + n",
+      "headword": "dull",
+      "index_pdf_page": 171,
+      "normalized_expression": "pretty dull",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "INTRO",
+          "text": "For example, phrases using pretty meaning fairly sound informal when used with negative adjectives (pretty awful, pretty dreadful, pretty dull), and are typical of spoken English."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal",
+        "spoken"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "embark upon an explanation",
+      "grammar_pattern": "v + prep + np",
+      "headword": "embark",
+      "index_pdf_page": 171,
+      "normalized_expression": "embark upon an explanation",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "launch into an explanation",
+      "grammar_pattern": "v + prep + np",
+      "headword": "explanation",
+      "index_pdf_page": 172,
+      "normalized_expression": "launch into an explanation",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-020",
+      "collocation_type": "adverb + adjective",
+      "expression": "extremely keen",
+      "grammar_pattern": "adv + adj",
+      "headword": "extremely",
+      "index_pdf_page": 172,
+      "normalized_expression": "extremely keen",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-021",
+      "collocation_type": "noun + verb",
+      "expression": "falling profits",
+      "grammar_pattern": "n + v",
+      "headword": "falling",
+      "index_pdf_page": 172,
+      "normalized_expression": "falling profits",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U005-5.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 19,
+          "printed_page": 15,
+          "text": "The job losses are the man who has been named as result of falling profits. prime suspect in the case of a missing 18-year-old who is feared to have been abducted."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-022",
+      "collocation_type": "noun + verb",
+      "expression": "floods hit",
+      "grammar_pattern": "n + v",
+      "headword": "flood",
+      "index_pdf_page": 173,
+      "normalized_expression": "floods hit",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-023",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "get on a plane",
+      "grammar_pattern": "v + prep + np",
+      "headword": "get on",
+      "index_pdf_page": 174,
+      "normalized_expression": "get on a plane",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-024",
+      "collocation_type": "verb + noun",
+      "expression": "give someone a ring",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 175,
+      "normalized_expression": "give someone a ring",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "A",
+          "text": "I’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "spoken",
+      "register_tags": [
+        "spoken"
+      ],
+      "semantic_distinctions": [
+        "[^1] extremely bored throw away",
+        "[^2] give me a phone call container used for storing"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-025",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "go into partnership with",
+      "grammar_pattern": "v + prep + np",
+      "headword": "go",
+      "index_pdf_page": 175,
+      "normalized_expression": "go into partnership with",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "D",
+          "text": "to submit a tender [present a document offering to do a job and stating the price] to raise capital [get money to put into a business] to go into partnership with someone [agree to start or run a business with someone] to start up a business"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-026",
+      "collocation_type": "verb + noun",
+      "expression": "have a think",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have a think",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "A",
+          "text": "I’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "spoken",
+      "register_tags": [
+        "spoken"
+      ],
+      "semantic_distinctions": [
+        "[^1] extremely bored throw away",
+        "[^2] give me a phone call container used for storing"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-027",
+      "collocation_type": "noun + verb",
+      "expression": "outbreak hits",
+      "grammar_pattern": "n + v",
+      "headword": "hit",
+      "index_pdf_page": 177,
+      "normalized_expression": "outbreak hits",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "TO AXE JOBS   rocket this year [cuts prices drastically] [make staff redundant] POLICE QUIZ 16-YEAR- POLICE CRACK DOWN ON SPEEDING OLD IN MURDER ENQUIRY [start dealing with it in a more severe way] [ask questions] FLU OUTBREAK HITS SOUTHERN EUROPE"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-028",
+      "collocation_type": "adjective + noun",
+      "expression": "unwanted items",
+      "grammar_pattern": "adj + n",
+      "headword": "items",
+      "index_pdf_page": 178,
+      "normalized_expression": "unwanted items",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "alight from the bus   unwanted items in"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-029",
+      "collocation_type": "noun + noun / compound",
+      "expression": "job losses",
+      "grammar_pattern": "n + n",
+      "headword": "loss",
+      "index_pdf_page": 180,
+      "normalized_expression": "job losses",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U005-5.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 19,
+          "printed_page": 15,
+          "text": "The job losses are the man who has been named as result of falling profits. prime suspect in the case of a missing 18-year-old who is feared to have been abducted."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-030",
+      "collocation_type": "verb + adjective",
+      "expression": "make redundant",
+      "grammar_pattern": "v + adj",
+      "headword": "make",
+      "index_pdf_page": 180,
+      "normalized_expression": "make redundant",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "TO AXE JOBS   rocket this year [cuts prices drastically] [make staff redundant] POLICE QUIZ 16-YEAR- POLICE CRACK DOWN ON SPEEDING OLD IN MURDER ENQUIRY [start dealing with it in a more severe way] [ask questions] FLU OUTBREAK HITS SOUTHERN EUROPE"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-031",
+      "collocation_type": "adjective + noun",
+      "expression": "missing teenager",
+      "grammar_pattern": "adj + n",
+      "headword": "missing",
+      "index_pdf_page": 181,
+      "normalized_expression": "missing teenager",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U005-5.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 19,
+          "printed_page": 15,
+          "text": "2 4 DETECTIVES QUIZ CAR FIRM TO AXE 200 JOBS BUSINESSMAN OVER The Presco car firm has announced that MISSING TEENAGER 200 workers will be made redundant at Senior detectives interviewed a its Kenton factory."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-032",
+      "collocation_type": "noun + noun / compound",
+      "expression": "police quiz",
+      "grammar_pattern": "n + n",
+      "headword": "police",
+      "index_pdf_page": 184,
+      "normalized_expression": "police quiz",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "TO AXE JOBS   rocket this year [cuts prices drastically] [make staff redundant] POLICE QUIZ 16-YEAR- POLICE CRACK DOWN ON SPEEDING OLD IN MURDER ENQUIRY [start dealing with it in a more severe way] [ask questions] FLU OUTBREAK HITS SOUTHERN EUROPE"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-033",
+      "collocation_type": "noun + noun / compound",
+      "expression": "pump prices",
+      "grammar_pattern": "n + n",
+      "headword": "price",
+      "index_pdf_page": 184,
+      "normalized_expression": "pump prices",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-034",
+      "collocation_type": "verb + noun",
+      "expression": "slash prices",
+      "grammar_pattern": "v + np",
+      "headword": "price",
+      "index_pdf_page": 184,
+      "normalized_expression": "slash prices",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "COMPUTER FACTORY   AIRLINE SLASHES PRICES   Government spending will"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "journalistic",
+      "register_tags": [
+        "journalistic"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-035",
+      "collocation_type": "noun + verb",
+      "expression": "prime suspect",
+      "grammar_pattern": "n + v",
+      "headword": "prime",
+      "index_pdf_page": 184,
+      "normalized_expression": "prime suspect",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U005-5.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 19,
+          "printed_page": 15,
+          "text": "The job losses are the man who has been named as result of falling profits. prime suspect in the case of a missing 18-year-old who is feared to have been abducted."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-036",
+      "collocation_type": "noun + noun / compound",
+      "expression": "prosecute trespassers",
+      "grammar_pattern": "n + n",
+      "headword": "prosecute",
+      "index_pdf_page": 185,
+      "normalized_expression": "prosecute trespassers",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-037",
+      "collocation_type": "noun + noun / compound",
+      "expression": "receptacle provided",
+      "grammar_pattern": "n + n",
+      "headword": "provide",
+      "index_pdf_page": 185,
+      "normalized_expression": "receptacle provided",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-038",
+      "collocation_type": "noun + noun / compound",
+      "expression": "spending rockets",
+      "grammar_pattern": "n + n",
+      "headword": "rock-bottom",
+      "index_pdf_page": 186,
+      "normalized_expression": "spending rockets",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-039",
+      "collocation_type": "verb + noun",
+      "expression": "submit a tender",
+      "grammar_pattern": "v + np",
+      "headword": "submit",
+      "index_pdf_page": 190,
+      "normalized_expression": "submit a tender",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "D",
+          "text": "to submit a tender [present a document offering to do a job and stating the price] to raise capital [get money to put into a business] to go into partnership with someone [agree to start or run a business with someone] to start up a business"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "D"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U005-040",
+      "collocation_type": "verb + noun",
+      "expression": "take responsibility",
+      "grammar_pattern": "v + np",
+      "headword": "take",
+      "index_pdf_page": 191,
+      "normalized_expression": "take responsibility",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U005-5.1",
+        "exercise_number": "5.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "high",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U005-005",
+          "COL-ECI-INT-U005-008",
+          "COL-ECI-INT-U005-013",
+          "COL-ECI-INT-U005-015",
+          "COL-ECI-INT-U005-037"
+        ],
+        "required_expressions": [
+          "badly need",
+          "bored stiff",
+          "cyclists dismount",
+          "dispose of items",
+          "receptacle provided"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U005-005",
+            "evidence_source": "prompt",
+            "expression": "badly need",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-008",
+            "evidence_source": "prompt",
+            "expression": "bored stiff",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-013",
+            "evidence_source": "prompt",
+            "expression": "cyclists dismount",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-015",
+            "evidence_source": "prompt",
+            "expression": "dispose of items",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-037",
+            "evidence_source": "prompt",
+            "expression": "receptacle provided",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U005"
+      },
+      "annotated_content": "1 Cyclists should dismount before crossing the footbridge. ( )\n2 Never dispose of batteries and similar items by throwing them onto a fire. ( )\n3 The students were all bored stiff by the lecture. ( )\n4 Passengers must alight from the bus through the rear door. ( )\n5 The grass badly needs cutting. ( )\n6 Please place all used tickets in the receptacle provided as you leave the building. ( )",
+      "content": "1 Cyclists should dismount before crossing the footbridge. ( )\n2 Never dispose of batteries and similar items by throwing them onto a fire. ( )\n3 The students were all bored stiff by the lecture. ( )\n4 Passengers must alight from the bus through the rear door. ( )\n5 The grass badly needs cutting. ( )\n6 Please place all used tickets in the receptacle provided as you leave the building. ( )",
+      "exercise_id": "EX-ECI-INT-U005-5.1",
+      "exercise_number": "5.1",
+      "hidden_key": true,
+      "instructions": "Underline formal (F) or informal (I) collocations in these sentences (one per sentence) and put F or I in the brackets at the end.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U005-5.2",
+        "exercise_number": "5.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "high",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U005-004",
+          "COL-ECI-INT-U005-011",
+          "COL-ECI-INT-U005-021",
+          "COL-ECI-INT-U005-022",
+          "COL-ECI-INT-U005-029",
+          "COL-ECI-INT-U005-030",
+          "COL-ECI-INT-U005-031",
+          "COL-ECI-INT-U005-033",
+          "COL-ECI-INT-U005-034",
+          "COL-ECI-INT-U005-035"
+        ],
+        "required_expressions": [
+          "axe jobs",
+          "major companies",
+          "falling profits",
+          "floods hit",
+          "job losses",
+          "make redundant",
+          "missing teenager",
+          "pump prices",
+          "slash prices",
+          "prime suspect"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U005-004",
+            "evidence_source": "answer_key",
+            "expression": "axe jobs",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-011",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "major companies",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-021",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "falling profits",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-022",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "floods hit",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-029",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "job losses",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-030",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "make redundant",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-031",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "missing teenager",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-033",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "pump prices",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-034",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "slash prices",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-035",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "prime suspect",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U005"
+      },
+      "annotated_content": "1   3\nOIL COMPANIES SLASH PRICES   FLOODS HIT CENTRAL REGION\nThere was good news for motorists   Towns and villages in the Central\ntoday as pump prices were lowered   region were battling against floods\nby the major oil companies.   tonight as heavy rain continued.\n2\n4\nDETECTIVES QUIZ\nCAR FIRM TO AXE 200 JOBS\nBUSINESSMAN OVER\nThe Presco car firm has announced that\nMISSING TEENAGER\n200 workers will be made redundant at\nSenior detectives interviewed a   its Kenton factory. The job losses are the\nman who has been named as   result of falling profits.\nprime suspect in the case of a\nmissing 18-year-old who is feared\nto have been abducted.",
+      "content": "1   3\nOIL COMPANIES SLASH PRICES   FLOODS HIT CENTRAL REGION\nThere was good news for motorists   Towns and villages in the Central\ntoday as pump prices were lowered   region were battling against floods\nby the major oil companies.   tonight as heavy rain continued.\n2\n4\nDETECTIVES QUIZ\nCAR FIRM TO AXE 200 JOBS\nBUSINESSMAN OVER\nThe Presco car firm has announced that\nMISSING TEENAGER\n200 workers will be made redundant at\nSenior detectives interviewed a   its Kenton factory. The job losses are the\nman who has been named as   result of falling profits.\nprime suspect in the case of a\nmissing 18-year-old who is feared\nto have been abducted.",
+      "exercise_id": "EX-ECI-INT-U005-5.2",
+      "exercise_number": "5.2",
+      "hidden_key": true,
+      "instructions": "Underline typical news/media collocations in these newspaper clips.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U005-5.3",
+        "exercise_number": "5.3",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 19,
+        "prerequisite_confidence": "partial",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U005-031"
+        ],
+        "required_expressions": [
+          "missing teenager"
+        ],
+        "required_target_count": 1,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U005-031",
+            "evidence_source": "answer_key",
+            "expression": "missing teenager",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U005"
+      },
+      "annotated_content": "",
+      "content": "",
+      "exercise_id": "EX-ECI-INT-U005-5.3",
+      "exercise_number": "5.3",
+      "hidden_key": true,
+      "instructions": "Rewrite the headlines in exercise 5.2 using collocations more typical of ordinary conversation, as if you were telling a friend the news. Start each answer with ‘Have you heard …?’ Use a dictionary if necessary.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U005-5.4",
+        "exercise_number": "5.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "high",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U005-009",
+          "COL-ECI-INT-U005-010",
+          "COL-ECI-INT-U005-039"
+        ],
+        "required_expressions": [
+          "start up a business",
+          "raise capital",
+          "submit a tender"
+        ],
+        "required_target_count": 3,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U005-009",
+            "evidence_source": "answer_key",
+            "expression": "start up a business",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-010",
+            "evidence_source": "answer_key",
+            "expression": "raise capital",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-039",
+            "evidence_source": "answer_key",
+            "expression": "submit a tender",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "D"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U005"
+      },
+      "annotated_content": "1 We raised   partnership to develop a new range of products.\n2 They submitted   capital to expand the business.\n3 They went into   a business to supply sports equipment to schools.\n4 We started up   a tender for the new stadium.",
+      "content": "1 We raised   partnership to develop a new range of products.\n2 They submitted   capital to expand the business.\n3 They went into   a business to supply sports equipment to schools.\n4 We started up   a tender for the new stadium.",
+      "exercise_id": "EX-ECI-INT-U005-5.4",
+      "exercise_number": "5.4",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence on the left with its ending on the right to make typical collocations used in business English.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U005-5.5",
+        "exercise_number": "5.5",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 19,
+        "prerequisite_confidence": "partial",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U005-001",
+          "COL-ECI-INT-U005-014",
+          "COL-ECI-INT-U005-018",
+          "COL-ECI-INT-U005-019",
+          "COL-ECI-INT-U005-020"
+        ],
+        "required_expressions": [
+          "board an aircraft",
+          "dead keen",
+          "embark upon an explanation",
+          "launch into an explanation",
+          "extremely keen"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U005-001",
+            "evidence_source": "answer_key",
+            "expression": "board an aircraft",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-014",
+            "evidence_source": "answer_key",
+            "expression": "dead keen",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-018",
+            "evidence_source": "prompt",
+            "expression": "embark upon an explanation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-019",
+            "evidence_source": "answer_key",
+            "expression": "launch into an explanation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U005-020",
+            "evidence_source": "prompt",
+            "expression": "extremely keen",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U005"
+      },
+      "annotated_content": "1 She was dead / extremely keen to meet the new coach. (informal)\n2 We will be boarding the aircraft / getting on the plane in about ten minutes. (formal)\n3 Mr Trotter paid for / bore the cost of the repairs. (formal)\n4 I withdrew from / dropped out of my university course aft er a year. (informal)\n5 The marketing manager launched into / embarked upon a detailed explanation of her new strategy.\n(informal)",
+      "content": "1 She was dead / extremely keen to meet the new coach. (informal)\n2 We will be boarding the aircraft / getting on the plane in about ten minutes. (formal)\n3 Mr Trotter paid for / bore the cost of the repairs. (formal)\n4 I withdrew from / dropped out of my university course aft er a year. (informal)\n5 The marketing manager launched into / embarked upon a detailed explanation of her new strategy.\n(informal)",
+      "exercise_id": "EX-ECI-INT-U005-5.5",
+      "exercise_number": "5.5",
+      "hidden_key": true,
+      "instructions": "Choose a formal or informal collocation as instructed at the end of each sentence. Use a dictionary if necessary.",
+      "italic_spans": [
+        "dead",
+        "extremely",
+        "boarding the",
+        "aircraft",
+        "getting",
+        "on the plane",
+        "paid for",
+        "bore",
+        "the cost",
+        "of",
+        "withdrew",
+        "from",
+        "dropped",
+        "out of",
+        "launched into",
+        "embarked upon"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U005"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "register"
+  ],
+  "over_to_you": "",
+  "physical_pages": [
+    18,
+    19
+  ],
+  "printed_pages": [
+    14,
+    15
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "extremely bored throw away",
+      "2": "give me a phone call container used for storing"
+    },
+    "raw_text": "Oft en, collocations rather than individual words suggest a particular register. For example, phrases\nusing pretty meaning fairly sound informal when used with negative adjectives (pretty awful, pretty\ndreadful, pretty dull), and are typical of spoken English.\n\nA  Spoken English\nHere are some more collocations which are almost exclusively found in spoken English.\nI’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when\nthis lesson!   haircut!   and let you know.   you get home.\n\nB  Formal English\nSome collocations are typical of formal English and are most likely to be found in an official, oft en\nlegal, context, such as in notices.\nPassengers must not   Trespassers\nPlease dispose of^1\nCYCLISTS   will be\nalight from the bus   unwanted items in\nmust   prosecuted\nwhilst it is in motion.   dismount   the receptacle^2\nhere   provided\n[people who go onto\n[get off the bus]   [get off their   someone’s land or enter\nbicycles]   their building without\npermission will be taken   or putting objects in\nto court]\n\nC  Newspaper English\nSome collocations – particularly ones that use short, dramatic words – are found mainly in\nnewspapers. In most cases they would not normally be used in everyday conversation.\nCOMPUTER FACTORY   AIRLINE SLASHES PRICES   Government spending will\nTO AXE JOBS   rocket this year\n[cuts prices drastically]\n[make staff redundant]\nPOLICE QUIZ 16-YEAR-\nPOLICE CRACK DOWN ON SPEEDING\nOLD IN MURDER ENQUIRY\n[start dealing with it in a more severe way]\n[ask questions]\nFLU OUTBREAK HITS SOUTHERN EUROPE\n\nD  Business English\nSome collocations are characteristic of business English.\nto submit a tender [present a document offering to do a job and stating the price]\nto raise capital [get money to put into a business]\nto go into partnership with someone [agree to start or run a business with someone]\nto start up a business\n\nFootnotes:\n^1 extremely bored throw away\n^2 give me a phone call container used for storing",
+    "sections": [
+      {
+        "bold_spans": [
+          "pretty awful",
+          "pretty",
+          "dreadful",
+          "pretty dull"
+        ],
+        "content": "Oft en, collocations rather than individual words suggest a particular register. For example, phrases\nusing pretty meaning fairly sound informal when used with negative adjectives (pretty awful, pretty\ndreadful, pretty dull), and are typical of spoken English.",
+        "italic_spans": [
+          "pretty",
+          "fairly"
+        ],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "bored stiff",
+          "badly need",
+          "have a think",
+          "Give",
+          "a ring"
+        ],
+        "content": "Here are some more collocations which are almost exclusively found in spoken English.\nI’m bored stiff ^1 in   You badly need a   I’ll have a think about it   Give me a ring^2 when\nthis lesson!   haircut!   and let you know.   you get home.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Spoken English"
+      },
+      {
+        "bold_spans": [
+          "dispose of",
+          "CYCLISTS",
+          "alight from the bus",
+          "unwanted items",
+          "dismount",
+          "receptacle"
+        ],
+        "content": "Some collocations are typical of formal English and are most likely to be found in an official, oft en\nlegal, context, such as in notices.\nPassengers must not   Trespassers\nPlease dispose of^1\nCYCLISTS   will be\nalight from the bus   unwanted items in\nmust   prosecuted\nwhilst it is in motion.   dismount   the receptacle^2\nhere   provided\n[people who go onto\n[get off the bus]   [get off their   someone’s land or enter\nbicycles]   their building without\npermission will be taken   or putting objects in\nto court]",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Formal English"
+      },
+      {
+        "bold_spans": [
+          "AIRLINE SLASHES PRICES",
+          "spending",
+          "AXE JOBS",
+          "rocket",
+          "POLICE QUIZ",
+          "POLICE CRACK DOWN",
+          "OUTBREAK HITS"
+        ],
+        "content": "Some collocations – particularly ones that use short, dramatic words – are found mainly in\nnewspapers. In most cases they would not normally be used in everyday conversation.\nCOMPUTER FACTORY   AIRLINE SLASHES PRICES   Government spending will\nTO AXE JOBS   rocket this year\n[cuts prices drastically]\n[make staff redundant]\nPOLICE QUIZ 16-YEAR-\nPOLICE CRACK DOWN ON SPEEDING\nOLD IN MURDER ENQUIRY\n[start dealing with it in a more severe way]\n[ask questions]\nFLU OUTBREAK HITS SOUTHERN EUROPE",
+        "italic_spans": [],
+        "section_id": "C",
+        "title": "Newspaper English"
+      },
+      {
+        "bold_spans": [
+          "submit a tender",
+          "raise capital",
+          "go into partnership with",
+          "start up a business"
+        ],
+        "content": "Some collocations are characteristic of business English.\nto submit a tender [present a document offering to do a job and stating the price]\nto raise capital [get money to put into a business]\nto go into partnership with someone [agree to start or run a business with someone]\nto start up a business",
+        "italic_spans": [],
+        "section_id": "D",
+        "title": "Business English"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "extremely bored throw away",
+      "2": "give me a phone call container used for storing"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Register",
+  "toc_examples": [],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U005",
+  "unit_number": 5
+}

@@ -1,5 +1,5 @@
 # Luyện Listening
 
-Bắt đầu với [hướng dẫn nghe chủ động](strategies/LS-AUTH-001-active-listening-guide.md). Nếu có đoạn audio phù hợp do bạn cung cấp và gia sư nghe được, chọn một đoạn ngắn, nghe lấy ý chính, rồi nghe lại để bắt thông tin cụ thể. Mở transcript sau khi bạn đã thử nghe và ghi đáp án.
+Mở [chỉ mục kỹ năng](../../indexes/skills_index.json) và chọn Volume, Test và Section. Đọc tệp đề và hình trước. Tệp khóa và transcript dùng sau khi thử nghe, nộp bài hoặc yêu cầu lời giải.
 
-Nếu chưa có audio, luyện nhận diện loại thông tin cần điền, giới hạn từ, cách loại phương án nhiễu và cách đối chiếu sau khi nghe. Cloud có một hướng dẫn và 0 đề/audio Listening. Các đề và file audio thương mại địa phương thuộc phạm vi loại trừ.
+Thư viện có 39 Test với câu hỏi và 0 Test có audio phát được. Khi thiếu audio, luyện nhận diện thông tin cần điền, giới hạn từ và các phương án nhiễu bằng [hướng dẫn nghe chủ động](strategies/LS-AUTH-001-active-listening-guide.md). Nếu người học cung cấp audio và gia sư nghe được, thực hành với đoạn đúng Section.

@@ -1,0 +1,23 @@
+{
+  "passage_id": "PASSAGE-VOL07-15-RD01",
+  "label_vi": "Khóa tham khảo chưa xác minh",
+  "keys_by_slot": {
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-001": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-001-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-002": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-002-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-003": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-003-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-004": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-004-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-005": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-005-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-006": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-006-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-007": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-007-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-008": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-008-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-009": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-009-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-010": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-010-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-011": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-011-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-012": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-012-KEY.json",
+    "REF-PASSAGE-VOL07-15-RD01-SLOT-013": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL07-15-RD-013-KEY.json"
+  },
+  "paired_keys": [],
+  "automatic_grading": false,
+  "diagnostic_grading": false,
+  "band_conversion": false
+}

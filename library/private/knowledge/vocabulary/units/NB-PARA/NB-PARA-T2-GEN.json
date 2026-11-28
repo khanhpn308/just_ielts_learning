@@ -1,0 +1,578 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-T2-GEN.json",
+    "status": "not_applicable",
+    "verification_status": "theory_and_examples_section"
+  },
+  "audio_required": false,
+  "component_type": "theory_general",
+  "disciplinary_contexts": [
+    "ielts_task2_academic",
+    "essay_writing"
+  ],
+  "exercises": [],
+  "exercises_expected": false,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "argumentation",
+    "cause_and_effect",
+    "evaluation"
+  ],
+  "paraphrase_groups": [
+    {
+      "group_topic": "A is a cause of B",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "A dẫn đến B | A thường liên quan tới B | A mở đường cho B | A là chất xúc tác của B | A là tiền thân của B | A tương quan với B | A đóng một phần quan trọng tới B | A là yếu tố chủ chốt của B | A có ảnh hưởng đáng kể đến B",
+      "origin_type": "original_source",
+      "original_expression": "A is a cause of B",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "A result(s) in/ lead(s) to/ bring(s) about B",
+        "A is often associated with B",
+        "A paves the way for B",
+        "A is a catalyst of B",
+        "A is the precursor of B",
+        "A correlates with B",
+        "A makes a significant/substantial/valuable/great contribution to B",
+        "A is a key/contributing factor influencing B",
+        "A has/exerts an effect/impact/influence on B"
+      ],
+      "transformation_mechanisms": [
+        "structural_pattern_frame",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": null
+    },
+    {
+      "group_topic": "To do something for one’s sake/ for social benefit",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Vì lợi ích của riêng ai | Vì mối quan tâm của ai | trách nhiệm xã hội | không chỉ cho lợi ích cá nhân mà còn vì lợi ích cộng đồng | lợi ích công đồng hơn là cá nhân",
+      "origin_type": "original_source",
+      "original_expression": "To do something for one’s sake/ for social benefit",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "For one’s own sake",
+        "for/in one’s own interest",
+        "as a social responsibility",
+        "not (only) for individual gain but (also) as a community duty.",
+        "social rather than personal benefits"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "To get benefits from something",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Có được/ đạt được/ lấy được...lợi ích | Được lợi đáng kể từ cái gì | Có rất nhiều lợi ích từ việc làm gì đó",
+      "origin_type": "original_source",
+      "original_expression": "To get benefits from something",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "To gain/derive/ get/ obtain/ enjoy benefits",
+        "To benefit greatly/enormously/considerably…from something",
+        "there are many benefits of doing something"
+      ],
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "To meet the requirement",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Đạt/ thỏa mãn yêu cầu/ nhu cầu của cái gì | Thỏa mãn yêu cầu/ điều kiện",
+      "origin_type": "original_source",
+      "original_expression": "To meet the requirement",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "To meet/ satisfy the need of/the demand for sth",
+        "To fulfil a requirement/condition/obligation"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "To try",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Dùng hết mọi cố gắng làm gì | Nỗ lực | Vất vả (đấu tranh) để làm gì | Cố hết mình",
+      "origin_type": "original_source",
+      "original_expression": "To try",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "to make every endeavor to do something",
+        "to make an effort",
+        "to attempt",
+        "to struggle to do sth",
+        "to apply oneself to sth",
+        "to exert oneself"
+      ],
+      "transformation_mechanisms": [
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "To have difficulty",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Gặp khó khăn/ rắc rối/ vấn đề trong chuyện gì/ làm gì | vất vả làm gì",
+      "origin_type": "original_source",
+      "original_expression": "To have difficulty",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "to have difficulty/ trouble/ problems + Ving/ in Ving",
+        "to struggle to V"
+      ],
+      "transformation_mechanisms": [
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "To choose",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "đựa ra lựa chọn | chọn lựa | quyết định",
+      "origin_type": "original_source",
+      "original_expression": "To choose",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "to make a choice",
+        "to opt (to make a choice, especially of one thing or possibility instead of others)",
+        "to select",
+        "to decide to do something",
+        "to decide on"
+      ],
+      "source_restriction": "Source usage note: 'to opt' means 'to make a choice, especially of one thing or possibility instead of others'.",
+      "transformation_mechanisms": [
+        "nominalisation_or_pos_shift",
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "People",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Quần chúng/ nhân dân | Người dân | Nhiều người/ một số/ hầu hết | Loài người/ con người",
+      "origin_type": "original_source",
+      "original_expression": "People",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "the public",
+        "the population",
+        "many/ some/most",
+        "mankind"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    }
+  ],
+  "physical_pages": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "printed_pages": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "raw_text": "B – TASK 2\n\n1. In general/Khái quát\n\nThese are ways to paraphrase the most common words in IELTS Writing Task 2. [used for\nevery topic]\n- A is a cause of B\n+ A result(s) in/ lead(s) to/ bring(s) about B\n+ A is often associated with B\n+ A paves the way for B\n+ A is a catalyst of B\n+ A is the precursor of B\n+ A correlates with B\n+ A makes a significant/substantial/valuable/great contribution to B\n+ A is a key/contributing factor influencing B\n+ A has/exerts an effect/impact/influence on B\nDịch đại ý\n1. Khái quát\n\nDưới đây là những cách để paraphrase những từ thông dụng nhất trong IELTS Writing Task 2.\n(dùng cho mọi topic)\n- A là nguyên nhân của B\n+ A dẫn đến B\n+ A thường liên quan tới B\n+ A mở đường cho B\n+ A là chất xúc tác của B\n+ A là tiền thân của B\n+ A tương quan với B\n+ A đóng một phần quan trọng tới B\n+ A là yếu tố chủ chốt của B\n+ A có ảnh hưởng đáng kể đến B\nExample:\n+ Spirituality is often associated with a reduced perception of stress in one's life.\n+ From 1960 to 2009 slow economic growth has made a contribution to the persistence of poverty.\n+ From 1929 to 1933, the Depression Era was the catalyst for the high unemployment rate.\n+ Political reforms pave the way for economic development.\n+ Corruption is often associated with a decline in public morals.\n+ An unhealthy diet correlates with a risk of heart disease.\n+ The hard work of the employees has made a great contribution to the company’s success.\n+ Having children is a contributing factor in building happy marriages.\n+ Strict penalties for drivers who break the law exert a great impact on the reduction in the\nnumber of road accidents.\nDịch đại ý\nVí dụ\n+ Yếu tố tinh thần thường liên quan đến việc giảm cảm nhận về áp lực trong cuộc sống.\n+ Từ năm 1960 đến 2009, tăng trưởng kinh tế chậm đã góp phần cho sự nghèo dai dẳng.\n+ Từ 1929 đến 1933, thời kỳ Khủng hoảng là nguyên nhân của tỉ lệ thất nghiệp tăng cao.\n+ Cải cách chính trị mở đường cho phát triển kinh tế.\n+ Tham nhũng thường có liên quan đến sự suy thoái đạo đức xã hội.\n+ Một chế độ ăn không lành mạnh dẫn tới nguy cơ bệnh tim.\n+ Sư chăm chỉ của công nhân đã đóng góp rất lớn cho sự thành công của công ty.\n+ Có con là một yếu tố đóng góp cho việc xây dựng hôn nhân hạnh phúc.\n+ Việc phạt nghiêm khắc các lái xe vi phạm pháp luật đã gây ra sức ảnh hưởng rất lớn cho việc\ngiảm số lượng tai nạn giao thông đường bộ.\n\n- To do something for one’s sake/ for social benefit\n+ For one’s own sake\n+ for/in one’s own interest\n+ as a social responsibility\n+ not (only) for individual gain but (also) as a community duty.\n+ social rather than personal benefits\nDịch đại ý\n- Làm cái gì vì ai/ vì lợi ích xã hội\n+ Vì lợi ích của riêng ai\n+ Vì mối quan tâm của ai\n+ trách nhiệm xã hội\n+ không chỉ cho lợi ích cá nhân mà còn vì lợi ích cộng đồng\n+ lợi ích công đồng hơn là cá nhân\nExample:\n+ Voluntary work should be done as a community duty, not for individual gain.\n+ Taking regular exercise is something that people ought to do for their own sake.\n+ Responsible parenting must be seen as a social responsibility.\n+ Taking a gap year before entering university is in one’s own interest, provided that one uses that\ntime wisely.\n+ The environmental movement stresses the importance of recycling for its social rather than\npersonal benefits.\nDịch đại ý\nVí dụ\n+ Việc từ thiện nên được thực hiện như là nghĩa vụ cộng đồng chứ không vì lợi ích cá nhân.\n+ Tập thể dục thường xuyên là điều mà mọi người nên làm cho chính bản thân mình.\n+ Chăm sóc con cái có trách nhiệm cần được coi là trách nhiệm xã hội\n+ Nghỉ 1 năm trước khi vào đại học là tùy vào sở thích cá nhân, miễn là họ có thể sử dụng thời\ngian đó một cách khôn ngoan.\n+ Phong trào môi trường tập trung vào sự quan trọng của việc tái chế vì lợi ích cộng đồng hơn là\ncá nhân.\n\n- To get benefits from something\n+ To gain/derive/ get/ obtain/ enjoy benefits\n+ To benefit greatly/enormously/considerably…from something\n+ there are many benefits of doing something\nDịch đại ý\n- Có lợi từ cái gì\n+ Có được/ đạt được/ lấy được...lợi ích\n+ Được lợi đáng kể từ cái gì\n+ Có rất nhiều lợi ích từ việc làm gì đó\nExample:\n+ The whole global economy benefits enormously from reductions in energy consumption and\ncost savings in industry processes.\n+ The motor industry will be one of the first to enjoy the benefits of the recovery.\n+ There are important benefits of walking for at least 30 minutes each day.\n+ Most people enjoy jogging as well as deriving health benefits from this gentle exercise.\nDịch đại ý\nVí dụ\n+ Kinh tế toàn cầu được lợi đáng kể từ việc giảm tiêu thụ năng lượng và tiết kiệm chi phí sản xuất.\n+ Ngành công nghiệp mô tô sẽ là một trong những ngành công nghiệp được lợi nhất từ sự hồi\nphục (kinh tế).\n+ Có nhiều lợi ích đáng kể từ việc đi bộ ít nhất 30’ mỗi ngày\n+ Hầu hết mọi người đều thích đi bộ cũng như có được những lợi ích sức khỏe từ bài tập nhẹ\nnhàng này.\n\n- To meet the requirement\n+ To meet/ satisfy the need of/the demand for sth\n+ To fulfil a requirement/condition/obligation\nDịch đại ý\n- Đạt yêu cầu\n+ Đạt/ thỏa mãn yêu cầu/ nhu cầu của cái gì\n+ Thỏa mãn yêu cầu/ điều kiện\nExample:\n+ In many rural villages in Vietnam, the supply of underground water which has been in use for\nhundreds of years, is now incapable of meeting the growing demand of the expanding population.\n+ Students must fulfil many requirements before going to college, hence the decrease in the\nnumber of people getting educated.\n+ The market had to satisfy the demand for rice of the consumers, which resulted in the growth of\nproduction.\nDịch đại ý\nVí dụ\n+ Ở nhiều làng nông thôn Việt Nam, nguồn nước ngầm vốn được dùng hàng trăm năm, nay đã\nkhông thể thỏa mãn nhu cầu của dân số đang bùng nổ.\n+ Sinh viên phải thỏa mãn nhiều yêu cầu để được vào đại học, từ đó dẫn đến sự sụt giảm số lượng\nngười được đi học.\n+ Thị trường cần thỏa mãn nhu cầu về gạo của người tiêu dùng, từ đó dẫn đến sự tăng trưởng sản\nxuất.\n\n- To try\n+ to make every endeavor to do something\n+ to make an effort\n+ to attempt\n+ to struggle to do sth\n+ to apply oneself to sth\n+ to exert oneself\nDịch đại ý\n- Cố gắng\n+ Dùng hết mọi cố gắng làm gì\n+ Nỗ lực\n+ Vất vả (đấu tranh) để làm gì\n+ Cố hết mình\nExample:\n+ The government made every endeavor to help those affected by the earthquake.\n+ The students struggled to do their homework.\n+ She attempted to work with the government.\n+ Making an effort to stay in a foreign country can be difficult.\n+ In London, for example, the government has attempted to reduce traffic in the city by\nintroducing a congestion charge.\n+ While there may be an element of luck in exams, students who apply themselves to their\ncoursework will generally achieve good grades.\nDịch đại ý\n+ Chính phủ đã dùng mọi nỗ lực để trợ giúp những người bị ảnh hưởng của động đất\n+ Học sinh đã vất vả để làm bài tập về nhà\n+ Cô ấy nỗ lực làm việc với chính phủ.\n+ Nỗ lực sinh sống tại một quốc gia nước ngoài có thể rất khó khan.\n+ Ví dụ, tại London, chính phủ đã nổ lực giảm lượng giao thông tại thành phố bằng việc đưa ra\nphí tắc đường.\n+ Dù có yếu tố may mắn trong các kì thi, nhìn chung, những sinh viên cố hết mình cho bài kiếm\ntra thường sẽ đạt điểm tốt.\n\n- To have difficulty\n+ to have difficulty/ trouble/ problems + Ving/ in Ving\n+ to struggle to V\nExample:\n+ Many young people have problems getting a job in this competitive labour market.\n+ Successive governments in the USA have struggled to control illegal immigration.\n+ City authorities often have trouble in meeting the demands for housing, as migrants from rural\nareas flock to the cities looking for work.\nDịch đại ý\n- Gặp khó khăn\n+ Gặp khó khăn/ rắc rối/ vấn đề trong chuyện gì/ làm gì\n+ vất vả làm gì\nVí dụ\n+ Nhiều người trẻ gặp vấn đề trong việc tìm việc trong thị trường lao động cạnh tranh hiện này\n+ Chính phủ Hoa Kỳ vất vả để kiểm soát nạn nhập cư trái phép.\n+ Chính quyền thành phố thường gặp khó khăn trong việc đáp ứng nhu cầu về nhà ở khi những\nngười di cư từ vùng nông thôn đổ ra thành phố để tìm việc.\n\n- To choose\n+ to make a choice\n+ to opt (to make a choice, especially of one thing or possibility instead of others)\n+ to select\n+ to decide to do something\n+ to decide on\nExample:\n+ Mothers often select clothes for young children when they send them to schools.\n+ If the government decided to raise the tax on petrol, there would be fewer vehicles on the roads.\n+ When making a choice of a future career, it is not always wise to opt for the job with the\nhighest salary.\n+ When choosing a career, people should decide on something which they find interesting and\nsatisfying.\nDịch đại ý\n- Lựa chọn\n+ đựa ra lựa chọn\n+ chọn lựa\n+ quyết định\nVí dụ\n+ Các bà mẹ thường chọn quần áo cho con nhỏ khi đưa chúng đến trường.\n+ Nếu chính phủ quyết định tăng thuê xăng dầu sẽ có ít phương tiện di chuyện trên đường hơn.\n+ Khi lựa chọn nghề nghiệp tương lai, lựa chọn một công việc có mức lương cao nhất không phải\nlúc nào cũng là khôn ngoan.\n+ Khi lựa chọn nghề nghiệp, người ta thường quyết định chọn việc mà họ thấy hứng thú và mang\nlại cảm giác thỏa mãn.\n- People\n+ the public\n+ the population\n+ many/ some/most\n+ mankind\nExample:\n+ The public were angry at the king.\n+ The population of Vietnam, for example, has been forced to adjust to profound economic and\nsocial changes.\n+ Most considered the government’s program a failure.\n+ For many, money plays an important part in their life.\n+ If people continue to destroy the planet, mankind will be the next species to become extinct.\nDịch đại ý\n- Mọi người/ Người dân\n+ Quần chúng/ nhân dân\n+ Người dân\n+ Nhiều người/ một số/ hầu hết\n+ Loài người/ con người\nVí dụ\n+ Nhân dân tức giân với đức vua.\n+ Ví dụ, người dân Việc Nam đã bị buộc phải thích nghi với những thay đổi kinh tế xã hội quan\ntrọng.\n+ Đa số đều cho rằng chương trình của chính phủ là một thất bại.\n+ Với nhiều người, tiền đóng vai trò quan trọng trong cuộc đời họ.\n+ Nếu con người tiếp tục phá hủy hành tinh này, loài người sẽ là loài tuyệt chủng tiếp theo.",
+  "sentence_paraphrases": [],
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 2",
+  "theory": {
+    "examples_en": [
+      "Spirituality is often associated with a reduced perception of stress in one's life.",
+      "From 1960 to 2009 slow economic growth has made a contribution to the persistence of poverty.",
+      "From 1929 to 1933, the Depression Era was the catalyst for the high unemployment rate.",
+      "Political reforms pave the way for economic development.",
+      "Corruption is often associated with a decline in public morals.",
+      "An unhealthy diet correlates with a risk of heart disease.",
+      "The hard work of the employees has made a great contribution to the company’s success.",
+      "Having children is a contributing factor in building happy marriages.",
+      "Strict penalties for drivers who break the law exert a great impact on the reduction in the number of road accidents.",
+      "Voluntary work should be done as a community duty, not for individual gain.",
+      "Taking regular exercise is something that people ought to do for their own sake.",
+      "Responsible parenting must be seen as a social responsibility.",
+      "Taking a gap year before entering university is in one’s own interest, provided that one uses that time wisely.",
+      "The environmental movement stresses the importance of recycling for its social rather than personal benefits.",
+      "The whole global economy benefits enormously from reductions in energy consumption and cost savings in industry processes.",
+      "The motor industry will be one of the first to enjoy the benefits of the recovery.",
+      "There are important benefits of walking for at least 30 minutes each day.",
+      "Most people enjoy jogging as well as deriving health benefits from this gentle exercise.",
+      "In many rural villages in Vietnam, the supply of underground water which has been in use for hundreds of years, is now incapable of meeting the growing demand of the expanding population.",
+      "Students must fulfil many requirements before going to college, hence the decrease in the number of people getting educated.",
+      "The market had to satisfy the demand for rice of the consumers, which resulted in the growth of production.",
+      "The government made every endeavor to help those affected by the earthquake.",
+      "The students struggled to do their homework.",
+      "She attempted to work with the government.",
+      "Making an effort to stay in a foreign country can be difficult.",
+      "In London, for example, the government has attempted to reduce traffic in the city by introducing a congestion charge.",
+      "While there may be an element of luck in exams, students who apply themselves to their coursework will generally achieve good grades.",
+      "Many young people have problems getting a job in this competitive labour market.",
+      "Successive governments in the USA have struggled to control illegal immigration.",
+      "City authorities often have trouble in meeting the demands for housing, as migrants from rural areas flock to the cities looking for work.",
+      "Mothers often select clothes for young children when they send them to schools.",
+      "If the government decided to raise the tax on petrol, there would be fewer vehicles on the roads.",
+      "When making a choice of a future career, it is not always wise to opt for the job with the highest salary.",
+      "When choosing a career, people should decide on something which they find interesting and satisfying.",
+      "The public were angry at the king.",
+      "The population of Vietnam, for example, has been forced to adjust to profound economic and social changes.",
+      "Most considered the government’s program a failure.",
+      "For many, money plays an important part in their life.",
+      "If people continue to destroy the planet, mankind will be the next species to become extinct."
+    ],
+    "examples_vi": [
+      "Yếu tố tinh thần thường liên quan đến việc giảm cảm nhận về áp lực trong cuộc sống.",
+      "Từ năm 1960 đến 2009, tăng trưởng kinh tế chậm đã góp phần cho sự nghèo dai dẳng.",
+      "Từ 1929 đến 1933, thời kỳ Khủng hoảng là nguyên nhân của tỉ lệ thất nghiệp tăng cao.",
+      "Cải cách chính trị mở đường cho phát triển kinh tế.",
+      "Tham nhũng thường có liên quan đến sự suy thoái đạo đức xã hội.",
+      "Một chế độ ăn không lành mạnh dẫn tới nguy cơ bệnh tim.",
+      "Sư chăm chỉ của công nhân đã đóng góp rất lớn cho sự thành công của công ty.",
+      "Có con là một yếu tố đóng góp cho việc xây dựng hôn nhân hạnh phúc.",
+      "Việc phạt nghiêm khắc các lái xe vi phạm pháp luật đã gây ra sức ảnh hưởng rất lớn cho việc giảm số lượng tai nạn giao thông đường bộ.",
+      "Việc từ thiện nên được thực hiện như là nghĩa vụ cộng đồng chứ không vì lợi ích cá nhân.",
+      "Tập thể dục thường xuyên là điều mà mọi người nên làm cho chính bản thân mình.",
+      "Chăm sóc con cái có trách nhiệm cần được coi là trách nhiệm xã hội",
+      "Nghỉ 1 năm trước khi vào đại học là tùy vào sở thích cá nhân, miễn là họ có thể sử dụng thời gian đó một cách khôn ngoan.",
+      "Phong trào môi trường tập trung vào sự quan trọng của việc tái chế vì lợi ích cộng đồng hơn là cá nhân.",
+      "Kinh tế toàn cầu được lợi đáng kể từ việc giảm tiêu thụ năng lượng và tiết kiệm chi phí sản xuất.",
+      "Ngành công nghiệp mô tô sẽ là một trong những ngành công nghiệp được lợi nhất từ sự hồi phục (kinh tế).",
+      "Có nhiều lợi ích đáng kể từ việc đi bộ ít nhất 30’ mỗi ngày",
+      "Hầu hết mọi người đều thích đi bộ cũng như có được những lợi ích sức khỏe từ bài tập nhẹ nhàng này.",
+      "Ở nhiều làng nông thôn Việt Nam, nguồn nước ngầm vốn được dùng hàng trăm năm, nay đã không thể thỏa mãn nhu cầu của dân số đang bùng nổ.",
+      "Sinh viên phải thỏa mãn nhiều yêu cầu để được vào đại học, từ đó dẫn đến sự sụt giảm số lượng người được đi học.",
+      "Thị trường cần thỏa mãn nhu cầu về gạo của người tiêu dùng, từ đó dẫn đến sự tăng trưởng sản xuất.",
+      "Chính phủ đã dùng mọi nỗ lực để trợ giúp những người bị ảnh hưởng của động đất",
+      "Học sinh đã vất vả để làm bài tập về nhà",
+      "Cô ấy nỗ lực làm việc với chính phủ.",
+      "Nỗ lực sinh sống tại một quốc gia nước ngoài có thể rất khó khan.",
+      "Ví dụ, tại London, chính phủ đã nổ lực giảm lượng giao thông tại thành phố bằng việc đưa ra phí tắc đường.",
+      "Dù có yếu tố may mắn trong các kì thi, nhìn chung, những sinh viên cố hết mình cho bài kiếm tra thường sẽ đạt điểm tốt.",
+      "Nhiều người trẻ gặp vấn đề trong việc tìm việc trong thị trường lao động cạnh tranh hiện này",
+      "Chính phủ Hoa Kỳ vất vả để kiểm soát nạn nhập cư trái phép.",
+      "Chính quyền thành phố thường gặp khó khăn trong việc đáp ứng nhu cầu về nhà ở khi những người di cư từ vùng nông thôn đổ ra thành phố để tìm việc.",
+      "Các bà mẹ thường chọn quần áo cho con nhỏ khi đưa chúng đến trường.",
+      "Nếu chính phủ quyết định tăng thuê xăng dầu sẽ có ít phương tiện di chuyện trên đường hơn.",
+      "Khi lựa chọn nghề nghiệp tương lai, lựa chọn một công việc có mức lương cao nhất không phải lúc nào cũng là khôn ngoan.",
+      "Khi lựa chọn nghề nghiệp, người ta thường quyết định chọn việc mà họ thấy hứng thú và mang lại cảm giác thỏa mãn.",
+      "Nhân dân tức giân với đức vua.",
+      "Ví dụ, người dân Việc Nam đã bị buộc phải thích nghi với những thay đổi kinh tế xã hội quan trọng.",
+      "Đa số đều cho rằng chương trình của chính phủ là một thất bại.",
+      "Với nhiều người, tiền đóng vai trò quan trọng trong cuộc đời họ.",
+      "Nếu con người tiếp tục phá hủy hành tinh này, loài người sẽ là loài tuyệt chủng tiếp theo."
+    ],
+    "raw_text": "B – TASK 2\n\n1. In general/Khái quát\n\nThese are ways to paraphrase the most common words in IELTS Writing Task 2. [used for\nevery topic]\n- A is a cause of B\n+ A result(s) in/ lead(s) to/ bring(s) about B\n+ A is often associated with B\n+ A paves the way for B\n+ A is a catalyst of B\n+ A is the precursor of B\n+ A correlates with B\n+ A makes a significant/substantial/valuable/great contribution to B\n+ A is a key/contributing factor influencing B\n+ A has/exerts an effect/impact/influence on B\nDịch đại ý\n1. Khái quát\n\nDưới đây là những cách để paraphrase những từ thông dụng nhất trong IELTS Writing Task 2.\n(dùng cho mọi topic)\n- A là nguyên nhân của B\n+ A dẫn đến B\n+ A thường liên quan tới B\n+ A mở đường cho B\n+ A là chất xúc tác của B\n+ A là tiền thân của B\n+ A tương quan với B\n+ A đóng một phần quan trọng tới B\n+ A là yếu tố chủ chốt của B\n+ A có ảnh hưởng đáng kể đến B\nExample:\n+ Spirituality is often associated with a reduced perception of stress in one's life.\n+ From 1960 to 2009 slow economic growth has made a contribution to the persistence of poverty.\n+ From 1929 to 1933, the Depression Era was the catalyst for the high unemployment rate.\n+ Political reforms pave the way for economic development.\n+ Corruption is often associated with a decline in public morals.\n+ An unhealthy diet correlates with a risk of heart disease.\n+ The hard work of the employees has made a great contribution to the company’s success.\n+ Having children is a contributing factor in building happy marriages.\n+ Strict penalties for drivers who break the law exert a great impact on the reduction in the\nnumber of road accidents.\nDịch đại ý\nVí dụ\n+ Yếu tố tinh thần thường liên quan đến việc giảm cảm nhận về áp lực trong cuộc sống.\n+ Từ năm 1960 đến 2009, tăng trưởng kinh tế chậm đã góp phần cho sự nghèo dai dẳng.\n+ Từ 1929 đến 1933, thời kỳ Khủng hoảng là nguyên nhân của tỉ lệ thất nghiệp tăng cao.\n+ Cải cách chính trị mở đường cho phát triển kinh tế.\n+ Tham nhũng thường có liên quan đến sự suy thoái đạo đức xã hội.\n+ Một chế độ ăn không lành mạnh dẫn tới nguy cơ bệnh tim.\n+ Sư chăm chỉ của công nhân đã đóng góp rất lớn cho sự thành công của công ty.\n+ Có con là một yếu tố đóng góp cho việc xây dựng hôn nhân hạnh phúc.\n+ Việc phạt nghiêm khắc các lái xe vi phạm pháp luật đã gây ra sức ảnh hưởng rất lớn cho việc\ngiảm số lượng tai nạn giao thông đường bộ.\n\n- To do something for one’s sake/ for social benefit\n+ For one’s own sake\n+ for/in one’s own interest\n+ as a social responsibility\n+ not (only) for individual gain but (also) as a community duty.\n+ social rather than personal benefits\nDịch đại ý\n- Làm cái gì vì ai/ vì lợi ích xã hội\n+ Vì lợi ích của riêng ai\n+ Vì mối quan tâm của ai\n+ trách nhiệm xã hội\n+ không chỉ cho lợi ích cá nhân mà còn vì lợi ích cộng đồng\n+ lợi ích công đồng hơn là cá nhân\nExample:\n+ Voluntary work should be done as a community duty, not for individual gain.\n+ Taking regular exercise is something that people ought to do for their own sake.\n+ Responsible parenting must be seen as a social responsibility.\n+ Taking a gap year before entering university is in one’s own interest, provided that one uses that\ntime wisely.\n+ The environmental movement stresses the importance of recycling for its social rather than\npersonal benefits.\nDịch đại ý\nVí dụ\n+ Việc từ thiện nên được thực hiện như là nghĩa vụ cộng đồng chứ không vì lợi ích cá nhân.\n+ Tập thể dục thường xuyên là điều mà mọi người nên làm cho chính bản thân mình.\n+ Chăm sóc con cái có trách nhiệm cần được coi là trách nhiệm xã hội\n+ Nghỉ 1 năm trước khi vào đại học là tùy vào sở thích cá nhân, miễn là họ có thể sử dụng thời\ngian đó một cách khôn ngoan.\n+ Phong trào môi trường tập trung vào sự quan trọng của việc tái chế vì lợi ích cộng đồng hơn là\ncá nhân.\n\n- To get benefits from something\n+ To gain/derive/ get/ obtain/ enjoy benefits\n+ To benefit greatly/enormously/considerably…from something\n+ there are many benefits of doing something\nDịch đại ý\n- Có lợi từ cái gì\n+ Có được/ đạt được/ lấy được...lợi ích\n+ Được lợi đáng kể từ cái gì\n+ Có rất nhiều lợi ích từ việc làm gì đó\nExample:\n+ The whole global economy benefits enormously from reductions in energy consumption and\ncost savings in industry processes.\n+ The motor industry will be one of the first to enjoy the benefits of the recovery.\n+ There are important benefits of walking for at least 30 minutes each day.\n+ Most people enjoy jogging as well as deriving health benefits from this gentle exercise.\nDịch đại ý\nVí dụ\n+ Kinh tế toàn cầu được lợi đáng kể từ việc giảm tiêu thụ năng lượng và tiết kiệm chi phí sản xuất.\n+ Ngành công nghiệp mô tô sẽ là một trong những ngành công nghiệp được lợi nhất từ sự hồi\nphục (kinh tế).\n+ Có nhiều lợi ích đáng kể từ việc đi bộ ít nhất 30’ mỗi ngày\n+ Hầu hết mọi người đều thích đi bộ cũng như có được những lợi ích sức khỏe từ bài tập nhẹ\nnhàng này.\n\n- To meet the requirement\n+ To meet/ satisfy the need of/the demand for sth\n+ To fulfil a requirement/condition/obligation\nDịch đại ý\n- Đạt yêu cầu\n+ Đạt/ thỏa mãn yêu cầu/ nhu cầu của cái gì\n+ Thỏa mãn yêu cầu/ điều kiện\nExample:\n+ In many rural villages in Vietnam, the supply of underground water which has been in use for\nhundreds of years, is now incapable of meeting the growing demand of the expanding population.\n+ Students must fulfil many requirements before going to college, hence the decrease in the\nnumber of people getting educated.\n+ The market had to satisfy the demand for rice of the consumers, which resulted in the growth of\nproduction.\nDịch đại ý\nVí dụ\n+ Ở nhiều làng nông thôn Việt Nam, nguồn nước ngầm vốn được dùng hàng trăm năm, nay đã\nkhông thể thỏa mãn nhu cầu của dân số đang bùng nổ.\n+ Sinh viên phải thỏa mãn nhiều yêu cầu để được vào đại học, từ đó dẫn đến sự sụt giảm số lượng\nngười được đi học.\n+ Thị trường cần thỏa mãn nhu cầu về gạo của người tiêu dùng, từ đó dẫn đến sự tăng trưởng sản\nxuất.\n\n- To try\n+ to make every endeavor to do something\n+ to make an effort\n+ to attempt\n+ to struggle to do sth\n+ to apply oneself to sth\n+ to exert oneself\nDịch đại ý\n- Cố gắng\n+ Dùng hết mọi cố gắng làm gì\n+ Nỗ lực\n+ Vất vả (đấu tranh) để làm gì\n+ Cố hết mình\nExample:\n+ The government made every endeavor to help those affected by the earthquake.\n+ The students struggled to do their homework.\n+ She attempted to work with the government.\n+ Making an effort to stay in a foreign country can be difficult.\n+ In London, for example, the government has attempted to reduce traffic in the city by\nintroducing a congestion charge.\n+ While there may be an element of luck in exams, students who apply themselves to their\ncoursework will generally achieve good grades.\nDịch đại ý\n+ Chính phủ đã dùng mọi nỗ lực để trợ giúp những người bị ảnh hưởng của động đất\n+ Học sinh đã vất vả để làm bài tập về nhà\n+ Cô ấy nỗ lực làm việc với chính phủ.\n+ Nỗ lực sinh sống tại một quốc gia nước ngoài có thể rất khó khan.\n+ Ví dụ, tại London, chính phủ đã nổ lực giảm lượng giao thông tại thành phố bằng việc đưa ra\nphí tắc đường.\n+ Dù có yếu tố may mắn trong các kì thi, nhìn chung, những sinh viên cố hết mình cho bài kiếm\ntra thường sẽ đạt điểm tốt.\n\n- To have difficulty\n+ to have difficulty/ trouble/ problems + Ving/ in Ving\n+ to struggle to V\nExample:\n+ Many young people have problems getting a job in this competitive labour market.\n+ Successive governments in the USA have struggled to control illegal immigration.\n+ City authorities often have trouble in meeting the demands for housing, as migrants from rural\nareas flock to the cities looking for work.\nDịch đại ý\n- Gặp khó khăn\n+ Gặp khó khăn/ rắc rối/ vấn đề trong chuyện gì/ làm gì\n+ vất vả làm gì\nVí dụ\n+ Nhiều người trẻ gặp vấn đề trong việc tìm việc trong thị trường lao động cạnh tranh hiện này\n+ Chính phủ Hoa Kỳ vất vả để kiểm soát nạn nhập cư trái phép.\n+ Chính quyền thành phố thường gặp khó khăn trong việc đáp ứng nhu cầu về nhà ở khi những\nngười di cư từ vùng nông thôn đổ ra thành phố để tìm việc.\n\n- To choose\n+ to make a choice\n+ to opt (to make a choice, especially of one thing or possibility instead of others)\n+ to select\n+ to decide to do something\n+ to decide on\nExample:\n+ Mothers often select clothes for young children when they send them to schools.\n+ If the government decided to raise the tax on petrol, there would be fewer vehicles on the roads.\n+ When making a choice of a future career, it is not always wise to opt for the job with the\nhighest salary.\n+ When choosing a career, people should decide on something which they find interesting and\nsatisfying.\nDịch đại ý\n- Lựa chọn\n+ đựa ra lựa chọn\n+ chọn lựa\n+ quyết định\nVí dụ\n+ Các bà mẹ thường chọn quần áo cho con nhỏ khi đưa chúng đến trường.\n+ Nếu chính phủ quyết định tăng thuê xăng dầu sẽ có ít phương tiện di chuyện trên đường hơn.\n+ Khi lựa chọn nghề nghiệp tương lai, lựa chọn một công việc có mức lương cao nhất không phải\nlúc nào cũng là khôn ngoan.\n+ Khi lựa chọn nghề nghiệp, người ta thường quyết định chọn việc mà họ thấy hứng thú và mang\nlại cảm giác thỏa mãn.\n- People\n+ the public\n+ the population\n+ many/ some/most\n+ mankind\nExample:\n+ The public were angry at the king.\n+ The population of Vietnam, for example, has been forced to adjust to profound economic and\nsocial changes.\n+ Most considered the government’s program a failure.\n+ For many, money plays an important part in their life.\n+ If people continue to destroy the planet, mankind will be the next species to become extinct.\nDịch đại ý\n- Mọi người/ Người dân\n+ Quần chúng/ nhân dân\n+ Người dân\n+ Nhiều người/ một số/ hầu hết\n+ Loài người/ con người\nVí dụ\n+ Nhân dân tức giân với đức vua.\n+ Ví dụ, người dân Việc Nam đã bị buộc phải thích nghi với những thay đổi kinh tế xã hội quan\ntrọng.\n+ Đa số đều cho rằng chương trình của chính phủ là một thất bại.\n+ Với nhiều người, tiền đóng vai trò quan trọng trong cuộc đời họ.\n+ Nếu con người tiếp tục phá hủy hành tinh này, loài người sẽ là loài tuyệt chủng tiếp theo.",
+    "sections": [
+      {
+        "content": "B – TASK 2\n1. In general/Khái quát\nThese are ways to paraphrase the most common words in IELTS Writing Task 2. [used for every topic]",
+        "origin_type": "original_source",
+        "section_id": "S1",
+        "title": "General Overview"
+      },
+      {
+        "content": "+ A result(s) in/ lead(s) to/ bring(s) about B\n+ A is often associated with B\n+ A paves the way for B\n+ A is a catalyst of B\n+ A is the precursor of B\n+ A correlates with B\n+ A makes a significant/substantial/valuable/great contribution to B\n+ A is a key/contributing factor influencing B\n+ A has/exerts an effect/impact/influence on B\nDịch đại ý\n1. Khái quát\nDưới đây là những cách để paraphrase những từ thông dụng nhất trong IELTS Writing Task 2. (dùng cho mọi topic)\n- A là nguyên nhân của B\n+ A dẫn đến B\n+ A thường liên quan tới B\n+ A mở đường cho B\n+ A là chất xúc tác của B\n+ A là tiền thân của B\n+ A tương quan với B\n+ A đóng một phần quan trọng tới B\n+ A là yếu tố chủ chốt của B\n+ A có ảnh hưởng đáng kể đến B\nExample:\n+ Spirituality is often associated with a reduced perception of stress in one's life.\n+ From 1960 to 2009 slow economic growth has made a contribution to the persistence of poverty.\n+ From 1929 to 1933, the Depression Era was the catalyst for the high unemployment rate.\n+ Political reforms pave the way for economic development.\n+ Corruption is often associated with a decline in public morals.\n+ An unhealthy diet correlates with a risk of heart disease.\n+ The hard work of the employees has made a great contribution to the company’s success.\n+ Having children is a contributing factor in building happy marriages.\n+ Strict penalties for drivers who break the law exert a great impact on the reduction in the number of road accidents.\nDịch đại ý\nVí dụ\n+ Yếu tố tinh thần thường liên quan đến việc giảm cảm nhận về áp lực trong cuộc sống.\n+ Từ năm 1960 đến 2009, tăng trưởng kinh tế chậm đã góp phần cho sự nghèo dai dẳng.\n+ Từ 1929 đến 1933, thời kỳ Khủng hoảng là nguyên nhân của tỉ lệ thất nghiệp tăng cao.\n+ Cải cách chính trị mở đường cho phát triển kinh tế.\n+ Tham nhũng thường có liên quan đến sự suy thoái đạo đức xã hội.\n+ Một chế độ ăn không lành mạnh dẫn tới nguy cơ bệnh tim.\n+ Sư chăm chỉ của công nhân đã đóng góp rất lớn cho sự thành công của công ty.\n+ Có con là một yếu tố đóng góp cho việc xây dựng hôn nhân hạnh phúc.\n+ Việc phạt nghiêm khắc các lái xe vi phạm pháp luật đã gây ra sức ảnh hưởng rất lớn cho việc giảm số lượng tai nạn giao thông đường bộ.",
+        "origin_type": "original_source",
+        "section_id": "S2",
+        "title": "A is a cause of B"
+      },
+      {
+        "content": "+ For one’s own sake\n+ for/in one’s own interest\n+ as a social responsibility\n+ not (only) for individual gain but (also) as a community duty.\n+ social rather than personal benefits\nDịch đại ý\n- Làm cái gì vì ai/ vì lợi ích xã hội\n+ Vì lợi ích của riêng ai\n+ Vì mối quan tâm của ai\n+ trách nhiệm xã hội\n+ không chỉ cho lợi ích cá nhân mà còn vì lợi ích cộng đồng\n+ lợi ích công đồng hơn là cá nhân\nExample:\n+ Voluntary work should be done as a community duty, not for individual gain.\n+ Taking regular exercise is something that people ought to do for their own sake.\n+ Responsible parenting must be seen as a social responsibility.\n+ Taking a gap year before entering university is in one’s own interest, provided that one uses that time wisely.\n+ The environmental movement stresses the importance of recycling for its social rather than personal benefits.\nDịch đại ý\nVí dụ\n+ Việc từ thiện nên được thực hiện như là nghĩa vụ cộng đồng chứ không vì lợi ích cá nhân.\n+ Tập thể dục thường xuyên là điều mà mọi người nên làm cho chính bản thân mình.\n+ Chăm sóc con cái có trách nhiệm cần được coi là trách nhiệm xã hội\n+ Nghỉ 1 năm trước khi vào đại học là tùy vào sở thích cá nhân, miễn là họ có thể sử dụng thời gian đó một cách khôn ngoan.\n+ Phong trào môi trường tập trung vào sự quan trọng của việc tái chế vì lợi ích cộng đồng hơn là cá nhân.",
+        "origin_type": "original_source",
+        "section_id": "S3",
+        "title": "To do something for one’s sake/ for social benefit"
+      },
+      {
+        "content": "+ To gain/derive/ get/ obtain/ enjoy benefits\n+ To benefit greatly/enormously/considerably…from something\n+ there are many benefits of doing something\nDịch đại ý\n- Có lợi từ cái gì\n+ Có được/ đạt được/ lấy được...lợi ích\n+ Được lợi đáng kể từ cái gì\n+ Có rất nhiều lợi ích từ việc làm gì đó\nExample:\n+ The whole global economy benefits enormously from reductions in energy consumption and cost savings in industry processes.\n+ The motor industry will be one of the first to enjoy the benefits of the recovery.\n+ There are important benefits of walking for at least 30 minutes each day.\n+ Most people enjoy jogging as well as deriving health benefits from this gentle exercise.\nDịch đại ý\nVí dụ\n+ Kinh tế toàn cầu được lợi đáng kể từ việc giảm tiêu thụ năng lượng và tiết kiệm chi phí sản xuất.\n+ Ngành công nghiệp mô tô sẽ là một trong những ngành công nghiệp được lợi nhất từ sự hồi phục (kinh tế).\n+ Có nhiều lợi ích đáng kể từ việc đi bộ ít nhất 30’ mỗi ngày\n+ Hầu hết mọi người đều thích đi bộ cũng như có được những lợi ích sức khỏe từ bài tập nhẹ nhàng này.",
+        "origin_type": "original_source",
+        "section_id": "S4",
+        "title": "To get benefits from something"
+      },
+      {
+        "content": "+ To meet/ satisfy the need of/the demand for sth\n+ To fulfil a requirement/condition/obligation\nDịch đại ý\n- Đạt yêu cầu\n+ Đạt/ thỏa mãn yêu cầu/ nhu cầu của cái gì\n+ Thỏa mãn yêu cầu/ điều kiện\nExample:\n+ In many rural villages in Vietnam, the supply of underground water which has been in use for hundreds of years, is now incapable of meeting the growing demand of the expanding population.\n+ Students must fulfil many requirements before going to college, hence the decrease in the number of people getting educated.\n+ The market had to satisfy the demand for rice of the consumers, which resulted in the growth of production.\nDịch đại ý\nVí dụ\n+ Ở nhiều làng nông thôn Việt Nam, nguồn nước ngầm vốn được dùng hàng trăm năm, nay đã không thể thỏa mãn nhu cầu của dân số đang bùng nổ.\n+ Sinh viên phải thỏa mãn nhiều yêu cầu để được vào đại học, từ đó dẫn đến sự sụt giảm số lượng người được đi học.\n+ Thị trường cần thỏa mãn nhu cầu về gạo của người tiêu dùng, từ đó dẫn đến sự tăng trưởng sản xuất.",
+        "origin_type": "original_source",
+        "section_id": "S5",
+        "title": "To meet the requirement"
+      },
+      {
+        "content": "+ to make every endeavor to do something\n+ to make an effort\n+ to attempt\n+ to struggle to do sth\n+ to apply oneself to sth\n+ to exert oneself\nDịch đại ý\n- Cố gắng\n+ Dùng hết mọi cố gắng làm gì\n+ Nỗ lực\n+ Vất vả (đấu tranh) để làm gì\n+ Cố hết mình\nExample:\n+ The government made every endeavor to help those affected by the earthquake.\n+ The students struggled to do their homework.\n+ She attempted to work with the government.\n+ Making an effort to stay in a foreign country can be difficult.\n+ In London, for example, the government has attempted to reduce traffic in the city by introducing a congestion charge.\n+ While there may be an element of luck in exams, students who apply themselves to their coursework will generally achieve good grades.\nDịch đại ý\n+ Chính phủ đã dùng mọi nỗ lực để trợ giúp những người bị ảnh hưởng của động đất\n+ Học sinh đã vất vả để làm bài tập về nhà\n+ Cô ấy nỗ lực làm việc với chính phủ.\n+ Nỗ lực sinh sống tại một quốc gia nước ngoài có thể rất khó khan.\n+ Ví dụ, tại London, chính phủ đã nổ lực giảm lượng giao thông tại thành phố bằng việc đưa ra phí tắc đường.\n+ Dù có yếu tố may mắn trong các kì thi, nhìn chung, những sinh viên cố hết mình cho bài kiếm tra thường sẽ đạt điểm tốt.",
+        "origin_type": "original_source",
+        "section_id": "S6",
+        "title": "To try"
+      },
+      {
+        "content": "+ to have difficulty/ trouble/ problems + Ving/ in Ving\n+ to struggle to V\nExample:\n+ Many young people have problems getting a job in this competitive labour market.\n+ Successive governments in the USA have struggled to control illegal immigration.\n+ City authorities often have trouble in meeting the demands for housing, as migrants from rural areas flock to the cities looking for work.\nDịch đại ý\n- Gặp khó khăn\n+ Gặp khó khăn/ rắc rối/ vấn đề trong chuyện gì/ làm gì\n+ vất vả làm gì\nVí dụ\n+ Nhiều người trẻ gặp vấn đề trong việc tìm việc trong thị trường lao động cạnh tranh hiện này\n+ Chính phủ Hoa Kỳ vất vả để kiểm soát nạn nhập cư trái phép.\n+ Chính quyền thành phố thường gặp khó khăn trong việc đáp ứng nhu cầu về nhà ở khi những người di cư từ vùng nông thôn đổ ra thành phố để tìm việc.",
+        "origin_type": "original_source",
+        "section_id": "S7",
+        "title": "To have difficulty"
+      },
+      {
+        "content": "+ to make a choice\n+ to opt (to make a choice, especially of one thing or possibility instead of others)\n+ to select\n+ to decide to do something\n+ to decide on\nExample:\n+ Mothers often select clothes for young children when they send them to schools.\n+ If the government decided to raise the tax on petrol, there would be fewer vehicles on the roads.\n+ When making a choice of a future career, it is not always wise to opt for the job with the highest salary.\n+ When choosing a career, people should decide on something which they find interesting and satisfying.\nDịch đại ý\n- Lựa chọn\n+ đựa ra lựa chọn\n+ chọn lựa\n+ quyết định\nVí dụ\n+ Các bà mẹ thường chọn quần áo cho con nhỏ khi đưa chúng đến trường.\n+ Nếu chính phủ quyết định tăng thuê xăng dầu sẽ có ít phương tiện di chuyện trên đường hơn.\n+ Khi lựa chọn nghề nghiệp tương lai, lựa chọn một công việc có mức lương cao nhất không phải lúc nào cũng là khôn ngoan.\n+ Khi lựa chọn nghề nghiệp, người ta thường quyết định chọn việc mà họ thấy hứng thú và mang lại cảm giác thỏa mãn.",
+        "origin_type": "original_source",
+        "section_id": "S8",
+        "title": "To choose"
+      },
+      {
+        "content": "+ the public\n+ the population\n+ many/ some/most\n+ mankind\nExample:\n+ The public were angry at the king.\n+ The population of Vietnam, for example, has been forced to adjust to profound economic and social changes.\n+ Most considered the government’s program a failure.\n+ For many, money plays an important part in their life.\n+ If people continue to destroy the planet, mankind will be the next species to become extinct.\nDịch đại ý\n- Mọi người/ Người dân\n+ Quần chúng/ nhân dân\n+ Người dân\n+ Nhiều người/ một số/ hầu hết\n+ Loài người/ con người\nVí dụ\n+ Nhân dân tức giân với đức vua.\n+ Ví dụ, người dân Việc Nam đã bị buộc phải thích nghi với những thay đổi kinh tế xã hội quan trọng.\n+ Đa số đều cho rằng chương trình của chính phủ là một thất bại.\n+ Với nhiều người, tiền đóng vai trò quan trọng trong cuộc đời họ.\n+ Nếu con người tiếp tục phá hủy hành tinh này, loài người sẽ là loài tuyệt chủng tiếp theo.",
+        "origin_type": "original_source",
+        "section_id": "S9",
+        "title": "People"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Task 2 general paraphrasing patterns apply across essay topics ('used for every topic').",
+      "To choose: source specifies 'to opt (to make a choice, especially of one thing or possibility instead of others)'."
+    ],
+    "structural_patterns": [
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A result(s) in/ lead(s) to/ bring(s) about B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A is often associated with B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A paves the way for B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A is a catalyst of B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A is the precursor of B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A correlates with B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A makes a significant/substantial/valuable/great contribution to B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A is a key/contributing factor influencing B"
+      },
+      {
+        "group": "A is a cause of B",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "A has/exerts an effect/impact/influence on B"
+      },
+      {
+        "group": "To do something for one’s sake/ for social benefit",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "For one’s own sake"
+      },
+      {
+        "group": "To do something for one’s sake/ for social benefit",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "for/in one’s own interest"
+      },
+      {
+        "group": "To do something for one’s sake/ for social benefit",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "as a social responsibility"
+      },
+      {
+        "group": "To do something for one’s sake/ for social benefit",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "not (only) for individual gain but (also) as a community duty."
+      },
+      {
+        "group": "To do something for one’s sake/ for social benefit",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "social rather than personal benefits"
+      },
+      {
+        "group": "To get benefits from something",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "To gain/derive/ get/ obtain/ enjoy benefits"
+      },
+      {
+        "group": "To get benefits from something",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "To benefit greatly/enormously/considerably…from something"
+      },
+      {
+        "group": "To get benefits from something",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "there are many benefits of doing something"
+      },
+      {
+        "group": "To meet the requirement",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "To meet/ satisfy the need of/the demand for sth"
+      },
+      {
+        "group": "To meet the requirement",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "To fulfil a requirement/condition/obligation"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to make every endeavor to do something"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to make an effort"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to attempt"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to struggle to do sth"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to apply oneself to sth"
+      },
+      {
+        "group": "To try",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to exert oneself"
+      },
+      {
+        "group": "To have difficulty",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to have difficulty/ trouble/ problems + Ving/ in Ving"
+      },
+      {
+        "group": "To have difficulty",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to struggle to V"
+      },
+      {
+        "group": "To choose",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to make a choice"
+      },
+      {
+        "group": "To choose",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to opt (to make a choice, especially of one thing or possibility instead of others)"
+      },
+      {
+        "group": "To choose",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to select"
+      },
+      {
+        "group": "To choose",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to decide to do something"
+      },
+      {
+        "group": "To choose",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "to decide on"
+      },
+      {
+        "group": "People",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "the public"
+      },
+      {
+        "group": "People",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "the population"
+      },
+      {
+        "group": "People",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "many/ some/most"
+      },
+      {
+        "group": "People",
+        "origin_type": "original_source",
+        "paraphrase_type": "lexical_and_structural_frame",
+        "pattern": "mankind"
+      }
+    ]
+  },
+  "title": "Task 2 Paraphrasing: General Principles",
+  "topics": [
+    "academic_language"
+  ],
+  "tutor_notes": [
+    {
+      "note": "Distinguish lexical substitution (swapping headwords/collocations within the same syntactic slot) from grammatical transformation (changing subject framing, voice, clause reduction, or nominalisation) before combining them into sentence-level paraphrases.",
+      "origin_type": "tutor_generated"
+    }
+  ],
+  "unit_key": "NB-PARA-T2-GEN",
+  "unit_number": "NB-PARA-T2-GEN"
+}

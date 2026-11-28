@@ -1,0 +1,676 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL07-02-FULL",
+      "duration_sec": 1601.867,
+      "file_path": "private/raw/VOL 7/LISTENING/AUDIO/VOL 7 TEST 2.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL07-02-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL07-02-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Location 1........ Island",
+          "question_id": "Q-VOL07-02-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Start date 2........",
+          "question_id": "Q-VOL07-02-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "○  working as a 3.................",
+          "question_id": "Q-VOL07-02-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "○  must be able to 4.............",
+          "question_id": "Q-VOL07-02-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "○  need experience with 5.........",
+          "question_id": "Q-VOL07-02-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "○  must be able to 6..........",
+          "question_id": "Q-VOL07-02-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "○  there is free 7..........",
+          "question_id": "Q-VOL07-02-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "8 are provided Interview",
+          "question_id": "Q-VOL07-02-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "○  to be held on 9 .........at 2pm",
+          "question_id": "Q-VOL07-02-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "○  bring a CV and a 10..........",
+          "question_id": "Q-VOL07-02-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL07-02-LS01",
+      "section_number": 1,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 2 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-02-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL07-02-LS-G02",
+          "instruction_text": "Questions 11–15 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL07-02-LS-G03",
+          "instruction_text": "Questions 16–20 What advice does Peter give about the following objects? Choose the correct letter, A, B or C next to questions",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "Walkers are advised to have this"
+            },
+            {
+              "label": "B",
+              "text": "Walkers can have this, if they wish"
+            },
+            {
+              "label": "C",
+              "text": "Walkers are advised NOT to have this"
+            }
+          ],
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "extremely fit people.",
+            "B": "parents with their children.",
+            "C": "tourists unfamiliar with the local area."
+          },
+          "prompt_text": "11 The walk is organised specfically for",
+          "question_id": "Q-VOL07-02-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "220.",
+            "B": "250.",
+            "C": "280."
+          },
+          "prompt_text": "12 The maximum number of people on the walk will be",
+          "question_id": "Q-VOL07-02-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "arrive without a waterproof coat.",
+            "B": "are causing a lot of trouble.",
+            "C": "are unable to answer basic safety questions."
+          },
+          "prompt_text": "13 The organisers will stop walkers taking part if they",
+          "question_id": "Q-VOL07-02-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "illness in the organising team.",
+            "B": "very stormy weather.",
+            "C": "problems getting people to help."
+          },
+          "prompt_text": "14 The walk was cancelled two years previously because of",
+          "question_id": "Q-VOL07-02-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "only when they have been ordered before the walk.",
+            "B": "immediately people have completed the whole walk.",
+            "C": "one week after the walk has finished."
+          },
+          "prompt_text": "15 Badges can be obtained",
+          "question_id": "Q-VOL07-02-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Walkers are advised to have this",
+            "B": "Walkers can have this, if they wish",
+            "C": "Walkers are advised NOT to have this"
+          },
+          "prompt_text": "16 16-20.",
+          "question_id": "Q-VOL07-02-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Walkers are advised to have this",
+            "B": "Walkers can have this, if they wish",
+            "C": "Walkers are advised NOT to have this"
+          },
+          "prompt_text": "17 a mobile phone",
+          "question_id": "Q-VOL07-02-LS-017",
+          "question_number": 17,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Walkers are advised to have this",
+            "B": "Walkers can have this, if they wish",
+            "C": "Walkers are advised NOT to have this"
+          },
+          "prompt_text": "18 a torch",
+          "question_id": "Q-VOL07-02-LS-018",
+          "question_number": 18,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Walkers are advised to have this",
+            "B": "Walkers can have this, if they wish",
+            "C": "Walkers are advised NOT to have this"
+          },
+          "prompt_text": "19 something to drink",
+          "question_id": "Q-VOL07-02-LS-019",
+          "question_number": 19,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Walkers are advised to have this",
+            "B": "Walkers can have this, if they wish",
+            "C": "Walkers are advised NOT to have this"
+          },
+          "prompt_text": "20 a rucksack",
+          "question_id": "Q-VOL07-02-LS-020",
+          "question_number": 20,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-02-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 2 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-02-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL07-02-LS-G04",
+          "instruction_text": "Questions 21–26 What do the students say about each of the following websites? Choose SIX correct answers, A-H, next to questions 21-26.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "B",
+              "text": "Too detailed for their purposes"
+            },
+            {
+              "label": "E",
+              "text": "Up-to-date information"
+            },
+            {
+              "label": "F",
+              "text": "difficult to navigate"
+            },
+            {
+              "label": "G",
+              "text": "some information is missing"
+            },
+            {
+              "label": "H",
+              "text": "useful historical information"
+            }
+          ],
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 28,
+          "group_id": "QG-VOL07-02-LS-G05",
+          "instruction_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO decisions do the students reach about the subject",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 27,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL07-02-LS-G06",
+          "instruction_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO tasks will Charley be responsible for?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 29,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Information is not freely accessible",
+            "B": "Too detailed for their purposes",
+            "C": "omments"
+          },
+          "prompt_text": "21 Choose SIX correct answers, A-H, next to questions 21-26.",
+          "question_id": "Q-VOL07-02-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "22............",
+          "options": {
+            "B": "Too detailed for their purposes",
+            "E": "Up-to-date information",
+            "F": "difficult to navigate",
+            "G": "some information is missing",
+            "H": "useful historical information"
+          },
+          "prompt_text": "United Nations 22 .................",
+          "question_id": "Q-VOL07-02-LS-022",
+          "question_number": 22,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "23............",
+          "options": {
+            "B": "Too detailed for their purposes",
+            "E": "Up-to-date information",
+            "F": "difficult to navigate",
+            "G": "some information is missing",
+            "H": "useful historical information"
+          },
+          "prompt_text": "Energy Information Administration 23 .............",
+          "question_id": "Q-VOL07-02-LS-023",
+          "question_number": 23,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "24............",
+          "options": {
+            "B": "Too detailed for their purposes",
+            "E": "Up-to-date information",
+            "F": "difficult to navigate",
+            "G": "some information is missing",
+            "H": "useful historical information"
+          },
+          "prompt_text": "British Petroleum 24 ......................",
+          "question_id": "Q-VOL07-02-LS-024",
+          "question_number": 24,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": {
+            "B": "Too detailed for their purposes",
+            "E": "Up-to-date information",
+            "F": "difficult to navigate",
+            "G": "some information is missing",
+            "H": "useful historical information"
+          },
+          "prompt_text": "Central Intelligence Agency 25 ..................",
+          "question_id": "Q-VOL07-02-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": {
+            "B": "Too detailed for their purposes",
+            "E": "Up-to-date information",
+            "F": "difficult to navigate",
+            "G": "some information is missing",
+            "H": "useful historical information"
+          },
+          "prompt_text": "World Bank 26..................",
+          "question_id": "Q-VOL07-02-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They will keep the assessment criteria in mind.",
+            "B": "They will limit the scale of their investigation.",
+            "C": "They will select countries from all over the world.",
+            "D": "They will collect data about two groups of countries.",
+            "E": "They will find figures for wind and nuclear power."
+          },
+          "prompt_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO decisions do the students reach about the subject matter of their assignment?",
+          "question_id": "Q-VOL07-02-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They will keep the assessment criteria in mind.",
+            "B": "They will limit the scale of their investigation.",
+            "C": "They will select countries from all over the world.",
+            "D": "They will collect data about two groups of countries.",
+            "E": "They will find figures for wind and nuclear power."
+          },
+          "prompt_text": "Questions 27–28 Choose TWO correct answers. 27-28 Which TWO decisions do the students reach about the subject matter of their assignment?",
+          "question_id": "Q-VOL07-02-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "reviewing the final draft",
+            "B": "collecting basic figures",
+            "C": "producing the graphics",
+            "D": "processing the raw data",
+            "E": "drafting the written sections"
+          },
+          "prompt_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO tasks will Charley be responsible for?",
+          "question_id": "Q-VOL07-02-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "reviewing the final draft",
+            "B": "collecting basic figures",
+            "C": "producing the graphics",
+            "D": "processing the raw data",
+            "E": "drafting the written sections"
+          },
+          "prompt_text": "Questions 29–30 Choose TWO correct answers. 29-30 Which TWO tasks will Charley be responsible for?",
+          "question_id": "Q-VOL07-02-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL07-02-LS03",
+      "section_number": 3,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 2 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL07-02-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL07-02-LS-G07",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "Comment on the 31 ..........of the monument",
+          "question_id": "Q-VOL07-02-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": ".............",
+          "options": null,
+          "prompt_text": "32 ............. significance • historical context",
+          "question_id": "Q-VOL07-02-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "............",
+          "options": null,
+          "prompt_text": "33 ............ • photos (with captions)",
+          "question_id": "Q-VOL07-02-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• The 34........... of any particular style on the design",
+          "question_id": "Q-VOL07-02-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• The 35............. used in construction",
+          "question_id": "Q-VOL07-02-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• Specialist 36 .............required",
+          "question_id": "Q-VOL07-02-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• the 37.............. for building the monument",
+          "question_id": "Q-VOL07-02-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• the monument's 38 ...........effect on members of the public",
+          "question_id": "Q-VOL07-02-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• how well the monument suits its 39............",
+          "question_id": "Q-VOL07-02-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "Credit given for good 40...........",
+          "question_id": "Q-VOL07-02-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL07-02-LS04",
+      "section_number": 4,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 7 Test 2 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL07-02-LIS",
+  "test_number": 2,
+  "title": "IELTS VOL 7 Listening Test 2",
+  "track": "academic",
+  "volume": "VOL 7"
+}

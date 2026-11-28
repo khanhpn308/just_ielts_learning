@@ -1,0 +1,739 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U006.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    20
+  ],
+  "exercises": [
+    {
+      "content": "damp\n1 Which adjective could you use to describe something that is wet, but not very wet?\n2 Which adjective would you use before ‘summer’ to refer to the end part of it?\n3 Which verb means the temperature has gone up and there is no longer frost or ice?\n4 Which word can be used to describe something that happens in the day?\n5 What happens to ice cream on a very hot day?\n6 If you see a thin, white covering on everything on a cold day, what is it?\n7 If you can’t see things in the distance, what is the weather probably like?\n8 Which two adjectives could you use to describe a wind that blows very hard?\n9 Which adjective can you use to describe very bad weather?",
+      "exercise_id": "EX-EVU-B2-U006-6.1",
+      "exercise_number": "6.1",
+      "hidden_key": true,
+      "instructions": "Answer the questions about the words in A opposite.",
+      "physical_page": 20,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U006",
+      "visual_dependency": false
+    },
+    {
+      "content": "hurricane\n1 2 3 4",
+      "exercise_id": "EX-EVU-B2-U006-6.2",
+      "exercise_number": "6.2",
+      "hidden_key": true,
+      "instructions": "What types of weather do these pictures suggest?",
+      "physical_page": 20,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U006",
+      "visual_dependency": true
+    },
+    {
+      "content": "tropical\nI think it would be interesting to live in a hot climate. However, I don’t like\nweather that is hot and damp and makes you sweat . I even dislike the days\nthat are slightly warm and damp which we get in the UK. Some people love\nextremely hot days, and I don’t mind very hot, dry periods\noccasionally, but when it’s hot and uncomfortable and you can hardly breathe ,\nit’s just impossible. Maybe I should stay at home and forget about moving to a hot climate!",
+      "exercise_id": "EX-EVU-B2-U006-6.3",
+      "exercise_number": "6.3",
+      "hidden_key": true,
+      "instructions": "Rewrite the words in bold using words from B opposite.",
+      "physical_page": 20,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U006",
+      "visual_dependency": false
+    },
+    {
+      "content": "The weather was stifling .\n1 We had to use the air-conditioning every afternoon.\n2 The sweat was pouring out of us.\n3 It just cooled us nicely on the hot beach.\n4 Cars were sliding everywhere out of control.\n5 The postman had to use a boat to get around.\n6 You couldn’t really see the trees in the distance.\n7 The earth became rock hard and a lot of plants died.\n8 It blew the newspaper right out of my hands.\n9 My hair and clothes got soaking wet.\n10 It looked as if it would rain at any minute.",
+      "exercise_id": "EX-EVU-B2-U006-6.4",
+      "exercise_number": "6.4",
+      "hidden_key": true,
+      "instructions": "What kinds of weather do you think caused the following to happen? Write a sentence which could go before each of these. Use words from the opposite page.",
+      "physical_page": 20,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U006",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
+    ]
+  },
+  "language_functions": [],
+  "over_to_you": "This chart shows anyone who wants to visit the West of Ireland what weather they can expect at\ndifferent times of the year. Make a similar chart for your country or home region.\nDec–Mar April–June July–Aug Sept–Nov\ncoldest months; usually generally cool, often warmest months; often mild, becoming\nwet; heavy rain; snow on wet and windy but sunny, with showers; cold; damp, misty and\nhigh ground getting warmer cool sea breezes foggy, often overcast",
+  "physical_pages": [
+    19,
+    20
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Cold weather\nIn Northern Europe, daytime1 temperatures are often\nquite mild, even in late2 autumn. The days are often\nmisty3, foggy and damp4. Soon, winter arrives, with frost5,\nicy roads and severe6 weather, including heavy snow.\nAs people expect the weather to be bad, they try and\nkeep warm so they don’t freeze! Freezing weather may\ncontinue in the far north until May or even June, when the\nground starts to thaw /θɔː/7 and the ice melts8 again.\n\nB Warm/ hot weather\nIn a tropical1 climate, the weather is often stifling2, muggy3 and\nhumid4. In other hot climates, there may be boiling5 hot days, and\nheatwaves6 may be common.\n\nC Wet weather\nshower heavy pour torrential flood\nrain down rain\nThis wet weather scale gets stronger from left to right.\nshower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood\n(noun and verb)\nThis rain won’t last long; it’s only a shower. [short period of rain]\nThere was quite heavy rain during the night. / It rained heavily during the night.\nIt was absolutely pouring down yesterday. / There was a real downpour.\nIn Malaysia there is usually torrential rain most days, and the roads sometimes get flooded. /\nThere are sometimes floods on the roads.\nThe sky’s a bit overcast; I think it’s going to rain. [very cloudy]\nWe had a drought /draʊt/ last summer. It didn’t rain for six weeks.\n\nD Wind\nThere was a gentle breeze on the beach, just enough to cool us.\nThere was a very strong/high wind and my umbrella blew away.\nThere was a gale that day, so we didn’t go sailing. [very high wind]\nPeople stayed indoors because there was a hurricane on the way.\n[extremely high, dangerous wind]",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "In Northern Europe, daytime1 temperatures are often\nquite mild, even in late2 autumn. The days are often\nmisty3, foggy and damp4. Soon, winter arrives, with frost5,\nicy roads and severe6 weather, including heavy snow.\nAs people expect the weather to be bad, they try and\nkeep warm so they don’t freeze! Freezing weather may\ncontinue in the far north until May or even June, when the\nground starts to thaw /θɔː/7 and the ice melts8 again.",
+        "examples": [
+          "icy roads and severeweather, including heavy snow.",
+          "ground starts to thaw /θɔː/and the ice meltsagain."
+        ],
+        "footnotes": [
+          {
+            "definition": "during the day",
+            "number": "1"
+          },
+          {
+            "definition": "towards the end of a period of time",
+            "number": "2"
+          },
+          {
+            "definition": "with clouds of small drops of water in the air, making it difficult to see things in the distance",
+            "number": "3"
+          },
+          {
+            "definition": "slightly wet, and not pleasant or comfortable",
+            "number": "4"
+          },
+          {
+            "definition": "thin, white layer of ice on surfaces when the weather is very cold",
+            "number": "5"
+          },
+          {
+            "definition": "extremely bad",
+            "number": "6"
+          },
+          {
+            "definition": "change from hard, frozen state to softer state",
+            "number": "7"
+          },
+          {
+            "definition": "change from solid to liquid under heat",
+            "number": "8"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Cold weather",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "daytime",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "during the day",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "late",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "towards the end of a period of time",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "misty",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "with clouds of small drops of water in the air, making it difficult to see things in the distance",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "damp",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "slightly wet, and not pleasant or comfortable",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "frost",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "thin, white layer of ice on surfaces when the weather is very cold",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Northern Europe, daytimetemperatures are often quite mild, even in lateautumn. The days are often misty, foggy and damp. Soon, winter arrives, with frost, icy roads and severeweather, including heavy snow.",
+            "expression": "severe",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "extremely bad",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "As people expect the weather to be bad, they try and keep warm so they don’t freeze! Freezing weather may continue in the far north until May or even June, when the ground starts to thaw /θɔː/and the ice meltsagain.",
+            "expression": "expect",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "As people expect the weather to be bad, they try and keep warm so they don’t freeze! Freezing weather may continue in the far north until May or even June, when the ground starts to thaw /θɔː/and the ice meltsagain.",
+            "expression": "freeze",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "As people expect the weather to be bad, they try and keep warm so they don’t freeze! Freezing weather may continue in the far north until May or even June, when the ground starts to thaw /θɔː/and the ice meltsagain.",
+            "expression": "thaw",
+            "footnote_ref": null,
+            "ipa": "/θɔː/",
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "As people expect the weather to be bad, they try and keep warm so they don’t freeze! Freezing weather may continue in the far north until May or even June, when the ground starts to thaw /θɔː/and the ice meltsagain.",
+            "expression": "melts",
+            "footnote_ref": "8",
+            "ipa": null,
+            "meaning_or_gloss": "change from solid to liquid under heat",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "In a tropical1 climate, the weather is often stifling2, muggy3 and\nhumid4. In other hot climates, there may be boiling5 hot days, and\nheatwaves6 may be common.",
+        "examples": [],
+        "footnotes": [
+          {
+            "definition": "very hot, as in countries near the Equator",
+            "number": "1"
+          },
+          {
+            "definition": "hot, uncomfortable, you can hardly breathe",
+            "number": "2"
+          },
+          {
+            "definition": "very warm and a little damp",
+            "number": "3"
+          },
+          {
+            "definition": "hot and damp, makes you sweat a lot",
+            "number": "4"
+          },
+          {
+            "definition": "extremely hot",
+            "number": "5"
+          },
+          {
+            "definition": "very hot, dry periods",
+            "number": "6"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Warm/ hot weather",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "tropical",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "very hot, as in countries near the Equator",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "stifling",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "hot, uncomfortable, you can hardly breathe",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "muggy",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "very warm and a little damp",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "humid",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "hot and damp, makes you sweat a lot",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "boiling",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "extremely hot",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In a tropicalclimate, the weather is often stifling, muggyand humid. In other hot climates, there may be boilinghot days, and heatwavesmay be common.",
+            "expression": "heatwaves",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "very hot, dry periods",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "shower heavy pour torrential flood\nrain down rain\nThis wet weather scale gets stronger from left to right.\nshower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood\n(noun and verb)\nThis rain won’t last long; it’s only a shower. [short period of rain]\nThere was quite heavy rain during the night. / It rained heavily during the night.\nIt was absolutely pouring down yesterday. / There was a real downpour.\nIn Malaysia there is usually torrential rain most days, and the roads sometimes get flooded. /\nThere are sometimes floods on the roads.\nThe sky’s a bit overcast; I think it’s going to rain. [very cloudy]\nWe had a drought /draʊt/ last summer. It didn’t rain for six weeks.",
+        "examples": [
+          "This wet weather scale gets stronger from left to right.",
+          "There was quite heavy rain during the night. / It rained heavily during the night.",
+          "It was absolutely pouring down yesterday. / There was a real downpour.",
+          "There are sometimes floods on the roads.",
+          "We had a drought /draʊt/ last summer. It didn’t rain for six weeks."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Wet weather",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "shower",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "heavy rain",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "pour down",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "downpour",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "torrential rain",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "shower (noun) → heavy rain → pour down (verb) / downpour (noun) → torrential rain → flood (noun and verb)",
+            "expression": "flood",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "This rain won’t last long; it’s only a shower. [short period of rain]",
+            "expression": "shower",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "short period of rain",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "There was quite heavy rain during the night. / It rained heavily during the night.",
+            "expression": "rained heavily",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "It was absolutely pouring down yesterday. / There was a real downpour.",
+            "expression": "pouring down",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "In Malaysia there is usually torrential rain most days, and the roads sometimes get flooded. /",
+            "expression": "flooded",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "There are sometimes floods on the roads.",
+            "expression": "floods",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "The sky’s a bit overcast; I think it’s going to rain. [very cloudy]",
+            "expression": "overcast",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "very cloudy",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "We had a drought /draʊt/ last summer. It didn’t rain for six weeks.",
+            "expression": "drought",
+            "footnote_ref": null,
+            "ipa": "/draʊt/",
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "There was a gentle breeze on the beach, just enough to cool us.\nThere was a very strong/high wind and my umbrella blew away.\nThere was a gale that day, so we didn’t go sailing. [very high wind]\nPeople stayed indoors because there was a hurricane on the way.\n[extremely high, dangerous wind]",
+        "examples": [
+          "There was a gentle breeze on the beach, just enough to cool us.",
+          "There was a very strong/high wind and my umbrella blew away.",
+          "People stayed indoors because there was a hurricane on the way."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "D",
+        "semantic_distinctions": [],
+        "title": "Wind",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "There was a gentle breeze on the beach, just enough to cool us.",
+            "expression": "gentle breeze",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "There was a very strong/high wind and my umbrella blew away.",
+            "expression": "strong/high wind",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "There was a gale that day, so we didn’t go sailing. [very high wind]",
+            "expression": "gale",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "very high wind",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          },
+          {
+            "example": "People stayed indoors because there was a hurricane on the way.",
+            "expression": "hurricane",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 19,
+              "section_id": "D",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U006"
+            }
+          }
+        ],
+        "warnings": [
+          {
+            "box_type": "Common mistakes",
+            "raw_lines": [
+              "The noun weather is uncountable. We say: We had bad weather that day. (NOT We had a bad weather.)"
+            ],
+            "text": "The noun weather is uncountable. We say: We had bad weather that day. (NOT We had a bad weather.)"
+          }
+        ]
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [
+      {
+        "box_type": "Common mistakes",
+        "raw_lines": [
+          "The noun weather is uncountable. We say: We had bad weather that day. (NOT We had a bad weather.)"
+        ],
+        "text": "The noun weather is uncountable. We say: We had bad weather that day. (NOT We had a bad weather.)"
+      }
+    ],
+    "word_families": []
+  },
+  "theory_pages": [
+    19
+  ],
+  "title": "The weather",
+  "topics": [
+    "environment_and_climate"
+  ],
+  "unit_key": "EVU-B2-U006",
+  "unit_number": 6,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

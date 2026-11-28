@@ -1,0 +1,281 @@
+{
+  "passage_id": "PASSAGE-VOL07-11-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-11-RD02.json",
+  "title": "STRESS LESS",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD02-G01.json",
+      "context": "List of People A B C D",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-014.json",
+          "question_id": "Q-VOL07-11-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-014": "REF-PASSAGE-VOL07-11-RD02-SLOT-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-015.json",
+          "question_id": "Q-VOL07-11-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-015": "REF-PASSAGE-VOL07-11-RD02-SLOT-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-016.json",
+          "question_id": "Q-VOL07-11-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-016": "REF-PASSAGE-VOL07-11-RD02-SLOT-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-017.json",
+          "question_id": "Q-VOL07-11-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-017": "REF-PASSAGE-VOL07-11-RD02-SLOT-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-018.json",
+          "question_id": "Q-VOL07-11-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-018": "REF-PASSAGE-VOL07-11-RD02-SLOT-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-019.json",
+          "question_id": "Q-VOL07-11-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-019": "REF-PASSAGE-VOL07-11-RD02-SLOT-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-020.json",
+          "question_id": "Q-VOL07-11-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-020": "REF-PASSAGE-VOL07-11-RD02-SLOT-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-021.json",
+          "question_id": "Q-VOL07-11-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-021": "REF-PASSAGE-VOL07-11-RD02-SLOT-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-11-RD02-G03.json",
+      "context": "Stress: its effects and how to reduce it\n\nStatistics on workers' compensation show that people take more time off work\ndue to stress than for any other 22…….. at work. On average, workers who\ntake time off because of stress stay away for 23……. . This absence comes at\na high price – while the number of insurance claims due to stress amount to\nonly 24……… of the total, they account for a much higher proportion of the\ncost of claims payments.\nExperts believe that seeking to relieve stress through physical therapies such\nas sport or 25…… may be less effective than simply reviewing your\n26……….. .",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 1,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-022.json",
+          "question_id": "Q-VOL07-11-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-022": "REF-PASSAGE-VOL07-11-RD02-SLOT-022"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD02-SLOT-022": {
+              "end": 158,
+              "start": 152,
+              "token": "22…….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-023.json",
+          "question_id": "Q-VOL07-11-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-023": "REF-PASSAGE-VOL07-11-RD02-SLOT-023"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD02-SLOT-023": {
+              "end": 243,
+              "start": 238,
+              "token": "23……."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-024.json",
+          "question_id": "Q-VOL07-11-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-024": "REF-PASSAGE-VOL07-11-RD02-SLOT-024"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD02-SLOT-024": {
+              "end": 354,
+              "start": 349,
+              "token": "24………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-025.json",
+          "question_id": "Q-VOL07-11-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-025": "REF-PASSAGE-VOL07-11-RD02-SLOT-025"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD02-SLOT-025": {
+              "end": 538,
+              "start": 534,
+              "token": "25……"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-11-RD-026.json",
+          "question_id": "Q-VOL07-11-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL07-11-RD-026": "REF-PASSAGE-VOL07-11-RD02-SLOT-026"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-11-RD02-SLOT-026": {
+              "end": 595,
+              "start": 588,
+              "token": "26……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

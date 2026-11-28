@@ -1,0 +1,656 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL02-06-SEC01",
+      "duration_sec": 289.045,
+      "file_path": "private/raw/VOL 2/listening/audio/test 6/Part 1.mp3",
+      "format": "mp3",
+      "section_number": 1,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-06-SEC02",
+      "duration_sec": 378.384,
+      "file_path": "private/raw/VOL 2/listening/audio/test 6/Part 2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-06-SEC03",
+      "duration_sec": 409.913,
+      "file_path": "private/raw/VOL 2/listening/audio/test 6/Part 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL02_T06/page48_map-48.png"
+  ],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL02-06-SEC01",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 4,
+          "group_id": "QG-VOL02-06-LS-G01",
+          "instruction_text": "Questions 1— 4 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 6,
+          "group_id": "QG-VOL02-06-LS-G02",
+          "instruction_text": "Questions 5 and 6 Complete the sentences below. Write NO MORE THAN THREE WORDS for each",
+          "question_type": "sentence-completion",
+          "shared_options": null,
+          "start_question_number": 5,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL02-06-LS-G03",
+          "instruction_text": "Questions 7-10 Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 7,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He is popular among oversea students.",
+            "B": "The advertisement says he is excellent.",
+            "C": "She heard that he was a good doctor."
+          },
+          "prompt_text": "1 Why does she call this doctor?",
+          "question_id": "Q-VOL02-06-LS-001",
+          "question_number": 1,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "lt interrupts work.",
+            "B": "It keeps her awake at night.",
+            "C": "It makes her feel anxious."
+          },
+          "prompt_text": "2 How does the sickness affect the woman?",
+          "question_id": "Q-VOL02-06-LS-002",
+          "question_number": 2,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "how long she has suffered from the problem",
+            "B": "whether she has suffered headaches before",
+            "C": "what caused the headache"
+          },
+          "prompt_text": "3 What does the doctor want to know?",
+          "question_id": "Q-VOL02-06-LS-003",
+          "question_number": 3,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "taking some medicine",
+            "B": "having an optic examination",
+            "C": "wearing glasses when using a computer"
+          },
+          "prompt_text": "4 What does the doctor suggest doing first?",
+          "question_id": "Q-VOL02-06-LS-004",
+          "question_number": 4,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Take a turn at the 5.................... crossroad.",
+          "question_id": "Q-VOL02-06-LS-005",
+          "question_number": 5,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Then turn left at the 6.0.0...",
+          "question_id": "Q-VOL02-06-LS-006",
+          "question_number": 6,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Address: 7 .................... Road",
+          "question_id": "Q-VOL02-06-LS-007",
+          "question_number": 7,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Postcode: 8 ...........2.:08",
+          "question_id": "Q-VOL02-06-LS-008",
+          "question_number": 8,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Both of her parents have 9 ...............008",
+          "question_id": "Q-VOL02-06-LS-009",
+          "question_number": 9,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Medicine Allergy: 10 ...............0",
+          "question_id": "Q-VOL02-06-LS-010",
+          "question_number": 10,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-06-LS01",
+      "section_number": 1,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 6 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-06-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL02-06-LS-G04",
+          "instruction_text": "Questions 11-15 Label the map below Write the correct letter, A-G, next to Question 1-15",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL02-06-LS-G05",
+          "instruction_text": "Questions 16-20 Complete the sentences below. Write ONO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "sentence-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": null,
+          "prompt_text": "11 Student service office boeteeteeeeeteeeees",
+          "question_id": "Q-VOL02-06-LS-011",
+          "question_number": 11,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": null,
+          "prompt_text": "12 = Stadium teeteeeeennnneeees",
+          "question_id": "Q-VOL02-06-LS-012",
+          "question_number": 12,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": null,
+          "prompt_text": "13 _ Health centre be eee eee eeee a eeeee",
+          "question_id": "Q-VOL02-06-LS-013",
+          "question_number": 13,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "...",
+          "options": null,
+          "prompt_text": "14 = International student office ow...",
+          "question_id": "Q-VOL02-06-LS-014",
+          "question_number": 14,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 Accommodation office be eee neste eeee eee",
+          "question_id": "Q-VOL02-06-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "Each student has his or her own 16 .................",
+          "question_id": "Q-VOL02-06-LS-016",
+          "question_number": 16,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "Laundry facilities situate inthe 17 ................. of each dormitory.",
+          "question_id": "Q-VOL02-06-LS-017",
+          "question_number": 17,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "Most 18 ................. are named.",
+          "question_id": "Q-VOL02-06-LS-018",
+          "question_number": 18,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "An19 ................. is needed to go into the dormitory.",
+          "question_id": "Q-VOL02-06-LS-019",
+          "question_number": 19,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "Electric appliances should be turned off after 20 ............0..",
+          "question_id": "Q-VOL02-06-LS-020",
+          "question_number": 20,
+          "question_type": "sentence-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-06-LS02",
+      "section_number": 2,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 6 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-06-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL02-06-LS-G06",
+          "instruction_text": "Questions 21-26 Choose the correct letter, A.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL02-06-LS-G07",
+          "instruction_text": "Questions 27-30 What problem does each of the following part of data collecting have? Choosose FIVE answers from th box and write the correct letter, A-E next to Question",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "inadequately developed"
+            },
+            {
+              "label": "B",
+              "text": "time-consuming"
+            },
+            {
+              "label": "C",
+              "text": "redundant"
+            },
+            {
+              "label": "D",
+              "text": "poorly organised"
+            },
+            {
+              "label": "E",
+              "text": "too complicated"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to get extra credits",
+            "B": "to help her decide on a course",
+            "C": "to practice report-writing"
+          },
+          "prompt_text": "21 Why did Natasha decide to write the report?",
+          "question_id": "Q-VOL02-06-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "She should include some more details.",
+            "B": "She should take advantage of report templates.",
+            "C": "She should revise the introduction."
+          },
+          "prompt_text": "22 How does Mr. White advise Natasha to improve her report?",
+          "question_id": "Q-VOL02-06-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "She chose a difficult place to get to.",
+            "B": "She selected one that was recommended.",
+            "C": "She chose one at random."
+          },
+          "prompt_text": "23 How did Natasha choose the field trip site?",
+          "question_id": "Q-VOL02-06-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "apply some of the techniques she learned in class.",
+            "B": "measure the density of grasses in the area.",
+            "C": "analyse the soil content of sand dunes."
+          },
+          "prompt_text": "24 Natasha's main aim in going on the field trip was to",
+          "question_id": "Q-VOL02-06-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to make her result more reliable",
+            "B": "to compare her data with other data",
+            "C": "to make her report more complete"
+          },
+          "prompt_text": "25 Why did Natasha include data from other students?",
+          "question_id": "Q-VOL02-06-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "She made careful observations.",
+            "B": "She took some photographs first.",
+            "C": "She copied relevant material."
+          },
+          "prompt_text": "26 How did Natasha produce such a detailed map?",
+          "question_id": "Q-VOL02-06-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "inadequately developed",
+            "B": "time-consuming",
+            "C": "redundant",
+            "D": "ata collection issues"
+          },
+          "prompt_text": "27 27-30",
+          "question_id": "Q-VOL02-06-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "inadequately developed",
+            "B": "time-consuming",
+            "C": "redundant",
+            "D": "poorly organised",
+            "E": "too complicated"
+          },
+          "prompt_text": "28 Data collecting sheet Leese eee teen ee eeee eae",
+          "question_id": "Q-VOL02-06-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "inadequately developed",
+            "B": "time-consuming",
+            "C": "redundant",
+            "D": "poorly organised",
+            "E": "too complicated"
+          },
+          "prompt_text": "29 Literature Review beeen eee ee eeeeeeeeeeee eas",
+          "question_id": "Q-VOL02-06-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "inadequately developed",
+            "B": "time-consuming",
+            "C": "redundant",
+            "D": "poorly organised",
+            "E": "too complicated"
+          },
+          "prompt_text": "30 = Interviews feet eee eee tenenetnneeeeeees",
+          "question_id": "Q-VOL02-06-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-06-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 6 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 36,
+          "group_id": "QG-VOL02-06-LS-G08",
+          "instruction_text": "Questions 31-36 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "In 1963 the activity from an underwater 31 ................ started to form an island.",
+          "question_id": "Q-VOL02-06-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "Fishermen saw 32 ................. coming up out of the sea",
+          "question_id": "Q-VOL02-06-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "The first plant life was a type 33 ................",
+          "question_id": "Q-VOL02-06-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "Scientists were surprised by the widespread growth of 34 ................",
+          "question_id": "Q-VOL02-06-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "In the 1970s, 35 ................ were probaly carried to the island.",
+          "question_id": "Q-VOL02-06-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "The first green vegetation- marchantia formed a thick 36 ................ in surtsey",
+          "question_id": "Q-VOL02-06-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "Surtsey- an island only 39 years old. The 37 ................ where obtained as early as",
+          "question_id": "Q-VOL02-06-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "5 years after the eruption! However, 38 ................ observation suggest that volcano",
+          "question_id": "Q-VOL02-06-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "The enormous waves of winter 39 ................",
+          "question_id": "Q-VOL02-06-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "An assessment assuming that the island will survive for many 40 ................",
+          "question_id": "Q-VOL02-06-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL02-06-LS04",
+      "section_number": 4,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 6 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL02-06-LIS",
+  "test_number": 6,
+  "title": "IELTS VOL 2 Listening Test 6",
+  "track": "academic",
+  "volume": "VOL 2"
+}

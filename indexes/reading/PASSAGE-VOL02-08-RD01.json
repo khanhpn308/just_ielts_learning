@@ -1,0 +1,254 @@
+{
+  "passage_id": "PASSAGE-VOL02-08-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-08-RD01.json",
+  "title": "Good Nuggets of Australia",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-08-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-001.json",
+          "question_id": "Q-VOL02-08-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-001": "SLOT-VOL02-08-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-002.json",
+          "question_id": "Q-VOL02-08-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-002": "SLOT-VOL02-08-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-003.json",
+          "question_id": "Q-VOL02-08-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-003": "SLOT-VOL02-08-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-004.json",
+          "question_id": "Q-VOL02-08-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-004": "SLOT-VOL02-08-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-005.json",
+          "question_id": "Q-VOL02-08-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-005": "SLOT-VOL02-08-RD01-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-006.json",
+          "question_id": "Q-VOL02-08-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-006": "SLOT-VOL02-08-RD01-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-007.json",
+          "question_id": "Q-VOL02-08-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-007": "SLOT-VOL02-08-RD01-007"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-08-RD01-G02.json",
+      "context": "Name of nugget | When found | Where found | Notes\nWelcome nugget | 1858 | • 55 m beneath ground\n• in a tunnel | • found by team of 20 miners\n• weighed 69.98 kg\nWelcome Stranger nugget | 1869 | • just 8 ............ beneath ground\n• among roots of tree | • area unequipped to weigh the nugget\n• point of discovery now indicated by a 9 ............\nHeron nugget | 1855 | • Mount Alexander | • nugget given the name of a 10 ............ at that time\nHand of Faith nugget | 1980 | • at the back of a 11 ............\n• 15 cm beneath ground | • discovered by using a metal detector\n• can now be seen at a 12 ............\nHoltermann ‘nugget’ | 1872 | • Hill End, New South Wales | • gold was found in a mass that also contained 13 ............\n• yielded 85 kg of gold",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [
+        "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-QG-VOL02-08-RD01-G02.png"
+      ],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-008.json",
+          "question_id": "Q-VOL02-08-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-008": "SLOT-VOL02-08-RD01-008"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-008": {
+              "end": 214,
+              "start": 200,
+              "token": "8 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-009.json",
+          "question_id": "Q-VOL02-08-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-009": "SLOT-VOL02-08-RD01-009"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-009": {
+              "end": 346,
+              "start": 332,
+              "token": "9 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-010.json",
+          "question_id": "Q-VOL02-08-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-010": "SLOT-VOL02-08-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-010": {
+              "end": 433,
+              "start": 418,
+              "token": "10 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-011.json",
+          "question_id": "Q-VOL02-08-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-011": "SLOT-VOL02-08-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-011": {
+              "end": 511,
+              "start": 496,
+              "token": "11 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-012.json",
+          "question_id": "Q-VOL02-08-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-012": "SLOT-VOL02-08-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-012": {
+              "end": 614,
+              "start": 599,
+              "token": "12 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-08-RD-013.json",
+          "question_id": "Q-VOL02-08-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL02-08-RD-013": "SLOT-VOL02-08-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL02-08-RD01-013": {
+              "end": 736,
+              "start": 721,
+              "token": "13 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

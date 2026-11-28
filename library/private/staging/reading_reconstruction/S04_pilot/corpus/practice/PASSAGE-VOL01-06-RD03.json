@@ -1,0 +1,117 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c597c863c5fea1e16e4600c612fc1a4480f0d65fcd549a3e27d89b516a6d5f38",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1178, 6584, 8716, 8297], \"page\": 15}, {\"box\": [1184, 8677, 8585, 9086], \"page\": 15}, {\"box\": [1178, 922, 8759, 2100], \"page\": 16}, {\"box\": [1178, 2242, 8806, 2654], \"page\": 16}, {\"box\": [1194, 2766, 6775, 2914], \"page\": 16}, {\"box\": [1184, 3290, 8759, 5000], \"page\": 16}, {\"box\": [1178, 5383, 8811, 7100], \"page\": 16}, {\"box\": [1184, 7476, 8801, 8926], \"page\": 16}, {\"box\": [1178, 922, 8543, 2100], \"page\": 17}, {\"box\": [1184, 2509, 8743, 3959], \"page\": 17}, {\"box\": [1178, 4331, 8638, 6833], \"page\": 17}, {\"box\": [1178, 7212, 8738, 8926], \"page\": 17}, {\"box\": [1178, 937, 8801, 2130], \"page\": 18}, {\"box\": [1178, 2509, 8685, 5268], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 6/Test_6.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-1f2cc42a1e9b",
+    "source_legacy_id": "SRC-034",
+    "source_sha256": "875fccd745825d4e1dd599d04d609bb078cc6c47f55ac77de0469b1cdc02e661",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A dozen years ago, scientists at Cargill got the idea of converting lactic acid made from corn into plastic while examining possible new uses for materials produced from corn wet milling processes. In the past, several efforts had been made to develop plastics from lactic acid, but with limited success. Achieving this technological breakthrough didn’t come easily, but in time the efforts did succeed. A fermentation and distillation process using com was designed to create a polymer suitable for a broad variety of applications.\n\nB As an agricultural based firm, Cargill had taken this product as far as it could by 1997. The company needed a partner with access to plastics markets and polymerization capabilities, and began discussions with The Dow Chemical Company. The next step was the formation of the joint venture that created Cargill Dow LLC. Cargill Dow's product is the world’s first commercially available plastic made from annually renewable resources such as com:\n\nNature Works™ PLA is a family of packaging polymers (carbon-based molecules) made from non-petroleum based resources.\n\nIngeo is a family of polymers for fibers made in a similar manner.\n\nCc By applying their unique technology to the processing of natural plant sugars, Cargill Dow has created a more environmentally friendly material that reaches the consumer in clothes, cups, packaging and other products. While Cargill Dow is a stand-alone business, it continues to leverage the agricultural processing, manufacturing and polymer expertise of the two parent companies in order to bring the best possible products to market.\n\nD The basic raw materials for PLA are carbon dioxide and water. Growing plants, like com, take these building blocks from the atmosphere and the soil. They are combined in the plant to make carbohydrates (sucrose and starch) through a process driven by photosynthesis. The process for making Nature Works PLA begins when a renewable resource such as corn is milled, separating starch from the raw material. Unrefined dextrose, in turn, is processed from the starch.\n\nE Cargill Dow turns the unrefined dextrose into lactic acid using a fermentation process similar to that used by beer and wine producers. This is the same lactic acid that is used as a food additive and is found in muscle tissue in the human body. Through a special condensation process, a lactide is formed. This lactide is purified through vacuum distillation and becomes a polymer (the base for NatureWorks PLA) that is ready for use through a solvent-free melt process. Development of this new technology allows the company to “harvest” the carbon that living plants remove from the air through photosynthesis. Carbon is stored in plant starches, which can be broken down into natural plant sugars. The carbon and other elements in these natural sugars are then used to make NatureWorks PLA.\n\nF Nature Works PLA fits all disposal systems and is fully compostable in commercial composting facilities. With the proper infrastructure, products made from this polymer can be recycled back to a monomer and re-used as a polymer. Thus, at the end of its life cycle, a product made from Nature Works PLA can be broken down into its simplest parts so that no sign of it remains.\n\nG PLA is now actively competing with traditional materials in packaging and fiber applications throughout the world; based on the technology's success and promise, Cargill Dow is quickly becoming a premier player in the polymers market. This new polymer now competes head-on with petroleum-based materials like polyester. A wide range of products that vary in molecular weight and crystallinity can be produced, and the blend of physical properties of PLA makes it suited for a broad range of fiber and packaging applications. Fiber and non-woven applications include clothing, fiberfill, blankets and wipes. Packaging applications include packaging films and food and beverage containers.\n\nH As Nature Works PLA polymers are more oil- and grease-resistant and provide a better flavor and aroma barrier than existing petroleum-based polymers, grocery retailers are increasingly using this packaging for their fresh foods. As companies begin to explore this family of polymers, more potential applications are being identified. For example, PLA possess two properties that are particularly useful for drape fabrics and window furnishings. Their resistance to ultraviolet light is particularly appealing as this reduces the amount of fading in such fabrics, and their refractive index is low, which means fabrics constructed from these polymers can be made with deep colors without requiring large amounts of dye. In addition, sportswear makers have been drawn to the product as it has an inherent ability to take moisture away from the skin and when blended with cotton and wool, the result is garments that are lighter and better at absorbing moisture.\n\nI PLA combines inexpensive large-scale fermentation with chemical processing to produce a value-added polymer product that improves the environment as well. The source material for PLA is a natural sugar found in plants such as com and using such renewable feedstock presents several environmental benefits. As an alternative to traditional petroleum-based polymers, the production of PLA uses 20%-50% less fossil fuel and releases a lower amount of greenhouse gasses than comparable petroleum- based plastic; carbon dioxide in the atmosphere is removed when the feedstock is grown and is returned to the earth when the polymer is degraded. Because the company is using raw materials that can be regenerated year after year, it is both cost- competitive and environmentally responsible.",
+  "paragraphs": [
+    {
+      "char_end": 532,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A dozen years ago, scientists at Cargill got the idea of converting lactic acid made from corn into plastic while examining possible new uses for materials produced from corn wet milling processes. In the past, several efforts had been made to develop plastics from lactic acid, but with limited success. Achieving this technological breakthrough didn’t come easily, but in time the efforts did succeed. A fermentation and distillation process using com was designed to create a polymer suitable for a broad variety of applications."
+    },
+    {
+      "char_end": 981,
+      "char_start": 534,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B As an agricultural based firm, Cargill had taken this product as far as it could by 1997. The company needed a partner with access to plastics markets and polymerization capabilities, and began discussions with The Dow Chemical Company. The next step was the formation of the joint venture that created Cargill Dow LLC. Cargill Dow's product is the world’s first commercially available plastic made from annually renewable resources such as com:"
+    },
+    {
+      "char_end": 1100,
+      "char_start": 983,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Nature Works™ PLA is a family of packaging polymers (carbon-based molecules) made from non-petroleum based resources."
+    },
+    {
+      "char_end": 1168,
+      "char_start": 1102,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "Ingeo is a family of polymers for fibers made in a similar manner."
+    },
+    {
+      "char_end": 1609,
+      "char_start": 1170,
+      "label": "C",
+      "sequence_index": 4,
+      "text": "Cc By applying their unique technology to the processing of natural plant sugars, Cargill Dow has created a more environmentally friendly material that reaches the consumer in clothes, cups, packaging and other products. While Cargill Dow is a stand-alone business, it continues to leverage the agricultural processing, manufacturing and polymer expertise of the two parent companies in order to bring the best possible products to market."
+    },
+    {
+      "char_end": 2076,
+      "char_start": 1611,
+      "label": "D",
+      "sequence_index": 5,
+      "text": "D The basic raw materials for PLA are carbon dioxide and water. Growing plants, like com, take these building blocks from the atmosphere and the soil. They are combined in the plant to make carbohydrates (sucrose and starch) through a process driven by photosynthesis. The process for making Nature Works PLA begins when a renewable resource such as corn is milled, separating starch from the raw material. Unrefined dextrose, in turn, is processed from the starch."
+    },
+    {
+      "char_end": 2873,
+      "char_start": 2078,
+      "label": "E",
+      "sequence_index": 6,
+      "text": "E Cargill Dow turns the unrefined dextrose into lactic acid using a fermentation process similar to that used by beer and wine producers. This is the same lactic acid that is used as a food additive and is found in muscle tissue in the human body. Through a special condensation process, a lactide is formed. This lactide is purified through vacuum distillation and becomes a polymer (the base for NatureWorks PLA) that is ready for use through a solvent-free melt process. Development of this new technology allows the company to “harvest” the carbon that living plants remove from the air through photosynthesis. Carbon is stored in plant starches, which can be broken down into natural plant sugars. The carbon and other elements in these natural sugars are then used to make NatureWorks PLA."
+    },
+    {
+      "char_end": 3252,
+      "char_start": 2875,
+      "label": "F",
+      "sequence_index": 7,
+      "text": "F Nature Works PLA fits all disposal systems and is fully compostable in commercial composting facilities. With the proper infrastructure, products made from this polymer can be recycled back to a monomer and re-used as a polymer. Thus, at the end of its life cycle, a product made from Nature Works PLA can be broken down into its simplest parts so that no sign of it remains."
+    },
+    {
+      "char_end": 3943,
+      "char_start": 3254,
+      "label": "G",
+      "sequence_index": 8,
+      "text": "G PLA is now actively competing with traditional materials in packaging and fiber applications throughout the world; based on the technology's success and promise, Cargill Dow is quickly becoming a premier player in the polymers market. This new polymer now competes head-on with petroleum-based materials like polyester. A wide range of products that vary in molecular weight and crystallinity can be produced, and the blend of physical properties of PLA makes it suited for a broad range of fiber and packaging applications. Fiber and non-woven applications include clothing, fiberfill, blankets and wipes. Packaging applications include packaging films and food and beverage containers."
+    },
+    {
+      "char_end": 4906,
+      "char_start": 3945,
+      "label": "H",
+      "sequence_index": 9,
+      "text": "H As Nature Works PLA polymers are more oil- and grease-resistant and provide a better flavor and aroma barrier than existing petroleum-based polymers, grocery retailers are increasingly using this packaging for their fresh foods. As companies begin to explore this family of polymers, more potential applications are being identified. For example, PLA possess two properties that are particularly useful for drape fabrics and window furnishings. Their resistance to ultraviolet light is particularly appealing as this reduces the amount of fading in such fabrics, and their refractive index is low, which means fabrics constructed from these polymers can be made with deep colors without requiring large amounts of dye. In addition, sportswear makers have been drawn to the product as it has an inherent ability to take moisture away from the skin and when blended with cotton and wool, the result is garments that are lighter and better at absorbing moisture."
+    },
+    {
+      "char_end": 5694,
+      "char_start": 4908,
+      "label": "I",
+      "sequence_index": 10,
+      "text": "I PLA combines inexpensive large-scale fermentation with chemical processing to produce a value-added polymer product that improves the environment as well. The source material for PLA is a natural sugar found in plants such as com and using such renewable feedstock presents several environmental benefits. As an alternative to traditional petroleum-based polymers, the production of PLA uses 20%-50% less fossil fuel and releases a lower amount of greenhouse gasses than comparable petroleum- based plastic; carbon dioxide in the atmosphere is removed when the feedstock is grown and is returned to the earth when the polymer is degraded. Because the company is using raw materials that can be regenerated year after year, it is both cost- competitive and environmentally responsible."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL01-06-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL01-06-ACAD",
+  "title": "Nature works Polylactic acid",
+  "word_count": 898
+}

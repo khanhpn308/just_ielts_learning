@@ -1,0 +1,273 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U005.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "general_academic",
+    "research_methodology"
+  ],
+  "exercise_pages": [
+    21
+  ],
+  "exercises": [
+    {
+      "content": "1 A Heinrich’s experiments were mostly criticised on ethical grounds.\nB Heinrich’s experiments were particularly criticised on ethical grounds.\n2 A The results were somewhat surprising given the circumstances.\nB The results were especially surprising given the circumstances.\n3 A First-year students are directly affected by the new rules relating to tuition fees.\nB First-year students are particularly affected by the new rules relating to tuition fees.\n4 A The study was primarily concerned with urban alienation.\nB The study was ultimately concerned with urban alienation.\n5 A The team eventually obtained unpredicted results.\nB The team frequently obtained unpredicted results.",
+      "exercise_id": "EX-AVU-U005-5.1",
+      "exercise_number": "5.1",
+      "hidden_key": true,
+      "instructions": "Use the information in A and B opposite to explain the difference in meaning between each pair of sentences.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U005"
+    },
+    {
+      "content": "What you are saying is 1essentially / merely true. To put it 2basically / simply, there is\n3implicitly / basically no significant difference between the two writers’ theories. However,\none of them writes in a 4simply / solely dreadful style while the other has a style that is\n5eventually / generally very impressive.",
+      "exercise_id": "EX-AVU-U005-5.2",
+      "exercise_number": "5.2",
+      "hidden_key": true,
+      "instructions": "Use the information in C and D opposite to choose the best adverbs to complete the text.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U005"
+    },
+    {
+      "content": "roughly generally exactly indirectly implicitly eventually infrequently precisely\n1 There were roughly 350 people living in the village in 1958. ______\n2 Floods happen frequently in this part of the country. ______\n3 We investigated the problem and initially found some small errors in the calculations. ______\n4 The temperature was exactly half a degree lower than the average. ______\n5 Singh (1998) explicitly criticises existing theories of economic growth. ______\n6 Soil erosion is specifically caused by water or wind. ______\n7 The new results were broadly the same as the previous ones. ______\n8 The disease is directly linked to environmental factors. ______",
+      "exercise_id": "EX-AVU-U005-5.3",
+      "exercise_number": "5.3",
+      "hidden_key": true,
+      "instructions": "Replace the underlined adverbs with their opposites from the box . Use each adverb in the box only once.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U005"
+    },
+    {
+      "content": "Marine conservationists are currently attempting ______ Scientists have recently discovered that ants can\nto save the world’s coral reefs. One plan is to | remember how many steps they have taken. By\nliterally glue the damaged reefs back together, | carefully shortening or lengthening the legs of\nusing coral artificially raised in underwater | ants, the team observed that short-legged ants\nlaboratories. Reefs are increasingly under attack apparently became lost and could not easily find\nfrom human activity as well as from events | their way home to the nest. Similarly, ants with\nwhich occur naturally, such as hurricanes and | longer legs typically travelled 50% further than\ntsunamis. A recent UN report warns that 30% | they needed to and were also temporarily unable\nof the world’s coral reefs have been completely to find the nest. It seems ants can definitely count\ndestroyed or are severely damaged. | their steps.",
+      "exercise_id": "EX-AVU-U005-5.4",
+      "exercise_number": "5.4",
+      "hidden_key": true,
+      "instructions": "Underline the adverbs in the texts. Then answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U005"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "comparison_and_contrast",
+    "quantity_and_degree"
+  ],
+  "over_to_you": "Find an interesting article in your\ndiscipline and underline all the key\nadverbs. Then check that you understand\ntheir meaning.",
+  "physical_pages": [
+    20,
+    21
+  ],
+  "printed_pages": [
+    18,
+    19
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Getting started: General academic vocabulary",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "Key adverbs\nA Adverbs that compare\nadverb | meaning | example\ncomparatively/relatively | in comparison with | Our sample was relatively/comparatively\nsomething else | small.\nespecially/particularly | more than usual | The process was not especially/particularly\ndifficult.\nspecially | for a specific purpose | We used specially designed equipment.\nsomewhat (opposite: | (slightly formal) rather, to The second experiment involved a\nconsiderably) | some degree | somewhat/considerably larger sample.\nprimarily | mainly | The article is primarily concerned with the\neffects of pesticides.\nmostly/largely | almost completely (but not The project was largely/mostly successful.\ntotally so)\ndirectly (opposite: indirectly) without anything else | The illness is (in)directly linked to poor\nbeing involved | housing.\nB Adverbs that relate to numbers or time\nThere are approximately 20,000 pairs of birds on the island. [around, about]\nThe figure of 17% is roughly equivalent to the decline in population in the north of the country from\n1980 to 2010. [more or less]\nThe phenomenon occurs relatively frequently/infrequently. [often/not often]\nWe eventually obtained the figures we were hoping for, which were precisely the same as those\nfound by Rosenberg (2008). [in the end, after some time; completely and accurately]\nUltimately, we plan to repeat the study using exactly\nCommon Mistake\nthe same number of informants. [finally, after other\nthings have been completed. Exactly is similar to | Eventually means ‘after some time’. Use\nprecisely, but is more often used to refer to numbers] finally or lastly when beginning the last point\nin a discussion. Finally/Lastly, let us consider\nThe team initially failed to establish the cause\nthe impact of tourism on local cultures.\nof the death of the whales. [in the early stages]\nC Adverbs that relate to how things are stated\nHall’s 1968 book essentially1 differs from his earlier work in that it is explicitly2 critical of the\ngovernment of the time. Generally3 his disapproval of government was only conveyed implicitly4 in\nhis previous works, but here he specifically5 condemns their handling of a number of issues. The\n1968 work is more broadly6 in line with other political commentaries of the period.\n1 referring to its main characteristics; also basically 2 openly 3 usually, also on the whole\n4 not directly, suggested or implied rather than stated; opposite of explicitly\n5 in particular; opposite of generally 6 in general, without considering minor details\nD Adverbs that restrict or limit\nmerely The medication will merely make the symptoms bearable; it will not cure the disease.\n[exactly and nothing more]\nsimply Note that simply can have different meanings. To put it simply, the risks of this approach\nwould seem to outweigh its advantages. [plainly] The book presents difficult ideas simply, in a way\nappropriate for the non-expert. [easily] The exam results were simply dreadful. [without doubt]\nsolely Certain events are solely confined to our planet. [only, involving nothing else]",
+    "sections": [
+      {
+        "content": "adverb | meaning | example\ncomparatively/relatively | in comparison with | Our sample was relatively/comparatively\nsomething else | small.\nespecially/particularly | more than usual | The process was not especially/particularly\ndifficult.\nspecially | for a specific purpose | We used specially designed equipment.\nsomewhat (opposite: | (slightly formal) rather, to The second experiment involved a\nconsiderably) | some degree | somewhat/considerably larger sample.\nprimarily | mainly | The article is primarily concerned with the\neffects of pesticides.\nmostly/largely | almost completely (but not The project was largely/mostly successful.\ntotally so)\ndirectly (opposite: indirectly) without anything else | The illness is (in)directly linked to poor\nbeing involved | housing.",
+        "section_id": "A",
+        "title": "Adverbs that compare"
+      },
+      {
+        "content": "There are approximately 20,000 pairs of birds on the island. [around, about]\nThe figure of 17% is roughly equivalent to the decline in population in the north of the country from\n1980 to 2010. [more or less]\nThe phenomenon occurs relatively frequently/infrequently. [often/not often]\nWe eventually obtained the figures we were hoping for, which were precisely the same as those\nfound by Rosenberg (2008). [in the end, after some time; completely and accurately]\nUltimately, we plan to repeat the study using exactly\nCommon Mistake\nthe same number of informants. [finally, after other\nthings have been completed. Exactly is similar to | Eventually means ‘after some time’. Use\nprecisely, but is more often used to refer to numbers] finally or lastly when beginning the last point\nin a discussion. Finally/Lastly, let us consider\nThe team initially failed to establish the cause\nthe impact of tourism on local cultures.\nof the death of the whales. [in the early stages]",
+        "section_id": "B",
+        "title": "Adverbs that relate to numbers or time"
+      },
+      {
+        "content": "Hall’s 1968 book essentially1 differs from his earlier work in that it is explicitly2 critical of the\ngovernment of the time. Generally3 his disapproval of government was only conveyed implicitly4 in\nhis previous works, but here he specifically5 condemns their handling of a number of issues. The\n1968 work is more broadly6 in line with other political commentaries of the period.\n1 referring to its main characteristics; also basically 2 openly 3 usually, also on the whole\n4 not directly, suggested or implied rather than stated; opposite of explicitly\n5 in particular; opposite of generally 6 in general, without considering minor details",
+        "section_id": "C",
+        "title": "Adverbs that relate to how things are stated"
+      },
+      {
+        "content": "merely The medication will merely make the symptoms bearable; it will not cure the disease.\n[exactly and nothing more]\nsimply Note that simply can have different meanings. To put it simply, the risks of this approach\nwould seem to outweigh its advantages. [plainly] The book presents difficult ideas simply, in a way\nappropriate for the non-expert. [easily] The exam results were simply dreadful. [without doubt]\nsolely Certain events are solely confined to our planet. [only, involving nothing else]",
+        "section_id": "D",
+        "title": "Adverbs that restrict or limit"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "comparatively",
+        "font": "SourceSansPro-Bold",
+        "source_context": "comparatively/relatively"
+      },
+      {
+        "expression": "relatively",
+        "font": "SourceSansPro-Bold",
+        "source_context": "comparatively/relatively"
+      },
+      {
+        "expression": "especially",
+        "font": "SourceSansPro-Bold",
+        "source_context": "especially/particularly"
+      },
+      {
+        "expression": "particularly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "especially/particularly"
+      },
+      {
+        "expression": "specially",
+        "font": "SourceSansPro-Bold",
+        "source_context": "specially"
+      },
+      {
+        "expression": "somewhat",
+        "font": "SourceSansPro-Bold",
+        "source_context": "somewhat (opposite:"
+      },
+      {
+        "expression": "considerably",
+        "font": "SourceSansPro-Bold",
+        "source_context": "considerably)"
+      },
+      {
+        "expression": "primarily",
+        "font": "SourceSansPro-Bold",
+        "source_context": "primarily"
+      },
+      {
+        "expression": "mostly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "mostly/largely"
+      },
+      {
+        "expression": "largely",
+        "font": "SourceSansPro-Bold",
+        "source_context": "mostly/largely"
+      },
+      {
+        "expression": "directly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "directly (opposite: indirectly)"
+      },
+      {
+        "expression": "indirectly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "directly (opposite: indirectly)"
+      },
+      {
+        "expression": "in)directly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The illness is (in)directly linked to poor"
+      },
+      {
+        "expression": "approximately",
+        "font": "SourceSansPro-Bold",
+        "source_context": "There are approximately 20,000 pairs of birds on the island. [around, about]"
+      },
+      {
+        "expression": "roughly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The figure of 17% is roughly equivalent to the decline in population in the north of the country from"
+      },
+      {
+        "expression": "frequently",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The phenomenon occurs relatively frequently/infrequently. [often/not often]"
+      },
+      {
+        "expression": "infrequently",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The phenomenon occurs relatively frequently/infrequently. [often/not often]"
+      },
+      {
+        "expression": "eventually",
+        "font": "SourceSansPro-Bold",
+        "source_context": "We eventually obtained the figures we were hoping for, which were precisely the same as those"
+      },
+      {
+        "expression": "precisely",
+        "font": "SourceSansPro-Bold",
+        "source_context": "We eventually obtained the figures we were hoping for, which were precisely the same as those"
+      },
+      {
+        "expression": "Ultimately",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Ultimately, we plan to repeat the study using exactly"
+      },
+      {
+        "expression": "exactly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Ultimately, we plan to repeat the study using exactly"
+      },
+      {
+        "expression": "initially",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The team initially failed to establish the cause"
+      },
+      {
+        "expression": "basically",
+        "font": "SourceSansPro-Bold",
+        "source_context": "1 referring to its main characteristics; also basically"
+      },
+      {
+        "expression": "on the whole",
+        "font": "SourceSansPro-Bold",
+        "source_context": "3 usually, also on the whole"
+      },
+      {
+        "expression": "explicitly",
+        "font": "SourceSansPro-Bold",
+        "source_context": "4 not directly, suggested or implied rather than stated; opposite of explicitly"
+      },
+      {
+        "expression": "generally",
+        "font": "SourceSansPro-Bold",
+        "source_context": "5 in particular; opposite of generally"
+      },
+      {
+        "expression": "merely",
+        "font": "SourceSansPro-Bold",
+        "source_context": "merely The medication will merely make the symptoms bearable; it will not cure the disease."
+      },
+      {
+        "expression": "simply",
+        "font": "SourceSansPro-Bold",
+        "source_context": "simply Note that simply can have different meanings. To put it simply, the risks of this approach"
+      },
+      {
+        "expression": "put it simply",
+        "font": "SourceSansPro-Bold",
+        "source_context": "simply Note that simply can have different meanings. To put it simply, the risks of this approach"
+      },
+      {
+        "expression": "solely",
+        "font": "SourceSansPro-Bold",
+        "source_context": "solely Certain events are solely confined to our planet. [only, involving nothing else]"
+      }
+    ]
+  },
+  "theory_pages": [
+    20
+  ],
+  "title": "Key adverbs",
+  "topics": [
+    "academic_language",
+    "abstract_concepts"
+  ],
+  "unit_key": "AVU-U005",
+  "unit_number": 5,
+  "unit_role": "core_teaching_unit"
+}

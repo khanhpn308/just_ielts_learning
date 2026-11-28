@@ -1,0 +1,189 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "256fbb2b5d478f196af19af83372b13c61b6572954fde3091a74307a6fb81e74",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:6",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0005"
+  },
+  "applicable_prompts": [
+    "Describe an enjoyable evening you had with your friends",
+    "Describe a party that was held after a special event",
+    "Describe a time when you worked in a group",
+    "A special day out that cost you little money/didn't cost you much",
+    "A time when you organized a happy event successfully",
+    "A time when you got up early"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-06",
+  "group_number": 6,
+  "matched_part2_ids": [
+    {
+      "card_number": 17,
+      "cue_prompt": "Describe an enjoyable evening you had with your friends",
+      "matched_applicable_prompt": "Describe an enjoyable evening you had with your friends",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-017"
+    },
+    {
+      "card_number": 30,
+      "cue_prompt": "Describe a party that was held after a special event.",
+      "matched_applicable_prompt": "Describe a party that was held after a special event",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-030"
+    },
+    {
+      "card_number": 44,
+      "cue_prompt": "Describe a time when you worked in a group",
+      "matched_applicable_prompt": "Describe a time when you worked in a group",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-044"
+    },
+    {
+      "card_number": 55,
+      "cue_prompt": "A special day out that cost you little money/didn't cost you much",
+      "matched_applicable_prompt": "A special day out that cost you little money/didn't cost you much",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-055"
+    },
+    {
+      "card_number": 56,
+      "cue_prompt": "A time when you organized a happy event successfully",
+      "matched_applicable_prompt": "A time when you organized a happy event successfully",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-056"
+    },
+    {
+      "card_number": 65,
+      "cue_prompt": "A time when you got up early",
+      "matched_applicable_prompt": "A time when you got up early",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-065"
+    }
+  ],
+  "pages": [
+    5,
+    6
+  ],
+  "samples": [
+    {
+      "label": "Tổ chức sự kiện từ thiện cùng nhóm bạn - Dậy sớm, Làm việc nhóm",
+      "pages": [
+        6
+      ],
+      "sample_code": "6.1",
+      "sample_transcript": "I’m going to talk about a time when I successfully organized a happy event. Last month, my friends and I organized a small charity fair to raise money for poor children. Because we had a lot to prepare, I had to get up early at 5 AM that day. I worked in a group with four other classmates. We decorated the booths, sold handmade food, and played music. Working in a team was great because everyone was very cooperative and helpful. The event was a huge success. We raised a lot of money and saw many happy smiles from the children. I felt a great sense of accomplishment. It was an unforgettable day because we did something meaningful together as a team.",
+      "vocabulary": [
+        {
+          "expression": "Get up early",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Thức dậy sớm",
+          "pages": [
+            6
+          ],
+          "pos": "v",
+          "sample_code": "6.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Cooperative",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Có tinh thần hợp tác",
+          "pages": [
+            6
+          ],
+          "pos": "adj",
+          "sample_code": "6.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Accomplishment",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Thành tựu, cảm giác hoàn thành tốt",
+          "pages": [
+            6
+          ],
+          "pos": "n",
+          "sample_code": "6.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Unforgettable",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Không thể nào quên",
+          "pages": [
+            6
+          ],
+          "pos": "adj",
+          "sample_code": "6.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 122
+    },
+    {
+      "label": "Bữa tiệc tốt nghiệp/Đi chơi tối - Ít tiền, vui vẻ",
+      "pages": [
+        6
+      ],
+      "sample_code": "6.2",
+      "sample_transcript": "I would like to tell you about an enjoyable evening I had with my friends. It was a small party we held right after our university graduation ceremony. Since we were just students, we wanted a special day out that didn't cost much money. Instead of going to an expensive restaurant, we bought some snacks and drinks and had a picnic in a local park. We sat on the grass, listened to music, and talked about our future plans. The atmosphere was incredibly cozy and relaxing. Even though we spent very little money, the party was fantastic. I remember it so clearly because it was a meaningful milestone. It showed me that you don't need a luxurious party to be happy; good company is all that matters to create lasting memories.",
+      "vocabulary": [
+        {
+          "expression": "Cozy",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Ấm cúng",
+          "pages": [
+            6
+          ],
+          "pos": "adj",
+          "sample_code": "6.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Meaningful",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Đầy ý nghĩa",
+          "pages": [
+            6
+          ],
+          "pos": "adj",
+          "sample_code": "6.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Luxurious",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Xa xỉ, đắt tiền",
+          "pages": [
+            6
+          ],
+          "pos": "adj",
+          "sample_code": "6.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Lasting memories",
+          "group_id": "SP-NB26PAIR-GRP-06",
+          "meaning_vi": "Những kỷ niệm khó phai",
+          "pages": [
+            6
+          ],
+          "pos": "n",
+          "sample_code": "6.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 131
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "SỰ KIỆN & HOẠT ĐỘNG TẬP THỂ"
+}

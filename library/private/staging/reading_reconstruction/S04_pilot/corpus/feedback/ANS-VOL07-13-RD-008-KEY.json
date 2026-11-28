@@ -1,0 +1,36 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "72e44c8208b95018722f6b1f738b415983e4130a45808cdcaee246844c624d7b",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 5983, 1605, 6153], \"native_chars\": [180, 184], \"page\": 42}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "acceptable_alternates": [],
+  "answer_id": "ANS-VOL07-13-RD-008-KEY",
+  "case_sensitive": false,
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED",
+      "SINGLE_SOURCE_UNVERIFIED_KEY"
+    ]
+  },
+  "question_id": "Q-VOL07-13-RD-008",
+  "source_key_ref": "[{\"box\": [1176, 5983, 1605, 6153], \"native_chars\": [180, 184], \"page\": 42}]",
+  "target_value": "bees"
+}

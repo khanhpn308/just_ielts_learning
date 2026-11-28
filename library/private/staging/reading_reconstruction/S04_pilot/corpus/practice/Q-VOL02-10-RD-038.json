@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "82372dc64a0f836d64c63e2df6203c9b1fa2b95b483805067d68b5a1bda0f6a2",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [737, 5108, 7740, 5375], \"page\": 140}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-10-RD03-G04",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL02-10-RD03",
+  "prompt_text": "an example of the kind of information Passed by whales to each other",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-10-RD-038",
+  "question_number": 38,
+  "question_type": "matching-information"
+}

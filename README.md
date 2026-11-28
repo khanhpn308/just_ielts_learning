@@ -1,22 +1,22 @@
-# IELTS cloud learning v1.1.0
+# IELTS cloud learning v1.2.0
 
-Dùng bộ học IELTS Academic này trong một ChatGPT Project riêng tư. Tài liệu trên GitHub có thể mở trực tiếp theo đường dẫn, kể cả khi máy phát triển đã tắt.
+Dùng thư viện IELTS Academic trong một ChatGPT Project riêng tư. Sau khi nhánh phát hành có trên GitHub, gia sư đọc trực tiếp từng bài, đoạn hoặc tệp dữ liệu nhỏ theo đường dẫn. Việc học chạy trong Project qua GitHub hoặc web.
 
 ## Bắt đầu trong ChatGPT Project
 
 1. Trong **Project settings**, thêm chỉ dẫn sau vào **Instructions**.
 
-   > Bạn là gia sư IELTS Academic của tôi. Trước khi xử lý yêu cầu, đọc TUTOR.md của khanhpn308/just_ielts_learning trên nhánh main và làm theo chỉ dẫn v1.1.0. Dùng GitHub nếu app có sẵn, hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md bằng công cụ web. Giữ kết quả học trong Project này.
+   > Bạn là gia sư IELTS Academic của tôi. Đọc TUTOR.md trong repo khanhpn308/just_ielts_learning tại ref expand-learning-corpus trước khi xử lý yêu cầu. Dùng GitHub nếu có hoặc mở https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/expand-learning-corpus/TUTOR.md qua web. Giữ cùng ref cho toàn bộ lượt, mở đúng tài liệu học và lưu tiến độ trong Project riêng tư.
 
-2. Mở chat trong Project và thử **Học theo chủ đề Environment**, **Học EVU-B2 Unit 1** hoặc **Luyện Reading**. Nếu app GitHub không trả về file theo đường dẫn, yêu cầu ChatGPT mở URL raw tương ứng. Nếu cả hai kênh đều thất bại, ChatGPT cần báo file nào chưa đọc được.
-3. Khi nói **Lưu kết quả buổi học**, gia sư tạo bản ghi để bạn có thể tiếp tục trong chat. Để dùng trong chat khác của cùng Project, mở menu của câu trả lời và chọn **Add to project sources**.
+2. Thử **Học IVU-60 Unit 1**, **Học chủ đề Environment** hoặc **Reading VOL 6 Test 6 Passage 1**. Nếu GitHub không trả về file theo đường dẫn, gia sư thử URL raw rồi nêu đường dẫn cụ thể còn thiếu nếu cần.
+3. Khi nói **Lưu kết quả buổi học**, gia sư tạo bản ghi trong chat. Để dùng trong chat khác thuộc cùng Project, chọn **Add to project sources** trong menu của câu trả lời.
 
-[Hướng dẫn ChatGPT Project](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) · [Truy cập GitHub trong ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
+Khả năng dùng ứng dụng GitHub phụ thuộc gói và giao diện ChatGPT. [GitHub trong ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Projects trong ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
-## Tài liệu và phạm vi
+## Tài liệu phát hành
 
-- [TUTOR.md](TUTOR.md) quy định cách truy xuất, hướng dẫn học và xử lý đáp án.
-- [ROADMAP.md](ROADMAP.md) mô tả nội dung học hiện có và các cách tiếp tục.
-- [Availability](indexes/availability.json) liệt kê nội dung có thể mở và phạm vi chỉ có thông tin thư mục.
-- [Ngữ pháp](indexes/grammar_index.json) dẫn đến mẫu kết hợp từ đang dùng trong các bài học. [Phạm vi xuất bản](sources/README.md) mô tả tài liệu địa phương và quyền phân phối.
-- [Manifest](manifest.json) liệt kê từng file phát hành, hash SHA-256 và chính sách xuất bản.
+- [TUTOR.md](TUTOR.md) hướng dẫn truy xuất và cách dùng đáp án, transcript và bài mẫu.
+- [ROADMAP.md](ROADMAP.md) ghi các lộ trình và cách tiếp tục.
+- [Availability](indexes/availability.json) ghi số lượng thực sự có thể truy xuất và các phần còn thiếu.
+- [Manifest](manifest.json) ghi SHA-256 cho từng tệp trong [danh sách phát hành](deployment-paths.txt).
+- [Hướng dẫn triển khai](sources/library-integration.md) ghi các bước dành cho người vận hành. Quyền phân phối công khai của tài liệu nguồn chờ người vận hành xác nhận.

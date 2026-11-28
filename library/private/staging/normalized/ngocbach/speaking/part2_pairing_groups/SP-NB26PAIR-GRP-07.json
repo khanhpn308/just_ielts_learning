@@ -1,0 +1,197 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ec795e0537a3f4f26c016b2c00dd25996103c2f8d1bbfb71a7de1c5538f4eaae",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:7",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0006"
+  },
+  "applicable_prompts": [
+    "Describe a course that impressed you a lot",
+    "Describe a new skill you learned when you were a child",
+    "Describe a story/book with animals in it",
+    "Describe an advertisement with a famous person in it",
+    "Describe a challenging technological problem you faced",
+    "Describe an interesting video",
+    "A thing you did to learn another language"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-07",
+  "group_number": 7,
+  "matched_part2_ids": [
+    {
+      "card_number": 7,
+      "cue_prompt": "Describe a course that impressed you a lot",
+      "matched_applicable_prompt": "Describe a course that impressed you a lot",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-007"
+    },
+    {
+      "card_number": 10,
+      "cue_prompt": "Describe a new skill you learned when you were a child",
+      "matched_applicable_prompt": "Describe a new skill you learned when you were a child",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-010"
+    },
+    {
+      "card_number": 36,
+      "cue_prompt": "Describe a story/book with animals in it",
+      "matched_applicable_prompt": "Describe a story/book with animals in it",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-036"
+    },
+    {
+      "card_number": 37,
+      "cue_prompt": "Describe an advertisement with a famous person in it",
+      "matched_applicable_prompt": "Describe an advertisement with a famous person in it",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-037"
+    },
+    {
+      "card_number": 39,
+      "cue_prompt": "Describe a challenging technological problem you faced",
+      "matched_applicable_prompt": "Describe a challenging technological problem you faced",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-039"
+    },
+    {
+      "card_number": 47,
+      "cue_prompt": "Describe an interesting video",
+      "matched_applicable_prompt": "Describe an interesting video",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-047"
+    },
+    {
+      "card_number": 58,
+      "cue_prompt": "A thing you did to learn another language",
+      "matched_applicable_prompt": "A thing you did to learn another language",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-058"
+    }
+  ],
+  "pages": [
+    6,
+    7
+  ],
+  "samples": [
+    {
+      "label": "Khóa học ngoại ngữ online - Học ngôn ngữ, Vấn đề công nghệ",
+      "pages": [
+        7
+      ],
+      "sample_code": "7.1",
+      "sample_transcript": "I want to talk about an online English course that impressed me a lot. I have been trying to learn another language for years, but it was always difficult. Last month, I found this course on the internet. The lessons were very interactive and fun. When I was a child, I learned how to draw, and this course used a lot of drawings and pictures to teach vocabulary, which reminded me of my childhood. During the course, I had to face a challenging technological problem when my microphone didn't work. However, the support team helped me fix it quickly. This course really helped me improve my speaking skills. I feel very confident now. It was a highly effective way to learn, and it made studying a new language a very enjoyable experience.",
+      "vocabulary": [
+        {
+          "expression": "Interactive",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Có tính tương tác",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Confident",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Tự tin",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Effective",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Hiệu quả",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Enjoyable",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Thú vị, vui vẻ",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 132
+    },
+    {
+      "label": "Xem video/Quảng cáo về động vật hoang dã",
+      "pages": [
+        7
+      ],
+      "sample_code": "7.2",
+      "sample_transcript": "I am going to describe a very interesting video I watched recently on YouTube. It was actually a creative advertisement for a wildlife protection campaign. The video featured a famous singer and a lot of wild animals like lions and elephants. The story in the video was about an injured elephant being rescued by humans. The famous singer was narrating the story with a very emotional voice. I watched it because it popped up on my screen, but it completely caught my attention. I think the video was brilliant because it used a celebrity to spread a positive message about protecting nature. It was both entertaining and educational. Watching it made me feel very moved and inspired me to care more about animal welfare.",
+      "vocabulary": [
+        {
+          "expression": "Brilliant",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Xuất sắc, thông minh",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Entertaining",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Mang tính giải trí",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Educational",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Mang tính giáo dục",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Moved",
+          "group_id": "SP-NB26PAIR-GRP-07",
+          "meaning_vi": "Cảm động",
+          "pages": [
+            7
+          ],
+          "pos": "adj",
+          "sample_code": "7.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 124
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "TRUYỀN THÔNG, CÔNG NGHỆ & HỌC TẬP"
+}

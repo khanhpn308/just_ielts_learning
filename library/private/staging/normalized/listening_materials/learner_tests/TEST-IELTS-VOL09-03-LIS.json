@@ -1,0 +1,674 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL09-03-FULL",
+      "duration_sec": 1705.966,
+      "file_path": "private/raw/VOL 9/listening/audio/TEST 3.mp4",
+      "format": "mov",
+      "section_number": null,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": "AUDIO-VOL09-03-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 8,
+          "group_id": "QG-VOL09-03-LS-G01",
+          "instruction_text": "Questions 1–8 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL09-03-LS-G02",
+          "instruction_text": "Questions 9–10 Complete the notes below. Write ONE WORD AND/ OR NUMBERS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 9,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a friends",
+            "B": "relative",
+            "C": "colleagues"
+          },
+          "prompt_text": "1 The man wants to visit the centre with",
+          "question_id": "Q-VOL09-03-LS-001",
+          "question_number": 1,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "18 people.",
+            "B": "20 people.",
+            "C": "38 people."
+          },
+          "prompt_text": "2 1 The centre has enough accommodation for",
+          "question_id": "Q-VOL09-03-LS-002",
+          "question_number": 2,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "unavailable.",
+            "B": "flooded.",
+            "C": "booked."
+          },
+          "prompt_text": "3 2 The meeting room is currently",
+          "question_id": "Q-VOL09-03-LS-003",
+          "question_number": 3,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "use the centre’s kitchen.",
+            "B": "have meals cooked for them.",
+            "C": "eat at restaurants outside."
+          },
+          "prompt_text": "4 3 Visitors must tell the centre in advance if they want to",
+          "question_id": "Q-VOL09-03-LS-004",
+          "question_number": 4,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "get information about organic farming.",
+            "B": "help to feed the animals.",
+            "C": "watch a tractor demonstration."
+          },
+          "prompt_text": "5 4 All visitors on the of the farm can",
+          "question_id": "Q-VOL09-03-LS-005",
+          "question_number": 5,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "learn to use map.",
+            "B": "find their own food.",
+            "C": "run through woodland."
+          },
+          "prompt_text": "6 5 On the survival course, people have to",
+          "question_id": "Q-VOL09-03-LS-006",
+          "question_number": 6,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Exmoor National Park.",
+            "B": "the beach.",
+            "C": "a cycling rout."
+          },
+          "prompt_text": "7 6 From the centre, it is easy to walk to",
+          "question_id": "Q-VOL09-03-LS-007",
+          "question_number": 7,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "cinema.",
+            "B": "theatre.",
+            "C": "museum."
+          },
+          "prompt_text": "8 7 If the weather is bad visitors can go to a",
+          "question_id": "Q-VOL09-03-LS-008",
+          "question_number": 8,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Rd 9______________",
+          "question_id": "Q-VOL09-03-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "near Sherbone 10______________",
+          "question_id": "Q-VOL09-03-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL09-03-LS01",
+      "section_number": 1,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 9 Test 3 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-03-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL09-03-LS-G03",
+          "instruction_text": "Questions 11–16 Complete the table below. Write NO MORE THAN THREE WORDS AND/ OR A NUMBER for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL09-03-LS-G04",
+          "instruction_text": "Questions 17–20 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "______________",
+          "options": null,
+          "prompt_text": "11 ______________ tiring",
+          "question_id": "Q-VOL09-03-LS-011",
+          "question_number": 11,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "______________",
+          "options": null,
+          "prompt_text": "12 ______________ Office work",
+          "question_id": "Q-VOL09-03-LS-012",
+          "question_number": 12,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "______________",
+          "options": null,
+          "prompt_text": "13 ______________ choose a 14______________",
+          "question_id": "Q-VOL09-03-LS-013",
+          "question_number": 13,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": null,
+          "prompt_text": "choose a 14______________",
+          "question_id": "Q-VOL09-03-LS-014",
+          "question_number": 14,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "______________",
+          "options": null,
+          "prompt_text": "15 ______________ rude customers",
+          "question_id": "Q-VOL09-03-LS-015",
+          "question_number": 15,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "______________",
+          "options": null,
+          "prompt_text": "16 ______________",
+          "question_id": "Q-VOL09-03-LS-016",
+          "question_number": 16,
+          "question_type": "table-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "from a college friend.",
+            "B": "on the computer.",
+            "C": "from a student job centre."
+          },
+          "prompt_text": "17 Peter learned about the job",
+          "question_id": "Q-VOL09-03-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "easy.",
+            "B": "challenging.",
+            "C": "unusual."
+          },
+          "prompt_text": "18 Peter mainly enjoyed the job because it was",
+          "question_id": "Q-VOL09-03-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "learning about the environment.",
+            "B": "working with children.",
+            "C": "caring for the animals."
+          },
+          "prompt_text": "19 The job’s most interesting aspect was",
+          "question_id": "Q-VOL09-03-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "won’t take a job.",
+            "B": "will work at the zoo.",
+            "C": "will work elsewhere."
+          },
+          "prompt_text": "20 Peter has decided that next vacation he",
+          "question_id": "Q-VOL09-03-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-03-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 9 Test 3 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-03-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL09-03-LS-G05",
+          "instruction_text": "Questions 21–26 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL09-03-LS-G06",
+          "instruction_text": "Questions 27–30 What disadvantage do the speakers identify for each of the following textbooks? Choose FOUR correct answers, A-G, next to questions 27-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "too expensive"
+            },
+            {
+              "label": "B",
+              "text": "too limited"
+            },
+            {
+              "label": "C",
+              "text": "prejudiced"
+            },
+            {
+              "label": "D",
+              "text": "unrealistic"
+            },
+            {
+              "label": "E",
+              "text": "out of date"
+            },
+            {
+              "label": "F",
+              "text": "too detailed"
+            },
+            {
+              "label": "G",
+              "text": "unavailable"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a new job.",
+            "B": "a qualification.",
+            "C": "a promotion."
+          },
+          "prompt_text": "21 Ed is giving the voice coaching workshop in order to get",
+          "question_id": "Q-VOL09-03-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "should be illustrated visually.",
+            "B": "has to be explained in detail.",
+            "C": "is not particularly important."
+          },
+          "prompt_text": "22 According to Fiona, the seating pattern that Ed chooses",
+          "question_id": "Q-VOL09-03-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "may feel uncomfortable.",
+            "B": "like to make group contact.",
+            "C": "must focus on themselves."
+          },
+          "prompt_text": "23 Fiona and Ed agree that in the first activity, the students",
+          "question_id": "Q-VOL09-03-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "insist which students work together.",
+            "B": "tell students to prepare a speech.",
+            "C": "include a focus on breath control."
+          },
+          "prompt_text": "24 Fiona and Ed agree that in the second activity, Ed should",
+          "question_id": "Q-VOL09-03-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It could be outside or inside.",
+            "B": "It is best to go to somewhere like a park.",
+            "C": "It is useful for getting actors to shout."
+          },
+          "prompt_text": "25 What does Fiona suggest about working in a big space?",
+          "question_id": "Q-VOL09-03-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "It should include more classical texts.",
+            "B": "It needs to focus on a single emotion.",
+            "C": "It has to cover a wider range."
+          },
+          "prompt_text": "26 What does Fiona think of Ed's selection of texts?",
+          "question_id": "Q-VOL09-03-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "too expensive",
+            "B": "too limited",
+            "C": "hoose FOUR correct answers, A-G, next to questions 27-30.",
+            "D": "isadvantages"
+          },
+          "prompt_text": "27 What disadvantage do the speakers identify for each of the following textbooks?",
+          "question_id": "Q-VOL09-03-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "A": "too expensive",
+            "B": "too limited",
+            "C": "prejudiced",
+            "D": "unrealistic",
+            "E": "out of date",
+            "F": "too detailed",
+            "G": "unavailable"
+          },
+          "prompt_text": "Improve Your Accent 28___________",
+          "question_id": "Q-VOL09-03-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "A": "too expensive",
+            "B": "too limited",
+            "C": "prejudiced",
+            "D": "unrealistic",
+            "E": "out of date",
+            "F": "too detailed",
+            "G": "unavailable"
+          },
+          "prompt_text": "Actors' Handbook 29___________",
+          "question_id": "Q-VOL09-03-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "A": "too expensive",
+            "B": "too limited",
+            "C": "prejudiced",
+            "D": "unrealistic",
+            "E": "out of date",
+            "F": "too detailed",
+            "G": "unavailable"
+          },
+          "prompt_text": "Confident Voice Delivery 30___________",
+          "question_id": "Q-VOL09-03-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL09-03-LS03",
+      "section_number": 3,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 9 Test 3 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL09-03-FULL",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL09-03-LS-G07",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• the product's 31___________ (could they attract harmful bacteria?)",
+          "question_id": "Q-VOL09-03-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• how products are 32___________and distributed",
+          "question_id": "Q-VOL09-03-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• supermarkets (e.g. changes in 33___________ affecting the condition of frozen food",
+          "question_id": "Q-VOL09-03-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• e.g. dislike of additives → growth of the 34___________ food market in Australia",
+          "question_id": "Q-VOL09-03-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• supermarkets may use price or 35___________ as their selling strategy (but the main concern is profitability)",
+          "question_id": "Q-VOL09-03-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• now the main source of 36___________for many",
+          "question_id": "Q-VOL09-03-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "concern for 37___________",
+          "question_id": "Q-VOL09-03-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "news is now a form of 38___________ which can mislead the public",
+          "question_id": "Q-VOL09-03-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• few programmes deal with food safety or 39___________",
+          "question_id": "Q-VOL09-03-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "Importance of education: as with benefits of exercise, many children can influence their 40___________",
+          "question_id": "Q-VOL09-03-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL09-03-LS04",
+      "section_number": 4,
+      "section_practice_mode": "partial_listening_practice_no_key",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 9 Test 3 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL09-03-LIS",
+  "test_number": 3,
+  "title": "IELTS VOL 9 Listening Test 3",
+  "track": "academic",
+  "volume": "VOL 9"
+}

@@ -1,0 +1,74 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b1a2cc7af9a17de6c15b8b46adc5296ada208b2522b745c00097e0f6cf0aefad",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [677, 1681, 7718, 2792], \"page\": 32}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 32,
+  "group_id": "QG-VOL03-03-RD03-G01",
+  "instruction_text": "Question 27 – 32\nReading Passage 3 has seven paragraphs, A-G.\nChoose the correct heading for paragraphs A-F from the list of headings below.\nWrite the correct number, i-ix, in boxes 27-32 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL03-03-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "Action already taken by the United Nations"
+    },
+    {
+      "label": "ii",
+      "text": "Marketing the hydrogen car"
+    },
+    {
+      "label": "iii",
+      "text": "Making the new technology available worldwide"
+    },
+    {
+      "label": "iv",
+      "text": "Some negative predictions from one group of experts"
+    },
+    {
+      "label": "v",
+      "text": "How the new vehicle technology works"
+    },
+    {
+      "label": "vi",
+      "text": "The history of fuel-cell technology"
+    },
+    {
+      "label": "vii",
+      "text": "A holistic view of climate change"
+    },
+    {
+      "label": "viii",
+      "text": "Locating the essential ingredient"
+    },
+    {
+      "label": "ix",
+      "text": "Sustaining car manufacture"
+    }
+  ],
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

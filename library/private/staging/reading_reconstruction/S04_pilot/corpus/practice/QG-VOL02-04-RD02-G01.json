@@ -1,0 +1,74 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e0b9b130fe3b2000e07848e0b9aee8e18ad6039b88eb969a6b6f3905a9f930f9",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1530, 1821, 7672, 3048], \"page\": 69}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 20,
+  "group_id": "QG-VOL02-04-RD02-G01",
+  "instruction_text": "Questions 14-20\nReading Passage 2 has seven paragraphs, A-G.\nChoose the correct heading for each paragraph from the list of headings below.\nWrite the correct number, i-ix, in boxes 14 -— 20 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL02-04-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "Propositions that needed further investigation"
+    },
+    {
+      "label": "ii",
+      "text": "The most valuable instrument ever made"
+    },
+    {
+      "label": "iii",
+      "text": "An unrepeated mix of professional and environmental circumstances"
+    },
+    {
+      "label": "iv",
+      "text": "Aremarkable woodworking technique"
+    },
+    {
+      "label": "v",
+      "text": "Anongoing debate"
+    },
+    {
+      "label": "vi",
+      "text": "Choosing the materials for different parts of a violin"
+    },
+    {
+      "label": "vii",
+      "text": "Disproving some hypotheses"
+    },
+    {
+      "label": "viii",
+      "text": "A well-known source of suitable wood"
+    },
+    {
+      "label": "ix",
+      "text": "Evidence of some exceptional environmental conditions"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

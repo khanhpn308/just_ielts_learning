@@ -1,0 +1,878 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-ADV/EVU-ADV-U098.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    212,
+    277
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    205
+  ],
+  "exercises": [
+    {
+      "content": "1  I lost my way at the big intersection just south of the city.\n2  Why are there always so many shopping trolleys left in the car park?\n3  Cross the road at the pedestrian crossing, then turn left.\n4  You can’t drive any further; you’ll have to back up, the street is very narrow.\n5  You’ll see the petrol station just after the flyover on the A34.\n6  Once you get on to the Interstate, it will only take you two hours to get there.\n7  The office is kitty-corner to the Chinese restaurant.\n8  There’s a creek at the end of the trail. It’s about three miles from here.",
+      "exercise_id": "EX-EVU-ADV-U098-98.1",
+      "exercise_number": "98.1",
+      "hidden_key": true,
+      "instructions": "Who do you think is most likely to be speaking, an American or a British person? What would someone who speaks the other variety probably have said instead?",
+      "physical_page": 205,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U098",
+      "visual_dependency": false
+    },
+    {
+      "content": "1  dumpster a  skillet\n2  ground b  tap\n3  frying pan c  stove\n4  cooker d  earth\n5  faucet e  skip",
+      "exercise_id": "EX-EVU-ADV-U098-98.2",
+      "exercise_number": "98.2",
+      "hidden_key": true,
+      "instructions": "Match the words on the left with their equivalent on the right, and write US for American English and UK for British English in the boxes.",
+      "physical_page": 205,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U098",
+      "visual_dependency": false
+    },
+    {
+      "content": "1  Who do you think is more likely to get homesick, a fresher or a junior?\n2  Does a primary school teacher teach at more or less the same level as an elementary school\nteacher or at a different level?\n3  How might calling someone ‘Professor’ in the US mean something different from calling someone\n‘Professor’ in Britain?\n4  Where are you more likely to register for a module, the US or Britain?\n5  What year of study are you in if you are a sophomore?\n6  If someone says they are majoring in psychology, what do they mean?\n7  If an American says they’re going to college next year, does that necessarily mean the same as if a\nBritish person said it?\n8  If someone says they’re a secondary school teacher, are they more likely to be British or American?",
+      "exercise_id": "EX-EVU-ADV-U098-98.3",
+      "exercise_number": "98.3",
+      "hidden_key": true,
+      "instructions": "Answer the questions.",
+      "physical_page": 205,
+      "source_id": "EVU-ADV",
+      "unit_key": "EVU-ADV-U098",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": null,
+  "physical_pages": [
+    204,
+    205
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-ADV",
+  "source_sha256": "217b7fe6b4f32245c9284fbc471689eda35f17ed84845694a37d9a43a87e0b0d",
+  "theory": {
+    "raw_text": "A Streets and roads\nVery few words and expressions are used exclusively in either British or American English, and you\nare likely to hear and read words from both varieties.\nStreet has a wider range of meaning in American English.\nAmerican speaker: Let’s cross the street here; there’s more traffic further down.\nHowever, a British speaker would normally say cross the road, especially in a busy city.\nHere are some more examples of American English words and expressions not used in British English.\nThe British English expressions are given in square brackets.\nGo two blocks down and the car rental office is kitty-corner to the gas station. [diagonally opposite;\ninformal] [petrol station]\nYou should always use the crosswalk to cross the street. [pedestrian crossing/ zebra crossing]\nThere’s a trail that leads down to the creek. [path] [stream, small river]\nTake a left here and you’ll come to the Interstate after about three miles. [turn left] [major motorway in\nthe US connecting different states]\nAfter the intersection, look for a sign saying\n‘International Airport’. [junction]\nI hit a shopping cart in the parking lot when\nI was backing up. [trolley] [car park] [reversing]\nLook for the overpass and then take the next\nexit for downtown Chicago. [flyover, i.e. bridge\nthat carries one road over another]\n\nB Educational terminology\nAmerican British\nMy older brother never went to college. My older brother never went to university. (college in\nBritain usually means a place for specialised education for\npeople over 16)\nWhat courses are you taking next semester? What modules are you taking next semester/term?\nAre you a freshman? Are you a fresher / first year (student)?\nNo, I’m a sophomore. No, I’m (a) second year.\nMost of my friends are juniors. Most of my friends are third years / third year students.\nShe’s majoring in French. She’s doing honours in French. / She’s doing a French\nhonours degree.\nMy professors are all very friendly. (used as a My lecturers are all very friendly. (used as a general term\ngeneral term for university teachers) for university teachers – a professor is a person with the\nhighest academic rank)\nI want to be an elementary school teacher. I want to be a primary school teacher.\nMy years in high school were not very happy. My years in secondary school were not very happy.\n\nC Around the home\nThis cable is the ground (US) / earth (UK). [cable that takes electricity safely into the ground]\nWe need a dumpster (US) / skip (UK) to put all this old stuff in. [large metal container for rubbish]\nThe faucet (US) / tap (UK) in the kitchen never stops dripping!\nI have to cook for five people, so we need a big stove (US) / cooker (UK). [piece of kitchen equipment to\ncook food]\nI fried the fish in a skillet (US) / frying pan (UK).",
+    "register_notes": [
+      "Very few words and expressions are used exclusively in either British or American English, and you",
+      "Street has a wider range of meaning in American English.",
+      "Here are some more examples of American English words and expressions not used in British English.",
+      "The British English expressions are given in square brackets.",
+      "informal] [petrol station]"
+    ],
+    "sections": [
+      {
+        "content": "Very few words and expressions are used exclusively in either British or American English, and you\nare likely to hear and read words from both varieties.\nStreet has a wider range of meaning in American English.\nAmerican speaker: Let’s cross the street here; there’s more traffic further down.\nHowever, a British speaker would normally say cross the road, especially in a busy city.\nHere are some more examples of American English words and expressions not used in British English.\nThe British English expressions are given in square brackets.\nGo two blocks down and the car rental office is kitty-corner to the gas station. [diagonally opposite;\ninformal] [petrol station]\nYou should always use the crosswalk to cross the street. [pedestrian crossing/ zebra crossing]\nThere’s a trail that leads down to the creek. [path] [stream, small river]\nTake a left here and you’ll come to the Interstate after about three miles. [turn left] [major motorway in\nthe US connecting different states]\nAfter the intersection, look for a sign saying\n‘International Airport’. [junction]\nI hit a shopping cart in the parking lot when\nI was backing up. [trolley] [car park] [reversing]\nLook for the overpass and then take the next\nexit for downtown Chicago. [flyover, i.e. bridge\nthat carries one road over another]",
+        "examples": [
+          "are likely to hear and read words from both varieties.",
+          "Street has a wider range of meaning in American English.",
+          "American speaker: Let’s cross the street here; there’s more traffic further down.",
+          "However, a British speaker would normally say cross the road, especially in a busy city.",
+          "Here are some more examples of American English words and expressions not used in British English.",
+          "The British English expressions are given in square brackets."
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "Very few words and expressions are used exclusively in either British or American English, and you",
+          "Street has a wider range of meaning in American English.",
+          "Here are some more examples of American English words and expressions not used in British English.",
+          "The British English expressions are given in square brackets.",
+          "informal] [petrol station]"
+        ],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Streets and roads",
+        "usage_notes": [
+          {
+            "box_type": "Language help",
+            "raw_lines": [
+              "In British English road numbers use the; in",
+              "American English no article is used.",
+              "British English: Take the M4 as far as Newbury,",
+              "then turn off on to the A34 for Oxford.",
+              "American English: Take I-45 north for about",
+              "20 miles, then take 25 west."
+            ],
+            "text": "In British English road numbers use the; in American English no article is used. British English: Take the M4 as far as Newbury, then turn off on to the A34 for Oxford. American English: Take I-45 north for about 20 miles, then take 25 west."
+          }
+        ],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "American speaker: Let’s cross the street here; there’s more traffic further down.",
+            "expression": "street",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "However, a British speaker would normally say cross the road, especially in a busy city.",
+            "expression": "road",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Go two blocks down and the car rental office is kitty-corner to the gas station. [diagonally opposite; informal] [petrol station]",
+            "expression": "kitty-corner",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "diagonally opposite; informal",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "informal"
+            ],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Go two blocks down and the car rental office is kitty-corner to the gas station. [diagonally opposite; informal] [petrol station]",
+            "expression": "gas station",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "petrol station",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "informal"
+            ],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "You should always use the crosswalk to cross the street. [pedestrian crossing/ zebra crossing]",
+            "expression": "crosswalk",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "pedestrian crossing/ zebra crossing",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "There’s a trail that leads down to the creek. [path] [stream, small river]",
+            "expression": "trail",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "path",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "There’s a trail that leads down to the creek. [path] [stream, small river]",
+            "expression": "creek",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "stream, small river",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Take a left here and you’ll come to the Interstate after about three miles. [turn left] [major motorway in the US connecting different states]",
+            "expression": "Take a left",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "turn left",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Take a left here and you’ll come to the Interstate after about three miles. [turn left] [major motorway in the US connecting different states]",
+            "expression": "Interstate",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "major motorway in the US connecting different states",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "After the intersection, look for a sign saying ‘International Airport’. [junction]",
+            "expression": "intersection",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "junction",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I hit a shopping cart in the parking lot when I was backing up. [trolley] [car park] [reversing]",
+            "expression": "cart",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "trolley",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I hit a shopping cart in the parking lot when I was backing up. [trolley] [car park] [reversing]",
+            "expression": "parking lot",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "car park",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I hit a shopping cart in the parking lot when I was backing up. [trolley] [car park] [reversing]",
+            "expression": "backing up",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "reversing",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Look for the overpass and then take the next exit for downtown Chicago. [flyover, i.e. bridge that carries one road over another]",
+            "expression": "overpass",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "flyover, i.e. bridge that carries one road over another",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "A",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "American British\nMy older brother never went to college. My older brother never went to university. (college in\nBritain usually means a place for specialised education for\npeople over 16)\nWhat courses are you taking next semester? What modules are you taking next semester/term?\nAre you a freshman? Are you a fresher / first year (student)?\nNo, I’m a sophomore. No, I’m (a) second year.\nMost of my friends are juniors. Most of my friends are third years / third year students.\nShe’s majoring in French. She’s doing honours in French. / She’s doing a French\nhonours degree.\nMy professors are all very friendly. (used as a My lecturers are all very friendly. (used as a general term\ngeneral term for university teachers) for university teachers – a professor is a person with the\nhighest academic rank)\nI want to be an elementary school teacher. I want to be a primary school teacher.\nMy years in high school were not very happy. My years in secondary school were not very happy.",
+        "examples": [
+          "What courses are you taking next semester? What modules are you taking next semester/term?",
+          "Are you a freshman? Are you a fresher / first year (student)?",
+          "No, I’m a sophomore. No, I’m (a) second year.",
+          "Most of my friends are juniors. Most of my friends are third years / third year students.",
+          "I want to be an elementary school teacher. I want to be a primary school teacher.",
+          "My years in high school were not very happy. My years in secondary school were not very happy."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "Educational terminology",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "American My older brother never went to college.",
+            "expression": "American",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "American My older brother never went to college.",
+            "expression": "college",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "British My older brother never went to university. (college in",
+            "expression": "British",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "British My older brother never went to university. (college in",
+            "expression": "university",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "What courses are you taking next semester?",
+            "expression": "courses",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Are you a freshman?",
+            "expression": "freshman",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "No, I’m a sophomore.",
+            "expression": "sophomore",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Most of my friends are juniors.",
+            "expression": "juniors",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "She’s majoring in French.",
+            "expression": "majoring",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "What modules are you taking next semester/term?",
+            "expression": "modules",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Are you a fresher / first year (student)?",
+            "expression": "fresher / first year (student)",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "No, I’m (a) second year.",
+            "expression": "second year",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "Most of my friends are third years / third year students.",
+            "expression": "third years / third year students",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "She’s doing honours in French. / She’s doing a French",
+            "expression": "doing honours",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "honours degree.",
+            "expression": "honours",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "My professors are all very friendly. (used as a My lecturers are all very friendly. (used as a general term",
+            "expression": "professors",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "My professors are all very friendly. (used as a My lecturers are all very friendly. (used as a general term",
+            "expression": "lecturers",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "for university teachers – a professor is a person with the",
+            "expression": "professor",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I want to be an elementary school teacher.",
+            "expression": "elementary",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "My years in high school were not very happy.",
+            "expression": "high school",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I want to be a primary school teacher.",
+            "expression": "primary",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "My years in secondary school were not very happy.",
+            "expression": "secondary school",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "B",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "This cable is the ground (US) / earth (UK). [cable that takes electricity safely into the ground]\nWe need a dumpster (US) / skip (UK) to put all this old stuff in. [large metal container for rubbish]\nThe faucet (US) / tap (UK) in the kitchen never stops dripping!\nI have to cook for five people, so we need a big stove (US) / cooker (UK). [piece of kitchen equipment to\ncook food]\nI fried the fish in a skillet (US) / frying pan (UK).",
+        "examples": [
+          "The faucet (US) / tap (UK) in the kitchen never stops dripping!",
+          "I fried the fish in a skillet (US) / frying pan (UK)."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Around the home",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "This cable is the ground (US) / earth (UK). [cable that takes electricity safely into the ground]",
+            "expression": "ground",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "This cable is the ground (US) / earth (UK). [cable that takes electricity safely into the ground]",
+            "expression": "earth",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "cable that takes electricity safely into the ground",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "We need a dumpster (US) / skip (UK) to put all this old stuff in. [large metal container for rubbish]",
+            "expression": "dumpster",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "We need a dumpster (US) / skip (UK) to put all this old stuff in. [large metal container for rubbish]",
+            "expression": "skip",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "large metal container for rubbish",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "The faucet (US) / tap (UK) in the kitchen never stops dripping!",
+            "expression": "faucet",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "The faucet (US) / tap (UK) in the kitchen never stops dripping!",
+            "expression": "tap",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I have to cook for five people, so we need a big stove (US) / cooker (UK). [piece of kitchen equipment to cook food]",
+            "expression": "stove",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I have to cook for five people, so we need a big stove (US) / cooker (UK). [piece of kitchen equipment to cook food]",
+            "expression": "cooker",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "piece of kitchen equipment to cook food",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I fried the fish in a skillet (US) / frying pan (UK).",
+            "expression": "skillet",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          },
+          {
+            "example": "I fried the fish in a skillet (US) / frying pan (UK).",
+            "expression": "frying pan",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 204,
+              "section_id": "C",
+              "source_id": "EVU-ADV",
+              "unit_key": "EVU-ADV-U098"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [
+      {
+        "box_type": "Language help",
+        "raw_lines": [
+          "In British English road numbers use the; in",
+          "American English no article is used.",
+          "British English: Take the M4 as far as Newbury,",
+          "then turn off on to the A34 for Oxford.",
+          "American English: Take I-45 north for about",
+          "20 miles, then take 25 west."
+        ],
+        "text": "In British English road numbers use the; in American English no article is used. British English: Take the M4 as far as Newbury, then turn off on to the A34 for Oxford. American English: Take I-45 north for about 20 miles, then take 25 west."
+      }
+    ],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    204
+  ],
+  "title": "Divided by a common language",
+  "topics": [
+    "academic_language",
+    "society_and_global_issues"
+  ],
+  "unit_key": "EVU-ADV-U098",
+  "unit_number": 98,
+  "visual_dependency_notes": []
+}

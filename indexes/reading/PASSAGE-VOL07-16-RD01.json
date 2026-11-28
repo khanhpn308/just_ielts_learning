@@ -1,0 +1,264 @@
+{
+  "passage_id": "PASSAGE-VOL07-16-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-16-RD01.json",
+  "title": "Charles Heaphy and the settlement of New Zealand",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-16-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-001.json",
+          "question_id": "Q-VOL07-16-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-001": "REF-PASSAGE-VOL07-16-RD01-SLOT-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-002.json",
+          "question_id": "Q-VOL07-16-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-002": "REF-PASSAGE-VOL07-16-RD01-SLOT-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-003.json",
+          "question_id": "Q-VOL07-16-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-003": "REF-PASSAGE-VOL07-16-RD01-SLOT-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-004.json",
+          "question_id": "Q-VOL07-16-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-004": "REF-PASSAGE-VOL07-16-RD01-SLOT-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-005.json",
+          "question_id": "Q-VOL07-16-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-005": "REF-PASSAGE-VOL07-16-RD01-SLOT-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-16-RD01-G02.json",
+      "context": "Heaphy's observations of places in New Zealand\nPorirua\n   o Heaphy said the 6…………… of the surrounding hills was of good quality.\n   o He described the land as looking like a 7……………\nManawatu Plains\n   o Heaphy noted that its many 8…………………. could be useful for transport\n   o He said a larger 9…………………..\nwas needed before Manawatu could be settled.\nThe Taranaki region\n   o Heaphy's painting of a 10……………\nwas impressive but inaccurate.\n   o He gave the impression that there were plenty of\n      11………………. for building.\nNew Zealand in general\n   o Heaphy wrote favourably about the excellent 12……………….\nthat New Zealand had.\n   o He implied in his writing that there was not as much 13………\n   o in New Zealand as there was in England.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-006.json",
+          "question_id": "Q-VOL07-16-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-006": "REF-PASSAGE-VOL07-16-RD01-SLOT-006"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-006": {
+              "end": 82,
+              "start": 76,
+              "token": "6……………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-007.json",
+          "question_id": "Q-VOL07-16-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-007": "REF-PASSAGE-VOL07-16-RD01-SLOT-007"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-007": {
+              "end": 180,
+              "start": 174,
+              "token": "7……………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-008.json",
+          "question_id": "Q-VOL07-16-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-008": "REF-PASSAGE-VOL07-16-RD01-SLOT-008"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-008": {
+              "end": 238,
+              "start": 229,
+              "token": "8…………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-009.json",
+          "question_id": "Q-VOL07-16-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-009": "REF-PASSAGE-VOL07-16-RD01-SLOT-009"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-009": {
+              "end": 301,
+              "start": 291,
+              "token": "9………………….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-010.json",
+          "question_id": "Q-VOL07-16-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-010": "REF-PASSAGE-VOL07-16-RD01-SLOT-010"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-010": {
+              "end": 402,
+              "start": 395,
+              "token": "10……………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-011.json",
+          "question_id": "Q-VOL07-16-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-011": "REF-PASSAGE-VOL07-16-RD01-SLOT-011"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-011": {
+              "end": 503,
+              "start": 494,
+              "token": "11………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-012.json",
+          "question_id": "Q-VOL07-16-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-012": "REF-PASSAGE-VOL07-16-RD01-SLOT-012"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-012": {
+              "end": 599,
+              "start": 590,
+              "token": "12………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-16-RD-013.json",
+          "question_id": "Q-VOL07-16-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL07-16-RD-013": "REF-PASSAGE-VOL07-16-RD01-SLOT-013"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-16-RD01-SLOT-013": {
+              "end": 685,
+              "start": 680,
+              "token": "13………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

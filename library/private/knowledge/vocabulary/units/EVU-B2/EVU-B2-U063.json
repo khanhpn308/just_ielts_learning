@@ -1,0 +1,619 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U063.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    134
+  ],
+  "exercises": [
+    {
+      "content": "1 There was a controversial decision. She wrote to the local newspaper to protest. (prompt)\nThe controversial decision prompted her to write to the local newspaper to protest.\n2 I didn’t contact you. I’d lost your phone number. (reason)\n3 I will not sign. This contract is illegal. (grounds)\n4 The government passed a new law. It was in order to control prices. (aim)\n5 She sent everyone flowers. I wonder why? (motives)\n6 The salary was high. She applied for the job. (prompt)",
+      "exercise_id": "EX-EVU-B2-U063-63.1",
+      "exercise_number": "63.1",
+      "hidden_key": true,
+      "instructions": "Make two sentences into one using the ‘reason and purpose’ words in brackets. Look at B opposite if you aren’t sure.",
+      "physical_page": 134,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U063",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 closure of 20 mines → strikes in coal industry\nThe closure of 20 mines sparked (off) strikes in the coal industry.\n2 The announcement of higher taxes → a strong attack from the opposition\n3 The new Act of Parliament → great changes in industry\n4 The failure of the electrical system → the train crash\n5 A violent storm → the wall collapsed\n6 Food shortages → serious riots in several cities\n7 The food shortages → bad economic policies",
+      "exercise_id": "EX-EVU-B2-U063-63.2",
+      "exercise_number": "63.2",
+      "hidden_key": true,
+      "instructions": "Make full sentences using ‘cause and reason’ words from A opposite.",
+      "physical_page": 134,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U063",
+      "visual_dependency": false
+    },
+    {
+      "content": "for\n1 My reasons not joining the club are personal.\n2 The purpose this pedal is to control the speed.\n3 I came here the aim resolving our dispute.\n4 His stupidity has resulted everyone having to do more work.\n5 All this arose one small mistake we made.\n6 It was done a view lowering inflation.\n7 That press article has given rise a lot of criticism.",
+      "exercise_id": "EX-EVU-B2-U063-63.3",
+      "exercise_number": "63.3",
+      "hidden_key": true,
+      "instructions": "Fill in the missing prepositions.",
+      "physical_page": 134,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U063",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 … the road was blocked. There was heavy 2 … everyone got a refund.\nsnow, which caused the road to be blocked.\n3 … the customers got angry. 4 … we had to walk home.",
+      "exercise_id": "EX-EVU-B2-U063-63.4",
+      "exercise_number": "63.4",
+      "hidden_key": true,
+      "instructions": "Use the pictures to describe the causes and results of events in different ways.",
+      "physical_page": 134,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U063",
+      "visual_dependency": true
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
+    ]
+  },
+  "language_functions": [
+    "cause_and_effect"
+  ],
+  "over_to_you": null,
+  "physical_pages": [
+    133,
+    134
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Cause and reason\nYou probably know how to use words like because, since and as to refer to the cause of or reason\nfor something. Here are some other ways to express cause and reason:\nThe collision was due to the icy conditions.\nThe collision was caused by ice on the road.\nThe cause of the collision was ice on the road.\nThe heavy rain caused the river to flood.\nOwing to the icy conditions, the two cars collided.\n\nB Reasons for and purposes of doing things\nHer reason for not going with us was that she had no money. or The reason (why) she didn’t go with\nus was that … (less formal)\nThe following sentences are all fairly formal, and more frequent in written English:\nI wonder what his motives were in sending that email? (purpose)\nI wonder what prompted her to send that message? (reason/cause)\nShe wrote to the press with the aim of exposing the scandal. (purpose)\nI’ve invited you here with a view to resolving our differences. (sounds a bit more indirect than with the\naim of)\nHe refused to answer on the grounds that his lawyer wasn’t there. (reason)\nThe purpose of her visit was to inspect the equipment.\n\nC Results\nMost of these expressions are fairly formal, and more frequent in written English:\nHe did no work. As a result / As a consequence / Consequently, he failed his exams.\nThe result/consequence of all these changes is that no one is happy any more.\nThe examples with consequence/consequently sound more formal than result.\nHis remarks resulted in everyone getting angry. (verb + in)\nThe events had an outcome that no one could have predicted. [result of a process or events, or of\nmeetings, discussions, etc.]\nThe upshot of all these problems was that we had to start again. (less formal than outcome) When the\nelection results were announced, chaos ensued. (very formal)",
+    "register_notes": [
+      "us was that … (less formal)",
+      "The following sentences are all fairly formal, and more frequent in written English:",
+      "Most of these expressions are fairly formal, and more frequent in written English:",
+      "The examples with consequence/consequently sound more formal than result.",
+      "The upshot of all these problems was that we had to start again. (less formal than outcome) When the",
+      "election results were announced, chaos ensued. (very formal)"
+    ],
+    "sections": [
+      {
+        "content": "You probably know how to use words like because, since and as to refer to the cause of or reason\nfor something. Here are some other ways to express cause and reason:\nThe collision was due to the icy conditions.\nThe collision was caused by ice on the road.\nThe cause of the collision was ice on the road.\nThe heavy rain caused the river to flood.\nOwing to the icy conditions, the two cars collided.",
+        "examples": [
+          "The collision was due to the icy conditions.",
+          "The collision was caused by ice on the road.",
+          "The cause of the collision was ice on the road.",
+          "The heavy rain caused the river to flood.",
+          "Owing to the icy conditions, the two cars collided."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Cause and reason",
+        "usage_notes": [
+          {
+            "box_type": "Language help",
+            "raw_lines": [
+              "If you use owing to with a clause, you must follow it with the fact that. In this example, the clause is",
+              "underlined. Owing to the fact that the conditions were icy, the two cars collided. (NOT Owing to the",
+              "conditions were icy, …)",
+              "Here are some other ‘cause’ words and typical contexts. They are all rather formal, and more suitable",
+              "for written use.",
+              "The rise in prices sparked (off) a lot of political protest. (often used for very strong, perhaps violent,",
+              "reactions to events)",
+              "The President’s statement gave rise to / provoked / generated a lot of criticism. (slightly less strong",
+              "than spark (off))",
+              "The new law has brought about / led to great changes in education. (often used for political/social",
+              "change)",
+              "This problem stems from the inflation of recent years. (explaining the direct origins of events and states)",
+              "The court case arose from / out of allegations made in a newspaper. (the allegations started the process",
+              "that led to the court case)"
+            ],
+            "text": "If you use owing to with a clause, you must follow it with the fact that. In this example, the clause is underlined. Owing to the fact that the conditions were icy, the two cars collided. (NOT Owing to the conditions were icy, …) Here are some other ‘cause’ words and typical contexts. They are all rather formal, and more suitable for written use. The rise in prices sparked (off) a lot of political protest. (often used for very strong, perhaps violent, reactions to events) The President’s statement gave rise to/ provoked/ generated a lot of criticism. (slightly less strong than spark (off)) The new law has brought about/ led to great changes in education. (often used for political/social change) This problem stems from the inflation of recent years. (explaining the direct origins of events and states) The court case arose from/ out of allegations made in a newspaper. (the allegations started the process that led to the court case)"
+          }
+        ],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "You probably know how to use words like because, since and as to refer to the cause of or reason for something. Here are some other ways to express cause and reason: The collision was due to the icy conditions.",
+            "expression": "because",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "You probably know how to use words like because, since and as to refer to the cause of or reason for something. Here are some other ways to express cause and reason: The collision was due to the icy conditions.",
+            "expression": "since",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "You probably know how to use words like because, since and as to refer to the cause of or reason for something. Here are some other ways to express cause and reason: The collision was due to the icy conditions.",
+            "expression": "cause",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "You probably know how to use words like because, since and as to refer to the cause of or reason for something. Here are some other ways to express cause and reason: The collision was due to the icy conditions.",
+            "expression": "reason",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "You probably know how to use words like because, since and as to refer to the cause of or reason for something. Here are some other ways to express cause and reason: The collision was due to the icy conditions.",
+            "expression": "due to",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The collision was caused by ice on the road.",
+            "expression": "was caused by",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The cause of the collision was ice on the road.",
+            "expression": "The cause of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The heavy rain caused the river to flood.",
+            "expression": "caused",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "Owing to the icy conditions, the two cars collided.",
+            "expression": "Owing to",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Her reason for not going with us was that she had no money. or The reason (why) she didn’t go with\nus was that … (less formal)\nThe following sentences are all fairly formal, and more frequent in written English:\nI wonder what his motives were in sending that email? (purpose)\nI wonder what prompted her to send that message? (reason/cause)\nShe wrote to the press with the aim of exposing the scandal. (purpose)\nI’ve invited you here with a view to resolving our differences. (sounds a bit more indirect than with the\naim of)\nHe refused to answer on the grounds that his lawyer wasn’t there. (reason)\nThe purpose of her visit was to inspect the equipment.",
+        "examples": [
+          "The purpose of her visit was to inspect the equipment."
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "us was that … (less formal)",
+          "The following sentences are all fairly formal, and more frequent in written English:"
+        ],
+        "section_id": "B",
+        "semantic_distinctions": [
+          "us was that … (less formal)"
+        ],
+        "title": "Reasons for and purposes of doing things",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Her reason for not going with us was that she had no money. or The reason (why) she didn’t go with us was that … (less formal)",
+            "expression": "reason for",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "Her reason for not going with us was that she had no money. or The reason (why) she didn’t go with us was that … (less formal)",
+            "expression": "The reason (why)",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The following sentences are all fairly formal, and more frequent in written English: I wonder what his motives were in sending that email? (purpose)",
+            "expression": "motives",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal",
+              "written"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "I wonder what prompted her to send that message? (reason/cause)",
+            "expression": "prompted",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "She wrote to the press with the aim of exposing the scandal. (purpose)",
+            "expression": "with the aim of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "I’ve invited you here with a view to resolving our differences. (sounds a bit more indirect than with the aim of)",
+            "expression": "with a view to",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "He refused to answer on the grounds that his lawyer wasn’t there. (reason)",
+            "expression": "on the grounds that",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The purpose of her visit was to inspect the equipment.",
+            "expression": "The purpose of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Most of these expressions are fairly formal, and more frequent in written English:\nHe did no work. As a result / As a consequence / Consequently, he failed his exams.\nThe result/consequence of all these changes is that no one is happy any more.\nThe examples with consequence/consequently sound more formal than result.\nHis remarks resulted in everyone getting angry. (verb + in)\nThe events had an outcome that no one could have predicted. [result of a process or events, or of\nmeetings, discussions, etc.]\nThe upshot of all these problems was that we had to start again. (less formal than outcome) When the\nelection results were announced, chaos ensued. (very formal)",
+        "examples": [
+          "He did no work. As a result / As a consequence / Consequently, he failed his exams.",
+          "The result/consequence of all these changes is that no one is happy any more.",
+          "The examples with consequence/consequently sound more formal than result."
+        ],
+        "footnotes": [],
+        "register_notes": [
+          "Most of these expressions are fairly formal, and more frequent in written English:",
+          "The examples with consequence/consequently sound more formal than result.",
+          "The upshot of all these problems was that we had to start again. (less formal than outcome) When the",
+          "election results were announced, chaos ensued. (very formal)"
+        ],
+        "section_id": "C",
+        "semantic_distinctions": [
+          "The examples with consequence/consequently sound more formal than result.",
+          "The upshot of all these problems was that we had to start again. (less formal than outcome) When the"
+        ],
+        "title": "Results",
+        "usage_notes": [],
+        "usage_patterns": [
+          "His remarks resulted in everyone getting angry. (verb + in)"
+        ],
+        "vocabulary_items": [
+          {
+            "example": "Most of these expressions are fairly formal, and more frequent in written English: He did no work. As a result / As a consequence / Consequently, he failed his exams.",
+            "expression": "As a result / As a consequence / Consequently",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal",
+              "written"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The result/consequence of all these changes is that no one is happy any more.",
+            "expression": "result/consequence",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The examples with consequence/consequently sound more formal than result.",
+            "expression": "consequence/consequently",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The examples with consequence/consequently sound more formal than result.",
+            "expression": "result",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "His remarks resulted in everyone getting angry. (verb + in)",
+            "expression": "resulted in",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The events had an outcome that no one could have predicted. [result of a process or events, or of meetings, discussions, etc.]",
+            "expression": "outcome",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "result of a process or events, or of meetings, discussions, etc.",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The upshot of all these problems was that we had to start again. (less formal than outcome) When the election results were announced, chaos ensued. (very formal)",
+            "expression": "upshot",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          },
+          {
+            "example": "The upshot of all these problems was that we had to start again. (less formal than outcome) When the election results were announced, chaos ensued. (very formal)",
+            "expression": "ensued",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [
+              "formal"
+            ],
+            "source_locator": {
+              "physical_page": 133,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U063"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [
+      "us was that … (less formal)",
+      "The examples with consequence/consequently sound more formal than result.",
+      "The upshot of all these problems was that we had to start again. (less formal than outcome) When the"
+    ],
+    "usage_notes": [
+      {
+        "box_type": "Language help",
+        "raw_lines": [
+          "If you use owing to with a clause, you must follow it with the fact that. In this example, the clause is",
+          "underlined. Owing to the fact that the conditions were icy, the two cars collided. (NOT Owing to the",
+          "conditions were icy, …)",
+          "Here are some other ‘cause’ words and typical contexts. They are all rather formal, and more suitable",
+          "for written use.",
+          "The rise in prices sparked (off) a lot of political protest. (often used for very strong, perhaps violent,",
+          "reactions to events)",
+          "The President’s statement gave rise to / provoked / generated a lot of criticism. (slightly less strong",
+          "than spark (off))",
+          "The new law has brought about / led to great changes in education. (often used for political/social",
+          "change)",
+          "This problem stems from the inflation of recent years. (explaining the direct origins of events and states)",
+          "The court case arose from / out of allegations made in a newspaper. (the allegations started the process",
+          "that led to the court case)"
+        ],
+        "text": "If you use owing to with a clause, you must follow it with the fact that. In this example, the clause is underlined. Owing to the fact that the conditions were icy, the two cars collided. (NOT Owing to the conditions were icy, …) Here are some other ‘cause’ words and typical contexts. They are all rather formal, and more suitable for written use. The rise in prices sparked (off) a lot of political protest. (often used for very strong, perhaps violent, reactions to events) The President’s statement gave rise to/ provoked/ generated a lot of criticism. (slightly less strong than spark (off)) The new law has brought about/ led to great changes in education. (often used for political/social change) This problem stems from the inflation of recent years. (explaining the direct origins of events and states) The court case arose from/ out of allegations made in a newspaper. (the allegations started the process that led to the court case)"
+      }
+    ],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    133
+  ],
+  "title": "Cause, reason, purpose and result",
+  "topics": [
+    "media_and_communication",
+    "transport_and_travel"
+  ],
+  "unit_key": "EVU-B2-U063",
+  "unit_number": 63,
+  "visual_dependency_notes": [
+    "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ]
+}

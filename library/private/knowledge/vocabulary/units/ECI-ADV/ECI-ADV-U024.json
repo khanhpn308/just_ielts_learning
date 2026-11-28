@@ -1,0 +1,1630 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U024.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: leisure and lifestyle",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-001",
+      "collocation_type": "adjective + noun",
+      "expression": "anti-aging properties",
+      "grammar_pattern": "adj + n",
+      "headword": "age-old",
+      "index_pdf_page": 164,
+      "normalized_expression": "anti-aging properties",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "EcoCream has anti-aging Tressy Products properties."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-002",
+      "collocation_type": "adjective + noun",
+      "expression": "formal attire",
+      "grammar_pattern": "adj + n",
+      "headword": "attention",
+      "index_pdf_page": 165,
+      "normalized_expression": "formal attire",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-003",
+      "collocation_type": "collocational phrase",
+      "expression": "back in fashion",
+      "grammar_pattern": "multiword phrase",
+      "headword": "back",
+      "index_pdf_page": 165,
+      "normalized_expression": "back in fashion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, I must admit I’ve worn some excruciatingly uncomfortable shoes in the past, so I’m happy to report that flat shoes are definitely back in fashion!"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-004",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "exclusive beauty salon",
+      "grammar_pattern": "adj + np",
+      "headword": "bear",
+      "index_pdf_page": 165,
+      "normalized_expression": "exclusive beauty salon",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-005",
+      "collocation_type": "noun + verb",
+      "expression": "clean-shaven face",
+      "grammar_pattern": "n + v",
+      "headword": "clean",
+      "index_pdf_page": 167,
+      "normalized_expression": "clean-shaven face",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-006",
+      "collocation_type": "adverb + adjective",
+      "expression": "clinically proven",
+      "grammar_pattern": "adv + adj",
+      "headword": "clinically",
+      "index_pdf_page": 167,
+      "normalized_expression": "clinically proven",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "It has been clinically proven to For long-lasting banish wrinkles.^1 Daily colour and to treat application of this luxury"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] get rid of lines magazines printed on high-quality paper"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-007",
+      "collocation_type": "verb + noun",
+      "expression": "launch a new collection",
+      "grammar_pattern": "v + np",
+      "headword": "collateral",
+      "index_pdf_page": 167,
+      "normalized_expression": "launch a new collection",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-008",
+      "collocation_type": "adjective + noun",
+      "expression": "long-lasting colour",
+      "grammar_pattern": "adj + n",
+      "headword": "collateral",
+      "index_pdf_page": 167,
+      "normalized_expression": "long-lasting colour",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-009",
+      "collocation_type": "noun + noun / compound",
+      "expression": "flawless complexion",
+      "grammar_pattern": "n + n",
+      "headword": "completely",
+      "index_pdf_page": 168,
+      "normalized_expression": "flawless complexion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "use Tressy Products.   lines and other signs of aging disappear, leaving you with a flawless complexion."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-010",
+      "collocation_type": "adverb + adjective",
+      "expression": "crinkly eyes",
+      "grammar_pattern": "adv + adj",
+      "headword": "crinkly",
+      "index_pdf_page": 168,
+      "normalized_expression": "crinkly eyes",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-011",
+      "collocation_type": "noun + noun / compound",
+      "expression": "designer label",
+      "grammar_pattern": "n + n",
+      "headword": "designer",
+      "index_pdf_page": 169,
+      "normalized_expression": "designer label",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Reporter: And as you grew up, did you buy designer label clothes?"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-012",
+      "collocation_type": "adverb + adjective",
+      "expression": "excruciatingly uncomfortable",
+      "grammar_pattern": "adv + adj",
+      "headword": "excruciatingly",
+      "index_pdf_page": 171,
+      "normalized_expression": "excruciatingly uncomfortable",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, I must admit I’ve worn some excruciatingly uncomfortable shoes in the past, so I’m happy to report that flat shoes are definitely back in fashion!"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-013",
+      "collocation_type": "noun + noun / compound",
+      "expression": "fashion victim",
+      "grammar_pattern": "n + n",
+      "headword": "fashion",
+      "index_pdf_page": 172,
+      "normalized_expression": "fashion victim",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "So, have you ever let yourself become a fashion victim^6?"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] a person who always wears fashionable"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-014",
+      "collocation_type": "adjective + noun",
+      "expression": "high-street fashion",
+      "grammar_pattern": "adj + n",
+      "headword": "fashion",
+      "index_pdf_page": 172,
+      "normalized_expression": "high-street fashion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "I couldn’t afford them, and I was actually quite happy with high-street fashion^2."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] (informal) feeling hungry clothes bought in ordinary shops rather than"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-015",
+      "collocation_type": "collocational phrase",
+      "expression": "what’s in fashion",
+      "grammar_pattern": "multiword phrase",
+      "headword": "fashion",
+      "index_pdf_page": 172,
+      "normalized_expression": "what’s in fashion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, ever since I was a child, I’ve loved reading glossy magazines^1, looking at the photos and finding out what’s in fashion."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] get rid of lines magazines printed on high-quality paper"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-016",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "fine bone structure",
+      "grammar_pattern": "adj + np",
+      "headword": "fine",
+      "index_pdf_page": 172,
+      "normalized_expression": "fine bone structure",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-017",
+      "collocation_type": "noun + verb",
+      "expression": "fine lines",
+      "grammar_pattern": "n + v",
+      "headword": "fine",
+      "index_pdf_page": 172,
+      "normalized_expression": "fine lines",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-018",
+      "collocation_type": "adjective + noun",
+      "expression": "full lips",
+      "grammar_pattern": "adj + n",
+      "headword": "full",
+      "index_pdf_page": 173,
+      "normalized_expression": "full lips",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-019",
+      "collocation_type": "noun + noun / compound",
+      "expression": "glossy magazine",
+      "grammar_pattern": "n + n",
+      "headword": "glossy",
+      "index_pdf_page": 174,
+      "normalized_expression": "glossy magazine",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, ever since I was a child, I’ve loved reading glossy magazines^1, looking at the photos and finding out what’s in fashion."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] get rid of lines magazines printed on high-quality paper"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-020",
+      "collocation_type": "adjective + noun",
+      "expression": "sun-damaged hair",
+      "grammar_pattern": "adj + n",
+      "headword": "hair",
+      "index_pdf_page": 174,
+      "normalized_expression": "sun-damaged hair",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "sun-damaged hair   cream will make fine"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-021",
+      "collocation_type": "verb + noun",
+      "expression": "hit the high street",
+      "grammar_pattern": "v + np",
+      "headword": "high",
+      "index_pdf_page": 175,
+      "normalized_expression": "hit the high street",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, there is a stunning range of new leisurewear about to hit the high street^5."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] become available in chainstores"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-022",
+      "collocation_type": "noun + verb",
+      "expression": "natural highlights",
+      "grammar_pattern": "n + v",
+      "headword": "high-street",
+      "index_pdf_page": 175,
+      "normalized_expression": "natural highlights",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "at our exclusive beauty   out the natural highlights peckish.^2 Each"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] (informal) feeling hungry clothes bought in ordinary shops rather than"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-023",
+      "collocation_type": "adverb + adjective",
+      "expression": "hugely popular look",
+      "grammar_pattern": "adv + adj",
+      "headword": "hugely",
+      "index_pdf_page": 175,
+      "normalized_expression": "hugely popular look",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "It’s based on the new adventure- influenced trend we saw coming out of Paris and I think it’s going to be a hugely popular look."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-024",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "new season’s look",
+      "grammar_pattern": "adj + np",
+      "headword": "look",
+      "index_pdf_page": 178,
+      "normalized_expression": "new season’s look",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Reporter: And now you are the one showing us the new season’s look^3 and setting the trend^4!"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] the new fashion style",
+        "[^4] starting the fashion"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-025",
+      "collocation_type": "noun + noun / compound",
+      "expression": "luxury cream",
+      "grammar_pattern": "n + n",
+      "headword": "luxury",
+      "index_pdf_page": 178,
+      "normalized_expression": "luxury cream",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-026",
+      "collocation_type": "verb + noun",
+      "expression": "feel peckish",
+      "grammar_pattern": "v + np",
+      "headword": "peak",
+      "index_pdf_page": 180,
+      "normalized_expression": "feel peckish",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-027",
+      "collocation_type": "noun + verb",
+      "expression": "stunning range",
+      "grammar_pattern": "n + v",
+      "headword": "range",
+      "index_pdf_page": 182,
+      "normalized_expression": "stunning range",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "B",
+          "text": "Lily: Well, there is a stunning range of new leisurewear about to hit the high street^5."
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] become available in chainstores"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-028",
+      "collocation_type": "noun + noun / compound",
+      "expression": "unrivalled service",
+      "grammar_pattern": "n + n",
+      "headword": "service",
+      "index_pdf_page": 184,
+      "normalized_expression": "unrivalled service",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "Enjoy the unrivalled service   Daisy shampoo will bring you’re feeling"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-029",
+      "collocation_type": "verb + noun",
+      "expression": "set a trend",
+      "grammar_pattern": "v + np",
+      "headword": "set",
+      "index_pdf_page": 184,
+      "normalized_expression": "set a trend",
+      "original_examples": [],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-030",
+      "collocation_type": "adjective + noun",
+      "expression": "tasty snack",
+      "grammar_pattern": "adj + n",
+      "headword": "snack",
+      "index_pdf_page": 185,
+      "normalized_expression": "tasty snack",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "You’ll feel good and you’ll look good if you eat one of our tasty snacks whenever"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U024-031",
+      "collocation_type": "noun + noun / compound",
+      "expression": "banish wrinkles",
+      "grammar_pattern": "n + n",
+      "headword": "wrestle",
+      "index_pdf_page": 190,
+      "normalized_expression": "banish wrinkles",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 56,
+          "printed_page": 52,
+          "section_id": "A",
+          "text": "It has been clinically proven to For long-lasting banish wrinkles.^1 Daily colour and to treat application of this luxury"
+        }
+      ],
+      "physical_page": 56,
+      "printed_page": 52,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] get rid of lines magazines printed on high-quality paper"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U024",
+      "unit_number": 24,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U024-24.1",
+        "exercise_number": "24.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 57,
+        "prerequisite_confidence": "high",
+        "printed_page": 53,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U024-006",
+          "COL-ECI-ADV-U024-008",
+          "COL-ECI-ADV-U024-017",
+          "COL-ECI-ADV-U024-022",
+          "COL-ECI-ADV-U024-028",
+          "COL-ECI-ADV-U024-030"
+        ],
+        "required_expressions": [
+          "clinically proven",
+          "long-lasting colour",
+          "fine lines",
+          "natural highlights",
+          "unrivalled service",
+          "tasty snack"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U024-006",
+            "evidence_source": "answer_key",
+            "expression": "clinically proven",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-008",
+            "evidence_source": "answer_key",
+            "expression": "long-lasting colour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-017",
+            "evidence_source": "answer_key",
+            "expression": "fine lines",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-022",
+            "evidence_source": "answer_key",
+            "expression": "natural highlights",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-028",
+            "evidence_source": "answer_key",
+            "expression": "unrivalled service",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-030",
+            "evidence_source": "answer_key",
+            "expression": "tasty snack",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U024"
+      },
+      "annotated_content": "1 These vitamins have been proven to protect the body from winter viruses.\n2 Our snacks cost only 99p.\n3 We manage a number of spas in Paris and New York.\n4 Our new shampoo will subtly bring out the highlights in your hair.\n5 Our lipsticks come in a range of colours.\n6 We guarantee you will be impressed by the service provided by all our hotels.\n7 Our new concealer will make the lines around your eyes disappear.",
+      "content": "1 These vitamins have been proven to protect the body from winter viruses.\n2 Our snacks cost only 99p.\n3 We manage a number of spas in Paris and New York.\n4 Our new shampoo will subtly bring out the highlights in your hair.\n5 Our lipsticks come in a range of colours.\n6 We guarantee you will be impressed by the service provided by all our hotels.\n7 Our new concealer will make the lines around your eyes disappear.",
+      "exercise_id": "EX-ECI-ADV-U024-24.1",
+      "exercise_number": "24.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Add a word to each sentence to make the language typical of advertisements.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 57,
+      "printed_page": 53,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U024"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U024-24.2",
+        "exercise_number": "24.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 57,
+        "prerequisite_confidence": "high",
+        "printed_page": 53,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U024-001",
+          "COL-ECI-ADV-U024-007",
+          "COL-ECI-ADV-U024-019",
+          "COL-ECI-ADV-U024-020",
+          "COL-ECI-ADV-U024-021",
+          "COL-ECI-ADV-U024-025",
+          "COL-ECI-ADV-U024-026",
+          "COL-ECI-ADV-U024-028",
+          "COL-ECI-ADV-U024-031"
+        ],
+        "required_expressions": [
+          "anti-aging properties",
+          "launch a new collection",
+          "glossy magazine",
+          "sun-damaged hair",
+          "hit the high street",
+          "luxury cream",
+          "feel peckish",
+          "unrivalled service",
+          "banish wrinkles"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U024-001",
+            "evidence_source": "answer_key",
+            "expression": "anti-aging properties",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-007",
+            "evidence_source": "answer_key",
+            "expression": "launch a new collection",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-019",
+            "evidence_source": "answer_key",
+            "expression": "glossy magazine",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-020",
+            "evidence_source": "answer_key",
+            "expression": "sun-damaged hair",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-021",
+            "evidence_source": "answer_key",
+            "expression": "hit the high street",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-025",
+            "evidence_source": "answer_key",
+            "expression": "luxury cream",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-026",
+            "evidence_source": "answer_key",
+            "expression": "feel peckish",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-028",
+            "evidence_source": "answer_key",
+            "expression": "unrivalled service",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-031",
+            "evidence_source": "answer_key",
+            "expression": "banish wrinkles",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U024"
+      },
+      "annotated_content": "1 I don’t believe those ads that claim their creams have anti-aging   peckish.\n2 While working in France, Amy launched her new summer   hair.\n3 Why not have a bowl of soup or a banana if you’re feeling a bit   wrinkles.\n4 We guarantee that you will see instant results with our luxury hand   magazines.\n5 You should use this shampoo to revive your sun-damaged   high street.\n6 Sometimes I wish it were really possible to banish   cream.\n7 This five-star hotel offers its guests unrivalled   salons.\n8 The designer’s new range of beautiful shoes has just hit the   properties.\n9 At the airport she bought herself a couple of glossy   collection.\n10 This part of town is famous for its classy hotels and exclusive   service.",
+      "content": "1 I don’t believe those ads that claim their creams have anti-aging   peckish.\n2 While working in France, Amy launched her new summer   hair.\n3 Why not have a bowl of soup or a banana if you’re feeling a bit   wrinkles.\n4 We guarantee that you will see instant results with our luxury hand   magazines.\n5 You should use this shampoo to revive your sun-damaged   high street.\n6 Sometimes I wish it were really possible to banish   cream.\n7 This five-star hotel offers its guests unrivalled   salons.\n8 The designer’s new range of beautiful shoes has just hit the   properties.\n9 At the airport she bought herself a couple of glossy   collection.\n10 This part of town is famous for its classy hotels and exclusive   service.",
+      "exercise_id": "EX-ECI-ADV-U024-24.2",
+      "exercise_number": "24.2",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence with its ending.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 57,
+      "printed_page": 53,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U024"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U024-24.3",
+        "exercise_number": "24.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 57,
+        "prerequisite_confidence": "high",
+        "printed_page": 53,
+        "referenced_theory_sections": [
+          "B"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U024-003",
+          "COL-ECI-ADV-U024-007",
+          "COL-ECI-ADV-U024-011",
+          "COL-ECI-ADV-U024-013",
+          "COL-ECI-ADV-U024-021",
+          "COL-ECI-ADV-U024-023",
+          "COL-ECI-ADV-U024-024",
+          "COL-ECI-ADV-U024-027",
+          "COL-ECI-ADV-U024-029"
+        ],
+        "required_expressions": [
+          "back in fashion",
+          "launch a new collection",
+          "designer label",
+          "fashion victim",
+          "hit the high street",
+          "hugely popular look",
+          "new season’s look",
+          "stunning range",
+          "set a trend"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U024-003",
+            "evidence_source": "answer_key",
+            "expression": "back in fashion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-007",
+            "evidence_source": "answer_key",
+            "expression": "launch a new collection",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-011",
+            "evidence_source": "answer_key",
+            "expression": "designer label",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-013",
+            "evidence_source": "answer_key",
+            "expression": "fashion victim",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-021",
+            "evidence_source": "answer_key",
+            "expression": "hit the high street",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-023",
+            "evidence_source": "answer_key",
+            "expression": "hugely popular look",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-024",
+            "evidence_source": "answer_key",
+            "expression": "new season’s look",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-027",
+            "evidence_source": "answer_key",
+            "expression": "stunning range",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-029",
+            "evidence_source": "answer_key",
+            "expression": "set a trend",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U024"
+      },
+      "annotated_content": "of new summer clothes is about to (2) h   a high street near\nyou. Vibrant colours are (3) b   in fashion, and there were also many more practical designs\nA stunning (1) r\nin the collections (4) l   last week at the Paris fashion show than we have seen for some time.\nThe Paris designs instantly (5) s   the trends which have quickly been taken up and adapted for\nthe mass market. Such adaptations for the (6) h   street fashion stores may not carry designer\n(7) l   but they allow us all to wear the new (8) s   look. We are confident that\nthis will be a hugely (9) p   look as it is designed with comfort as well as elegance in mind. So\nthere’s no need to be a fashion (10) v   this summer!",
+      "content": "of new summer clothes is about to (2) h   a high street near\nyou. Vibrant colours are (3) b   in fashion, and there were also many more practical designs\nA stunning (1) r\nin the collections (4) l   last week at the Paris fashion show than we have seen for some time.\nThe Paris designs instantly (5) s   the trends which have quickly been taken up and adapted for\nthe mass market. Such adaptations for the (6) h   street fashion stores may not carry designer\n(7) l   but they allow us all to wear the new (8) s   look. We are confident that\nthis will be a hugely (9) p   look as it is designed with comfort as well as elegance in mind. So\nthere’s no need to be a fashion (10) v   this summer!",
+      "exercise_id": "EX-ECI-ADV-U024-24.3",
+      "exercise_number": "24.3",
+      "hidden_key": true,
+      "instructions": "Complete this article from a fashion magazine using collocations from B. The first letters are given to help you.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 57,
+      "printed_page": 53,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U024"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U024-24.4",
+        "exercise_number": "24.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task",
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 57,
+        "prerequisite_confidence": "partial",
+        "printed_page": 53,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U024-007",
+          "COL-ECI-ADV-U024-009",
+          "COL-ECI-ADV-U024-012",
+          "COL-ECI-ADV-U024-025",
+          "COL-ECI-ADV-U024-028"
+        ],
+        "required_expressions": [
+          "launch a new collection",
+          "flawless complexion",
+          "excruciatingly uncomfortable",
+          "luxury cream",
+          "unrivalled service"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U024-007",
+            "evidence_source": "answer_key",
+            "expression": "launch a new collection",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-009",
+            "evidence_source": "answer_key",
+            "expression": "flawless complexion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-012",
+            "evidence_source": "answer_key",
+            "expression": "excruciatingly uncomfortable",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-025",
+            "evidence_source": "answer_key",
+            "expression": "luxury cream",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U024-028",
+            "evidence_source": "answer_key",
+            "expression": "unrivalled service",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U024"
+      },
+      "annotated_content": "1   2   3\ndictionary.cambridge.org\nluxury   excruciatingly   flawless\n4   5   6\nunrivalled   launch   exclusive",
+      "content": "1   2   3\ndictionary.cambridge.org\nluxury   excruciatingly   flawless\n4   5   6\nunrivalled   launch   exclusive",
+      "exercise_id": "EX-ECI-ADV-U024-24.4",
+      "exercise_number": "24.4",
+      "hidden_key": true,
+      "instructions": "Find three collocations for each word. One is in this unit. Use a dictionary such as the Cambridge Online Dictionary to find two more.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 57,
+      "printed_page": 53,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U024"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    56,
+    57
+  ],
+  "printed_pages": [
+    52,
+    53
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "get rid of lines magazines printed on high-quality paper",
+      "2": "(informal) feeling hungry clothes bought in ordinary shops rather than",
+      "3": "the new fashion style",
+      "4": "starting the fashion",
+      "5": "become available in chainstores",
+      "6": "a person who always wears fashionable"
+    },
+    "raw_text": "A  Advertisements for beauty products\nEcoCream has anti-aging\nTressy Products\nproperties. It has been\nclinically proven to\nFor long-lasting\nbanish wrinkles.^1 Daily\ncolour and to treat\napplication of this luxury\nsun-damaged hair   cream will make fine\nuse Tressy Products.   lines and other signs of\naging disappear, leaving\nyou with a flawless\ncomplexion.\nYou’ll feel good and\nyou’ll look good if\nyou eat one of our\ntasty snacks whenever\nEnjoy the unrivalled service   Daisy shampoo will bring\nyou’re feeling\nat our exclusive beauty   out the natural highlights\npeckish.^2 Each\nsalon in London’s West End.   in your hair.\none is only 60\ncalories and is\nrich in vitamin D.\n\nB  Interview with a fashion model\nReporter: Would you say that fashion has always been important\nto you?\nLily: Well, ever since I was a child, I’ve loved reading glossy\nmagazines^1, looking at the photos and finding out\nwhat’s in fashion.\nReporter: And as you grew up, did you buy designer label clothes?\nLily: Oh, no! I couldn’t afford them, and I was actually quite\nhappy with high-street fashion^2. But I loved looking\nat fashion shows on TV, especially when Paris or Milan\ndesigners launched their new collections.\nReporter: And now you are the one showing us the new season’s\nlook^3 and setting the trend^4!\nLily: That’s right. I still can’t quite believe it.\nReporter: So what should we be wearing this year?\nLily: Well, there is a stunning range of new leisurewear about\nto hit the high street^5. It’s based on the new adventure-\ninfluenced trend we saw coming out of Paris and I think\nit’s going to be a hugely popular look. And it’s going to be comfortable to wear too.\nReporter: That’s good. So, have you ever let yourself become a fashion victim^6?\nLily: Well, I must admit I’ve worn some excruciatingly uncomfortable shoes in the past, so\nI’m happy to report that flat shoes are definitely back in fashion!\nwith lots of photos and adverts\nfrom special fashion designers   clothes even if they make them look\nridiculous or don’t suit them\n\nFootnotes:\n^1 get rid of lines magazines printed on high-quality paper\n^2 (informal) feeling hungry clothes bought in ordinary shops rather than\n^3 the new fashion style\n^4 starting the fashion\n^5 become available in chainstores\n^6 a person who always wears fashionable",
+    "sections": [
+      {
+        "bold_spans": [
+          "anti-aging",
+          "Tressy Products",
+          "properties",
+          "clinically proven",
+          "banish wrinkles",
+          "luxury",
+          "cream",
+          "fine",
+          "lines",
+          "flawless",
+          "complexion",
+          "tasty snacks",
+          "unrivalled service",
+          "feeling",
+          "exclusive beauty",
+          "natural highlights",
+          "peckish",
+          "salon"
+        ],
+        "content": "EcoCream has anti-aging\nTressy Products\nproperties. It has been\nclinically proven to\nFor long-lasting\nbanish wrinkles.^1 Daily\ncolour and to treat\napplication of this luxury\nsun-damaged hair   cream will make fine\nuse Tressy Products.   lines and other signs of\naging disappear, leaving\nyou with a flawless\ncomplexion.\nYou’ll feel good and\nyou’ll look good if\nyou eat one of our\ntasty snacks whenever\nEnjoy the unrivalled service   Daisy shampoo will bring\nyou’re feeling\nat our exclusive beauty   out the natural highlights\npeckish.^2 Each\nsalon in London’s West End.   in your hair.\none is only 60\ncalories and is\nrich in vitamin D.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Advertisements for beauty products"
+      },
+      {
+        "bold_spans": [
+          "glossy",
+          "magazines",
+          "what’s in fashion",
+          "designer label",
+          "high-street fashion",
+          "launched their new collections",
+          "new season’s",
+          "look",
+          "setting the trend",
+          "stunning range",
+          "hit",
+          "the",
+          "high street",
+          "hugely popular",
+          "fashion victim",
+          "excruciatingly uncomfortable",
+          "back in fashion"
+        ],
+        "content": "Reporter: Would you say that fashion has always been important\nto you?\nLily: Well, ever since I was a child, I’ve loved reading glossy\nmagazines^1, looking at the photos and finding out\nwhat’s in fashion.\nReporter: And as you grew up, did you buy designer label clothes?\nLily: Oh, no! I couldn’t afford them, and I was actually quite\nhappy with high-street fashion^2. But I loved looking\nat fashion shows on TV, especially when Paris or Milan\ndesigners launched their new collections.\nReporter: And now you are the one showing us the new season’s\nlook^3 and setting the trend^4!\nLily: That’s right. I still can’t quite believe it.\nReporter: So what should we be wearing this year?\nLily: Well, there is a stunning range of new leisurewear about\nto hit the high street^5. It’s based on the new adventure-\ninfluenced trend we saw coming out of Paris and I think\nit’s going to be a hugely popular look. And it’s going to be comfortable to wear too.\nReporter: That’s good. So, have you ever let yourself become a fashion victim^6?\nLily: Well, I must admit I’ve worn some excruciatingly uncomfortable shoes in the past, so\nI’m happy to report that flat shoes are definitely back in fashion!\nwith lots of photos and adverts\nfrom special fashion designers   clothes even if they make them look\nridiculous or don’t suit them",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Interview with a fashion model"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "get rid of lines magazines printed on high-quality paper",
+      "2": "(informal) feeling hungry clothes bought in ordinary shops rather than",
+      "3": "the new fashion style",
+      "4": "starting the fashion",
+      "5": "become available in chainstores",
+      "6": "a person who always wears fashionable"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Cosmetics and fashion",
+  "toc_examples": [
+    "flawless complexion",
+    "set the trend",
+    "fashion victim"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U024",
+  "unit_number": 24
+}

@@ -1,0 +1,1613 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U060.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-001",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "sense of achievement",
+      "grammar_pattern": "v + prep + np",
+      "headword": "accumulate",
+      "index_pdf_page": 164,
+      "normalized_expression": "sense of achievement",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "You should have a great sense of achievement at having   feeling of having succeeded reached the last unit of the book."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-002",
+      "collocation_type": "verb + noun",
+      "expression": "express admiration",
+      "grammar_pattern": "v + np",
+      "headword": "admiration",
+      "index_pdf_page": 164,
+      "normalized_expression": "express admiration",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "He receives a lot of quite moving fan mail in which people express their admiration for his work."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-003",
+      "collocation_type": "adjective + noun",
+      "expression": "profound admiration",
+      "grammar_pattern": "adj + n",
+      "headword": "admiration",
+      "index_pdf_page": 164,
+      "normalized_expression": "profound admiration",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "And I have a profound admiration for his work."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-004",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "surge of adrenalin",
+      "grammar_pattern": "v + prep + np",
+      "headword": "adopt",
+      "index_pdf_page": 164,
+      "normalized_expression": "surge of adrenalin",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "As I stood up to speak I felt a surge of adrenalin.   a sudden feeling of nervousness (or sometimes excitement)"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-005",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "work to someone’s advantage",
+      "grammar_pattern": "v + prep + np",
+      "headword": "advantage",
+      "index_pdf_page": 164,
+      "normalized_expression": "work to someone’s advantage",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "Interviewer:   Do you think it’d work to his advantage^3 that both parents are in the business?"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] be of benefit to him"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-006",
+      "collocation_type": "adjective + noun",
+      "expression": "lifelong ambition",
+      "grammar_pattern": "adj + n",
+      "headword": "ambition",
+      "index_pdf_page": 164,
+      "normalized_expression": "lifelong ambition",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "Winning an Oscar has been my lifelong ambition, so this was a dream come true!"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "burst of energy",
+      "grammar_pattern": "v + prep + np",
+      "headword": "burst",
+      "index_pdf_page": 166,
+      "normalized_expression": "burst of energy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "I had a sudden burst of energy and decided to spring-clean the   a feeling of being full of energy whole flat."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-008",
+      "collocation_type": "adverb + adjective",
+      "expression": "cautiously optimistic",
+      "grammar_pattern": "adv + adj",
+      "headword": "cautiously",
+      "index_pdf_page": 167,
+      "normalized_expression": "cautiously optimistic",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "But I’d be cautiously optimistic about his chances of success, I think."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-009",
+      "collocation_type": "verb + noun",
+      "expression": "dream comes true",
+      "grammar_pattern": "v + np",
+      "headword": "comes",
+      "index_pdf_page": 167,
+      "normalized_expression": "dream comes true",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-010",
+      "collocation_type": "adjective + noun",
+      "expression": "dead keen",
+      "grammar_pattern": "adj + n",
+      "headword": "dead",
+      "index_pdf_page": 169,
+      "normalized_expression": "dead keen",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "He’s dead keen^1 to become an actor himself."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (informal) very keen"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-011",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "take delight in",
+      "grammar_pattern": "v + np + prep",
+      "headword": "defence",
+      "index_pdf_page": 169,
+      "normalized_expression": "take delight in",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "My husband takes great delight in any success that I have."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-012",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "derive pleasure from",
+      "grammar_pattern": "v + np + prep",
+      "headword": "derive",
+      "index_pdf_page": 169,
+      "normalized_expression": "derive pleasure from",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U060-60.4",
+          "origin": "original_textbook_exercise",
+          "physical_page": 129,
+          "printed_page": 125,
+          "text": "4 Do you derive more pleasure from music or from reading?"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-013",
+      "collocation_type": "verb + noun",
+      "expression": "get the recognition you deserve",
+      "grammar_pattern": "v + np",
+      "headword": "derive",
+      "index_pdf_page": 169,
+      "normalized_expression": "get the recognition you deserve",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-014",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "state of euphoria",
+      "grammar_pattern": "v + prep + np",
+      "headword": "establish",
+      "index_pdf_page": 171,
+      "normalized_expression": "state of euphoria",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "We are all in a state of euphoria after our fantastic exam results.   a feeling of excited happiness"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-015",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "live up to expectations",
+      "grammar_pattern": "v + prep + np",
+      "headword": "exhaustive",
+      "index_pdf_page": 172,
+      "normalized_expression": "live up to expectations",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "But it doesn’t always live up to people’s expectations^2, of course."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] isn’t as good as expected"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-016",
+      "collocation_type": "adverb + adjective",
+      "expression": "extremely successful",
+      "grammar_pattern": "adv + adj",
+      "headword": "extremely",
+      "index_pdf_page": 172,
+      "normalized_expression": "extremely successful",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-017",
+      "collocation_type": "verb + noun",
+      "expression": "find happiness",
+      "grammar_pattern": "v + np",
+      "headword": "find",
+      "index_pdf_page": 172,
+      "normalized_expression": "find happiness",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "Claudia Fay:   I’ve certainly found happiness in this profession."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-018",
+      "collocation_type": "adjective + noun",
+      "expression": "great pleasure",
+      "grammar_pattern": "adj + n",
+      "headword": "great",
+      "index_pdf_page": 174,
+      "normalized_expression": "great pleasure",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "It was a great pleasure^5 to talk to you."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] NOT a big pleasure"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-019",
+      "collocation_type": "noun + noun / compound",
+      "expression": "heart leaps",
+      "grammar_pattern": "n + n",
+      "headword": "heart",
+      "index_pdf_page": 175,
+      "normalized_expression": "heart leaps",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-020",
+      "collocation_type": "noun + verb",
+      "expression": "high hopes",
+      "grammar_pattern": "n + v",
+      "headword": "high",
+      "index_pdf_page": 175,
+      "normalized_expression": "high hopes",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "He had high hopes that I would win this time."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-021",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "jump for joy",
+      "grammar_pattern": "v + prep + np",
+      "headword": "journey",
+      "index_pdf_page": 176,
+      "normalized_expression": "jump for joy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "And my son literally jumped for joy."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-022",
+      "collocation_type": "adjective + noun",
+      "expression": "pure luck",
+      "grammar_pattern": "adj + n",
+      "headword": "luck",
+      "index_pdf_page": 178,
+      "normalized_expression": "pure luck",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "And a lot also depends on pure luck, being in the right place at the right time, that sort of thing."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-023",
+      "collocation_type": "noun + of + noun",
+      "expression": "stroke of luck",
+      "grammar_pattern": "n + of + n",
+      "headword": "luck",
+      "index_pdf_page": 178,
+      "normalized_expression": "stroke of luck",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-024",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "sense of purpose",
+      "grammar_pattern": "v + prep + np",
+      "headword": "purpose",
+      "index_pdf_page": 182,
+      "normalized_expression": "sense of purpose",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "John has always had a very strong sense of purpose in his life.   feeling of having a clear aim"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-025",
+      "collocation_type": "noun + of + noun",
+      "expression": "sigh of relief",
+      "grammar_pattern": "n + of + n",
+      "headword": "relief",
+      "index_pdf_page": 183,
+      "normalized_expression": "sigh of relief",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "Laura heaved a sigh of relief as she saw Ben step off the plane.   happy feeling that something bad has not happened"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-026",
+      "collocation_type": "collocational phrase",
+      "expression": "shiver down your spine",
+      "grammar_pattern": "multiword phrase",
+      "headword": "shiver",
+      "index_pdf_page": 185,
+      "normalized_expression": "shiver down your spine",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-027",
+      "collocation_type": "adjective + noun",
+      "expression": "sheer bliss",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "sheer bliss",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "A",
+          "text": "It was sheer bliss.   a feeling of calm happiness"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-028",
+      "collocation_type": "noun + noun / compound",
+      "expression": "heart leapt",
+      "grammar_pattern": "n + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "heart leapt",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "Claudia Fay:   I can truly say that my heart leapt when I heard the announcement."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U060-029",
+      "collocation_type": "verb + adjective",
+      "expression": "come true",
+      "grammar_pattern": "v + adj",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "come true",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "Winning an Oscar has been my lifelong ambition, so this was a dream come true!"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "feelings_and_behaviour"
+      ],
+      "unit_key": "ECI-ADV-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U060-60.1",
+        "exercise_number": "60.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U060-001",
+          "COL-ECI-ADV-U060-004",
+          "COL-ECI-ADV-U060-005",
+          "COL-ECI-ADV-U060-007",
+          "COL-ECI-ADV-U060-014",
+          "COL-ECI-ADV-U060-022",
+          "COL-ECI-ADV-U060-024",
+          "COL-ECI-ADV-U060-025",
+          "COL-ECI-ADV-U060-026"
+        ],
+        "required_expressions": [
+          "sense of achievement",
+          "surge of adrenalin",
+          "work to someone’s advantage",
+          "burst of energy",
+          "state of euphoria",
+          "pure luck",
+          "sense of purpose",
+          "sigh of relief",
+          "shiver down your spine"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U060-001",
+            "evidence_source": "answer_key",
+            "expression": "sense of achievement",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-004",
+            "evidence_source": "answer_key",
+            "expression": "surge of adrenalin",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-005",
+            "evidence_source": "answer_key",
+            "expression": "work to someone’s advantage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-007",
+            "evidence_source": "answer_key",
+            "expression": "burst of energy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-014",
+            "evidence_source": "answer_key",
+            "expression": "state of euphoria",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-022",
+            "evidence_source": "answer_key",
+            "expression": "pure luck",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-024",
+            "evidence_source": "answer_key",
+            "expression": "sense of purpose",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-025",
+            "evidence_source": "answer_key",
+            "expression": "sigh of relief",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-026",
+            "evidence_source": "answer_key",
+            "expression": "shiver down your spine",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U060"
+      },
+      "annotated_content": "1 The whole country seems to be in a place of euphoria aft er winning the World Cup.\n2 I heaved a breath of relief when I heard Joe had finally passed his driving test.\n3 As the starting whistle blew, a jump of adrenalin helped me get off to a good start.\n4 I still always feel a shake down my spine when I set off on a long journey.\n5 It was a difficult climb but we had a marvellous emotion of achievement as we stood at\nthe top.\n6 Agreeing to do a bit of overtime could walk to your advantage, you know.\n7 Dominik seems to have lost his idea of purpose.\n8 As winter ends I always seem to feel a break of energy.\n9 It was clean luck that the answer suddenly came to me in the middle of the exam.\n10 I don’t think those engineers ever got the cognition they deserved.",
+      "content": "1 The whole country seems to be in a place of euphoria aft er winning the World Cup.\n2 I heaved a breath of relief when I heard Joe had finally passed his driving test.\n3 As the starting whistle blew, a jump of adrenalin helped me get off to a good start.\n4 I still always feel a shake down my spine when I set off on a long journey.\n5 It was a difficult climb but we had a marvellous emotion of achievement as we stood at\nthe top.\n6 Agreeing to do a bit of overtime could walk to your advantage, you know.\n7 Dominik seems to have lost his idea of purpose.\n8 As winter ends I always seem to feel a break of energy.\n9 It was clean luck that the answer suddenly came to me in the middle of the exam.\n10 I don’t think those engineers ever got the cognition they deserved.",
+      "exercise_id": "EX-ECI-ADV-U060-60.1",
+      "exercise_number": "60.1",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U060-60.2",
+        "exercise_number": "60.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U060-002",
+          "COL-ECI-ADV-U060-008",
+          "COL-ECI-ADV-U060-011",
+          "COL-ECI-ADV-U060-012",
+          "COL-ECI-ADV-U060-018",
+          "COL-ECI-ADV-U060-020",
+          "COL-ECI-ADV-U060-021",
+          "COL-ECI-ADV-U060-028",
+          "COL-ECI-ADV-U060-029"
+        ],
+        "required_expressions": [
+          "express admiration",
+          "cautiously optimistic",
+          "take delight in",
+          "derive pleasure from",
+          "great pleasure",
+          "high hopes",
+          "jump for joy",
+          "heart leapt",
+          "come true"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U060-002",
+            "evidence_source": "answer_key",
+            "expression": "express admiration",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-008",
+            "evidence_source": "answer_key",
+            "expression": "cautiously optimistic",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-011",
+            "evidence_source": "answer_key",
+            "expression": "take delight in",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-012",
+            "evidence_source": "answer_key",
+            "expression": "derive pleasure from",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-018",
+            "evidence_source": "answer_key",
+            "expression": "great pleasure",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-020",
+            "evidence_source": "answer_key",
+            "expression": "high hopes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-021",
+            "evidence_source": "answer_key",
+            "expression": "jump for joy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-028",
+            "evidence_source": "answer_key",
+            "expression": "heart leapt",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-029",
+            "evidence_source": "answer_key",
+            "expression": "come true",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U060"
+      },
+      "annotated_content": "1 Parents   more pleasure from their children’s success than from their own.\n2 I had   hopes of this job but it hasn’t   up to my expectations.\n3 I hope that all your dreams will   true.\n4 In her article the critic   considerable admiration for the poet’s early work.\n5 My   leapt when I saw that at last I had an email from Mark.\n6 My grandmother   great delight in creating a beautiful garden.\n7 We are cautiously   that Simona will get the job she’s applied for.\n8 It was a   pleasure to meet you. I hope our paths will cross again soon.\n9 The children jumped for   when they saw their aunt at the door.",
+      "content": "1 Parents   more pleasure from their children’s success than from their own.\n2 I had   hopes of this job but it hasn’t   up to my expectations.\n3 I hope that all your dreams will   true.\n4 In her article the critic   considerable admiration for the poet’s early work.\n5 My   leapt when I saw that at last I had an email from Mark.\n6 My grandmother   great delight in creating a beautiful garden.\n7 We are cautiously   that Simona will get the job she’s applied for.\n8 It was a   pleasure to meet you. I hope our paths will cross again soon.\n9 The children jumped for   when they saw their aunt at the door.",
+      "exercise_id": "EX-ECI-ADV-U060-60.2",
+      "exercise_number": "60.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U060-60.3",
+        "exercise_number": "60.3",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 129,
+        "prerequisite_confidence": "partial",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U060-003",
+          "COL-ECI-ADV-U060-006",
+          "COL-ECI-ADV-U060-010",
+          "COL-ECI-ADV-U060-027",
+          "COL-ECI-ADV-U060-029"
+        ],
+        "required_expressions": [
+          "profound admiration",
+          "lifelong ambition",
+          "dead keen",
+          "sheer bliss",
+          "come true"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U060-003",
+            "evidence_source": "prompt",
+            "expression": "profound admiration",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-006",
+            "evidence_source": "prompt",
+            "expression": "lifelong ambition",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-010",
+            "evidence_source": "prompt",
+            "expression": "dead keen",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-027",
+            "evidence_source": "prompt",
+            "expression": "sheer bliss",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-029",
+            "evidence_source": "prompt",
+            "expression": "come true",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U060"
+      },
+      "annotated_content": "1 What else can come true as well as a dream?\n2 What can be lifelong as well as an ambition?\n3 With what words, apart from keen, can dead be used as an informal adverb to mean extremely?\ndictionary.cambridge.org\n4 With what words, apart from bliss, can sheer be used as an adjective to mean complete?\n5 What can be described as profound besides admiration?",
+      "content": "1 What else can come true as well as a dream?\n2 What can be lifelong as well as an ambition?\n3 With what words, apart from keen, can dead be used as an informal adverb to mean extremely?\ndictionary.cambridge.org\n4 With what words, apart from bliss, can sheer be used as an adjective to mean complete?\n5 What can be described as profound besides admiration?",
+      "exercise_id": "EX-ECI-ADV-U060-60.3",
+      "exercise_number": "60.3",
+      "hidden_key": true,
+      "instructions": "Answer these questions using a dictionary if necessary.",
+      "italic_spans": [
+        "come true",
+        "dream",
+        "lifelong",
+        "ambition",
+        "keen",
+        "dead",
+        "extremely",
+        "bliss",
+        "sheer",
+        "complete",
+        "profound",
+        "admiration"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U060-60.4",
+        "exercise_number": "60.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 129,
+        "prerequisite_confidence": "partial",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U060-001",
+          "COL-ECI-ADV-U060-003",
+          "COL-ECI-ADV-U060-012",
+          "COL-ECI-ADV-U060-017",
+          "COL-ECI-ADV-U060-022"
+        ],
+        "required_expressions": [
+          "sense of achievement",
+          "profound admiration",
+          "derive pleasure from",
+          "find happiness",
+          "pure luck"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U060-001",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "sense of achievement",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-003",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "profound admiration",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-012",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "derive pleasure from",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-017",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "find happiness",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U060-022",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "pure luck",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U060"
+      },
+      "annotated_content": "1 Where do you think people are more likely to find happiness – in a relationship or a career?\n2 Would you say you had a profound admiration for anyone? If so, who and why?\n3 What has happened to you that can be described as a matter of pure luck?\n4 Do you derive more pleasure from music or from reading?\n5 When did you last experience a sense of achievement?",
+      "content": "1 Where do you think people are more likely to find happiness – in a relationship or a career?\n2 Would you say you had a profound admiration for anyone? If so, who and why?\n3 What has happened to you that can be described as a matter of pure luck?\n4 Do you derive more pleasure from music or from reading?\n5 When did you last experience a sense of achievement?",
+      "exercise_id": "EX-ECI-ADV-U060-60.4",
+      "exercise_number": "60.4",
+      "hidden_key": true,
+      "instructions": "Answer these questions in full sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U060"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nAs this is the final unit in the book, take this opportunity now to look back at the units\nyou have covered and note your favourite collocations from each unit.",
+  "physical_pages": [
+    128,
+    129
+  ],
+  "printed_pages": [
+    124,
+    125
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "(informal) very keen",
+      "2": "isn’t as good as expected",
+      "3": "be of benefit to him",
+      "4": "(formal) find great enjoyment in",
+      "5": "NOT a big pleasure"
+    },
+    "raw_text": "A  Good feelings\nexample   meaning\nYou should have a great sense of achievement at having   feeling of having succeeded\nreached the last unit of the book.\nJohn has always had a very strong sense of purpose in his life.   feeling of having a clear aim\nLaura heaved a sigh of relief as she saw Ben step off the plane.   happy feeling that something bad has\nnot happened\nTamara felt a shiver down her spine as she heard the orchestra   feeling of excitement\ntuning up.   (or sometimes fear)\nAs I stood up to speak I felt a surge of adrenalin.   a sudden feeling of nervousness\n(or sometimes excitement)\nI had a sudden burst of energy and decided to spring-clean the   a feeling of being full of energy\nwhole flat.\nWe are all in a state of euphoria after our fantastic exam results.   a feeling of excited happiness\nI just loved my day at the beauty spa. It was sheer bliss.   a feeling of calm happiness\n\nB  Interview with a film star\nInterviewer:   Claudia, how did you feel about winning the\nOscar?\nClaudia Fay:   I can truly say that my heart leapt when I heard\nthe announcement. Winning an Oscar has been\nmy lifelong ambition, so this was a dream\ncome true!\nInterviewer:   And how does your husband feel about it?\nClaudia Fay:   He’s always very supportive. He had high hopes\nthat I would win this time. And my son literally\njumped for joy. He’s dead keen^1 to become an actor himself.\nInterviewer: And how would you feel about that?\nClaudia Fay:   I’ve certainly found happiness in this profession. But it doesn’t always live\nup to people’s expectations^2, of course. It’s not as glamorous as it’s made\nout to be.\nInterviewer:   Do you think it’d work to his advantage^3 that both parents are in the\nbusiness?\nClaudia Fay:   Maybe. But it’s more important to have talent, of course. And a lot also\ndepends on pure luck, being in the right place at the right time, that sort\nof thing. But I’d be cautiously optimistic about his chances of success, I\nthink.\nInterviewer:   Does the fact that your career is currently more successful than your\nhusband’s cause any tensions at home?\nClaudia Fay:   Not at all. My husband takes great delight in any success that I have. And\nI have a profound admiration for his work. I hope one day he’ll get the\nrecognition he deserves. But even if he doesn’t, we both know that a great\nmany people derive a lot of pleasure from^4 his films. He receives a lot of\nquite moving fan mail in which people express their admiration for his work.\nInterviewer: Thank you, Claudia. It was a great pleasure^5 to talk to you.\n\nFootnotes:\n^1 (informal) very keen\n^2 isn’t as good as expected\n^3 be of benefit to him\n^4 (formal) find great enjoyment in\n^5 NOT a big pleasure",
+    "sections": [
+      {
+        "bold_spans": [
+          "example",
+          "meaning",
+          "sense of achievement",
+          "sense of purpose",
+          "sigh of relief",
+          "shiver down her spine",
+          "surge of adrenalin",
+          "burst of energy",
+          "state of euphoria",
+          "sheer bliss"
+        ],
+        "content": "example   meaning\nYou should have a great sense of achievement at having   feeling of having succeeded\nreached the last unit of the book.\nJohn has always had a very strong sense of purpose in his life.   feeling of having a clear aim\nLaura heaved a sigh of relief as she saw Ben step off the plane.   happy feeling that something bad has\nnot happened\nTamara felt a shiver down her spine as she heard the orchestra   feeling of excitement\ntuning up.   (or sometimes fear)\nAs I stood up to speak I felt a surge of adrenalin.   a sudden feeling of nervousness\n(or sometimes excitement)\nI had a sudden burst of energy and decided to spring-clean the   a feeling of being full of energy\nwhole flat.\nWe are all in a state of euphoria after our fantastic exam results.   a feeling of excited happiness\nI just loved my day at the beauty spa. It was sheer bliss.   a feeling of calm happiness",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Good feelings"
+      },
+      {
+        "bold_spans": [
+          "heart leapt",
+          "lifelong ambition",
+          "dream",
+          "come true",
+          "high hopes",
+          "jumped for joy",
+          "dead keen",
+          "found happiness",
+          "doesn’t",
+          "live",
+          "up to",
+          "expectations",
+          "work to his advantage",
+          "pure luck",
+          "cautiously optimistic",
+          "takes",
+          "delight in",
+          "profound admiration",
+          "get the",
+          "recognition he deserves",
+          "derive",
+          "pleasure from",
+          "express their admiration",
+          "great pleasure"
+        ],
+        "content": "Interviewer:   Claudia, how did you feel about winning the\nOscar?\nClaudia Fay:   I can truly say that my heart leapt when I heard\nthe announcement. Winning an Oscar has been\nmy lifelong ambition, so this was a dream\ncome true!\nInterviewer:   And how does your husband feel about it?\nClaudia Fay:   He’s always very supportive. He had high hopes\nthat I would win this time. And my son literally\njumped for joy. He’s dead keen^1 to become an actor himself.\nInterviewer: And how would you feel about that?\nClaudia Fay:   I’ve certainly found happiness in this profession. But it doesn’t always live\nup to people’s expectations^2, of course. It’s not as glamorous as it’s made\nout to be.\nInterviewer:   Do you think it’d work to his advantage^3 that both parents are in the\nbusiness?\nClaudia Fay:   Maybe. But it’s more important to have talent, of course. And a lot also\ndepends on pure luck, being in the right place at the right time, that sort\nof thing. But I’d be cautiously optimistic about his chances of success, I\nthink.\nInterviewer:   Does the fact that your career is currently more successful than your\nhusband’s cause any tensions at home?\nClaudia Fay:   Not at all. My husband takes great delight in any success that I have. And\nI have a profound admiration for his work. I hope one day he’ll get the\nrecognition he deserves. But even if he doesn’t, we both know that a great\nmany people derive a lot of pleasure from^4 his films. He receives a lot of\nquite moving fan mail in which people express their admiration for his work.\nInterviewer: Thank you, Claudia. It was a great pleasure^5 to talk to you.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Interview with a film star"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "(informal) very keen",
+      "2": "isn’t as good as expected",
+      "3": "be of benefit to him",
+      "4": "(formal) find great enjoyment in",
+      "5": "NOT a big pleasure"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Positive situations and feelings",
+  "toc_examples": [
+    "sense of achievement",
+    "state of euphoria",
+    "derive pleasure from"
+  ],
+  "topics": [
+    "feelings_and_behaviour"
+  ],
+  "unit_key": "ECI-ADV-U060",
+  "unit_number": 60
+}

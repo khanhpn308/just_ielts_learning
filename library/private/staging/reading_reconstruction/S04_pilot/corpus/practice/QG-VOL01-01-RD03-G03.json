@@ -1,0 +1,78 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "45d71b0a54ccc9b24704fe6cb8a41a086b6d2fafeabec930fec9b0894cb3bd66",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1447, 5249, 7307, 5907], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 1/Test_1.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e5b05150afe",
+    "source_legacy_id": "SRC-011",
+    "source_sha256": "d20a5d7fdb7772b19141f2536d7b32f9e6e49f84e874bf47fe65e6044690fc00",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL01-01-RD03-G03",
+  "instruction_text": "Questions 37- 40\nComplete the summary using the list of words, A-J, below.\nWrite the correct letter, A-J, in boxes 37-40 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL01-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "summary-completion",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "popular"
+    },
+    {
+      "label": "B",
+      "text": "artistic"
+    },
+    {
+      "label": "C",
+      "text": "completed"
+    },
+    {
+      "label": "D",
+      "text": "eight"
+    },
+    {
+      "label": "E",
+      "text": "tuition"
+    },
+    {
+      "label": "F",
+      "text": "encouragement"
+    },
+    {
+      "label": "G",
+      "text": "inherited"
+    },
+    {
+      "label": "H",
+      "text": "four"
+    },
+    {
+      "label": "I",
+      "text": "practice"
+    },
+    {
+      "label": "J",
+      "text": "two"
+    }
+  ],
+  "start_question_number": 37,
+  "word_limit_rule": null
+}

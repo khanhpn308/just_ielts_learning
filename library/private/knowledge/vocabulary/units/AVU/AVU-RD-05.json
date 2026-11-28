@@ -1,0 +1,94 @@
+{
+  "academic_register": "academic_humanities_and_medicine",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-RD-05.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "component_type": "reading_supplementary",
+  "disciplinary_contexts": [
+    "archaeology",
+    "history_of_medicine"
+  ],
+  "exercises": [
+    {
+      "content": "1 spoken | 5 influence | 9 different levels\n2 created | 6 objects | 10 perceptive\n3 foundation | 7 ways of understanding | 11 academic subject\n4 routine | 8 method | 12 modified",
+      "exercise_id": "EX-AVU-RD-05-1",
+      "exercise_number": "1",
+      "hidden_key": true,
+      "instructions": "Find words in the first paragraph that could be replaced by the following words.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-05"
+    },
+    {
+      "content": "1 explicit | 3 conventions | 5 replete with | 7 constructing\n2 faux pas | 4 ascertain | 6 norms | 8 discarding",
+      "exercise_id": "EX-AVU-RD-05-2",
+      "exercise_number": "2",
+      "hidden_key": true,
+      "instructions": "Explain the meanings of these words in the second paragraph.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-05"
+    },
+    {
+      "content": "",
+      "exercise_id": "EX-AVU-RD-05-3",
+      "exercise_number": "3",
+      "hidden_key": true,
+      "instructions": "Underline all the adjectives in the first paragraph. Then underline the nouns they are combined with.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-05"
+    },
+    {
+      "content": "Over to you\nSearch in an online encyclopedia for an article on either archaeology or the history of medicine.\nRead the text and make a note of any useful adjective + noun combinations.",
+      "exercise_id": "EX-AVU-RD-05-4",
+      "exercise_number": "4",
+      "hidden_key": true,
+      "instructions": "Underline all the adjectives in the second paragraph. Write the nouns formed from the same root.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-05"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "word_formation",
+    "evidence_and_reasoning",
+    "evaluation"
+  ],
+  "physical_pages": [
+    116
+  ],
+  "printed_pages": [
+    114
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "language_help": [],
+    "raw_text": "Introduction\nNot everything we do is documented in writing, particularly the routine activities of our daily lives,\nbecause records in both the written and oral traditions tend to be generated for extraordinary,\nunusual, and big events. The written record is, nonetheless, the basis upon which the subject of\nhistory, of all types, is investigated. Archaeological remains, meanwhile, can be studied and used to\naccess unrecorded and mundane activities that have a significant impact on how people lived and\nunderstood their world. The aim of this book is to look beyond and behind texts and to explain\nhow artefacts and structures associated with medical practices in the Greco-Roman world can be\nexamined to determine past perceptions of health care, healers, and objects and spaces associated\nwith treatments that might not be described in textual sources. It will be shown that archaeology\nis not simply a means of cataloguing artefacts and digging through layers of soil, but an insightful\nand critical scholarly discipline that can be used to ask vital and interesting questions about\npast lifestyles and social regulations that guided people’s behaviours and, in this case, medical\npractices. The examples given in this study are period specific, but the methods and theories\nintroduced through them can be used or adapted to study other eras in history. Scholars and\nstudents unfamiliar with archaeological data and their interpretation will gain an ability to make\ncritical analyses of archaeological studies for themselves, draw upon material remains for their own\nresearch, and become familiar with the complex interpretations that can be derived from objects.\nSocial rules regarding actions and behaviours are largely realized and understood through\nhabitual performance rather than through explicit statements. For instance, it is common for visitors\nto a foreign country to make a social faux pas when they are unfamiliar with the conventions of\nthe culture. If a visitor thinks to ask someone native to the region why activities are performed\nin certain manners that differ from those with which he or she is familiar, responses tend to be\nvague, such as “it is the polite thing to do” or “it is common sense”, but trying to ascertain why\nan action is polite or a matter of common sense can be difficult. Medically related activities and\nfeelings about the ill are replete with culturally informed norms that are not verbally acknowledged,\nsuch as spacing one’s self at specific distances away from the ill, keeping silent in a doctor’s office,\nconstructing hospitals in certain manners, discarding medical waste in specific ways, and fearing\ncertain diseases and illnesses over others. Such reactions to the ill, along with spaces and objects\nassociated with them, will generally vary from one society to another.",
+    "sections": [
+      {
+        "content": "Introduction\nNot everything we do is documented in writing, particularly the routine activities of our daily lives,\nbecause records in both the written and oral traditions tend to be generated for extraordinary,\nunusual, and big events. The written record is, nonetheless, the basis upon which the subject of\nhistory, of all types, is investigated. Archaeological remains, meanwhile, can be studied and used to\naccess unrecorded and mundane activities that have a significant impact on how people lived and\nunderstood their world. The aim of this book is to look beyond and behind texts and to explain\nhow artefacts and structures associated with medical practices in the Greco-Roman world can be\nexamined to determine past perceptions of health care, healers, and objects and spaces associated\nwith treatments that might not be described in textual sources. It will be shown that archaeology\nis not simply a means of cataloguing artefacts and digging through layers of soil, but an insightful\nand critical scholarly discipline that can be used to ask vital and interesting questions about\npast lifestyles and social regulations that guided people’s behaviours and, in this case, medical\npractices. The examples given in this study are period specific, but the methods and theories\nintroduced through them can be used or adapted to study other eras in history. Scholars and\nstudents unfamiliar with archaeological data and their interpretation will gain an ability to make\ncritical analyses of archaeological studies for themselves, draw upon material remains for their own\nresearch, and become familiar with the complex interpretations that can be derived from objects.\nSocial rules regarding actions and behaviours are largely realized and understood through\nhabitual performance rather than through explicit statements. For instance, it is common for visitors\nto a foreign country to make a social faux pas when they are unfamiliar with the conventions of\nthe culture. If a visitor thinks to ask someone native to the region why activities are performed\nin certain manners that differ from those with which he or she is familiar, responses tend to be\nvague, such as “it is the polite thing to do” or “it is common sense”, but trying to ascertain why\nan action is polite or a matter of common sense can be difficult. Medically related activities and\nfeelings about the ill are replete with culturally informed norms that are not verbally acknowledged,\nsuch as spacing one’s self at specific distances away from the ill, keeping silent in a doctor’s office,\nconstructing hospitals in certain manners, discarding medical waste in specific ways, and fearing\ncertain diseases and illnesses over others. Such reactions to the ill, along with spaces and objects\nassociated with them, will generally vary from one society to another.",
+        "section_id": "TEXT",
+        "title": "Archaeology and medicine"
+      }
+    ],
+    "vocabulary_targets": []
+  },
+  "title": "Archaeology and medicine",
+  "topics": [
+    "health_and_medicine",
+    "culture_and_arts",
+    "academic_language"
+  ],
+  "unit_key": "AVU-RD-05",
+  "unit_number": "RD-05",
+  "unit_role": "supplementary_academic_reading"
+}

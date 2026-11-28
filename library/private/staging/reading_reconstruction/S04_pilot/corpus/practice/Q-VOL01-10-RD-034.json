@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a07e6dbb0fd5c4f5ea5bbd307aae58c6e6fa7f154b07851ec7e29046d525e539",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1183, 7196, 7723, 7371], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 10/test_10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-fb18a747804f",
+    "source_legacy_id": "SRC-016",
+    "source_sha256": "0d04e1d03851cb74bb011a89f65ea5ed2317061f3243d153b055a5bc2385e768",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-10-RD03-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-10-RD03",
+  "prompt_text": "34. The campaign advertising diamonds had a positive influence on society.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-10-RD-034",
+  "question_number": 34,
+  "question_type": "yes-no-not-given"
+}

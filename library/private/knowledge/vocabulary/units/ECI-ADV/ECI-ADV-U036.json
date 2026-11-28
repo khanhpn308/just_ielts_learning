@@ -1,0 +1,1484 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U036.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: the modern world",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-001",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "remote access your email",
+      "grammar_pattern": "adj + np",
+      "headword": "accent",
+      "index_pdf_page": 164,
+      "normalized_expression": "remote access your email",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-002",
+      "collocation_type": "collocational phrase",
+      "expression": "download an app",
+      "grammar_pattern": "multiword phrase",
+      "headword": "apology",
+      "index_pdf_page": 164,
+      "normalized_expression": "download an app",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-003",
+      "collocation_type": "verb + noun",
+      "expression": "push back the frontiers",
+      "grammar_pattern": "v + np",
+      "headword": "back",
+      "index_pdf_page": 165,
+      "normalized_expression": "push back the frontiers",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "Scientists and technologists are pushing back the frontiers^1 of knowledge every day."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] extending the limits public places where people can access the internet via a wireless signal ^2 short for satellite navigation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-004",
+      "collocation_type": "adjective + noun",
+      "expression": "online banking",
+      "grammar_pattern": "adj + n",
+      "headword": "balance",
+      "index_pdf_page": 165,
+      "normalized_expression": "online banking",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "Online banking is fantastic."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-005",
+      "collocation_type": "collocational phrase",
+      "expression": "swipe a card",
+      "grammar_pattern": "multiword phrase",
+      "headword": "card",
+      "index_pdf_page": 166,
+      "normalized_expression": "swipe a card",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "— It's so much easier to swipe a card than use a traditional key."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-006",
+      "collocation_type": "verb + noun",
+      "expression": "switch channels",
+      "grammar_pattern": "v + np",
+      "headword": "channel",
+      "index_pdf_page": 167,
+      "normalized_expression": "switch channels",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "— Remember when you had to get off the sofa to switch channels on your black and white TV?"
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "shut down a computer",
+      "grammar_pattern": "v + prep + np",
+      "headword": "computer",
+      "index_pdf_page": 168,
+      "normalized_expression": "shut down a computer",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-008",
+      "collocation_type": "prepositional phrase",
+      "expression": "by remote control",
+      "grammar_pattern": "prep + np",
+      "headword": "control",
+      "index_pdf_page": 168,
+      "normalized_expression": "by remote control",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "Now you turn your huge flat-screen TV on and off by remote control!"
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-009",
+      "collocation_type": "noun + noun / compound",
+      "expression": "systems crash",
+      "grammar_pattern": "n + n",
+      "headword": "cover",
+      "index_pdf_page": 168,
+      "normalized_expression": "systems crash",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "Viruses can cause systems to crash and lead to the loss of important data."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-010",
+      "collocation_type": "noun + verb",
+      "expression": "power cut",
+      "grammar_pattern": "n + v",
+      "headword": "cut",
+      "index_pdf_page": 169,
+      "normalized_expression": "power cut",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "A power cut may cause machinery to lose power and production may be halted until power is restored."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-011",
+      "collocation_type": "noun + verb",
+      "expression": "cutting-edge design",
+      "grammar_pattern": "n + v",
+      "headword": "cutting-edge",
+      "index_pdf_page": 169,
+      "normalized_expression": "cutting-edge design",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-012",
+      "collocation_type": "verb + noun",
+      "expression": "enter your PIN",
+      "grammar_pattern": "v + np",
+      "headword": "enter",
+      "index_pdf_page": 171,
+      "normalized_expression": "enter your pin",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-013",
+      "collocation_type": "verb + noun",
+      "expression": "install equipment",
+      "grammar_pattern": "v + np",
+      "headword": "epic",
+      "index_pdf_page": 171,
+      "normalized_expression": "install equipment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "There can be difficulties installing equipment and hardware can suffer from wear and tear^6."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] damage caused by ordinary use"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-014",
+      "collocation_type": "verb + noun",
+      "expression": "publish findings",
+      "grammar_pattern": "v + np",
+      "headword": "findings",
+      "index_pdf_page": 172,
+      "normalized_expression": "publish findings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "Scientists publish their findings^2 and they are developed into commercial applications."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "Scientists publish their findings, NOT finding."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] results"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-015",
+      "collocation_type": "adjective + noun",
+      "expression": "flat-screen TV",
+      "grammar_pattern": "adj + n",
+      "headword": "flat-screen",
+      "index_pdf_page": 173,
+      "normalized_expression": "flat-screen tv",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "Now you turn your huge flat-screen TV on and off by remote control!"
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-016",
+      "collocation_type": "noun + noun / compound",
+      "expression": "halt production",
+      "grammar_pattern": "n + n",
+      "headword": "halt",
+      "index_pdf_page": 174,
+      "normalized_expression": "halt production",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-017",
+      "collocation_type": "noun + noun / compound",
+      "expression": "harness technology",
+      "grammar_pattern": "n + n",
+      "headword": "harness",
+      "index_pdf_page": 174,
+      "normalized_expression": "harness technology",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-018",
+      "collocation_type": "adjective + noun",
+      "expression": "high-definition TV",
+      "grammar_pattern": "adj + n",
+      "headword": "high-definition",
+      "index_pdf_page": 175,
+      "normalized_expression": "high-definition tv",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "— High-definition TV – the picture is fantastic compared with before."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-019",
+      "collocation_type": "noun + noun / compound",
+      "expression": "wireless hotspot",
+      "grammar_pattern": "n + n",
+      "headword": "hostility",
+      "index_pdf_page": 175,
+      "normalized_expression": "wireless hotspot",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-020",
+      "collocation_type": "verb + noun",
+      "expression": "store music",
+      "grammar_pattern": "v + np",
+      "headword": "muffled",
+      "index_pdf_page": 179,
+      "normalized_expression": "store music",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-021",
+      "collocation_type": "verb + noun",
+      "expression": "restore power",
+      "grammar_pattern": "v + np",
+      "headword": "power",
+      "index_pdf_page": 181,
+      "normalized_expression": "restore power",
+      "original_examples": [],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-022",
+      "collocation_type": "verb + noun",
+      "expression": "publish research",
+      "grammar_pattern": "v + np",
+      "headword": "publish",
+      "index_pdf_page": 182,
+      "normalized_expression": "publish research",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "They published some interesting research, NOT researches."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-023",
+      "collocation_type": "verb + adverb",
+      "expression": "run smoothly",
+      "grammar_pattern": "v + adv",
+      "headword": "run",
+      "index_pdf_page": 184,
+      "normalized_expression": "run smoothly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "But things do not always run smoothly^5."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] work without problems"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-024",
+      "collocation_type": "verb + noun",
+      "expression": "use satnav",
+      "grammar_pattern": "v + np",
+      "headword": "safeguard",
+      "index_pdf_page": 184,
+      "normalized_expression": "use satnav",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "— I use satnav^2 in the car all the time – much easier than looking at a paper map."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] results"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-025",
+      "collocation_type": "verb + noun",
+      "expression": "wear and tear",
+      "grammar_pattern": "v + np",
+      "headword": "team",
+      "index_pdf_page": 187,
+      "normalized_expression": "wear and tear",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "There can be difficulties installing equipment and hardware can suffer from wear and tear^6."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] damage caused by ordinary use"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-026",
+      "collocation_type": "adjective + noun",
+      "expression": "Wi-Fi hotspots",
+      "grammar_pattern": "adj + n",
+      "headword": "Wi-Fi",
+      "index_pdf_page": 190,
+      "normalized_expression": "wi-fi hotspots",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "B",
+          "text": "— Wi-Fi hotspots^1 are fantastic – I can easily get online using my own laptop."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] extending the limits public places where people can access the internet via a wireless signal ^2 short for satellite navigation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U036-027",
+      "collocation_type": "collocational phrase",
+      "expression": "power is restored",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "power is restored",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 80,
+          "printed_page": 76,
+          "section_id": "A",
+          "text": "A power cut may cause machinery to lose power and production may be halted until power is restored."
+        }
+      ],
+      "physical_page": 80,
+      "printed_page": 76,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy",
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-ADV-U036",
+      "unit_number": 36,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U036-36.1",
+        "exercise_number": "36.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 81,
+        "prerequisite_confidence": "high",
+        "printed_page": 77,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U036-003",
+          "COL-ECI-ADV-U036-010",
+          "COL-ECI-ADV-U036-011",
+          "COL-ECI-ADV-U036-013",
+          "COL-ECI-ADV-U036-014",
+          "COL-ECI-ADV-U036-016",
+          "COL-ECI-ADV-U036-017",
+          "COL-ECI-ADV-U036-022",
+          "COL-ECI-ADV-U036-023",
+          "COL-ECI-ADV-U036-027"
+        ],
+        "required_expressions": [
+          "push back the frontiers",
+          "power cut",
+          "cutting-edge design",
+          "install equipment",
+          "publish findings",
+          "halt production",
+          "harness technology",
+          "publish research",
+          "run smoothly",
+          "power is restored"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U036-003",
+            "evidence_source": "answer_key",
+            "expression": "push back the frontiers",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-010",
+            "evidence_source": "answer_key",
+            "expression": "power cut",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-011",
+            "evidence_source": "answer_key",
+            "expression": "cutting-edge design",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-013",
+            "evidence_source": "answer_key",
+            "expression": "install equipment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-014",
+            "evidence_source": "answer_key",
+            "expression": "publish findings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-016",
+            "evidence_source": "answer_key",
+            "expression": "halt production",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-017",
+            "evidence_source": "answer_key",
+            "expression": "harness technology",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-022",
+            "evidence_source": "answer_key",
+            "expression": "publish research",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-023",
+            "evidence_source": "answer_key",
+            "expression": "run smoothly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-027",
+            "evidence_source": "answer_key",
+            "expression": "power is restored",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U036"
+      },
+      "annotated_content": "1 If you switch off your computer without shutting it properly, you may lose data.\n2 I didn’t expect everything to run gently in my new job but I didn’t imagine it would be quite\nas difficult as it was.\n3 Alex had some technical problems initiating his new computer equipment.\n4 The company is famous for its cutting-side design.\n5 If they’d serviced their machines regularly, they wouldn’t have had to halt producing.\n6 Vic dreams of making a discovery that would help to push out the frontiers of science.\n7 Scientists usually publicise their findings in academic journals.\n8 There was a power break this morning. The power went off at ten and it wasn’t restorated\ntill midday.\n9 Noah loves pure research but his brother is more interested in the application of research to\npractical projects and in harassing new technology for commercial ends.\n10 They carried out researches over a ten-year period and finally published their finding\nthis month.",
+      "content": "1 If you switch off your computer without shutting it properly, you may lose data.\n2 I didn’t expect everything to run gently in my new job but I didn’t imagine it would be quite\nas difficult as it was.\n3 Alex had some technical problems initiating his new computer equipment.\n4 The company is famous for its cutting-side design.\n5 If they’d serviced their machines regularly, they wouldn’t have had to halt producing.\n6 Vic dreams of making a discovery that would help to push out the frontiers of science.\n7 Scientists usually publicise their findings in academic journals.\n8 There was a power break this morning. The power went off at ten and it wasn’t restorated\ntill midday.\n9 Noah loves pure research but his brother is more interested in the application of research to\npractical projects and in harassing new technology for commercial ends.\n10 They carried out researches over a ten-year period and finally published their finding\nthis month.",
+      "exercise_id": "EX-ECI-ADV-U036-36.1",
+      "exercise_number": "36.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Correct the collocation errors in these sentences. In some sentences there is more than one error.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 81,
+      "printed_page": 77,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U036"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U036-36.2",
+        "exercise_number": "36.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 81,
+        "prerequisite_confidence": "high",
+        "printed_page": 77,
+        "referenced_theory_sections": [
+          "B"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U036-006",
+          "COL-ECI-ADV-U036-008",
+          "COL-ECI-ADV-U036-024"
+        ],
+        "required_expressions": [
+          "switch channels",
+          "by remote control",
+          "use satnav"
+        ],
+        "required_target_count": 3,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U036-006",
+            "evidence_source": "answer_key",
+            "expression": "switch channels",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-008",
+            "evidence_source": "answer_key",
+            "expression": "by remote control",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-024",
+            "evidence_source": "answer_key",
+            "expression": "use satnav",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U036"
+      },
+      "annotated_content": "1   3\nShe’s   .   He’s   .\n2   4\nHe’s   .   She’s   .",
+      "content": "1   3\nShe’s   .   He’s   .\n2   4\nHe’s   .   She’s   .",
+      "exercise_id": "EX-ECI-ADV-U036-36.2",
+      "exercise_number": "36.2",
+      "hidden_key": true,
+      "instructions": "What are the people in the pictures doing? Answer using a collocation from B.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 81,
+      "printed_page": 77,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U036"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U036-36.3",
+        "exercise_number": "36.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 81,
+        "prerequisite_confidence": "high",
+        "printed_page": 77,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U036-002",
+          "COL-ECI-ADV-U036-004",
+          "COL-ECI-ADV-U036-006",
+          "COL-ECI-ADV-U036-008",
+          "COL-ECI-ADV-U036-009",
+          "COL-ECI-ADV-U036-018",
+          "COL-ECI-ADV-U036-025"
+        ],
+        "required_expressions": [
+          "download an app",
+          "online banking",
+          "switch channels",
+          "by remote control",
+          "systems crash",
+          "high-definition TV",
+          "wear and tear"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U036-002",
+            "evidence_source": "answer_key",
+            "expression": "download an app",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-004",
+            "evidence_source": "answer_key",
+            "expression": "online banking",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-006",
+            "evidence_source": "answer_key",
+            "expression": "switch channels",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-008",
+            "evidence_source": "answer_key",
+            "expression": "by remote control",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-009",
+            "evidence_source": "answer_key",
+            "expression": "systems crash",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-018",
+            "evidence_source": "answer_key",
+            "expression": "high-definition TV",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-025",
+            "evidence_source": "answer_key",
+            "expression": "wear and tear",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U036"
+      },
+      "annotated_content": "1 What three technological developments have made watching television a better experience?\n2 What might happen if the computer systems in a company suddenly became overloaded, or\nthere was a serious problem with the software or hardware?\n3 Is it always necessary for people to visit the bank personally to do their business?\n4 What might you try to find at an airport if you, say, wanted to check your email from\nyour own laptop?\n5 You want to watch TV but a boring programme has come on. What do you do?\n6 You are tired of performing the same tasks on your phone. You want something different.\nWhat can you do?\n7 What eventually happens to electrical items that you use a lot?",
+      "content": "1 What three technological developments have made watching television a better experience?\n2 What might happen if the computer systems in a company suddenly became overloaded, or\nthere was a serious problem with the software or hardware?\n3 Is it always necessary for people to visit the bank personally to do their business?\n4 What might you try to find at an airport if you, say, wanted to check your email from\nyour own laptop?\n5 You want to watch TV but a boring programme has come on. What do you do?\n6 You are tired of performing the same tasks on your phone. You want something different.\nWhat can you do?\n7 What eventually happens to electrical items that you use a lot?",
+      "exercise_id": "EX-ECI-ADV-U036-36.3",
+      "exercise_number": "36.3",
+      "hidden_key": true,
+      "instructions": "Answer these questions using collocations from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 81,
+      "printed_page": 77,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U036"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U036-36.4",
+        "exercise_number": "36.4",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 81,
+        "prerequisite_confidence": "partial",
+        "printed_page": 77,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U036-004",
+          "COL-ECI-ADV-U036-008"
+        ],
+        "required_expressions": [
+          "online banking",
+          "by remote control"
+        ],
+        "required_target_count": 2,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U036-004",
+            "evidence_source": "answer_key",
+            "expression": "online banking",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U036-008",
+            "evidence_source": "answer_key",
+            "expression": "by remote control",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U036"
+      },
+      "annotated_content": "1 What collocations with screen can be used to mean (a) TV and (b) the cinema?\n2 What can online collocate with as well as shopping and banking?\n3 What can remote collocate with as well as access and control?\ndictionary.cambridge.org",
+      "content": "1 What collocations with screen can be used to mean (a) TV and (b) the cinema?\n2 What can online collocate with as well as shopping and banking?\n3 What can remote collocate with as well as access and control?\ndictionary.cambridge.org",
+      "exercise_id": "EX-ECI-ADV-U036-36.4",
+      "exercise_number": "36.4",
+      "hidden_key": true,
+      "instructions": "Use a dictionary to help you answer the questions.",
+      "italic_spans": [
+        "screen",
+        "online",
+        "shopping",
+        "banking",
+        "remote",
+        "access",
+        "control"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 81,
+      "printed_page": 77,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U036"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    80,
+    81
+  ],
+  "printed_pages": [
+    76,
+    77
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "extending the limits public places where people can access the internet via a wireless signal ^2 short for satellite navigation",
+      "2": "results",
+      "3": "making use of",
+      "4": "the most innovative design",
+      "5": "work without problems",
+      "6": "damage caused by ordinary use",
+      "7": "switched off completely"
+    },
+    "raw_text": "A  Technology in business\nScientists and technologists are pushing back the frontiers^1 of\nknowledge every day. Scientists publish their findings^2 and they are\ndeveloped into commercial applications. We have become very skilled\nat harnessing^3 technology in all sorts of creative ways. New cutting-\nedge design^4 is transforming our daily lives and our businesses. But\nthings do not always run smoothly^5. There can be difficulties installing\nequipment and hardware can suffer from wear and tear^6. Viruses can\ncause systems to crash and lead to the loss of important data.\nA power cut may cause machinery to lose power and production may\nbe halted until power is restored. If computers have to be shut down^7\nfor even a short time, it can cause a variety of problems.\nCommon mistakes\n• Findings is almost always used in the plural. Scientists publish their findings, NOT finding.\n• Research is uncountable. They published some interesting research, NOT researches.\n\nB  Innovations\nWe asked you to tell us which technical innovation has\nmost improved your life.\n— I never carry much ‘real money’. I just put a card in a slot and enter my PIN.\n— It's so much easier to swipe a card than use a traditional key.\n— Remember when you had to rush out to the bank in your lunch hour? Online banking is\nfantastic.\n— My music collection used to take up a whole wall of my room. Now I’ve got far more\nmusic stored on my phone.\n— How did people manage without mobile phones? I love downloading new apps!\n— Wi-Fi hotspots^1 are fantastic – I can easily get online using my own laptop.\n— I travel a lot and it’s great to be able to get remote access to my email.\n— Remember when you had to get off the sofa to switch channels on your black and white\nTV? Now you turn your huge flat-screen TV on and off by remote control!\n— High-definition TV – the picture is fantastic compared with before.\n— I use satnav^2 in the car all the time – much easier than looking at a paper map.\nTip\nGo to www.newscientist.com and click on a link that appeals to you.\n\nFootnotes:\n^1 extending the limits public places where people can access the internet via a wireless signal ^2 short for satellite navigation\n^2 results\n^3 making use of\n^4 the most innovative design\n^5 work without problems\n^6 damage caused by ordinary use\n^7 switched off completely",
+    "sections": [
+      {
+        "bold_spans": [
+          "pushing back the frontiers",
+          "publish",
+          "findings",
+          "harnessing",
+          "technology",
+          "cutting-",
+          "edge design",
+          "run smoothly",
+          "installing",
+          "equipment",
+          "wear and tear",
+          "systems",
+          "crash",
+          "power cut",
+          "production may",
+          "be halted",
+          "power is restored",
+          "computers",
+          "shut down",
+          "Common mistakes",
+          "published",
+          "interesting",
+          "research"
+        ],
+        "content": "Scientists and technologists are pushing back the frontiers^1 of\nknowledge every day. Scientists publish their findings^2 and they are\ndeveloped into commercial applications. We have become very skilled\nat harnessing^3 technology in all sorts of creative ways. New cutting-\nedge design^4 is transforming our daily lives and our businesses. But\nthings do not always run smoothly^5. There can be difficulties installing\nequipment and hardware can suffer from wear and tear^6. Viruses can\ncause systems to crash and lead to the loss of important data.\nA power cut may cause machinery to lose power and production may\nbe halted until power is restored. If computers have to be shut down^7\nfor even a short time, it can cause a variety of problems.\nCommon mistakes\n• Findings is almost always used in the plural. Scientists publish their findings, NOT finding.\n• Research is uncountable. They published some interesting research, NOT researches.",
+        "italic_spans": [
+          "Findings",
+          "Research"
+        ],
+        "section_id": "A",
+        "title": "Technology in business"
+      },
+      {
+        "bold_spans": [
+          "We asked you to tell us which technical innovation has",
+          "most improved your life",
+          "enter my PIN",
+          "swipe a card",
+          "Online banking",
+          "music stored",
+          "downloading",
+          "apps",
+          "Wi-Fi hotspots",
+          "remote",
+          "access",
+          "email",
+          "switch channels",
+          "flat-screen TV",
+          "by remote control",
+          "High-definition TV",
+          "use satnav",
+          "Tip"
+        ],
+        "content": "We asked you to tell us which technical innovation has\nmost improved your life.\n— I never carry much ‘real money’. I just put a card in a slot and enter my PIN.\n— It's so much easier to swipe a card than use a traditional key.\n— Remember when you had to rush out to the bank in your lunch hour? Online banking is\nfantastic.\n— My music collection used to take up a whole wall of my room. Now I’ve got far more\nmusic stored on my phone.\n— How did people manage without mobile phones? I love downloading new apps!\n— Wi-Fi hotspots^1 are fantastic – I can easily get online using my own laptop.\n— I travel a lot and it’s great to be able to get remote access to my email.\n— Remember when you had to get off the sofa to switch channels on your black and white\nTV? Now you turn your huge flat-screen TV on and off by remote control!\n— High-definition TV – the picture is fantastic compared with before.\n— I use satnav^2 in the car all the time – much easier than looking at a paper map.\nTip\nGo to www.newscientist.com and click on a link that appeals to you.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Innovations"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "extending the limits public places where people can access the internet via a wireless signal ^2 short for satellite navigation",
+      "2": "results",
+      "3": "making use of",
+      "4": "the most innovative design",
+      "5": "work without problems",
+      "6": "damage caused by ordinary use",
+      "7": "switched off completely"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Tip",
+        "section_id": "B",
+        "text": "Tip Go to www.newscientist.com and click on a link that appeals to you."
+      }
+    ]
+  },
+  "title": "Science and technology",
+  "toc_examples": [
+    "harness technology",
+    "cutting-edge design",
+    "Wi-Fi hotspots"
+  ],
+  "topics": [
+    "business_and_economy",
+    "science_and_technology"
+  ],
+  "unit_key": "ECI-ADV-U036",
+  "unit_number": 36
+}

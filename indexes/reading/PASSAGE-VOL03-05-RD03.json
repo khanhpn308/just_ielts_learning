@@ -1,0 +1,248 @@
+{
+  "passage_id": "PASSAGE-VOL03-05-RD03",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-05-RD03.json",
+  "title": "The dark side of the technological boom",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD03-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-027.json",
+          "question_id": "Q-VOL03-05-RD-027",
+          "numbers": [
+            27
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-027": "SLOT-VOL03-05-RD03-027"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-028.json",
+          "question_id": "Q-VOL03-05-RD-028",
+          "numbers": [
+            28
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-028": "SLOT-VOL03-05-RD03-028"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-029.json",
+          "question_id": "Q-VOL03-05-RD-029",
+          "numbers": [
+            29
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-029": "SLOT-VOL03-05-RD03-029"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD03-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-030.json",
+          "question_id": "Q-VOL03-05-RD-030",
+          "numbers": [
+            30
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-030": "SLOT-VOL03-05-RD03-030"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-031.json",
+          "question_id": "Q-VOL03-05-RD-031",
+          "numbers": [
+            31
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-031": "SLOT-VOL03-05-RD03-031"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-032.json",
+          "question_id": "Q-VOL03-05-RD-032",
+          "numbers": [
+            32
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-032": "SLOT-VOL03-05-RD03-032"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-033.json",
+          "question_id": "Q-VOL03-05-RD-033",
+          "numbers": [
+            33
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-033": "SLOT-VOL03-05-RD03-033"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-034.json",
+          "question_id": "Q-VOL03-05-RD-034",
+          "numbers": [
+            34
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-034": "SLOT-VOL03-05-RD03-034"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-035.json",
+          "question_id": "Q-VOL03-05-RD-035",
+          "numbers": [
+            35
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-035": "SLOT-VOL03-05-RD03-035"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD03-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-036.json",
+          "question_id": "Q-VOL03-05-RD-036",
+          "numbers": [
+            36
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-036": "SLOT-VOL03-05-RD03-036"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-037.json",
+          "question_id": "Q-VOL03-05-RD-037",
+          "numbers": [
+            37
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-037": "SLOT-VOL03-05-RD03-037"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-038.json",
+          "question_id": "Q-VOL03-05-RD-038",
+          "numbers": [
+            38
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-038": "SLOT-VOL03-05-RD03-038"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-039.json",
+          "question_id": "Q-VOL03-05-RD-039",
+          "numbers": [
+            39
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-039": "SLOT-VOL03-05-RD03-039"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-040.json",
+          "question_id": "Q-VOL03-05-RD-040",
+          "numbers": [
+            40
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-040": "SLOT-VOL03-05-RD03-040"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 14
+}

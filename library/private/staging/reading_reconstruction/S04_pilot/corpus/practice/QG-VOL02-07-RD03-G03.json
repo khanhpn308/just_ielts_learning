@@ -1,0 +1,78 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "0ceb13cfbc4453d9a4b9b6524c5fcbe64cd9dc760830eb23fcb0c47e30091962",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [520, 5190, 6566, 5998], \"page\": 114}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL02-07-RD03-G03",
+  "instruction_text": "Questions 37 – 40\nComplete the summary using the list of words, A-J, below.\nWrite the correct letter, A-J, in boxes 37-40 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL02-07-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "summary-completion",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "back"
+    },
+    {
+      "label": "B",
+      "text": "brain"
+    },
+    {
+      "label": "C",
+      "text": "view"
+    },
+    {
+      "label": "D",
+      "text": "convex"
+    },
+    {
+      "label": "E",
+      "text": "sight"
+    },
+    {
+      "label": "F",
+      "text": "nose"
+    },
+    {
+      "label": "G",
+      "text": "round"
+    },
+    {
+      "label": "H",
+      "text": "hollow"
+    },
+    {
+      "label": "I",
+      "text": "drawing"
+    },
+    {
+      "label": "J",
+      "text": "preconception"
+    }
+  ],
+  "start_question_number": 37,
+  "word_limit_rule": null
+}

@@ -1,0 +1,135 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "8c1ab20e4dc760b8e05c150f386f51d3500285616208449eda32f14ad5facb21",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:36",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0021"
+    },
+    "card_number": 36,
+    "cue_card_bullet_points": [
+      "What animals are in it?",
+      "What the story/book is about",
+      "Why you read the story/book",
+      "And explain what you think of this story/book"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-07",
+        "group_title": "TRUYỀN THÔNG, CÔNG NGHỆ & HỌC TẬP",
+        "sample_codes": [
+          "7.1",
+          "7.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-036",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Why do children enjoy stories about animals?",
+      "What can people learn from animal stories?",
+      "Do films influence how people view animals?",
+      "Why are animals often used in stories?",
+      "Should children learn about animals at school?",
+      "Do people care more about animal welfare nowadays?"
+    ],
+    "prompt_questions": [
+      "Describe a story/book with animals in it"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-07 (7.1 - Khóa học ngoại ngữ online - Học ngôn ngữ, Vấn đề công nghệ)]\nI want to talk about an online English course that impressed me a lot. I have been trying to learn another language for years, but it was always difficult. Last month, I found this course on the internet. The lessons were very interactive and fun. When I was a child, I learned how to draw, and this course used a lot of drawings and pictures to teach vocabulary, which reminded me of my childhood. During the course, I had to face a challenging technological problem when my microphone didn't work. However, the support team helped me fix it quickly. This course really helped me improve my speaking skills. I feel very confident now. It was a highly effective way to learn, and it made studying a new language a very enjoyable experience.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      21
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-036",
+    "target_vocabulary": [
+      "Interactive",
+      "Confident",
+      "Effective",
+      "Enjoyable",
+      "Brilliant",
+      "Entertaining",
+      "Educational",
+      "Moved"
+    ],
+    "topic": "Describe a story/book with animals in it"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "7e9127ffac2175b8969d88395fc7d6c8afde81da4aa8133d34e10955af15335d",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:36",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0021"
+    },
+    "card_number": 36,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-07",
+        "group_title": "TRUYỀN THÔNG, CÔNG NGHỆ & HỌC TẬP",
+        "sample_codes": [
+          "7.1",
+          "7.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-036",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Why do children enjoy stories about animals?",
+      "What can people learn from animal stories?",
+      "Do films influence how people view animals?",
+      "Why are animals often used in stories?",
+      "Should children learn about animals at school?",
+      "Do people care more about animal welfare nowadays?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      21
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-036",
+    "target_vocabulary": [],
+    "topic": "Describe a story/book with animals in it"
+  }
+}

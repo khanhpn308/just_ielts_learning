@@ -1,0 +1,258 @@
+{
+  "passage_id": "PASSAGE-VOL06-02-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-02-RD01.json",
+  "title": "The world's first cities",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-02-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-001.json",
+          "question_id": "Q-VOL06-02-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-001": "SLOT-VOL06-02-RD-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-002.json",
+          "question_id": "Q-VOL06-02-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-002": "SLOT-VOL06-02-RD-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-003.json",
+          "question_id": "Q-VOL06-02-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-003": "SLOT-VOL06-02-RD-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-004.json",
+          "question_id": "Q-VOL06-02-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-004": "SLOT-VOL06-02-RD-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-005.json",
+          "question_id": "Q-VOL06-02-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-005": "SLOT-VOL06-02-RD-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-006.json",
+          "question_id": "Q-VOL06-02-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-006": "SLOT-VOL06-02-RD-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-02-RD01-G02.json",
+      "context": "Early changes in Mesopotamia Changes in organisation of farming Improved agricultural methods led to: a food 7 ……………………….  being used as insurance a wider range of crops being grown the development of industry and consumerism increased specialisation amongst workers greater control by institutions Temples were built in the shape of large 8 ………………………. had large 9 ………………………. where produce was kept many needed 10 ………………………. to manage the farms acted as 11 ………………………. in hard economic periods The development of writing people wrote on surfaces made of 12 ………………………. written records remained undamaged after 13 ………………………. archives they were kept in",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-007.json",
+          "question_id": "Q-VOL06-02-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-007": "SLOT-VOL06-02-RD-007"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-007": {
+              "end": 121,
+              "start": 109,
+              "token": "7 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-008.json",
+          "question_id": "Q-VOL06-02-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-008": "SLOT-VOL06-02-RD-008"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-008": {
+              "end": 352,
+              "start": 340,
+              "token": "8 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-009.json",
+          "question_id": "Q-VOL06-02-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-009": "SLOT-VOL06-02-RD-009"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-009": {
+              "end": 375,
+              "start": 363,
+              "token": "9 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-010.json",
+          "question_id": "Q-VOL06-02-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-010": "SLOT-VOL06-02-RD-010"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-010": {
+              "end": 424,
+              "start": 411,
+              "token": "10 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-011.json",
+          "question_id": "Q-VOL06-02-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-011": "SLOT-VOL06-02-RD-011"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-011": {
+              "end": 467,
+              "start": 454,
+              "token": "11 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-012.json",
+          "question_id": "Q-VOL06-02-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-012": "SLOT-VOL06-02-RD-012"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-012": {
+              "end": 566,
+              "start": 553,
+              "token": "12 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-02-RD-013.json",
+          "question_id": "Q-VOL06-02-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL06-02-RD-013": "SLOT-VOL06-02-RD-013"
+          },
+          "blanks": {
+            "SLOT-VOL06-02-RD-013": {
+              "end": 621,
+              "start": 608,
+              "token": "13 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

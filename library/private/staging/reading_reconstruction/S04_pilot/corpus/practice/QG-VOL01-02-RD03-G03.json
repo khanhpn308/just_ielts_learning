@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "67cf81f58994c42f327b5e4f024d475621b11f01d632adfcdb65fa3dd3a02237",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1452, 1019, 6812, 1647], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL01-02-RD03-G03",
+  "instruction_text": "Questions 36 - 40\nChoose the correct letter, A, B, C or D\nWrite the correct letter in boxes 36-40 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL01-02-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "multiple-choice-single",
+  "shared_options": null,
+  "start_question_number": 36,
+  "word_limit_rule": null
+}

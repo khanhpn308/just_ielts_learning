@@ -1,0 +1,88 @@
+{
+  "academic_register": "academic_analytical",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-RD-06.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "component_type": "reading_supplementary",
+  "disciplinary_contexts": [
+    "educational_technology",
+    "cognitive_science",
+    "data_visualisation"
+  ],
+  "exercises": [
+    {
+      "content": "1 commonplace | 5 multiplicity | 9 asserting | 13 proximity\n2 annotating | 6 ubiquity | 10 selective | 14 inferences\n3 predominantly | 7 dumb down | 11 cognitive | 15 emerge\n4 consume | 8 pretty up | 12 augment | 16 laboriously",
+      "exercise_id": "EX-AVU-RD-06-1",
+      "exercise_number": "1",
+      "hidden_key": true,
+      "instructions": "Explain the meanings of these words in the text.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-06"
+    },
+    {
+      "content": "Treated broadly, a visualisation is a 1 ______ of something that preserves, at least in 2 ______ ,\nsome of the inherent visual or spatial information of the 3 ______ , such as its shape, colour,\ntexture, size, or spatial orientation. This 4 ______ might be represented quite directly, in the\n5 ______ of road maps or diagrams for constructing furniture, or more abstractly, as is seen with\nline graphs or Venn 6 ______",
+      "exercise_id": "EX-AVU-RD-06-2",
+      "exercise_number": "2",
+      "hidden_key": true,
+      "instructions": "Read this paragraph from the text. Try to complete it with the missing words without looking back at the text.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-06"
+    },
+    {
+      "content": "",
+      "exercise_id": "EX-AVU-RD-06-3",
+      "exercise_number": "3",
+      "hidden_key": true,
+      "instructions": "Choose ten words and expressions from the text that you would like to learn. Write them in your vocabulary notebook in a way that will help you learn them – in a context that is personally meaningful, perhaps.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-06"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "evaluation",
+    "comparison_and_contrast",
+    "definition_and_explanation"
+  ],
+  "physical_pages": [
+    117
+  ],
+  "printed_pages": [
+    115
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "language_help": [
+      "When you work on a text, prepare some exercises of your own to help you learn vocabulary from it. These could focus on meanings, on word combinations or on words formed from the same root as words in the text. Do the exercises a few days after reading the text as useful revision of its language."
+    ],
+    "raw_text": "SEEING THINGS DIFFERENTLY | we know about learning with visualisations that can help us\ndesign better educational experiences?\nTreated broadly, a visualisation is a representation\nVisualisations surround us as we work, play and learn. Enter a typical classroom and you will find the walls\nof something that preserves, at least in part, some of the\ncovered with pictures, photographs, cartoons, diagrams,\nmaps and graphs. But the world is changing. Interactive\nwhiteboards are now commonplace and teachers project\nanimations onto them while annotating and describing\nthe images for the students. Textbooks are no longer\npredominantly textual, but are rich with images, and their\ndigital versions burst with videos and multimedia. Graphs\nneed not only be constructed by calculating values from an\nequation, organising them in a table and then translating\nthem to paper. Now anyone can draw them using software.\nWe can even grab part of the line and see the equation\nchange as a result. And students in the classrooms do not\njust consume visualisations produced by others, but sketch\ntheir ideas, upload videos they have created and summarise\ntheir understanding using mind-mapping software. It is\nperhaps only within formal assessments that we continue to\nplace so much emphasis on written expression.\nGiven the multiplicity and ubiquity of visual\nrepresentations, it seems sensible to ask whether this is\na good thing for education. Are students benefiting from\nvisualisations as they learn languages, study mathematics\nor develop their understanding of scientific practices? Or,\ninstead, have we dumbed down and prettied up education\nwithout considering the consequences?\nAs ever, the answer is nuanced. There are distinct\nbenefits to learning with visualisations, but it is more\ncomplicated than simply asserting that ‘a picture is worth\na thousand words’ and hoping for the best. As we continue\nto move into an increasingly visual digital future, what do\ninherent visual or spatial information of the original, such\nas its shape, colour, texture, size, or spatial orientation.\nThis information might be represented quite directly, in the\ncase of road maps or diagrams for constructing furniture,\nor more abstractly, as is seen with line graphs or Venn\ndiagrams.\nVisualisations are always selective and can also\nexaggerate or add extra information. When we look at a\nroad map, for example, we do not want to see every bend\nand twist in the road, nor every tree or house a street passes\nby, but we do value artificial colouring to indicate whether\nit is a narrow or wider road.\nThere are cognitive advantages to this. Visualisations\ncan augment our memory, for example. When we represent\ninformation externally, rather than trying to remember it,\nwe free up our short-term memory so that it can be used\nmore efficiently. Imagine trying to remember a series of\ndirections when finding your way around a new city, rather\nthan simply looking at a map. We also tend to remember\nthings that have been represented visually as well as\nverbally over the long term.\nVisualisations organise information more efficiently,\ngrouping relevant elements by physical proximity or by\nother forms of visual cues such as colour or connecting\nlines. As a consequence, when we inspect a visualisation\nas opposed to written description, we do not have to work\nhard to find related information, and any inferences seem to\nemerge, rather than having to be laboriously constructed.",
+    "sections": [
+      {
+        "content": "SEEING THINGS DIFFERENTLY | we know about learning with visualisations that can help us\ndesign better educational experiences?\nTreated broadly, a visualisation is a representation\nVisualisations surround us as we work, play and learn. Enter a typical classroom and you will find the walls\nof something that preserves, at least in part, some of the\ncovered with pictures, photographs, cartoons, diagrams,\nmaps and graphs. But the world is changing. Interactive\nwhiteboards are now commonplace and teachers project\nanimations onto them while annotating and describing\nthe images for the students. Textbooks are no longer\npredominantly textual, but are rich with images, and their\ndigital versions burst with videos and multimedia. Graphs\nneed not only be constructed by calculating values from an\nequation, organising them in a table and then translating\nthem to paper. Now anyone can draw them using software.\nWe can even grab part of the line and see the equation\nchange as a result. And students in the classrooms do not\njust consume visualisations produced by others, but sketch\ntheir ideas, upload videos they have created and summarise\ntheir understanding using mind-mapping software. It is\nperhaps only within formal assessments that we continue to\nplace so much emphasis on written expression.\nGiven the multiplicity and ubiquity of visual\nrepresentations, it seems sensible to ask whether this is\na good thing for education. Are students benefiting from\nvisualisations as they learn languages, study mathematics\nor develop their understanding of scientific practices? Or,\ninstead, have we dumbed down and prettied up education\nwithout considering the consequences?\nAs ever, the answer is nuanced. There are distinct\nbenefits to learning with visualisations, but it is more\ncomplicated than simply asserting that ‘a picture is worth\na thousand words’ and hoping for the best. As we continue\nto move into an increasingly visual digital future, what do\ninherent visual or spatial information of the original, such\nas its shape, colour, texture, size, or spatial orientation.\nThis information might be represented quite directly, in the\ncase of road maps or diagrams for constructing furniture,\nor more abstractly, as is seen with line graphs or Venn\ndiagrams.\nVisualisations are always selective and can also\nexaggerate or add extra information. When we look at a\nroad map, for example, we do not want to see every bend\nand twist in the road, nor every tree or house a street passes\nby, but we do value artificial colouring to indicate whether\nit is a narrow or wider road.\nThere are cognitive advantages to this. Visualisations\ncan augment our memory, for example. When we represent\ninformation externally, rather than trying to remember it,\nwe free up our short-term memory so that it can be used\nmore efficiently. Imagine trying to remember a series of\ndirections when finding your way around a new city, rather\nthan simply looking at a map. We also tend to remember\nthings that have been represented visually as well as\nverbally over the long term.\nVisualisations organise information more efficiently,\ngrouping relevant elements by physical proximity or by\nother forms of visual cues such as colour or connecting\nlines. As a consequence, when we inspect a visualisation\nas opposed to written description, we do not have to work\nhard to find related information, and any inferences seem to\nemerge, rather than having to be laboriously constructed.",
+        "section_id": "TEXT",
+        "title": "Seeing things differently"
+      }
+    ],
+    "vocabulary_targets": []
+  },
+  "title": "Seeing things differently",
+  "topics": [
+    "education_and_learning",
+    "science_and_technology",
+    "academic_language"
+  ],
+  "unit_key": "AVU-RD-06",
+  "unit_number": "RD-06",
+  "unit_role": "supplementary_academic_reading"
+}

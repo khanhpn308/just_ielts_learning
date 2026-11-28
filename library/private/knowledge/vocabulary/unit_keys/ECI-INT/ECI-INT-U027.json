@@ -1,0 +1,89 @@
+{
+  "answer_key": {
+    "answers": {
+      "27.1": "1 d    2 c    3 a    4 f    5 b    6 e",
+      "27.2": "1 hacked\n2 blocking\n3 crashed\n4 back up\n5 click\n6 download",
+      "27.3": "1 Steve\n2 Elise\n3 Saleema\n4 Helena\n5 Ethan\n6 Ned",
+      "27.4": "1 c\n2 a\n3 b\n4 a",
+      "27.5": "1 I made a note of the most useful websites.\n2 You can search the database by keyword.\n3 You need to evaluate information from websites critically. Or You need to critically evaluate\ninformation from websites.\n4 We searched through some of the back issues."
+    },
+    "exercises": {
+      "27.1": {
+        "annotated_answer_text": "1 d    2 c    3 a    4 f    5 b    6 e",
+        "answer_text": "1 d    2 c    3 a    4 f    5 b    6 e",
+        "exercise_id": "EX-ECI-INT-U027-27.1",
+        "exercise_number": "27.1",
+        "physical_pages": [
+          144
+        ],
+        "printed_pages": [
+          140
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "27.2": {
+        "annotated_answer_text": "1 hacked\n2 blocking\n3 crashed\n4 back up\n5 click\n6 download",
+        "answer_text": "1 hacked\n2 blocking\n3 crashed\n4 back up\n5 click\n6 download",
+        "exercise_id": "EX-ECI-INT-U027-27.2",
+        "exercise_number": "27.2",
+        "physical_pages": [
+          144
+        ],
+        "printed_pages": [
+          140
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "27.3": {
+        "annotated_answer_text": "1 Steve\n2 Elise\n3 Saleema\n4 Helena\n5 Ethan\n6 Ned",
+        "answer_text": "1 Steve\n2 Elise\n3 Saleema\n4 Helena\n5 Ethan\n6 Ned",
+        "exercise_id": "EX-ECI-INT-U027-27.3",
+        "exercise_number": "27.3",
+        "physical_pages": [
+          144
+        ],
+        "printed_pages": [
+          140
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "27.4": {
+        "annotated_answer_text": "1 c\n2 a\n3 b\n4 a",
+        "answer_text": "1 c\n2 a\n3 b\n4 a",
+        "exercise_id": "EX-ECI-INT-U027-27.4",
+        "exercise_number": "27.4",
+        "physical_pages": [
+          144
+        ],
+        "printed_pages": [
+          140
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "27.5": {
+        "annotated_answer_text": "1 I made a note of the most useful websites.\n2 You can search the database by keyword.\n3 You need to evaluate information from websites critically. Or You need to critically evaluate\ninformation from websites.\n4 We searched through some of the back issues.",
+        "answer_text": "1 I made a note of the most useful websites.\n2 You can search the database by keyword.\n3 You need to evaluate information from websites critically. Or You need to critically evaluate\ninformation from websites.\n4 We searched through some of the back issues.",
+        "exercise_id": "EX-ECI-INT-U027-27.5",
+        "exercise_number": "27.5",
+        "physical_pages": [
+          144
+        ],
+        "printed_pages": [
+          140
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U027"
+}

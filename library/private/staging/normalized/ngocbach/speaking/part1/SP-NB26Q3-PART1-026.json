@@ -1,0 +1,52 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5469169f42a04c993f027ff4fd44b59a9ac9a10963a24ff5b89bb00832c946e0",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:specific_topic:24",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0005"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "Do you like listening to music?",
+    "When do you listen to music?",
+    "Did you learn instruments?",
+    "Did you have any music classes in school?",
+    "Do you think it is necessary for children to have music classes?",
+    "What do you think of Vietnamese traditional music?",
+    "How much time do you spend listening to music every day?",
+    "What is your favorite kind of music?",
+    "When did you start listening to this type of music?",
+    "How do you feel when you listening to music?"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "specific_topic",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    5
+  ],
+  "source_topic_number": 24,
+  "speaking_id": "SP-NB26Q3-PART1-026",
+  "target_vocabulary": [],
+  "topic": "Music"
+}

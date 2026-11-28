@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "e477e81292cd9371ac6ace4d101455b4661b2c180dd8e6e5c5e9ab1b15ac8af7",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1176, 8076, 3830, 8505], \"native_chars\": [2538, 2580], \"page\": 53}]",
+    "relative_path": "private/raw/VOL 7/READING TEST 11 - 16 + key/FULL READING TEST 11-16 VOL 7.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-45ed1b4cece1",
+    "source_legacy_id": "SRC-152",
+    "source_sha256": "aaa99c776de6f284115383e2b44ad7e59fb71c7f5d82f543ecdc37fa085134ca",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 31,
+  "group_id": "QG-VOL07-14-RD03-G01",
+  "instruction_text": "Questions 27–31\nChoose the correct answer.",
+  "passage_id": "PASSAGE-VOL07-14-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "multiple-choice-single",
+  "shared_options": null,
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

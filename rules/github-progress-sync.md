@@ -6,7 +6,7 @@ GitHub cung cấp tài liệu đọc và các bản ghi tiến độ cũ. Giữ 
 
 1. Ưu tiên bài đang hoạt động. Nếu tìm thấy bản ghi Project mới hơn, hợp nhất các mục đã quan sát theo mã mục và ngày. Sau đó đọc trạng thái cũ từ GitHub nếu cần. Dò chính xác `progress/sessions/` khi công cụ có thể liệt kê hoặc tìm file và mở bản ghi liên quan đã tìm thấy. Nếu không dò được thư mục, dùng `unfinished_lesson` đã lưu hoặc yêu cầu người học đưa lại bản ghi.
 2. Khi xem tiến độ, phân biệt hoàn thành bài, đã làm một phần và chưa có dữ liệu. Tóm tắt đúng các track. Chỉ chuyển vị trí của track đang học khi có bằng chứng hoặc yêu cầu rõ ràng. Khi tiếp tục, dùng đúng ID và số câu hoặc mục chưa làm.
-3. Với một bản ghi cũ không còn lấy được nội dung bài theo chính sách, nêu rõ mục đang dở còn trong lịch sử. Cung cấp tùy chọn bài được phép hoặc tài liệu hợp lệ do người học mang vào.
+3. Với bản ghi cũ, tra đúng ID trong chỉ mục mới. Nếu thiếu tệp hoặc phụ thuộc, nêu mục còn dở và có thể dùng tài liệu người học cung cấp.
 
 ## Lưu kết quả thực tế
 

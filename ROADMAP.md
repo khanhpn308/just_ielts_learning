@@ -2,31 +2,28 @@
 
 | Khi bạn muốn | Bài học có thể mở |
 | --- | --- |
-| Học từ vựng | Ôn đến hạn nếu có, rồi tiếp tục bài dở hoặc chọn một nhóm trong 26 mục từ vựng tự biên soạn |
-| Học collocation | 12 cụm từ trong 4 nhóm chủ đề. Bắt đầu bằng Work nếu chưa có chủ đề |
-| Học paraphrase | 10 mục trong 6 nhóm. Bắt đầu bằng Education nếu chưa có chủ đề |
-| Học theo chủ đề Environment | Nhóm Environment and Climate có từ vựng, collocation, paraphrase và bài luyện từ vựng, paraphrase |
-| Học EVU-B2 Unit 1 | Đọc tham chiếu *Learning vocabulary* rồi dùng bộ Education and Learning tự biên soạn |
-| Học EVU-ADV Unit 101 | Mở bài bổ trợ sáu từ tiếng Anh trang trọng và luyện dùng từ trong câu mới |
-| Học ngữ pháp | Luyện các mẫu kết hợp từ trong bốn chủ đề, kèm nghĩa và ví dụ từ bài học tương ứng |
-| Luyện Reading | Một bài tự biên soạn, 8 câu, đáp án tham khảo ở file riêng |
-| Luyện Listening | Hướng dẫn nghe chủ động và nhận diện bẫy. Dùng audio bạn cung cấp nếu gia sư có thể nghe |
-| Luyện Writing | Hai đề tự biên soạn, một đề Task 1 có bảng và một đề Task 2 |
-| Luyện Speaking | Một bộ tự biên soạn gồm Parts 1–3. Có thể chọn một Part hoặc luyện 4/3/2 |
-| Xem tiến độ / Tiếp tục học | Dùng bài đang làm, bản ghi Project và trạng thái cũ có thể đọc được |
+| Học từ vựng | Ôn mục đến hạn, tiếp tục bài dở hoặc mở Unit tiếp theo. Khi chưa có tiến độ, bắt đầu với Education and Learning |
+| Học collocation | Mở Unit hoặc nhóm theo chủ đề. Mặc định Work and Careers |
+| Học paraphrase | Luyện cách đổi diễn đạt theo ngữ cảnh. Mặc định Education and Learning |
+| Học chủ đề Environment | Mở các mục Environment and Climate từ chỉ mục từ vựng, collocation, paraphrase và mẫu ngữ pháp |
+| Học IVU-60 Unit 1 | Mở bài *Growing up*, luyện từ và bài tập. Một số bài nghe cần audio đang thiếu |
+| Học EVU-B2 Unit 14 | Mở bài *Education*, học từ và làm bài tập trong Unit |
+| Học EVU-ADV Unit 101 | Mở bài *Red tape*, luyện phân biệt tiếng Anh hành chính và cách nói thông dụng |
+| Học ngữ pháp | Luyện mẫu dùng từ theo cấu trúc hoặc chủ đề. Mặc định Academic Language |
+| Luyện Reading | Chọn Volume, Test và Passage. S04 có 101 bài đọc và 1.238 vị trí luyện tạm thời |
+| Luyện Listening | 39/76 Test có câu hỏi. Khi thiếu audio, luyện phân tích đề hoặc dùng audio người học cung cấp nếu gia sư nghe được |
+| Luyện Writing | Chọn Task 1 hoặc Task 2. Làm bài trước khi mở bài mẫu |
+| Luyện Speaking | Chọn Part 1, 2 hoặc 3. Có thể luyện Part 2 rồi chuyển sang câu hỏi Part 3 liên quan |
+| Xem tiến độ / Tiếp tục học | Dùng bài đang làm, bản ghi Project hoặc trạng thái cũ. Mở mục kế tiếp theo ID đã lưu |
 
-[Chủ đề](curriculum/topics.json) · [Lộ trình theo giáo trình](curriculum/tracks.json) · [Danh mục Unit](curriculum/catalog_units.json) · [Nội dung khả dụng](indexes/availability.json)
+[Chủ đề](curriculum/topics.json) · [Track](curriculum/tracks.json) · [Danh mục Unit](curriculum/catalog_units.json) · [Nội dung khả dụng](indexes/availability.json)
 
 ## Học theo giáo trình
 
-Danh mục có 444 bản ghi tham chiếu thuộc 8 nguồn trong 9 lộ trình. Văn bản, bài tập và đáp án của giáo trình cần quyền phân phối riêng. Một bản ghi có thể dẫn đến bài theo chủ đề hoặc bài bổ trợ tự biên soạn. Theo dõi từng lộ trình độc lập. Ghi rõ những mục đã dạy, những mục người học đã vận dụng và mục cần tiếp tục.
+Danh mục nối 444 mục thuộc 8 nguồn với file học. Theo dõi 9 track độc lập. Ghi cụ thể mục đã dạy, mục người học đã vận dụng và câu hoặc bài cần tiếp tục. Một bài theo chủ đề cập nhật tiến độ của riêng bài đó. Chỉ ghi hoàn thành Unit khi có bằng chứng đã luyện đủ phần cần học. Xem [phụ thuộc còn thiếu](sources/library-integration.md).
 
-Một bài theo chủ đề chỉ cập nhật tiến độ của bài đó. Ghi hoàn thành Unit khi đã có bằng chứng học đủ nội dung Unit. Khi hết tài liệu tự biên soạn phù hợp, chuyển sang chủ đề có sẵn với sự đồng ý của người học hoặc dùng tài liệu hợp lệ do người học cung cấp.
+## Ôn tập và vận dụng
 
-Xem [phạm vi xuất bản](sources/README.md) để biết tài liệu địa phương nào còn giới hạn phân phối.
-
-## Ôn tập và luyện chuyển giao
-
-- Với mục đến hạn, thử gợi nhớ trước khi xem lại. Ghi kết quả thực tế và ngày ôn tiếp theo nếu người học muốn lưu.
-- Sau khi học từ/cụm mới, luyện đặt câu về trải nghiệm của mình rồi tái sử dụng ở một đề nói hoặc viết mới.
-- Khi cần lịch tuần hoặc Speaking 4/3/2, đọc nguyên tắc liên quan trong [chỉ mục nguyên tắc](principles/INDEX.md). Lịch bổ trợ theo hoạt động hiện tại và các mục đến hạn.
+- Thử gợi nhớ trước khi mở mục đến hạn. Ghi kết quả quan sát và ngày ôn tiếp theo khi người học yêu cầu lưu.
+- Sau khi học từ hoặc cụm mới, đặt câu về trải nghiệm của mình rồi tái sử dụng trong một đề nói hoặc viết khác.
+- Khi cần lịch tuần hoặc Speaking 4/3/2, chọn nguyên tắc tương ứng trong [chỉ mục nguyên tắc](principles/INDEX.md). Điều chỉnh hoạt động theo tiến độ hiện tại và các mục đến hạn.

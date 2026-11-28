@@ -1,0 +1,131 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "678fa7de68e426374884aad5e40549204214d58c11a9a7cc4954797ea67dd5f7",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:48",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0024"
+    },
+    "card_number": 48,
+    "cue_card_bullet_points": [
+      "What it is used for",
+      "Where it is",
+      "What it looks like",
+      "And explain why you like/dislike it"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-08",
+        "group_title": "LUẬT PHÁP & MÔI TRƯỜNG XÃ HỘI",
+        "sample_codes": [
+          "8.1",
+          "8.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-048",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "How easy is it to find a place to live in your country?",
+      "Do you think it's better to rent or to buy a place to live in?",
+      "What are some of the pleasures involved in making a home for ourselves?"
+    ],
+    "prompt_questions": [
+      "Describe a tall building you like or dislike"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-08 (8.1 - Luật cấm rác thải nhựa - Luật mới, Tin tức, Môi trường)]\nI would like to talk about a new environmental law that I really want my country to introduce. I heard about this idea on a piece of local news last week. The law is a strict ban on single-use plastic bags. Currently, plastic pollution is a massive problem in my city, causing dirty streets and blocked rivers. If this law is introduced, supermarkets will have to use paper bags or reusable bags instead of plastic. I believe this will significantly reduce waste and protect the environment. At first, some people might find it inconvenient, but in the long run, everyone will benefit from a cleaner city. I feel very optimistic about this rule. It is a necessary step towards a sustainable future for our next generation.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      24,
+      25
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-048",
+    "target_vocabulary": [
+      "Significantly",
+      "Inconvenient",
+      "Optimistic",
+      "Sustainable",
+      "Eco-friendly",
+      "Hopeful",
+      "Infrastructure",
+      "Ecosystem"
+    ],
+    "topic": "Describe a tall building you like or dislike"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "1501af51e36073b90ded1b1a0e12efbb8a5c6667ff87c9ca26d78b5ba8f925a3",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:48",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0024"
+    },
+    "card_number": 48,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-08",
+        "group_title": "LUẬT PHÁP & MÔI TRƯỜNG XÃ HỘI",
+        "sample_codes": [
+          "8.1",
+          "8.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-048",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "How easy is it to find a place to live in your country?",
+      "Do you think it's better to rent or to buy a place to live in?",
+      "What are some of the pleasures involved in making a home for ourselves?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      24,
+      25
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-048",
+    "target_vocabulary": [],
+    "topic": "Describe a tall building you like or dislike"
+  }
+}

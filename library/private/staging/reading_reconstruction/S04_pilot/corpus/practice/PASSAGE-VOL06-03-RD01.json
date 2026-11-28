@@ -1,0 +1,89 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "24e65c47651b5252fcd9eeff39c2fa7afe112fa901fd281ab39bcc7a1a6efc5e",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [189]}, {\"element\": [190]}, {\"element\": [191]}, {\"element\": [192]}, {\"element\": [193]}, {\"element\": [194]}, {\"element\": [195]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Agriculture is the art and science of cultivating the soil, growing crops and raising livestock. It includes the preparation of plant and animal products for people to use and their distribution to markets.\n\nBefore agriculture became widespread, prehistoric people spent most of their lives hunting animals and gathered wild plants. Then, about 11,500 years ago, people gradually learned how to cultivate plants for food use and settled down to a life based on farming. Scholars are unsure why this shift to farming took place, but it may have occurred because of climate change. The earliest crop was most likely to have been rice, corn, or similar types of cereals. At around the same time, people also began herding and breeding animals. Sheep and goats were probably domesticated first followed by cattle and pigs. Eventually, people started keeping animals such as oxen for ploughing and transportation.\n\nAgriculture enabled people to produce a surplus of food which could be eaten when crops failed or swapped for other goods. This exchange of goods was how trade began, and this in turn allowed people to work at other tasks unrelated to farming. Agriculture also kept formerly nomadic people near their fields and led to the establishment of permanent villages which became linked through trade. This development was so successful in some areas that cities emerged, and eventually entire civilisations arose. The earliest of these developed near the Tigris and Euphrates rivers in Mesopotamia - now Iraq - and along the River Nile in Egypt, eventually spreading to Europe, Asia and beyond. For thousands of years, agricultural development was very slow. Farmers cultivated small plots of land by hand using axes to clear away trees and sticks to break up and till the soil. However, over time, improved farming tools of bone, stone, bronze, and iron were developed. Around 7,500 years ago, farmers in Mesopotamia developed simple irrigation systems. By channeling water from streams onto their fields, farmers were able to settle in areas once thought to be unsuited to agriculture. In Mesopotamia and later in Egypt, people organized themselves and worked together to build these systems. As the Roman empire expanded, the Romans adapted the best agricultural methods of the people they conquered. They even wrote manuals about the farming techniques they observed in Africa, systems preserved nutrients in the soil. So, and Asia, and Europe. By 2,000 years ago much of the land in Earth's population was reliant on agriculture.\n\nIn medieval times, European farmers adopted an open-field system of planting in which one field would be planted in spring, another in autumn, and one would be left unplanted, or fallow. This system preserved nutrients in the soil, so increasing crop production. Later in the 15th and 16th centuries, explorers travelling to Africa, Asia and the Americas began to introduce new varieties of plants into Europe. From the Americas, for example, they brought back agriculture products such as potatoes, tomatoes, maize and beans, which eventually became staple crops and an integral part of the European diet.\n\nA period of major agricultural development began in the early 1700s for Great Britain and northern Europe. One of the most important of these developments was the horse-drawn seed drill, invented in England by Jethro Tull. Until that time, farmers sowed seeds by hand. Tull's invention made rows of holes for the seeds and dropped them into the holes thus greatly improving the speed and efficiency of the process. By the end of the 18th century, seed drilling was widely practiced in many countries across Europe.\n\nAlong with new machines, there were several other important advances in farming methods. By selectively breeding their livestock - deliberately breeding animals with a certain combination of desirable qualities from chosen parent animals - farmers increased both the size of their herds and the productivity of their livestock. An early example of\nthis is the Leicester sheep, an animal selectively bred in England for its quality meat and long, coarse wool. Then, in Austria in 1866, a monk and science teacher by the name of Gregor Mendel published his studies of heredity, which were the first to show how traits are passed from one generation of plants to the next. Mendel is widely recognised as the founder of the science of genetics, and his experiments paved the way for the selective breeding of plants and the improvement of crops through genetics.\n\nAnother major agricultural breakthrough came from the field of chemistry. For thousands of years, farmers had relied on natural fertiliser - materials such as animal or bird waste, wood ash, or ground bones to replenish or increase nutrients in the soil. Then, in the early 1800s, scientists discovered which elements were most essential to plant growth: nitrogen, phosphorus, and potassium. This led to the manufacture of chemical fertilisers based on nitrates and phosphates, which greatly increased crop yields. With the population of Europe doubling during the 1800s - from around 200 million at the beginning of the century to around 400 million mouths to feed at its end - farming had finally become big business.",
+  "paragraphs": [
+    {
+      "char_end": 206,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "Agriculture is the art and science of cultivating the soil, growing crops and raising livestock. It includes the preparation of plant and animal products for people to use and their distribution to markets."
+    },
+    {
+      "char_end": 908,
+      "char_start": 208,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "Before agriculture became widespread, prehistoric people spent most of their lives hunting animals and gathered wild plants. Then, about 11,500 years ago, people gradually learned how to cultivate plants for food use and settled down to a life based on farming. Scholars are unsure why this shift to farming took place, but it may have occurred because of climate change. The earliest crop was most likely to have been rice, corn, or similar types of cereals. At around the same time, people also began herding and breeding animals. Sheep and goats were probably domesticated first followed by cattle and pigs. Eventually, people started keeping animals such as oxen for ploughing and transportation."
+    },
+    {
+      "char_end": 2537,
+      "char_start": 910,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Agriculture enabled people to produce a surplus of food which could be eaten when crops failed or swapped for other goods. This exchange of goods was how trade began, and this in turn allowed people to work at other tasks unrelated to farming. Agriculture also kept formerly nomadic people near their fields and led to the establishment of permanent villages which became linked through trade. This development was so successful in some areas that cities emerged, and eventually entire civilisations arose. The earliest of these developed near the Tigris and Euphrates rivers in Mesopotamia - now Iraq - and along the River Nile in Egypt, eventually spreading to Europe, Asia and beyond. For thousands of years, agricultural development was very slow. Farmers cultivated small plots of land by hand using axes to clear away trees and sticks to break up and till the soil. However, over time, improved farming tools of bone, stone, bronze, and iron were developed. Around 7,500 years ago, farmers in Mesopotamia developed simple irrigation systems. By channeling water from streams onto their fields, farmers were able to settle in areas once thought to be unsuited to agriculture. In Mesopotamia and later in Egypt, people organized themselves and worked together to build these systems. As the Roman empire expanded, the Romans adapted the best agricultural methods of the people they conquered. They even wrote manuals about the farming techniques they observed in Africa, systems preserved nutrients in the soil. So, and Asia, and Europe. By 2,000 years ago much of the land in Earth's population was reliant on agriculture."
+    },
+    {
+      "char_end": 3145,
+      "char_start": 2539,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "In medieval times, European farmers adopted an open-field system of planting in which one field would be planted in spring, another in autumn, and one would be left unplanted, or fallow. This system preserved nutrients in the soil, so increasing crop production. Later in the 15th and 16th centuries, explorers travelling to Africa, Asia and the Americas began to introduce new varieties of plants into Europe. From the Americas, for example, they brought back agriculture products such as potatoes, tomatoes, maize and beans, which eventually became staple crops and an integral part of the European diet."
+    },
+    {
+      "char_end": 3661,
+      "char_start": 3147,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "A period of major agricultural development began in the early 1700s for Great Britain and northern Europe. One of the most important of these developments was the horse-drawn seed drill, invented in England by Jethro Tull. Until that time, farmers sowed seeds by hand. Tull's invention made rows of holes for the seeds and dropped them into the holes thus greatly improving the speed and efficiency of the process. By the end of the 18th century, seed drilling was widely practiced in many countries across Europe."
+    },
+    {
+      "char_end": 4521,
+      "char_start": 3663,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "Along with new machines, there were several other important advances in farming methods. By selectively breeding their livestock - deliberately breeding animals with a certain combination of desirable qualities from chosen parent animals - farmers increased both the size of their herds and the productivity of their livestock. An early example of\nthis is the Leicester sheep, an animal selectively bred in England for its quality meat and long, coarse wool. Then, in Austria in 1866, a monk and science teacher by the name of Gregor Mendel published his studies of heredity, which were the first to show how traits are passed from one generation of plants to the next. Mendel is widely recognised as the founder of the science of genetics, and his experiments paved the way for the selective breeding of plants and the improvement of crops through genetics."
+    },
+    {
+      "char_end": 5242,
+      "char_start": 4523,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "Another major agricultural breakthrough came from the field of chemistry. For thousands of years, farmers had relied on natural fertiliser - materials such as animal or bird waste, wood ash, or ground bones to replenish or increase nutrients in the soil. Then, in the early 1800s, scientists discovered which elements were most essential to plant growth: nitrogen, phosphorus, and potassium. This led to the manufacture of chemical fertilisers based on nitrates and phosphates, which greatly increased crop yields. With the population of Europe doubling during the 1800s - from around 200 million at the beginning of the century to around 400 million mouths to feed at its end - farming had finally become big business."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL06-03-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 1,
+  "skill": "reading",
+  "subtitle": "Some developments in Western agriculture from prehistory to the nineteenth century",
+  "test_id": "TEST-IELTS-VOL06-03-ACAD",
+  "title": "The growth of agriculture",
+  "word_count": 845
+}

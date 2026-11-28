@@ -1,0 +1,643 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL06-05-SEC02",
+      "duration_sec": 392.587,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 5/02 Track 2.mp3",
+      "format": "mp3",
+      "section_number": 2,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-05-SEC03",
+      "duration_sec": 446.172,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 5/03 Track 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL06-05-SEC04",
+      "duration_sec": 981.522,
+      "file_path": "private/raw/VOL 6/LISTENING/AUDIO/TEST 5/04 Track 4.mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION",
+    "MISSING_FIGURE_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL06-05-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Park region: 1............................ California",
+          "question_id": "Q-VOL06-05-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Campground name: 2............................ Campground",
+          "question_id": "Q-VOL06-05-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "Type of site: 3............................",
+          "question_id": "Q-VOL06-05-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Type of vehicle: will be driving a 4............................",
+          "question_id": "Q-VOL06-05-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Licence plate number: 5............................",
+          "question_id": "Q-VOL06-05-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Departure date: 6............................",
+          "question_id": "Q-VOL06-05-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Bear-proof food container: size required: 7............................",
+          "question_id": "Q-VOL06-05-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Type of nature walk booked: the 8............................ walk",
+          "question_id": "Q-VOL06-05-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Type of park pass: the 9............................ pass",
+          "question_id": "Q-VOL06-05-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Donation programme selection: the 10............................ programme",
+          "question_id": "Q-VOL06-05-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL06-05-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 5 Section 1"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-05-SEC02",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL06-05-LS-G02",
+          "instruction_text": "Questions 11-15 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL06-05-LS-G03",
+          "instruction_text": "Questions 16-20 Label the plan below. Write the correct letter, A-I, next to questions 16-20",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He had to complete a report.",
+            "B": "He had to speak to head office.",
+            "C": "He had to take a guest to hospital."
+          },
+          "prompt_text": "11 Why has the manager arrived late at this meeting?",
+          "question_id": "Q-VOL06-05-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Experience",
+            "B": "Enthusiasm",
+            "C": "good qualifications"
+          },
+          "prompt_text": "12 What is the main thing the manager is looking for in his staff?",
+          "question_id": "Q-VOL06-05-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "in the 18th century",
+            "B": "in the 19th century",
+            "C": "in the 20th century"
+          },
+          "prompt_text": "13 When did the Ocean Edge Hotel first open?",
+          "question_id": "Q-VOL06-05-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "three years",
+            "B": "five years",
+            "C": "ten years"
+          },
+          "prompt_text": "14 How long do staff generally remain at the hotel?",
+          "question_id": "Q-VOL06-05-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "tourists visiting local attractions",
+            "B": "people staying for one or two nights on business",
+            "C": "people working locally who go home at weekends"
+          },
+          "prompt_text": "15 Which group of guests is growing fastest?",
+          "question_id": "Q-VOL06-05-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "16 Office ............................",
+          "question_id": "Q-VOL06-05-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "17 Function room ............................",
+          "question_id": "Q-VOL06-05-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "18 Main conference room ............................",
+          "question_id": "Q-VOL06-05-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "19 Meeting room ............................",
+          "question_id": "Q-VOL06-05-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "............................",
+          "options": null,
+          "prompt_text": "20 Restaurant ............................",
+          "question_id": "Q-VOL06-05-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL06-05-LS02",
+      "section_number": 2,
+      "section_practice_mode": "partial_listening_practice_incomplete_stimulus",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 6 Test 5 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-05-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL06-05-LS-G04",
+          "instruction_text": "Questions 21-24 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL06-05-LS-G05",
+          "instruction_text": "Questions 25 and 26 Choose TWO letters, A-E. Which TWO additions will Terence make to the part of the presentation on the sculptures?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 25,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 28,
+          "group_id": "QG-VOL06-05-LS-G06",
+          "instruction_text": "Questions 27 and 28 Choose TWO letters, A-E. Which TWO additions will Terence make to the section on history?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 27,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL06-05-LS-G07",
+          "instruction_text": "Questions 29 and 30 Choose TWO letters, A-E. Which TWO features of his research in Nigeria will Terence discuss in his presentation?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 29,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He read several journal articles.",
+            "B": "He attended an exhibition.",
+            "C": "He spent some time in Nigeria."
+          },
+          "prompt_text": "21 What first attracted Terence to the topic of Ife sculptures?",
+          "question_id": "Q-VOL06-05-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "abstract designs.",
+            "B": "fish and wild animals.",
+            "C": "people."
+          },
+          "prompt_text": "22 In his presentation Terence will focus on sculptures featuring",
+          "question_id": "Q-VOL06-05-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He received money from an arts organisation.",
+            "B": "His mother and father paid for him.",
+            "C": "He wrote about the trip for a newspaper."
+          },
+          "prompt_text": "23 How did Terence finance his trip to Ife?",
+          "question_id": "Q-VOL06-05-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "helping at an archaeological site",
+            "B": "the professor he met",
+            "C": "the artists he got to know"
+          },
+          "prompt_text": "24 What was most memorable for Terence about his trip?",
+          "question_id": "Q-VOL06-05-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "enlarged pictures of the sculptures",
+            "B": "more material about the subjects",
+            "C": "more about his personal opinion of the art works",
+            "D": "extra information about the techniques used",
+            "E": "additional information about the artists"
+          },
+          "prompt_text": "Questions 25 and 26 Choose TWO letters, A-E. Which TWO additions will Terence make to the part of the presentation on the sculptures?",
+          "question_id": "Q-VOL06-05-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "enlarged pictures of the sculptures",
+            "B": "more material about the subjects",
+            "C": "more about his personal opinion of the art works",
+            "D": "extra information about the techniques used",
+            "E": "additional information about the artists"
+          },
+          "prompt_text": "Questions 25 and 26 Choose TWO letters, A-E. Which TWO additions will Terence make to the part of the presentation on the sculptures?",
+          "question_id": "Q-VOL06-05-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "data about the kings in the Ife area",
+            "B": "extra information about the surrounding region",
+            "C": "examination of the beliefs of the Ife people",
+            "D": "an explanation of the development of modern Ife",
+            "E": "more details of past activities of the Ife people"
+          },
+          "prompt_text": "Questions 27 and 28 Choose TWO letters, A-E. Which TWO additions will Terence make to the section on history?",
+          "question_id": "Q-VOL06-05-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "data about the kings in the Ife area",
+            "B": "extra information about the surrounding region",
+            "C": "examination of the beliefs of the Ife people",
+            "D": "an explanation of the development of modern Ife",
+            "E": "more details of past activities of the Ife people"
+          },
+          "prompt_text": "Questions 27 and 28 Choose TWO letters, A-E. Which TWO additions will Terence make to the section on history?",
+          "question_id": "Q-VOL06-05-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the influence of the sculptures on western artists",
+            "B": "the uncertainty over who made the sculptures",
+            "C": "the source of the materials used for the sculptures",
+            "D": "the problems he faced in collecting information",
+            "E": "the original discovery of the sculptures"
+          },
+          "prompt_text": "Questions 29 and 30 Choose TWO letters, A-E. Which TWO features of his research in Nigeria will Terence discuss in his presentation?",
+          "question_id": "Q-VOL06-05-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the influence of the sculptures on western artists",
+            "B": "the uncertainty over who made the sculptures",
+            "C": "the source of the materials used for the sculptures",
+            "D": "the problems he faced in collecting information",
+            "E": "the original discovery of the sculptures"
+          },
+          "prompt_text": "Questions 29 and 30 Choose TWO letters, A-E. Which TWO features of his research in Nigeria will Terence discuss in his presentation?",
+          "question_id": "Q-VOL06-05-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-05-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 5 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL06-05-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL06-05-LS-G08",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• produce less 31............................ than non-urban areas",
+          "question_id": "Q-VOL06-05-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• some 32............................ would recover",
+          "question_id": "Q-VOL06-05-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "...........................",
+          "options": null,
+          "prompt_text": "33 ........................... in the city is more environmentally friendly • Recycling: energy could be generated from the methane gas from 34............................",
+          "question_id": "Q-VOL06-05-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• Recycling: energy could be generated from the methane gas from 34............................",
+          "question_id": "Q-VOL06-05-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• are more likely to gain 35............................at work",
+          "question_id": "Q-VOL06-05-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• possible loss of 36............................ amongst some migrants",
+          "question_id": "Q-VOL06-05-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• the higher 37............................ rate among the population",
+          "question_id": "Q-VOL06-05-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "• the poor quality of the 38............................",
+          "question_id": "Q-VOL06-05-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "• Economic factors: increased 39............................ in a population leads to more energy consumption",
+          "question_id": "Q-VOL06-05-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "• citizens may find the quantity of daily 40............................ stressful",
+          "question_id": "Q-VOL06-05-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL06-05-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 6 Test 5 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL06-05-LIS",
+  "test_number": 5,
+  "title": "IELTS VOL 6 Listening Test 5",
+  "track": "academic",
+  "volume": "VOL 6"
+}

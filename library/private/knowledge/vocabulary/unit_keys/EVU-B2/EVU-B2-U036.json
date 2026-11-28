@@ -1,0 +1,24 @@
+{
+  "answer_key": {
+    "answers": {
+      "36.1": "2 post   4 status   6 follow\n3 request   5 subscribe",
+      "36.2": "2 posts   4 share   6 views\n3 likes   5 rate   7 commented",
+      "36.3": "2 profile picture   4 notification\n3 timeline   5 direct message",
+      "36.4": "2 privacy   4 tag   6 account\n3 public   5 direct   7 default"
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-B2-U036-36.1": "2 post   4 status   6 follow\n3 request   5 subscribe",
+      "EX-EVU-B2-U036-36.2": "2 posts   4 share   6 views\n3 likes   5 rate   7 commented",
+      "EX-EVU-B2-U036-36.3": "2 profile picture   4 notification\n3 timeline   5 direct message",
+      "EX-EVU-B2-U036-36.4": "2 privacy   4 tag   6 account\n3 public   5 direct   7 default"
+    },
+    "graphical_only_keys": [],
+    "missing_exercise_keys": [],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "unit_key": "EVU-B2-U036"
+}

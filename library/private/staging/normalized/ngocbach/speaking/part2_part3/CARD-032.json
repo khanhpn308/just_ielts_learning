@@ -1,0 +1,137 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "2d2d205e05fdaeb1164bfd806e77f601bee65b217da19a4ecb664c1c1a693f15",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:32",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0019"
+    },
+    "card_number": 32,
+    "cue_card_bullet_points": [
+      "When you changed your opinion",
+      "What the original opinion was",
+      "Why you changed it",
+      "And explain how you felt about the experience"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-05",
+        "group_title": "QUYẾT ĐỊNH, THAY ĐỔI & MỤC TIÊU",
+        "sample_codes": [
+          "5.1",
+          "5.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-032",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "Why do people change their opinions?",
+      "Is it easy for people to admit they were wrong?",
+      "Do older people change their opinions less often than young people?",
+      "Can other people influence our opinions? How?",
+      "Is it important to listen to different viewpoints?",
+      "Should people always stick to their own opinions?"
+    ],
+    "prompt_questions": [
+      "Describe a time when you changed an important opinion of yours"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-05 (5.1 - Đổi ngành học sang Thiết kế - Quyết định/Mục tiêu)]\nI want to talk about a very important decision I made recently. A few months ago, I decided to change my university major from Accounting to Graphic Design. Originally, my parents wanted me to study Accounting because it is a stable job. I agreed with them at first. However, I soon realized that my true passion was art and design. Changing my major was a tough choice, but I had to follow my dream. My long-term goal is to become a successful designer. To do this, I had to change my study plans completely and work extra hard to catch up. Looking back, I am very proud of this decision. I feel much more motivated and passionate about my future now. It taught me that it is okay to change your mind if it leads to true happiness.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      19,
+      20
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-032",
+    "target_vocabulary": [
+      "Tough choice",
+      "Proud of",
+      "Passionate",
+      "Happiness",
+      "Healthier lifestyle",
+      "Energetic",
+      "Transformed",
+      "Well-being"
+    ],
+    "topic": "Describe a time when you changed an important opinion of yours"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "bce40a7851cb3b209a4f95b691980f084621ba670864dec5de8e9e01e85f4a19",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:32",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0019"
+    },
+    "card_number": 32,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-05",
+        "group_title": "QUYẾT ĐỊNH, THAY ĐỔI & MỤC TIÊU",
+        "sample_codes": [
+          "5.1",
+          "5.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-032",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "Why do people change their opinions?",
+      "Is it easy for people to admit they were wrong?",
+      "Do older people change their opinions less often than young people?",
+      "Can other people influence our opinions? How?",
+      "Is it important to listen to different viewpoints?",
+      "Should people always stick to their own opinions?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      19,
+      20
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-032",
+    "target_vocabulary": [],
+    "topic": "Describe a time when you changed an important opinion of yours"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a9f55edc0165deecd9c463a56058a7aa6d6c422e50a0c96ea2de4dadb5d66d9f",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1184, 6955, 8311, 7357], \"page\": 14}]",
+    "relative_path": "private/raw/VOL 1/TEST 6/Test_6.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-1f2cc42a1e9b",
+    "source_legacy_id": "SRC-034",
+    "source_sha256": "875fccd745825d4e1dd599d04d609bb078cc6c47f55ac77de0469b1cdc02e661",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-06-RD02-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-06-RD02",
+  "prompt_text": "15 There are species that have not been researched because it’s unnecessary to study all creatures.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-06-RD-015",
+  "question_number": 15,
+  "question_type": "true-false-not-given"
+}

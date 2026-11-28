@@ -1,0 +1,14 @@
+{
+  "passage_id": "PASSAGE-VOL06-05-RD02",
+  "label_vi": "Khóa tham khảo chưa xác minh",
+  "keys_by_slot": {
+    "SLOT-VOL06-05-RD-014": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL06-05-RD-014-KEY.json",
+    "SLOT-VOL06-05-RD-015": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL06-05-RD-015-KEY.json",
+    "SLOT-VOL06-05-RD-016": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL06-05-RD-016-KEY.json",
+    "SLOT-VOL06-05-RD-017": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL06-05-RD-017-KEY.json"
+  },
+  "paired_keys": [],
+  "automatic_grading": false,
+  "diagnostic_grading": false,
+  "band_conversion": false
+}

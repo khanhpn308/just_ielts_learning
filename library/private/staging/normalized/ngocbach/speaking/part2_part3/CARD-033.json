@@ -1,0 +1,135 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "dd7e166ee3bc55f1db6cd9f2e92ecb356c4c9af18da6779c1ebdc0c8afdc9744",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:33",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0020"
+    },
+    "card_number": 33,
+    "cue_card_bullet_points": [
+      "What it is",
+      "How you first learned about it",
+      "Who benefits from it",
+      "And explain how you feel about this law"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-08",
+        "group_title": "LUẬT PHÁP & MÔI TRƯỜNG XÃ HỘI",
+        "sample_codes": [
+          "8.1",
+          "8.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-033",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "What kinds of rules do schools in China have?",
+      "Do you think school rules are important?",
+      "Are children unhappy with the school rules?",
+      "How can parents help their children understand and follow rules?",
+      "What are the rules people should obey at work?",
+      "What is the purpose of punishment?"
+    ],
+    "prompt_questions": [
+      "Describe a law on environmental protection"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-08 (8.1 - Luật cấm rác thải nhựa - Luật mới, Tin tức, Môi trường)]\nI would like to talk about a new environmental law that I really want my country to introduce. I heard about this idea on a piece of local news last week. The law is a strict ban on single-use plastic bags. Currently, plastic pollution is a massive problem in my city, causing dirty streets and blocked rivers. If this law is introduced, supermarkets will have to use paper bags or reusable bags instead of plastic. I believe this will significantly reduce waste and protect the environment. At first, some people might find it inconvenient, but in the long run, everyone will benefit from a cleaner city. I feel very optimistic about this rule. It is a necessary step towards a sustainable future for our next generation.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      20
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-033",
+    "target_vocabulary": [
+      "Significantly",
+      "Inconvenient",
+      "Optimistic",
+      "Sustainable",
+      "Eco-friendly",
+      "Hopeful",
+      "Infrastructure",
+      "Ecosystem"
+    ],
+    "topic": "Describe a law on environmental protection"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "6a16c834682dfd4bf9b3056a386d345358a2107c1f014d6745b8e0831104e539",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:33",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0020"
+    },
+    "card_number": 33,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-08",
+        "group_title": "LUẬT PHÁP & MÔI TRƯỜNG XÃ HỘI",
+        "sample_codes": [
+          "8.1",
+          "8.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-033",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "What kinds of rules do schools in China have?",
+      "Do you think school rules are important?",
+      "Are children unhappy with the school rules?",
+      "How can parents help their children understand and follow rules?",
+      "What are the rules people should obey at work?",
+      "What is the purpose of punishment?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      20
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-033",
+    "target_vocabulary": [],
+    "topic": "Describe a law on environmental protection"
+  }
+}

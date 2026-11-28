@@ -1,0 +1,93 @@
+{
+  "answer_key": {
+    "answer_assets": {
+      "52.5": [
+        {
+          "asset_id": "EVU-B2-U052-52.5-key-01",
+          "asset_role": "answer_visual_asset",
+          "concealed_from_learner_prompt": true,
+          "description": "Right-angled triangle with two equal sides (~2cm), small circle at centre, and lines from centre to each angle (Exercise 52.5 item 2).",
+          "exercise_id": "EX-EVU-B2-U052-52.5",
+          "file_path": "private/knowledge/vocabulary/assets/figures/EVU-B2/EVU-B2-U052-52.5-key-01.png",
+          "height_px": 366,
+          "item_number": "2",
+          "physical_page": 234,
+          "printed_page": 233,
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U052",
+          "width_px": 367
+        },
+        {
+          "asset_id": "EVU-B2-U052-52.5-key-02",
+          "asset_role": "answer_visual_asset",
+          "concealed_from_learner_prompt": true,
+          "description": "Rectangle with diagonal lines joining opposite angles (Exercise 52.5 item 3).",
+          "exercise_id": "EX-EVU-B2-U052-52.5",
+          "file_path": "private/knowledge/vocabulary/assets/figures/EVU-B2/EVU-B2-U052-52.5-key-02.png",
+          "height_px": 330,
+          "item_number": "3",
+          "physical_page": 234,
+          "printed_page": 233,
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U052",
+          "width_px": 514
+        },
+        {
+          "asset_id": "EVU-B2-U052-52.5-key-03",
+          "asset_role": "answer_visual_asset",
+          "concealed_from_learner_prompt": true,
+          "description": "Regular octagon with an oval drawn in the middle (Exercise 52.5 item 4).",
+          "exercise_id": "EX-EVU-B2-U052-52.5",
+          "file_path": "private/knowledge/vocabulary/assets/figures/EVU-B2/EVU-B2-U052-52.5-key-03.png",
+          "height_px": 384,
+          "item_number": "4",
+          "physical_page": 234,
+          "printed_page": 233,
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U052",
+          "width_px": 486
+        },
+        {
+          "asset_id": "EVU-B2-U052-52.5-key-04",
+          "asset_role": "answer_visual_asset",
+          "concealed_from_learner_prompt": true,
+          "description": "Three-dimensional cube of roughly 3cm by 3cm by 3cm (Exercise 52.5 item 5).",
+          "exercise_id": "EX-EVU-B2-U052-52.5",
+          "file_path": "private/knowledge/vocabulary/assets/figures/EVU-B2/EVU-B2-U052-52.5-key-04.png",
+          "height_px": 659,
+          "item_number": "5",
+          "physical_page": 234,
+          "printed_page": 233,
+          "source_id": "EVU-B2",
+          "unit_key": "EVU-B2-U052",
+          "width_px": 651
+        }
+      ]
+    },
+    "answers": {
+      "52.1": "2 According to a UN study, two per cent of the world’s population owns over half of all household\nwealth.\n3 Nought degrees Celsius equals thirty-two degrees Fahrenheit.\n4 This article says that eight million, five hundred and fifty-six thousand, nine hundred and eighty-one\npeople are currently living in London.",
+      "52.2": "2 a square and a rectangle   6 thirty-three\n3 fifty-two   7 nine\n4 twelve   8 sixty-four\n5 eight",
+      "52.3": "description   name of shape   adjective\nround shape   circle   circular\nshape with three sides   triangle   triangular\nshape with eight sides   octagon   octagonal\nshaped a bit like an egg   oval   oval\nthree-dimensional round shape   sphere   spherical\nthree-dimensional square shape   cube   cubic",
+      "52.4": "2 Oxygen accounts for forty-six point six per cent of the earth’s crust.\n3 Seven nines are sixty-three.\n4 The temperature today is eighteen degrees Celsius.\n5 My bedroom is three multiplied by six metres.\n6 What is six to the power of nine?\n7 Eleven sixteenths of the students passed the exam.\n8 Two thirds times five cubed is eighty-three and a third.",
+      "52.5": "Visual answer key (4 diagrams on printed p.233 / PDF p.234; item 1 circle with diameter omitted in printed key; items 2-5 provided as answer_assets)."
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-B2-U052-52.1": "2 According to a UN study, two per cent of the world’s population owns over half of all household\nwealth.\n3 Nought degrees Celsius equals thirty-two degrees Fahrenheit.\n4 This article says that eight million, five hundred and fifty-six thousand, nine hundred and eighty-one\npeople are currently living in London.",
+      "EX-EVU-B2-U052-52.2": "2 a square and a rectangle   6 thirty-three\n3 fifty-two   7 nine\n4 twelve   8 sixty-four\n5 eight",
+      "EX-EVU-B2-U052-52.3": "description   name of shape   adjective\nround shape   circle   circular\nshape with three sides   triangle   triangular\nshape with eight sides   octagon   octagonal\nshaped a bit like an egg   oval   oval\nthree-dimensional round shape   sphere   spherical\nthree-dimensional square shape   cube   cubic",
+      "EX-EVU-B2-U052-52.4": "2 Oxygen accounts for forty-six point six per cent of the earth’s crust.\n3 Seven nines are sixty-three.\n4 The temperature today is eighteen degrees Celsius.\n5 My bedroom is three multiplied by six metres.\n6 What is six to the power of nine?\n7 Eleven sixteenths of the students passed the exam.\n8 Two thirds times five cubed is eighty-three and a third."
+    },
+    "graphical_only_keys": [
+      "52.5"
+    ],
+    "missing_exercise_keys": [
+      "52.5"
+    ],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "unit_key": "EVU-B2-U052"
+}

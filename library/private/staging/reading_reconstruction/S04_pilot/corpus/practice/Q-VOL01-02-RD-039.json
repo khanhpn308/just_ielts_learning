@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "7694208b60327ae1b56c6ede0c7413385ef9e6637c91d69c0dd8d3cb55092660",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1431, 5691, 8064, 5833], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-02-RD03-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "digital media other than TV were used.",
+    "B": "it was advertised under a different brand name.",
+    "C": "it was launched with very little advertising.",
+    "D": "the advertising budget was larger"
+  },
+  "passage_id": "PASSAGE-VOL01-02-RD03",
+  "prompt_text": "39 Pure Blonde has been more successful than Empire Lager because",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-02-RD-039",
+  "question_number": 39,
+  "question_type": "multiple-choice-single"
+}

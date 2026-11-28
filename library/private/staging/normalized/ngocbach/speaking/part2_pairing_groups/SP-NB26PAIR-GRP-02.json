@@ -1,0 +1,185 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "23bdd261033f14119eb39a460de047eb195d055a78245a487a9f29afb48d5c95",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:2",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0002"
+  },
+  "applicable_prompts": [
+    "Describe a person you only met once recently and want to know more about",
+    "Describe a time when someone talked about something you were not interested in but you kept listening",
+    "Describe a person you know who really likes taking photos",
+    "Describe a person who learns history and loves history",
+    "Describe a person who is good at making things by hand",
+    "Describe a person who loves to grow plants at home or in the garden",
+    "A friend from your childhood"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-02",
+  "group_number": 2,
+  "matched_part2_ids": [
+    {
+      "card_number": 1,
+      "cue_prompt": "Describe a person you only met once recently and want to know more about",
+      "matched_applicable_prompt": "Describe a person you only met once recently and want to know more about",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-001"
+    },
+    {
+      "card_number": 8,
+      "cue_prompt": "Describe a time when someone talked about something you were not interested in but you kept listening",
+      "matched_applicable_prompt": "Describe a time when someone talked about something you were not interested in but you kept listening",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-008"
+    },
+    {
+      "card_number": 9,
+      "cue_prompt": "Describe a person you know who really likes taking photos",
+      "matched_applicable_prompt": "Describe a person you know who really likes taking photos",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-009"
+    },
+    {
+      "card_number": 16,
+      "cue_prompt": "Describe a person who learns history and loves history",
+      "matched_applicable_prompt": "Describe a person who learns history and loves history",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-016"
+    },
+    {
+      "card_number": 18,
+      "cue_prompt": "Describe a person who is good at making things by hand",
+      "matched_applicable_prompt": "Describe a person who is good at making things by hand",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-018"
+    },
+    {
+      "card_number": 46,
+      "cue_prompt": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in the garden",
+      "matched_applicable_prompt": "Describe a person who loves to grow plants at home or in the garden",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-046"
+    },
+    {
+      "card_number": 53,
+      "cue_prompt": "A friend from your childhood",
+      "matched_applicable_prompt": "A friend from your childhood",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-053"
+    }
+  ],
+  "pages": [
+    2
+  ],
+  "samples": [
+    {
+      "label": "Bạn Nam - Mê lịch sử và trồng cây",
+      "pages": [
+        2
+      ],
+      "sample_code": "2.1",
+      "sample_transcript": "I am going to talk about my childhood friend, Nam. We have known each other since primary school. Nam is a very interesting guy with a strong passion for history and nature. He loves reading about ancient times and often spends his weekends doing gardening. He grows many beautiful flowers and vegetables in his backyard. Sometimes, when we meet, he talks for hours about a historical event or how to take care of a specific plant. To be honest, I am not really interested in these topics, but I always keep listening. I do this because I respect him and I love seeing his genuine enthusiasm. His hobbies make him a very knowledgeable and calm person. He is a loyal friend that I always treasure.",
+      "vocabulary": [
+        {
+          "expression": "Strong passion",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Đam mê mãnh liệt",
+          "pages": [
+            2
+          ],
+          "pos": "n",
+          "sample_code": "2.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Genuine enthusiasm",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Sự hào hứng/nhiệt huyết chân thành",
+          "pages": [
+            2
+          ],
+          "pos": "n",
+          "sample_code": "2.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Knowledgeable",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Am hiểu, có kiến thức rộng",
+          "pages": [
+            2
+          ],
+          "pos": "adj",
+          "sample_code": "2.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Loyal",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Trung thành, đáng tin cậy",
+          "pages": [
+            2
+          ],
+          "pos": "adj",
+          "sample_code": "2.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 125
+    },
+    {
+      "label": "Bạn Lan - Mới gặp/Mê chụp ảnh và làm đồ thủ công",
+      "pages": [
+        2
+      ],
+      "sample_code": "2.2",
+      "sample_transcript": "Let me tell you about a person I met recently named Lan. We met at a coffee shop last week. She is really good at making things by hand and she absolutely loves taking photos. During our conversation, she showed me her handmade bags and a photo album of street life. Honestly, I don't know much about art or photography, so I found the topic a bit hard to follow. However, I kept listening because she was so engaging and polite. Her eyes lit up when she talked about her camera and her handmade crafts. I think having a creative outlet like that is wonderful. She gave me a very favorable impression, and I really want to know more about her in the future.",
+      "vocabulary": [
+        {
+          "expression": "Engaging",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Lôi cuốn, thu hút",
+          "pages": [
+            2
+          ],
+          "pos": "adj",
+          "sample_code": "2.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Creative outlet",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Thú vui sáng tạo (cách giải tỏa cảm xúc)",
+          "pages": [
+            2
+          ],
+          "pos": "n",
+          "sample_code": "2.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Favorable impression",
+          "group_id": "SP-NB26PAIR-GRP-02",
+          "meaning_vi": "Ấn tượng tốt đẹp",
+          "pages": [
+            2
+          ],
+          "pos": "n",
+          "sample_code": "2.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 124
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "BẠN BÈ & ĐAM MÊ CÁ NHÂN"
+}

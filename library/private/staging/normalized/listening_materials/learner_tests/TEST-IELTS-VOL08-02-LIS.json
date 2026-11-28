@@ -1,0 +1,633 @@
+{
+  "audio_assets": [],
+  "figures": [],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL08-02-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the form below Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Home address:  130 South Main Street, Lake 1____________",
+          "question_id": "Q-VOL08-02-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Contact number:   2____________ (cell phone)",
+          "question_id": "Q-VOL08-02-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "• has temporary job as a part-time 3____________",
+          "question_id": "Q-VOL08-02-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "• wants to be a high school 4____________ coach",
+          "question_id": "Q-VOL08-02-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Certificate expires in:  5____________",
+          "question_id": "Q-VOL08-02-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Lifeguard at:    the 6____________ in Fearnley",
+          "question_id": "Q-VOL08-02-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Additional relevant skills:  7____________",
+          "question_id": "Q-VOL08-02-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "• work on 8____________ mornings",
+          "question_id": "Q-VOL08-02-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "• start at 9____________ o’clock",
+          "question_id": "Q-VOL08-02-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "How did the applicant find out about this Job? on the 10____________",
+          "question_id": "Q-VOL08-02-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-02-LS01",
+      "section_number": 1,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 2 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL08-02-LS-G02",
+          "instruction_text": "Questions 11–16 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 18,
+          "group_id": "QG-VOL08-02-LS-G03",
+          "instruction_text": "Questions 17–18 Choose TWO correct answers. 17-18 Which TWO things does Arthur say people should focus on when developing their business idea?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL08-02-LS-G04",
+          "instruction_text": "Questions 19–20 Choose TWO correct answers. 19-20 Which TWO things does Arthur say helped him get his business started?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 19,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "seen as an opportunity to learn.",
+            "B": "predicted and minimised.",
+            "C": "avoided at all costs"
+          },
+          "prompt_text": "11 Arthur feels that when starting a business, mistakes should be",
+          "question_id": "Q-VOL08-02-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "sometimes reduce people's chances of success.",
+            "B": "be increased by reading self-help books.",
+            "C": "ensure good results on business courses."
+          },
+          "prompt_text": "12 Recent American studies found that confidence will",
+          "question_id": "Q-VOL08-02-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "listen to their colleagues' advice.",
+            "B": "get professional help when things go wrong.",
+            "C": "remain concentrated on their aims."
+          },
+          "prompt_text": "13 The American studies recommended that new entrepreneurs",
+          "question_id": "Q-VOL08-02-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He relied on what he already knew.",
+            "B": "He hired an expert to take care of it.",
+            "C": "He realised its importance too late."
+          },
+          "prompt_text": "14 What does Arthur say about his own experience of marketing?",
+          "question_id": "Q-VOL08-02-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "They are ambitious for their company.",
+            "B": "They can deal with difficult people.",
+            "C": "They earn the respect of their workforce."
+          },
+          "prompt_text": "15 What does Arthur think Is an important quality shared by good leaders?",
+          "question_id": "Q-VOL08-02-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He advises being cautions.",
+            "B": "He favours a long-term view.",
+            "C": "He believes it is financially advantageous."
+          },
+          "prompt_text": "16 What does Arthur say about taking risks?",
+          "question_id": "Q-VOL08-02-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "making sure the idea is original",
+            "B": "offering a better deal than competitors",
+            "C": "being committed to it",
+            "D": "paying attention to detail",
+            "E": "fixing realistic prices"
+          },
+          "prompt_text": "Questions 17–18 Choose TWO correct answers. 17-18 Which TWO things does Arthur say people should focus on when developing their business idea?",
+          "question_id": "Q-VOL08-02-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "making sure the idea is original",
+            "B": "offering a better deal than competitors",
+            "C": "being committed to it",
+            "D": "paying attention to detail",
+            "E": "fixing realistic prices"
+          },
+          "prompt_text": "Questions 17–18 Choose TWO correct answers. 17-18 Which TWO things does Arthur say people should focus on when developing their business idea?",
+          "question_id": "Q-VOL08-02-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "family support",
+            "B": "getting a loan from a bank",
+            "C": "good business advice",
+            "D": "a favourable economic climate",
+            "E": "an effective approach to business"
+          },
+          "prompt_text": "Questions 19–20 Choose TWO correct answers. 19-20 Which TWO things does Arthur say helped him get his business started?",
+          "question_id": "Q-VOL08-02-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "family support",
+            "B": "getting a loan from a bank",
+            "C": "good business advice",
+            "D": "a favourable economic climate",
+            "E": "an effective approach to business"
+          },
+          "prompt_text": "Questions 19–20 Choose TWO correct answers. 19-20 Which TWO things does Arthur say helped him get his business started?",
+          "question_id": "Q-VOL08-02-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL08-02-LS02",
+      "section_number": 2,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 2 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL08-02-LS-G05",
+          "instruction_text": "Questions 21–26 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL08-02-LS-G06",
+          "instruction_text": "Questions 27–30 What do the students say about each of the following types of careers in performance arts? Choose FOUR correct answers, A-F, next to questions 27-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "The pay can be low."
+            },
+            {
+              "label": "B",
+              "text": "There is a lot of competition."
+            },
+            {
+              "label": "E",
+              "text": "People with experience feel very positive about it."
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "has a very good reputation.",
+            "B": "has links with various theatres.",
+            "C": "has an international flavour."
+          },
+          "prompt_text": "21 Gina chose to study performance arts at this university because the course",
+          "question_id": "Q-VOL08-02-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Movement Analysis",
+            "B": "Dance and Drama",
+            "C": "The Body in Dance"
+          },
+          "prompt_text": "22 Which of the options they chose have Gina and Charlie both found useful?",
+          "question_id": "Q-VOL08-02-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He worked in a costume department.",
+            "B": "He performed with a ballet company.",
+            "C": "He helped out at a dance school for children."
+          },
+          "prompt_text": "23 What did Charlie do during his work experience?",
+          "question_id": "Q-VOL08-02-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "how to organise her time better",
+            "B": "how to work better in a team",
+            "C": "how to cope when under pressure"
+          },
+          "prompt_text": "24 What does Gina say she learnt from her work experience?",
+          "question_id": "Q-VOL08-02-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He wanted it to be different from those of other students.",
+            "B": "He had already done an assignment in this area.",
+            "C": "He was inspired to choose it by a performance he saw."
+          },
+          "prompt_text": "25 What does Charlie say about his dissertation topic?",
+          "question_id": "Q-VOL08-02-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "finding enough to say",
+            "B": "doing the background reading",
+            "C": "presenting it in an appropriate way"
+          },
+          "prompt_text": "26 Which aspect of writing a dissertation is Gina worried about?",
+          "question_id": "Q-VOL08-02-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "The pay can be low.",
+            "B": "There is a lot of competition.",
+            "C": "omments"
+          },
+          "prompt_text": "27 Choose FOUR correct answers, A-F, next to questions 27-30.",
+          "question_id": "Q-VOL08-02-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "A": "The pay can be low.",
+            "B": "There is a lot of competition.",
+            "E": "People with experience feel very positive about it."
+          },
+          "prompt_text": "Education 28___________",
+          "question_id": "Q-VOL08-02-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "A": "The pay can be low.",
+            "B": "There is a lot of competition.",
+            "E": "People with experience feel very positive about it."
+          },
+          "prompt_text": "Theatre management 29___________",
+          "question_id": "Q-VOL08-02-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "A": "The pay can be low.",
+            "B": "There is a lot of competition.",
+            "E": "People with experience feel very positive about it."
+          },
+          "prompt_text": "Marketing 30___________",
+          "question_id": "Q-VOL08-02-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL08-02-LS03",
+      "section_number": 3,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 2 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL08-02-LS-G07",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "• Sea lions are now affected by nets used to control 31__________",
+          "question_id": "Q-VOL08-02-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "• Considerations when choosing a tracking method include 32__________ and ease of use.",
+          "question_id": "Q-VOL08-02-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "• Plastic tags: the animal must be easy to 33__________",
+          "question_id": "Q-VOL08-02-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "• GPS tracking will not work in the 34__________",
+          "question_id": "Q-VOL08-02-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "• In isolated regions, some animals are tracked by 35__________ (e.g. the polar bear)",
+          "question_id": "Q-VOL08-02-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "• Perth study: the sea lions lost their tags. (They rubbed against 36__________ to remove them.)",
+          "question_id": "Q-VOL08-02-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "• Californian researchers used 37__________ to identify sea lions. (This was unreliable due to regular loss of fur.)",
+          "question_id": "Q-VOL08-02-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "ii) to create a 38__________ to use as a guide",
+          "question_id": "Q-VOL08-02-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "i) contacting 39__________ in Australia for photographs",
+          "question_id": "Q-VOL08-02-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": "ii) asking the 40__________ to get involved",
+          "question_id": "Q-VOL08-02-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL08-02-LS04",
+      "section_number": 4,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 8 Test 2 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL08-02-LIS",
+  "test_number": 2,
+  "title": "IELTS VOL 8 Listening Test 2",
+  "track": "academic",
+  "volume": "VOL 8"
+}

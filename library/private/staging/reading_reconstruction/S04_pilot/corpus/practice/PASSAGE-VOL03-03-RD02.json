@@ -1,0 +1,103 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "3a5bf193cb3900a5046c90be9fcb441769df5286992ec87d95edf381e4c1147b",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [565, 2718, 4839, 5937], \"page\": 28}, {\"box\": [565, 6040, 4887, 9026], \"page\": 28}, {\"box\": [5194, 2718, 8935, 2849], \"page\": 28}, {\"box\": [5185, 2952, 9589, 7333], \"page\": 28}, {\"box\": [5185, 7464, 9573, 9026], \"page\": 28}, {\"box\": [565, 946, 4839, 2974], \"page\": 29}, {\"box\": [565, 3083, 4847, 4376], \"page\": 29}, {\"box\": [565, 4484, 4887, 7014], \"page\": 29}, {\"box\": [565, 7123, 4831, 8917], \"page\": 29}, {\"box\": [5194, 946, 9468, 1761], \"page\": 29}, {\"box\": [5185, 1892, 9379, 4376], \"page\": 29}, {\"box\": [5185, 4507, 9468, 7254], \"page\": 29}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A handful of clay, yesterday’s coffee grounds and some cow manure are the ingredients that could bring clean, safe drinking water to many developing countries. The simple new technology, developed by Australian National University (ANU) materials scientist and potter Tony Flynn, allows water filters to be made from commonly available materials and fired (or baked) using cow manure as the source of heat, without the need for a kiln (an oven for baking or drying pottery). The filters have been tested and shown to remove common pathogens (disease-producing organisms) including E-coli.\n\nThe invention was born out of a project involving the Manatuto community in East Timor. A charity operating there wanted to help set up a small industrial site manufacturing water filters, but initial research found the local clay to be too fine — a problem solved by the addition of organic material. While the problems of producing a working ceramic filter in East Timor were overcome, the solution was kiln-based and particular to that community’s materials and couldn’t be applied elsewhere. Flynn’s technique for manure firing, with no requirement for a kiln, has made this zero technology approach available anywhere it is needed.\n\nOther commercial clay filters do exist, but, even if available, with prices starting at US$5 each, they are often outside the budgets of most people in the developing world. Unlike other water filtering devices, Flynn’s filters are inexpensive and simple to produce. Take a handful of clay, mix it with a handful of organic material such as used tea leaves, coffee grounds or rice hulls, add water in a sufficient quantity to make a stiff mixture and form a cylindrical pot that has one end closed, then dry it in the sun. According to Flynn, used coffee grounds have given the best results to date. The walls of the filter can be measure using the width of an adult finger as the standard. Next, surround the pots with straw, put them in a mound of cow manure, light the straw and then top up the burning manure as required. The filters are finished in 45 to 60 minutes.\n\nThe properties of cow manure are vital, as the fuel can reach a temperature of 700 degrees in half an hour, and will be up to 950 degrees after another 20 to 30 minutes. The manure makes a good fuel because it is very high in organic material that burns readily and quickly. The manure has to be dry and is best used exactly as found in the field; there is no need to break it up or process it any further. In contrast, a potter’s kiln is an expensive item and can take up to four or five hours to get up to 800 degrees. It needs expensive scarce fuel, such as gas or wood to heat it, and experience to use it. With no technology, no insulation and nothing other than a pile of cow manure and a match, none of these requirements apply.\n\nIt is also helpful that, like clay and organic material, cow manure is freely available across the developing world. A cow is a natural fuel factory. Manure is a mixture of vegetable materials of different sizes, and cow manure as a fuel is the same wherever it is found.\n\nJust as using manure as a fuel for domestic use is not a new idea, the fact that liquid can pass through clay objects is something that potters have always known, and clay’s porous nature is something that, as a former ceramics lecturer in the ANU School of Art, Flynn is well aware of. The difference is that, rather than viewing the porous nature of the material as a problem — after all, not many people want a pot that won’t hold water — his filters capitalize on this property.\n\nThe filtration process is simple, but effective. The basic principle is that there are passages through the filter that are wide enough for water droplets to pass through, but too narrow for pathogens. Tests with the deadly E-coli bacterium have seen the filters remove 96.4 to 99.8 per cent of the pathogen — well within safe levels. The thickness of the clay container needs to be the same thickness as an adult finger for the process to be effective. If this is the case, using only one filter, a liter of water can be obtained in two hours.\n\nThe use of organic material, which burns away leaving cavities after firing, helps produce the structure in which pathogens will become trapped. It overcomes the potential problems of finer clays that may not let water through and also means that cracks are soon halted. And like clay and cow manure, organic material is universally available in the developing communities that need most assistance, as tea, coffee and rice are grown in these areas.\n\nWith all the components being widely available, Flynn says there is no reason the technology couldn’t be applied throughout the developing world. He has no plans to exploit his idea financially by registering ownership through a patent. If he did, any commercial copying would legally entitle him to a share in any profits made. Without a patent, there will be no illegality in it being adopted in any community that needs it. ‘Everyone has a right to clean water, and these filters have the potential to enable anyone in the world to drink water safely,’ says Flynn.",
+  "paragraphs": [
+    {
+      "char_end": 588,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "A handful of clay, yesterday’s coffee grounds and some cow manure are the ingredients that could bring clean, safe drinking water to many developing countries. The simple new technology, developed by Australian National University (ANU) materials scientist and potter Tony Flynn, allows water filters to be made from commonly available materials and fired (or baked) using cow manure as the source of heat, without the need for a kiln (an oven for baking or drying pottery). The filters have been tested and shown to remove common pathogens (disease-producing organisms) including E-coli."
+    },
+    {
+      "char_end": 1226,
+      "char_start": 590,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "The invention was born out of a project involving the Manatuto community in East Timor. A charity operating there wanted to help set up a small industrial site manufacturing water filters, but initial research found the local clay to be too fine — a problem solved by the addition of organic material. While the problems of producing a working ceramic filter in East Timor were overcome, the solution was kiln-based and particular to that community’s materials and couldn’t be applied elsewhere. Flynn’s technique for manure firing, with no requirement for a kiln, has made this zero technology approach available anywhere it is needed."
+    },
+    {
+      "char_end": 2099,
+      "char_start": 1228,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Other commercial clay filters do exist, but, even if available, with prices starting at US$5 each, they are often outside the budgets of most people in the developing world. Unlike other water filtering devices, Flynn’s filters are inexpensive and simple to produce. Take a handful of clay, mix it with a handful of organic material such as used tea leaves, coffee grounds or rice hulls, add water in a sufficient quantity to make a stiff mixture and form a cylindrical pot that has one end closed, then dry it in the sun. According to Flynn, used coffee grounds have given the best results to date. The walls of the filter can be measure using the width of an adult finger as the standard. Next, surround the pots with straw, put them in a mound of cow manure, light the straw and then top up the burning manure as required. The filters are finished in 45 to 60 minutes."
+    },
+    {
+      "char_end": 2836,
+      "char_start": 2101,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "The properties of cow manure are vital, as the fuel can reach a temperature of 700 degrees in half an hour, and will be up to 950 degrees after another 20 to 30 minutes. The manure makes a good fuel because it is very high in organic material that burns readily and quickly. The manure has to be dry and is best used exactly as found in the field; there is no need to break it up or process it any further. In contrast, a potter’s kiln is an expensive item and can take up to four or five hours to get up to 800 degrees. It needs expensive scarce fuel, such as gas or wood to heat it, and experience to use it. With no technology, no insulation and nothing other than a pile of cow manure and a match, none of these requirements apply."
+    },
+    {
+      "char_end": 3109,
+      "char_start": 2838,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "It is also helpful that, like clay and organic material, cow manure is freely available across the developing world. A cow is a natural fuel factory. Manure is a mixture of vegetable materials of different sizes, and cow manure as a fuel is the same wherever it is found."
+    },
+    {
+      "char_end": 3593,
+      "char_start": 3111,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "Just as using manure as a fuel for domestic use is not a new idea, the fact that liquid can pass through clay objects is something that potters have always known, and clay’s porous nature is something that, as a former ceramics lecturer in the ANU School of Art, Flynn is well aware of. The difference is that, rather than viewing the porous nature of the material as a problem — after all, not many people want a pot that won’t hold water — his filters capitalize on this property."
+    },
+    {
+      "char_end": 4139,
+      "char_start": 3595,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "The filtration process is simple, but effective. The basic principle is that there are passages through the filter that are wide enough for water droplets to pass through, but too narrow for pathogens. Tests with the deadly E-coli bacterium have seen the filters remove 96.4 to 99.8 per cent of the pathogen — well within safe levels. The thickness of the clay container needs to be the same thickness as an adult finger for the process to be effective. If this is the case, using only one filter, a liter of water can be obtained in two hours."
+    },
+    {
+      "char_end": 4590,
+      "char_start": 4141,
+      "label": "8",
+      "sequence_index": 7,
+      "text": "The use of organic material, which burns away leaving cavities after firing, helps produce the structure in which pathogens will become trapped. It overcomes the potential problems of finer clays that may not let water through and also means that cracks are soon halted. And like clay and cow manure, organic material is universally available in the developing communities that need most assistance, as tea, coffee and rice are grown in these areas."
+    },
+    {
+      "char_end": 5159,
+      "char_start": 4592,
+      "label": "9",
+      "sequence_index": 8,
+      "text": "With all the components being widely available, Flynn says there is no reason the technology couldn’t be applied throughout the developing world. He has no plans to exploit his idea financially by registering ownership through a patent. If he did, any commercial copying would legally entitle him to a share in any profits made. Without a patent, there will be no illegality in it being adopted in any community that needs it. ‘Everyone has a right to clean water, and these filters have the potential to enable anyone in the world to drink water safely,’ says Flynn."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL03-03-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": "An ingenious invention is set to bring clean water to developing countries, and while the science may be cutting edge, the materials are extremely down to earth.",
+  "test_id": "TEST-IELTS-VOL03-03-ACAD",
+  "title": "New filter promises clean water for millions",
+  "word_count": 905
+}

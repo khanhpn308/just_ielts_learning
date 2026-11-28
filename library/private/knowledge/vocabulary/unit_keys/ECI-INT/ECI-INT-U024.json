@@ -1,0 +1,85 @@
+{
+  "answer_key": {
+    "answers": {
+      "24.1": "1 The band’s last album was a massive/big hit.\n2 There are some great up-tempo numbers on this new album.\n3 The band has a huge following of dedicated fans.\n4 Music was blasting out from the hi-fi when I entered the house.\n5 Maria Plurosa gave a virtuoso performance of Heder’s violin concerto last night.",
+      "24.2": "1 ~~likers~~    lovers    5 ~~comprise~~    feature\n2 ~~published~~    released    6 ~~control~~    capture\n3 ~~got~~ ~~solo~~    went solo    7 ~~living~~    live\n4 ~~inheritance~~    heritage    8 ~~makes~~ ~~a~~    goes on",
+      "24.3": "1 background music    4 a rap artist\n2 easy listening    5 to tune an instrument\n3 a pop idol    6 to strum (a guitar)",
+      "24.4": "1 adoring    4 take up\n2 performance    5 haunting\n3 catchy    6 talent"
+    },
+    "exercises": {
+      "24.1": {
+        "annotated_answer_text": "1 The band’s last album was a massive/big hit.\n2 There are some great up-tempo numbers on this new album.\n3 The band has a huge following of dedicated fans.\n4 Music was blasting out from the hi-fi when I entered the house.\n5 Maria Plurosa gave a virtuoso performance of Heder’s violin concerto last night.",
+        "answer_text": "1 The band’s last album was a massive/big hit.\n2 There are some great up-tempo numbers on this new album.\n3 The band has a huge following of dedicated fans.\n4 Music was blasting out from the hi-fi when I entered the house.\n5 Maria Plurosa gave a virtuoso performance of Heder’s violin concerto last night.",
+        "exercise_id": "EX-ECI-INT-U024-24.1",
+        "exercise_number": "24.1",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "24.2": {
+        "annotated_answer_text": "1 ~~likers~~    lovers    5 ~~comprise~~    feature\n2 ~~published~~    released    6 ~~control~~    capture\n3 ~~got~~ ~~solo~~    went solo    7 ~~living~~    live\n4 ~~inheritance~~    heritage    8 ~~makes~~ ~~a~~    goes on",
+        "answer_text": "1 likers    lovers    5 comprise    feature\n2 published    released    6 control    capture\n3 got solo    went solo    7 living    live\n4 inheritance    heritage    8 makes a    goes on",
+        "exercise_id": "EX-ECI-INT-U024-24.2",
+        "exercise_number": "24.2",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [
+          "likers",
+          "comprise",
+          "published",
+          "control",
+          "got",
+          "solo",
+          "living",
+          "inheritance",
+          "makes",
+          "a"
+        ],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "24.3": {
+        "annotated_answer_text": "1 background music    4 a rap artist\n2 easy listening    5 to tune an instrument\n3 a pop idol    6 to strum (a guitar)",
+        "answer_text": "1 background music    4 a rap artist\n2 easy listening    5 to tune an instrument\n3 a pop idol    6 to strum (a guitar)",
+        "exercise_id": "EX-ECI-INT-U024-24.3",
+        "exercise_number": "24.3",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "24.4": {
+        "annotated_answer_text": "1 adoring    4 take up\n2 performance    5 haunting\n3 catchy    6 talent",
+        "answer_text": "1 adoring    4 take up\n2 performance    5 haunting\n3 catchy    6 talent",
+        "exercise_id": "EX-ECI-INT-U024-24.4",
+        "exercise_number": "24.4",
+        "physical_pages": [
+          143
+        ],
+        "printed_pages": [
+          139
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U024"
+}

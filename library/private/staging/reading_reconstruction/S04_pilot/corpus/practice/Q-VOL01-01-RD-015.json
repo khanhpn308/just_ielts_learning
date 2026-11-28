@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ffc23b39c5c8abdacf1ce056d6fd79285b56b2c64b38305ce7d789d3b7e04dc4",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1441, 2524, 7312, 2662], \"page\": 13}]",
+    "relative_path": "private/raw/VOL 1/TEST 1/Test_1.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e5b05150afe",
+    "source_legacy_id": "SRC-011",
+    "source_sha256": "d20a5d7fdb7772b19141f2536d7b32f9e6e49f84e874bf47fe65e6044690fc00",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-01-RD02-G01",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL01-01-RD02",
+  "prompt_text": "15 Details of the uses to which mammoth body parts were put.",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-01-RD-015",
+  "question_number": 15,
+  "question_type": "matching-information"
+}

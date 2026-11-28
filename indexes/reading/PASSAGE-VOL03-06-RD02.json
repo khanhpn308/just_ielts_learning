@@ -1,0 +1,287 @@
+{
+  "passage_id": "PASSAGE-VOL03-06-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-06-RD02.json",
+  "title": "VOL03 Test 6 Passage 2",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-06-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-014.json",
+          "question_id": "Q-VOL03-06-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-014": "SLOT-VOL03-06-RD02-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-015.json",
+          "question_id": "Q-VOL03-06-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-015": "SLOT-VOL03-06-RD02-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-016.json",
+          "question_id": "Q-VOL03-06-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-016": "SLOT-VOL03-06-RD02-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-017.json",
+          "question_id": "Q-VOL03-06-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-017": "SLOT-VOL03-06-RD02-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-018.json",
+          "question_id": "Q-VOL03-06-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-018": "SLOT-VOL03-06-RD02-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-06-RD02-G02.json",
+      "context": "19 Hunting wasps used to feed on other .................... , rather than on vegetation.\n20 Flowering plants started to reward bees with rich pollen and an additional food in the form of ....................\n21 Approximately ....................... of human food production relies on the activity of bees.\n22 If the process of ................... is to take place effectively, bees need to travel from one flower to another before going back to the nest.\n23 Bees need to balance the ...................... of each trip against the calorific rewards they obtain.\n24 There can be over 120 different ................... in an acre of rainforest.\n25 The bees that pollinate large forests regularly practise an activity known as .....................",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 1,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-019.json",
+          "question_id": "Q-VOL03-06-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-019": "SLOT-VOL03-06-RD02-019"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-019": {
+              "end": 59,
+              "start": 0,
+              "token": "19 Hunting wasps used to feed on other ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-020.json",
+          "question_id": "Q-VOL03-06-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-020": "SLOT-VOL03-06-RD02-020"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-020": {
+              "end": 207,
+              "start": 89,
+              "token": "20 Flowering plants started to reward bees with rich pollen and an additional food in the form of ...................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-021.json",
+          "question_id": "Q-VOL03-06-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-021": "SLOT-VOL03-06-RD02-021"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-021": {
+              "end": 248,
+              "start": 208,
+              "token": "21 Approximately ......................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-022.json",
+          "question_id": "Q-VOL03-06-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-022": "SLOT-VOL03-06-RD02-022"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-022": {
+              "end": 346,
+              "start": 306,
+              "token": "22 If the process of ..................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-023.json",
+          "question_id": "Q-VOL03-06-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-023": "SLOT-VOL03-06-RD02-023"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-023": {
+              "end": 505,
+              "start": 455,
+              "token": "23 Bees need to balance the ......................"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-024.json",
+          "question_id": "Q-VOL03-06-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-024": "SLOT-VOL03-06-RD02-024"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-024": {
+              "end": 616,
+              "start": 562,
+              "token": "24 There can be over 120 different ..................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-025.json",
+          "question_id": "Q-VOL03-06-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-025": "SLOT-VOL03-06-RD02-025"
+          },
+          "blanks": {
+            "SLOT-VOL03-06-RD02-025": {
+              "end": 745,
+              "start": 643,
+              "token": "25 The bees that pollinate large forests regularly practise an activity known as ....................."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-06-RD02-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-06-RD-026.json",
+          "question_id": "Q-VOL03-06-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL03-06-RD-026": "SLOT-VOL03-06-RD02-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

@@ -1,0 +1,51 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5e9602e7f2598033140e21a2cf4b3685a4226f5d0d1bd67e02f66f858169f0ee",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:specific_topic:21",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0004"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "Did you like going to parks as a child?",
+    "Do you still like going to parks now?",
+    "Would you like to see more parks in your city?",
+    "Are there any parks you want to go to in the future?",
+    "Would you prefer to play in a personal garden or public garden?",
+    "How are the parks today different from those you visited as a kid?",
+    "What do you like to do when visiting a park?",
+    "Would you like to play in a public garden or park?"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "specific_topic",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    4,
+    5
+  ],
+  "source_topic_number": 21,
+  "speaking_id": "SP-NB26Q3-PART1-023",
+  "target_vocabulary": [],
+  "topic": "Parks"
+}

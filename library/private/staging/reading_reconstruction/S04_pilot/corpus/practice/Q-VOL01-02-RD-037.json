@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "9929566ec5f6b6c5eb6d1b071985e458a56801067d06911260d4354605358393",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1436, 3230, 8932, 3368], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-02-RD03-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "that failing at business is bad for staff morale",
+    "B": "that innovation cannot be planned for",
+    "C": "that most businesses should be devoted to avoiding mistakes",
+    "D": "that the cost of mistakes is an important consideration"
+  },
+  "passage_id": "PASSAGE-VOL01-02-RD03",
+  "prompt_text": "37 In recommending ‘counter-intuitive’ thinking, what do Austin and Devin imply?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-02-RD-037",
+  "question_number": 37,
+  "question_type": "multiple-choice-single"
+}

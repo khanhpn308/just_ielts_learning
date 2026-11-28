@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "f638107ff4f7ab12915aef59e6b63b7e9919e5f4f53447ade02d8fda29145407",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1441, 1019, 9048, 2138], \"page\": 14}, {\"box\": [3409, 3729, 8190, 3866], \"page\": 14}]",
+    "relative_path": "private/raw/VOL 1/TEST 2/Test_2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-128ced80a86e",
+    "source_legacy_id": "SRC-020",
+    "source_sha256": "e26c9974a8f87f8f2dbfa0211ad525361ee5c2957e77a61fd50fe1c36bb3233f",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL01-02-RD02-G03",
+  "instruction_text": "Questions 23 - 26\nLook at the following types of birds (Questions 23-26) and the list of points which the\nauthor wishes to illustrate below.\nMatch each bird with the point which it illustrates, A-G.\nWrite the correct letter, A-G, in boxes 23-26 on your answer sheet. List of points which the author wishes to illustrate",
+  "passage_id": "PASSAGE-VOL01-02-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "an ability to orientate without previous training"
+    },
+    {
+      "label": "B",
+      "text": "the speed at which birds can fly"
+    },
+    {
+      "label": "C",
+      "text": "the ability to remember things seen previously"
+    },
+    {
+      "label": "D",
+      "text": "the effect of age on homing ability"
+    },
+    {
+      "label": "E",
+      "text": "the strength required to fly a great distance"
+    },
+    {
+      "label": "F",
+      "text": "a high success rate in finding nests"
+    },
+    {
+      "label": "G",
+      "text": "the importance of seasonal cues for migrating birds"
+    }
+  ],
+  "start_question_number": 23,
+  "word_limit_rule": null
+}

@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b597e65c1eda1d8a9e4b4cd5083ba2c2b41615e6ac3679342d07b3cb5ec0e0dd",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [65]}, {\"element\": [66]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 30,
+  "group_id": "QG-VOL06-01-RD03-G01",
+  "instruction_text": "Questions 27-30 Look at the following people (Questions 27-30) and the list of claims below. Match each person with the correct claim, A-G.\nWrite the correct letter, A-G, in boxes 27-30 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL06-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "People overlook changes that happen during eye movements."
+    },
+    {
+      "label": "B",
+      "text": "At times, we fail to notice something because we choose to deceive ourselves."
+    },
+    {
+      "label": "C",
+      "text": "Retaining every image and memory would hinder our ability to function effectively."
+    },
+    {
+      "label": "D",
+      "text": "Sometimes, people overlook the significance of a crucial figure in a scene."
+    },
+    {
+      "label": "E",
+      "text": "We misunderstand what we see because we rely on our imagination."
+    },
+    {
+      "label": "F",
+      "text": "We don't have complete control over what captures our attention."
+    },
+    {
+      "label": "G",
+      "text": "Imagining a scene and physically being there impact our visual processes in similar ways."
+    }
+  ],
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

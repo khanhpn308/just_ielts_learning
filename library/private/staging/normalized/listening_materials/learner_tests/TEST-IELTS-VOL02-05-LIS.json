@@ -1,0 +1,664 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL02-05-SEC04",
+      "duration_sec": 467.566,
+      "file_path": "private/raw/VOL 2/listening/audio/test 5/part 4.mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL02_T05/page39_map-39.png"
+  ],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL02-05-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "- Name of the hotel: 1........... Hotel",
+          "question_id": "Q-VOL02-05-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "- signboard: the 2 ........... needs to be bigger",
+          "question_id": "Q-VOL02-05-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "- swimming pool: to be relocated from the 3...........",
+          "question_id": "Q-VOL02-05-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "to the 4...........",
+          "question_id": "Q-VOL02-05-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "- resting area: turn the 5........... room into reception",
+          "question_id": "Q-VOL02-05-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "- translation needed: 6...........",
+          "question_id": "Q-VOL02-05-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "- current colour: 7 ...........",
+          "question_id": "Q-VOL02-05-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "- Construction: starts before 8 ...........",
+          "question_id": "Q-VOL02-05-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "- Manager's name: 9 ........... Barron",
+          "question_id": "Q-VOL02-05-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "- Telephone number: 10 ...........",
+          "question_id": "Q-VOL02-05-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-05-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 5 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL02-05-LS-G02",
+          "instruction_text": "Questions 11-15 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL02-05-LS-G03",
+          "instruction_text": "Questions 16 — 20 Label the map below Write the correct letter, A-G, next to Question 16-20",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "evening tours",
+            "B": "bonfire nights for adults",
+            "C": "various parties"
+          },
+          "prompt_text": "11 What is the new activity in the zoo in November?",
+          "question_id": "Q-VOL02-05-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "kangaroo",
+            "B": "koala",
+            "C": "sheepdog"
+          },
+          "prompt_text": "12 What is the most popular species in the zoo?",
+          "question_id": "Q-VOL02-05-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "feeding more than one at a time",
+            "B": "gently touching the baby kangaroos",
+            "C": "standing up straight when feeding"
+          },
+          "prompt_text": "13 What is the key to feeding kangaroos?",
+          "question_id": "Q-VOL02-05-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "The wild dogs are unwell.",
+            "B": "The enclosure is under repair.",
+            "C": "The dogs have not arrived."
+          },
+          "prompt_text": "14 Why is the wild dog area closed?",
+          "question_id": "Q-VOL02-05-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "at the café",
+            "B": "on the official website",
+            "C": "at the gift shop"
+          },
+          "prompt_text": "15 Where can visitors get discount tickets this year?",
+          "question_id": "Q-VOL02-05-LS-015",
+          "question_number": 15,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 Arena beet eeeeeeeetee tee",
+          "question_id": "Q-VOL02-05-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Educational hall beeeeeeeasceeseeeeeeeaaenes",
+          "question_id": "Q-VOL02-05-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 Picnic spot be eeceeeeseaseeeeeeeeeee",
+          "question_id": "Q-VOL02-05-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "...........",
+          "options": null,
+          "prompt_text": "19 Photo printing SHOP ...........e eee",
+          "question_id": "Q-VOL02-05-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 Gift shop cece eeeeeeeeeeeeeeeeeeeeeee",
+          "question_id": "Q-VOL02-05-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-05-LS02",
+      "section_number": 2,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 5 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 24,
+          "group_id": "QG-VOL02-05-LS-G04",
+          "instruction_text": "Questions 21-24 Choose the correct letter, A.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL02-05-LS-G05",
+          "instruction_text": "Questions 26-30 What tool did Maoris use to carry out each of the following tasks? Choosose FIVE answers from th box and write the correct letter, A-E next to Question",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "Sandstone block"
+            },
+            {
+              "label": "B",
+              "text": "Plant glue"
+            },
+            {
+              "label": "C",
+              "text": "Stone scoring tool"
+            },
+            {
+              "label": "E",
+              "text": "Stick drill"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "take great skill to produce.",
+            "B": "are fascinating curved shapes.",
+            "C": "have interesting stories behind them."
+          },
+          "prompt_text": "21 Amy and Mike agree that the greenstone tikis",
+          "question_id": "Q-VOL02-05-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Not many people know about them.",
+            "B": "They tend to be stolen by treasure hunters.",
+            "C": "The majority become inherited items."
+          },
+          "prompt_text": "22 According to Amy, why are so few genuine old tikis found on archaeological dig sites?",
+          "question_id": "Q-VOL02-05-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "decorative items.",
+            "B": "religious objects.",
+            "C": "tribal symbols."
+          },
+          "prompt_text": "23 The Maori people considered tikis to be",
+          "question_id": "Q-VOL02-05-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "where they originated.",
+            "B": "the materials used.",
+            "C": "the position of the body."
+          },
+          "prompt_text": "24 Tikis are classified into one type or the other by",
+          "question_id": "Q-VOL02-05-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "The materials differ.",
+            "B": "They are too regular in shape.",
+            "C": "They are of different sizes."
+          },
+          "prompt_text": "25 How can modern reproductions be easily distinguished from genuine Maori carvings?",
+          "question_id": "Q-VOL02-05-LS-025",
+          "question_number": 25,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Sandstone block",
+            "B": "Plant glue",
+            "C": "Stone scoring tool",
+            "D": "Bone point",
+            "E": "Stick drill"
+          },
+          "prompt_text": "26 Traditional Tools and Materials",
+          "question_id": "Q-VOL02-05-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Sandstone block",
+            "B": "Plant glue",
+            "C": "Stone scoring tool",
+            "E": "Stick drill"
+          },
+          "prompt_text": "27 smoothing the surface cece ee eee ett eeeeeeee",
+          "question_id": "Q-VOL02-05-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Sandstone block",
+            "B": "Plant glue",
+            "C": "Stone scoring tool",
+            "E": "Stick drill"
+          },
+          "prompt_text": "28 ~~ carving details ve eeeeueaeeteeseernerenees",
+          "question_id": "Q-VOL02-05-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Sandstone block",
+            "B": "Plant glue",
+            "C": "Stone scoring tool",
+            "E": "Stick drill"
+          },
+          "prompt_text": "29 = making holes Leeeeedieeeeeteeeeeieeeeeee",
+          "question_id": "Q-VOL02-05-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "......................",
+          "options": {
+            "A": "Sandstone block",
+            "B": "Plant glue",
+            "C": "Stone scoring tool",
+            "E": "Stick drill"
+          },
+          "prompt_text": "30 fixing coloured decorations ......................5-",
+          "question_id": "Q-VOL02-05-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-05-LS03",
+      "section_number": 3,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 5 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-05-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 36,
+          "group_id": "QG-VOL02-05-LS-G06",
+          "instruction_text": "Questions 31-36 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL02-05-LS-G07",
+          "instruction_text": "Questions 37-40 What does each of the interviewees think of the life in the suburbs compared with that in the cities? Choose four answers from the box and write the correct letter, A-F, next to Question 37-40",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "People there are friendlier"
+            },
+            {
+              "label": "B",
+              "text": "People there are healthier"
+            },
+            {
+              "label": "E",
+              "text": "People there are happier"
+            },
+            {
+              "label": "F",
+              "text": "There are some similarities"
+            }
+          ],
+          "start_question_number": 37,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "labor workers 31 ................",
+          "question_id": "Q-VOL02-05-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "Tax and the prices of 32.................. are low.",
+          "question_id": "Q-VOL02-05-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "It is easy to start a 33..................",
+          "question_id": "Q-VOL02-05-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "Building 34.................. housing area to meet the demand of growing population",
+          "question_id": "Q-VOL02-05-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "People have more 35.................. because of wider roads.",
+          "question_id": "Q-VOL02-05-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "lack space for 36.................. in the suburbs",
+          "question_id": "Q-VOL02-05-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "People there are friendlier",
+            "B": "People there are healthier",
+            "C": "omments"
+          },
+          "prompt_text": "37 Choose four answers from the box and write the correct letter, A-F, next to Question 37-40",
+          "question_id": "Q-VOL02-05-LS-037",
+          "question_number": 37,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "People there are friendlier",
+            "B": "People there are healthier",
+            "E": "People there are happier",
+            "F": "There are some similarities"
+          },
+          "prompt_text": "38 Ellen Simpson Ceeeeeseeaaneeeeee inne",
+          "question_id": "Q-VOL02-05-LS-038",
+          "question_number": 38,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "People there are friendlier",
+            "B": "People there are healthier",
+            "E": "People there are happier",
+            "F": "There are some similarities"
+          },
+          "prompt_text": "39 Robert Gregory cette tee eeeeeeeeeeeeaees",
+          "question_id": "Q-VOL02-05-LS-039",
+          "question_number": 39,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "People there are friendlier",
+            "B": "People there are healthier",
+            "E": "People there are happier",
+            "F": "There are some similarities"
+          },
+          "prompt_text": "40 Sarah Godfrey bebe cece ee eeeeeeeeee",
+          "question_id": "Q-VOL02-05-LS-040",
+          "question_number": 40,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-05-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 5 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL02-05-LIS",
+  "test_number": 5,
+  "title": "IELTS VOL 2 Listening Test 5",
+  "track": "academic",
+  "volume": "VOL 2"
+}

@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ea8a6a0720a51eb3ad6dc3f9211f1cab27abb53c935b8c79601a47a6ac64d11f",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [919, 4695, 6992, 4832], \"page\": 16}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-02-RD01-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "Their horns are shot",
+    "B": "They have upper incisors",
+    "C": "They store food in the body",
+    "D": "Their hooves are undivided"
+  },
+  "passage_id": "PASSAGE-VOL03-02-RD01",
+  "prompt_text": "3 Which of the following features do all bovids have in common?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-02-RD-003",
+  "question_number": 3,
+  "question_type": "multiple-choice-single"
+}

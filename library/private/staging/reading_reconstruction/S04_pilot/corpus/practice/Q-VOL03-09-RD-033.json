@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "ac4fc31704b510c9375d3b92ba217b7d328d63170e407b8e65b85f42dc188af5",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1444, 2769, 8024, 2906], \"page\": 104}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-09-RD03-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "They used the sun and moon to find their position",
+    "B": "They could not sail further than about 1,000 nautical miles",
+    "C": "They knew which direction they were sailing in",
+    "D": "They were able to drift for long distances"
+  },
+  "passage_id": "PASSAGE-VOL03-09-RD03",
+  "prompt_text": "33 What did David Lewis’s research discover about traditional navigators?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-09-RD-033",
+  "question_number": 33,
+  "question_type": "multiple-choice-single"
+}

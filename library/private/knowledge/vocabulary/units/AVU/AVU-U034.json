@@ -1,0 +1,235 @@
+{
+  "academic_register": "academic_technical",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-U034.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    134,
+    160
+  ],
+  "audio_required": false,
+  "component_type": "unit",
+  "disciplinary_contexts": [
+    "statistics",
+    "quantitative_research"
+  ],
+  "exercise_pages": [
+    79
+  ],
+  "exercises": [
+    {
+      "content": "1 The six subjects who took the test scored 24, 22, 16, 16, 16 and 14 points out of 30.\nThe ______ was 16. The ______ score was 19 and the ______ or\n______ score was 18.\n2 The ______ of all donations to the charity in 2003 was $3,938. The smallest donation\nwas $10 and the largest was $130. Most were around the ______ point of $60.\n3 The centre has recorded a wide ______ of temperatures, with the two ______\nbeing 35 in the summer and –6 in the winter.",
+      "exercise_id": "EX-AVU-U034-34.1",
+      "exercise_number": "34.1",
+      "hidden_key": true,
+      "instructions": "Complete the sentences with words from A opposite.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U034"
+    },
+    {
+      "content": "distribution trends varieties significantly probability sample random\ncorrelate outcomes variables insignificantly\nLife insurance companies base their calculations on the laws of 1 ______ , that is they\nassess the likely 2 ______ , given the different 3 ______ such as age, sex, lifestyle\nand medical history of their clients. The premiums are therefore not chosen at 4 ______ but\nare carefully calculated. The 5 ______ of ages at which death occurs and causes of death\nare studied to see if they 6 ______ with other factors to be taken into account in setting the\npremiums. Naturally, the companies also monitor social 7 ______ and react to any changes\nwhich might 8 ______ affect mortality rates.",
+      "exercise_id": "EX-AVU-U034-34.2",
+      "exercise_number": "34.2",
+      "hidden_key": true,
+      "instructions": "Complete the text with words from the box. There are three words you don’t need.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U034"
+    },
+    {
+      "content": "1 There are 12 male students and 6 female students in the class. What is the ratio of\nmales to females? And what proportion of the class is male?\n2 If in a sample of 100 students, 98 evaluate a module as 5 or 6 out of 10 but 1 gives it\n1 and 1 gives it 10, what are the scores of 1 and 10 called?\n3 If my data show a tendency for students to choose the type of clothing their friends\nchoose, does it mean that they always, often or rarely choose similar clothes?\n4 If I repeat the same experiment three times and the results are not consistent, is my\nmethod reliable?\n5 If 20 out of 200 students fail an exam, what proportion, in percentage terms, failed?\n6 If the average score in a test is 56, and Barbara scores 38, by how many points has\nshe deviated from the norm?\n7 If the volume of court cases increases, what changes: the type of case, the size of\neach case or the total number of cases?\n8 What does standard deviation tell us: (a) What the standard of something is, (b) what\nthe norm is, or (c) what the average difference from the norm is?\n9 If a general survey of teenage eating habits asks questions about what teenagers eat\nfor breakfast and lunch, is the survey likely to be valid?\n10 Here is a graph showing how many students got scores ______\n25\nwithin each 10-mark band in a biology test. Do the\n______\nscores show a normal distribution? What is the shape 20\ns t\nn e\nof the graph called? | d u ______\nt s 15\nf",
+      "exercise_id": "EX-AVU-U034-34.3",
+      "exercise_number": "34.3",
+      "hidden_key": true,
+      "instructions": "Answer the questions.",
+      "source_id": "AVU",
+      "unit_key": "AVU-U034"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "quantity_and_degree",
+    "describing_trends",
+    "evidence_and_reasoning"
+  ],
+  "over_to_you": "What kinds of statistical data are likely to be discussed in | 5\nyour discipline? Find a relevant chart, graph or table and\n0\nwrite about it using some terms from this unit. | 30–39 40–49 50–59 60–69 70–79 80–89 90–100\nrange of scores",
+  "physical_pages": [
+    78,
+    79
+  ],
+  "printed_pages": [
+    76,
+    77
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "section_group": "Ways of talking about ...",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "footnotes": [],
+    "language_help": [],
+    "raw_text": "Statistics\nA Basic statistical terms\nSix children are 7, 8, 8, 8, 11 and 12 years old. Their\naverage or mean age is 9 years old (the sum of their\nA normal distribution of data means that most | ages divided by six). The mode (the most frequent\nof the examples in a set of data are close to the | value) is 8. The median is 9.5 (the halfway point\naverage, also known as the mean, while relatively | between the two extremes of the range).\nfew examples tend to one extreme or the other.\nNormally distributed data shown on a chart will\ntypically show a bell curve. It will often be | Statisticians are often concerned with working\nnecessary to work out the extent to which individuals | out correlations4 – the extent to which, say, left-\ndeviate1 from the norm2 and to calculate the figure | handedness correlates with intelligence. They must\nthat represents standard deviation3. | ensure that any data they collect is valid, i.e. that\nit is measuring what it claims to measure – all the\nsubjects in the sample5 must be appropriately and\naccurately assessed as left or right-handed, for example.\nThe figures must also be reliable, i.e. they would\nbe consistent6 if the measurements were repeated.\nUsually, statisticians hope that their calculations will\nshow/indicate a tendency, e.g. that left-handed\npeople will be shown to be significantly7 more\nintelligent than right-handed people.\n1 differ 2 the average 3 average difference from the norm 4 connections, often as cause and\neffect 5 the subjects of the experiment or group representing the total population measured\n6 the same 7 noticeably\nB A probability1 problem\nSue picks a card at random2 from an ordinary pack | 1 likelihood of something happening\nof 52 cards. If the card is a king, she stops. If not, she | 2 by chance 3 number or element of a\ncontinues to pick cards at random, without replacing | situation that can change\nthem, until either a king is picked or six cards have been 4 results 5 assessment of\npicked. The random variable3, C, is the total number | probabilities for each possible value\nof cards picked. Construct a diagram to illustrate the | of C\npossible outcomes4 of the experiment, and use it to\ncalculate the probability distribution5 of C.\nC Other useful nouns for talking about statistics\nIn a class of 8 women and 4 men, what proportion1 are male? Answer: one third\nIn the same class what is the female to male ratio2? Answer: 2:1 (two to one)\nThe figures show a trend3 towards healthier eating habits.\nThe study investigates the increase in the volume4 of traffic on the roads.\nMost of the students achieved marks between 45% and 65% but there were a couple of outliers5\nwho got 32% and 84%\n1 number compared with another number 2 relationship between two numbers showing how\nmuch bigger one is 3 change in a particular direction 4 amount, quantity 5 figures very different\nfrom others in the set\nCommon Mistake\nWe say 10 per cent (NOT the 10 per cent or 10 percentage) of students got an A for the exam but the\npercentage of students achieving an A has increased.",
+    "sections": [
+      {
+        "content": "Six children are 7, 8, 8, 8, 11 and 12 years old. Their\naverage or mean age is 9 years old (the sum of their\nA normal distribution of data means that most | ages divided by six). The mode (the most frequent\nof the examples in a set of data are close to the | value) is 8. The median is 9.5 (the halfway point\naverage, also known as the mean, while relatively | between the two extremes of the range).\nfew examples tend to one extreme or the other.\nNormally distributed data shown on a chart will\ntypically show a bell curve. It will often be | Statisticians are often concerned with working\nnecessary to work out the extent to which individuals | out correlations4 – the extent to which, say, left-\ndeviate1 from the norm2 and to calculate the figure | handedness correlates with intelligence. They must\nthat represents standard deviation3. | ensure that any data they collect is valid, i.e. that\nit is measuring what it claims to measure – all the\nsubjects in the sample5 must be appropriately and\naccurately assessed as left or right-handed, for example.\nThe figures must also be reliable, i.e. they would\nbe consistent6 if the measurements were repeated.\nUsually, statisticians hope that their calculations will\nshow/indicate a tendency, e.g. that left-handed\npeople will be shown to be significantly7 more\nintelligent than right-handed people.\n1 differ 2 the average 3 average difference from the norm 4 connections, often as cause and\neffect 5 the subjects of the experiment or group representing the total population measured\n6 the same 7 noticeably",
+        "section_id": "A",
+        "title": "Basic statistical terms"
+      },
+      {
+        "content": "Sue picks a card at random2 from an ordinary pack | 1 likelihood of something happening\nof 52 cards. If the card is a king, she stops. If not, she | 2 by chance 3 number or element of a\ncontinues to pick cards at random, without replacing | situation that can change\nthem, until either a king is picked or six cards have been 4 results 5 assessment of\npicked. The random variable3, C, is the total number | probabilities for each possible value\nof cards picked. Construct a diagram to illustrate the | of C\npossible outcomes4 of the experiment, and use it to\ncalculate the probability distribution5 of C.",
+        "section_id": "B",
+        "title": "A probability1 problem"
+      },
+      {
+        "content": "In a class of 8 women and 4 men, what proportion1 are male? Answer: one third\nIn the same class what is the female to male ratio2? Answer: 2:1 (two to one)\nThe figures show a trend3 towards healthier eating habits.\nThe study investigates the increase in the volume4 of traffic on the roads.\nMost of the students achieved marks between 45% and 65% but there were a couple of outliers5\nwho got 32% and 84%\n1 number compared with another number 2 relationship between two numbers showing how\nmuch bigger one is 3 change in a particular direction 4 amount, quantity 5 figures very different\nfrom others in the set\nCommon Mistake\nWe say 10 per cent (NOT the 10 per cent or 10 percentage) of students got an A for the exam but the\npercentage of students achieving an A has increased.",
+        "section_id": "C",
+        "title": "Other useful nouns for talking about statistics"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "normal distribution",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "A normal distribution of data means that most"
+      },
+      {
+        "expression": "set of data",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "of the examples in a set of data are close to the"
+      },
+      {
+        "expression": "average",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "average, also known as the mean, while relatively"
+      },
+      {
+        "expression": "mean",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "average, also known as the mean, while relatively"
+      },
+      {
+        "expression": "bell curve",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "typically show a bell curve. It will often be"
+      },
+      {
+        "expression": "correlations",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "out correlations4 – the extent to which, say, left-"
+      },
+      {
+        "expression": "deviate",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "deviate1 from the norm2 and to calculate the figure"
+      },
+      {
+        "expression": "from the norm",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "deviate1 from the norm2 and to calculate the figure"
+      },
+      {
+        "expression": "correlates with",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "handedness correlates with intelligence. They must"
+      },
+      {
+        "expression": "standard deviation",
+        "font": "TimesNewRomanPS-BoldMT",
+        "source_context": "that represents standard deviation3."
+      },
+      {
+        "expression": "valid",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "ensure that any data they collect is valid, i.e. that"
+      },
+      {
+        "expression": "sample",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "subjects in the sample5 must be appropriately and"
+      },
+      {
+        "expression": "reliable",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "The figures must also be reliable, i.e. they would"
+      },
+      {
+        "expression": "consistent",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "be consistent6 if the measurements were repeated."
+      },
+      {
+        "expression": "show",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "show/indicate a tendency, e.g. that left-handed"
+      },
+      {
+        "expression": "indicate",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "show/indicate a tendency, e.g. that left-handed"
+      },
+      {
+        "expression": "tendency",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "show/indicate a tendency, e.g. that left-handed"
+      },
+      {
+        "expression": "significantly",
+        "font": "FrutigerLTStd-BoldCn",
+        "source_context": "people will be shown to be significantly7 more"
+      },
+      {
+        "expression": "proportion",
+        "font": "SourceSansPro-Bold",
+        "source_context": "In a class of 8 women and 4 men, what proportion1 are male? Answer: one third"
+      },
+      {
+        "expression": "ratio",
+        "font": "SourceSansPro-Bold",
+        "source_context": "In the same class what is the female to male ratio2? Answer: 2:1 (two to one)"
+      },
+      {
+        "expression": "trend",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The figures show a trend3 towards healthier eating habits."
+      },
+      {
+        "expression": "volume",
+        "font": "SourceSansPro-Bold",
+        "source_context": "The study investigates the increase in the volume4 of traffic on the roads."
+      },
+      {
+        "expression": "outliers",
+        "font": "SourceSansPro-Bold",
+        "source_context": "Most of the students achieved marks between 45% and 65% but there were a couple of outliers5"
+      },
+      {
+        "expression": "per cent",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "We say 10 per cent (NOT the 10 per cent or 10 percentage) of students got an A for the exam but the"
+      },
+      {
+        "expression": "percentage",
+        "font": "SourceSansPro-BoldIt",
+        "source_context": "percentage of students achieving an A has increased."
+      }
+    ]
+  },
+  "theory_pages": [
+    78
+  ],
+  "title": "Statistics",
+  "topics": [
+    "academic_language",
+    "science_and_technology"
+  ],
+  "unit_key": "AVU-U034",
+  "unit_number": 34,
+  "unit_role": "core_teaching_unit"
+}

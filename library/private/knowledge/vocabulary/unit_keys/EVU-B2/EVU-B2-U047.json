@@ -1,0 +1,26 @@
+{
+  "answer_key": {
+    "answers": {
+      "47.1": "2 snore   3 sneeze   4 yawn   5 wink",
+      "47.2": "2 sighed / was sighing   4 cough   6 take a deep breath   8 out of breath\n3 snoring   5 sneezing   7 hold your breath",
+      "47.3": "2 suck   3 bit   4 swallowed",
+      "47.4": "2 chew   3 shake   4 blink   5 wink   6 lick",
+      "47.5": "2 grinning   3 licked   4 swallow   5 shaking   6 trembling   7 perspiration"
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-B2-U047-47.1": "2 snore   3 sneeze   4 yawn   5 wink",
+      "EX-EVU-B2-U047-47.2": "2 sighed / was sighing   4 cough   6 take a deep breath   8 out of breath\n3 snoring   5 sneezing   7 hold your breath",
+      "EX-EVU-B2-U047-47.3": "2 suck   3 bit   4 swallowed",
+      "EX-EVU-B2-U047-47.4": "2 chew   3 shake   4 blink   5 wink   6 lick",
+      "EX-EVU-B2-U047-47.5": "2 grinning   3 licked   4 swallow   5 shaking   6 trembling   7 perspiration"
+    },
+    "graphical_only_keys": [],
+    "missing_exercise_keys": [],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "unit_key": "EVU-B2-U047"
+}

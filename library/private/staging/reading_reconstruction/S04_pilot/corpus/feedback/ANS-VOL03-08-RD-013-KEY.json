@@ -1,0 +1,36 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "da84d68fbe3ffcffcc1d875304174dc59f07f47ef8785040bd89e4861180e5a3",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "sheets",
+    "raw_block_locator": "[{\"cell\": \"B15\", \"sheet\": \"Test 8\"}]",
+    "relative_path": "private/raw/VOL 3/Reading/key.xlsx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-08a9bd21ef27",
+    "source_legacy_id": "SRC-077",
+    "source_sha256": "d5a915d458b9497db39f62b98da3b2d55d46124ee0b3aa325ee5fcb5e9a81cdf",
+    "unit_identifier": "raw_sheets"
+  },
+  "acceptable_alternates": [],
+  "answer_id": "ANS-VOL03-08-RD-013-KEY",
+  "case_sensitive": false,
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED",
+      "SINGLE_SOURCE_UNVERIFIED_KEY"
+    ]
+  },
+  "question_id": "Q-VOL03-08-RD-013",
+  "source_key_ref": "[{\"cell\": \"B15\", \"sheet\": \"Test 8\"}]",
+  "target_value": "husband"
+}

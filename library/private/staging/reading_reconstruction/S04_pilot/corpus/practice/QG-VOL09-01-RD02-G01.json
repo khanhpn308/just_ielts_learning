@@ -1,0 +1,82 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "9f322e616335006fa914a77d244a950fb34d2821cd3c1a00a119004598fa0dfa",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [50]}, {\"element\": [51]}, {\"element\": [52]}, {\"element\": [53]}]",
+    "relative_path": "private/raw/VOL 9/reading/FULL READING VOL 9.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-c54188920e98",
+    "source_legacy_id": "SRC-203",
+    "source_sha256": "c1f5b5c167f121a731594784ea2c58d257dca7e3967919cdbd00af575b67ea7f",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 20,
+  "group_id": "QG-VOL09-01-RD02-G01",
+  "instruction_text": "Questions 14–20 Reading Passage 2 has seven paragraphs. Choose the correct heading for each paragraph from the list of headings below. List of Headings",
+  "passage_id": "PASSAGE-VOL09-01-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-headings",
+  "shared_options": [
+    {
+      "label": "i",
+      "text": "Training coin makers"
+    },
+    {
+      "label": "ii",
+      "text": "A form of regional promotion"
+    },
+    {
+      "label": "iii",
+      "text": "More gold than silver in Greece"
+    },
+    {
+      "label": "iv",
+      "text": "Calculating what a coin was worth"
+    },
+    {
+      "label": "v",
+      "text": "A simpler, more efficient way of trading"
+    },
+    {
+      "label": "vi",
+      "text": "Putting a face to famous historical names"
+    },
+    {
+      "label": "vii",
+      "text": "An uncertain future"
+    },
+    {
+      "label": "viii",
+      "text": "Careless workmanship caused breakages"
+    },
+    {
+      "label": "ix",
+      "text": "Unchanging coins signalled trustworthiness"
+    },
+    {
+      "label": "x",
+      "text": "Reading the writing on coins"
+    },
+    {
+      "label": "xi",
+      "text": "Significant records of past societies"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

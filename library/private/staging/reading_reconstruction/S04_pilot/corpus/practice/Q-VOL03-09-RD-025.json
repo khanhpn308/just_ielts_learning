@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "c21be6c69ac71dfffbf4499c873cbd8624bd2bdef87ffa77bd1868c7d0872416",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1435, 1789, 9008, 1926], \"page\": 101}, {\"box\": [1435, 2063, 8524, 2360], \"page\": 101}, {\"box\": [1435, 2513, 8226, 2800], \"page\": 101}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "25 Foxes and cats are more likely to hunt native animals when there are fewer ....................",
+  "group_id": "QG-VOL03-09-RD02-G03",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-09-RD02",
+  "prompt_text": "25 Foxes and cats are more likely to hunt native animals when there are fewer ....................",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-09-RD-025",
+  "question_number": 25,
+  "question_type": "sentence-completion"
+}

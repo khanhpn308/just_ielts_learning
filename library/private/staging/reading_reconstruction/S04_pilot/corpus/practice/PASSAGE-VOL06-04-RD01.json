@@ -1,0 +1,96 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "951c22e91e35e2f4faba76dd9647d6c7dd48da3b8c37c67da1cfc799f07f0382",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [270]}, {\"element\": [271]}, {\"element\": [272]}, {\"element\": [273]}, {\"element\": [274]}, {\"element\": [275]}, {\"element\": [276]}, {\"element\": [277]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Nancy Athfield is a scientist specializing in radiocarbon dating*. She has just returned from a research expedition deep in the forests of Cambodia's Cardamom Mountains, where she has been working to unravel the secrets of ancient human remains discovered on a number of cliff-side ledges. The unexplained remains, discovered by local people in large ceramic jars and hollowed-out logs, have increasingly drawn Athfield away from her regular employment at G.N.S. Science's Rafter Laboratory in New Zealand and into the world of research in the field.\n\nShe first learned of the Cardamom remains in 2003, when a film-making company requested that she radiocarbon date bone samples for a documentary film being made in Cambodia. The film-makers had set out to investigate the idea that these human remains marked the final resting place of people belonging to the last royal household of Angkor, which once ruled much of the surrounding area. At its height in the thirteenth century, Angkor was home to a population 30 times larger than that of Paris at the time, but in 1431 it was over-run by an invading army and the city was permanently abandoned. However, many stories were told of surviving members of the royal family fleeing to seek refuge in the Cardamom Mountains.\n\nAthfield dated the original Cardamom bone samples to as late as 1620, dashing the possibility of Angkorian royalty. However, over the years since then, other ancient human remains have emerged at different sites around the country, leaving the ultimate fate of the royal household of Angkor still uncertain. Athfield intends to return soon to Cambodia in order to continue her research at a number of these new sites.\n\nInvestigating the origins of an unknown people in Asia is a long way from her birthplace in New York, but Athfield's career path has been far from conventional. She finished her secondary education early, aged just sixteen, and did a variety of badly paid jobs and community courses before a friend suggested she sit the entrance exam for university. She did, and to her surprise she was accepted. While completing her undergraduate studies in physical geography she got a job at the Lamont-Doherty Earth Observatory. It was here that she met Wally Brocker, a climate scientist and one of the pioneers of radiocarbon dating. 'From him I learned that the best place to be is where everything you know is shaken by a new piece of information. In other words, I learned to think like a scientist.'\n\nWhen Athfield's then husband was offered a post at G.N.S. Science, she accompanied him to New Zealand and took a job as lab manager at Rafter Laboratory. 'I realised it was a good time to get a PhD,' she says. At the time there was a great deal of controversy over radiocarbon dating, which seemed to suggest that a rat species had arrived in New Zealand as early as 100 AD, nearly 700 years before the first visitors were thought to have reached those untouched islands. Her PhD was based on five years of research exploring this issue, because she wanted to look at how scientists ascertain the reliability of radiocarbon dating and this seemed to be the perfect subject. Athfield concluded that previous radiocarbon tests had been unreliable, and this was connected to the rat's diet, not due to faulty lab procedures as had once been thought.\n\nShe then began embracing broader issues related to her skills, and started working as a fully qualified archaeologist in the UK in order to contribute to a 10-year research project fine-tuning Anglo-Saxon** chronology. But it was the call from those film-makers in 2003 that truly ignited her passion for fieldwork, and the unanswered questions regarding the Cardamom remains.\n\nAthfield was keen to continue her work in Cambodia after the camera crews left, but she and her colleagues were hampered by that universal problem for researchers, a lack of funding. However, after several years of fruitless applications, she made a breakthrough when the Australian Research Council supported her and a team based at the University of Sydney so that she could return to the Cardamoms, as part of a larger project to create a Cambodia-wide radiocarbon database. The project has brought together geologists, biologists, ceramic specialists, ethnographers, and even a dendroclimatologist (who determines past climates from trees), but it has been no easy task because the country doesn't have an extensive geological map. Nonetheless, with Cambodia's Ministry of Culture having learned of freshly discovered jar burial sites in the Cardamom Mountains, Athfield is more enthusiastic about the project than ever.\n\n* radiocarbon dating: a method of discovering the age of very old objects by measuring the amount of carbon in them\n** Anglo-Saxon: the people who lived in England from about the year 600 AD",
+  "paragraphs": [
+    {
+      "char_end": 550,
+      "char_start": 0,
+      "label": "1",
+      "sequence_index": 0,
+      "text": "Nancy Athfield is a scientist specializing in radiocarbon dating*. She has just returned from a research expedition deep in the forests of Cambodia's Cardamom Mountains, where she has been working to unravel the secrets of ancient human remains discovered on a number of cliff-side ledges. The unexplained remains, discovered by local people in large ceramic jars and hollowed-out logs, have increasingly drawn Athfield away from her regular employment at G.N.S. Science's Rafter Laboratory in New Zealand and into the world of research in the field."
+    },
+    {
+      "char_end": 1271,
+      "char_start": 552,
+      "label": "2",
+      "sequence_index": 1,
+      "text": "She first learned of the Cardamom remains in 2003, when a film-making company requested that she radiocarbon date bone samples for a documentary film being made in Cambodia. The film-makers had set out to investigate the idea that these human remains marked the final resting place of people belonging to the last royal household of Angkor, which once ruled much of the surrounding area. At its height in the thirteenth century, Angkor was home to a population 30 times larger than that of Paris at the time, but in 1431 it was over-run by an invading army and the city was permanently abandoned. However, many stories were told of surviving members of the royal family fleeing to seek refuge in the Cardamom Mountains."
+    },
+    {
+      "char_end": 1690,
+      "char_start": 1273,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Athfield dated the original Cardamom bone samples to as late as 1620, dashing the possibility of Angkorian royalty. However, over the years since then, other ancient human remains have emerged at different sites around the country, leaving the ultimate fate of the royal household of Angkor still uncertain. Athfield intends to return soon to Cambodia in order to continue her research at a number of these new sites."
+    },
+    {
+      "char_end": 2486,
+      "char_start": 1692,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "Investigating the origins of an unknown people in Asia is a long way from her birthplace in New York, but Athfield's career path has been far from conventional. She finished her secondary education early, aged just sixteen, and did a variety of badly paid jobs and community courses before a friend suggested she sit the entrance exam for university. She did, and to her surprise she was accepted. While completing her undergraduate studies in physical geography she got a job at the Lamont-Doherty Earth Observatory. It was here that she met Wally Brocker, a climate scientist and one of the pioneers of radiocarbon dating. 'From him I learned that the best place to be is where everything you know is shaken by a new piece of information. In other words, I learned to think like a scientist.'"
+    },
+    {
+      "char_end": 3334,
+      "char_start": 2488,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "When Athfield's then husband was offered a post at G.N.S. Science, she accompanied him to New Zealand and took a job as lab manager at Rafter Laboratory. 'I realised it was a good time to get a PhD,' she says. At the time there was a great deal of controversy over radiocarbon dating, which seemed to suggest that a rat species had arrived in New Zealand as early as 100 AD, nearly 700 years before the first visitors were thought to have reached those untouched islands. Her PhD was based on five years of research exploring this issue, because she wanted to look at how scientists ascertain the reliability of radiocarbon dating and this seemed to be the perfect subject. Athfield concluded that previous radiocarbon tests had been unreliable, and this was connected to the rat's diet, not due to faulty lab procedures as had once been thought."
+    },
+    {
+      "char_end": 3712,
+      "char_start": 3336,
+      "label": "6",
+      "sequence_index": 5,
+      "text": "She then began embracing broader issues related to her skills, and started working as a fully qualified archaeologist in the UK in order to contribute to a 10-year research project fine-tuning Anglo-Saxon** chronology. But it was the call from those film-makers in 2003 that truly ignited her passion for fieldwork, and the unanswered questions regarding the Cardamom remains."
+    },
+    {
+      "char_end": 4638,
+      "char_start": 3714,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "Athfield was keen to continue her work in Cambodia after the camera crews left, but she and her colleagues were hampered by that universal problem for researchers, a lack of funding. However, after several years of fruitless applications, she made a breakthrough when the Australian Research Council supported her and a team based at the University of Sydney so that she could return to the Cardamoms, as part of a larger project to create a Cambodia-wide radiocarbon database. The project has brought together geologists, biologists, ceramic specialists, ethnographers, and even a dendroclimatologist (who determines past climates from trees), but it has been no easy task because the country doesn't have an extensive geological map. Nonetheless, with Cambodia's Ministry of Culture having learned of freshly discovered jar burial sites in the Cardamom Mountains, Athfield is more enthusiastic about the project than ever."
+    },
+    {
+      "char_end": 4830,
+      "char_start": 4640,
+      "label": "8",
+      "sequence_index": 7,
+      "text": "* radiocarbon dating: a method of discovering the age of very old objects by measuring the amount of carbon in them\n** Anglo-Saxon: the people who lived in England from about the year 600 AD"
+    }
+  ],
+  "passage_id": "PASSAGE-VOL06-04-RD01",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 1,
+  "skill": "reading",
+  "subtitle": "A profile of the scientist Nancy Athfield",
+  "test_id": "TEST-IELTS-VOL06-04-ACAD",
+  "title": "Radiocarbon dating",
+  "word_count": 795
+}

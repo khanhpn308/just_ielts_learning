@@ -1,0 +1,29 @@
+{
+  "passage_id": "PASSAGE-VOL03-05-RD02",
+  "label_vi": "Khóa tham khảo chưa xác minh",
+  "keys_by_slot": {
+    "SLOT-VOL03-05-RD02-014": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-014-KEY.json",
+    "SLOT-VOL03-05-RD02-015": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-015-KEY.json",
+    "SLOT-VOL03-05-RD02-016": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-016-KEY.json",
+    "SLOT-VOL03-05-RD02-017": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-017-KEY.json",
+    "SLOT-VOL03-05-RD02-018": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-018-KEY.json",
+    "SLOT-VOL03-05-RD02-019": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-019-KEY.json",
+    "SLOT-VOL03-05-RD02-022": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-022-KEY.json",
+    "SLOT-VOL03-05-RD02-023": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-023-KEY.json",
+    "SLOT-VOL03-05-RD02-024": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-024-KEY.json",
+    "SLOT-VOL03-05-RD02-025": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-025-KEY.json",
+    "SLOT-VOL03-05-RD02-026": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-026-KEY.json"
+  },
+  "paired_keys": [
+    {
+      "slots": [
+        "SLOT-VOL03-05-RD02-020",
+        "SLOT-VOL03-05-RD02-021"
+      ],
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/feedback/ANS-VOL03-05-RD-020-KEY.json"
+    }
+  ],
+  "automatic_grading": false,
+  "diagnostic_grading": false,
+  "band_conversion": false
+}

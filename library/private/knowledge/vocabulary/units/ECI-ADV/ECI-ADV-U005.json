@@ -1,0 +1,1162 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U005.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Learning about collocations",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-001",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "ask for an extension",
+      "grammar_pattern": "v + prep + np",
+      "headword": "ask",
+      "index_pdf_page": 165,
+      "normalized_expression": "ask for an extension",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "Students may request an extension after   ‘You can ask for an extension after you’ve"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-002",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "hand in assignments",
+      "grammar_pattern": "v + prep + np",
+      "headword": "assignments",
+      "index_pdf_page": 165,
+      "normalized_expression": "hand in assignments",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "‘You have to hand in your assignments by 1 May.’"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-003",
+      "collocation_type": "verb + noun",
+      "expression": "submit assignments",
+      "grammar_pattern": "v + np",
+      "headword": "assignments",
+      "index_pdf_page": 165,
+      "normalized_expression": "submit assignments",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "Students must submit their assignments by 1 May."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-004",
+      "collocation_type": "adverb + adjective",
+      "expression": "totally awesome",
+      "grammar_pattern": "adv + adj",
+      "headword": "award",
+      "index_pdf_page": 165,
+      "normalized_expression": "totally awesome",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral equivalent: absolutely amazing/fantastic] That party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.) I haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea] We can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack] Tip Make a note in your notebook if a collocation is very formal or informal in register."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-005",
+      "collocation_type": "collocational phrase",
+      "expression": "haven’t a clue",
+      "grammar_pattern": "multiword phrase",
+      "headword": "clue",
+      "index_pdf_page": 167,
+      "normalized_expression": "haven’t a clue",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral equivalent: absolutely amazing/fantastic] That party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.) I haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea] We can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack] Tip Make a note in your notebook if a collocation is very formal or informal in register."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-006",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "conduct an investigation into a crime",
+      "grammar_pattern": "v + np + prep",
+      "headword": "conditions",
+      "index_pdf_page": 168,
+      "normalized_expression": "conduct an investigation into a crime",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-007",
+      "collocation_type": "verb + noun",
+      "expression": "consult",
+      "grammar_pattern": "v + np",
+      "headword": "consult",
+      "index_pdf_page": 168,
+      "normalized_expression": "consult",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "consulting their tutor.   talked to / had a word with your tutor.’"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-008",
+      "collocation_type": "collocational phrase",
+      "expression": "dig out info about a crime",
+      "grammar_pattern": "multiword phrase",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "dig out info about a crime",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-009",
+      "collocation_type": "verb + noun",
+      "expression": "investigate a crime",
+      "grammar_pattern": "v + np",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "investigate a crime",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "look into a crime",
+      "grammar_pattern": "v + prep + np",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "look into a crime",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-011",
+      "collocation_type": "collocational phrase",
+      "expression": "probe a crime",
+      "grammar_pattern": "multiword phrase",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "probe a crime",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-012",
+      "collocation_type": "verb + noun",
+      "expression": "request an extension",
+      "grammar_pattern": "v + np",
+      "headword": "extension",
+      "index_pdf_page": 172,
+      "normalized_expression": "request an extension",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "Students may request an extension after   ‘You can ask for an extension after you’ve"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-013",
+      "collocation_type": "collocational phrase",
+      "expression": "haven’t the foggiest idea",
+      "grammar_pattern": "multiword phrase",
+      "headword": "foam",
+      "index_pdf_page": 173,
+      "normalized_expression": "haven’t the foggiest idea",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-014",
+      "collocation_type": "adverb + adjective",
+      "expression": "really good",
+      "grammar_pattern": "adv + adj",
+      "headword": "good",
+      "index_pdf_page": 174,
+      "normalized_expression": "really good",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-015",
+      "collocation_type": "noun + noun / compound",
+      "expression": "well good",
+      "grammar_pattern": "n + n",
+      "headword": "good",
+      "index_pdf_page": 174,
+      "normalized_expression": "well good",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral equivalent: absolutely amazing/fantastic] That party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.) I haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea] We can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack] Tip Make a note in your notebook if a collocation is very formal or informal in register."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-016",
+      "collocation_type": "verb + noun",
+      "expression": "grab a snack",
+      "grammar_pattern": "v + np",
+      "headword": "grab",
+      "index_pdf_page": 174,
+      "normalized_expression": "grab a snack",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral equivalent: absolutely amazing/fantastic] That party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.) I haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea] We can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack] Tip Make a note in your notebook if a collocation is very formal or informal in register."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-017",
+      "collocation_type": "verb + noun",
+      "expression": "have a snack",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 175,
+      "normalized_expression": "have a snack",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "C",
+          "text": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral equivalent: absolutely amazing/fantastic] That party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.) I haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea] We can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack] Tip Make a note in your notebook if a collocation is very formal or informal in register."
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "informal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-018",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have a word with",
+      "grammar_pattern": "v + np + prep",
+      "headword": "have",
+      "index_pdf_page": 175,
+      "normalized_expression": "have a word with",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "consulting their tutor.   talked to / had a word with your tutor.’"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-019",
+      "collocation_type": "verb + noun",
+      "expression": "have absolutely no idea",
+      "grammar_pattern": "v + np",
+      "headword": "idea",
+      "index_pdf_page": 175,
+      "normalized_expression": "have absolutely no idea",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-020",
+      "collocation_type": "collocational phrase",
+      "expression": "dig out info",
+      "grammar_pattern": "multiword phrase",
+      "headword": "influenced",
+      "index_pdf_page": 176,
+      "normalized_expression": "dig out info",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "A",
+          "text": "The cops are trying to dig out info   informal   Phrasal verbs are often an informal"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-021",
+      "collocation_type": "verb + noun",
+      "expression": "investigate an arms deal",
+      "grammar_pattern": "v + np",
+      "headword": "investigate",
+      "index_pdf_page": 176,
+      "normalized_expression": "investigate an arms deal",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-022",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "conduct an investigation into an arms deal",
+      "grammar_pattern": "v + np + prep",
+      "headword": "investigation",
+      "index_pdf_page": 176,
+      "normalized_expression": "conduct an investigation into an arms deal",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-023",
+      "collocation_type": "collocational phrase",
+      "expression": "subject to police investigation",
+      "grammar_pattern": "multiword phrase",
+      "headword": "investigation",
+      "index_pdf_page": 176,
+      "normalized_expression": "subject to police investigation",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-024",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "look into an arms deal",
+      "grammar_pattern": "v + prep + np",
+      "headword": "look",
+      "index_pdf_page": 178,
+      "normalized_expression": "look into an arms deal",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-025",
+      "collocation_type": "collocational phrase",
+      "expression": "probe an arms deal",
+      "grammar_pattern": "multiword phrase",
+      "headword": "probe",
+      "index_pdf_page": 181,
+      "normalized_expression": "probe an arms deal",
+      "original_examples": [],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U005-026",
+      "collocation_type": "collocational phrase",
+      "expression": "consulting their tutor",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "consulting their tutor",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 18,
+          "printed_page": 14,
+          "section_id": "B",
+          "text": "consulting their tutor.   talked to / had a word with your tutor.’"
+        }
+      ],
+      "physical_page": 18,
+      "printed_page": 14,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": "formal",
+      "register_tags": [
+        "formal",
+        "neutral"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U005",
+      "unit_number": 5,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U005-5.1",
+        "exercise_number": "5.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "medium",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U005-001"
+        ],
+        "required_expressions": [
+          "ask for an extension"
+        ],
+        "required_target_count": 1,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U005-001",
+            "evidence_source": "prompt",
+            "expression": "ask for an extension",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U005"
+      },
+      "annotated_content": "Example: Do not _alight_ _from_ _the_ _bus_ until it stops. (F) Do not get off the bus until it stops.\n1 I feel dead tired all the time. ( )\n2 We were all bored stupid by the poetry reading. ( )\n3 Currency exchange offices are located in the arrivals lounge. ( )\n4 She conducted a study of single-parent family units. ( )\n5 She did her degree in London and found work there in 2015. ( )\n6 I just got the latest software so my computer is bang up to date. ( )\n7 Affix a passport-size photograph to the application form. ( )\n8 Jake asked his tutor for an extension to complete his dissertation. ( )",
+      "content": "Example: Do not alight from the bus until it stops. (F) Do not get off the bus until it stops.\n1 I feel dead tired all the time. ( )\n2 We were all bored stupid by the poetry reading. ( )\n3 Currency exchange offices are located in the arrivals lounge. ( )\n4 She conducted a study of single-parent family units. ( )\n5 She did her degree in London and found work there in 2015. ( )\n6 I just got the latest software so my computer is bang up to date. ( )\n7 Affix a passport-size photograph to the application form. ( )\n8 Jake asked his tutor for an extension to complete his dissertation. ( )",
+      "exercise_id": "EX-ECI-ADV-U005-5.1",
+      "exercise_number": "5.1",
+      "hidden_key": true,
+      "instructions": "Write F (formal), I (informal) or N (neutral) in the brackets at the end of each sentence. Underline the collocations which indicate the register. Then rewrite the formal and informal sentences to make them neutral.",
+      "italic_spans": [
+        "Do not get off  the bus until it stops."
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "alight",
+        "from",
+        "the",
+        "bus"
+      ],
+      "unit_key": "ECI-ADV-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_concept",
+        "exercise_id": "EX-ECI-ADV-U005-5.2",
+        "exercise_number": "5.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "medium",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U005"
+      },
+      "annotated_content": "technical (T) legal (L) notices (N)\n1 This is breaking   a ring aft er dinner.\n2 These are the songs that are climbing   according to model and road conditions.\n3 There are tons of good reasons   blockbuster from Star Studios.\n4 Visitors must keep to the designated   news here on Global TV Extra.\n5 In any such case, customers shall forfeit   electronic circuit.\n6 Fuel consumption may vary   of the fitness machines to 20 minutes.\n7 I’ll give you   to win support for the plan.\n8 The minister will tour Asia in a bid   the charts this week.\n9 Joss Engold stars in the latest   for not studying law.\n10 A microchip is a miniaturised   testify for a second time.\n11 Please restrict your use   areas at all times.\n12 A witness may be asked to   the right to compensation.",
+      "content": "technical (T) legal (L) notices (N)\n1 This is breaking   a ring aft er dinner.\n2 These are the songs that are climbing   according to model and road conditions.\n3 There are tons of good reasons   blockbuster from Star Studios.\n4 Visitors must keep to the designated   news here on Global TV Extra.\n5 In any such case, customers shall forfeit   electronic circuit.\n6 Fuel consumption may vary   of the fitness machines to 20 minutes.\n7 I’ll give you   to win support for the plan.\n8 The minister will tour Asia in a bid   the charts this week.\n9 Joss Engold stars in the latest   for not studying law.\n10 A microchip is a miniaturised   testify for a second time.\n11 Please restrict your use   areas at all times.\n12 A witness may be asked to   the right to compensation.",
+      "exercise_id": "EX-ECI-ADV-U005-5.2",
+      "exercise_number": "5.2",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence with its ending. Then label each sentence with the appropriate register from the list below. Underline the collocations which indicate the register. Registers: informal conversation (IC) journalism/news (J) entertainment (E)",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_concept",
+        "exercise_id": "EX-ECI-ADV-U005-5.3",
+        "exercise_number": "5.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 19,
+        "prerequisite_confidence": "medium",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U005"
+      },
+      "annotated_content": "come   clear   do   feel   get   run   take   write\nDoctor: What can I (1)   for you, Mr Wilson?\nPatient: Well, Doctor, I’ve been (2)   a temperature for the last couple of days and\nI’ve (3)   out in a rash on my neck. Do you see? These red spots here.\nDoctor: Hmm. Let’s (4)   a look.\nPatient: It’s very irritating and I have trouble (5)   off to sleep at night. Then I\n(6)   down all day and can’t concentrate on my work.\nDoctor: Right. I don’t think it’s anything serious. I’ll (7)   you out a\nprescription for some lotion which should help to (8)   up the rash.",
+      "content": "come   clear   do   feel   get   run   take   write\nDoctor: What can I (1)   for you, Mr Wilson?\nPatient: Well, Doctor, I’ve been (2)   a temperature for the last couple of days and\nI’ve (3)   out in a rash on my neck. Do you see? These red spots here.\nDoctor: Hmm. Let’s (4)   a look.\nPatient: It’s very irritating and I have trouble (5)   off to sleep at night. Then I\n(6)   down all day and can’t concentrate on my work.\nDoctor: Right. I don’t think it’s anything serious. I’ll (7)   you out a\nprescription for some lotion which should help to (8)   up the rash.",
+      "exercise_id": "EX-ECI-ADV-U005-5.3",
+      "exercise_number": "5.3",
+      "hidden_key": true,
+      "instructions": "Complete this conversation between a doctor and a patient, using the verbs in the box in the appropriate form. The language is quite informal, without technical medical terms.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U005"
+    },
+    {
+      "alignment": {
+        "alignment_status": "prerequisite_uncertain",
+        "exercise_id": "EX-ECI-ADV-U005-5.4",
+        "exercise_number": "5.4",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 19,
+        "prerequisite_confidence": "uncertain",
+        "printed_page": 15,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U005"
+      },
+      "annotated_content": "A patient (1) presented / represented this morning with an (2) elevating / elevated\ndictionary.cambridge.org\ntemperature. He was also (3) exposing / exhibiting a neck rash. He further\n(4) complained / grumbled of an (5) inability / impossibility to concentrate.",
+      "content": "A patient (1) presented / represented this morning with an (2) elevating / elevated\ndictionary.cambridge.org\ntemperature. He was also (3) exposing / exhibiting a neck rash. He further\n(4) complained / grumbled of an (5) inability / impossibility to concentrate.",
+      "exercise_id": "EX-ECI-ADV-U005-5.4",
+      "exercise_number": "5.4",
+      "hidden_key": true,
+      "instructions": "Look at how the doctor describes the case in his records using more technical language. Choose the correct word from the choices provided. Use a dictionary to help if necessary.",
+      "italic_spans": [
+        "presented",
+        "represented",
+        "elevating",
+        "elevated",
+        "exposing",
+        "exhibiting",
+        "complained",
+        "grumbled",
+        "inability",
+        "impossibility"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 19,
+      "printed_page": 15,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U005"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "register"
+  ],
+  "over_to_you": "",
+  "physical_pages": [
+    18,
+    19
+  ],
+  "printed_pages": [
+    14,
+    15
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {},
+    "raw_text": "A  What is register?\nOur use of language changes according to the situation that we are in. If your close friend\nhosts a party, you could say, ‘Thanks for the party. It was a blast.’ (very informal) However,\nif your boss was the host, you would probably say, ‘Thanks for the party. I really enjoyed it.’\n(neutral) In this example, neutral and very informal are both examples of register.\nThe register of most language is neutral (it can be used in any situation). However, register\ncan also be formal, informal, characteristic of a certain professional field (e.g. legal,\njournalistic or media) or specific to official notices and forms.\nOur choice of register depends on what we are talking about (business, the news, the\nneighbours), who we are talking to (friends, strangers, figures of authority) and how we\nare talking to them (in a letter, in an email, in public, in private). Study the table below and\nnotice how different words and phrases are used to describe the same situation.\nexample   register   comment\nThe police are investigating /   neutral   Either version would not seem out of place in\nlooking into the arms deal.   any spoken or written contexts.\nThe cops are trying to dig out info   informal   Phrasal verbs are often an informal\nabout the arms deal.   alternative – although some are neutral.\nThe police are conducting an   formal   Longer words of Latin or Greek origin often\ninvestigation into the arms deal.   indicate more formal language.\nPolice to probe arms deal   neutral, journalistic   Probe is typical of newspaper headline style.\nThe arms deal may be subject to   formal, legal and   Subject to investigation is typical of a\npolice investigation.   official   bureaucratic or legal style.\nBe careful not to think of formal language as written and informal language as spoken.\nThere is a lot of overlap. For example, markedly formal language is most typical of official\nor academic writing and official legal or bureaucratic speech. Informal language is typical of\nconversation, personal letters and emails, messages on social media and some journalism.\n\nB  Formal versus neutral collocations\nformal (from official documents)   neutral (spoken)\nStudents must submit their assignments by 1 May.   ‘You have to hand in your assignments by 1 May.’\nStudents may request an extension after   ‘You can ask for an extension after you’ve\nconsulting their tutor.   talked to / had a word with your tutor.’\n\nC  Informal versus neutral collocations\nThat film was totally awesome! (mainly used by teenagers, predominantly US) [neutral\nequivalent: absolutely amazing/fantastic]\nThat party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.)\nI haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea]\nWe can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack]\nTip\nMake a note in your notebook if a collocation is very formal or informal in register.",
+    "sections": [
+      {
+        "bold_spans": [
+          "what",
+          "who",
+          "how",
+          "example",
+          "register",
+          "comment",
+          "investigating /",
+          "looking into",
+          "dig out info",
+          "about",
+          "conducting an",
+          "investigation into",
+          "probe",
+          "subject to",
+          "police investigation"
+        ],
+        "content": "Our use of language changes according to the situation that we are in. If your close friend\nhosts a party, you could say, ‘Thanks for the party. It was a blast.’ (very informal) However,\nif your boss was the host, you would probably say, ‘Thanks for the party. I really enjoyed it.’\n(neutral) In this example, neutral and very informal are both examples of register.\nThe register of most language is neutral (it can be used in any situation). However, register\ncan also be formal, informal, characteristic of a certain professional field (e.g. legal,\njournalistic or media) or specific to official notices and forms.\nOur choice of register depends on what we are talking about (business, the news, the\nneighbours), who we are talking to (friends, strangers, figures of authority) and how we\nare talking to them (in a letter, in an email, in public, in private). Study the table below and\nnotice how different words and phrases are used to describe the same situation.\nexample   register   comment\nThe police are investigating /   neutral   Either version would not seem out of place in\nlooking into the arms deal.   any spoken or written contexts.\nThe cops are trying to dig out info   informal   Phrasal verbs are often an informal\nabout the arms deal.   alternative – although some are neutral.\nThe police are conducting an   formal   Longer words of Latin or Greek origin often\ninvestigation into the arms deal.   indicate more formal language.\nPolice to probe arms deal   neutral, journalistic   Probe is typical of newspaper headline style.\nThe arms deal may be subject to   formal, legal and   Subject to investigation is typical of a\npolice investigation.   official   bureaucratic or legal style.\nBe careful not to think of formal language as written and informal language as spoken.\nThere is a lot of overlap. For example, markedly formal language is most typical of official\nor academic writing and official legal or bureaucratic speech. Informal language is typical of\nconversation, personal letters and emails, messages on social media and some journalism.",
+        "italic_spans": [
+          "neutral",
+          "very informal",
+          "Probe",
+          "Subject to investigation"
+        ],
+        "section_id": "A",
+        "title": "What is register?"
+      },
+      {
+        "bold_spans": [
+          "formal (from official documents",
+          "neutral (spoken",
+          "submit",
+          "assignments",
+          "hand in",
+          "request an extension",
+          "ask for an extension",
+          "consulting their tutor",
+          "talked to",
+          "had a word with your tutor"
+        ],
+        "content": "formal (from official documents)   neutral (spoken)\nStudents must submit their assignments by 1 May.   ‘You have to hand in your assignments by 1 May.’\nStudents may request an extension after   ‘You can ask for an extension after you’ve\nconsulting their tutor.   talked to / had a word with your tutor.’",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Formal versus neutral collocations"
+      },
+      {
+        "bold_spans": [
+          "totally awesome",
+          "haven’t a clue / the foggiest idea",
+          "grab a snack",
+          "Tip"
+        ],
+        "content": "That film was totally awesome! (mainly used by teenagers, predominantly US) [neutral\nequivalent: absolutely amazing/fantastic]\nThat party was well good! (Well used to mean ‘very’/‘really’, mainly by younger UK speakers.)\nI haven’t a clue / the foggiest idea what you mean. [neutral equivalent: I have no idea]\nWe can grab a snack before the meeting if you’re hungry. [neutral equivalent: have a snack]\nTip\nMake a note in your notebook if a collocation is very formal or informal in register.",
+        "italic_spans": [
+          "Well"
+        ],
+        "section_id": "C",
+        "title": "Informal versus neutral collocations"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {},
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Tip",
+        "section_id": "C",
+        "text": "Tip Make a note in your notebook if a collocation is very formal or informal in register."
+      }
+    ]
+  },
+  "title": "Register",
+  "toc_examples": [],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U005",
+  "unit_number": 5
+}

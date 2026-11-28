@@ -1,0 +1,96 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "02721c899d4fa83c5ffd123188f987897e506fc1fdc0ae56ca25c367e76dfa4d",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1112, 3168, 8597, 3963], \"page\": 137}, {\"box\": [1040, 4100, 8870, 5920], \"page\": 137}, {\"box\": [1076, 6054, 8640, 7460], \"page\": 137}, {\"box\": [1000, 7520, 9000, 8980], \"page\": 137}, {\"box\": [1082, 1013, 8507, 2732], \"page\": 138}, {\"box\": [1028, 2873, 8428, 4515], \"page\": 138}, {\"box\": [961, 4703, 8416, 6635], \"page\": 138}, {\"box\": [955, 6794, 8325, 7888], \"page\": 138}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A Most social scientists stubbornly resist the idea that animals have culture. Even such advanced cetacean mammals as whales and dolphins clearly don’t have art, literature, or architecture. But patient observation over many years has begun to reveal behaviours that can only have been learnt from other whales. And that, say whale biologists, constitutes culture.\n\nB So far, humpback and killer whales provide the best evidence of culture in cetaceans, and the song of the male humpback is among the most striking examples. Humpback populations in different oceans sing different songs, but within the same ocean they all stick to the same one. However, during the breeding season the sounds change, as it appears that females are drawn to novel songs. One male might add an extra set of groans; another might drop a series of grunts. Soon all the other males have altered their own rendition to incorporate the changes until they are once again singing the same song. Since this occurs among thousands of whales spread across a vast part of the planet, the change cannot be in response to any factor in the animals’ environment. The latest version of the song can be learnt only from other whales – almost certainly by imitation.\n\nC Culture plays an even bigger part in the life of killer whales. Nowhere is this more obvious than along the north-west coast of America, where killer whales are split into two distinct populations — ‘residents’ and ‘transients’, They live in the same stretch of water, but they don’t mingle. In effect, they belong to two quite separate cultures. Residents live in stable groups, or ‘pods’, made up of two or three mothers and their offspring — perhaps 20 whales in all. Calves stay with their mothers throughout adulthood, and in many years of observation no one has ever seen a whale switch pods. Transients travel in smaller, more changeable groups of between three and six.\n\nD One of the most obvious distinctions between the transient and resident societies is the way they impart information. Killer whales detect prey with a range of echo-locating clicks, but converse with a vocabulary of squeaks, whistles and whines. Transients have only a few such calls, and all transient societies share the same ones. Residents have a much more extensive repertoire, and each family group has its own unique and distinctive set of calls. Despite regular interaction between them, each resident pod sticks firmly to its own dialect. Research shows these dialects are maintained for at least 40 years.\n\nE To qualify as part of killer whale culture, dialects must be learnt from other members of the pod. Animals with different dialects share the same waters, so the variation can’t be a product of the physical environment. ‘And we can throw out the notion that the dialects are inherited,’ says Lance Barrett-Lennard of the University of British Columbia. He has spent the past seven years analysing DNA from 270 whales. His paternity tests reveal that female killer whales invariably attract mates from outside their own pod – males with a very different dialect. If dialects were programmed by genetics, call patterns from both father and mother would be passed on to the calf. ‘A calf uses the calls of its maternal pod very precisely. There’s no input from the father,’ says Barrett-Lennard.\n\nF The question still remains – is this culture? It is, according to Frans de Waal of Emory University in Atlanta, who argues that culture is just another biological adaptation that has evolved in many creatures. One benefit of viewing culture in this way is that you can start to understand how and why it might have arisen in these creatures. Whales have several biological attributes that give them an advantage in social learning. Apart from their advanced mental abilities, they are adept at recognising sounds: ideal for communicating in the marine environment. Many species spend years rearing their offspring, and live in small, stable, multi-generational societies, a social system that provides ample opportunity for teaching and learning.\n\nG But why have cetaceans evolved the ability to learn from other group members? Experts in whale biology believe that ecological factors and the need to adapt to sudden changes in the environment played a large part in the emergence of culture. Although the ocean is a relatively stable habitat in many ways, it is highly changeable in one crucial respect – the availability of food. One moment there might be a plentiful supply of fish, the next they’ve disappeared. When that happens, the past experience of the senior members of the group – and the ability to share this knowledge – is a huge asset. The dialects of killer whales allow members of the group to identify each other, enabling them to share information about food hot spots. Among resident killer whales, it also allows females to avoid inbreeding by picking out a mate with a strange dialect from outside their pod, says Barrett-Lennard.\n\nH The importance of sharing information seems to have led to biological changes in at least some species of whale. Female killer whales, like humans, are very unusual in that they live up to a quarter of a century after they have had their last offspring. This only makes sense if they have something useful to give their descendants. And what whale matriarchs offer is the most important thing of all – cultural knowledge, vital for the group’s survival, passed directly from one generation to the next.",
+  "paragraphs": [
+    {
+      "char_end": 364,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A Most social scientists stubbornly resist the idea that animals have culture. Even such advanced cetacean mammals as whales and dolphins clearly don’t have art, literature, or architecture. But patient observation over many years has begun to reveal behaviours that can only have been learnt from other whales. And that, say whale biologists, constitutes culture."
+    },
+    {
+      "char_end": 1231,
+      "char_start": 366,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B So far, humpback and killer whales provide the best evidence of culture in cetaceans, and the song of the male humpback is among the most striking examples. Humpback populations in different oceans sing different songs, but within the same ocean they all stick to the same one. However, during the breeding season the sounds change, as it appears that females are drawn to novel songs. One male might add an extra set of groans; another might drop a series of grunts. Soon all the other males have altered their own rendition to incorporate the changes until they are once again singing the same song. Since this occurs among thousands of whales spread across a vast part of the planet, the change cannot be in response to any factor in the animals’ environment. The latest version of the song can be learnt only from other whales – almost certainly by imitation."
+    },
+    {
+      "char_end": 1912,
+      "char_start": 1233,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "C Culture plays an even bigger part in the life of killer whales. Nowhere is this more obvious than along the north-west coast of America, where killer whales are split into two distinct populations — ‘residents’ and ‘transients’, They live in the same stretch of water, but they don’t mingle. In effect, they belong to two quite separate cultures. Residents live in stable groups, or ‘pods’, made up of two or three mothers and their offspring — perhaps 20 whales in all. Calves stay with their mothers throughout adulthood, and in many years of observation no one has ever seen a whale switch pods. Transients travel in smaller, more changeable groups of between three and six."
+    },
+    {
+      "char_end": 2531,
+      "char_start": 1914,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D One of the most obvious distinctions between the transient and resident societies is the way they impart information. Killer whales detect prey with a range of echo-locating clicks, but converse with a vocabulary of squeaks, whistles and whines. Transients have only a few such calls, and all transient societies share the same ones. Residents have a much more extensive repertoire, and each family group has its own unique and distinctive set of calls. Despite regular interaction between them, each resident pod sticks firmly to its own dialect. Research shows these dialects are maintained for at least 40 years."
+    },
+    {
+      "char_end": 3326,
+      "char_start": 2533,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E To qualify as part of killer whale culture, dialects must be learnt from other members of the pod. Animals with different dialects share the same waters, so the variation can’t be a product of the physical environment. ‘And we can throw out the notion that the dialects are inherited,’ says Lance Barrett-Lennard of the University of British Columbia. He has spent the past seven years analysing DNA from 270 whales. His paternity tests reveal that female killer whales invariably attract mates from outside their own pod – males with a very different dialect. If dialects were programmed by genetics, call patterns from both father and mother would be passed on to the calf. ‘A calf uses the calls of its maternal pod very precisely. There’s no input from the father,’ says Barrett-Lennard."
+    },
+    {
+      "char_end": 4076,
+      "char_start": 3328,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "F The question still remains – is this culture? It is, according to Frans de Waal of Emory University in Atlanta, who argues that culture is just another biological adaptation that has evolved in many creatures. One benefit of viewing culture in this way is that you can start to understand how and why it might have arisen in these creatures. Whales have several biological attributes that give them an advantage in social learning. Apart from their advanced mental abilities, they are adept at recognising sounds: ideal for communicating in the marine environment. Many species spend years rearing their offspring, and live in small, stable, multi-generational societies, a social system that provides ample opportunity for teaching and learning."
+    },
+    {
+      "char_end": 4982,
+      "char_start": 4078,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "G But why have cetaceans evolved the ability to learn from other group members? Experts in whale biology believe that ecological factors and the need to adapt to sudden changes in the environment played a large part in the emergence of culture. Although the ocean is a relatively stable habitat in many ways, it is highly changeable in one crucial respect – the availability of food. One moment there might be a plentiful supply of fish, the next they’ve disappeared. When that happens, the past experience of the senior members of the group – and the ability to share this knowledge – is a huge asset. The dialects of killer whales allow members of the group to identify each other, enabling them to share information about food hot spots. Among resident killer whales, it also allows females to avoid inbreeding by picking out a mate with a strange dialect from outside their pod, says Barrett-Lennard."
+    },
+    {
+      "char_end": 5488,
+      "char_start": 4984,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "H The importance of sharing information seems to have led to biological changes in at least some species of whale. Female killer whales, like humans, are very unusual in that they live up to a quarter of a century after they have had their last offspring. This only makes sense if they have something useful to give their descendants. And what whale matriarchs offer is the most important thing of all – cultural knowledge, vital for the group’s survival, passed directly from one generation to the next."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL02-10-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL02-10-ACAD",
+  "title": "WHALE CULTURE",
+  "word_count": 914
+}

@@ -1,0 +1,130 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "61fadd6f3e755d7347db90fef11016e41a5de8eb9a2aa205b04e4800243bfaff",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:44",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0023"
+    },
+    "card_number": 44,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-06",
+        "group_title": "SỰ KIỆN & HOẠT ĐỘNG TẬP THỂ",
+        "sample_codes": [
+          "6.1",
+          "6.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-044",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "How do other people in your team think he is?",
+      "What do you think are the characteristics of a good leader?",
+      "What happens if you don’t have a good leader?",
+      "Why do some people not like teamwork?",
+      "Do you think young people are suitable for teamwork?"
+    ],
+    "prompt_questions": [
+      "Describe a time when you worked in a group"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "segmented_imperfect",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "MISSING_CUE_CARD_BULLETS_IN_SOURCE"
+      ]
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-06 (6.1 - Tổ chức sự kiện từ thiện cùng nhóm bạn - Dậy sớm, Làm việc nhóm)]\nI’m going to talk about a time when I successfully organized a happy event. Last month, my friends and I organized a small charity fair to raise money for poor children. Because we had a lot to prepare, I had to get up early at 5 AM that day. I worked in a group with four other classmates. We decorated the booths, sold handmade food, and played music. Working in a team was great because everyone was very cooperative and helpful. The event was a huge success. We raised a lot of money and saw many happy smiles from the children. I felt a great sense of accomplishment. It was an unforgettable day because we did something meaningful together as a team.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      23
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-044",
+    "target_vocabulary": [
+      "Get up early",
+      "Cooperative",
+      "Accomplishment",
+      "Unforgettable",
+      "Cozy",
+      "Meaningful",
+      "Luxurious",
+      "Lasting memories"
+    ],
+    "topic": "Describe a time when you worked in a group"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "8900ca6ac8d31ca94b6f99ef261a34fd36c74d8b1459f94fc438831aca77e827",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:44",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0023"
+    },
+    "card_number": 44,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-06",
+        "group_title": "SỰ KIỆN & HOẠT ĐỘNG TẬP THỂ",
+        "sample_codes": [
+          "6.1",
+          "6.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-044",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "How do other people in your team think he is?",
+      "What do you think are the characteristics of a good leader?",
+      "What happens if you don’t have a good leader?",
+      "Why do some people not like teamwork?",
+      "Do you think young people are suitable for teamwork?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      23
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-044",
+    "target_vocabulary": [],
+    "topic": "Describe a time when you worked in a group"
+  }
+}

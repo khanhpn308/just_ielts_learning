@@ -1,0 +1,1674 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U020.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: leisure and lifestyle",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-001",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "be drawn into an argument",
+      "grammar_pattern": "v + np + prep",
+      "headword": "argument",
+      "index_pdf_page": 165,
+      "normalized_expression": "be drawn into an argument",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-002",
+      "collocation_type": "verb + noun",
+      "expression": "lose an argument",
+      "grammar_pattern": "v + np",
+      "headword": "argument",
+      "index_pdf_page": 165,
+      "normalized_expression": "lose an argument",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-003",
+      "collocation_type": "verb + noun",
+      "expression": "win an argument",
+      "grammar_pattern": "v + np",
+      "headword": "argument",
+      "index_pdf_page": 165,
+      "normalized_expression": "win an argument",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "Some people always want to win an argument; for others, losing the argument is not important as they simply enjoy a good discussion."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-004",
+      "collocation_type": "collocational phrase",
+      "expression": "rumour flies around",
+      "grammar_pattern": "multiword phrase",
+      "headword": "arises",
+      "index_pdf_page": 165,
+      "normalized_expression": "rumour flies around",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-005",
+      "collocation_type": "adjective + noun",
+      "expression": "bad language",
+      "grammar_pattern": "adj + n",
+      "headword": "bad",
+      "index_pdf_page": 165,
+      "normalized_expression": "bad language",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-006",
+      "collocation_type": "collocational phrase",
+      "expression": "bombard someone with questions",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bold",
+      "index_pdf_page": 166,
+      "normalized_expression": "bombard someone with questions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "But then they started to bombard me with questions^3."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] ask me lots of questions"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-007",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "bring up the subject",
+      "grammar_pattern": "v + prep + np",
+      "headword": "bring up",
+      "index_pdf_page": 166,
+      "normalized_expression": "bring up the subject",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "Eventually I managed to bring up the subject again and they finally started to take me seriously."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-008",
+      "collocation_type": "collocational phrase",
+      "expression": "broach the subject",
+      "grammar_pattern": "multiword phrase",
+      "headword": "broach",
+      "index_pdf_page": 166,
+      "normalized_expression": "broach the subject",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "First of all, I found it very hard to broach the subject^1."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (formal) make polite conversation begin a discussion of a difficult topic"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-009",
+      "collocation_type": "adjective + noun",
+      "expression": "broad generalisation",
+      "grammar_pattern": "adj + n",
+      "headword": "broad",
+      "index_pdf_page": 166,
+      "normalized_expression": "broad generalisation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "Dad didn’t listen to my answers – he just started making broad generalisations about the importance of education."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "carry on a conversation",
+      "grammar_pattern": "v + prep + np",
+      "headword": "carry on",
+      "index_pdf_page": 166,
+      "normalized_expression": "carry on a conversation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "If you are in a very noisy place, it can become impossible to carry on a conversation of any kind and it is also hard for parents to hold a conversation when there are small children in the room."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-011",
+      "collocation_type": "collocational phrase",
+      "expression": "overstate a case",
+      "grammar_pattern": "multiword phrase",
+      "headword": "case",
+      "index_pdf_page": 167,
+      "normalized_expression": "overstate a case",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-012",
+      "collocation_type": "verb + noun",
+      "expression": "change the subject",
+      "grammar_pattern": "v + np",
+      "headword": "change",
+      "index_pdf_page": 167,
+      "normalized_expression": "change the subject",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "As soon as I started explaining how badly I wanted to start earning, one of them would change the subject."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-013",
+      "collocation_type": "adjective + noun",
+      "expression": "idle chatter",
+      "grammar_pattern": "adj + n",
+      "headword": "charm",
+      "index_pdf_page": 167,
+      "normalized_expression": "idle chatter",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "They consist of idle chatter, in which the speakers just exchange pleasantries^1 or share juicy^2 gossip about their friends and colleagues, exchanging news and spreading rumours."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (formal) make polite conversation begin a discussion of a difficult topic",
+        "[^2] (informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-014",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "engage someone in conversation",
+      "grammar_pattern": "v + np + prep",
+      "headword": "conversation",
+      "index_pdf_page": 168,
+      "normalized_expression": "engage someone in conversation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "But sometimes when you engage someone in conversation, it may become more serious."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-015",
+      "collocation_type": "verb + noun",
+      "expression": "hold a conversation",
+      "grammar_pattern": "v + np",
+      "headword": "conversation",
+      "index_pdf_page": 168,
+      "normalized_expression": "hold a conversation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "If you are in a very noisy place, it can become impossible to carry on a conversation of any kind and it is also hard for parents to hold a conversation when there are small children in the room."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-016",
+      "collocation_type": "verb + noun",
+      "expression": "drop the subject",
+      "grammar_pattern": "v + np",
+      "headword": "drop",
+      "index_pdf_page": 170,
+      "normalized_expression": "drop the subject",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "He went on and on for about half an hour before telling me to drop the subject and never refer to it again."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-017",
+      "collocation_type": "adjective + noun",
+      "expression": "empty promise",
+      "grammar_pattern": "adj + n",
+      "headword": "empty",
+      "index_pdf_page": 171,
+      "normalized_expression": "empty promise",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "an empty   She’s full of empty promises."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-018",
+      "collocation_type": "verb + noun",
+      "expression": "exchange news",
+      "grammar_pattern": "v + np",
+      "headword": "exchange",
+      "index_pdf_page": 171,
+      "normalized_expression": "exchange news",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "They consist of idle chatter, in which the speakers just exchange pleasantries^1 or share juicy^2 gossip about their friends and colleagues, exchanging news and spreading rumours."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (formal) make polite conversation begin a discussion of a difficult topic",
+        "[^2] (informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-019",
+      "collocation_type": "verb + noun",
+      "expression": "exchange pleasantries",
+      "grammar_pattern": "v + np",
+      "headword": "exchange",
+      "index_pdf_page": 171,
+      "normalized_expression": "exchange pleasantries",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "They consist of idle chatter, in which the speakers just exchange pleasantries^1 or share juicy^2 gossip about their friends and colleagues, exchanging news and spreading rumours."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] (formal) make polite conversation begin a discussion of a difficult topic",
+        "[^2] (informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-020",
+      "collocation_type": "adjective + noun",
+      "expression": "foul language",
+      "grammar_pattern": "adj + n",
+      "headword": "foul",
+      "index_pdf_page": 173,
+      "normalized_expression": "foul language",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "language   strong/foul language than they did 40   much stronger disapproval than bad or strong years ago."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-021",
+      "collocation_type": "adjective + noun",
+      "expression": "four-letter word",
+      "grammar_pattern": "adj + n",
+      "headword": "four-letter",
+      "index_pdf_page": 173,
+      "normalized_expression": "four-letter word",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "words   without using four-letter words.   have four letters in English)"
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-022",
+      "collocation_type": "adjective + noun",
+      "expression": "opening gambit",
+      "grammar_pattern": "adj + n",
+      "headword": "gain",
+      "index_pdf_page": 173,
+      "normalized_expression": "opening gambit",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "opening gambit   ‘You’re a teacher, aren’t you?’ was his   a remark made in order to start a conversation opening gambit."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-023",
+      "collocation_type": "adjective + noun",
+      "expression": "juicy gossip",
+      "grammar_pattern": "adj + n",
+      "headword": "good",
+      "index_pdf_page": 174,
+      "normalized_expression": "juicy gossip",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-024",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "open your heart to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "heart",
+      "index_pdf_page": 175,
+      "normalized_expression": "open your heart to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "You may open your heart to the person you are talking to, for example."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-025",
+      "collocation_type": "adjective + noun",
+      "expression": "strong language",
+      "grammar_pattern": "adj + n",
+      "headword": "language",
+      "index_pdf_page": 177,
+      "normalized_expression": "strong language",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-026",
+      "collocation_type": "adjective + noun",
+      "expression": "rash promise",
+      "grammar_pattern": "adj + n",
+      "headword": "promise",
+      "index_pdf_page": 182,
+      "normalized_expression": "rash promise",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "a rash promise   Don’t make any rash promises."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-027",
+      "collocation_type": "adjective + noun",
+      "expression": "tough question",
+      "grammar_pattern": "adj + n",
+      "headword": "question",
+      "index_pdf_page": 182,
+      "normalized_expression": "tough question",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "C",
+          "text": "That’s a tough   difficult question to answer"
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "C"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-028",
+      "collocation_type": "verb + noun",
+      "expression": "spread a rumour",
+      "grammar_pattern": "v + np",
+      "headword": "rumour",
+      "index_pdf_page": 184,
+      "normalized_expression": "spread a rumour",
+      "original_examples": [],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-029",
+      "collocation_type": "verb + noun",
+      "expression": "take someone seriously",
+      "grammar_pattern": "v + np",
+      "headword": "seriously",
+      "index_pdf_page": 184,
+      "normalized_expression": "take someone seriously",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "B",
+          "text": "Eventually I managed to bring up the subject again and they finally started to take me seriously."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U020-030",
+      "collocation_type": "collocational phrase",
+      "expression": "Rumours are always flying around",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "rumours are always flying around",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 48,
+          "printed_page": 44,
+          "section_id": "A",
+          "text": "Rumours are always flying around in any society, of course."
+        }
+      ],
+      "physical_page": 48,
+      "printed_page": 44,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U020",
+      "unit_number": 20,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U020-20.1",
+        "exercise_number": "20.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 49,
+        "prerequisite_confidence": "high",
+        "printed_page": 45,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U020-001",
+          "COL-ECI-ADV-U020-003",
+          "COL-ECI-ADV-U020-010",
+          "COL-ECI-ADV-U020-013",
+          "COL-ECI-ADV-U020-014",
+          "COL-ECI-ADV-U020-019",
+          "COL-ECI-ADV-U020-028"
+        ],
+        "required_expressions": [
+          "be drawn into an argument",
+          "win an argument",
+          "carry on a conversation",
+          "idle chatter",
+          "engage someone in conversation",
+          "exchange pleasantries",
+          "spread a rumour"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U020-001",
+            "evidence_source": "answer_key",
+            "expression": "be drawn into an argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-003",
+            "evidence_source": "answer_key",
+            "expression": "win an argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-010",
+            "evidence_source": "answer_key",
+            "expression": "carry on a conversation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-013",
+            "evidence_source": "answer_key",
+            "expression": "idle chatter",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-014",
+            "evidence_source": "answer_key",
+            "expression": "engage someone in conversation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-019",
+            "evidence_source": "answer_key",
+            "expression": "exchange pleasantries",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-028",
+            "evidence_source": "answer_key",
+            "expression": "spread a rumour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U020"
+      },
+      "annotated_content": "1 It can be hard to carry out a serious conversation in a noisy room.\n2 He finds it very difficult to open his head and talk about his feelings to anyone.\n3 I don’t like discussing things with people who always want to gain every argument.\n4 My mother always used to tell me not to spill unkind rumours.\n5 I usually find it better not to get driven into an argument with Paul.\n6 We had a very enjoyable time just sitting in the park enjoying some idling chatter.\n7 I managed to resist all his attempts to engage me into conversation.\n8 I’ve never talked to him much – we’ve done no more than change pleasantries.",
+      "content": "1 It can be hard to carry out a serious conversation in a noisy room.\n2 He finds it very difficult to open his head and talk about his feelings to anyone.\n3 I don’t like discussing things with people who always want to gain every argument.\n4 My mother always used to tell me not to spill unkind rumours.\n5 I usually find it better not to get driven into an argument with Paul.\n6 We had a very enjoyable time just sitting in the park enjoying some idling chatter.\n7 I managed to resist all his attempts to engage me into conversation.\n8 I’ve never talked to him much – we’ve done no more than change pleasantries.",
+      "exercise_id": "EX-ECI-ADV-U020-20.1",
+      "exercise_number": "20.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 49,
+      "printed_page": 45,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U020"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U020-20.2",
+        "exercise_number": "20.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 49,
+        "prerequisite_confidence": "high",
+        "printed_page": 45,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U020-002",
+          "COL-ECI-ADV-U020-007",
+          "COL-ECI-ADV-U020-008",
+          "COL-ECI-ADV-U020-015",
+          "COL-ECI-ADV-U020-016",
+          "COL-ECI-ADV-U020-025",
+          "COL-ECI-ADV-U020-027"
+        ],
+        "required_expressions": [
+          "lose an argument",
+          "bring up the subject",
+          "broach the subject",
+          "hold a conversation",
+          "drop the subject",
+          "strong language",
+          "tough question"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U020-002",
+            "evidence_source": "prompt",
+            "expression": "lose an argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-007",
+            "evidence_source": "answer_key",
+            "expression": "bring up the subject",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-008",
+            "evidence_source": "answer_key",
+            "expression": "broach the subject",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-015",
+            "evidence_source": "answer_key",
+            "expression": "hold a conversation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-016",
+            "evidence_source": "answer_key",
+            "expression": "drop the subject",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-025",
+            "evidence_source": "answer_key",
+            "expression": "strong language",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-027",
+            "evidence_source": "answer_key",
+            "expression": "tough question",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U020"
+      },
+      "annotated_content": "bring   broach   drop   hold   lose   strong   take   tough\n1 I   the argument because I didn’t know enough about the subject.\n2 I think it’s time we   the subject of our marriage with our parents.\n3 No one will   your ideas seriously unless you present them more effectively.\n4 My mother can’t get used to hearing well-dressed young people using\nlanguage in public places.\n5 Whenever I try to   up the subject of moving to London, he leaves the room.\n6 I’ve said I’m sorry – why can’t you just   the subject?\n7 They’re sure to ask you some   questions at your interview but you can take\ntime to think before you answer.\n8 I felt so ill last week that I could barely   a conversation.",
+      "content": "bring   broach   drop   hold   lose   strong   take   tough\n1 I   the argument because I didn’t know enough about the subject.\n2 I think it’s time we   the subject of our marriage with our parents.\n3 No one will   your ideas seriously unless you present them more effectively.\n4 My mother can’t get used to hearing well-dressed young people using\nlanguage in public places.\n5 Whenever I try to   up the subject of moving to London, he leaves the room.\n6 I’ve said I’m sorry – why can’t you just   the subject?\n7 They’re sure to ask you some   questions at your interview but you can take\ntime to think before you answer.\n8 I felt so ill last week that I could barely   a conversation.",
+      "exercise_id": "EX-ECI-ADV-U020-20.2",
+      "exercise_number": "20.2",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the box in the appropriate form.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 49,
+      "printed_page": 45,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U020"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U020-20.3",
+        "exercise_number": "20.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 49,
+        "prerequisite_confidence": "high",
+        "printed_page": 45,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U020-009",
+          "COL-ECI-ADV-U020-018",
+          "COL-ECI-ADV-U020-021",
+          "COL-ECI-ADV-U020-022",
+          "COL-ECI-ADV-U020-023",
+          "COL-ECI-ADV-U020-026",
+          "COL-ECI-ADV-U020-027"
+        ],
+        "required_expressions": [
+          "broad generalisation",
+          "exchange news",
+          "four-letter word",
+          "opening gambit",
+          "juicy gossip",
+          "rash promise",
+          "tough question"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U020-009",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "broad generalisation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-018",
+            "evidence_source": "answer_key",
+            "expression": "exchange news",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-021",
+            "evidence_source": "answer_key",
+            "expression": "four-letter word",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-022",
+            "evidence_source": "answer_key",
+            "expression": "opening gambit",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-023",
+            "evidence_source": "answer_key",
+            "expression": "juicy gossip",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-026",
+            "evidence_source": "answer_key",
+            "expression": "rash promise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-027",
+            "evidence_source": "answer_key",
+            "expression": "tough question",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U020"
+      },
+      "annotated_content": "1 juicy   promise\n2 broad   generalisations\n3 exchange   gambit\n4 take   question\n5 four-letter   seriously\n6 tough   word\n7 rash   gossip\n8 opening   news",
+      "content": "1 juicy   promise\n2 broad   generalisations\n3 exchange   gambit\n4 take   question\n5 four-letter   seriously\n6 tough   word\n7 rash   gossip\n8 opening   news",
+      "exercise_id": "EX-ECI-ADV-U020-20.3",
+      "exercise_number": "20.3",
+      "hidden_key": true,
+      "instructions": "Match the two parts of these collocations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 49,
+      "printed_page": 45,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U020"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U020-20.4",
+        "exercise_number": "20.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 49,
+        "prerequisite_confidence": "high",
+        "printed_page": 45,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U020-005",
+          "COL-ECI-ADV-U020-006",
+          "COL-ECI-ADV-U020-009",
+          "COL-ECI-ADV-U020-011",
+          "COL-ECI-ADV-U020-012",
+          "COL-ECI-ADV-U020-016",
+          "COL-ECI-ADV-U020-017",
+          "COL-ECI-ADV-U020-020",
+          "COL-ECI-ADV-U020-022",
+          "COL-ECI-ADV-U020-025",
+          "COL-ECI-ADV-U020-028",
+          "COL-ECI-ADV-U020-029"
+        ],
+        "required_expressions": [
+          "bad language",
+          "bombard someone with questions",
+          "broad generalisation",
+          "overstate a case",
+          "change the subject",
+          "drop the subject",
+          "empty promise",
+          "foul language",
+          "opening gambit",
+          "strong language",
+          "spread a rumour",
+          "take someone seriously"
+        ],
+        "required_target_count": 12,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U020-005",
+            "evidence_source": "answer_key",
+            "expression": "bad language",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-006",
+            "evidence_source": "answer_key",
+            "expression": "bombard someone with questions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-009",
+            "evidence_source": "answer_key",
+            "expression": "broad generalisation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-011",
+            "evidence_source": "answer_key",
+            "expression": "overstate a case",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-012",
+            "evidence_source": "answer_key",
+            "expression": "change the subject",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-016",
+            "evidence_source": "answer_key",
+            "expression": "drop the subject",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-017",
+            "evidence_source": "answer_key",
+            "expression": "empty promise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-020",
+            "evidence_source": "answer_key",
+            "expression": "foul language",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-022",
+            "evidence_source": "answer_key",
+            "expression": "opening gambit",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "C"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-025",
+            "evidence_source": "answer_key",
+            "expression": "strong language",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-028",
+            "evidence_source": "answer_key",
+            "expression": "spread a rumour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U020-029",
+            "evidence_source": "answer_key",
+            "expression": "take someone seriously",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U020"
+      },
+      "annotated_content": "1 Please stop talking about this subject immediately. (drop)\n2 Sam has a habit of promising things that he has no intention of doing. (empty)\n3 You must give due importance to the lab’s safety regulations. (seriously)\n4 It’s better not to spend too long trying to make your point. (overstate)\n5 Could we please start talking about something else? (subject)\n6   Did you hear the rumours that people were spreading about your boss last\nyear? (flying)\n7 There are rather a lot of rude words in the play. (language)\n8 Such general statements tend to be rather meaningless. (broad)\n9 The way he began the conversation took me by surprise. (gambit)\n10 The children asked me lots and lots of questions about my trip. (bombard)",
+      "content": "1 Please stop talking about this subject immediately. (drop)\n2 Sam has a habit of promising things that he has no intention of doing. (empty)\n3 You must give due importance to the lab’s safety regulations. (seriously)\n4 It’s better not to spend too long trying to make your point. (overstate)\n5 Could we please start talking about something else? (subject)\n6   Did you hear the rumours that people were spreading about your boss last\nyear? (flying)\n7 There are rather a lot of rude words in the play. (language)\n8 Such general statements tend to be rather meaningless. (broad)\n9 The way he began the conversation took me by surprise. (gambit)\n10 The children asked me lots and lots of questions about my trip. (bombard)",
+      "exercise_id": "EX-ECI-ADV-U020-20.4",
+      "exercise_number": "20.4",
+      "hidden_key": true,
+      "instructions": "Rewrite each sentence using the word in brackets.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 49,
+      "printed_page": 45,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U020"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    48,
+    49
+  ],
+  "printed_pages": [
+    44,
+    45
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "(formal) make polite conversation begin a discussion of a difficult topic",
+      "2": "(informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view",
+      "3": "ask me lots of questions"
+    },
+    "raw_text": "A  Types of language and conversation\nSome conversations are not serious. They consist of idle chatter, in which the speakers just\nexchange pleasantries^1 or share juicy^2 gossip about their friends and colleagues, exchanging\nnews and spreading rumours. Rumours are always flying around in any society, of course. But\nsometimes when you engage someone in conversation, it may become more serious. You may\nopen your heart to the person you are talking to, for example. You may even find yourself drawn\ninto an argument. Some people always want to win an argument; for others, losing the argument\nis not important as they simply enjoy a good discussion. If you are in a very noisy place, it can\nbecome impossible to carry on a conversation of any kind and it is also hard for parents to hold a\nconversation when there are small children in the room.\n\nB  Managing topics\nReply   Forward\nHi Sophia,\nAs you know, I wanted to talk to my parents yesterday about my plans for dropping out of\nuniversity but I didn’t have much luck. First of all, I found it very hard to broach the subject^1.\nAs soon as I started explaining how badly I wanted to start earning, one of them would\nchange the subject. It was as if they were deliberately trying to avoid something they sensed\nwas going to be a problem. Eventually I managed to bring up the subject again and they\nfinally started to take me seriously. I tried not to overstate my case^2 for leaving and just put\nthings as simply as I could. But then they started to bombard me with questions^3. Why did\nI really want to leave? What would I do? Did I realise that I would get a much better job with\na degree? Dad didn’t listen to my answers – he just started making broad generalisations\nabout the importance of education. He went on and on for about half an hour before telling me\nto drop the subject and never refer to it again. So I’m not sure what to do next. Any advice?\nLiam\n\nC  Adjective + noun phrases\ncollocation   example   meaning\nbad/strong/foul   TV dramas today use much more bad/   swear words, taboo language; foul suggests\nlanguage   strong/foul language than they did 40   much stronger disapproval than bad or strong\nyears ago.\nfour-letter   Please try to express your feelings   swear words, taboo words (many of which\nwords   without using four-letter words.   have four letters in English)\nopening gambit   ‘You’re a teacher, aren’t you?’ was his   a remark made in order to start a conversation\nopening gambit.\na rash promise   Don’t make any rash promises. Think   promises made without thinking\nbefore you agree to anything.\nan empty   She’s full of empty promises. You   promises made which the speaker has no\npromise   shouldn’t believe a word she says.   intention of keeping\na tough   Do I regret anything? That’s a tough   difficult question to answer\nquestion   question.\n\nFootnotes:\n^1 (formal) make polite conversation begin a discussion of a difficult topic\n^2 (informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view\n^3 ask me lots of questions",
+    "sections": [
+      {
+        "bold_spans": [
+          "idle chatter",
+          "exchange pleasantries",
+          "juicy gossip",
+          "exchanging",
+          "news",
+          "spreading rumours",
+          "Rumours are always flying around",
+          "engage someone in conversation",
+          "open your heart",
+          "drawn",
+          "into an argument",
+          "win an argument",
+          "losing the argument",
+          "carry on a conversation",
+          "hold a",
+          "conversation"
+        ],
+        "content": "Some conversations are not serious. They consist of idle chatter, in which the speakers just\nexchange pleasantries^1 or share juicy^2 gossip about their friends and colleagues, exchanging\nnews and spreading rumours. Rumours are always flying around in any society, of course. But\nsometimes when you engage someone in conversation, it may become more serious. You may\nopen your heart to the person you are talking to, for example. You may even find yourself drawn\ninto an argument. Some people always want to win an argument; for others, losing the argument\nis not important as they simply enjoy a good discussion. If you are in a very noisy place, it can\nbecome impossible to carry on a conversation of any kind and it is also hard for parents to hold a\nconversation when there are small children in the room.",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Types of language and conversation"
+      },
+      {
+        "bold_spans": [
+          "broach the subject",
+          "change the subject",
+          "bring up the subject",
+          "take me seriously",
+          "overstate my case",
+          "bombard me with questions",
+          "broad generalisations",
+          "drop the subject"
+        ],
+        "content": "Reply   Forward\nHi Sophia,\nAs you know, I wanted to talk to my parents yesterday about my plans for dropping out of\nuniversity but I didn’t have much luck. First of all, I found it very hard to broach the subject^1.\nAs soon as I started explaining how badly I wanted to start earning, one of them would\nchange the subject. It was as if they were deliberately trying to avoid something they sensed\nwas going to be a problem. Eventually I managed to bring up the subject again and they\nfinally started to take me seriously. I tried not to overstate my case^2 for leaving and just put\nthings as simply as I could. But then they started to bombard me with questions^3. Why did\nI really want to leave? What would I do? Did I realise that I would get a much better job with\na degree? Dad didn’t listen to my answers – he just started making broad generalisations\nabout the importance of education. He went on and on for about half an hour before telling me\nto drop the subject and never refer to it again. So I’m not sure what to do next. Any advice?\nLiam",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Managing topics"
+      },
+      {
+        "bold_spans": [
+          "collocation",
+          "example",
+          "meaning",
+          "bad/",
+          "strong/foul language",
+          "four-letter words",
+          "opening gambit",
+          "rash promises",
+          "empty promises",
+          "tough",
+          "question"
+        ],
+        "content": "collocation   example   meaning\nbad/strong/foul   TV dramas today use much more bad/   swear words, taboo language; foul suggests\nlanguage   strong/foul language than they did 40   much stronger disapproval than bad or strong\nyears ago.\nfour-letter   Please try to express your feelings   swear words, taboo words (many of which\nwords   without using four-letter words.   have four letters in English)\nopening gambit   ‘You’re a teacher, aren’t you?’ was his   a remark made in order to start a conversation\nopening gambit.\na rash promise   Don’t make any rash promises. Think   promises made without thinking\nbefore you agree to anything.\nan empty   She’s full of empty promises. You   promises made which the speaker has no\npromise   shouldn’t believe a word she says.   intention of keeping\na tough   Do I regret anything? That’s a tough   difficult question to answer\nquestion   question.",
+        "italic_spans": [
+          "foul",
+          "bad",
+          "strong"
+        ],
+        "section_id": "C",
+        "title": "Adjective + noun phrases"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "(formal) make polite conversation begin a discussion of a difficult topic",
+      "2": "(informal) interesting because it is shocking or personal give too much importance or seriousness to a point of view",
+      "3": "ask me lots of questions"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Talking",
+  "toc_examples": [
+    "juicy gossip",
+    "broach the subject",
+    "opening gambit"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U020",
+  "unit_number": 20
+}

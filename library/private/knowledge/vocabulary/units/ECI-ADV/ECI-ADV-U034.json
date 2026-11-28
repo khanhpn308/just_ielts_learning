@@ -1,0 +1,1738 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U034.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: the modern world",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-001",
+      "collocation_type": "verb + noun",
+      "expression": "allocate resources",
+      "grammar_pattern": "v + np",
+      "headword": "allocate",
+      "index_pdf_page": 164,
+      "normalized_expression": "allocate resources",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "The taxes that we levy^7 allow us to allocate resources to achieve that goal."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] impose or introduce"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-002",
+      "collocation_type": "noun + noun / compound",
+      "expression": "black economy",
+      "grammar_pattern": "n + n",
+      "headword": "black",
+      "index_pdf_page": 166,
+      "normalized_expression": "black economy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "Another of our goals is to win the battle against the black economy."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "If left unchecked^10, the black economy – I think here particularly of the loss to our economy of undeclared earnings^11 and other tax–evasion practices – will push up costs^12 and lead to rising unemployment."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-003",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "build on the success",
+      "grammar_pattern": "v + prep + np",
+      "headword": "build",
+      "index_pdf_page": 166,
+      "normalized_expression": "build on the success",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "In particular, we must now build on the success^9 of the climate- change levy we introduced last year."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^9] develop previous success"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-004",
+      "collocation_type": "adjective + noun phrase",
+      "expression": "current economic climate",
+      "grammar_pattern": "adj + np",
+      "headword": "climate",
+      "index_pdf_page": 167,
+      "normalized_expression": "current economic climate",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "The strength of the current economic climate suggests that interest rates are unlikely to be raised again this year."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-005",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "push up costs",
+      "grammar_pattern": "v + prep + np",
+      "headword": "cost-cutting",
+      "index_pdf_page": 168,
+      "normalized_expression": "push up costs",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "If left unchecked^10, the black economy – I think here particularly of the loss to our economy of undeclared earnings^11 and other tax–evasion practices – will push up costs^12 and lead to rising unemployment."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-006",
+      "collocation_type": "verb + noun",
+      "expression": "curb inflation",
+      "grammar_pattern": "v + np",
+      "headword": "curb",
+      "index_pdf_page": 169,
+      "normalized_expression": "curb inflation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "Our measures to curb inflation^1 have proved highly successful."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] control inflation [continuous increase in prices]"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-007",
+      "collocation_type": "noun + noun / compound",
+      "expression": "undeclared earnings",
+      "grammar_pattern": "n + n",
+      "headword": "earn",
+      "index_pdf_page": 170,
+      "normalized_expression": "undeclared earnings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "If left unchecked^10, the black economy – I think here particularly of the loss to our economy of undeclared earnings^11 and other tax–evasion practices – will push up costs^12 and lead to rising unemployment."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-008",
+      "collocation_type": "collocational phrase",
+      "expression": "uninterrupted economic growth",
+      "grammar_pattern": "multiword phrase",
+      "headword": "economic",
+      "index_pdf_page": 170,
+      "normalized_expression": "uninterrupted economic growth",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "This government has steered the economy through seven years of uninterrupted economic growth; a trend which is set to continue with our major success in stimulating growth."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-009",
+      "collocation_type": "verb + noun",
+      "expression": "steer the economy",
+      "grammar_pattern": "v + np",
+      "headword": "economy",
+      "index_pdf_page": 171,
+      "normalized_expression": "steer the economy",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "This government has steered the economy through seven years of uninterrupted economic growth; a trend which is set to continue with our major success in stimulating growth."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-010",
+      "collocation_type": "adjective + noun",
+      "expression": "social exclusion",
+      "grammar_pattern": "adj + n",
+      "headword": "excitement",
+      "index_pdf_page": 171,
+      "normalized_expression": "social exclusion",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "These are vital to extend opportunity, tackle social exclusion^6 and improve people’s life chances."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] the problems of the underprivileged, of those who"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-011",
+      "collocation_type": "verb + noun",
+      "expression": "extend opportunity",
+      "grammar_pattern": "v + np",
+      "headword": "extend",
+      "index_pdf_page": 172,
+      "normalized_expression": "extend opportunity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "These are vital to extend opportunity, tackle social exclusion^6 and improve people’s life chances."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] the problems of the underprivileged, of those who"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-012",
+      "collocation_type": "adjective + noun",
+      "expression": "steady growth",
+      "grammar_pattern": "adj + n",
+      "headword": "growth",
+      "index_pdf_page": 174,
+      "normalized_expression": "steady growth",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "But we are particularly proud of the steady growth experienced by small businesses."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-013",
+      "collocation_type": "verb + noun",
+      "expression": "stimulate growth",
+      "grammar_pattern": "v + np",
+      "headword": "growth",
+      "index_pdf_page": 174,
+      "normalized_expression": "stimulate growth",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "This government has steered the economy through seven years of uninterrupted economic growth; a trend which is set to continue with our major success in stimulating growth."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-014",
+      "collocation_type": "verb + noun",
+      "expression": "increase output",
+      "grammar_pattern": "v + np",
+      "headword": "increase",
+      "index_pdf_page": 176,
+      "normalized_expression": "increase output",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "We have made it our aim to safeguard their interests^4 and the healthy economy we have created has enabled them to increase output."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] protect their interests"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-015",
+      "collocation_type": "adjective + noun",
+      "expression": "thriving industry",
+      "grammar_pattern": "adj + n",
+      "headword": "indelible",
+      "index_pdf_page": 176,
+      "normalized_expression": "thriving industry",
+      "original_examples": [],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-016",
+      "collocation_type": "noun + noun / compound",
+      "expression": "rampant inflation",
+      "grammar_pattern": "n + n",
+      "headword": "inflation",
+      "index_pdf_page": 176,
+      "normalized_expression": "rampant inflation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "The rampant inflation^2 of the previous government is a thing of the past."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] very dramatic, uncontrolled inflation"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-017",
+      "collocation_type": "verb + noun",
+      "expression": "raise interest rates",
+      "grammar_pattern": "v + np",
+      "headword": "interest",
+      "index_pdf_page": 176,
+      "normalized_expression": "raise interest rates",
+      "original_examples": [],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-018",
+      "collocation_type": "verb + noun",
+      "expression": "safeguard someone’s interests",
+      "grammar_pattern": "v + np",
+      "headword": "interests",
+      "index_pdf_page": 176,
+      "normalized_expression": "safeguard someone’s interests",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "We have made it our aim to safeguard their interests^4 and the healthy economy we have created has enabled them to increase output."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] protect their interests"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-019",
+      "collocation_type": "verb + noun",
+      "expression": "introduce a levy",
+      "grammar_pattern": "v + np",
+      "headword": "introduce",
+      "index_pdf_page": 176,
+      "normalized_expression": "introduce a levy",
+      "original_examples": [],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-020",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "invest in the long-term",
+      "grammar_pattern": "v + prep + np",
+      "headword": "invest",
+      "index_pdf_page": 176,
+      "normalized_expression": "invest in the long-term",
+      "original_examples": [],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-021",
+      "collocation_type": "verb + noun",
+      "expression": "leave unchecked",
+      "grammar_pattern": "v + np",
+      "headword": "leave",
+      "index_pdf_page": 177,
+      "normalized_expression": "leave unchecked",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "If left unchecked^10, the black economy – I think here particularly of the loss to our economy of undeclared earnings^11 and other tax–evasion practices – will push up costs^12 and lead to rising unemployment."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-022",
+      "collocation_type": "collocational phrase",
+      "expression": "levy a tax",
+      "grammar_pattern": "multiword phrase",
+      "headword": "levy",
+      "index_pdf_page": 177,
+      "normalized_expression": "levy a tax",
+      "original_examples": [],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-023",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "meet with success",
+      "grammar_pattern": "v + prep + np",
+      "headword": "meet",
+      "index_pdf_page": 178,
+      "normalized_expression": "meet with success",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "And we have met with considerable success^8."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^8] been very successful"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-024",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "value for money",
+      "grammar_pattern": "v + prep + np",
+      "headword": "money",
+      "index_pdf_page": 179,
+      "normalized_expression": "value for money",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "Our goal is to establish world-class public services through investment and reform in order to ensure that taxpayers receive real value for money."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-025",
+      "collocation_type": "noun + verb",
+      "expression": "plummeting profits",
+      "grammar_pattern": "n + v",
+      "headword": "pleasure",
+      "index_pdf_page": 181,
+      "normalized_expression": "plummeting profits",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "The plummeting profits^5 caused by the previous government’s misguided policies are now safely behind them."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] rapidly falling profits"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-026",
+      "collocation_type": "adjective + noun",
+      "expression": "public spending",
+      "grammar_pattern": "adj + n",
+      "headword": "public",
+      "index_pdf_page": 182,
+      "normalized_expression": "public spending",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "Public spending goes to provide strong and dependable public services."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-027",
+      "collocation_type": "adjective + noun",
+      "expression": "rising unemployment",
+      "grammar_pattern": "adj + n",
+      "headword": "rising",
+      "index_pdf_page": 183,
+      "normalized_expression": "rising unemployment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "If left unchecked^10, the black economy – I think here particularly of the loss to our economy of undeclared earnings^11 and other tax–evasion practices – will push up costs^12 and lead to rising unemployment."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-028",
+      "collocation_type": "collocational phrase",
+      "expression": "investing for the long-term",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "investing for the long-term",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "This should help us to build up a culture of investing for the long-term."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U034-029",
+      "collocation_type": "collocational phrase",
+      "expression": "industry is thriving",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "industry is thriving",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 76,
+          "printed_page": 72,
+          "section_id": "A",
+          "text": "All indicators show that industry is thriving^3."
+        }
+      ],
+      "physical_page": 76,
+      "printed_page": 72,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] doing very well"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "business_and_economy"
+      ],
+      "unit_key": "ECI-ADV-U034",
+      "unit_number": 34,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U034-34.1",
+        "exercise_number": "34.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 77,
+        "prerequisite_confidence": "high",
+        "printed_page": 73,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U034-001",
+          "COL-ECI-ADV-U034-004",
+          "COL-ECI-ADV-U034-006",
+          "COL-ECI-ADV-U034-007",
+          "COL-ECI-ADV-U034-010",
+          "COL-ECI-ADV-U034-014",
+          "COL-ECI-ADV-U034-015",
+          "COL-ECI-ADV-U034-018",
+          "COL-ECI-ADV-U034-029"
+        ],
+        "required_expressions": [
+          "allocate resources",
+          "current economic climate",
+          "curb inflation",
+          "undeclared earnings",
+          "social exclusion",
+          "increase output",
+          "thriving industry",
+          "safeguard someone’s interests",
+          "industry is thriving"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U034-001",
+            "evidence_source": "answer_key",
+            "expression": "allocate resources",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-004",
+            "evidence_source": "answer_key",
+            "expression": "current economic climate",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-006",
+            "evidence_source": "answer_key",
+            "expression": "curb inflation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-007",
+            "evidence_source": "answer_key",
+            "expression": "undeclared earnings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-010",
+            "evidence_source": "answer_key",
+            "expression": "social exclusion",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-014",
+            "evidence_source": "answer_key",
+            "expression": "increase output",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-015",
+            "evidence_source": "answer_key",
+            "expression": "thriving industry",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-018",
+            "evidence_source": "answer_key",
+            "expression": "safeguard someone’s interests",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-029",
+            "evidence_source": "answer_key",
+            "expression": "industry is thriving",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U034"
+      },
+      "annotated_content": "1 The government is finding it very difficult to curb   exclusion.\n2 The country is suffering because of the current economic   interests.\n3 Although heavy industry is in decline, service industries are   inflation.\n4 The CEO is anxious to safeguard his company’s   climate.\n5 New machinery has enabled the factory to increase its   resources.\n6 The tax authorities plan to tackle the issue of undeclared   output.\n7 The budget plan explains how we intend to allocate our various   thriving.\n8 We must tackle and solve the problems caused by social   earnings.",
+      "content": "1 The government is finding it very difficult to curb   exclusion.\n2 The country is suffering because of the current economic   interests.\n3 Although heavy industry is in decline, service industries are   inflation.\n4 The CEO is anxious to safeguard his company’s   climate.\n5 New machinery has enabled the factory to increase its   resources.\n6 The tax authorities plan to tackle the issue of undeclared   output.\n7 The budget plan explains how we intend to allocate our various   thriving.\n8 We must tackle and solve the problems caused by social   earnings.",
+      "exercise_id": "EX-ECI-ADV-U034-34.1",
+      "exercise_number": "34.1",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence with its ending.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 77,
+      "printed_page": 73,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U034"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U034-34.2",
+        "exercise_number": "34.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 77,
+        "prerequisite_confidence": "high",
+        "printed_page": 73,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U034-002",
+          "COL-ECI-ADV-U034-003",
+          "COL-ECI-ADV-U034-009",
+          "COL-ECI-ADV-U034-011",
+          "COL-ECI-ADV-U034-012",
+          "COL-ECI-ADV-U034-015",
+          "COL-ECI-ADV-U034-016",
+          "COL-ECI-ADV-U034-021",
+          "COL-ECI-ADV-U034-022",
+          "COL-ECI-ADV-U034-023",
+          "COL-ECI-ADV-U034-024",
+          "COL-ECI-ADV-U034-027",
+          "COL-ECI-ADV-U034-029"
+        ],
+        "required_expressions": [
+          "black economy",
+          "build on the success",
+          "steer the economy",
+          "extend opportunity",
+          "steady growth",
+          "thriving industry",
+          "rampant inflation",
+          "leave unchecked",
+          "levy a tax",
+          "meet with success",
+          "value for money",
+          "rising unemployment",
+          "industry is thriving"
+        ],
+        "required_target_count": 13,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U034-002",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "black economy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-003",
+            "evidence_source": "answer_key",
+            "expression": "build on the success",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-009",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "steer the economy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-011",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "extend opportunity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-012",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "steady growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-015",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "thriving industry",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-016",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "rampant inflation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-021",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "leave unchecked",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-022",
+            "evidence_source": "answer_key",
+            "expression": "levy a tax",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-023",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "meet with success",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-024",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "value for money",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-027",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "rising unemployment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-029",
+            "evidence_source": "answer_key",
+            "expression": "industry is thriving",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U034"
+      },
+      "annotated_content": "build on success   extend opportunity   leave inflation unchecked   levy heavy taxes\nmeet with success   poor value for money   rampant inflation\nrising unemployment   safely steer the economy   steady growth\nthriving black economy   thriving industry   uninterrupted growth",
+      "content": "build on success   extend opportunity   leave inflation unchecked   levy heavy taxes\nmeet with success   poor value for money   rampant inflation\nrising unemployment   safely steer the economy   steady growth\nthriving black economy   thriving industry   uninterrupted growth",
+      "exercise_id": "EX-ECI-ADV-U034-34.2",
+      "exercise_number": "34.2",
+      "hidden_key": true,
+      "instructions": "Which of these phrases would a finance minister be likely to use about the economy under his/her own guidance and which about the economy under a previous rival government?",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 77,
+      "printed_page": 73,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U034"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U034-34.3",
+        "exercise_number": "34.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 77,
+        "prerequisite_confidence": "high",
+        "printed_page": 73,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U034-005",
+          "COL-ECI-ADV-U034-007",
+          "COL-ECI-ADV-U034-011",
+          "COL-ECI-ADV-U034-017",
+          "COL-ECI-ADV-U034-019",
+          "COL-ECI-ADV-U034-025",
+          "COL-ECI-ADV-U034-026",
+          "COL-ECI-ADV-U034-027"
+        ],
+        "required_expressions": [
+          "push up costs",
+          "undeclared earnings",
+          "extend opportunity",
+          "raise interest rates",
+          "introduce a levy",
+          "plummeting profits",
+          "public spending",
+          "rising unemployment"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U034-005",
+            "evidence_source": "answer_key",
+            "expression": "push up costs",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-007",
+            "evidence_source": "answer_key",
+            "expression": "undeclared earnings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-011",
+            "evidence_source": "answer_key",
+            "expression": "extend opportunity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-017",
+            "evidence_source": "answer_key",
+            "expression": "raise interest rates",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-019",
+            "evidence_source": "answer_key",
+            "expression": "introduce a levy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-025",
+            "evidence_source": "answer_key",
+            "expression": "plummeting profits",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-026",
+            "evidence_source": "answer_key",
+            "expression": "public spending",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-027",
+            "evidence_source": "answer_key",
+            "expression": "rising unemployment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U034"
+      },
+      "annotated_content": "1 to invest for the _short_ term   6 _soaring_ profits\n2 to _restrict_ opportunity   7 _private_ spending\n3 _declared_ earnings   8 to _reduce_ costs\n4 _falling_ unemployment   9 to _lower_ interest rates\n5 _stunting_ growth   10 to _abolish_ a levy",
+      "content": "1 to invest for the short term   6 soaring profits\n2 to restrict opportunity   7 private spending\n3 declared earnings   8 to reduce costs\n4 falling unemployment   9 to lower interest rates\n5 stunting growth   10 to abolish a levy",
+      "exercise_id": "EX-ECI-ADV-U034-34.3",
+      "exercise_number": "34.3",
+      "hidden_key": true,
+      "instructions": "Find the opposite of the underlined words in these collocations on the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 77,
+      "printed_page": 73,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "short",
+        "soaring",
+        "restrict",
+        "private",
+        "declared",
+        "reduce",
+        "falling",
+        "lower",
+        "stunting",
+        "abolish"
+      ],
+      "unit_key": "ECI-ADV-U034"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U034-34.4",
+        "exercise_number": "34.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 77,
+        "prerequisite_confidence": "high",
+        "printed_page": 73,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U034-005",
+          "COL-ECI-ADV-U034-007",
+          "COL-ECI-ADV-U034-011",
+          "COL-ECI-ADV-U034-012",
+          "COL-ECI-ADV-U034-013",
+          "COL-ECI-ADV-U034-019",
+          "COL-ECI-ADV-U034-026"
+        ],
+        "required_expressions": [
+          "push up costs",
+          "undeclared earnings",
+          "extend opportunity",
+          "steady growth",
+          "stimulate growth",
+          "introduce a levy",
+          "public spending"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U034-005",
+            "evidence_source": "answer_key",
+            "expression": "push up costs",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-007",
+            "evidence_source": "answer_key",
+            "expression": "undeclared earnings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-011",
+            "evidence_source": "answer_key",
+            "expression": "extend opportunity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-012",
+            "evidence_source": "prompt",
+            "expression": "steady growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-013",
+            "evidence_source": "answer_key",
+            "expression": "stimulate growth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-019",
+            "evidence_source": "answer_key",
+            "expression": "introduce a levy",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U034-026",
+            "evidence_source": "answer_key",
+            "expression": "public spending",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U034"
+      },
+      "annotated_content": "1 The government has more control over   than over\nspending.\n2 Tax inspectors make spot checks to ensure we do not have any   earnings.\n3 If you have a steady and secure income, then it may be sensible to invest for the\nrather than the   term.\n4   unemployment is a sign of a healthy economy.\n5 If the government wants to slow down the economy by   interest\nrates, then a company’s costs will be   and so their profits may\n.\n6 A progressive government will want to   opportunity and to\ngrowth.\n7 A political party might think it was a good idea to slow growth down but it would be very\nunlikely to say that it wanted to   growth.\n8 The government has decided to   a levy on commercial waste collection in\norder to encourage recycling.",
+      "content": "1 The government has more control over   than over\nspending.\n2 Tax inspectors make spot checks to ensure we do not have any   earnings.\n3 If you have a steady and secure income, then it may be sensible to invest for the\nrather than the   term.\n4   unemployment is a sign of a healthy economy.\n5 If the government wants to slow down the economy by   interest\nrates, then a company’s costs will be   and so their profits may\n.\n6 A progressive government will want to   opportunity and to\ngrowth.\n7 A political party might think it was a good idea to slow growth down but it would be very\nunlikely to say that it wanted to   growth.\n8 The government has decided to   a levy on commercial waste collection in\norder to encourage recycling.",
+      "exercise_id": "EX-ECI-ADV-U034-34.4",
+      "exercise_number": "34.4",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using words from 34.3 (either those underlined above or their opposites) in the appropriate form.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 77,
+      "printed_page": 73,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U034"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nGo to www.economist.com/index.html. Enter your own country in the Search box\nand select an article that interests you. Make a note of any more useful collocations\nrelating to the topic of the economy.",
+  "physical_pages": [
+    76,
+    77
+  ],
+  "printed_pages": [
+    72,
+    73
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "control inflation [continuous increase in prices]",
+      "10": "not stopped",
+      "11": "income that people fail to report to the tax",
+      "12": "make costs rise",
+      "2": "very dramatic, uncontrolled inflation",
+      "3": "doing very well",
+      "4": "protect their interests",
+      "5": "rapidly falling profits",
+      "6": "the problems of the underprivileged, of those who",
+      "7": "impose or introduce",
+      "8": "been very successful",
+      "9": "develop previous success"
+    },
+    "raw_text": "A  Budget speech\nAs we can all testify, this country’s economy is strong and\ngetting stronger.\nOur measures to curb inflation^1 have proved highly\nsuccessful. The rampant inflation^2 of the previous\ngovernment is a thing of the past. Inflation currently stands\nat 2 percent. The strength of the current economic climate\nsuggests that interest rates are unlikely to be raised\nagain this year. This should help us to build up a culture of\ninvesting for the long-term.\nThis government has steered the economy through seven\nyears of uninterrupted economic growth; a trend which\nis set to continue with our major success in stimulating\ngrowth. And in the latest quarter, the economy has been\ngrowing at an annual rate of 2.5 percent.\nAll indicators show that industry is thriving^3. But we are\nparticularly proud of the steady growth experienced by\nsmall businesses. We have made it our aim to safeguard\ntheir interests^4 and the healthy economy we have created\nhas enabled them to increase output. The plummeting\nprofits^5 caused by the previous government’s misguided\npolicies are now safely behind them.\nOur goal is to establish world-class public services through\ninvestment and reform in order to ensure that taxpayers\nreceive real value for money. Public spending goes to\nprovide strong and dependable public services. These are\nvital to extend opportunity, tackle social exclusion^6 and\nimprove people’s life chances.\nThe taxes that we levy^7 allow us to allocate resources to achieve that goal. And we have met\nwith considerable success^8. In particular, we must now build on the success^9 of the climate-\nchange levy we introduced last year.\nAnother of our goals is to win the battle against the black economy. If left unchecked^10, the\nblack economy – I think here particularly of the loss to our economy of undeclared earnings^11\nand other tax–evasion practices – will push up costs^12 and lead to rising unemployment. This\ngovernment is committed to its eradication.\nauthorities\nhave less fortunate places in society than others\n\nFootnotes:\n^1 control inflation [continuous increase in prices]\n^2 very dramatic, uncontrolled inflation\n^3 doing very well\n^4 protect their interests\n^5 rapidly falling profits\n^6 the problems of the underprivileged, of those who\n^7 impose or introduce\n^8 been very successful\n^9 develop previous success\n^10 not stopped\n^11 income that people fail to report to the tax\n^12 make costs rise",
+    "sections": [
+      {
+        "bold_spans": [
+          "curb inflation",
+          "rampant inflation",
+          "current economic climate",
+          "interest rates",
+          "investing for the long-term",
+          "steered the economy",
+          "uninterrupted economic growth",
+          "stimulating",
+          "growth",
+          "industry is thriving",
+          "steady growth",
+          "safeguard",
+          "their interests",
+          "increase output",
+          "plummeting",
+          "profits",
+          "value for money",
+          "Public spending",
+          "extend opportunity",
+          "social exclusion",
+          "taxes",
+          "levy",
+          "allocate resources",
+          "met",
+          "with",
+          "success",
+          "build on the success",
+          "levy we introduced",
+          "black economy",
+          "left unchecked",
+          "undeclared earnings",
+          "push up costs",
+          "rising unemployment"
+        ],
+        "content": "As we can all testify, this country’s economy is strong and\ngetting stronger.\nOur measures to curb inflation^1 have proved highly\nsuccessful. The rampant inflation^2 of the previous\ngovernment is a thing of the past. Inflation currently stands\nat 2 percent. The strength of the current economic climate\nsuggests that interest rates are unlikely to be raised\nagain this year. This should help us to build up a culture of\ninvesting for the long-term.\nThis government has steered the economy through seven\nyears of uninterrupted economic growth; a trend which\nis set to continue with our major success in stimulating\ngrowth. And in the latest quarter, the economy has been\ngrowing at an annual rate of 2.5 percent.\nAll indicators show that industry is thriving^3. But we are\nparticularly proud of the steady growth experienced by\nsmall businesses. We have made it our aim to safeguard\ntheir interests^4 and the healthy economy we have created\nhas enabled them to increase output. The plummeting\nprofits^5 caused by the previous government’s misguided\npolicies are now safely behind them.\nOur goal is to establish world-class public services through\ninvestment and reform in order to ensure that taxpayers\nreceive real value for money. Public spending goes to\nprovide strong and dependable public services. These are\nvital to extend opportunity, tackle social exclusion^6 and\nimprove people’s life chances.\nThe taxes that we levy^7 allow us to allocate resources to achieve that goal. And we have met\nwith considerable success^8. In particular, we must now build on the success^9 of the climate-\nchange levy we introduced last year.\nAnother of our goals is to win the battle against the black economy. If left unchecked^10, the\nblack economy – I think here particularly of the loss to our economy of undeclared earnings^11\nand other tax–evasion practices – will push up costs^12 and lead to rising unemployment. This\ngovernment is committed to its eradication.\nauthorities\nhave less fortunate places in society than others",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Budget speech"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "control inflation [continuous increase in prices]",
+      "10": "not stopped",
+      "11": "income that people fail to report to the tax",
+      "12": "make costs rise",
+      "2": "very dramatic, uncontrolled inflation",
+      "3": "doing very well",
+      "4": "protect their interests",
+      "5": "rapidly falling profits",
+      "6": "the problems of the underprivileged, of those who",
+      "7": "impose or introduce",
+      "8": "been very successful",
+      "9": "develop previous success"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "The economy",
+  "toc_examples": [
+    "curb inflation",
+    "safeguard one’s interests",
+    "plummeting profits"
+  ],
+  "topics": [
+    "business_and_economy"
+  ],
+  "unit_key": "ECI-ADV-U034",
+  "unit_number": 34
+}

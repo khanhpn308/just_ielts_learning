@@ -1,0 +1,47 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "f23a36ccd5c12420b0f393414281447596577e6be05be01a889095847d5f5f89",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:specific_topic:17",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0004"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "How often do you wear a watch?",
+    "What was your first watch like?",
+    "What kind of watches do you like to wear?",
+    "Do people still wear watches in your country?",
+    "Did you receive any watch as a gift when you were a child?"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "specific_topic",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    4
+  ],
+  "source_topic_number": 17,
+  "speaking_id": "SP-NB26Q3-PART1-019",
+  "target_vocabulary": [],
+  "topic": "Watches"
+}

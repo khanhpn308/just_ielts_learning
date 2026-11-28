@@ -1,0 +1,82 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "7116f8f2134aa59dbeb7654f9c42e65bdb7d7e34ff52268703203c169f2b9417",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [220]}, {\"element\": [221]}, {\"element\": [222]}, {\"element\": [223]}, {\"element\": [224]}, {\"element\": [225]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A The magic of flight lies in the interaction between the wings of a plane and the air. If the shape of the wing - the aerofoil - is right and the plane is moving fast enough, the wing is pushed into the air as it slices through it. It seems like magic because our all-too-literal brains tell us that because air is invisible it must be insubstantial too. But air is not nothing; air is a substance completely comprised of gases. If you think of a wing slicing through water rather than air, you can begin to imagine how air might provide the upward push that aeronautical scientists call lift. The key to the aerofoil's lift is the flow of air around it. Air flows around an aerofoil because the aerofoil is moving, just as the bow of a boat creates a flow in still water. What matters is the way the curved shape of the aerofoil diverts the flow around it.\n\nB To really see why, it is worth carrying out an experiment with knives and spoons under a running tap. Hold the blade of a knife vertically in a stream of water and the water flows straight and undisturbed past the blade. Twist the blade slightly at an angle to the stream and you can see how it begins to block and split the flow, breaking it into turbulent eddies - and you may see the turbulence increase as you increase the angle of the knife. Hold the convex side of a spoon under the stream instead, however, and something different happens. The spoon diverts the water but does not disrupt it. You have to twist the spoon at a much steeper angle before it disrupts the flow. Like the curvature of the spoon, the curvature of the aerofoil ensures the flow of the air around it is diverted but not broken up.\n\nC The curvature of the spoon, like that of the aerofoil is crucial. Far above or below the aerofoil, the airflow is undisturbed, but the closer the air is to the aerofoil the more the flow is bent to follow the aerofoil's shape. As the airflow changes direction, it begins to push in a different direction too, and the more it bends, the greater the change. Right on top and underneath the aerofoil, the airflow is turned effectively at right angles, pushing the aerofoil upwards and creating lift. Since it is the way that the airflow is distorted that creates lift, it is evident that the pattern of the airflow distortion is critical. This depends on the angle that the aerofoil moves through the air - its angle of attack; the steeper the angle, the greater the lift.\n\nD The overall shape of the aerofoil is also crucial. A gentle, thin, curve provides the best lift, and this is the shape of the wings of birds as well as the shape that the flexible wings of hang-gliders and microlights bend into. But it is hard to make a large wing strong enough in this shape. So, the wings of most large aircraft are, in profile, the shape of a narrow teardrop. This shape does not give us much lift, which is why the wings have to be huge. They are hollow inside, which provides room for fuel storage. There are also flaps on the rear of the wings that can be swung up or down to alter the aerofoil curvature and its effective angle of attack and so allow the pilot to climb or descend.\n\nE Of course the wings of birds were the original inspiration for the aerofoil. Countless thinkers in the distant past must have marvelled at birds gliding through the sky and guessed that they were held aloft by their outstretched wings. And perhaps some it was the shape of the wings that mattered, such as the 5th-century Greek philosopher Archytas who is said to have built a mechanical bird that flew. Brave pioneers like the 9th-century Cordoban inventor, Abbas Ibn-Firnas, were even bold enough to strap artificial wings to their arms and leap from high places. Ibn-Firnas was lucky enough to glide through the air for ten minutes before crash-landing and almost breaking his neck.\n\nF Yet the first person who really began to explore the shape of wings methodically was the British engineer Sir George Cayley (1773-1857) and it is to Cayley that we owe the idea of the curved aerofoil. Cayley was an extraordinary and inventive man, and he is credited with developing self-righting lifeboats, wire-spoked wheels, seatbelts and even an internal combustion engine. But it is mostly as the father of aviation that he is remembered, and it is he who pioneered much of the theory of flight. He carried out analyses of what shapes and angles produced the greatest lift. In his analyses, he developed the names of the key forces involved in flight, lift, drag and thrust - which still play an important role today. Flight involves a balance between these four forces, but for a successful aeroplane you need both power and control, which is why it took another half-century before Orville and Wilbur Wright made their historic flight at Kittyhawk in the USA on 17th December 1903.",
+  "paragraphs": [
+    {
+      "char_end": 858,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A The magic of flight lies in the interaction between the wings of a plane and the air. If the shape of the wing - the aerofoil - is right and the plane is moving fast enough, the wing is pushed into the air as it slices through it. It seems like magic because our all-too-literal brains tell us that because air is invisible it must be insubstantial too. But air is not nothing; air is a substance completely comprised of gases. If you think of a wing slicing through water rather than air, you can begin to imagine how air might provide the upward push that aeronautical scientists call lift. The key to the aerofoil's lift is the flow of air around it. Air flows around an aerofoil because the aerofoil is moving, just as the bow of a boat creates a flow in still water. What matters is the way the curved shape of the aerofoil diverts the flow around it."
+    },
+    {
+      "char_end": 1674,
+      "char_start": 860,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B To really see why, it is worth carrying out an experiment with knives and spoons under a running tap. Hold the blade of a knife vertically in a stream of water and the water flows straight and undisturbed past the blade. Twist the blade slightly at an angle to the stream and you can see how it begins to block and split the flow, breaking it into turbulent eddies - and you may see the turbulence increase as you increase the angle of the knife. Hold the convex side of a spoon under the stream instead, however, and something different happens. The spoon diverts the water but does not disrupt it. You have to twist the spoon at a much steeper angle before it disrupts the flow. Like the curvature of the spoon, the curvature of the aerofoil ensures the flow of the air around it is diverted but not broken up."
+    },
+    {
+      "char_end": 2447,
+      "char_start": 1676,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "C The curvature of the spoon, like that of the aerofoil is crucial. Far above or below the aerofoil, the airflow is undisturbed, but the closer the air is to the aerofoil the more the flow is bent to follow the aerofoil's shape. As the airflow changes direction, it begins to push in a different direction too, and the more it bends, the greater the change. Right on top and underneath the aerofoil, the airflow is turned effectively at right angles, pushing the aerofoil upwards and creating lift. Since it is the way that the airflow is distorted that creates lift, it is evident that the pattern of the airflow distortion is critical. This depends on the angle that the aerofoil moves through the air - its angle of attack; the steeper the angle, the greater the lift."
+    },
+    {
+      "char_end": 3156,
+      "char_start": 2449,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D The overall shape of the aerofoil is also crucial. A gentle, thin, curve provides the best lift, and this is the shape of the wings of birds as well as the shape that the flexible wings of hang-gliders and microlights bend into. But it is hard to make a large wing strong enough in this shape. So, the wings of most large aircraft are, in profile, the shape of a narrow teardrop. This shape does not give us much lift, which is why the wings have to be huge. They are hollow inside, which provides room for fuel storage. There are also flaps on the rear of the wings that can be swung up or down to alter the aerofoil curvature and its effective angle of attack and so allow the pilot to climb or descend."
+    },
+    {
+      "char_end": 3845,
+      "char_start": 3158,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E Of course the wings of birds were the original inspiration for the aerofoil. Countless thinkers in the distant past must have marvelled at birds gliding through the sky and guessed that they were held aloft by their outstretched wings. And perhaps some it was the shape of the wings that mattered, such as the 5th-century Greek philosopher Archytas who is said to have built a mechanical bird that flew. Brave pioneers like the 9th-century Cordoban inventor, Abbas Ibn-Firnas, were even bold enough to strap artificial wings to their arms and leap from high places. Ibn-Firnas was lucky enough to glide through the air for ten minutes before crash-landing and almost breaking his neck."
+    },
+    {
+      "char_end": 4837,
+      "char_start": 3847,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "F Yet the first person who really began to explore the shape of wings methodically was the British engineer Sir George Cayley (1773-1857) and it is to Cayley that we owe the idea of the curved aerofoil. Cayley was an extraordinary and inventive man, and he is credited with developing self-righting lifeboats, wire-spoked wheels, seatbelts and even an internal combustion engine. But it is mostly as the father of aviation that he is remembered, and it is he who pioneered much of the theory of flight. He carried out analyses of what shapes and angles produced the greatest lift. In his analyses, he developed the names of the key forces involved in flight, lift, drag and thrust - which still play an important role today. Flight involves a balance between these four forces, but for a successful aeroplane you need both power and control, which is why it took another half-century before Orville and Wilbur Wright made their historic flight at Kittyhawk in the USA on 17th December 1903."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL06-03-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": "The shape of an aeroplane's wing plays a key role in the achievement of flight",
+  "test_id": "TEST-IELTS-VOL06-03-ACAD",
+  "title": "The aerofoil",
+  "word_count": 874
+}

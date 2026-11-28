@@ -1,0 +1,2141 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U054.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-001",
+      "collocation_type": "adjective + noun",
+      "expression": "acute hearing",
+      "grammar_pattern": "adj + n",
+      "headword": "acute",
+      "index_pdf_page": 162,
+      "normalized_expression": "acute hearing",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "Or am I just being   sense of smell and acute hearing but I"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-002",
+      "collocation_type": "noun + of + noun",
+      "expression": "acute sense of smell",
+      "grammar_pattern": "n + of + n",
+      "headword": "acute",
+      "index_pdf_page": 162,
+      "normalized_expression": "acute sense of smell",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-003",
+      "collocation_type": "verb + noun",
+      "expression": "mind goes blank",
+      "grammar_pattern": "v + np",
+      "headword": "blacken",
+      "index_pdf_page": 164,
+      "normalized_expression": "mind goes blank",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-004",
+      "collocation_type": "collocational phrase",
+      "expression": "blot out a memory",
+      "grammar_pattern": "multiword phrase",
+      "headword": "blot",
+      "index_pdf_page": 165,
+      "normalized_expression": "blot out a memory",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-005",
+      "collocation_type": "noun + verb",
+      "expression": "clean forget",
+      "grammar_pattern": "n + v",
+      "headword": "clean",
+      "index_pdf_page": 166,
+      "normalized_expression": "clean forget",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I’d clean forgotten^4 about her too."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] informal: completely forgotten"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-006",
+      "collocation_type": "verb + noun",
+      "expression": "give someone a clue",
+      "grammar_pattern": "v + np",
+      "headword": "cloud",
+      "index_pdf_page": 167,
+      "normalized_expression": "give someone a clue",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Anyway, give me a clue^3."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] informal: tell me something more to help me"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-007",
+      "collocation_type": "collocational phrase",
+      "expression": "memories come flooding back",
+      "grammar_pattern": "multiword phrase",
+      "headword": "come",
+      "index_pdf_page": 167,
+      "normalized_expression": "memories come flooding back",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "But once we started talking, the memories came flooding back^6."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] lots of memories returned"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-008",
+      "collocation_type": "adverb + verb",
+      "expression": "completely forget",
+      "grammar_pattern": "adv + v",
+      "headword": "completely",
+      "index_pdf_page": 167,
+      "normalized_expression": "completely forget",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I could remember her face but I’d completely forgotten her name."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-009",
+      "collocation_type": "adverb + verb",
+      "expression": "distinctly remember",
+      "grammar_pattern": "adv + v",
+      "headword": "distinctly",
+      "index_pdf_page": 170,
+      "normalized_expression": "distinctly remember",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I can distinctly remember being stung by a jellyfish in the water."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-010",
+      "collocation_type": "noun + noun / compound",
+      "expression": "earliest memory",
+      "grammar_pattern": "n + n",
+      "headword": "earliest",
+      "index_pdf_page": 171,
+      "normalized_expression": "earliest memory",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "My earliest memory of her is that we all went to the beach with her parents one weekend when we were about 12."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-011",
+      "collocation_type": "noun + verb",
+      "expression": "unforgettable experience",
+      "grammar_pattern": "n + v",
+      "headword": "experience",
+      "index_pdf_page": 172,
+      "normalized_expression": "unforgettable experience",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Actually, the whole weekend was an unforgettable experience."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-012",
+      "collocation_type": "verb + noun",
+      "expression": "remember someone’s face",
+      "grammar_pattern": "v + np",
+      "headword": "face",
+      "index_pdf_page": 172,
+      "normalized_expression": "remember someone’s face",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I could remember her face but I’d completely forgotten her name."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-013",
+      "collocation_type": "noun + noun / compound",
+      "expression": "memories fade",
+      "grammar_pattern": "n + n",
+      "headword": "fade",
+      "index_pdf_page": 172,
+      "normalized_expression": "memories fade",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "It’s terrible how memories fade^9 as time passes, isn’t it!"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^9] memories get less clear"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-014",
+      "collocation_type": "verb + noun",
+      "expression": "have a feeling",
+      "grammar_pattern": "v + np",
+      "headword": "feeling",
+      "index_pdf_page": 173,
+      "normalized_expression": "have a feeling",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-015",
+      "collocation_type": "verb + noun",
+      "expression": "forget your homework",
+      "grammar_pattern": "v + np",
+      "headword": "forget",
+      "index_pdf_page": 174,
+      "normalized_expression": "forget your homework",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-016",
+      "collocation_type": "verb + noun",
+      "expression": "forget someone’s name",
+      "grammar_pattern": "v + np",
+      "headword": "forget",
+      "index_pdf_page": 174,
+      "normalized_expression": "forget someone’s name",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I could remember her face but I’d completely forgotten her name."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-017",
+      "collocation_type": "verb + noun",
+      "expression": "get the impression",
+      "grammar_pattern": "v + np",
+      "headword": "get",
+      "index_pdf_page": 174,
+      "normalized_expression": "get the impression",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-018",
+      "collocation_type": "verb + noun",
+      "expression": "go numb",
+      "grammar_pattern": "v + np",
+      "headword": "go",
+      "index_pdf_page": 175,
+      "normalized_expression": "go numb",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U054-54.4",
+          "origin": "original_textbook_exercise",
+          "physical_page": 117,
+          "printed_page": 113,
+          "text": "3 You must wear gloves in this cold or your fingers will do / have / go numb."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-019",
+      "collocation_type": "verb + noun",
+      "expression": "have a good memory",
+      "grammar_pattern": "v + np",
+      "headword": "good",
+      "index_pdf_page": 175,
+      "normalized_expression": "have a good memory",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "And I used to have such a good memory!"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-020",
+      "collocation_type": "verb + noun",
+      "expression": "have the impression",
+      "grammar_pattern": "v + np",
+      "headword": "have",
+      "index_pdf_page": 176,
+      "normalized_expression": "have the impression",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-021",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "sensitive to heat",
+      "grammar_pattern": "adj + pp",
+      "headword": "hearty",
+      "index_pdf_page": 177,
+      "normalized_expression": "sensitive to heat",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "the impression that he might be a   more sensitive to heat and sensitive to"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-022",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "leave something at home",
+      "grammar_pattern": "v + np + prep",
+      "headword": "home",
+      "index_pdf_page": 177,
+      "normalized_expression": "leave something at home",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I left it at home."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-023",
+      "collocation_type": "verb + noun",
+      "expression": "trust your intuition",
+      "grammar_pattern": "v + np",
+      "headword": "introduce",
+      "index_pdf_page": 178,
+      "normalized_expression": "trust your intuition",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-024",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "sensitive to light",
+      "grammar_pattern": "adj + pp",
+      "headword": "light",
+      "index_pdf_page": 179,
+      "normalized_expression": "sensitive to light",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-025",
+      "collocation_type": "adjective + noun",
+      "expression": "long-term memory",
+      "grammar_pattern": "adj + n",
+      "headword": "long-term",
+      "index_pdf_page": 180,
+      "normalized_expression": "long-term memory",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Emma: No, my long-term memory^1 is terrible these days."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] memory of what happened a long time ago feel confident that my instinctive feelings are correct"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-026",
+      "collocation_type": "adjective + noun",
+      "expression": "painful memory",
+      "grammar_pattern": "adj + n",
+      "headword": "memory",
+      "index_pdf_page": 181,
+      "normalized_expression": "painful memory",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-027",
+      "collocation_type": "adjective + noun",
+      "expression": "short-term memory",
+      "grammar_pattern": "adj + n",
+      "headword": "memory",
+      "index_pdf_page": 181,
+      "normalized_expression": "short-term memory",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Come to think of it, my short-term memory^2 isn’t that brilliant either."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] memory of what happened recently losing all feeling ^3 acute = sharp, very good"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-028",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "stir up memories",
+      "grammar_pattern": "v + prep + np",
+      "headword": "memory",
+      "index_pdf_page": 181,
+      "normalized_expression": "stir up memories",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Now you’re stirring up memories^7 for me."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^7] making old memories come back"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-029",
+      "collocation_type": "adverb + adjective",
+      "expression": "ridiculously over-sensitive",
+      "grammar_pattern": "adv + adj",
+      "headword": "over-powering",
+      "index_pdf_page": 182,
+      "normalized_expression": "ridiculously over-sensitive",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "ridiculously over-sensitive?   don’t any more."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-030",
+      "collocation_type": "adjective + noun",
+      "expression": "sensible person",
+      "grammar_pattern": "adj + n",
+      "headword": "person",
+      "index_pdf_page": 183,
+      "normalized_expression": "sensible person",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "Common mistakes Remember the difference between a sensitive person [a person who is easily upset] and a sensible person [a person with good judgement]."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": [
+        "[Remember] Remember the difference between a sensitive person [a person who is easily upset] and a sensible person [a person with good judgement]."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-031",
+      "collocation_type": "adjective + noun",
+      "expression": "sensitive person",
+      "grammar_pattern": "adj + n",
+      "headword": "person",
+      "index_pdf_page": 183,
+      "normalized_expression": "sensitive person",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "Common mistakes Remember the difference between a sensitive person [a person who is easily upset] and a sensible person [a person with good judgement]."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": [
+        "[Remember] Remember the difference between a sensitive person [a person who is easily upset] and a sensible person [a person with good judgement]."
+      ]
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-032",
+      "collocation_type": "collocational phrase",
+      "expression": "if I remember rightly",
+      "grammar_pattern": "multiword phrase",
+      "headword": "remember",
+      "index_pdf_page": 186,
+      "normalized_expression": "if i remember rightly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "We told ghost stories all night if I remember rightly."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-033",
+      "collocation_type": "adverb + verb",
+      "expression": "vaguely remember",
+      "grammar_pattern": "adv + v",
+      "headword": "remember",
+      "index_pdf_page": 186,
+      "normalized_expression": "vaguely remember",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I vaguely remember her now."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-034",
+      "collocation_type": "adverb + verb",
+      "expression": "vividly remember",
+      "grammar_pattern": "adv + v",
+      "headword": "remember",
+      "index_pdf_page": 186,
+      "normalized_expression": "vividly remember",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Emma:   I can vividly remember it now though."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-035",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "remind someone strongly of",
+      "grammar_pattern": "v + np + prep",
+      "headword": "remind",
+      "index_pdf_page": 186,
+      "normalized_expression": "remind someone strongly of",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "You always used to say that she reminded you strongly of that singer you used to like."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-036",
+      "collocation_type": "verb + noun",
+      "expression": "sense tension",
+      "grammar_pattern": "v + np",
+      "headword": "sense",
+      "index_pdf_page": 187,
+      "normalized_expression": "sense tension",
+      "original_examples": [],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-037",
+      "collocation_type": "adjective + noun",
+      "expression": "sensitive skin",
+      "grammar_pattern": "adj + n",
+      "headword": "sensitive",
+      "index_pdf_page": 187,
+      "normalized_expression": "sensitive skin",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "Now I have a   sensitive skin and sensitive teeth but"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-038",
+      "collocation_type": "adjective + noun",
+      "expression": "sensitive teeth",
+      "grammar_pattern": "adj + n",
+      "headword": "sensitive",
+      "index_pdf_page": 187,
+      "normalized_expression": "sensitive teeth",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "Now I have a   sensitive skin and sensitive teeth but"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-039",
+      "collocation_type": "verb + noun",
+      "expression": "mind went blank",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "mind went blank",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "My mind went blank^5."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] I couldn’t remember anything."
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-040",
+      "collocation_type": "collocational phrase",
+      "expression": "completely forgotten her name",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "completely forgotten her name",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "I could remember her face but I’d completely forgotten her name."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-041",
+      "collocation_type": "adjective + noun",
+      "expression": "painful memories",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "painful memories",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Mind you, I’m happy to lose some of my more painful memories of school."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-042",
+      "collocation_type": "noun + noun / compound",
+      "expression": "going numb",
+      "grammar_pattern": "n + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "going numb",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "B",
+          "text": "I don’t know whether I   hands have also started going numb^2 if I"
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] memory of what happened recently losing all feeling ^3 acute = sharp, very good"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U054-047",
+      "collocation_type": "verb + pronoun + adverb",
+      "context_sentence": "Now I remember it well.",
+      "expression": "remember it well",
+      "grammar_pattern": "v + pron + adv",
+      "headword": "remember",
+      "index_pdf_page": null,
+      "normalized_expression": "remember it well",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 116,
+          "printed_page": 112,
+          "section_id": "INTRO",
+          "text": "Now I remember it well."
+        }
+      ],
+      "physical_page": 116,
+      "printed_page": 112,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "r3_restoration_note": "Omitted genuine collocation in ECI-INT-U054 Sec INTRO parallel to distinctly/vaguely/vividly remember; absent from active collocations.jsonl.",
+      "r3_restored_from_retired_expression": "remember it well",
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U054",
+      "unit_number": 54,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U054-54.1",
+        "exercise_number": "54.1",
+        "flag_reasons": [
+          "referenced_sections_not_found:A"
+        ],
+        "flagged_for_alignment_review": false,
+        "physical_page": 117,
+        "prerequisite_confidence": "high",
+        "printed_page": 113,
+        "referenced_theory_sections": [
+          "A"
+        ],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U054-004",
+          "COL-ECI-INT-U054-005",
+          "COL-ECI-INT-U054-007",
+          "COL-ECI-INT-U054-009",
+          "COL-ECI-INT-U054-010",
+          "COL-ECI-INT-U054-019",
+          "COL-ECI-INT-U054-026",
+          "COL-ECI-INT-U054-027",
+          "COL-ECI-INT-U054-028",
+          "COL-ECI-INT-U054-033",
+          "COL-ECI-INT-U054-034",
+          "COL-ECI-INT-U054-041"
+        ],
+        "required_expressions": [
+          "blot out a memory",
+          "clean forget",
+          "memories come flooding back",
+          "distinctly remember",
+          "earliest memory",
+          "have a good memory",
+          "painful memory",
+          "short-term memory",
+          "stir up memories",
+          "vaguely remember",
+          "vividly remember",
+          "painful memories"
+        ],
+        "required_target_count": 12,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U054-004",
+            "evidence_source": "answer_key",
+            "expression": "blot out a memory",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-005",
+            "evidence_source": "answer_key",
+            "expression": "clean forget",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-007",
+            "evidence_source": "answer_key",
+            "expression": "memories come flooding back",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-009",
+            "evidence_source": "answer_key",
+            "expression": "distinctly remember",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-010",
+            "evidence_source": "answer_key",
+            "expression": "earliest memory",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-019",
+            "evidence_source": "answer_key",
+            "expression": "have a good memory",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-026",
+            "evidence_source": "answer_key",
+            "expression": "painful memory",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-027",
+            "evidence_source": "answer_key",
+            "expression": "short-term memory",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-028",
+            "evidence_source": "answer_key",
+            "expression": "stir up memories",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-033",
+            "evidence_source": "answer_key",
+            "expression": "vaguely remember",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-034",
+            "evidence_source": "answer_key",
+            "expression": "vividly remember",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-041",
+            "evidence_source": "answer_key",
+            "expression": "painful memories",
+            "matches_referenced_section": false,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U054"
+      },
+      "annotated_content": "1\nWell, my................................. (first) memory is of sitting in our garden on my\nmother’s lap. I................................. (not very clearly) remember that there was\na cat or dog there too, but I can’t remember much else.\nI used to have a................................. memory when I was young, but I’m 82\n2   now, and as you get older your................................. memory (memory for\nthings that happened long ago) is very clear, but your.................................\nmemory (memory for things that happened recently) is less good. Sometimes I\ncan’t remember what happened yesterday. But I can.................................\n(very clearly) remember my first day at school as a child.\n3   My mother sometimes tells me things I did or said when I was little\nbut which I’ve................................. (totally) forgotten. One embarrassing\nmemory which I’d rather................................. out (avoid remembering) is\nwhen I took some scissors and cut my own hair. It looked awful!\n4   Seeing schoolchildren often................................. up all kinds of memories\n(makes old memories come to the surface) for me. I wasn’t happy at school\nand I have some................................. (unpleasant) memories of being forced\nto do sports, which I hated. Sometimes, when I hear certain songs, memories\ncome................................. back (lots of memories return).",
+      "content": "1\nWell, my ................................. (first) memory is of sitting in our garden on my\nmother’s lap. I ................................. (not very clearly) remember that there was\na cat or dog there too, but I can’t remember much else.\nI used to have a ................................. memory when I was young, but I’m 82\n2   now, and as you get older your ................................. memory (memory for\nthings that happened long ago) is very clear, but your .................................\nmemory (memory for things that happened recently) is less good. Sometimes I\ncan’t remember what happened yesterday. But I can .................................\n(very clearly) remember my first day at school as a child.\n3   My mother sometimes tells me things I did or said when I was little\nbut which I’ve ................................. (totally) forgotten. One embarrassing\nmemory which I’d rather ................................. out (avoid remembering) is\nwhen I took some scissors and cut my own hair. It looked awful!\n4   Seeing schoolchildren often ................................. up all kinds of memories\n(makes old memories come to the surface) for me. I wasn’t happy at school\nand I have some ................................. (unpleasant) memories of being forced\nto do sports, which I hated. Sometimes, when I hear certain songs, memories\ncome ................................. back (lots of memories return).",
+      "exercise_id": "EX-ECI-INT-U054-54.1",
+      "exercise_number": "54.1",
+      "hidden_key": true,
+      "instructions": "These people are all talking about their memories of childhood. Use words from A opposite to complete the collocations. The words in brackets give the meaning of the word you need.",
+      "italic_spans": [
+        "first",
+        "not very clearly",
+        "memory for",
+        "things that happened long ago",
+        "memory for things that happened recently",
+        "very clearly",
+        "totally",
+        "avoid remembering",
+        "makes old memories come to the surface",
+        "unpleasant",
+        "lots of memories return"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 117,
+      "printed_page": 113,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U054"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U054-54.2",
+        "exercise_number": "54.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 117,
+        "prerequisite_confidence": "high",
+        "printed_page": 113,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U054-011",
+          "COL-ECI-INT-U054-032",
+          "COL-ECI-INT-U054-039"
+        ],
+        "required_expressions": [
+          "unforgettable experience",
+          "if I remember rightly",
+          "mind went blank"
+        ],
+        "required_target_count": 3,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U054-011",
+            "evidence_source": "answer_key",
+            "expression": "unforgettable experience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-032",
+            "evidence_source": "answer_key",
+            "expression": "if I remember rightly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-039",
+            "evidence_source": "answer_key",
+            "expression": "mind went blank",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U054"
+      },
+      "annotated_content": "1 It was a nightmare. The moment I looked at the exam paper my mind went......................................\n2 Her name’s Lyn, and she worked with Nick a few years ago, if I remember............................................\n3 Let me see if I can remember where we met. Give me a............................................\n4 It was a wonderful trip to India. It was a(n)........................................... experience.",
+      "content": "1 It was a nightmare. The moment I looked at the exam paper my mind went ..................................... .\n2 Her name’s Lyn, and she worked with Nick a few years ago, if I remember ........................................... .\n3 Let me see if I can remember where we met. Give me a ........................................... .\n4 It was a wonderful trip to India. It was a(n) ........................................... experience.",
+      "exercise_id": "EX-ECI-INT-U054-54.2",
+      "exercise_number": "54.2",
+      "hidden_key": true,
+      "instructions": "Complete the collocations connected with remembering.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 117,
+      "printed_page": 113,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U054"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U054-54.3",
+        "exercise_number": "54.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 117,
+        "prerequisite_confidence": "high",
+        "printed_page": 113,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U054-001",
+          "COL-ECI-INT-U054-017",
+          "COL-ECI-INT-U054-020",
+          "COL-ECI-INT-U054-029",
+          "COL-ECI-INT-U054-030",
+          "COL-ECI-INT-U054-031",
+          "COL-ECI-INT-U054-037",
+          "COL-ECI-INT-U054-038"
+        ],
+        "required_expressions": [
+          "acute hearing",
+          "get the impression",
+          "have the impression",
+          "ridiculously over-sensitive",
+          "sensible person",
+          "sensitive person",
+          "sensitive skin",
+          "sensitive teeth"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U054-001",
+            "evidence_source": "answer_key",
+            "expression": "acute hearing",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-017",
+            "evidence_source": "answer_key",
+            "expression": "get the impression",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-020",
+            "evidence_source": "answer_key",
+            "expression": "have the impression",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-029",
+            "evidence_source": "answer_key",
+            "expression": "ridiculously over-sensitive",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-030",
+            "evidence_source": "answer_key",
+            "expression": "sensible person",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-031",
+            "evidence_source": "answer_key",
+            "expression": "sensitive person",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-037",
+            "evidence_source": "answer_key",
+            "expression": "sensitive skin",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-038",
+            "evidence_source": "answer_key",
+            "expression": "sensitive teeth",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U054"
+      },
+      "annotated_content": "intuition sensitive numb acute impression sensible over-sensitive sensed\n1 Do you ever get the........................................... that Silvia is a little mad? She says some very odd things.\n2 I........................................... a bit of tension between Mark and Pauline. I wonder if they’ve had a row?\n3 Usually I can trust my........................................... to tell me if someone is lying or not.\n4 You’re ridiculously...........................................! You treat everything I say as a personal attack on you.\n5 It was so cold and I had no gloves on. My hands went........................................... as I rode my bike.\n6 He uses a special face cream and toothpaste as he has........................................... skin and teeth.\n7 Dogs have........................................... hearing and smell, and are often used to rescue disaster victims.\n8 Paul is a very........................................... person; you can trust him not to do anything foolish.",
+      "content": "intuition sensitive numb acute impression sensible over-sensitive sensed\n1 Do you ever get the ........................................... that Silvia is a little mad? She says some very odd things.\n2 I ........................................... a bit of tension between Mark and Pauline. I wonder if they’ve had a row?\n3 Usually I can trust my ........................................... to tell me if someone is lying or not.\n4 You’re ridiculously ...........................................! You treat everything I say as a personal attack on you.\n5 It was so cold and I had no gloves on. My hands went ........................................... as I rode my bike.\n6 He uses a special face cream and toothpaste as he has ........................................... skin and teeth.\n7 Dogs have ........................................... hearing and smell, and are often used to rescue disaster victims.\n8 Paul is a very ........................................... person; you can trust him not to do anything foolish.",
+      "exercise_id": "EX-ECI-INT-U054-54.3",
+      "exercise_number": "54.3",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the box.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 117,
+      "printed_page": 113,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U054"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U054-54.4",
+        "exercise_number": "54.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 117,
+        "prerequisite_confidence": "high",
+        "printed_page": 113,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U054-009",
+          "COL-ECI-INT-U054-018",
+          "COL-ECI-INT-U054-020",
+          "COL-ECI-INT-U054-023",
+          "COL-ECI-INT-U054-028",
+          "COL-ECI-INT-U054-032"
+        ],
+        "required_expressions": [
+          "distinctly remember",
+          "go numb",
+          "have the impression",
+          "trust your intuition",
+          "stir up memories",
+          "if I remember rightly"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U054-009",
+            "evidence_source": "answer_key",
+            "expression": "distinctly remember",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-018",
+            "evidence_source": "prompt",
+            "expression": "go numb",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-020",
+            "evidence_source": "prompt",
+            "expression": "have the impression",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-023",
+            "evidence_source": "answer_key",
+            "expression": "trust your intuition",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-028",
+            "evidence_source": "prompt",
+            "expression": "stir up memories",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U054-032",
+            "evidence_source": "prompt",
+            "expression": "if I remember rightly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U054"
+      },
+      "annotated_content": "1 I distinctly / strongly / rightly remember that we agreed to meet at the gym.\n2 I made / had / took the impression that you didn’t like Molly.\n3 You must wear gloves in this cold or your fingers will do / have / go numb.\n4 I usually find that I can trust / rely / depend my intuition.\n5 I’d rather stir up / flood back / blot out such unpleasant memories.",
+      "content": "1 I distinctly / strongly / rightly remember that we agreed to meet at the gym.\n2 I made / had / took the impression that you didn’t like Molly.\n3 You must wear gloves in this cold or your fingers will do / have / go numb.\n4 I usually find that I can trust / rely / depend my intuition.\n5 I’d rather stir up / flood back / blot out such unpleasant memories.",
+      "exercise_id": "EX-ECI-INT-U054-54.4",
+      "exercise_number": "54.4",
+      "hidden_key": true,
+      "instructions": "Choose the correct collocation.",
+      "italic_spans": [
+        "distinctly / strongly / rightly",
+        "made / had / took",
+        "do / have / go",
+        "trust / rely / depend",
+        "stir up / flood back / blot out"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 117,
+      "printed_page": 113,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U054"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    116,
+    117
+  ],
+  "printed_pages": [
+    112,
+    113
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "memory of what happened a long time ago feel confident that my instinctive feelings are correct",
+      "2": "memory of what happened recently losing all feeling ^3 acute = sharp, very good",
+      "3": "informal: tell me something more to help me",
+      "4": "informal: completely forgotten",
+      "5": "I couldn’t remember anything.",
+      "6": "lots of memories returned",
+      "7": "making old memories come back",
+      "8": "avoid remembering something unpleasant",
+      "9": "memories get less clear"
+    },
+    "raw_text": "Remembering\nNotice all the memory collocations in this dialogue between\ntwo old school friends.\nBeth: I saw Terry last night. Do you remember her? We were\nat school together.\nEmma: No, my long-term memory^1 is terrible these days.\nCome to think of it, my short-term memory^2 isn’t\nthat brilliant either. And I used to have such a good\nmemory! Anyway, give me a clue^3.\nBeth: She was the one with long black hair and glasses. You always used to say that she reminded\nyou strongly of that singer you used to like.\nEmma: Oh, yes. I vaguely remember her now. She used to be friends with Jo, didn’t she?\nBeth: Yes. I’d clean forgotten^4 about her too. She ran over to me in the street and said hello. My\nmind went blank^5. I could remember her face but I’d completely forgotten her name. But\nonce we started talking, the memories came flooding back^6. My earliest memory of her is\nthat we all went to the beach with her parents one weekend when we were about 12.\nEmma: Oh yes. Now you’re stirring up memories^7 for me. I can distinctly remember being stung\nby a jellyfish in the water.\nBeth:   I can see why you wanted to blot out that memory^8!\nEmma:   I can vividly remember it now though. Actually, the whole weekend was an unforgettable\nexperience. We told ghost stories all night if I remember rightly.\nBeth: Oh yes, that’s right. Now I remember it well. It’s terrible how memories fade^9 as time\npasses, isn’t it! Mind you, I’m happy to lose some of my more painful memories of school.\nCommon mistakes\nI’ve forgotten my homework. I left it at home. NOT I’ve forgotten my homework at home.\n\nB  Sensing\nRead these problem letters from a magazine and notice the collocations relating to sensing.\nWhen I first met my new boss, I had/got   For the last few weeks I’ve been much\nthe impression that he might be a   more sensitive to heat and sensitive to\ndifficult person to work for. I sensed some   light than I used to be. I’ve always had\ntension between us. Now I have a   sensitive skin and sensitive teeth but\nfeeling that he is trying to make things   this is much worse than ever before. My\ndifficult for me. I don’t know whether I   hands have also started going numb^2 if I\nshould trust my intuition^1 and hand in   get at all cold. I used to have an acute^3\nmy resignation. Or am I just being   sense of smell and acute hearing but I\nridiculously over-sensitive?   don’t any more.\nKim T.   Jan P.\nCommon mistakes\nRemember the difference between a sensitive person [a person who is easily upset] and a sensible\nperson [a person with good judgement].\n\nFootnotes:\n^1 memory of what happened a long time ago feel confident that my instinctive feelings are correct\n^2 memory of what happened recently losing all feeling ^3 acute = sharp, very good\n^3 informal: tell me something more to help me\n^4 informal: completely forgotten\n^5 I couldn’t remember anything.\n^6 lots of memories returned\n^7 making old memories come back\n^8 avoid remembering something unpleasant\n^9 memories get less clear",
+    "sections": [
+      {
+        "bold_spans": [
+          "Remembering",
+          "long-term memory",
+          "short-term memory",
+          "have",
+          "a good",
+          "memory",
+          "give me a clue",
+          "reminded",
+          "strongly",
+          "vaguely remember",
+          "clean forgotten",
+          "mind went blank",
+          "remember her face",
+          "completely forgotten her name",
+          "memories came flooding back",
+          "earliest memory",
+          "stirring up memories",
+          "distinctly remember",
+          "blot out that memory",
+          "vividly remember",
+          "unforgettable",
+          "experience",
+          "if",
+          "remember rightly",
+          "remember it well",
+          "memories fade",
+          "painful memories",
+          "Common mistakes"
+        ],
+        "content": "Remembering\nNotice all the memory collocations in this dialogue between\ntwo old school friends.\nBeth: I saw Terry last night. Do you remember her? We were\nat school together.\nEmma: No, my long-term memory^1 is terrible these days.\nCome to think of it, my short-term memory^2 isn’t\nthat brilliant either. And I used to have such a good\nmemory! Anyway, give me a clue^3.\nBeth: She was the one with long black hair and glasses. You always used to say that she reminded\nyou strongly of that singer you used to like.\nEmma: Oh, yes. I vaguely remember her now. She used to be friends with Jo, didn’t she?\nBeth: Yes. I’d clean forgotten^4 about her too. She ran over to me in the street and said hello. My\nmind went blank^5. I could remember her face but I’d completely forgotten her name. But\nonce we started talking, the memories came flooding back^6. My earliest memory of her is\nthat we all went to the beach with her parents one weekend when we were about 12.\nEmma: Oh yes. Now you’re stirring up memories^7 for me. I can distinctly remember being stung\nby a jellyfish in the water.\nBeth:   I can see why you wanted to blot out that memory^8!\nEmma:   I can vividly remember it now though. Actually, the whole weekend was an unforgettable\nexperience. We told ghost stories all night if I remember rightly.\nBeth: Oh yes, that’s right. Now I remember it well. It’s terrible how memories fade^9 as time\npasses, isn’t it! Mind you, I’m happy to lose some of my more painful memories of school.\nCommon mistakes\nI’ve forgotten my homework. I left it at home. NOT I’ve forgotten my homework at home.",
+        "italic_spans": [
+          "I’ve forgotten my homework. I left it at home"
+        ],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "had/got",
+          "the impression",
+          "sensitive to heat",
+          "sensitive to",
+          "sensed",
+          "light",
+          "tension",
+          "have a",
+          "sensitive skin",
+          "sensitive teeth",
+          "feeling",
+          "going numb",
+          "trust my intuition",
+          "acute",
+          "sense of smell",
+          "acute hearing",
+          "ridiculously over-sensitive",
+          "Common mistakes",
+          "sensitive person",
+          "sensible",
+          "person"
+        ],
+        "content": "Read these problem letters from a magazine and notice the collocations relating to sensing.\nWhen I first met my new boss, I had/got   For the last few weeks I’ve been much\nthe impression that he might be a   more sensitive to heat and sensitive to\ndifficult person to work for. I sensed some   light than I used to be. I’ve always had\ntension between us. Now I have a   sensitive skin and sensitive teeth but\nfeeling that he is trying to make things   this is much worse than ever before. My\ndifficult for me. I don’t know whether I   hands have also started going numb^2 if I\nshould trust my intuition^1 and hand in   get at all cold. I used to have an acute^3\nmy resignation. Or am I just being   sense of smell and acute hearing but I\nridiculously over-sensitive?   don’t any more.\nKim T.   Jan P.\nCommon mistakes\nRemember the difference between a sensitive person [a person who is easily upset] and a sensible\nperson [a person with good judgement].",
+        "italic_spans": [
+          "Kim T",
+          "Jan P"
+        ],
+        "section_id": "B",
+        "title": "Sensing"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "memory of what happened a long time ago feel confident that my instinctive feelings are correct",
+      "2": "memory of what happened recently losing all feeling ^3 acute = sharp, very good",
+      "3": "informal: tell me something more to help me",
+      "4": "informal: completely forgotten",
+      "5": "I couldn’t remember anything.",
+      "6": "lots of memories returned",
+      "7": "making old memories come back",
+      "8": "avoid remembering something unpleasant",
+      "9": "memories get less clear"
+    },
+    "not_warnings": [],
+    "special_boxes": [
+      {
+        "box_type": "Remember",
+        "section_id": "B",
+        "text": "Remember the difference between a sensitive person [a person who is easily upset] and a sensible person [a person with good judgement]."
+      }
+    ]
+  },
+  "title": "Remembering and sensing",
+  "toc_examples": [
+    "vaguely remember",
+    "blot out a memory",
+    "have a feeling"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U054",
+  "unit_number": 54
+}

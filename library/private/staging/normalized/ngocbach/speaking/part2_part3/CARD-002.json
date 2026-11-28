@@ -1,0 +1,131 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "706f842b4fdab8fe2e887d20b0a49fd19092b6b87d48cfaaf90b3ebbc32f5613",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:2",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0009"
+    },
+    "card_number": 2,
+    "cue_card_bullet_points": [
+      "How you knew your friend",
+      "How long you have known him/her",
+      "How you would choose a gift for him/her",
+      "And explain why you would choose that gift for him/her"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-09",
+        "group_title": "MUA SẮM, QUÀ TẶNG & ẨM THỰC",
+        "sample_codes": [
+          "9.1",
+          "9.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-002",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "When do people normally send gifts to others?",
+      "Is it easy to choose clothes as gifts?",
+      "Will people feel happy when receiving an expensive gift?"
+    ],
+    "prompt_questions": [
+      "Describe a gift you would like to buy for your friend"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-09 (9.1 - Tiết kiệm mua Đồng hồ/Bánh kem - Quà tặng, Tiết kiệm, Bánh)]\nI would like to talk about a time I saved money to buy a special gift for my best friend. It was her 20th birthday, and I wanted to buy her a beautiful watch and a custom-made birthday cake. As a student, I didn't have much money, so I had to save up for a whole month by not drinking milk tea and cooking at home. I bought the watch and the cake at a very nice store in the mall. The cake was very special because it was shaped like her favorite book. When I gave her the gift, she was totally surprised and happy. Seeing her smile made all my effort worthwhile. It made me feel proud that I could manage my money well to buy something valuable for a person I love.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      9,
+      10
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-002",
+    "target_vocabulary": [
+      "Surprised",
+      "Worthwhile",
+      "Proud",
+      "Valuable",
+      "Welcoming",
+      "Delicious",
+      "Impressed",
+      "Delightful"
+    ],
+    "topic": "Describe a gift you would like to buy for your friend"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "0d7c3f0a5309a7be992e9aab8546b45447401a38e4dc7ec58b81ce8ea6e75a90",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:2",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0009"
+    },
+    "card_number": 2,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-09",
+        "group_title": "MUA SẮM, QUÀ TẶNG & ẨM THỰC",
+        "sample_codes": [
+          "9.1",
+          "9.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-002",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "When do people normally send gifts to others?",
+      "Is it easy to choose clothes as gifts?",
+      "Will people feel happy when receiving an expensive gift?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      9,
+      10
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-002",
+    "target_vocabulary": [],
+    "topic": "Describe a gift you would like to buy for your friend"
+  }
+}

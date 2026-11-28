@@ -1,0 +1,18 @@
+{
+  "answer_key": {
+    "answers": {
+      "31.1": "1 define | 6 senses | 11 ambiguous\n2 terms | 7 distinguish | 12 misinterpret\n3 terminology | 8 subtle distinctions | 13 clarify\n4 transparent | 9 concise/coherent\n5 glossary | 10 coherent/concise",
+      "31.2": "1 expressed | 6 infer\n2 conveyed | 7 discourse\n3 nuances | 8 evokes\n4 denote | 9 perspective\n5 connotations | 10 comprehend",
+      "31.3": "1 mistranslated | 4 miscalculated\n2 misunderstood | 5 incoherent, misquotations\n3 unambiguous | 6 infrequently, inappropriately",
+      "EX-AVU-U031-31.1": "1 define | 6 senses | 11 ambiguous\n2 terms | 7 distinguish | 12 misinterpret\n3 terminology | 8 subtle distinctions | 13 clarify\n4 transparent | 9 concise/coherent\n5 glossary | 10 coherent/concise",
+      "EX-AVU-U031-31.2": "1 expressed | 6 infer\n2 conveyed | 7 discourse\n3 nuances | 8 evokes\n4 denote | 9 perspective\n5 connotations | 10 comprehend",
+      "EX-AVU-U031-31.3": "1 mistranslated | 4 miscalculated\n2 misunderstood | 5 incoherent, misquotations\n3 unambiguous | 6 infrequently, inappropriately"
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "unit_key": "AVU-U031"
+}

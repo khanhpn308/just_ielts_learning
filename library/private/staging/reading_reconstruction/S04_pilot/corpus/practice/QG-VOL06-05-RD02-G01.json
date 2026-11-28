@@ -1,0 +1,50 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "7b958bb9406d646336d5bf70fc0f008451b0fc55aed88ae4e0053f06980068f6",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [394]}, {\"element\": [395]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "end_question_number": 17,
+  "group_id": "QG-VOL06-05-RD02-G01",
+  "instruction_text": "Questions 14-17 Look at the following findings (Questions 14-17) and the list of researchers below.\nMatch each finding with the correct researcher A, B or C\nNB You may use any letter more than once",
+  "passage_id": "PASSAGE-VOL06-05-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Jerome Siege (hoặc là Jerome Siegel)"
+    },
+    {
+      "label": "B",
+      "text": "Clifford Sa (hoặc là Clifford Saper)"
+    },
+    {
+      "label": "C",
+      "text": "VernerBingman"
+    }
+  ],
+  "start_question_number": 14,
+  "word_limit_rule": null
+}

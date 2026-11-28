@@ -1,0 +1,59 @@
+{
+  "answer_key": {
+    "answers": {
+      "7.1": "1 made a mistake    4 make a change / (some) changes to\n2 make a decision    5 make a choice\n3 make arrangements / an arrangement    6 make a contribution",
+      "7.2": "1 do    4 do\n2 doing    5 make\n3 make    6 do",
+      "7.3": "1 do    4 make\n2 do    5 make\n3 make; do"
+    },
+    "exercises": {
+      "7.1": {
+        "annotated_answer_text": "1 made a mistake    4 make a change / (some) changes to\n2 make a decision    5 make a choice\n3 make arrangements / an arrangement    6 make a contribution",
+        "answer_text": "1 made a mistake    4 make a change / (some) changes to\n2 make a decision    5 make a choice\n3 make arrangements / an arrangement    6 make a contribution",
+        "exercise_id": "EX-ECI-INT-U007-7.1",
+        "exercise_number": "7.1",
+        "physical_pages": [
+          133
+        ],
+        "printed_pages": [
+          129
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "7.2": {
+        "annotated_answer_text": "1 do    4 do\n2 doing    5 make\n3 make    6 do",
+        "answer_text": "1 do    4 do\n2 doing    5 make\n3 make    6 do",
+        "exercise_id": "EX-ECI-INT-U007-7.2",
+        "exercise_number": "7.2",
+        "physical_pages": [
+          133
+        ],
+        "printed_pages": [
+          129
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "7.3": {
+        "annotated_answer_text": "1 do    4 make\n2 do    5 make\n3 make; do",
+        "answer_text": "1 do    4 make\n2 do    5 make\n3 make; do",
+        "exercise_id": "EX-ECI-INT-U007-7.3",
+        "exercise_number": "7.3",
+        "physical_pages": [
+          133
+        ],
+        "printed_pages": [
+          129
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U007"
+}

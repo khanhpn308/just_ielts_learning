@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "f3b67f120f3a8274ecf535266b8f69cbc3f751772c62ab9f9a32f56b61369261",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1746, 7716, 8290, 7842], \"page\": 36}, {\"box\": [1505, 1334, 8755, 9350], \"page\": 37}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-02-RD01-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL02-02-RD01",
+  "prompt_text": "What did people think could be damaged by building a stadium on Bondi Beach? READING PASSAGE 2\nYou should spend about 20 minutes on Questions 14-26, which are based on Reading Passage 2\non pages 6 and 7.\nQuestions 14 - 20\nReading Passage 2 has seven paragraphs, A-G.\nChoose the correct heading for each paragraph from the list of headings below.\nWrite the correct number, I-x, in boxes 14-20 on your answer sheet.\nList of Headings\nLevels of wealth affected by several other influences\nbesides climate\nThe failure of vaccination programmes\nThe problems experienced by small countries\nThe role of governments in creating wealth\nThe best use of financial assistance\nThe inspiration for Masters’s research\nThe advantages of cold weather to people and agriculture\nPositive correlations between climate and economy\nReflecting on the traditional view\nCrop spread in Europe and other continents\n14 Paragraph A\n15 Paragraph B\n16 Paragraph C\n17 Paragraph D\n18 Paragraph E\n19 Paragraph F\n20 Paragraph G\nTurn over >",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-02-RD-013",
+  "question_number": 13,
+  "question_type": "short-answer"
+}

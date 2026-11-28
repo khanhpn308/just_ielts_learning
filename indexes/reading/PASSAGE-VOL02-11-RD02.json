@@ -1,0 +1,76 @@
+{
+  "passage_id": "PASSAGE-VOL02-11-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL02-11-RD02.json",
+  "title": "Twin Study: Two of a kind",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL02-11-RD02-G02.json",
+      "context": "The first one that conducted research on twins is called 19 .......... He separated\ntwins into two categories: non identical and identical twins. The twin research was used\nin medical application in as early as the year of 20.............",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-019.json",
+          "question_id": "Q-VOL02-11-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-019": "SLOT-VOL02-11-RD02-019"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD02-019": {
+              "end": 70,
+              "start": 57,
+              "token": "19 .........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL02-11-RD-020.json",
+          "question_id": "Q-VOL02-11-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL02-11-RD-020": "SLOT-VOL02-11-RD02-020"
+          },
+          "blanks": {
+            "SLOT-VOL02-11-RD02-020": {
+              "end": 238,
+              "start": 223,
+              "token": "20............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "practice_slot_count": 2
+}

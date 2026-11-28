@@ -1,0 +1,1873 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U029.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Work and study",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-001",
+      "collocation_type": "verb + noun",
+      "expression": "follow your argument",
+      "grammar_pattern": "v + np",
+      "headword": "argument",
+      "index_pdf_page": 163,
+      "normalized_expression": "follow your argument",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You might want to use bullet points to help the audience follow your argument^3."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a presentation which involves the audience"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-002",
+      "collocation_type": "verb + noun",
+      "expression": "hold their attention",
+      "grammar_pattern": "v + np",
+      "headword": "attention",
+      "index_pdf_page": 163,
+      "normalized_expression": "hold their attention",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-003",
+      "collocation_type": "verb + noun",
+      "expression": "keep their attention",
+      "grammar_pattern": "v + np",
+      "headword": "attention",
+      "index_pdf_page": 163,
+      "normalized_expression": "keep their attention",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Make sure that what you say is at the right level to hold/keep their attention."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-004",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "connect with your audience",
+      "grammar_pattern": "v + prep + np",
+      "headword": "audience",
+      "index_pdf_page": 163,
+      "normalized_expression": "connect with your audience",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "An interactive presentation^3 is a good way to connect with your audience and keep them interested."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a presentation which involves the audience"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-005",
+      "collocation_type": "noun + noun / compound",
+      "expression": "body language",
+      "grammar_pattern": "n + n",
+      "headword": "body",
+      "index_pdf_page": 165,
+      "normalized_expression": "body language",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "breathe deeply",
+      "grammar_pattern": "n + n",
+      "headword": "breathe",
+      "index_pdf_page": 165,
+      "normalized_expression": "breathe deeply",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You should make eye contact with about five or six different people. (But don’t maintain eye contact with one person for too long!) • If you feel nervous, breathe deeply."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-007",
+      "collocation_type": "noun + verb",
+      "expression": "bullet points",
+      "grammar_pattern": "n + v",
+      "headword": "bullet",
+      "index_pdf_page": 165,
+      "normalized_expression": "bullet points",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "•   Introduction bullet points • Company history • New products • Questions and Answers"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You might want to use bullet points to help the audience follow your argument^3."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a presentation which involves the audience"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-008",
+      "collocation_type": "noun + noun / compound",
+      "expression": "bar chart",
+      "grammar_pattern": "n + n",
+      "headword": "chart",
+      "index_pdf_page": 166,
+      "normalized_expression": "bar chart",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "pie chart   bar chart Clear visual aids^1 are a great way to make/have an impact on your audience."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "If you are presenting numbers or data, pie charts, bar charts or graphs are oft en the clearest way to present them."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] the most important point(s)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-009",
+      "collocation_type": "noun + noun / compound",
+      "expression": "pie chart",
+      "grammar_pattern": "n + n",
+      "headword": "chart",
+      "index_pdf_page": 166,
+      "normalized_expression": "pie chart",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "pie chart   bar chart Clear visual aids^1 are a great way to make/have an impact on your audience."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "If you are presenting numbers or data, pie charts, bar charts or graphs are oft en the clearest way to present them."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] the most important point(s)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-010",
+      "collocation_type": "adjective + noun",
+      "expression": "core message",
+      "grammar_pattern": "adj + n",
+      "headword": "core",
+      "index_pdf_page": 168,
+      "normalized_expression": "core message",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Will it communicate your core message^1?"
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] the most important point(s)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-011",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "easy to read",
+      "grammar_pattern": "adj + pp",
+      "headword": "easy",
+      "index_pdf_page": 171,
+      "normalized_expression": "easy to read",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Be sure to use a clear font which is easy to read."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-012",
+      "collocation_type": "verb + noun",
+      "expression": "maintain eye contact",
+      "grammar_pattern": "v + np",
+      "headword": "eye contact",
+      "index_pdf_page": 172,
+      "normalized_expression": "maintain eye contact",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You should make eye contact with about five or six different people. (But don’t maintain eye contact with one person for too long!) • If you feel nervous, breathe deeply."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-013",
+      "collocation_type": "verb + noun",
+      "expression": "make eye contact",
+      "grammar_pattern": "v + np",
+      "headword": "eye contact",
+      "index_pdf_page": 172,
+      "normalized_expression": "make eye contact",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You should make eye contact with about five or six different people. (But don’t maintain eye contact with one person for too long!) • If you feel nervous, breathe deeply."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-014",
+      "collocation_type": "verb + noun",
+      "expression": "hand gestures",
+      "grammar_pattern": "v + np",
+      "headword": "hand",
+      "index_pdf_page": 176,
+      "normalized_expression": "hand gestures",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-015",
+      "collocation_type": "verb + noun",
+      "expression": "prepare handouts",
+      "grammar_pattern": "v + np",
+      "headword": "hand in",
+      "index_pdf_page": 176,
+      "normalized_expression": "prepare handouts",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "• If you prepare handouts, it’s better to give them out at the end so the audience focuses on you, rather than the handouts."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-016",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have an impact on",
+      "grammar_pattern": "v + np + prep",
+      "headword": "impact",
+      "index_pdf_page": 177,
+      "normalized_expression": "have an impact on",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "pie chart   bar chart Clear visual aids^1 are a great way to make/have an impact on your audience."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] the most important point(s)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-017",
+      "collocation_type": "verb + noun",
+      "expression": "make an impact",
+      "grammar_pattern": "v + np",
+      "headword": "impact",
+      "index_pdf_page": 177,
+      "normalized_expression": "make an impact",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-018",
+      "collocation_type": "noun + verb",
+      "expression": "key points",
+      "grammar_pattern": "n + v",
+      "headword": "key",
+      "index_pdf_page": 179,
+      "normalized_expression": "key points",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Think about your key points^2 for each area and try to write these in just a few words on the slide."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] the people you are focusing on"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "bring to life",
+      "grammar_pattern": "v + prep + np",
+      "headword": "life",
+      "index_pdf_page": 179,
+      "normalized_expression": "bring to life",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Using pictures or animations can help bring the presentation to life^4 and make it more memorable, but too many can be confusing and distracting."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] the way you move, stand, hold your arms etc"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-020",
+      "collocation_type": "verb + adverb",
+      "expression": "listen carefully",
+      "grammar_pattern": "v + adv",
+      "headword": "listen",
+      "index_pdf_page": 179,
+      "normalized_expression": "listen carefully",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "The best way is to listen carefully and be honest if you don’t know the answer!"
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-021",
+      "collocation_type": "verb + noun",
+      "expression": "make eye-contact",
+      "grammar_pattern": "v + np",
+      "headword": "make",
+      "index_pdf_page": 180,
+      "normalized_expression": "make eye-contact",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-022",
+      "collocation_type": "adjective + noun",
+      "expression": "effective presentation",
+      "grammar_pattern": "adj + n",
+      "headword": "presentation",
+      "index_pdf_page": 184,
+      "normalized_expression": "effective presentation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Using PowerPoint® slides or other presentation software can create a very effective presentation."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-023",
+      "collocation_type": "adjective + noun",
+      "expression": "interactive presentation",
+      "grammar_pattern": "adj + n",
+      "headword": "presentation",
+      "index_pdf_page": 184,
+      "normalized_expression": "interactive presentation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "An interactive presentation^3 is a good way to connect with your audience and keep them interested."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] a presentation which involves the audience"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-024",
+      "collocation_type": "verb + noun",
+      "expression": "prepare a presentation",
+      "grammar_pattern": "v + np",
+      "headword": "presentation",
+      "index_pdf_page": 184,
+      "normalized_expression": "prepare a presentation",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-025",
+      "collocation_type": "noun + noun / compound",
+      "expression": "presentation software",
+      "grammar_pattern": "n + n",
+      "headword": "presentation",
+      "index_pdf_page": 184,
+      "normalized_expression": "presentation software",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "Using PowerPoint® slides or other presentation software can create a very effective presentation."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-026",
+      "collocation_type": "adjective + noun",
+      "expression": "public speaking",
+      "grammar_pattern": "adj + n",
+      "headword": "public",
+      "index_pdf_page": 185,
+      "normalized_expression": "public speaking",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "• Even people who are used to public speaking can feel nervous about dealing with questions after a presentation."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-027",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "deal with questions",
+      "grammar_pattern": "v + prep + np",
+      "headword": "question",
+      "index_pdf_page": 185,
+      "normalized_expression": "deal with questions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "• Even people who are used to public speaking can feel nervous about dealing with questions after a presentation."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-028",
+      "collocation_type": "verb + adjective",
+      "expression": "keep simple",
+      "grammar_pattern": "v + adj",
+      "headword": "simple",
+      "index_pdf_page": 188,
+      "normalized_expression": "keep simple",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "You should keep slides simple with just a few words or images on each one."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-029",
+      "collocation_type": "verb + adverb",
+      "expression": "speak clearly",
+      "grammar_pattern": "v + adv",
+      "headword": "speak",
+      "index_pdf_page": 189,
+      "normalized_expression": "speak clearly",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "This will also help you to speak clearly."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-030",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "stand up straight",
+      "grammar_pattern": "v + prep + np",
+      "headword": "stand",
+      "index_pdf_page": 189,
+      "normalized_expression": "stand up straight",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-031",
+      "collocation_type": "verb + noun",
+      "expression": "target audience",
+      "grammar_pattern": "v + np",
+      "headword": "target",
+      "index_pdf_page": 191,
+      "normalized_expression": "target audience",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "• Consider the target audience^2."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] the people you are focusing on"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-032",
+      "collocation_type": "noun + of + noun",
+      "expression": "tone of someone’s voice",
+      "grammar_pattern": "n + of + n",
+      "headword": "tone",
+      "index_pdf_page": 192,
+      "normalized_expression": "tone of someone’s voice",
+      "original_examples": [],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U029-033",
+      "collocation_type": "adjective + noun",
+      "expression": "visual aids",
+      "grammar_pattern": "adj + n",
+      "headword": "visual",
+      "index_pdf_page": 193,
+      "normalized_expression": "visual aids",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "b   Visual aids"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 66,
+          "printed_page": 62,
+          "section_id": "A",
+          "text": "pie chart   bar chart Clear visual aids^1 are a great way to make/have an impact on your audience."
+        }
+      ],
+      "physical_page": 66,
+      "printed_page": 62,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] the most important point(s)"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U029",
+      "unit_number": 29,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U029-29.1",
+        "exercise_number": "29.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 67,
+        "prerequisite_confidence": "high",
+        "printed_page": 63,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U029-004",
+          "COL-ECI-INT-U029-005",
+          "COL-ECI-INT-U029-012",
+          "COL-ECI-INT-U029-013",
+          "COL-ECI-INT-U029-016",
+          "COL-ECI-INT-U029-017",
+          "COL-ECI-INT-U029-020",
+          "COL-ECI-INT-U029-023",
+          "COL-ECI-INT-U029-026",
+          "COL-ECI-INT-U029-027"
+        ],
+        "required_expressions": [
+          "connect with your audience",
+          "body language",
+          "maintain eye contact",
+          "make eye contact",
+          "have an impact on",
+          "make an impact",
+          "listen carefully",
+          "interactive presentation",
+          "public speaking",
+          "deal with questions"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U029-004",
+            "evidence_source": "prompt",
+            "expression": "connect with your audience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-005",
+            "evidence_source": "prompt",
+            "expression": "body language",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-012",
+            "evidence_source": "prompt",
+            "expression": "maintain eye contact",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-013",
+            "evidence_source": "prompt",
+            "expression": "make eye contact",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-016",
+            "evidence_source": "prompt",
+            "expression": "have an impact on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-017",
+            "evidence_source": "prompt",
+            "expression": "make an impact",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-020",
+            "evidence_source": "prompt",
+            "expression": "listen carefully",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-023",
+            "evidence_source": "prompt",
+            "expression": "interactive presentation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-026",
+            "evidence_source": "prompt",
+            "expression": "public speaking",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-027",
+            "evidence_source": "prompt",
+            "expression": "deal with questions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U029"
+      },
+      "annotated_content": "1 Nick is quite a shy person, so maintaining eye   a) with questions at the end of the presentation.\n2 It’s important to be aware of your body   b) carefully to one of the questions.\n3 Rosie knows how to hold   c) contact will be difficult for him.\n4 I read somewhere that Americans fear public   d) with the audience. He needs to make his\n5 A lot of people are worried about dealing   presentations more interactive.\n6 The first time I gave a presentation, I was so   e) language. It can have a big impact.\nnervous I didn’t listen   f) speaking more than death. That’s crazy!\n7 Scott is very well-respected in his field, but he   g) the audience’s attention by asking questions.\ndoesn’t really connect",
+      "content": "1 Nick is quite a shy person, so maintaining eye   a) with questions at the end of the presentation.\n2 It’s important to be aware of your body   b) carefully to one of the questions.\n3 Rosie knows how to hold   c) contact will be difficult for him.\n4 I read somewhere that Americans fear public   d) with the audience. He needs to make his\n5 A lot of people are worried about dealing   presentations more interactive.\n6 The first time I gave a presentation, I was so   e) language. It can have a big impact.\nnervous I didn’t listen   f) speaking more than death. That’s crazy!\n7 Scott is very well-respected in his field, but he   g) the audience’s attention by asking questions.\ndoesn’t really connect",
+      "exercise_id": "EX-ECI-INT-U029-29.1",
+      "exercise_number": "29.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Match the beginning of each sentence on the left with its ending on the right.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 67,
+      "printed_page": 63,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U029"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U029-29.2",
+        "exercise_number": "29.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 67,
+        "prerequisite_confidence": "high",
+        "printed_page": 63,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U029-001",
+          "COL-ECI-INT-U029-008",
+          "COL-ECI-INT-U029-009",
+          "COL-ECI-INT-U029-011",
+          "COL-ECI-INT-U029-016",
+          "COL-ECI-INT-U029-017",
+          "COL-ECI-INT-U029-018",
+          "COL-ECI-INT-U029-019",
+          "COL-ECI-INT-U029-028"
+        ],
+        "required_expressions": [
+          "follow your argument",
+          "bar chart",
+          "pie chart",
+          "easy to read",
+          "have an impact on",
+          "make an impact",
+          "key points",
+          "bring to life",
+          "keep simple"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U029-001",
+            "evidence_source": "answer_key",
+            "expression": "follow your argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-008",
+            "evidence_source": "answer_key",
+            "expression": "bar chart",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-009",
+            "evidence_source": "answer_key",
+            "expression": "pie chart",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-011",
+            "evidence_source": "answer_key",
+            "expression": "easy to read",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-016",
+            "evidence_source": "answer_key",
+            "expression": "have an impact on",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-017",
+            "evidence_source": "answer_key",
+            "expression": "make an impact",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-018",
+            "evidence_source": "answer_key",
+            "expression": "key points",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-019",
+            "evidence_source": "answer_key",
+            "expression": "bring to life",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-028",
+            "evidence_source": "answer_key",
+            "expression": "keep simple",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U029"
+      },
+      "annotated_content": "Do you want to give great presentations which give an impact on the audience? Firstly,\nmake sure that your slides are easy to watch. Don’t use an unusual or small font. Also,\ndon’t have too much text on each slide. Keep them simply so people can take your\nargument. Use pictures or examples to carry your ideas to life. You can also use cake\ncharts or bar tables to show figures or data more clearly. Finally, repeat your big points\nseveral times to make sure the audience has understood your message.",
+      "content": "Do you want to give great presentations which give an impact on the audience? Firstly,\nmake sure that your slides are easy to watch. Don’t use an unusual or small font. Also,\ndon’t have too much text on each slide. Keep them simply so people can take your\nargument. Use pictures or examples to carry your ideas to life. You can also use cake\ncharts or bar tables to show figures or data more clearly. Finally, repeat your big points\nseveral times to make sure the audience has understood your message.",
+      "exercise_id": "EX-ECI-INT-U029-29.2",
+      "exercise_number": "29.2",
+      "hidden_key": true,
+      "instructions": "Look at B. Correct the eight collocation errors in this text about presentations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 67,
+      "printed_page": 63,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U029"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U029-29.3",
+        "exercise_number": "29.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 67,
+        "prerequisite_confidence": "high",
+        "printed_page": 63,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U029-007",
+          "COL-ECI-INT-U029-010",
+          "COL-ECI-INT-U029-015",
+          "COL-ECI-INT-U029-022",
+          "COL-ECI-INT-U029-023",
+          "COL-ECI-INT-U029-028",
+          "COL-ECI-INT-U029-033"
+        ],
+        "required_expressions": [
+          "bullet points",
+          "core message",
+          "prepare handouts",
+          "effective presentation",
+          "interactive presentation",
+          "keep simple",
+          "visual aids"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U029-007",
+            "evidence_source": "prompt",
+            "expression": "bullet points",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-010",
+            "evidence_source": "prompt",
+            "expression": "core message",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-015",
+            "evidence_source": "prompt",
+            "expression": "prepare handouts",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-022",
+            "evidence_source": "prompt",
+            "expression": "effective presentation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-023",
+            "evidence_source": "prompt",
+            "expression": "interactive presentation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-028",
+            "evidence_source": "prompt",
+            "expression": "keep simple",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-033",
+            "evidence_source": "prompt",
+            "expression": "visual aids",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U029"
+      },
+      "annotated_content": "Rory made us all answer questions and get involved in his presentation – it was great!\nIsabel repeated the main point at least three times, but at least we all remembered it!\nJason’s sales presentation was really successful – we all wanted to buy his products.\nAmelia used lots of slides with pictures and even some short video clips.\nJohn gave us all a printed copy of the main points from the presentation at the end.\nFiona’s slides only had three or four short bullet points on them.\n1 Who had prepared handouts?...................................   4 Who kept their slides simple?...................................\n2 Who gave an interactive presentation?   5 Who gave an effective presentation?\n...................................   ...................................\n3 Who used a lot of visual aids?...................................   6 Who had a clear core message?...................................",
+      "content": "Rory made us all answer questions and get involved in his presentation – it was great!\nIsabel repeated the main point at least three times, but at least we all remembered it!\nJason’s sales presentation was really successful – we all wanted to buy his products.\nAmelia used lots of slides with pictures and even some short video clips.\nJohn gave us all a printed copy of the main points from the presentation at the end.\nFiona’s slides only had three or four short bullet points on them.\n1 Who had prepared handouts?...................................   4 Who kept their slides simple? ...................................\n2 Who gave an interactive presentation?   5 Who gave an effective presentation?\n...................................   ...................................\n3 Who used a lot of visual aids? ...................................   6 Who had a clear core message? ...................................",
+      "exercise_id": "EX-ECI-INT-U029-29.3",
+      "exercise_number": "29.3",
+      "hidden_key": true,
+      "instructions": "Read these remarks by different people. Then answer the questions.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 67,
+      "printed_page": 63,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U029"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U029-29.4",
+        "exercise_number": "29.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 67,
+        "prerequisite_confidence": "high",
+        "printed_page": 63,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U029-006",
+          "COL-ECI-INT-U029-014",
+          "COL-ECI-INT-U029-024",
+          "COL-ECI-INT-U029-029",
+          "COL-ECI-INT-U029-031"
+        ],
+        "required_expressions": [
+          "breathe deeply",
+          "hand gestures",
+          "prepare a presentation",
+          "speak clearly",
+          "target audience"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U029-006",
+            "evidence_source": "answer_key",
+            "expression": "breathe deeply",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-014",
+            "evidence_source": "answer_key",
+            "expression": "hand gestures",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-024",
+            "evidence_source": "answer_key",
+            "expression": "prepare a presentation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-029",
+            "evidence_source": "answer_key",
+            "expression": "speak clearly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-031",
+            "evidence_source": "answer_key",
+            "expression": "target audience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U029"
+      },
+      "annotated_content": "prepare   target   clearly   gestures\ntone of   hand   audience   deeply\nbreathe   speak   voice   a presentation",
+      "content": "prepare   target   clearly   gestures\ntone of   hand   audience   deeply\nbreathe   speak   voice   a presentation",
+      "exercise_id": "EX-ECI-INT-U029-29.4",
+      "exercise_number": "29.4",
+      "hidden_key": true,
+      "instructions": "Match the words in the box on the left with the words they collocate with on the right.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 67,
+      "printed_page": 63,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U029"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U029-29.5",
+        "exercise_number": "29.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 67,
+        "prerequisite_confidence": "high",
+        "printed_page": 63,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U029-006",
+          "COL-ECI-INT-U029-014",
+          "COL-ECI-INT-U029-024",
+          "COL-ECI-INT-U029-028",
+          "COL-ECI-INT-U029-029",
+          "COL-ECI-INT-U029-031"
+        ],
+        "required_expressions": [
+          "breathe deeply",
+          "hand gestures",
+          "prepare a presentation",
+          "keep simple",
+          "speak clearly",
+          "target audience"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U029-006",
+            "evidence_source": "answer_key",
+            "expression": "breathe deeply",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-014",
+            "evidence_source": "answer_key",
+            "expression": "hand gestures",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-024",
+            "evidence_source": "answer_key",
+            "expression": "prepare a presentation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-028",
+            "evidence_source": "prompt",
+            "expression": "keep simple",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-029",
+            "evidence_source": "answer_key",
+            "expression": "speak clearly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U029-031",
+            "evidence_source": "answer_key",
+            "expression": "target audience",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U029"
+      },
+      "annotated_content": "1 Unfortunately, the speaker used lots of big.............................................., which was really distracting.\n2 Try to vary your............................................... Don’t speak on the same level all the time as it can be boring.\n3 The professor was very knowledgeable about her subject but she used a lot of technical terms\nwhich the.............................................. of university students were unlikely to understand.\n4 If I feel nervous before giving a presentation, I try to.............................................. as it helps me relax.\n5 I don’t have time to go out tonight. I’ve got to.............................................. for a big meeting tomorrow.\n6 You don’t need to be a native speaker to give a good presentation in English. You just need to\n.............................................. and keep it simple.",
+      "content": "1 Unfortunately, the speaker used lots of big .............................................., which was really distracting.\n2 Try to vary your ............................................... Don’t speak on the same level all the time as it can be boring.\n3 The professor was very knowledgeable about her subject but she used a lot of technical terms\nwhich the .............................................. of university students were unlikely to understand.\n4 If I feel nervous before giving a presentation, I try to .............................................. as it helps me relax.\n5 I don’t have time to go out tonight. I’ve got to .............................................. for a big meeting tomorrow.\n6 You don’t need to be a native speaker to give a good presentation in English. You just need to\n.............................................. and keep it simple.",
+      "exercise_id": "EX-ECI-INT-U029-29.5",
+      "exercise_number": "29.5",
+      "hidden_key": true,
+      "instructions": "Complete these sentences using the collocations from exercise 29.4 to fill the gaps.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 67,
+      "printed_page": 63,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U029"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    66,
+    67
+  ],
+  "printed_pages": [
+    62,
+    63
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "the most important point(s)",
+      "2": "the people you are focusing on",
+      "3": "a presentation which involves the audience",
+      "4": "the way you move, stand, hold your arms etc",
+      "5": "keep your back straight and your shoulders back",
+      "6": "a movement of your hands",
+      "7": "the sound and volume of your voice"
+    },
+    "raw_text": "A  Giving a presentation\nHOW TO GIVE GREAT PRESENTATIONS   TIMING STRUCTURE SLIDES TOP TIPS\nHere are our top tips:\n• Prepare your presentation carefully. Is the structure easy to follow? Will it\ncommunicate your core message^1?\n• Consider the target audience^2. Make sure that what you say is at the right level\nto hold/keep their attention. An interactive presentation^3 is a good way to\nconnect with your audience and keep them interested.\n• Don’t forget that body language4 is really important too. Try to stand (or sit)\nup straight5 as you talk. You might want to use a few hand gestures6 to help\nemphasise your point.\n• Look at the audience. You should make eye contact with about five or six different\npeople. (But don’t maintain eye contact with one person for too long!)\n• If you feel nervous, breathe deeply. This will also help you to speak clearly.\nYour tone of voice7 is important and you will be easier to understand if you\nsound calm.\n• Even people who are used to public speaking can feel nervous about dealing\nwith questions after a presentation. The best way is to listen carefully and be\nhonest if you don’t know the answer!\n• If you prepare handouts, it’s better to give them out at the end so the audience\nfocuses on you, rather than the handouts.\nb   Visual aids\n•   Introduction\nbullet points\n• Company history\n• New products\n• Questions and Answers\npie chart   bar chart\nClear visual aids^1 are a great way to make/have an impact on your audience. Using PowerPoint®\nslides or other presentation software can create a very effective presentation.\nYou should keep slides simple with just a few words or images on each one. Be sure to use a clear\nfont which is easy to read.\nThink about your key points^2 for each area and try to write these in just a few words on the slide. You\nmight want to use bullet points to help the audience follow your argument^3.\nIf you are presenting numbers or data, pie charts, bar charts or graphs are oft en the clearest way to\npresent them.\nUsing pictures or animations can help bring the presentation to life^4 and make it more memorable,\nbut too many can be confusing and distracting.\n^1 pictures, charts, films etc\n^2 main points (We can also talk about key issues, key areas, key elements and key questions.)\n^3 understand your reasons or explanation\n^4 make more interesting and lively\n\nFootnotes:\n^1 the most important point(s)\n^2 the people you are focusing on\n^3 a presentation which involves the audience\n^4 the way you move, stand, hold your arms etc\n^5 keep your back straight and your shoulders back\n^6 a movement of your hands\n^7 the sound and volume of your voice",
+    "sections": [
+      {
+        "bold_spans": [
+          "Here are our top tips",
+          "Visual aids",
+          "visual aids",
+          "make",
+          "have an impact",
+          "PowerPoint",
+          "slides",
+          "presentation software",
+          "effective presentation",
+          "keep",
+          "simple",
+          "easy to read",
+          "key points",
+          "bullet points",
+          "follow",
+          "argument",
+          "pie charts",
+          "bar charts",
+          "bring",
+          "to life"
+        ],
+        "content": "HOW TO GIVE GREAT PRESENTATIONS   TIMING STRUCTURE SLIDES TOP TIPS\nHere are our top tips:\n• Prepare your presentation carefully. Is the structure easy to follow? Will it\ncommunicate your core message^1?\n• Consider the target audience^2. Make sure that what you say is at the right level\nto hold/keep their attention. An interactive presentation^3 is a good way to\nconnect with your audience and keep them interested.\n• Don’t forget that body language4 is really important too. Try to stand (or sit)\nup straight5 as you talk. You might want to use a few hand gestures6 to help\nemphasise your point.\n• Look at the audience. You should make eye contact with about five or six different\npeople. (But don’t maintain eye contact with one person for too long!)\n• If you feel nervous, breathe deeply. This will also help you to speak clearly.\nYour tone of voice7 is important and you will be easier to understand if you\nsound calm.\n• Even people who are used to public speaking can feel nervous about dealing\nwith questions after a presentation. The best way is to listen carefully and be\nhonest if you don’t know the answer!\n• If you prepare handouts, it’s better to give them out at the end so the audience\nfocuses on you, rather than the handouts.\nb   Visual aids\n•   Introduction\nbullet points\n• Company history\n• New products\n• Questions and Answers\npie chart   bar chart\nClear visual aids^1 are a great way to make/have an impact on your audience. Using PowerPoint®\nslides or other presentation software can create a very effective presentation.\nYou should keep slides simple with just a few words or images on each one. Be sure to use a clear\nfont which is easy to read.\nThink about your key points^2 for each area and try to write these in just a few words on the slide. You\nmight want to use bullet points to help the audience follow your argument^3.\nIf you are presenting numbers or data, pie charts, bar charts or graphs are oft en the clearest way to\npresent them.\nUsing pictures or animations can help bring the presentation to life^4 and make it more memorable,\nbut too many can be confusing and distracting.\n^1 pictures, charts, films etc\n^2 main points (We can also talk about key issues, key areas, key elements and key questions.)\n^3 understand your reasons or explanation\n^4 make more interesting and lively",
+        "italic_spans": [
+          "key issues",
+          "key areas",
+          "key elements",
+          "key questions"
+        ],
+        "section_id": "A",
+        "title": "Giving a presentation"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "the most important point(s)",
+      "2": "the people you are focusing on",
+      "3": "a presentation which involves the audience",
+      "4": "the way you move, stand, hold your arms etc",
+      "5": "keep your back straight and your shoulders back",
+      "6": "a movement of your hands",
+      "7": "the sound and volume of your voice"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Presentations",
+  "toc_examples": [
+    "target audience",
+    "prepare handouts",
+    "public speaking"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U029",
+  "unit_number": 29
+}

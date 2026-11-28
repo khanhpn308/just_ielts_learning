@@ -1,0 +1,268 @@
+{
+  "passage_id": "PASSAGE-VOL07-13-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-13-RD02.json",
+  "title": "From princes to paupers: how Goya's portraits tell the story of Spain",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-13-RD02-G01.json",
+      "context": "A B C D E F G",
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-014.json",
+          "question_id": "Q-VOL07-13-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-014": "REF-PASSAGE-VOL07-13-RD02-SLOT-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-015.json",
+          "question_id": "Q-VOL07-13-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-015": "REF-PASSAGE-VOL07-13-RD02-SLOT-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-016.json",
+          "question_id": "Q-VOL07-13-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-016": "REF-PASSAGE-VOL07-13-RD02-SLOT-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-017.json",
+          "question_id": "Q-VOL07-13-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-017": "REF-PASSAGE-VOL07-13-RD02-SLOT-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-018.json",
+          "question_id": "Q-VOL07-13-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-018": "REF-PASSAGE-VOL07-13-RD02-SLOT-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-13-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 2,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-019.json",
+          "question_id": "Q-VOL07-13-RD-019",
+          "numbers": [
+            19,
+            20
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-019": "REF-PASSAGE-VOL07-13-RD02-SLOT-019",
+            "Q-VOL07-13-RD-020": "REF-PASSAGE-VOL07-13-RD02-SLOT-020"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-13-RD02-G03.json",
+      "context": null,
+      "required_answer_count": 2,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-021.json",
+          "question_id": "Q-VOL07-13-RD-021",
+          "numbers": [
+            21,
+            22
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-021": "REF-PASSAGE-VOL07-13-RD02-SLOT-021",
+            "Q-VOL07-13-RD-022": "REF-PASSAGE-VOL07-13-RD02-SLOT-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-13-RD02-G04.json",
+      "context": "Goya's Artistic Duality\nFrancisco Goya, in embracing the simplicity and truth in his art, masterfully\nnavigated the delicate balance between idealism and reality. Among the many\nroyal portraits of his career, his most significant 23……….. was from Charles\nIV, in which he abandoned conventional majesty to faithfully reveal the\nmonarch, whose depiction was later likened to a 24………. . His subsequent\nroyal paintings, including the 1815 unflattering portrait of Ferdinand VII, show\nthat he was able to depict truth without jeopardizing his position.\nHowever, Goya's private portraiture revealed a different narrative, as\nexemplified by his 1820 double portrait with Dr. Arrieta, in which an ailing\nGoya is seen in the care of the good 25…………. . It serves as a testament to\nGoya's pinnacle ability to portray humanity in both its finest and darkest moments, all while refraining from passing judgment; in the latter scenario,\nindividuals may have to be dependent on the 26…………. of their fellow men",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-023.json",
+          "question_id": "Q-VOL07-13-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-023": "REF-PASSAGE-VOL07-13-RD02-SLOT-023"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-13-RD02-SLOT-023": {
+              "end": 237,
+              "start": 230,
+              "token": "23……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-024.json",
+          "question_id": "Q-VOL07-13-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-024": "REF-PASSAGE-VOL07-13-RD02-SLOT-024"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-13-RD02-SLOT-024": {
+              "end": 381,
+              "start": 375,
+              "token": "24………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-025.json",
+          "question_id": "Q-VOL07-13-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-025": "REF-PASSAGE-VOL07-13-RD02-SLOT-025"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-13-RD02-SLOT-025": {
+              "end": 740,
+              "start": 733,
+              "token": "25…………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-13-RD-026.json",
+          "question_id": "Q-VOL07-13-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL07-13-RD-026": "REF-PASSAGE-VOL07-13-RD02-SLOT-026"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-13-RD02-SLOT-026": {
+              "end": 974,
+              "start": 967,
+              "token": "26…………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

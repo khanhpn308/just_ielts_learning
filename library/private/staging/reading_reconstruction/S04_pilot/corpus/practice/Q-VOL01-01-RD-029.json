@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "7b572e497797d759a2ecddba1b61e5c6b4d8b0bbcbee1f1dbb086e2f8ef8b607",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1431, 4732, 9027, 4870], \"page\": 17}]",
+    "relative_path": "private/raw/VOL 1/TEST 1/Test_1.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e5b05150afe",
+    "source_legacy_id": "SRC-011",
+    "source_sha256": "d20a5d7fdb7772b19141f2536d7b32f9e6e49f84e874bf47fe65e6044690fc00",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-01-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "Changes may occur in the brain following violin practice.",
+    "B": "Left-handed violinists have a different brain structure from other people.",
+    "C": "A violinist’s hand size is not due to practice but to genetic factors.",
+    "D": "Violinists are born with brains that have a particular structure"
+  },
+  "passage_id": "PASSAGE-VOL01-01-RD03",
+  "prompt_text": "29 According to the writer, what has been established by studies of violin players?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-01-RD-029",
+  "question_number": 29,
+  "question_type": "multiple-choice-single"
+}

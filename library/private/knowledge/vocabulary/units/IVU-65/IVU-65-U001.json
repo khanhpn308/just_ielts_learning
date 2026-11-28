@@ -1,0 +1,692 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/IVU-65/IVU-65-U001.json",
+    "physical_pages": [
+      135
+    ],
+    "printed_pages": [
+      132
+    ],
+    "status": "extracted_ocr_key",
+    "verification_status": "extracted_ocr_key"
+  },
+  "answer_key_file": "library/private/knowledge/vocabulary/unit_keys/IVU-65/IVU-65-U001.json",
+  "audio_available": false,
+  "audio_dependency_note": "Audio files are missing from the selected source; use recording scripts when present.",
+  "audio_required": true,
+  "audio_track_refs": [
+    "Test Practice Track 1"
+  ],
+  "exercise_pages": [
+    13,
+    14
+  ],
+  "exercises": [
+    {
+      "adjudication_notes": "Personal adjective selection describing yourself.",
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "| Look at the following adjectives and decide if any of them apply to you.\n\ntalkative eccentric erful indecisive clumsy.",
+      "exercise_id": "EX-IVU-65-U001-1.1",
+      "exercise_number": "1.1",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "",
+      "key_adjudication_status": "PERSONAL_RESPONSE_EXERCISE",
+      "key_availability": "personal_opinions_no_textbook_key",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "2 (02) Now listen to three people. Decide who they are talking about and choose adjectives from\n1.1 to describe that person. Then complete the sentences.\n\n1. Speaker 1 is describing his , who sounds\n2 Speaker 2 is describing her , who sounds. but\n3 Speaker 3 is describing his , who sounds",
+      "exercise_id": "EX-IVU-65-U001-1.2",
+      "exercise_number": "1.2",
+      "exercise_type": "listening_completion",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "2",
+          "prompt": "(02) Now listen to three people. Decide who they are talking about and choose adjectives from"
+        },
+        {
+          "item_number": "2",
+          "prompt": "Speaker 2 is describing her , who sounds. but"
+        },
+        {
+          "item_number": "3",
+          "prompt": "Speaker 3 is describing his , who sounds"
+        }
+      ],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Write the adjectives in the box in the correct part of the table.\n\nanxious apprehensive assertive Positive qualities Negative qualities\ncharming cheerful clumsy: cynical\n\negotistical gullible — self-confident\nself-conscious sensible tactful well-liked",
+      "exercise_id": "EX-IVU-65-U001-1.3",
+      "exercise_number": "1.3",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "Some adjectives which describe\ncharacter use the prefixes self-\n\nand well-. Choose between self- and\nwell- for each of the following adjectives\nand write the new adjectives below.\n\nabsorbed adjusted assured behaved bred broughtup centred confident congratulatory\ndeprecating dressed educated important informed mannered reliant rounded\n\nself-.\nwell-.",
+      "exercise_id": "EX-IVU-65-U001-1.4",
+      "exercise_number": "1.4",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "The following adjectives describe positive qualities. Add\nprefixes to make them negative.\n\nconsiderate sensitive decisive patient reliable\n\nco",
+      "exercise_id": "EX-IVU-65-U001-1.5",
+      "exercise_number": "1.5",
+      "exercise_type": "vocabulary_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        11
+      ],
+      "printed_pages": [
+        8
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "adjudication_notes": "Personal mind map speaking preparation (audio-paired).",
+      "audio_required": true,
+      "audio_track_refs": [],
+      "content": "A student has filled in this mind map. Make a mind map\nabout yourself. Use it to practise talking about yourself for\n\none to two minutes.\n\nI'd describe myself\nas a pretty well-\nrounded person,\nreally, because ...\n\nSome people think\nI'm a little bit too\nclumsy. I'm always\ndropping things so ...\n\n| wish | was more\n\nI wish | was\nCubcueels aa less sensitive\nraving to speak in about...\n\npublic and ...\n\nComplete the sentences with the singular or plural form\n\nof personality, character or characteristic.\n\nShe's always the life and soul of the party because she has such\n\na bubbly\nDedication, commitment and knowledge are\nall_______ ofa good teacher.\n\nI don't believe he said that; it would be really\nout of __\n\n| didn’t get along with my business partner because\nSup iclatied,\n\nChildren may display\n\nAt times | can be\n\nless than patient,\n\nespecially when\nsomeone...\n\nI'm glad I'm not\nthat unreliable. |\nget really irritated\nby people who ...\n\nof either of their parents.\n\nHuman nature 1\n\nVocabulary note\n\nIf you are a visual learner, making\na mind map can help you to turn\n\na list of vocabulary into a single\nimage which you are more likely to\nremember.\n\nVocabulary note\n\nThe words personality and character\nare very close in meaning but they\n\n. are not always used in the same way.\nPersonality = the way you behave,\nfeel and think, especially socially.\nCharacter = a combination of qualities\nwhich make someone different from\nother people.\nCharacteristic = things that are typical\nor noticeable about a person or thing\n(it can be a noun or an adjective).\n\n=> In Part 2 of the IELTS Speaking test, you have to talk on a given topic for up to two minutes. You have\n\n‘one minute to think about what you are going to say, and you can make notes if you wish. For this\ntask, use the language and ideas in your mind map to help you. Make a recording of yourself\n\nif possible.\n\nDescribe a friend you have known for a long time.\n\nYou should say:\n\ne how long you have known each other\n\nwhere and how you met this friend\n\ne how you are similar to and different from\nthis friend\n\nand say what you like doing together.\n\nUse your notes and the bullets in\nthe question to help you keep going.\nAfter Part 2 of the Speaking test, you\nmay be asked one or two rounding-\noff questions, e.g. Do you still see\n\nthis person? or Do you often make new\nfriends?\n\nListen to your recording and check there is no hesitation in the middle of sentences and that your\npronunciation is clear. Check the range of vocabulary in your answer and make sure there is not too\n\nmuch repetition.\n1 Human nature",
+      "exercise_id": "EX-IVU-65-U001-2.1",
+      "exercise_number": "2.1",
+      "exercise_type": "gap_fill",
+      "has_textbook_key": false,
+      "hidden_key": true,
+      "instructions": "",
+      "key_adjudication_status": "PERSONAL_RESPONSE_EXERCISE",
+      "key_availability": "personal_opinions_no_textbook_key",
+      "physical_pages": [
+        12,
+        13
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "Human nature"
+        }
+      ],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": "FALSE or NOT GIVEN? Before you answer the questions, iP\nhighlight or underline the part of the passage you think will There are no tricks involved in True/\n\ngive you your answer. False / Not given questions. You\n\n. . need to read the information in\n1 The ANU study found that young people in Canberra confuse being the passage carefully, then decide\n\nwell-liked with being popular. if the statements are correct (True),\n2 The ANU study showed that most young people in Canberra wish incorrect (False), or whether you\nthey were popular. cannot check because there is not\n° enough information about this\n3 According to Ms Hawke, popular students may look down on other (Not given).\nstudents.\n\n4 According to Ms Hawke, popular students can prevent others from learning.\n\nAccording to Ms Hawke, students who are well-liked tend to mix\nwith others who are well-liked.\n\n6 Being well-liked tells us more about someone's true character than being popular.\n7 There is often one popular student in a year group who is thought to have more power than the others.\n\nWould you prefer to be ‘popular’ or ‘well-liked’? A new study from The Australian National University\n(ANU) has shown that for Canberra's young people, being well-liked is much more desirable than being\npopular, and being popular does not always mean you're well-liked. The study by Stephanie Hawke, a PhD\ncandidate in clinical psychology at ANU, looked at nearly 200 Year 9 and Year 11 students from across\nCanberra. It found that adolescents saw being popular and being well-liked as two very different things, and\nthat young people may not see popularity as a desirable trait.\n\n‘The research has been released as part of National Psychology Week. It is the first Australian study to address\nthe issue of popularity and what it means to young people. ‘Both boys and girls agreed that many popular\nteenagers are disliked by the year group as a whole,’ said Ms Hawke. “This can be for several reasons such as\nbullying, having an attitude of superiority and disrupting the classroom. Those students who are described\nas being both popular and well-liked manage to balance their high social status with positive qualities such\nas being kind and friendly.’\n\nThe study also found that there was a complicated relationship between both individual and group\npopularity, and how these were perceived by students. ‘One interesting finding is that popular students are\nlikely to belong to popular groups. This was contrasted with well-liked students, who were much less likely\nto belong to groups of well-liked peers,’ said Ms Hawke. ‘It seems that being popular is about the group\nthat you fit into, whereas being well-liked is about the individual person's inherent characteristics. Almost\nall of the students interviewed said that they would prefer to be known as well-liked, as opposed to popular,\nbecause this is a reflection of who they are as a person.’ She added that the results indicate that ‘popular’\nstudents are not idealised in the way that popular culture sometimes portrays, and that once other students\nare aware that many ‘popular’ students are not liked by others in the year group, it is possible that they will\nlose the power they are perceived to have.",
+      "exercise_id": "EX-IVU-65-U001-3.1",
+      "exercise_number": "3.1",
+      "exercise_type": "reading_true_false_not_given",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "Read the passage below. Are the following statements TRUE, ? Test",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [
+        {
+          "item_number": "1",
+          "prompt": "The ANU study found that young people in Canberra confuse being the passage carefully, then decide"
+        },
+        {
+          "item_number": "2",
+          "prompt": "The ANU study showed that most young people in Canberra wish incorrect (False), or whether you"
+        },
+        {
+          "item_number": "3",
+          "prompt": "According to Ms Hawke, popular students may look down on other (Not given)."
+        },
+        {
+          "item_number": "4",
+          "prompt": "According to Ms Hawke, popular students can prevent others from learning."
+        },
+        {
+          "item_number": "6",
+          "prompt": "Being well-liked tells us more about someone's true character than being popular."
+        },
+        {
+          "item_number": "7",
+          "prompt": "There is often one popular student in a year group who is thought to have more power than the others."
+        }
+      ],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": false,
+      "audio_track_refs": [],
+      "content": ")E)P) PARAPHRASE Now find words or phrases in the passage with a similar meaning to the words in\nitalics in 3.1.",
+      "exercise_id": "EX-IVU-65-U001-3.2",
+      "exercise_number": "3.2",
+      "exercise_type": "paraphrase_practice",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        13
+      ],
+      "printed_pages": [
+        10
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    },
+    {
+      "audio_required": true,
+      "audio_track_refs": [
+        "Test Practice Track 1"
+      ],
+      "content": "Human nature 1\n\n{E9 Test Practice Track 1\n\nRemember that although the\nQuestions 1-10 information on the question paper\n\nwill paraphrase the information that\nComplete the notes below. you hear, it will be in the same order.\n\nMake sure you keep to the word limit\nWrite NO MORE THAN ONE WORD for each answer. you are given and be careful to check\n\nyour spelling at the end. You can\nwrite your answers in capital letters\nor lower case.\n\nMultiple Intelligence Theory\n\nPast views of intelligence\nThought to be only one type\n¢ Could be assessed through an IQ test\n\nMore current views\nMore than one type of intelligence - these can be shown through your 1...\n¢ Howard Gardner — Frames of Mind (1983) identified seven types of intelligence:\n\ni) linguistic (i.e. words and language)\n\nii) 2. .. (maths and science)\n\niii) musical\n\niv) kinaesthetic (i.e. the body and 3..... aur)\n\nv) spatial/visual (relating to images and ability to visualise)\nvi) interpersonal (conscious of the 4......\nvii) intrapersonal (relating to self-awareness)\n\n1995 - Gardner added naturalistic intelligence - others have been suggested but are not generally\nincluded because they are too 5...\n\n. of other people)\n\nThe theory has been criticised by some 6\n\nHow to use when studying\n« Weall have different abilities and interests — identify your strengths and weaknesses\n« Adapt activities to suit the type of student you are, e.g.:\n\n> akinaesthetic student would learn more from taking part in a 7 ...\n\n> visual learners could create their own 8\n* To identify the best approach for you, think about how you prefer to do things, e.g. when teaching\nsomeone how to use a new piece of equipment:\n\n> a visual learner would use a 9 ‘\n> akinaesthetic learner would probably do a 10...\n\nIl",
+      "exercise_id": "EX-IVU-65-U001-Test_practice",
+      "exercise_number": "Test practice",
+      "exercise_type": "ielts_test_practice_reading",
+      "has_textbook_key": true,
+      "hidden_key": true,
+      "instructions": "~",
+      "key_availability": "textbook_key_available",
+      "physical_pages": [
+        14
+      ],
+      "printed_pages": [
+        11
+      ],
+      "source_id": "IVU-65",
+      "sub_items": [],
+      "unit_key": "IVU-65-U001"
+    }
+  ],
+  "figures": [
+    {
+      "file": "library/private/knowledge/vocabulary/assets/figures/IVU-65/IVU-65-U001_p009.png",
+      "physical_page": 12,
+      "printed_page": 9,
+      "reason": "Matched visual/table keyword: 'map'"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": [
+      "AUDIO_MISSING"
+    ]
+  },
+  "language_functions": [
+    "word_formation",
+    "evaluation"
+  ],
+  "missing_items": [],
+  "ocr_defects_corrected": [],
+  "physical_pages": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "printed_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "processing_version": "2.1.0-A01-r1",
+  "readiness_status": "LEARNING_READY",
+  "recording_scripts": [
+    {
+      "pdf_pages": [
+        159
+      ],
+      "printed_pages": [
+        156
+      ],
+      "track_id": "Track 02",
+      "track_number": 2,
+      "transcript": "Speaker 1: | used to live next door to an elderly lady who had\nabout 20 cats! She could never turn away a stray animal — she\nsaid she preferred them to people. She'd been born and raised\nin that house and she‘d walk around the garden chatting away\nhappily to all her cats. But, you know, | never saw her speak to a\nsingle human being!\nSpeaker 2: | first met Chris at high school. She sat next to me\nin one of my classes and we've been inseparable ever since. She\nmade me laugh because she was always bumping into things or\ntripping over. One day, in biology, she managed to break five test\ntubes! But | know she's always there for me, and you can never\nfeel miserable around her because she’s always smiling.\nSpeaker 3: I'd like to describe someone | used to work with.\nHe made my job quite difficult because he couldn't work\nindependently at all. The main problem was that, if he had to\nchoose between two or three different options, he just couldn't\nmake his mind up, so | would have to help him or choose for\nhim. | don’t know whether he just lacked confidence, but it\nmeant | couldn't get on with my own work and that made me\nlook unreliable, which I'm not at ali.",
+      "unit_key": "IVU-65-U001",
+      "unit_number": 1
+    },
+    {
+      "pdf_pages": [
+        159
+      ],
+      "printed_pages": [
+        156
+      ],
+      "track_id": "Test Practice Track 1",
+      "track_number": 3,
+      "transcript": "You will hear a university lecturer talking about different ways of\nlearning.\nFirst, you will have some time to look at questions 1 to 10.\nNow listen carefully and answer questions 1 to 10.\nGood morning, everyone. The purpose of this series of lectures is\nto help you to become a better student. And today, I'm going to\nbe talking about Multiple Intelligence Theory. Now, in the past,\npeople were seen as either intelligent or unintelligent, and this was\nmeasured with an IQ test.\nHowever, psychologists came to realise that the idea of\nintelligence is much broader than this, and that there are, in fact,\nmany different types of intelligence, and these are often reflected\nin your personality. It was Howard Gardner who first proposed\nthe multiple intelligences theory. In 1983 he published a book\ncalled Frames of Mind. And in the book, Gardner listed seven\ntypes of intelligence. The first of these he termed ‘linguistic’, and\npeople who are more interested in the written word and reading\nare often seen as having this type of intelligence.\nThe next kind of intelligence is referred to as ‘logical’, and this is\nused to describe people whose strengths are in subjects such as\nmaths and science. After this comes ‘musical’ intelligence, which\nI think is self-explanatory, followed by ‘kinaesthetic. Now, if\nyou're not familiar with the term, it relates to the body and, more\nspecifically, to movement.\nThe fifth intelligence is thought of as ‘spatial’ or ‘visual, which\ndescribes people who are attracted by or drawn to images, or\nwho are able to visualise things well. And then the final two\nintelligences are ‘interpersonal’ - that is, someone who is more\naware of the feelings of others and, there's ‘intrapersonal: Intra,\nof course, is the prefix we use to mean ‘within’, so this concerns\nself-awareness.\nSo those are the seven main types Gardner initially identified. In\n1995, he did suggest adding naturalistic intelligence to the list,\nas he felt that people who are sensitive to changes and elements\nof the natural world should be recognised too. And, over the\nyears, others have tried to add to the list, putting forward other\nsuggestions, but these are usually ignored as they tend to be\nrather complex and less easily defined and, consequently, less\nhelpful.\nNow, | wil! just point out that there has been criticism of\nGardner's theory. This certainly hasn’t come from teachers, who\noften apply this idea of multiple intelligences in the classroom, but\nrather from academics, who've argued that there's not enough\nevidence to support the theory. However, educators do tend to\nbe far more interested in what works than in gathering data, and\nmost continue to embrace the idea regardless.\nSo, as students, how can you use this information to help with\nyour studies? Well, it’s important to note that thinking about\ndifferent ‘intelligences’ like this, is not about how clever you are.\nIt’s really about recognising that we all have different abilities and\ninterests. But it’s also about being aware of your weaknesses, and\nplaying to your strengths. Once you've identified your abilities,\nyou can then build on your strengths by choosing study activities\nthat match them.\nSo, for example, if you're someone who has kinaesthetic abilities,\nyou might be very athletic or good at dancing, but you may also\nstruggle to sit still for long. So you're likely to find sitting through a\nlecture hard work. These students are often fidgeting in their seat\nor playing with their pen a lot! Students like this learn best when\nthey are able to actively participate in some way, in a discussion, for\nexample. So look for ways to play an active role in your learning.\nVisual learners, meanwhile, can benefit greatly from visual learning\naids. So, for them, it’s really helpful to do things like creating a\nposter that cleariy shows the key points or ideas on a topic.\nAnd, how can you find out what kind of learner you are? Well, the\nbest way is to think about how you naturally prefer to do things\nin your everyday life. Let’s take the example of showing someone\nhow to use a new piece of equipment. So, if a visual learner was\ndoing this, they would naturally start to draw a diagram. And\nthey'd use it to visually show how the equipment is used. On the\nother hand, a kinaesthetic learner is much more likely to show\nhow something works by giving a demonstration of it. So think\nabout things like this.\nNow, other questions you could ask yourself are ... (fade)",
+      "unit_key": "IVU-65-U001",
+      "unit_number": 1
+    }
+  ],
+  "reused_ocr_pages_count": 0,
+  "source_id": "IVU-65",
+  "source_sha256": "4cec17a45277301fe92b97c2fe3941aac9abad0b02cf512e69f88ef0d5641a12",
+  "subtopics": "Character, psychology",
+  "test_practice": "Listening Part 4",
+  "theory": {
+    "collocations": [],
+    "error_warnings": [],
+    "examples": [
+      "off questions, e.g. Do you still see",
+      "FALSE or NOT GIVEN? Before you answer the questions, iP",
+      "« Adapt activities to suit the type of student you are, e.g.:",
+      "* To identify the best approach for you, think about how you prefer to do things, e.g. when teaching"
+    ],
+    "grammar_patterns": [],
+    "raw_text": "--- PAGE BREAK (Printed p.8 / PDF p.11) ---\n\nHuman nature\n\nCharacter, psychology\n\n| Look at the following adjectives and decide if any of them apply to you.\n\ntalkative eccentric erful indecisive clumsy.\n\n2 (02) Now listen to three people. Decide who they are talking about and choose adjectives from\n1.1 to describe that person. Then complete the sentences.\n\n1. Speaker 1 is describing his , who sounds\n2 Speaker 2 is describing her , who sounds. but\n3 Speaker 3 is describing his , who sounds\n\nWrite the adjectives in the box in the correct part of the table.\n\nanxious apprehensive assertive Positive qualities Negative qualities\ncharming cheerful clumsy: cynical\n\negotistical gullible — self-confident\nself-conscious sensible tactful well-liked\n\nSome adjectives which describe\ncharacter use the prefixes self-\n\nand well-. Choose between self- and\nwell- for each of the following adjectives\nand write the new adjectives below.\n\nabsorbed adjusted assured behaved bred broughtup centred confident congratulatory\ndeprecating dressed educated important informed mannered reliant rounded\n\nself-.\nwell-.\n\nThe following adjectives describe positive qualities. Add\nprefixes to make them negative.\n\nconsiderate sensitive decisive patient reliable\n\nco\n\n--- PAGE BREAK (Printed p.9 / PDF p.12) ---\n\nA student has filled in this mind map. Make a mind map\nabout yourself. Use it to practise talking about yourself for\n\none to two minutes.\n\nI'd describe myself\nas a pretty well-\nrounded person,\nreally, because ...\n\nSome people think\nI'm a little bit too\nclumsy. I'm always\ndropping things so ...\n\n| wish | was more\n\nI wish | was\nCubcueels aa less sensitive\nraving to speak in about...\n\npublic and ...\n\nComplete the sentences with the singular or plural form\n\nof personality, character or characteristic.\n\nShe's always the life and soul of the party because she has such\n\na bubbly\nDedication, commitment and knowledge are\nall_______ ofa good teacher.\n\nI don't believe he said that; it would be really\nout of __\n\n| didn’t get along with my business partner because\nSup iclatied,\n\nChildren may display\n\nAt times | can be\n\nless than patient,\n\nespecially when\nsomeone...\n\nI'm glad I'm not\nthat unreliable. |\nget really irritated\nby people who ...\n\nof either of their parents.\n\nHuman nature 1\n\nVocabulary note\n\nIf you are a visual learner, making\na mind map can help you to turn\n\na list of vocabulary into a single\nimage which you are more likely to\nremember.\n\nVocabulary note\n\nThe words personality and character\nare very close in meaning but they\n\n. are not always used in the same way.\nPersonality = the way you behave,\nfeel and think, especially socially.\nCharacter = a combination of qualities\nwhich make someone different from\nother people.\nCharacteristic = things that are typical\nor noticeable about a person or thing\n(it can be a noun or an adjective).\n\n=> In Part 2 of the IELTS Speaking test, you have to talk on a given topic for up to two minutes. You have\n\n‘one minute to think about what you are going to say, and you can make notes if you wish. For this\ntask, use the language and ideas in your mind map to help you. Make a recording of yourself\n\nif possible.\n\nDescribe a friend you have known for a long time.\n\nYou should say:\n\ne how long you have known each other\n\nwhere and how you met this friend\n\ne how you are similar to and different from\nthis friend\n\nand say what you like doing together.\n\nUse your notes and the bullets in\nthe question to help you keep going.\nAfter Part 2 of the Speaking test, you\nmay be asked one or two rounding-\noff questions, e.g. Do you still see\n\nthis person? or Do you often make new\nfriends?\n\nListen to your recording and check there is no hesitation in the middle of sentences and that your\npronunciation is clear. Check the range of vocabulary in your answer and make sure there is not too\n\nmuch repetition.\n\n--- PAGE BREAK (Printed p.10 / PDF p.13) ---\n\n1 Human nature\n\n3.1 | Read the passage below. Are the following statements TRUE, ? Test\nFALSE or NOT GIVEN? Before you answer the questions, iP\nhighlight or underline the part of the passage you think will There are no tricks involved in True/\n\ngive you your answer. False / Not given questions. You\n\n. . need to read the information in\n1 The ANU study found that young people in Canberra confuse being the passage carefully, then decide\n\nwell-liked with being popular. if the statements are correct (True),\n2 The ANU study showed that most young people in Canberra wish incorrect (False), or whether you\nthey were popular. cannot check because there is not\n° enough information about this\n3 According to Ms Hawke, popular students may look down on other (Not given).\nstudents.\n\n4 According to Ms Hawke, popular students can prevent others from learning.\n\nAccording to Ms Hawke, students who are well-liked tend to mix\nwith others who are well-liked.\n\n6 Being well-liked tells us more about someone's true character than being popular.\n7 There is often one popular student in a year group who is thought to have more power than the others.\n\nWould you prefer to be ‘popular’ or ‘well-liked’? A new study from The Australian National University\n(ANU) has shown that for Canberra's young people, being well-liked is much more desirable than being\npopular, and being popular does not always mean you're well-liked. The study by Stephanie Hawke, a PhD\ncandidate in clinical psychology at ANU, looked at nearly 200 Year 9 and Year 11 students from across\nCanberra. It found that adolescents saw being popular and being well-liked as two very different things, and\nthat young people may not see popularity as a desirable trait.\n\n‘The research has been released as part of National Psychology Week. It is the first Australian study to address\nthe issue of popularity and what it means to young people. ‘Both boys and girls agreed that many popular\nteenagers are disliked by the year group as a whole,’ said Ms Hawke. “This can be for several reasons such as\nbullying, having an attitude of superiority and disrupting the classroom. Those students who are described\nas being both popular and well-liked manage to balance their high social status with positive qualities such\nas being kind and friendly.’\n\nThe study also found that there was a complicated relationship between both individual and group\npopularity, and how these were perceived by students. ‘One interesting finding is that popular students are\nlikely to belong to popular groups. This was contrasted with well-liked students, who were much less likely\nto belong to groups of well-liked peers,’ said Ms Hawke. ‘It seems that being popular is about the group\nthat you fit into, whereas being well-liked is about the individual person's inherent characteristics. Almost\nall of the students interviewed said that they would prefer to be known as well-liked, as opposed to popular,\nbecause this is a reflection of who they are as a person.’ She added that the results indicate that ‘popular’\nstudents are not idealised in the way that popular culture sometimes portrays, and that once other students\nare aware that many ‘popular’ students are not liked by others in the year group, it is possible that they will\nlose the power they are perceived to have.\n\n)E)P) PARAPHRASE Now find words or phrases in the passage with a similar meaning to the words in\nitalics in 3.1.\n\n10\n\n--- PAGE BREAK (Printed p.11 / PDF p.14) ---\n\nest practice ~\n\nHuman nature 1\n\n{E9 Test Practice Track 1\n\nRemember that although the\nQuestions 1-10 information on the question paper\n\nwill paraphrase the information that\nComplete the notes below. you hear, it will be in the same order.\n\nMake sure you keep to the word limit\nWrite NO MORE THAN ONE WORD for each answer. you are given and be careful to check\n\nyour spelling at the end. You can\nwrite your answers in capital letters\nor lower case.\n\nMultiple Intelligence Theory\n\nPast views of intelligence\nThought to be only one type\n¢ Could be assessed through an IQ test\n\nMore current views\nMore than one type of intelligence - these can be shown through your 1...\n¢ Howard Gardner — Frames of Mind (1983) identified seven types of intelligence:\n\ni) linguistic (i.e. words and language)\n\nii) 2. .. (maths and science)\n\niii) musical\n\niv) kinaesthetic (i.e. the body and 3..... aur)\n\nv) spatial/visual (relating to images and ability to visualise)\nvi) interpersonal (conscious of the 4......\nvii) intrapersonal (relating to self-awareness)\n\n1995 - Gardner added naturalistic intelligence - others have been suggested but are not generally\nincluded because they are too 5...\n\n. of other people)\n\nThe theory has been criticised by some 6\n\nHow to use when studying\n« Weall have different abilities and interests — identify your strengths and weaknesses\n« Adapt activities to suit the type of student you are, e.g.:\n\n> akinaesthetic student would learn more from taking part in a 7 ...\n\n> visual learners could create their own 8\n* To identify the best approach for you, think about how you prefer to do things, e.g. when teaching\nsomeone how to use a new piece of equipment:\n\n> a visual learner would use a 9 ‘\n> akinaesthetic learner would probably do a 10...\n\nIl",
+    "test_tips": [],
+    "vocabulary_notes": [
+      "Vocabulary note\n\nIf you are a visual learner, making\na mind map can help you to turn\n\na list of vocabulary into a single\nimage which you are more likely to\nremember.\n\nVocabulary note\n\nThe words personality and character\nare very close in meaning but they\n\n. are not always used in the same way.\nPersonality = the way you behave,\nfeel and think, especially socially.\nCharacter = a combination of qualities\nwhich make someone different from\nother people.\nCharacteristic = things that are typical\nor noticeable about a person or thing\n(it can be a noun or an adjective).\n\n=> In Part 2 of the IELTS Speaking test, you have to talk on a given topic for up to two minutes. You have\n\n‘one minute to think about what you are going to say, and you can make notes if you wish. For this\ntask, use the language and ideas in your mind map to help you. Make a recording of yourself\n\nif possible.\n\nDescribe a friend you have known for a long time.\n\nYou should say:\n\ne how long you have known each other\n\nwhere and how you met this friend\n\ne how you are similar to and different from\nthis friend\n\nand say what you like doing together.\n\nUse your notes and the bullets in\nthe question to help you keep going."
+    ],
+    "vocabulary_targets": [
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "adolescent"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "characteristic"
+      },
+      {
+        "ipa": null,
+        "pos": "Noun",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "trait"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "apprehensive"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "assertive"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "clumsy"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "cynical"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "desirable"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "eccentric"
+      },
+      {
+        "ipa": "/ ixgou'tistikal/",
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "egotistical"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "gullible"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "idealised"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "inconsiderate"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "indecisive"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-absorbed"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-assured"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-centred"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-congratulatory"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-deprecating"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "self-important"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "tactful"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "well-adjusted"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "well-bred"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "well-brought-up"
+      },
+      {
+        "ipa": null,
+        "pos": "Adjective",
+        "printed_page": 168,
+        "source_section": "Wordlist",
+        "term": "well-dressed"
+      }
+    ]
+  },
+  "theory_pages": [
+    11,
+    12
+  ],
+  "title": "Human nature",
+  "topics": [
+    "people_and_relationships",
+    "feelings_and_behaviour"
+  ],
+  "transcript_available": true,
+  "unit_key": "IVU-65-U001",
+  "unit_number": 1,
+  "wordlist": [
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 168,
+      "term": "adolescent"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 168,
+      "term": "characteristic"
+    },
+    {
+      "ipa": null,
+      "pos": "Noun",
+      "printed_page": 168,
+      "term": "trait"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "apprehensive"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "assertive"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "clumsy"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "cynical"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "desirable"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "eccentric"
+    },
+    {
+      "ipa": "/ ixgou'tistikal/",
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "egotistical"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "gullible"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "idealised"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "inconsiderate"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "indecisive"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-absorbed"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-assured"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-centred"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-congratulatory"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-deprecating"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "self-important"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "tactful"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "well-adjusted"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "well-bred"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "well-brought-up"
+    },
+    {
+      "ipa": null,
+      "pos": "Adjective",
+      "printed_page": 168,
+      "term": "well-dressed"
+    }
+  ]
+}

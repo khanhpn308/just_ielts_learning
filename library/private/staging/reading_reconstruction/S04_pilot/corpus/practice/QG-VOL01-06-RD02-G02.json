@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "8334de37e4aed1816a4a129075dca0bf7a59e04a5ca8c4511a212e5077d7960d",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1189, 1197, 8359, 2130], \"page\": 15}]",
+    "relative_path": "private/raw/VOL 1/TEST 6/Test_6.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-1f2cc42a1e9b",
+    "source_legacy_id": "SRC-034",
+    "source_sha256": "875fccd745825d4e1dd599d04d609bb078cc6c47f55ac77de0469b1cdc02e661",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 26,
+  "group_id": "QG-VOL01-06-RD02-G02",
+  "instruction_text": "Questions 21-26\nComplete the following summary of the paragraphs of Reading Passage, using NO\nMORE THAN TWO WORDS from the Reading Passage for each answer.\nWrite your answers in boxes 21-26 on your answer sheet.",
+  "passage_id": "PASSAGE-VOL01-06-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "summary-completion",
+  "shared_options": null,
+  "start_question_number": 21,
+  "word_limit_rule": null
+}

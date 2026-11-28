@@ -1,0 +1,70 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b1a1bbed539b02567f2d61f1905bdaa2286be926f57ef828ad204a1405990486",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1194, 3892, 6315, 4553], \"page\": 78}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 40,
+  "group_id": "QG-VOL03-07-RD03-G03",
+  "instruction_text": "Question 36-40\nComplete each sentence with the correct ending, A-H below\nWrite the correct letter, A-H in boxes 36-40 on your answer sheet",
+  "passage_id": "PASSAGE-VOL03-07-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-sentence-endings",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "an inability to hear when spoken language rises and falls."
+    },
+    {
+      "label": "B",
+      "text": "considered to be desirable."
+    },
+    {
+      "label": "C",
+      "text": "an inability to follow the beat of music."
+    },
+    {
+      "label": "D",
+      "text": "not a problem."
+    },
+    {
+      "label": "E",
+      "text": "not yet well understood."
+    },
+    {
+      "label": "F",
+      "text": "a result of injury to the mother."
+    },
+    {
+      "label": "G",
+      "text": "more marked that with other people."
+    },
+    {
+      "label": "H",
+      "text": "associated with intelligence."
+    }
+  ],
+  "start_question_number": 36,
+  "word_limit_rule": null
+}

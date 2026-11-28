@@ -1,0 +1,66 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "35d0f1754b76f8f29f6813e4071ac03f33517097c64bbe88e08958bad1d9f59d",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1441, 1045, 8517, 2164], \"page\": 14}, {\"box\": [4887, 4253, 6186, 4387], \"page\": 14}]",
+    "relative_path": "private/raw/VOL 1/TEST 1/Test_1.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e5b05150afe",
+    "source_legacy_id": "SRC-011",
+    "source_sha256": "d20a5d7fdb7772b19141f2536d7b32f9e6e49f84e874bf47fe65e6044690fc00",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 23,
+  "group_id": "QG-VOL01-01-RD02-G02",
+  "instruction_text": "Questions 19-23\nLook at the following statements (Questions 19-23) and the list of people below.\nMatch each statement with the correct person, A-G.\nWrite the correct letter, A-G, in boxes 19-23 on your answer sheet.\nNB You may use any letter more than once. List of People",
+  "passage_id": "PASSAGE-VOL01-01-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "matching-features",
+  "shared_options": [
+    {
+      "label": "A",
+      "text": "Yuri Khudi"
+    },
+    {
+      "label": "B",
+      "text": "Kirill Serotetto"
+    },
+    {
+      "label": "C",
+      "text": "Adrian Lister"
+    },
+    {
+      "label": "D",
+      "text": "Alexei Tikhonov"
+    },
+    {
+      "label": "E",
+      "text": "Dan Fisher"
+    },
+    {
+      "label": "F",
+      "text": "Bermard Buigues"
+    },
+    {
+      "label": "G",
+      "text": "Naoki Suzuki"
+    }
+  ],
+  "start_question_number": 19,
+  "word_limit_rule": null
+}

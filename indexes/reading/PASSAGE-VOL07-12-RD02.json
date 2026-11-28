@@ -1,0 +1,285 @@
+{
+  "passage_id": "PASSAGE-VOL07-12-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL07-12-RD02.json",
+  "title": "Roller coaster: the great fairground attraction",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-12-RD02-G01.json",
+      "context": "lift hill tracks START lifting mechanism 14 ............ 15 ............ 16 ............",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [
+        "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-VOL07-12-RD02-G01.png"
+      ],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-014.json",
+          "question_id": "Q-VOL07-12-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-014": "REF-PASSAGE-VOL07-12-RD02-SLOT-014"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-014": {
+              "end": 56,
+              "start": 41,
+              "token": "14 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": [
+            "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-VOL07-12-RD02-G01.png"
+          ]
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-015.json",
+          "question_id": "Q-VOL07-12-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-015": "REF-PASSAGE-VOL07-12-RD02-SLOT-015"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-015": {
+              "end": 72,
+              "start": 57,
+              "token": "15 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": [
+            "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-VOL07-12-RD02-G01.png"
+          ]
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-016.json",
+          "question_id": "Q-VOL07-12-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-016": "REF-PASSAGE-VOL07-12-RD02-SLOT-016"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-016": {
+              "end": 88,
+              "start": 73,
+              "token": "16 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": [
+            "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-VOL07-12-RD02-G01.png"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-12-RD02-G02.json",
+      "context": "History of roller coasters\nModern roller coasters are descended from 16th-century Russian slides with a\nsurface of 17……………. People climbed to the top, and travelled down in sleds. In France, because of the\nhigher temperatures, the wooden surface on the slides was 18……… and\n19……… were attached to the cars to ease the descent.\nThe first US roller coaster was used for transporting 20……….. down a\nmountainside in carts. Initially, these were pulled by mules but in time power was\nproduced by 21…….. .",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-017.json",
+          "question_id": "Q-VOL07-12-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-017": "REF-PASSAGE-VOL07-12-RD02-SLOT-017"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-017": {
+              "end": 123,
+              "start": 115,
+              "token": "17……………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-018.json",
+          "question_id": "Q-VOL07-12-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-018": "REF-PASSAGE-VOL07-12-RD02-SLOT-018"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-018": {
+              "end": 269,
+              "start": 264,
+              "token": "18………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-019.json",
+          "question_id": "Q-VOL07-12-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-019": "REF-PASSAGE-VOL07-12-RD02-SLOT-019"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-019": {
+              "end": 279,
+              "start": 274,
+              "token": "19………"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-020.json",
+          "question_id": "Q-VOL07-12-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-020": "REF-PASSAGE-VOL07-12-RD02-SLOT-020"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-020": {
+              "end": 388,
+              "start": 381,
+              "token": "20……….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-021.json",
+          "question_id": "Q-VOL07-12-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-021": "REF-PASSAGE-VOL07-12-RD02-SLOT-021"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL07-12-RD02-SLOT-021": {
+              "end": 497,
+              "start": 491,
+              "token": "21…….."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL07-12-RD02-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-022.json",
+          "question_id": "Q-VOL07-12-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-022": "REF-PASSAGE-VOL07-12-RD02-SLOT-022"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-023.json",
+          "question_id": "Q-VOL07-12-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-023": "REF-PASSAGE-VOL07-12-RD02-SLOT-023"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-024.json",
+          "question_id": "Q-VOL07-12-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-024": "REF-PASSAGE-VOL07-12-RD02-SLOT-024"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-025.json",
+          "question_id": "Q-VOL07-12-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-025": "REF-PASSAGE-VOL07-12-RD02-SLOT-025"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL07-12-RD-026.json",
+          "question_id": "Q-VOL07-12-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL07-12-RD-026": "REF-PASSAGE-VOL07-12-RD02-SLOT-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

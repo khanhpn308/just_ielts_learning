@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b162cb56fbfa53c14c3f6b259559dd4fc3cb7b7d61895612ba376ce040d33582",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "document",
+    "raw_block_locator": "[{\"element\": [169, 2, 1]}]",
+    "relative_path": "private/raw/VOL 6/READING/VOL 6.docx",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-5a2cce4d0793",
+    "source_legacy_id": "SRC-138",
+    "source_sha256": "772566bcc5c7d31d3914f68df5952ed78abc3b65c4732b3c80bbbcbba0a0add3",
+    "unit_identifier": "raw_document"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL06-02-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "Online discussions demand less attention than face-to-face ones.",
+    "B": "Teachers have difficulty monitoring the length of comments.",
+    "C": "Face-to-face interactions between students are lost.",
+    "D": "There is a delay in giving feedback to students."
+  },
+  "passage_id": "PASSAGE-VOL06-02-RD03",
+  "prompt_text": " What problem did Sproull and Kiesler identify with online discussions?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL06-02-RD-029",
+  "question_number": 29,
+  "question_type": "multiple-choice-single"
+}

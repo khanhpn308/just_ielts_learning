@@ -1,0 +1,110 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "697d7849a724e1510a23c717c99eb3c97945189f077cdfb5374ff82402a88432",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1511, 2377, 8476, 3236], \"page\": 71}, {\"box\": [1524, 3493, 8446, 5088], \"page\": 71}, {\"box\": [1524, 5344, 8349, 6011], \"page\": 71}, {\"box\": [1524, 6268, 8476, 7862], \"page\": 71}, {\"box\": [1530, 8119, 8380, 8974], \"page\": 71}, {\"box\": [1862, 894, 8392, 1197], \"page\": 72}, {\"box\": [1862, 1454, 8410, 3420], \"page\": 72}, {\"box\": [1862, 3673, 8470, 4532], \"page\": 72}, {\"box\": [1862, 4784, 8283, 6011], \"page\": 72}, {\"box\": [1862, 6268, 8440, 7495], \"page\": 72}, {\"box\": [1862, 7751, 8374, 8974], \"page\": 72}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A In the world of business, where today’s fashionable management theory soon becomes a stale cliché or a quaint archaism, it is essential to have a clear idea about the enduring rules of good management. The company that follows these is the company that is in the strongest position amid the uncertainties and violent upheavals of the world as we know it.\n\nB  Acompany is the sum of what its people understand and know how to do well. Value lies increasingly in creative ideas and knowledge. But ideas have value only if people share and develop them in ways that increase revenue; knowledge is useful only if people can find what they need to know. Getting intelligent people to share what is in their heads is vital, and takes more than mere money or clever software. Ideas must flow in every direction through a company-not merely from the top down. And knowedge is worth storing only if senior staff set careful rules to filter and structure it. What goes into a database determines the value of what comes out. So setting central rules and standards is key to good knowledge management.\n\nC Good judgement is a key skill. Managers constantly blitzed with new information need to build in the data that matters and set aside the rest. Big-bang decisions are generally best avoided-or implemented in small incremental moves that leave room for flexibility and for altering course, if circumstances change.\n\nD Customers matter-but some matter more than others. Acquiring new customers often costs more than making extra sales to existing ones. So companies must build loyalty by providing reliability and good service. Given the welter of product information reaching customers, memorable brands will grow more important. Companies need not only to widen their reach by finding new markets, but also to deepen existing relationships. They have more information than ever before about their customers, and must use this to offer their most profitable customers special deals and to make them feel part of an elite club. Some companies even seek to ‘fire’ unprofitable customers by charging them higher rates than others.\n\nE Like its customers, some of a company's people matter more than others, and not just at the top: managing talent is also about capturing innovative ideas from middle managers and those further down the line. At every level, managers must identify where most value lies. In some cases, a few stars will encapsulate much of a company’s value; in others, teams of employees will matter more. Some companies will want to hire the talents of ‘free agents’ as and when they are required; others, to employ directly their best brains.\n\nCompanies need to collaborate more, in alliances that allow them to outsource production or to spread risk or to enter new markets. Effective collaboration calls for trust and shared understanding, rather than the top-down, command-and-control approach of hierarchical structures. Successful collaboration also requires excellent communication, and incentives that reward sharing information and working for common goals. As costs of handling information in a company decline, new opportunities open for redefining corporate shape, and companies are becoming less hierarchical, with more ways to arrange and rearrange structure. Managers must think through from scratch which activities should be kept in-house and which outsourced, and normally a company should keep those activities it does better than its competitors.\n\nGiven the pace of change, bosses need more than ever to be able to communicate persuasively through many channels, with their staff and the outside world. They must also listen: the most valuable communications will frequently be bottom-up, and the people nearest to the customer are best placed to explain what they see and hear. Managers must listen to them.\n\nIronically, internet technologies, cools of freedom and decentralisation, call for discipline and standard processes. Only by setting standards and insisting that everyone abide by them will companies reap their potential savings. Companies need to insist on common practices in areas such as purchasing and information technology in order to harvest real productivity gains. As a result, some aspects of centralisation will increase: a key task of top managers is to provide structures and standards, and to insist that they are observed.\n\nOnce standards have been set, openness and freedom should reign. Centralisation of standards makes possible decentralisation of decision making. In addition, internet technologies increase the need for a culture of openness, to foster the sharing of knowledge and effective collaboration. Increasingly, companies will allow their suppliers and customers ‘inside the machine,’ as it were, by giving them extraordinary access to their databases and inner workings in order to integrate their operations and to make collaboration effective.\n\nThe key to success lies much less in technical know-how than in excellent leadership to push through and build upon organisational change. At some points in a company's life, it will need a leader who can rally staff to push through the trauma of disruptive change. At other times, the right style will be the manager-as-coach, a selfless talent scout who specialises in assembling and motivating great teams. Always, the people at the top will set the tone in a firm. Their skills will determine whether it is a good company to work in and do business with.",
+  "paragraphs": [
+    {
+      "char_end": 356,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A In the world of business, where today’s fashionable management theory soon becomes a stale cliché or a quaint archaism, it is essential to have a clear idea about the enduring rules of good management. The company that follows these is the company that is in the strongest position amid the uncertainties and violent upheavals of the world as we know it."
+    },
+    {
+      "char_end": 1092,
+      "char_start": 358,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B  Acompany is the sum of what its people understand and know how to do well. Value lies increasingly in creative ideas and knowledge. But ideas have value only if people share and develop them in ways that increase revenue; knowledge is useful only if people can find what they need to know. Getting intelligent people to share what is in their heads is vital, and takes more than mere money or clever software. Ideas must flow in every direction through a company-not merely from the top down. And knowedge is worth storing only if senior staff set careful rules to filter and structure it. What goes into a database determines the value of what comes out. So setting central rules and standards is key to good knowledge management."
+    },
+    {
+      "char_end": 1408,
+      "char_start": 1094,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "C Good judgement is a key skill. Managers constantly blitzed with new information need to build in the data that matters and set aside the rest. Big-bang decisions are generally best avoided-or implemented in small incremental moves that leave room for flexibility and for altering course, if circumstances change."
+    },
+    {
+      "char_end": 2121,
+      "char_start": 1410,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D Customers matter-but some matter more than others. Acquiring new customers often costs more than making extra sales to existing ones. So companies must build loyalty by providing reliability and good service. Given the welter of product information reaching customers, memorable brands will grow more important. Companies need not only to widen their reach by finding new markets, but also to deepen existing relationships. They have more information than ever before about their customers, and must use this to offer their most profitable customers special deals and to make them feel part of an elite club. Some companies even seek to ‘fire’ unprofitable customers by charging them higher rates than others."
+    },
+    {
+      "char_end": 2652,
+      "char_start": 2123,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E Like its customers, some of a company's people matter more than others, and not just at the top: managing talent is also about capturing innovative ideas from middle managers and those further down the line. At every level, managers must identify where most value lies. In some cases, a few stars will encapsulate much of a company’s value; in others, teams of employees will matter more. Some companies will want to hire the talents of ‘free agents’ as and when they are required; others, to employ directly their best brains."
+    },
+    {
+      "char_end": 3475,
+      "char_start": 2654,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "Companies need to collaborate more, in alliances that allow them to outsource production or to spread risk or to enter new markets. Effective collaboration calls for trust and shared understanding, rather than the top-down, command-and-control approach of hierarchical structures. Successful collaboration also requires excellent communication, and incentives that reward sharing information and working for common goals. As costs of handling information in a company decline, new opportunities open for redefining corporate shape, and companies are becoming less hierarchical, with more ways to arrange and rearrange structure. Managers must think through from scratch which activities should be kept in-house and which outsourced, and normally a company should keep those activities it does better than its competitors."
+    },
+    {
+      "char_end": 3837,
+      "char_start": 3477,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "Given the pace of change, bosses need more than ever to be able to communicate persuasively through many channels, with their staff and the outside world. They must also listen: the most valuable communications will frequently be bottom-up, and the people nearest to the customer are best placed to explain what they see and hear. Managers must listen to them."
+    },
+    {
+      "char_end": 4378,
+      "char_start": 3839,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "Ironically, internet technologies, cools of freedom and decentralisation, call for discipline and standard processes. Only by setting standards and insisting that everyone abide by them will companies reap their potential savings. Companies need to insist on common practices in areas such as purchasing and information technology in order to harvest real productivity gains. As a result, some aspects of centralisation will increase: a key task of top managers is to provide structures and standards, and to insist that they are observed."
+    },
+    {
+      "char_end": 4917,
+      "char_start": 4380,
+      "label": "I",
+      "sequence_index": 8,
+      "text": "Once standards have been set, openness and freedom should reign. Centralisation of standards makes possible decentralisation of decision making. In addition, internet technologies increase the need for a culture of openness, to foster the sharing of knowledge and effective collaboration. Increasingly, companies will allow their suppliers and customers ‘inside the machine,’ as it were, by giving them extraordinary access to their databases and inner workings in order to integrate their operations and to make collaboration effective."
+    },
+    {
+      "char_end": 5477,
+      "char_start": 4919,
+      "label": "J",
+      "sequence_index": 9,
+      "text": "The key to success lies much less in technical know-how than in excellent leadership to push through and build upon organisational change. At some points in a company's life, it will need a leader who can rally staff to push through the trauma of disruptive change. At other times, the right style will be the manager-as-coach, a selfless talent scout who specialises in assembling and motivating great teams. Always, the people at the top will set the tone in a firm. Their skills will determine whether it is a good company to work in and do business with."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL02-04-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL02-04-ACAD",
+  "title": "What should companies do to survive?",
+  "word_count": 872
+}

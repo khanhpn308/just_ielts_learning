@@ -1,0 +1,258 @@
+{
+  "passage_id": "PASSAGE-VOL06-05-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-05-RD01.json",
+  "title": "Studies in the History of Art and Visual Culture",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-05-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-001.json",
+          "question_id": "Q-VOL06-05-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-001": "SLOT-VOL06-05-RD-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-002.json",
+          "question_id": "Q-VOL06-05-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-002": "SLOT-VOL06-05-RD-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-003.json",
+          "question_id": "Q-VOL06-05-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-003": "SLOT-VOL06-05-RD-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-004.json",
+          "question_id": "Q-VOL06-05-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-004": "SLOT-VOL06-05-RD-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-005.json",
+          "question_id": "Q-VOL06-05-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-005": "SLOT-VOL06-05-RD-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-006.json",
+          "question_id": "Q-VOL06-05-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-006": "SLOT-VOL06-05-RD-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-05-RD01-G02.json",
+      "context": "Optional courses Authenticity and Replication genuine art is studied in addition to that considered 7………………………. art objects are studied in 8………………………. French Painting 1880-1912 the course covers the period up to when 9……………………….started to be prominent the course looks at the connections between art and new developments such as 10………………………. Medieval European Art the course looks at two issues: artistic creativity and processes for teaching technique the course considers how artists could be original when taught by an expert in a 11………………………. Reception of Classical European Art life-sized and miniature sculpture is examined painting is examined by looking at the decoration of 12………………………. architecture is assessed by studying 19th century models bought by 13……………………….",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-007.json",
+          "question_id": "Q-VOL06-05-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-007": "SLOT-VOL06-05-RD-007"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-007": {
+              "end": 111,
+              "start": 100,
+              "token": "7………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-008.json",
+          "question_id": "Q-VOL06-05-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-008": "SLOT-VOL06-05-RD-008"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-008": {
+              "end": 150,
+              "start": 139,
+              "token": "8………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-009.json",
+          "question_id": "Q-VOL06-05-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-009": "SLOT-VOL06-05-RD-009"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-009": {
+              "end": 228,
+              "start": 217,
+              "token": "9………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-010.json",
+          "question_id": "Q-VOL06-05-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-010": "SLOT-VOL06-05-RD-010"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-010": {
+              "end": 341,
+              "start": 329,
+              "token": "10………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-011.json",
+          "question_id": "Q-VOL06-05-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-011": "SLOT-VOL06-05-RD-011"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-011": {
+              "end": 546,
+              "start": 534,
+              "token": "11………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-012.json",
+          "question_id": "Q-VOL06-05-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-012": "SLOT-VOL06-05-RD-012"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-012": {
+              "end": 695,
+              "start": 683,
+              "token": "12………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-05-RD-013.json",
+          "question_id": "Q-VOL06-05-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL06-05-RD-013": "SLOT-VOL06-05-RD-013"
+          },
+          "blanks": {
+            "SLOT-VOL06-05-RD-013": {
+              "end": 775,
+              "start": 763,
+              "token": "13………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

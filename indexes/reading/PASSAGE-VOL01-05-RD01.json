@@ -1,0 +1,149 @@
+{
+  "passage_id": "PASSAGE-VOL01-05-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL01-05-RD01.json",
+  "title": "Voyage of going: beyond the blue line 2",
+  "disposition": "RESTRICTED_PRACTICE_CANDIDATE",
+  "assets": [
+    "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-PASSAGE-VOL01-05-RD01-MAP.png"
+  ],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-05-RD01-G02.json",
+      "context": "Scientific Evident found in Efate site\nTests show the human remains and the charcoal found in the buried um are from the start\nof the Lapita period. Yet The .........8........ covering many of the Efate site did not come\nfrom that area.\nThen examinations carried out on the .........9........ discovered at Efate site reveal that\nnot everyone buried there was a native living in the area. In fact, DNA could identify the\nLapita’s nearest.........10...........present-days.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-008.json",
+          "question_id": "Q-VOL01-05-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-008": "REF-PASSAGE-VOL01-05-RD01-SLOT-008"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-05-RD01-SLOT-008": {
+              "end": 175,
+              "start": 157,
+              "token": ".........8........"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-009.json",
+          "question_id": "Q-VOL01-05-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-009": "REF-PASSAGE-VOL01-05-RD01-SLOT-009"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-05-RD01-SLOT-009": {
+              "end": 292,
+              "start": 274,
+              "token": ".........9........"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-010.json",
+          "question_id": "Q-VOL01-05-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-010": "REF-PASSAGE-VOL01-05-RD01-SLOT-010"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-05-RD01-SLOT-010": {
+              "end": 459,
+              "start": 437,
+              "token": ".........10..........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-05-RD01-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 1,
+        "words": 3
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-011.json",
+          "question_id": "Q-VOL01-05-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-011": "REF-PASSAGE-VOL01-05-RD01-SLOT-011"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-012.json",
+          "question_id": "Q-VOL01-05-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-012": "REF-PASSAGE-VOL01-05-RD01-SLOT-012"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-05-RD-013.json",
+          "question_id": "Q-VOL01-05-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL01-05-RD-013": "REF-PASSAGE-VOL01-05-RD01-SLOT-013"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "practice_slot_count": 6
+}

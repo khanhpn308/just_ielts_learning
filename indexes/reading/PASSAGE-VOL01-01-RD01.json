@@ -1,0 +1,261 @@
+{
+  "passage_id": "PASSAGE-VOL01-01-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL01-01-RD01.json",
+  "title": "The development of the silk industry",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [
+    "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-PASSAGE-VOL01-01-RD01-MANDARIN-FOOTNOTE.png",
+    "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/assets/ASSET-REF-PASSAGE-VOL01-01-RD01-SILK-ROAD-FOOTNOTE.png"
+  ],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-01-RD01-G01.json",
+      "context": "Chines• silk\nEarly Uses\nClothing\n• at first, silk only available to Chinese of high rank\n• emperor wore 1 ............. silk indoors\nIn industry\n• silk items included parts of musical instruments, fishing strings and 2 ............\nCurrency\n• silk was used as payment of 3 ............ as well as for wages and rewards\n• silk replaced 4 ............. as a unit of value\n• silk soon used as payment in 5 .............. trade\nEvidence of silk trade\n1070 BC, Egypt:\n• hair of a 6............ contained silk\n2nd century BC, Persia and Mesopotamia:\n• gifts of silk were presented by Chinese ambassadors\n1015 AD, north-west China:\n• silk objects were hidden inside 7 ...............",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-001.json",
+          "question_id": "Q-VOL01-01-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-001": "REF-PASSAGE-VOL01-01-RD01-SLOT-001"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-001": {
+              "end": 119,
+              "start": 104,
+              "token": "1 ............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-002.json",
+          "question_id": "Q-VOL01-01-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-002": "REF-PASSAGE-VOL01-01-RD01-SLOT-002"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-002": {
+              "end": 231,
+              "start": 217,
+              "token": "2 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-003.json",
+          "question_id": "Q-VOL01-01-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-003": "REF-PASSAGE-VOL01-01-RD01-SLOT-003"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-003": {
+              "end": 285,
+              "start": 271,
+              "token": "3 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-004.json",
+          "question_id": "Q-VOL01-01-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-004": "REF-PASSAGE-VOL01-01-RD01-SLOT-004"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-004": {
+              "end": 350,
+              "start": 335,
+              "token": "4 ............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-005.json",
+          "question_id": "Q-VOL01-01-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-005": "REF-PASSAGE-VOL01-01-RD01-SLOT-005"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-005": {
+              "end": 417,
+              "start": 401,
+              "token": "5 .............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-006.json",
+          "question_id": "Q-VOL01-01-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-006": "REF-PASSAGE-VOL01-01-RD01-SLOT-006"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-006": {
+              "end": 488,
+              "start": 475,
+              "token": "6............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-007.json",
+          "question_id": "Q-VOL01-01-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-007": "REF-PASSAGE-VOL01-01-RD01-SLOT-007"
+          },
+          "blanks": {
+            "REF-PASSAGE-VOL01-01-RD01-SLOT-007": {
+              "end": 676,
+              "start": 659,
+              "token": "7 ..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL01-01-RD01-G02.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-008.json",
+          "question_id": "Q-VOL01-01-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-008": "REF-PASSAGE-VOL01-01-RD01-SLOT-008"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-009.json",
+          "question_id": "Q-VOL01-01-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-009": "REF-PASSAGE-VOL01-01-RD01-SLOT-009"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-010.json",
+          "question_id": "Q-VOL01-01-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-010": "REF-PASSAGE-VOL01-01-RD01-SLOT-010"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-011.json",
+          "question_id": "Q-VOL01-01-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-011": "REF-PASSAGE-VOL01-01-RD01-SLOT-011"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-012.json",
+          "question_id": "Q-VOL01-01-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-012": "REF-PASSAGE-VOL01-01-RD01-SLOT-012"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL01-01-RD-013.json",
+          "question_id": "Q-VOL01-01-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL01-01-RD-013": "REF-PASSAGE-VOL01-01-RD01-SLOT-013"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

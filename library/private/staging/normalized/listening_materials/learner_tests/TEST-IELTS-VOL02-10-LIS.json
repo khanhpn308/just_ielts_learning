@@ -1,0 +1,640 @@
+{
+  "audio_assets": [
+    {
+      "audio_id": "AUDIO-VOL02-10-SEC03",
+      "duration_sec": 355.291,
+      "file_path": "private/raw/VOL 2/listening/audio/test 10/section 3.mp3",
+      "format": "mp3",
+      "section_number": 3,
+      "verification_status": "verified",
+      "audio_file": null
+    },
+    {
+      "audio_id": "AUDIO-VOL02-10-SEC04",
+      "duration_sec": 276.846,
+      "file_path": "private/raw/VOL 2/listening/audio/test 10/section 4.mp3",
+      "format": "mp3",
+      "section_number": 4,
+      "verification_status": "verified",
+      "audio_file": null
+    }
+  ],
+  "figures": [],
+  "limitations": [
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL02-10-LS-G01",
+          "instruction_text": "Questions 1-10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Name: Fenella 1..................",
+          "question_id": "Q-VOL02-10-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "Type of booking: 2.................. with discount",
+          "question_id": "Q-VOL02-10-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "- tickets: 3 adults at 3.................. pounds each",
+          "question_id": "Q-VOL02-10-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "Children under 16 at 4.................. pounds each",
+          "question_id": "Q-VOL02-10-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Requires seats on the 5.................. row of the circle",
+          "question_id": "Q-VOL02-10-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "- one person uses a 6..................",
+          "question_id": "Q-VOL02-10-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "- need to have good access to the 7..................",
+          "question_id": "Q-VOL02-10-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Will collect the tickets from the 8..................",
+          "question_id": "Q-VOL02-10-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Several people are 9..................",
+          "question_id": "Q-VOL02-10-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Food: 10.................. (cheese and tomato)",
+          "question_id": "Q-VOL02-10-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL02-10-LS01",
+      "section_number": 1,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 10 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 15,
+          "group_id": "QG-VOL02-10-LS-G02",
+          "instruction_text": "Questions 11-15 Which choir does each of the following statements apply to? Write the correct letter, A, B or C, next to questions 11-15",
+          "question_type": "matching-features",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL02-10-LS-G03",
+          "instruction_text": "Questions 16-20 Choose the correct letter, A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 16,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": null,
+          "prompt_text": "11 ‘They specialise in a particular type of music veseeeeeeeeee",
+          "question_id": "Q-VOL02-10-LS-011",
+          "question_number": 11,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": null,
+          "prompt_text": "12 ‘They organise social events oo eeeeeseceee",
+          "question_id": "Q-VOL02-10-LS-012",
+          "question_number": 12,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": null,
+          "prompt_text": "13 “ They have recently won a competition coeceteececcee",
+          "question_id": "Q-VOL02-10-LS-013",
+          "question_number": 13,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": null,
+          "prompt_text": "14 ‘They have recently recorded their first CD eeeeesaee",
+          "question_id": "Q-VOL02-10-LS-014",
+          "question_number": 14,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 ‘They participate in charity events ceveeeeeeeeees",
+          "question_id": "Q-VOL02-10-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "havea break from work.",
+            "B": "improve their singing.",
+            "C": "make business contacts."
+          },
+          "prompt_text": "16 Elizabeth Arnold thinks people join a choir at work because it gives them a chance to",
+          "question_id": "Q-VOL02-10-LS-016",
+          "question_number": 16,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "improved relationships between co-workers",
+            "B": "less sick leave taken by employees",
+            "C": "c increased commitment to the company"
+          },
+          "prompt_text": "17 How does a company benefit from setting up a choir?",
+          "question_id": "Q-VOL02-10-LS-017",
+          "question_number": 17,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "5",
+            "B": "12",
+            "C": "c 19"
+          },
+          "prompt_text": "18 How many members does the John White choir have?",
+          "question_id": "Q-VOL02-10-LS-018",
+          "question_number": 18,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "before work",
+            "B": "at lunch-time",
+            "C": "c after work"
+          },
+          "prompt_text": "19 When do the choir have their rehearsals?",
+          "question_id": "Q-VOL02-10-LS-019",
+          "question_number": 19,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "by providing concert clothes",
+            "B": "by funding social events",
+            "C": "c by paying for singing classes"
+          },
+          "prompt_text": "20 How does the company support the choir",
+          "question_id": "Q-VOL02-10-LS-020",
+          "question_number": 20,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-10-LS02",
+      "section_number": 2,
+      "section_practice_mode": "questions_and_keys_only_no_audio_or_transcript",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 2 Test 10 Section 2"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-10-SEC03",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 26,
+          "group_id": "QG-VOL02-10-LS-G04",
+          "instruction_text": "Questions 21-26 Choose the correct letter A, B or",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL02-10-LS-G05",
+          "instruction_text": "Questions 27-30 Which tourist attraction will be highlighted in each of the following countries? Choose FOUR answers from the box and write the correct letter, A-G, next to",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "ancient buildings"
+            },
+            {
+              "label": "C",
+              "text": "__ food festival"
+            },
+            {
+              "label": "D",
+              "text": "= museums displaying traditional objects"
+            },
+            {
+              "label": "E",
+              "text": "national parks"
+            },
+            {
+              "label": "F",
+              "text": "theatre performances"
+            },
+            {
+              "label": "G",
+              "text": "traditional dances"
+            }
+          ],
+          "start_question_number": 27,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "geographical location.",
+            "B": "tourist site.",
+            "C": "research field."
+          },
+          "prompt_text": "21 Mike suggests they use the word area to mean",
+          "question_id": "Q-VOL02-10-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "refers to long-established events and places.",
+            "B": "includes modern forms of art and entertainment.",
+            "C": "c is becoming less linked to particular regions."
+          },
+          "prompt_text": "22 According to Eva, most people believe that culture",
+          "question_id": "Q-VOL02-10-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "to provide information about a range of events",
+            "B": "to be able to meet the deadline",
+            "C": "c to get valid results"
+          },
+          "prompt_text": "23 Why should they carry out about 200 surveys?",
+          "question_id": "Q-VOL02-10-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "domestic tourists and local residents",
+            "B": "local residents and international tourists",
+            "C": "c international and domestic tourists"
+          },
+          "prompt_text": "24 Which groups of people do they decide to interview?",
+          "question_id": "Q-VOL02-10-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "the amount of money a person has spent",
+            "B": "a person's age",
+            "C": "c a person’s occupation"
+          },
+          "prompt_text": "25 Mike expresses concern at having to ask about",
+          "question_id": "Q-VOL02-10-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "a table",
+            "B": "a pie chart",
+            "C": "c a graph"
+          },
+          "prompt_text": "26 Which form will their results be presented in?",
+          "question_id": "Q-VOL02-10-LS-026",
+          "question_number": 26,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ancient buildings",
+            "B": "contemporary art gallery",
+            "C": "food festival",
+            "D": "= museums displaying traditional objects",
+            "E": "national parks",
+            "F": "theatre performances"
+          },
+          "prompt_text": "27 Tourist Attractions",
+          "question_id": "Q-VOL02-10-LS-027",
+          "question_number": 27,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ancient buildings",
+            "C": "__ food festival",
+            "D": "= museums displaying traditional objects",
+            "E": "national parks",
+            "F": "theatre performances",
+            "G": "traditional dances"
+          },
+          "prompt_text": "28 Greece vests",
+          "question_id": "Q-VOL02-10-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ancient buildings",
+            "C": "__ food festival",
+            "D": "= museums displaying traditional objects",
+            "E": "national parks",
+            "F": "theatre performances",
+            "G": "traditional dances"
+          },
+          "prompt_text": "29 Britain veeeteees",
+          "question_id": "Q-VOL02-10-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "ancient buildings",
+            "C": "__ food festival",
+            "D": "= museums displaying traditional objects",
+            "E": "national parks",
+            "F": "theatre performances",
+            "G": "traditional dances"
+          },
+          "prompt_text": "30 India cbeeceeee",
+          "question_id": "Q-VOL02-10-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-10-LS03",
+      "section_number": 3,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 10 Section 3"
+    },
+    {
+      "audio_asset_id": "AUDIO-VOL02-10-SEC04",
+      "audio_status": "referenced_file_missing",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL02-10-LS-G06",
+          "instruction_text": "Questions 31-40 Complete the notes below Write NO MORE THAN TWO WORDS for each answer",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "- Nowadays most patents are applied for by a 31..................",
+          "question_id": "Q-VOL02-10-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "- The invention has to be 32.................. in order to be patented",
+          "question_id": "Q-VOL02-10-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "- A detailed 33.................. of the invention is required",
+          "question_id": "Q-VOL02-10-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "- Academic qualifications e g Chemistry or 34..................",
+          "question_id": "Q-VOL02-10-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "- People with very good 35..................",
+          "question_id": "Q-VOL02-10-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "- Knowledge of a different 36.................. (desirable)",
+          "question_id": "Q-VOL02-10-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "- Good 37..................",
+          "question_id": "Q-VOL02-10-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "- Sometimes quite 38..................",
+          "question_id": "Q-VOL02-10-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": "- Large 39.................. organisations",
+          "question_id": "Q-VOL02-10-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": ".................",
+          "options": null,
+          "prompt_text": "40 ................. departments",
+          "question_id": "Q-VOL02-10-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL02-10-LS04",
+      "section_number": 4,
+      "section_practice_mode": "complete_section_listening_practice",
+      "section_readiness": "LEARNING_READY",
+      "title": "VOL 2 Test 10 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL02-10-LIS",
+  "test_number": 10,
+  "title": "IELTS VOL 2 Listening Test 10",
+  "track": "academic",
+  "volume": "VOL 2"
+}

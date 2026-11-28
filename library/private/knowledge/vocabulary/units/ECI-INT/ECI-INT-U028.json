@@ -1,0 +1,3012 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U028.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Work and study",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-001",
+      "collocation_type": "collocational phrase",
+      "expression": "acquire a qualification",
+      "grammar_pattern": "multiword phrase",
+      "headword": "acquire",
+      "index_pdf_page": 162,
+      "normalized_expression": "acquire a qualification",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "get a qualification   You will need to obtain/acquire a qualification in social work."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-002",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "send in an application",
+      "grammar_pattern": "v + prep + np",
+      "headword": "application",
+      "index_pdf_page": 163,
+      "normalized_expression": "send in an application",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-003",
+      "collocation_type": "verb + noun",
+      "expression": "submit an application",
+      "grammar_pattern": "v + np",
+      "headword": "application",
+      "index_pdf_page": 163,
+      "normalized_expression": "submit an application",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-004",
+      "collocation_type": "adjective + noun",
+      "expression": "continuous assessment",
+      "grammar_pattern": "adj + n",
+      "headword": "assess",
+      "index_pdf_page": 163,
+      "normalized_expression": "continuous assessment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "We have continuous assessment. [system where the quality of a student’s work is judged by pieces of course work and not by one final examination] The local technical college provides training for young people in a variety of professions."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-005",
+      "collocation_type": "verb + noun",
+      "expression": "do an assignment",
+      "grammar_pattern": "v + np",
+      "headword": "assignment",
+      "index_pdf_page": 163,
+      "normalized_expression": "do an assignment",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-006",
+      "collocation_type": "verb + noun",
+      "expression": "write an assignment",
+      "grammar_pattern": "v + np",
+      "headword": "assignment",
+      "index_pdf_page": 163,
+      "normalized_expression": "write an assignment",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-007",
+      "collocation_type": "verb + noun",
+      "expression": "attend a lecture",
+      "grammar_pattern": "v + np",
+      "headword": "attend",
+      "index_pdf_page": 163,
+      "normalized_expression": "attend a lecture",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-008",
+      "collocation_type": "verb + noun",
+      "expression": "be awarded a degree",
+      "grammar_pattern": "v + np",
+      "headword": "awarded",
+      "index_pdf_page": 163,
+      "normalized_expression": "be awarded a degree",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-009",
+      "collocation_type": "verb + noun",
+      "expression": "be awarded a diploma",
+      "grammar_pattern": "v + np",
+      "headword": "awarded",
+      "index_pdf_page": 163,
+      "normalized_expression": "be awarded a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "carry out a research project",
+      "grammar_pattern": "v + prep + np",
+      "headword": "carry out",
+      "index_pdf_page": 166,
+      "normalized_expression": "carry out a research project",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-011",
+      "collocation_type": "collocational phrase",
+      "expression": "class is held",
+      "grammar_pattern": "multiword phrase",
+      "headword": "class",
+      "index_pdf_page": 166,
+      "normalized_expression": "class is held",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-012",
+      "collocation_type": "verb + noun",
+      "expression": "complete a course",
+      "grammar_pattern": "v + np",
+      "headword": "complete",
+      "index_pdf_page": 167,
+      "normalized_expression": "complete a course",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-013",
+      "collocation_type": "verb + noun",
+      "expression": "conduct a research project",
+      "grammar_pattern": "v + np",
+      "headword": "conduct",
+      "index_pdf_page": 167,
+      "normalized_expression": "conduct a research project",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do research, do a   Our class carried out / conducted a research project into the history"
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-014",
+      "collocation_type": "verb + noun",
+      "expression": "do a course",
+      "grammar_pattern": "v + np",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "do a course",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a course   I decided to enrol on / take a course in Computer programming."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-015",
+      "collocation_type": "collocational phrase",
+      "expression": "enrol on a course",
+      "grammar_pattern": "multiword phrase",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "enrol on a course",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-016",
+      "collocation_type": "verb + noun",
+      "expression": "leave a course",
+      "grammar_pattern": "v + np",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "leave a course",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-017",
+      "collocation_type": "verb + noun",
+      "expression": "take a course",
+      "grammar_pattern": "v + np",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "take a course",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a course   I decided to enrol on / take a course in Computer programming."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-018",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "withdraw from a course",
+      "grammar_pattern": "v + prep + np",
+      "headword": "course",
+      "index_pdf_page": 168,
+      "normalized_expression": "withdraw from a course",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-019",
+      "collocation_type": "verb + noun",
+      "expression": "do a degree",
+      "grammar_pattern": "v + np",
+      "headword": "degree",
+      "index_pdf_page": 169,
+      "normalized_expression": "do a degree",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a degree/diploma   She studied for / took a degree in Engineering."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-020",
+      "collocation_type": "verb + noun",
+      "expression": "get a degree",
+      "grammar_pattern": "v + np",
+      "headword": "degree",
+      "index_pdf_page": 169,
+      "normalized_expression": "get a degree",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "get a degree/diploma   He obtained / was awarded a diploma in Town Planning in 2010."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-021",
+      "collocation_type": "verb + noun",
+      "expression": "obtain a degree",
+      "grammar_pattern": "v + np",
+      "headword": "degree",
+      "index_pdf_page": 169,
+      "normalized_expression": "obtain a degree",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-022",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "study for a degree",
+      "grammar_pattern": "v + prep + np",
+      "headword": "degree",
+      "index_pdf_page": 169,
+      "normalized_expression": "study for a degree",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-023",
+      "collocation_type": "verb + noun",
+      "expression": "take a degree",
+      "grammar_pattern": "v + np",
+      "headword": "degree",
+      "index_pdf_page": 169,
+      "normalized_expression": "take a degree",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a degree/diploma   She studied for / took a degree in Engineering."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-024",
+      "collocation_type": "verb + noun",
+      "expression": "do a diploma",
+      "grammar_pattern": "v + np",
+      "headword": "diploma",
+      "index_pdf_page": 170,
+      "normalized_expression": "do a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-025",
+      "collocation_type": "verb + noun",
+      "expression": "get a diploma",
+      "grammar_pattern": "v + np",
+      "headword": "diploma",
+      "index_pdf_page": 170,
+      "normalized_expression": "get a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-026",
+      "collocation_type": "verb + noun",
+      "expression": "obtain a diploma",
+      "grammar_pattern": "v + np",
+      "headword": "diploma",
+      "index_pdf_page": 170,
+      "normalized_expression": "obtain a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-027",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "study for a diploma",
+      "grammar_pattern": "v + prep + np",
+      "headword": "diploma",
+      "index_pdf_page": 170,
+      "normalized_expression": "study for a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-028",
+      "collocation_type": "verb + noun",
+      "expression": "take a diploma",
+      "grammar_pattern": "v + np",
+      "headword": "diploma",
+      "index_pdf_page": 170,
+      "normalized_expression": "take a diploma",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-029",
+      "collocation_type": "verb + noun",
+      "expression": "do an essay",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do an essay",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do an essay/assignment   All students have to write an essay/assignment at the end of term."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-030",
+      "collocation_type": "verb + noun",
+      "expression": "do an exam",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do an exam",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do an exam   I have to sit/take an exam in biology at the end of term."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-031",
+      "collocation_type": "verb + noun",
+      "expression": "do homework",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do homework",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-032",
+      "collocation_type": "verb + noun",
+      "expression": "do a lecture",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do a lecture",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a lecture/talk   Professor Parkinson gave a lecture on the American Civil War."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-033",
+      "collocation_type": "verb + noun",
+      "expression": "do research",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do research",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do research, do a   Our class carried out / conducted a research project into the history"
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-034",
+      "collocation_type": "verb + noun",
+      "expression": "do a research project",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do a research project",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-035",
+      "collocation_type": "verb + noun",
+      "expression": "do a subject",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do a subject",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a subject (e.g. law)   I studied/took history and economics in high school."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-036",
+      "collocation_type": "verb + noun",
+      "expression": "do a talk",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do a talk",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-037",
+      "collocation_type": "noun + verb",
+      "expression": "final draft",
+      "grammar_pattern": "n + v",
+      "headword": "draft",
+      "index_pdf_page": 170,
+      "normalized_expression": "final draft",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "I did the first draft of my essay last week and the final draft this week."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-038",
+      "collocation_type": "noun + verb",
+      "expression": "first draft",
+      "grammar_pattern": "n + v",
+      "headword": "draft",
+      "index_pdf_page": 170,
+      "normalized_expression": "first draft",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "I did the first draft of my essay last week and the final draft this week."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-039",
+      "collocation_type": "adjective + noun",
+      "expression": "further education",
+      "grammar_pattern": "adj + n",
+      "headword": "education",
+      "index_pdf_page": 171,
+      "normalized_expression": "further education",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "After secondary school, 30% of the population go on to higher/tertiary education, and 20% of adults do some sort of further education course during their lives."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-040",
+      "collocation_type": "verb + noun",
+      "expression": "get an education",
+      "grammar_pattern": "v + np",
+      "headword": "education",
+      "index_pdf_page": 171,
+      "normalized_expression": "get an education",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "get an education   The country is poor; only 27% of children receive a basic education."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-041",
+      "collocation_type": "noun + noun / compound",
+      "expression": "higher education",
+      "grammar_pattern": "n + n",
+      "headword": "education",
+      "index_pdf_page": 171,
+      "normalized_expression": "higher education",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U028-28.4",
+          "origin": "original_textbook_exercise",
+          "physical_page": 65,
+          "printed_page": 61,
+          "text": "7 What is the difference between further education and higher or tertiary education?"
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-042",
+      "collocation_type": "verb + noun",
+      "expression": "receive an education",
+      "grammar_pattern": "v + np",
+      "headword": "education",
+      "index_pdf_page": 171,
+      "normalized_expression": "receive an education",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-043",
+      "collocation_type": "adjective + noun",
+      "expression": "tertiary education",
+      "grammar_pattern": "adj + n",
+      "headword": "education",
+      "index_pdf_page": 171,
+      "normalized_expression": "tertiary education",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "After secondary school, 30% of the population go on to higher/tertiary education, and 20% of adults do some sort of further education course during their lives."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-044",
+      "collocation_type": "verb + noun",
+      "expression": "give (the teacher) an essay",
+      "grammar_pattern": "v + np",
+      "headword": "essay",
+      "index_pdf_page": 172,
+      "normalized_expression": "give (the teacher) an essay",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-045",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "hand in an essay",
+      "grammar_pattern": "v + prep + np",
+      "headword": "essay",
+      "index_pdf_page": 172,
+      "normalized_expression": "hand in an essay",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-046",
+      "collocation_type": "verb + noun",
+      "expression": "write an essay",
+      "grammar_pattern": "v + np",
+      "headword": "essay",
+      "index_pdf_page": 172,
+      "normalized_expression": "write an essay",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do an essay/assignment   All students have to write an essay/assignment at the end of term."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-047",
+      "collocation_type": "verb + noun",
+      "expression": "sit an exam",
+      "grammar_pattern": "v + np",
+      "headword": "exam",
+      "index_pdf_page": 172,
+      "normalized_expression": "sit an exam",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-048",
+      "collocation_type": "verb + noun",
+      "expression": "take an exam",
+      "grammar_pattern": "v + np",
+      "headword": "exam",
+      "index_pdf_page": 172,
+      "normalized_expression": "take an exam",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do an exam   I have to sit/take an exam in biology at the end of term."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "Common mistakes Don’t confuse pass an exam with sit/take an exam."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-049",
+      "collocation_type": "verb + noun",
+      "expression": "give feedback",
+      "grammar_pattern": "v + np",
+      "headword": "favourite",
+      "index_pdf_page": 173,
+      "normalized_expression": "give feedback",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "Then the teacher gives us feedback after about a week."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-050",
+      "collocation_type": "verb + noun",
+      "expression": "get a grade",
+      "grammar_pattern": "v + np",
+      "headword": "get",
+      "index_pdf_page": 174,
+      "normalized_expression": "get a grade",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "get a grade   Her essay received / was given an A-grade."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-051",
+      "collocation_type": "verb + noun",
+      "expression": "get a qualification",
+      "grammar_pattern": "v + np",
+      "headword": "get",
+      "index_pdf_page": 174,
+      "normalized_expression": "get a qualification",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "get a qualification   You will need to obtain/acquire a qualification in social work."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-052",
+      "collocation_type": "verb + noun",
+      "expression": "give a grade",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 174,
+      "normalized_expression": "give a grade",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-053",
+      "collocation_type": "verb + noun",
+      "expression": "give a lecture",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 175,
+      "normalized_expression": "give a lecture",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a lecture/talk   Professor Parkinson gave a lecture on the American Civil War."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-054",
+      "collocation_type": "verb + noun",
+      "expression": "give a talk",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 175,
+      "normalized_expression": "give a talk",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-055",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "go to a lecture",
+      "grammar_pattern": "v + prep + np",
+      "headword": "go",
+      "index_pdf_page": 175,
+      "normalized_expression": "go to a lecture",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-056",
+      "collocation_type": "verb + noun",
+      "expression": "be given a grade",
+      "grammar_pattern": "v + np",
+      "headword": "grade",
+      "index_pdf_page": 175,
+      "normalized_expression": "be given a grade",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-057",
+      "collocation_type": "verb + noun",
+      "expression": "receive a grade",
+      "grammar_pattern": "v + np",
+      "headword": "grade",
+      "index_pdf_page": 175,
+      "normalized_expression": "receive a grade",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-058",
+      "collocation_type": "verb + noun",
+      "expression": "study history",
+      "grammar_pattern": "v + np",
+      "headword": "history",
+      "index_pdf_page": 177,
+      "normalized_expression": "study history",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-059",
+      "collocation_type": "verb + noun",
+      "expression": "keep a notebook",
+      "grammar_pattern": "v + np",
+      "headword": "keep",
+      "index_pdf_page": 178,
+      "normalized_expression": "keep a notebook",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "c   More collocations connected with study and learning Do you keep a vocabulary notebook?"
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-060",
+      "collocation_type": "verb + noun",
+      "expression": "obtain a qualification",
+      "grammar_pattern": "v + np",
+      "headword": "obtain",
+      "index_pdf_page": 182,
+      "normalized_expression": "obtain a qualification",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-061",
+      "collocation_type": "verb + noun",
+      "expression": "provide training",
+      "grammar_pattern": "v + np",
+      "headword": "provide",
+      "index_pdf_page": 185,
+      "normalized_expression": "provide training",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "We have continuous assessment. [system where the quality of a student’s work is judged by pieces of course work and not by one final examination] The local technical college provides training for young people in a variety of professions."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-062",
+      "collocation_type": "verb + noun",
+      "expression": "recognise qualifications",
+      "grammar_pattern": "v + np",
+      "headword": "qualification",
+      "index_pdf_page": 185,
+      "normalized_expression": "recognise qualifications",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "Does your government recognise foreign qualifications for school teachers?"
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-063",
+      "collocation_type": "verb + noun",
+      "expression": "study a subject",
+      "grammar_pattern": "v + np",
+      "headword": "study",
+      "index_pdf_page": 190,
+      "normalized_expression": "study a subject",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-064",
+      "collocation_type": "verb + noun",
+      "expression": "take a subject",
+      "grammar_pattern": "v + np",
+      "headword": "subject",
+      "index_pdf_page": 190,
+      "normalized_expression": "take a subject",
+      "original_examples": [],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-065",
+      "collocation_type": "collocational phrase",
+      "expression": "studied/took history and economics",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "studied/took history and economics",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "do a subject (e.g. law)   I studied/took history and economics in high school."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-066",
+      "collocation_type": "verb + noun",
+      "expression": "pass an exam",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "pass an exam",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "Common mistakes Don’t confuse pass an exam with sit/take an exam."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U028-067",
+      "collocation_type": "collocational phrase",
+      "expression": "class will be held",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "class will be held",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 64,
+          "printed_page": 60,
+          "section_id": "A",
+          "text": "Next week’s class will be held in Room 405."
+        }
+      ],
+      "physical_page": 64,
+      "printed_page": 60,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "education_and_learning"
+      ],
+      "unit_key": "ECI-INT-U028",
+      "unit_number": 28,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U028-28.1",
+        "exercise_number": "28.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 65,
+        "prerequisite_confidence": "high",
+        "printed_page": 61,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U028-001",
+          "COL-ECI-INT-U028-006",
+          "COL-ECI-INT-U028-008",
+          "COL-ECI-INT-U028-017",
+          "COL-ECI-INT-U028-020",
+          "COL-ECI-INT-U028-021",
+          "COL-ECI-INT-U028-022",
+          "COL-ECI-INT-U028-023",
+          "COL-ECI-INT-U028-040",
+          "COL-ECI-INT-U028-042",
+          "COL-ECI-INT-U028-048",
+          "COL-ECI-INT-U028-050",
+          "COL-ECI-INT-U028-051",
+          "COL-ECI-INT-U028-056",
+          "COL-ECI-INT-U028-057",
+          "COL-ECI-INT-U028-058",
+          "COL-ECI-INT-U028-060"
+        ],
+        "required_expressions": [
+          "acquire a qualification",
+          "write an assignment",
+          "be awarded a degree",
+          "take a course",
+          "get a degree",
+          "obtain a degree",
+          "study for a degree",
+          "take a degree",
+          "get an education",
+          "receive an education",
+          "take an exam",
+          "get a grade",
+          "get a qualification",
+          "be given a grade",
+          "receive a grade",
+          "study history",
+          "obtain a qualification"
+        ],
+        "required_target_count": 17,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U028-001",
+            "evidence_source": "answer_key",
+            "expression": "acquire a qualification",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-006",
+            "evidence_source": "answer_key",
+            "expression": "write an assignment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-008",
+            "evidence_source": "answer_key",
+            "expression": "be awarded a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-017",
+            "evidence_source": "answer_key",
+            "expression": "take a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-020",
+            "evidence_source": "answer_key",
+            "expression": "get a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-021",
+            "evidence_source": "answer_key",
+            "expression": "obtain a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-022",
+            "evidence_source": "answer_key",
+            "expression": "study for a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-023",
+            "evidence_source": "answer_key",
+            "expression": "take a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-040",
+            "evidence_source": "answer_key",
+            "expression": "get an education",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-042",
+            "evidence_source": "answer_key",
+            "expression": "receive an education",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-048",
+            "evidence_source": "answer_key",
+            "expression": "take an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-050",
+            "evidence_source": "answer_key",
+            "expression": "get a grade",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-051",
+            "evidence_source": "prompt",
+            "expression": "get a qualification",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-056",
+            "evidence_source": "answer_key",
+            "expression": "be given a grade",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-057",
+            "evidence_source": "answer_key",
+            "expression": "receive a grade",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-058",
+            "evidence_source": "answer_key",
+            "expression": "study history",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-060",
+            "evidence_source": "answer_key",
+            "expression": "obtain a qualification",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U028"
+      },
+      "annotated_content": "Replace all the uses of do or get in this paragraph with more interesting words.\nI have three daughters. The oldest one did a degree in Economics. She\ngot her bachelor’s degree last year and is now doing some research on\ntaxation laws in different countries. The second one is doing a course\nat Newcastle University. She’s doing History. She loves it, though she\nsays she has to do far too many assignments. My youngest daughter is\nstill at school. She’s doing her school-leaving exams in the summer.\nShe’ll go to university next year if she gets good enough grades in her\nexams. She wants to do Sociology and then get a social work\nqualification. My daughters are all getting a much better education\nthan I ever had.",
+      "content": "Replace all the uses of do or get in this paragraph with more interesting words.\nI have three daughters. The oldest one did a degree in Economics. She\ngot her bachelor’s degree last year and is now doing some research on\ntaxation laws in different countries. The second one is doing a course\nat Newcastle University. She’s doing History. She loves it, though she\nsays she has to do far too many assignments. My youngest daughter is\nstill at school. She’s doing her school-leaving exams in the summer.\nShe’ll go to university next year if she gets good enough grades in her\nexams. She wants to do Sociology and then get a social work\nqualification. My daughters are all getting a much better education\nthan I ever had.",
+      "exercise_id": "EX-ECI-INT-U028-28.1",
+      "exercise_number": "28.1",
+      "hidden_key": true,
+      "instructions": "",
+      "italic_spans": [
+        "do",
+        "get"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 65,
+      "printed_page": 61,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U028"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U028-28.2",
+        "exercise_number": "28.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 65,
+        "prerequisite_confidence": "high",
+        "printed_page": 61,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U028-004",
+          "COL-ECI-INT-U028-011",
+          "COL-ECI-INT-U028-012",
+          "COL-ECI-INT-U028-017",
+          "COL-ECI-INT-U028-018",
+          "COL-ECI-INT-U028-037",
+          "COL-ECI-INT-U028-038",
+          "COL-ECI-INT-U028-044",
+          "COL-ECI-INT-U028-045",
+          "COL-ECI-INT-U028-047",
+          "COL-ECI-INT-U028-048",
+          "COL-ECI-INT-U028-053",
+          "COL-ECI-INT-U028-061",
+          "COL-ECI-INT-U028-066"
+        ],
+        "required_expressions": [
+          "continuous assessment",
+          "class is held",
+          "complete a course",
+          "take a course",
+          "withdraw from a course",
+          "final draft",
+          "first draft",
+          "give (the teacher) an essay",
+          "hand in an essay",
+          "sit an exam",
+          "take an exam",
+          "give a lecture",
+          "provide training",
+          "pass an exam"
+        ],
+        "required_target_count": 14,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U028-004",
+            "evidence_source": "answer_key",
+            "expression": "continuous assessment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-011",
+            "evidence_source": "answer_key",
+            "expression": "class is held",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-012",
+            "evidence_source": "answer_key",
+            "expression": "complete a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-017",
+            "evidence_source": "answer_key",
+            "expression": "take a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-018",
+            "evidence_source": "answer_key",
+            "expression": "withdraw from a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-037",
+            "evidence_source": "answer_key",
+            "expression": "final draft",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-038",
+            "evidence_source": "answer_key",
+            "expression": "first draft",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-044",
+            "evidence_source": "answer_key",
+            "expression": "give (the teacher) an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-045",
+            "evidence_source": "answer_key",
+            "expression": "hand in an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-047",
+            "evidence_source": "answer_key",
+            "expression": "sit an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-048",
+            "evidence_source": "answer_key",
+            "expression": "take an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-053",
+            "evidence_source": "answer_key",
+            "expression": "give a lecture",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-061",
+            "evidence_source": "answer_key",
+            "expression": "provide training",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-066",
+            "evidence_source": "answer_key",
+            "expression": "pass an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U028"
+      },
+      "annotated_content": "1 What homework do we have to.............................................. tonight?\n2 In which month do students usually.............................................. their final exams in your country?\n3 Who do we have to.............................................. our essays in to?\n4 Who is.............................................. today’s lecture on Shakespeare?\n5 What do we need to do if we want to.............................................. from the course?\n6 In which room is the translation class going to be..............................................?\n7 Have you done the first.............................................. of your essay yet?\n8 Do you prefer exams or continuous..............................................?\n9 Do you always.............................................. to all your lectures?\n10 Does the college.............................................. training in computer skills?",
+      "content": "1 What homework do we have to .............................................. tonight?\n2 In which month do students usually .............................................. their final exams in your country?\n3 Who do we have to .............................................. our essays in to?\n4 Who is .............................................. today’s lecture on Shakespeare?\n5 What do we need to do if we want to .............................................. from the course?\n6 In which room is the translation class going to be ..............................................?\n7 Have you done the first .............................................. of your essay yet?\n8 Do you prefer exams or continuous ..............................................?\n9 Do you always .............................................. to all your lectures?\n10 Does the college .............................................. training in computer skills?",
+      "exercise_id": "EX-ECI-INT-U028-28.2",
+      "exercise_number": "28.2",
+      "hidden_key": true,
+      "instructions": "Complete these questions.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 65,
+      "printed_page": 61,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U028"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U028-28.3",
+        "exercise_number": "28.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 65,
+        "prerequisite_confidence": "high",
+        "printed_page": 61,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U028-002",
+          "COL-ECI-INT-U028-003",
+          "COL-ECI-INT-U028-007",
+          "COL-ECI-INT-U028-012",
+          "COL-ECI-INT-U028-016",
+          "COL-ECI-INT-U028-017",
+          "COL-ECI-INT-U028-023",
+          "COL-ECI-INT-U028-044",
+          "COL-ECI-INT-U028-046",
+          "COL-ECI-INT-U028-048",
+          "COL-ECI-INT-U028-049",
+          "COL-ECI-INT-U028-053",
+          "COL-ECI-INT-U028-059",
+          "COL-ECI-INT-U028-066"
+        ],
+        "required_expressions": [
+          "send in an application",
+          "submit an application",
+          "attend a lecture",
+          "complete a course",
+          "leave a course",
+          "take a course",
+          "take a degree",
+          "give (the teacher) an essay",
+          "write an essay",
+          "take an exam",
+          "give feedback",
+          "give a lecture",
+          "keep a notebook",
+          "pass an exam"
+        ],
+        "required_target_count": 14,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U028-002",
+            "evidence_source": "answer_key",
+            "expression": "send in an application",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-003",
+            "evidence_source": "prompt",
+            "expression": "submit an application",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-007",
+            "evidence_source": "answer_key",
+            "expression": "attend a lecture",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-012",
+            "evidence_source": "prompt",
+            "expression": "complete a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-016",
+            "evidence_source": "answer_key",
+            "expression": "leave a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-017",
+            "evidence_source": "prompt",
+            "expression": "take a course",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-023",
+            "evidence_source": "prompt",
+            "expression": "take a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-044",
+            "evidence_source": "answer_key",
+            "expression": "give (the teacher) an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-046",
+            "evidence_source": "prompt",
+            "expression": "write an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-048",
+            "evidence_source": "prompt",
+            "expression": "take an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-049",
+            "evidence_source": "answer_key",
+            "expression": "give feedback",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-053",
+            "evidence_source": "answer_key",
+            "expression": "give a lecture",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-059",
+            "evidence_source": "prompt",
+            "expression": "keep a notebook",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-066",
+            "evidence_source": "prompt",
+            "expression": "pass an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U028"
+      },
+      "annotated_content": "1 I’m happy to say that you have all sat / taken / passed your maths test.\n2 Will the teacher give / provide / make us some feedback on our essays?\n3 The university agrees / recognises / takes the school-leaving exams of most other countries.\n4 It isn’t compulsory to assist / attend / listen all the lectures at this university.\n5 How long will it take you to complete / carry out / fulfil your degree?\n6 You must submit / send / write your application in before the end of June.\n7 Several students have decided to withdraw / go / leave the course this year.\n8 I want you all to write / hold / keep a vocabulary notebook.",
+      "content": "1 I’m happy to say that you have all sat / taken / passed your maths test.\n2 Will the teacher give / provide / make us some feedback on our essays?\n3 The university agrees / recognises / takes the school-leaving exams of most other countries.\n4 It isn’t compulsory to assist / attend / listen all the lectures at this university.\n5 How long will it take you to complete / carry out / fulfil your degree?\n6 You must submit / send / write your application in before the end of June.\n7 Several students have decided to withdraw / go / leave the course this year.\n8 I want you all to write / hold / keep a vocabulary notebook.",
+      "exercise_id": "EX-ECI-INT-U028-28.3",
+      "exercise_number": "28.3",
+      "hidden_key": true,
+      "instructions": "Choose the correct collocation.",
+      "italic_spans": [
+        "sat / taken / passed",
+        "give / provide / make",
+        "agrees / recognises / takes",
+        "assist / attend / listen",
+        "complete / carry",
+        "out / fulfil",
+        "submit / send / write",
+        "withdraw / go / leave",
+        "write / hold / keep"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 65,
+      "printed_page": 61,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U028"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-INT-U028-28.4",
+        "exercise_number": "28.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 65,
+        "prerequisite_confidence": "partial",
+        "printed_page": 61,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U028-004",
+          "COL-ECI-INT-U028-019",
+          "COL-ECI-INT-U028-022",
+          "COL-ECI-INT-U028-023",
+          "COL-ECI-INT-U028-037",
+          "COL-ECI-INT-U028-038",
+          "COL-ECI-INT-U028-039",
+          "COL-ECI-INT-U028-041",
+          "COL-ECI-INT-U028-043",
+          "COL-ECI-INT-U028-044",
+          "COL-ECI-INT-U028-046",
+          "COL-ECI-INT-U028-047",
+          "COL-ECI-INT-U028-048",
+          "COL-ECI-INT-U028-049",
+          "COL-ECI-INT-U028-059"
+        ],
+        "required_expressions": [
+          "continuous assessment",
+          "do a degree",
+          "study for a degree",
+          "take a degree",
+          "final draft",
+          "first draft",
+          "further education",
+          "higher education",
+          "tertiary education",
+          "give (the teacher) an essay",
+          "write an essay",
+          "sit an exam",
+          "take an exam",
+          "give feedback",
+          "keep a notebook"
+        ],
+        "required_target_count": 15,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U028-004",
+            "evidence_source": "prompt",
+            "expression": "continuous assessment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-019",
+            "evidence_source": "prompt",
+            "expression": "do a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-022",
+            "evidence_source": "answer_key",
+            "expression": "study for a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-023",
+            "evidence_source": "answer_key",
+            "expression": "take a degree",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-037",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "final draft",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-038",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "first draft",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-039",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "further education",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-041",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "higher education",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-043",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "tertiary education",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-044",
+            "evidence_source": "answer_key",
+            "expression": "give (the teacher) an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-046",
+            "evidence_source": "answer_key",
+            "expression": "write an essay",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-047",
+            "evidence_source": "answer_key",
+            "expression": "sit an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-048",
+            "evidence_source": "answer_key",
+            "expression": "take an exam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-049",
+            "evidence_source": "answer_key",
+            "expression": "give feedback",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U028-059",
+            "evidence_source": "prompt",
+            "expression": "keep a notebook",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U028"
+      },
+      "annotated_content": "1 At what age do children in your country sit their final school exams?\n2 How long does it take in your country to do a degree in Medicine?\n3 Give one advantage you think continuous assessment has over traditional exams.\n4 What sort of feedback might a teacher give a student who has just given a presentation\nin class?\n5 Give one advantage for a learner of English of doing homework.\n6 What advice about keeping a vocabulary notebook would you give to someone starting\nto learn English?\n7 What is the difference between further education and higher or tertiary education?\n8 What would you expect to be the difference between the first draft of an essay and the\nfinal draft?",
+      "content": "1 At what age do children in your country sit their final school exams?\n2 How long does it take in your country to do a degree in Medicine?\n3 Give one advantage you think continuous assessment has over traditional exams.\n4 What sort of feedback might a teacher give a student who has just given a presentation\nin class?\n5 Give one advantage for a learner of English of doing homework.\n6 What advice about keeping a vocabulary notebook would you give to someone starting\nto learn English?\n7 What is the difference between further education and higher or tertiary education?\n8 What would you expect to be the difference between the first draft of an essay and the\nfinal draft ?",
+      "exercise_id": "EX-ECI-INT-U028-28.4",
+      "exercise_number": "28.4",
+      "hidden_key": true,
+      "instructions": "Answer these questions about education.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 65,
+      "printed_page": 61,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U028"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    64,
+    65
+  ],
+  "printed_pages": [
+    60,
+    61
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {},
+    "raw_text": "A  Alternatives to do and get\nYou can improve your written style by using alternative collocations instead of do and get.\nexpression with do/get   alternatives\ndo an exam   I have to sit/take an exam in biology at the end of term.\ndo research, do a   Our class carried out / conducted a research project into the history\nresearch project   of our school.\ndo a course   I decided to enrol on / take a course in Computer programming.\ndo a degree/diploma   She studied for / took a degree in Engineering.\ndo a subject (e.g. law)   I studied/took history and economics in high school.\ndo an essay/assignment   All students have to write an essay/assignment at the end of term.\ndo a lecture/talk   Professor Parkinson gave a lecture on the American Civil War.\nget a degree/diploma   He obtained / was awarded a diploma in Town Planning in 2010.\nget a grade   Her essay received / was given an A-grade.\nget a qualification   You will need to obtain/acquire a qualification in social work.\nget an education   The country is poor; only 27% of children receive a basic education.\nCommon mistakes\nDon’t confuse pass an exam with sit/take an exam. Pass means to be successful in an exam or test.\nSay ‘I did my homework’, NOT ‘I made my homework.’\nb   Look at these conversations between a teacher and students. Note how the teacher uses more\nformal collocations to repeat what each student says.\nStudent: Do we have to go to all the lectures to do the course or just yours?\nTeacher:   You must attend all the lectures to complete the course.\nStudent: Excuse me. Where will next week’s class be? In this room?\nTeacher: No. Next week’s class will be held in Room 405.\nStudent: When do we have to give you our essays?\nTeacher:   You have to hand in your essays on Friday.\nStudent: When do we have to send in our university applications?\nTeacher:   You have to submit your application by December 1st.\nStudent: What do I have to do if I want to leave the course?\nTeacher:   If you want to withdraw from the course, you have to go to the College Office.\nc   More collocations connected with study and learning\nDo you keep a vocabulary notebook? It’s a good way of recording new collocations.\nI did the first draft of my essay last week and the final draft this week. I have to hand it in tomorrow.\nThen the teacher gives us feedback after about a week.\nWe don’t have exams at my school. We have continuous assessment. [system where the quality of a\nstudent’s work is judged by pieces of course work and not by one final examination]\nThe local technical college provides training for young people in a variety of professions.\nAfter secondary school, 30% of the population go on to higher/tertiary education, and 20% of\nadults do some sort of further education course during their lives.\nDoes your government recognise foreign qualifications for school teachers?",
+    "sections": [
+      {
+        "bold_spans": [
+          "expression with do/get",
+          "alternatives",
+          "sit/take an exam",
+          "carried out / conducted a research project",
+          "enrol on / take",
+          "studied for / took",
+          "studied/took history and economics",
+          "write an essay/assignment",
+          "gave a lecture",
+          "obtained / was awarded a diploma",
+          "received / was given",
+          "obtain/acquire a qualification",
+          "receive",
+          "education",
+          "Common mistakes",
+          "pass an exam",
+          "did",
+          "go to",
+          "the lectures",
+          "do the course",
+          "attend",
+          "complete the course",
+          "class be",
+          "class will be held",
+          "give",
+          "our essays",
+          "hand in your essays",
+          "send in our",
+          "applications",
+          "submit your application",
+          "leave the course",
+          "withdraw from the course",
+          "More collocations connected with study and learning",
+          "keep a",
+          "notebook",
+          "first draft",
+          "final draft",
+          "gives",
+          "feedback",
+          "continuous assessment",
+          "provides training",
+          "higher/tertiary education",
+          "further education",
+          "recognise",
+          "qualifications"
+        ],
+        "content": "You can improve your written style by using alternative collocations instead of do and get.\nexpression with do/get   alternatives\ndo an exam   I have to sit/take an exam in biology at the end of term.\ndo research, do a   Our class carried out / conducted a research project into the history\nresearch project   of our school.\ndo a course   I decided to enrol on / take a course in Computer programming.\ndo a degree/diploma   She studied for / took a degree in Engineering.\ndo a subject (e.g. law)   I studied/took history and economics in high school.\ndo an essay/assignment   All students have to write an essay/assignment at the end of term.\ndo a lecture/talk   Professor Parkinson gave a lecture on the American Civil War.\nget a degree/diploma   He obtained / was awarded a diploma in Town Planning in 2010.\nget a grade   Her essay received / was given an A-grade.\nget a qualification   You will need to obtain/acquire a qualification in social work.\nget an education   The country is poor; only 27% of children receive a basic education.\nCommon mistakes\nDon’t confuse pass an exam with sit/take an exam. Pass means to be successful in an exam or test.\nSay ‘I did my homework’, NOT ‘I made my homework.’\nb   Look at these conversations between a teacher and students. Note how the teacher uses more\nformal collocations to repeat what each student says.\nStudent: Do we have to go to all the lectures to do the course or just yours?\nTeacher:   You must attend all the lectures to complete the course.\nStudent: Excuse me. Where will next week’s class be? In this room?\nTeacher: No. Next week’s class will be held in Room 405.\nStudent: When do we have to give you our essays?\nTeacher:   You have to hand in your essays on Friday.\nStudent: When do we have to send in our university applications?\nTeacher:   You have to submit your application by December 1st.\nStudent: What do I have to do if I want to leave the course?\nTeacher:   If you want to withdraw from the course, you have to go to the College Office.\nc   More collocations connected with study and learning\nDo you keep a vocabulary notebook? It’s a good way of recording new collocations.\nI did the first draft of my essay last week and the final draft this week. I have to hand it in tomorrow.\nThen the teacher gives us feedback after about a week.\nWe don’t have exams at my school. We have continuous assessment. [system where the quality of a\nstudent’s work is judged by pieces of course work and not by one final examination]\nThe local technical college provides training for young people in a variety of professions.\nAfter secondary school, 30% of the population go on to higher/tertiary education, and 20% of\nadults do some sort of further education course during their lives.\nDoes your government recognise foreign qualifications for school teachers?",
+        "italic_spans": [
+          "do",
+          "get",
+          "Pass"
+        ],
+        "section_id": "A",
+        "title": "Alternatives to do and get"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {},
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Study and learning",
+  "toc_examples": [
+    "do research",
+    "attend a lecture",
+    "first draft"
+  ],
+  "topics": [
+    "education_and_learning"
+  ],
+  "unit_key": "ECI-INT-U028",
+  "unit_number": 28
+}

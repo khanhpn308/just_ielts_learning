@@ -1,0 +1,172 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U088.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    184
+  ],
+  "exercises": [
+    {
+      "content": "tube\n1 a of toothpaste 6 a of yoghurt\n2 two of milk 7 a large of matches\n3 four of cola 8 a of honey\n4 a of tuna 9 six of crisps\n5 a of chocolate\nbiscuits",
+      "exercise_id": "EX-EVU-B2-U088-88.1",
+      "exercise_number": "88.1",
+      "hidden_key": true,
+      "instructions": "Complete the blanks in the shopping list without looking at the opposite page.",
+      "physical_page": 184,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U088",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 Which two of the containers listed would you be most likely to find holding flowers in a garden?\na pot, a tub\n2 Which three are you most likely to find in a cellar?\n3 Which five of these would you be most likely to see in the drinks section of a large supermarket?\n4 Which five would you be most likely to see on the breakfast table?\n5 Which two containers might a postman carry the post in and which is bigger?\n6 Which two are often used for carrying shopping?",
+      "exercise_id": "EX-EVU-B2-U088-88.2",
+      "exercise_number": "88.2",
+      "hidden_key": true,
+      "instructions": "Try the following quiz about the words on the opposite page.",
+      "physical_page": 184,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U088",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 a jar of\n2 3 4 5 6\npeanut butter\n7 8 9 10 11 12",
+      "exercise_id": "EX-EVU-B2-U088-88.3",
+      "exercise_number": "88.3",
+      "hidden_key": true,
+      "instructions": "Name the containers and their contents.",
+      "physical_page": 184,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U088",
+      "visual_dependency": false
+    },
+    {
+      "content": "shopping, wastepaper, linen\n1 basket 5 jug\n2 box 6 glass\n3 bottle 7 pot\n4 bag",
+      "exercise_id": "EX-EVU-B2-U088-88.4",
+      "exercise_number": "88.4",
+      "hidden_key": true,
+      "instructions": "Think of other words which are often used with the following containers.",
+      "physical_page": 184,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U088",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_AUDIT",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": null,
+  "physical_pages": [
+    183,
+    184
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A Section A\nbag basket bowl box bucket\nbarrel bottle\ncase\ncrate\ncan carton (e.g. for glasses) glass jar jug mug\npack\npacket pan pot sack tin tub /tʌb/ tube /tʃuːb/\n\nB More information about these containers\ncontainer usually made of typical contents\nbag cloth, paper, plastic sweets, shopping, mail\nbarrel wood and metal oil, wine, beer\nbasket wicker, metal shopping, clothes, waste paper\nbottle glass, plastic milk, lemonade, wine\nbowl china, glass, wood fruit, soup, sugar\nbox cardboard, wood matches, tools, toys, chocolates\nbucket metal, plastic sand, water\ncan tin cola, beer\ncarton card milk, juice\ncase leather, wood, cardboard jewellery, spectacles, wine\ncrate wood, plastic bottles\nglass glass milk, water, wine\njar glass, pottery jam, honey, olives, instant coffee\njug pottery milk, cream, water\nmug pottery tea, coffee, cocoa\npack card cards, six cans of cola/beer\npacket card, paper, plastic tea, biscuits, cereal, crisps\npan metal food that is being cooked\npot plastic, metal, pottery yoghurt, plant, paint\nsack cloth, plastic coal, rubbish\ntin tin tomatoes, sardines, fruit\ntub wood, plastic, card flowers, rainwater, ice cream\ntube soft metal, plastic toothpaste, paint, ointment",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "bag basket bowl box bucket\nbarrel bottle\ncase\ncrate\ncan carton (e.g. for glasses) glass jar jug mug\npack\npacket pan pot sack tin tub /tʌb/ tube /tʃuːb/",
+        "examples": [
+          "can carton (e.g. for glasses) glass jar jug mug"
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "Section A",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [],
+        "warnings": []
+      },
+      {
+        "content": "container usually made of typical contents\nbag cloth, paper, plastic sweets, shopping, mail\nbarrel wood and metal oil, wine, beer\nbasket wicker, metal shopping, clothes, waste paper\nbottle glass, plastic milk, lemonade, wine\nbowl china, glass, wood fruit, soup, sugar\nbox cardboard, wood matches, tools, toys, chocolates\nbucket metal, plastic sand, water\ncan tin cola, beer\ncarton card milk, juice\ncase leather, wood, cardboard jewellery, spectacles, wine\ncrate wood, plastic bottles\nglass glass milk, water, wine\njar glass, pottery jam, honey, olives, instant coffee\njug pottery milk, cream, water\nmug pottery tea, coffee, cocoa\npack card cards, six cans of cola/beer\npacket card, paper, plastic tea, biscuits, cereal, crisps\npan metal food that is being cooked\npot plastic, metal, pottery yoghurt, plant, paint\nsack cloth, plastic coal, rubbish\ntin tin tomatoes, sardines, fruit\ntub wood, plastic, card flowers, rainwater, ice cream\ntube soft metal, plastic toothpaste, paint, ointment",
+        "examples": [],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "More information about these containers",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "container usually made of typical contents",
+            "expression": "container",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 183,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U088"
+            }
+          },
+          {
+            "example": "container usually made of typical contents",
+            "expression": "usually made of",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 183,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U088"
+            }
+          },
+          {
+            "example": "container usually made of typical contents",
+            "expression": "typical contents",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 183,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U088"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    183
+  ],
+  "title": "Containers and contents",
+  "topics": [
+    "culture_and_arts",
+    "transport_and_travel"
+  ],
+  "unit_key": "EVU-B2-U088",
+  "unit_number": 88,
+  "visual_dependency_notes": []
+}

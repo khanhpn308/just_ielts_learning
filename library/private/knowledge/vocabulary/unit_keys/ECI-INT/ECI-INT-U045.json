@@ -1,0 +1,59 @@
+{
+  "answer_key": {
+    "answers": {
+      "45.1": "1 I think caviar must be an acquired taste – I don’t like it very much.\n2 The delicious aroma of fresh coffee wafted in from the kitchen.\n3 The park was spoilt by the noxious fumes from the factory behind it.\n4 We just loved the fragrant perfume of the blossom on the trees.\n5 I particularly enjoy the subtle flavours that herbs give to food.\n6 Smell the bottle and tell me if the milk is sour or OK to drink still.\n7 I usually love coffee but this coffee is just too bitter for my taste.\n8 It must be the wet wood causing such acrid smoke from the bonfire.",
+      "45.2": "positive    negative\nappetising aroma    acrid smoke\nfragrant perfume    foul-smelling chemicals\nfresh scent    noxious fumes\noverpowering stink\nrevolting stench",
+      "45.3": "1 probably a lot, or at least as much as he can\n2 a light smell\na pleasant smell\n3 the smell of sweat\n4 Just a little – probably to check that it is all right and doesn’t, for example, need\nmore salt.\n5 No, not at all.\nIt would have seemed even worse.\n6 get the general idea\n7 something that has happened\n8 They both like a variety of things (e.g. books, films, music, clothes, holidays), not\njust food."
+    },
+    "exercises": {
+      "45.1": {
+        "annotated_answer_text": "1 I think caviar must be an acquired taste – I don’t like it very much.\n2 The delicious aroma of fresh coffee wafted in from the kitchen.\n3 The park was spoilt by the noxious fumes from the factory behind it.\n4 We just loved the fragrant perfume of the blossom on the trees.\n5 I particularly enjoy the subtle flavours that herbs give to food.\n6 Smell the bottle and tell me if the milk is sour or OK to drink still.\n7 I usually love coffee but this coffee is just too bitter for my taste.\n8 It must be the wet wood causing such acrid smoke from the bonfire.",
+        "answer_text": "1 I think caviar must be an acquired taste – I don’t like it very much.\n2 The delicious aroma of fresh coffee wafted in from the kitchen.\n3 The park was spoilt by the noxious fumes from the factory behind it.\n4 We just loved the fragrant perfume of the blossom on the trees.\n5 I particularly enjoy the subtle flavours that herbs give to food.\n6 Smell the bottle and tell me if the milk is sour or OK to drink still.\n7 I usually love coffee but this coffee is just too bitter for my taste.\n8 It must be the wet wood causing such acrid smoke from the bonfire.",
+        "exercise_id": "EX-ECI-INT-U045-45.1",
+        "exercise_number": "45.1",
+        "physical_pages": [
+          154
+        ],
+        "printed_pages": [
+          150
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "45.2": {
+        "annotated_answer_text": "positive    negative\nappetising aroma    acrid smoke\nfragrant perfume    foul-smelling chemicals\nfresh scent    noxious fumes\noverpowering stink\nrevolting stench",
+        "answer_text": "positive    negative\nappetising aroma    acrid smoke\nfragrant perfume    foul-smelling chemicals\nfresh scent    noxious fumes\noverpowering stink\nrevolting stench",
+        "exercise_id": "EX-ECI-INT-U045-45.2",
+        "exercise_number": "45.2",
+        "physical_pages": [
+          154
+        ],
+        "printed_pages": [
+          150
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      },
+      "45.3": {
+        "annotated_answer_text": "1 probably a lot, or at least as much as he can\n2 a light smell\na pleasant smell\n3 the smell of sweat\n4 Just a little – probably to check that it is all right and doesn’t, for example, need\nmore salt.\n5 No, not at all.\nIt would have seemed even worse.\n6 get the general idea\n7 something that has happened\n8 They both like a variety of things (e.g. books, films, music, clothes, holidays), not\njust food.",
+        "answer_text": "1 probably a lot, or at least as much as he can\n2 a light smell\na pleasant smell\n3 the smell of sweat\n4 Just a little – probably to check that it is all right and doesn’t, for example, need\nmore salt.\n5 No, not at all.\nIt would have seemed even worse.\n6 get the general idea\n7 something that has happened\n8 They both like a variety of things (e.g. books, films, music, clothes, holidays), not\njust food.",
+        "exercise_id": "EX-ECI-INT-U045-45.3",
+        "exercise_number": "45.3",
+        "physical_pages": [
+          154
+        ],
+        "printed_pages": [
+          150
+        ],
+        "strikethrough_corrections": [],
+        "verification_status": "authoritative_textbook_key"
+      }
+    },
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "2.1.0-a03-r1",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "unit_key": "ECI-INT-U045"
+}

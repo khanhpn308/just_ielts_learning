@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "60da9be132c5caf9c85d00b86891ad47b3913f21ca06e38fa70ef37a8baea0b9",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1202, 5618, 4766, 5738], \"page\": 62}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-06-RD02-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "The Ecological Importance of Bees",
+    "B": "The Evolutionary History of Bees",
+    "C": "The Social Behaviour of Bees",
+    "D": "The Geographical Distribution of Bees"
+  },
+  "passage_id": "PASSAGE-VOL03-06-RD02",
+  "prompt_text": "Which is the best title for Reading Passage 2?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-06-RD-026",
+  "question_number": 26,
+  "question_type": "multiple-choice-single"
+}

@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "fb81ab57eabcd45de7aaead204a5885cf114e272af8f5205d97bf83a03f15ad4",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1614, 7115, 7865, 7253], \"page\": 17}]",
+    "relative_path": "private/raw/VOL 1/TEST 5/Test_5.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-9e41207ac2e1",
+    "source_legacy_id": "SRC-031",
+    "source_sha256": "a39ddeb7b4bcf4a60deb9a3fbc5766bb72e5ba6c14fd8889528a7e1c1f65e663",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL01-05-RD03-G02",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "She wrote stories.",
+    "B": "She discussed the stories with them.",
+    "C": "She translated a popular book for the brothers using her talent for languages.",
+    "D": "She told the oral stories that were based on traditional Italian stories."
+  },
+  "passage_id": "PASSAGE-VOL01-05-RD03",
+  "prompt_text": "35. What did Marie Hassenpflug contribute to the Grimm’s Fairy tales?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL01-05-RD-035",
+  "question_number": 35,
+  "question_type": "multiple-choice-single"
+}

@@ -1,0 +1,54 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "b2b9567617db8216eefdd1633c89ab0a95b7e0f407487c13d39e33682b1583fb",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:compulsory_frame:2",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0001"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "Let's talk about what you do. Do you work or are you a student?",
+    "(Work) What kind of work do you do?",
+    "(Work) What do you find most interesting about your work? (Why?)",
+    "(Work) Which is more important to you – the people you work with or the work you do? (Why?)",
+    "(Work) Do you work best in the morning or the afternoon? (Why?)",
+    "(Study) What do you study?",
+    "(Study) What do you find most interesting about your studies? (Why?)",
+    "(Study) Which is more important to you – the teachers or the other students on your course? (Why?)",
+    "(Study) How much time do you spend studying every week?",
+    "(Study) How do you usually travel to the city where you study?",
+    "(Study) Do you study best in the morning or the afternoon? (Why?)",
+    "(Study) Have you always wanted to study this subject / these subjects? (Why? Why not?)"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "compulsory_frame",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    1
+  ],
+  "source_topic_number": 2,
+  "speaking_id": "SP-NB26Q3-PART1-002",
+  "target_vocabulary": [],
+  "topic": "Work / Study"
+}

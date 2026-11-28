@@ -1,0 +1,757 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/EVU-B2/EVU-B2-U015.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "answer_key_pdf_pages": [
+    211,
+    257
+  ],
+  "audio_required": false,
+  "exercise_pages": [
+    38
+  ],
+  "exercises": [
+    {
+      "content": "bachelor’s degree\n1 A first degree at college or university\n2 The lower level of postgraduate degree\n3 The highest university degree\n4 A person who is studying for their first degree\n5 A person who has completed their first degree\n6 A person who is studying for a master’s or PhD",
+      "exercise_id": "EX-EVU-B2-U015-15.1",
+      "exercise_number": "15.1",
+      "hidden_key": true,
+      "instructions": "What do we call …?",
+      "physical_page": 38,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U015",
+      "visual_dependency": false
+    },
+    {
+      "content": "1 This undergraduate credit / programme / field lasts four years.\n2 To complete the year students need 180 lectures / credits / modules. 60 of these are for the thesis.\n3 After three years, you will research / credit / graduate with a bachelor’s degree.\n4 My master’s field / credit / dissertation on modern English literature was 120 pages long.\n5 Dr Lewis has been doing research / thesis / field into dolphin behaviour and has made a very\nimportant discovery.\n6 Lucy is an expert in the field / programme / research of ancient history and has just completed\nher PhD on Greek art.",
+      "exercise_id": "EX-EVU-B2-U015-15.2",
+      "exercise_number": "15.2",
+      "hidden_key": true,
+      "instructions": "Choose the correct option to complete each sentence.",
+      "physical_page": 38,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U015",
+      "visual_dependency": false
+    },
+    {
+      "content": "campus\n1 A is a place where the university buildings are located.\n2 Student accommodation is called .\n3 Academic staff, such as professors, tutors and , have offices at\nthe university.\n4 are meetings (one-to-one or in small groups) with a tutor.\n5 Students listen to talks in a .\n6 Some are attended by two hundred students.",
+      "exercise_id": "EX-EVU-B2-U015-15.3",
+      "exercise_number": "15.3",
+      "hidden_key": true,
+      "instructions": "Fill the gaps with words from B opposite.",
+      "physical_page": 38,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U015",
+      "visual_dependency": false
+    },
+    {
+      "content": "finance\n1 There are two types of student unions: student loans and scholarships.\n2 You must pay your entry requirements by 17th September.\n3 A great way of meeting new people on campus is to join some of the student scholarships and clubs.\n4 The admissions office helps current students with their problems and life on campus.\n5 Before you submit your application, read the student loan thoroughly.",
+      "exercise_id": "EX-EVU-B2-U015-15.4",
+      "exercise_number": "15.4",
+      "hidden_key": true,
+      "instructions": "Correct the mistakes in these sentences.",
+      "physical_page": 38,
+      "source_id": "EVU-B2",
+      "unit_key": "EVU-B2-U015",
+      "visual_dependency": false
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Is the system of university studies similar in your country?\nMake a list of similarities and differences.",
+  "physical_pages": [
+    37,
+    38
+  ],
+  "processing_version": "1.1.0",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "theory": {
+    "raw_text": "A University studies\nStudents who attend university in the UK start with undergraduate studies, which are usually the\nstudies towards a bachelor’s degree [a first degree at university]. They follow a programme of different\nmodules [parts of the university course]. They usually have to complete a certain number of credits each\nyear. For example, if the students need 180 credits, they might take two modules of\n60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When\nthey have graduated [completed their bachelor’s degree], students become graduates.\nIf they want to continue their university education, students can begin postgraduate studies. The\nfirst stage of this would be a master’s degree, and after that they can do a PhD (doctor of philosophy)\n[the highest university degree]. Postgraduate studies require students to specialise in a particular field,\nand they often do research. They usually have to write another dissertation (for a master’s degree)\nor a thesis (for a PhD).\n\nB People, places, and types of classes\nA university campus A lecture theatre A tutorial\nIf you visit a university campus, you’ll see a\nlecture theatre (or a lecture hall). During lectures,\nstudents listen to a lecturer and take notes. Some\nmodules have seminars where smaller groups\ndiscuss the subject in detail. The academic staff\n[people who teach] might also include tutors, who\nteach students individually or in small groups, in\nsessions called tutorials. Many students live on\ncampus in halls of residence (or halls).\n\nC Student services\nAdmissions1 Funding3 Student Union\nTo apply for one of our Tuition fees4 should be Visit our student union7\npostgraduate programmes, check paid at the beginning of page to find out more\nthe entry requirements2 on the the academic year. To apply about student societies\nprogramme page. Then click here for a student loan5 and clubs.\nto submit your application. or a scholarship6 click here.",
+    "register_notes": [],
+    "sections": [
+      {
+        "content": "Students who attend university in the UK start with undergraduate studies, which are usually the\nstudies towards a bachelor’s degree [a first degree at university]. They follow a programme of different\nmodules [parts of the university course]. They usually have to complete a certain number of credits each\nyear. For example, if the students need 180 credits, they might take two modules of\n60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When\nthey have graduated [completed their bachelor’s degree], students become graduates.\nIf they want to continue their university education, students can begin postgraduate studies. The\nfirst stage of this would be a master’s degree, and after that they can do a PhD (doctor of philosophy)\n[the highest university degree]. Postgraduate studies require students to specialise in a particular field,\nand they often do research. They usually have to write another dissertation (for a master’s degree)\nor a thesis (for a PhD).",
+        "examples": [
+          "they have graduated [completed their bachelor’s degree], students become graduates.",
+          "or a thesis (for a PhD)."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "A",
+        "semantic_distinctions": [],
+        "title": "University studies",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "undergraduate studies",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "bachelor’s degree",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "a first degree at university",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "programme",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "modules",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "parts of the university course",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "credits",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "dissertation",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "long piece of writing",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "graduated",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "completed their bachelor’s degree",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Students who attend university in the UK start with undergraduate studies, which are usually the studies towards a bachelor’s degree [a first degree at university]. They follow a programme of different modules [parts of the university course]. They usually have to complete a certain number of credits each year. For example, if the students need 180 credits, they might take two modules of 60 credits each, and their dissertation [long piece of writing] might be worth another 60 credits. When they have graduated [completed their bachelor’s degree], students become graduates.",
+            "expression": "graduates",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If they want to continue their university education, students can begin postgraduate studies. The first stage of this would be a master’s degree, and after that they can do a PhD (doctor of philosophy)",
+            "expression": "postgraduate studies",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If they want to continue their university education, students can begin postgraduate studies. The first stage of this would be a master’s degree, and after that they can do a PhD (doctor of philosophy)",
+            "expression": "master’s degree",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If they want to continue their university education, students can begin postgraduate studies. The first stage of this would be a master’s degree, and after that they can do a PhD (doctor of philosophy)",
+            "expression": "PhD",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "[the highest university degree]. Postgraduate studies require students to specialise in a particular field, and they often do research. They usually have to write another dissertation (for a master’s degree)",
+            "expression": "field",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "the highest university degree",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "or a thesis (for a PhD).",
+            "expression": "thesis",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "A",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "A university campus A lecture theatre A tutorial\nIf you visit a university campus, you’ll see a\nlecture theatre (or a lecture hall). During lectures,\nstudents listen to a lecturer and take notes. Some\nmodules have seminars where smaller groups\ndiscuss the subject in detail. The academic staff\n[people who teach] might also include tutors, who\nteach students individually or in small groups, in\nsessions called tutorials. Many students live on\ncampus in halls of residence (or halls).",
+        "examples": [
+          "campus in halls of residence (or halls)."
+        ],
+        "footnotes": [],
+        "register_notes": [],
+        "section_id": "B",
+        "semantic_distinctions": [],
+        "title": "People, places, and types of classes",
+        "usage_notes": [
+          {
+            "box_type": "Language help",
+            "raw_lines": [
+              "An undergraduate (student) or undergrad is",
+              "a student studying for their bachelor’s degree.",
+              "A postgraduate (student) or postgrad is a",
+              "student studying for their master’s or a PhD.",
+              "Notice that postgraduate and undergraduate",
+              "can be used as nouns or adjectives."
+            ],
+            "text": "An undergraduate (student) or undergrad is a student studying for their bachelor’s degree. A postgraduate (student) or postgrad is a student studying for their master’s or a PhD. Notice that postgraduate and undergraduate can be used as nouns or adjectives."
+          }
+        ],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "A university campus",
+            "expression": "A university campus",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "A lecture theatre",
+            "expression": "A lecture theatre",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "A tutorial",
+            "expression": "A tutorial",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "university campus",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "lecture theatre",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "lectures",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "lecturer",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "seminars",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "academic staff",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "people who teach",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "tutors",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "tutorials",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "on campus",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "halls of residence",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "If you visit a university campus, you’ll see a lecture theatre (or a lecture hall). During lectures, students listen to a lecturer and take notes. Some modules have seminars where smaller groups discuss the subject in detail. The academic staff [people who teach] might also include tutors, who teach students individually or in small groups, in sessions called tutorials. Many students live on campus in halls of residence (or halls).",
+            "expression": "halls",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "B",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          }
+        ],
+        "warnings": []
+      },
+      {
+        "content": "Admissions1 Funding3 Student Union\nTo apply for one of our Tuition fees4 should be Visit our student union7\npostgraduate programmes, check paid at the beginning of page to find out more\nthe entry requirements2 on the the academic year. To apply about student societies\nprogramme page. Then click here for a student loan5 and clubs.\nto submit your application. or a scholarship6 click here.",
+        "examples": [
+          "programme page. Then click here for a student loan and clubs.",
+          "to submit your application. or a scholarshipclick here."
+        ],
+        "footnotes": [
+          {
+            "definition": "a university department that deals with new applications and new students",
+            "number": "1"
+          },
+          {
+            "definition": "qualifications that are needed to enter a programme",
+            "number": "2"
+          },
+          {
+            "definition": "money that students can receive",
+            "number": "3"
+          },
+          {
+            "definition": "money that students have to pay for their course",
+            "number": "4"
+          },
+          {
+            "definition": "money that a student borrows to pay for their course",
+            "number": "5"
+          },
+          {
+            "definition": "money that is given to a student to pay for a course (usually for students who are doing well at school)",
+            "number": "6"
+          },
+          {
+            "definition": "an organization that deals with student issues and student life on campus, and a place where students can meet",
+            "number": "7"
+          }
+        ],
+        "register_notes": [],
+        "section_id": "C",
+        "semantic_distinctions": [],
+        "title": "Student services",
+        "usage_notes": [],
+        "usage_patterns": [],
+        "vocabulary_items": [
+          {
+            "example": "Admissions To apply for one of our postgraduate programmes, check the entry requirementson the programme page. Then click here to submit your application.",
+            "expression": "Admissions",
+            "footnote_ref": "1",
+            "ipa": null,
+            "meaning_or_gloss": "a university department that deals with new applications and new students",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Admissions To apply for one of our postgraduate programmes, check the entry requirementson the programme page. Then click here to submit your application.",
+            "expression": "entry requirements",
+            "footnote_ref": "2",
+            "ipa": null,
+            "meaning_or_gloss": "qualifications that are needed to enter a programme",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Admissions To apply for one of our postgraduate programmes, check the entry requirementson the programme page. Then click here to submit your application.",
+            "expression": "submit your application",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Funding Tuition feesshould be paid at the beginning of the academic year. To apply for a student loan or a scholarshipclick here.",
+            "expression": "Funding",
+            "footnote_ref": "3",
+            "ipa": null,
+            "meaning_or_gloss": "money that students can receive",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Funding Tuition feesshould be paid at the beginning of the academic year. To apply for a student loan or a scholarshipclick here.",
+            "expression": "Tuition fees",
+            "footnote_ref": "4",
+            "ipa": null,
+            "meaning_or_gloss": "money that students have to pay for their course",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Funding Tuition feesshould be paid at the beginning of the academic year. To apply for a student loan or a scholarshipclick here.",
+            "expression": "student loan",
+            "footnote_ref": "5",
+            "ipa": null,
+            "meaning_or_gloss": "money that a student borrows to pay for their course",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Funding Tuition feesshould be paid at the beginning of the academic year. To apply for a student loan or a scholarshipclick here.",
+            "expression": "scholarship",
+            "footnote_ref": "6",
+            "ipa": null,
+            "meaning_or_gloss": "money that is given to a student to pay for a course (usually for students who are doing well at school)",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Student Union Visit our student union page to find out more about student societies and clubs.",
+            "expression": "Student Union",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Student Union Visit our student union page to find out more about student societies and clubs.",
+            "expression": "student union",
+            "footnote_ref": "7",
+            "ipa": null,
+            "meaning_or_gloss": "an organization that deals with student issues and student life on campus, and a place where students can meet",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          },
+          {
+            "example": "Student Union Visit our student union page to find out more about student societies and clubs.",
+            "expression": "student societies",
+            "footnote_ref": null,
+            "ipa": null,
+            "meaning_or_gloss": "",
+            "provenance": "authoritative_textbook",
+            "register": [],
+            "source_locator": {
+              "physical_page": 37,
+              "section_id": "C",
+              "source_id": "EVU-B2",
+              "unit_key": "EVU-B2-U015"
+            }
+          }
+        ],
+        "warnings": []
+      }
+    ],
+    "semantic_distinctions": [],
+    "usage_notes": [
+      {
+        "box_type": "Language help",
+        "raw_lines": [
+          "An undergraduate (student) or undergrad is",
+          "a student studying for their bachelor’s degree.",
+          "A postgraduate (student) or postgrad is a",
+          "student studying for their master’s or a PhD.",
+          "Notice that postgraduate and undergraduate",
+          "can be used as nouns or adjectives."
+        ],
+        "text": "An undergraduate (student) or undergrad is a student studying for their bachelor’s degree. A postgraduate (student) or postgrad is a student studying for their master’s or a PhD. Notice that postgraduate and undergraduate can be used as nouns or adjectives."
+      }
+    ],
+    "warnings": [],
+    "word_families": []
+  },
+  "theory_pages": [
+    37
+  ],
+  "title": "Higher education",
+  "topics": [
+    "education_and_learning"
+  ],
+  "unit_key": "EVU-B2-U015",
+  "unit_number": 15,
+  "visual_dependency_notes": []
+}

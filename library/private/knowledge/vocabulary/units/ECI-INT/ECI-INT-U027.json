@@ -1,0 +1,1411 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U027.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: Work and study",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-001",
+      "collocation_type": "adjective + noun",
+      "expression": "anti-virus software",
+      "grammar_pattern": "adj + n",
+      "headword": "anti-virus",
+      "index_pdf_page": 163,
+      "normalized_expression": "anti-virus software",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "• Make sure you install anti-virus software.   contain malware which could allow"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-002",
+      "collocation_type": "verb + noun",
+      "expression": "open an attachment",
+      "grammar_pattern": "v + np",
+      "headword": "attach",
+      "index_pdf_page": 163,
+      "normalized_expression": "open an attachment",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "• Never click on a link or open an attachment   files to a cloud^4 storage system or use a"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] online"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-003",
+      "collocation_type": "noun + verb",
+      "expression": "back issues",
+      "grammar_pattern": "n + v",
+      "headword": "back",
+      "index_pdf_page": 164,
+      "normalized_expression": "back issues",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-004",
+      "collocation_type": "collocational phrase",
+      "expression": "back up your files",
+      "grammar_pattern": "multiword phrase",
+      "headword": "back up",
+      "index_pdf_page": 164,
+      "normalized_expression": "back up your files",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "• Update your anti-virus program regularly   • Always back up your files^3 and any"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] make a copy of your files"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-005",
+      "collocation_type": "noun + noun / compound",
+      "expression": "cloud storage",
+      "grammar_pattern": "n + n",
+      "headword": "cloud",
+      "index_pdf_page": 167,
+      "normalized_expression": "cloud storage",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U027-27.3",
+          "origin": "original_textbook_exercise",
+          "physical_page": 63,
+          "printed_page": 59,
+          "text": "5 Who uses cloud storage? .............................................."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-006",
+      "collocation_type": "noun + noun / compound",
+      "expression": "computer crashes",
+      "grammar_pattern": "n + n",
+      "headword": "computer",
+      "index_pdf_page": 167,
+      "normalized_expression": "computer crashes",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-007",
+      "collocation_type": "collocational phrase",
+      "expression": "hack into someone’s computer",
+      "grammar_pattern": "multiword phrase",
+      "headword": "computer",
+      "index_pdf_page": 167,
+      "normalized_expression": "hack into someone’s computer",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-008",
+      "collocation_type": "collocational phrase",
+      "expression": "copy and paste",
+      "grammar_pattern": "multiword phrase",
+      "headword": "copy",
+      "index_pdf_page": 168,
+      "normalized_expression": "copy and paste",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "And remember, once you’ve found information you want to use, don’t just copy and paste it into your essay!"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-009",
+      "collocation_type": "noun + noun / compound",
+      "expression": "download applications",
+      "grammar_pattern": "n + n",
+      "headword": "download",
+      "index_pdf_page": 170,
+      "normalized_expression": "download applications",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "• Only download free applications from companies that you trust."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-010",
+      "collocation_type": "verb + adverb",
+      "expression": "evaluate critically",
+      "grammar_pattern": "v + adv",
+      "headword": "evaluate",
+      "index_pdf_page": 172,
+      "normalized_expression": "evaluate critically",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-011",
+      "collocation_type": "collocational phrase",
+      "expression": "hints and tips",
+      "grammar_pattern": "multiword phrase",
+      "headword": "hint",
+      "index_pdf_page": 177,
+      "normalized_expression": "hints and tips",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "For example, many search engines have ‘hints and tips’ pages which show you how to use them more efficiently and this can help you to refine your search2."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-012",
+      "collocation_type": "collocational phrase",
+      "expression": "click on a link",
+      "grammar_pattern": "multiword phrase",
+      "headword": "lined",
+      "index_pdf_page": 179,
+      "normalized_expression": "click on a link",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "• Never click on a link or open an attachment   files to a cloud^4 storage system or use a"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] online"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-013",
+      "collocation_type": "noun + verb",
+      "expression": "memory stick",
+      "grammar_pattern": "n + v",
+      "headword": "memory",
+      "index_pdf_page": 181,
+      "normalized_expression": "memory stick",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "in an email if you do not know the person   memory stick^5."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] a small piece of equipment you connect to a computer"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-014",
+      "collocation_type": "verb + noun",
+      "expression": "make a note",
+      "grammar_pattern": "v + np",
+      "headword": "nose",
+      "index_pdf_page": 182,
+      "normalized_expression": "make a note",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "A good place to start is by looking at a definition of your topic or your essay question and making a note of any keywords."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-015",
+      "collocation_type": "adjective + noun",
+      "expression": "online resources",
+      "grammar_pattern": "adj + n",
+      "headword": "online",
+      "index_pdf_page": 182,
+      "normalized_expression": "online resources",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-016",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "place to start",
+      "grammar_pattern": "v + prep + np",
+      "headword": "place",
+      "index_pdf_page": 183,
+      "normalized_expression": "place to start",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "A good place to start is by looking at a definition of your topic or your essay question and making a note of any keywords."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-017",
+      "collocation_type": "verb + noun",
+      "expression": "keep a record (of)",
+      "grammar_pattern": "v + np",
+      "headword": "record",
+      "index_pdf_page": 185,
+      "normalized_expression": "keep a record (of)",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "Be sure you keep a record of the source so you can reference it correctly in your work."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-018",
+      "collocation_type": "verb + noun",
+      "expression": "refine your search",
+      "grammar_pattern": "v + np",
+      "headword": "refine",
+      "index_pdf_page": 185,
+      "normalized_expression": "refine your search",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-019",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "search by keyword",
+      "grammar_pattern": "v + prep + np",
+      "headword": "search",
+      "index_pdf_page": 187,
+      "normalized_expression": "search by keyword",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "You can often search by keyword in back issues5 to find older articles that might be relevant."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-020",
+      "collocation_type": "noun + noun / compound",
+      "expression": "block spam",
+      "grammar_pattern": "n + n",
+      "headword": "spacious",
+      "index_pdf_page": 189,
+      "normalized_expression": "block spam",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "block spam^1.   passwords or bank details."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] stop unwanted emails"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-021",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "subscribe to online journals",
+      "grammar_pattern": "v + prep + np",
+      "headword": "subscribe",
+      "index_pdf_page": 190,
+      "normalized_expression": "subscribe to online journals",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-022",
+      "collocation_type": "verb + adverb",
+      "expression": "update regularly",
+      "grammar_pattern": "v + adv",
+      "headword": "update",
+      "index_pdf_page": 192,
+      "normalized_expression": "update regularly",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-023",
+      "collocation_type": "collocational phrase",
+      "expression": "upload your files",
+      "grammar_pattern": "multiword phrase",
+      "headword": "upload",
+      "index_pdf_page": 192,
+      "normalized_expression": "upload your files",
+      "original_examples": [],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-024",
+      "collocation_type": "verb + noun",
+      "expression": "do a web search",
+      "grammar_pattern": "v + np",
+      "headword": "weather",
+      "index_pdf_page": 193,
+      "normalized_expression": "do a web search",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "Use those to do a web search and start reading through the results."
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-025",
+      "collocation_type": "noun + verb",
+      "expression": "flash drive",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "flash drive",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "Some apps to store data [also called a flash drive or USB stick]"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U027-026",
+      "collocation_type": "noun + verb",
+      "expression": "USB stick",
+      "grammar_pattern": "n + v",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "usb stick",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 62,
+          "printed_page": 58,
+          "section_id": "A",
+          "text": "Some apps to store data [also called a flash drive or USB stick]"
+        }
+      ],
+      "physical_page": 62,
+      "printed_page": 58,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "science_and_technology"
+      ],
+      "unit_key": "ECI-INT-U027",
+      "unit_number": 27,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U027-27.1",
+        "exercise_number": "27.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 63,
+        "prerequisite_confidence": "high",
+        "printed_page": 59,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U027-008",
+          "COL-ECI-INT-U027-011",
+          "COL-ECI-INT-U027-014",
+          "COL-ECI-INT-U027-018",
+          "COL-ECI-INT-U027-019",
+          "COL-ECI-INT-U027-021"
+        ],
+        "required_expressions": [
+          "copy and paste",
+          "hints and tips",
+          "make a note",
+          "refine your search",
+          "search by keyword",
+          "subscribe to online journals"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U027-008",
+            "evidence_source": "prompt",
+            "expression": "copy and paste",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-011",
+            "evidence_source": "prompt",
+            "expression": "hints and tips",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-014",
+            "evidence_source": "prompt",
+            "expression": "make a note",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-018",
+            "evidence_source": "prompt",
+            "expression": "refine your search",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-019",
+            "evidence_source": "prompt",
+            "expression": "search by keyword",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-021",
+            "evidence_source": "prompt",
+            "expression": "subscribe to online journals",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U027"
+      },
+      "annotated_content": "1 When I write an essay, I start by doing a web   a) and tips pages which helped me when I\n2 Many university libraries subscribe to   started writing essays.\n3 The college website has some good hints   b) a note of it! I’ll have to email him.\n4 When I find a useful site, I usually copy and   c) online journals so that students can access\n5 Our professor mentioned a really useful   them for free.\nwebsite, but I didn’t make   d) search of key words in the question.\ne) your search by using more keywords.\n6 If you get too many results, you could refine\nf) paste the address into a separate document.",
+      "content": "1 When I write an essay, I start by doing a web   a) and tips pages which helped me when I\n2 Many university libraries subscribe to   started writing essays.\n3 The college website has some good hints   b) a note of it! I’ll have to email him.\n4 When I find a useful site, I usually copy and   c) online journals so that students can access\n5 Our professor mentioned a really useful   them for free.\nwebsite, but I didn’t make   d) search of key words in the question.\ne) your search by using more keywords.\n6 If you get too many results, you could refine\nf) paste the address into a separate document.",
+      "exercise_id": "EX-ECI-INT-U027-27.1",
+      "exercise_number": "27.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Match the beginning of each sentence on the left with its ending on the right.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 63,
+      "printed_page": 59,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U027"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U027-27.2",
+        "exercise_number": "27.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 63,
+        "prerequisite_confidence": "high",
+        "printed_page": 59,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U027-004",
+          "COL-ECI-INT-U027-006",
+          "COL-ECI-INT-U027-012",
+          "COL-ECI-INT-U027-020",
+          "COL-ECI-INT-U027-023"
+        ],
+        "required_expressions": [
+          "back up your files",
+          "computer crashes",
+          "click on a link",
+          "block spam",
+          "upload your files"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U027-004",
+            "evidence_source": "answer_key",
+            "expression": "back up your files",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-006",
+            "evidence_source": "prompt",
+            "expression": "computer crashes",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-012",
+            "evidence_source": "answer_key",
+            "expression": "click on a link",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-020",
+            "evidence_source": "prompt",
+            "expression": "block spam",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-023",
+            "evidence_source": "prompt",
+            "expression": "upload your files",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U027"
+      },
+      "annotated_content": "1 Someone crashed / hacked / backed into my computer and changed my passwords.\n2 This new software is really effective at crashing / sending / blocking spam from my email account. I\nhardly ever get junk emails anymore!\n3 Poor Lorna. Her computer crashed / hacked / blocked and she lost all her work!\n4 Be sure you storage / back up / link your files, so you don’t lose anything.\n5 Every time I put / switch / click on the link you sent me, my browser crashes.\n6 I wanted to upload / backup / download a vocab app, but there’s not enough space on my phone.",
+      "content": "1 Someone crashed / hacked / backed into my computer and changed my passwords.\n2 This new software is really effective at crashing / sending / blocking spam from my email account. I\nhardly ever get junk emails anymore!\n3 Poor Lorna. Her computer crashed / hacked / blocked and she lost all her work!\n4 Be sure you storage / back up / link your files, so you don’t lose anything.\n5 Every time I put / switch / click on the link you sent me, my browser crashes.\n6 I wanted to upload / backup / download a vocab app, but there’s not enough space on my phone.",
+      "exercise_id": "EX-ECI-INT-U027-27.2",
+      "exercise_number": "27.2",
+      "hidden_key": true,
+      "instructions": "Look at B. Choose the correct collocation.",
+      "italic_spans": [
+        "crashed / hacked / backed",
+        "crashing / sending / blocking",
+        "crashed / hacked / blocked",
+        "storage / back up / link",
+        "put / switch / click",
+        "upload / backup / download"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 63,
+      "printed_page": 59,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U027"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U027-27.3",
+        "exercise_number": "27.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 63,
+        "prerequisite_confidence": "high",
+        "printed_page": 59,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U027-001",
+          "COL-ECI-INT-U027-002",
+          "COL-ECI-INT-U027-005",
+          "COL-ECI-INT-U027-013",
+          "COL-ECI-INT-U027-022"
+        ],
+        "required_expressions": [
+          "anti-virus software",
+          "open an attachment",
+          "cloud storage",
+          "memory stick",
+          "update regularly"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U027-001",
+            "evidence_source": "prompt",
+            "expression": "anti-virus software",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-002",
+            "evidence_source": "prompt",
+            "expression": "open an attachment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-005",
+            "evidence_source": "prompt",
+            "expression": "cloud storage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-013",
+            "evidence_source": "prompt",
+            "expression": "memory stick",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-022",
+            "evidence_source": "prompt",
+            "expression": "update regularly",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U027"
+      },
+      "annotated_content": "Saleema:   I didn’t want to spend money on it. But now my computer is infected with a virus and I\nhave to pay to get it fixed.\nHelena:   I always keep a copy of all my work on it, and take it home every night so I can do more\nwork in the evenings.\nSteve:   I was working on my presentation and suddenly the screen went black.\nNed:   I can’t open the file you sent. It says I don’t have permission to view it.\nElise:   I always update the software every month to make sure my computer is protected.\nEthan: My photos are all online, which means I can access them on any computer.\n1 Whose computer crashed?..............................................   4 Who is talking about a memory stick?\n..............................................\n2 Who updates their virus protection regularly?\n..............................................   5 Who uses cloud storage?..............................................\n3 Who doesn’t have anti-virus software?   6 Who is having trouble opening an attachment?\n..............................................   ..............................................",
+      "content": "Saleema:   I didn’t want to spend money on it. But now my computer is infected with a virus and I\nhave to pay to get it fixed.\nHelena:   I always keep a copy of all my work on it, and take it home every night so I can do more\nwork in the evenings.\nSteve:   I was working on my presentation and suddenly the screen went black.\nNed:   I can’t open the file you sent. It says I don’t have permission to view it.\nElise:   I always update the software every month to make sure my computer is protected.\nEthan: My photos are all online, which means I can access them on any computer.\n1 Whose computer crashed?..............................................   4 Who is talking about a memory stick?\n..............................................\n2 Who updates their virus protection regularly?\n..............................................   5 Who uses cloud storage? ..............................................\n3 Who doesn’t have anti-virus software?   6 Who is having trouble opening an attachment?\n..............................................   ..............................................",
+      "exercise_id": "EX-ECI-INT-U027-27.3",
+      "exercise_number": "27.3",
+      "hidden_key": true,
+      "instructions": "Read these remarks by different people. Then answer the questions.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 63,
+      "printed_page": 59,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U027"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U027-27.4",
+        "exercise_number": "27.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 63,
+        "prerequisite_confidence": "high",
+        "printed_page": 59,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U027-001",
+          "COL-ECI-INT-U027-005",
+          "COL-ECI-INT-U027-011",
+          "COL-ECI-INT-U027-013"
+        ],
+        "required_expressions": [
+          "anti-virus software",
+          "cloud storage",
+          "hints and tips",
+          "memory stick"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U027-001",
+            "evidence_source": "prompt",
+            "expression": "anti-virus software",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-005",
+            "evidence_source": "prompt",
+            "expression": "cloud storage",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-011",
+            "evidence_source": "prompt",
+            "expression": "hints and tips",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-013",
+            "evidence_source": "prompt",
+            "expression": "memory stick",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U027"
+      },
+      "annotated_content": "1 It took ages, but he finally uploaded all his.............................................. to the cloud.\na) data   b) files   c) spam\n2 I need to back up my...............................................\na) hints and tips   b) folders   c) data\n3 Somebody hacked into my...............................................\na) computer   b) virus   c) system\n4 I always back up my most important files on a(n)...............................................\na) anti-virus software   b) cloud storage system   c) memory stick",
+      "content": "1 It took ages, but he finally uploaded all his .............................................. to the cloud.\na) data   b) files   c) spam\n2 I need to back up my ...............................................\na) hints and tips   b) folders   c) data\n3 Somebody hacked into my ...............................................\na) computer   b) virus   c) system\n4 I always back up my most important files on a(n) ...............................................\na) anti-virus software   b) cloud storage system   c) memory stick",
+      "exercise_id": "EX-ECI-INT-U027-27.4",
+      "exercise_number": "27.4",
+      "hidden_key": true,
+      "instructions": "Choose the word which does NOT fit in each sentence",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 63,
+      "printed_page": 59,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U027"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U027-27.5",
+        "exercise_number": "27.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 63,
+        "prerequisite_confidence": "high",
+        "printed_page": 59,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U027-003",
+          "COL-ECI-INT-U027-010",
+          "COL-ECI-INT-U027-014",
+          "COL-ECI-INT-U027-019"
+        ],
+        "required_expressions": [
+          "back issues",
+          "evaluate critically",
+          "make a note",
+          "search by keyword"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U027-003",
+            "evidence_source": "answer_key",
+            "expression": "back issues",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-010",
+            "evidence_source": "answer_key",
+            "expression": "evaluate critically",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-014",
+            "evidence_source": "answer_key",
+            "expression": "make a note",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U027-019",
+            "evidence_source": "answer_key",
+            "expression": "search by keyword",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U027"
+      },
+      "annotated_content": "1 note / websites / most / I / a / of / the / made / useful\n2 the / keyword / can / by / search / You / database\n3 from / need / evaluate / You / to / information / critically / websites\n4 some / searched / We / through / the / of / issues / back",
+      "content": "1 note / websites / most / I / a / of / the / made / useful\n2 the / keyword / can / by / search / You / database\n3 from / need / evaluate / You / to / information / critically / websites\n4 some / searched / We / through / the / of / issues / back",
+      "exercise_id": "EX-ECI-INT-U027-27.5",
+      "exercise_number": "27.5",
+      "hidden_key": true,
+      "instructions": "Put the words in order to make sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 63,
+      "printed_page": 59,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U027"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    62,
+    63
+  ],
+  "printed_pages": [
+    58,
+    59
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "stop unwanted emails",
+      "2": "get into (a computer system) illegally",
+      "3": "make a copy of your files",
+      "4": "online",
+      "5": "a small piece of equipment you connect to a computer"
+    },
+    "raw_text": "A  Online research\nONLINE RESEARCH PROGRAMS CAREERS ADMISSIONS CONTACT ...\nOnline Research\nWhat’s the best way to use the Internet for your research? Here’s our\nquick guide:\nA good place to start is by looking at a definition of your topic or\nyour essay question and making a note of any keywords. Use those to\ndo a web search and start reading through the results.\nYou may not find what you need first time, but there are a lot of online\nresources1 to help you search effectively. For example, many search\nengines have ‘hints and tips’ pages which show you how to use them\nmore efficiently and this can help you to refine your search2.\nIt’s important to evaluate sites critically3, so check who wrote the\ninformation and when.\nOne way to access reliable information is to subscribe to online\njournals4 to get more information on specific topics such as medicine,\nscience etc. You can often search by keyword in back issues5 to find\nolder articles that might be relevant.\nAnd remember, once you’ve found information you want to use, don’t\njust copy and paste it into your essay! You will need to rewrite the\ninformation in your own words. Be sure you keep a record of the\nsource so you can reference it correctly in your work.\n^1 useful online materials   ^3 think carefully about whether something is reliable\n^2 make your search more accurate (e.g. by searching   or truthful\nfor more words or changing the settings)   ^4 to pay for or ask to receive (journals) regularly\n^5 previous editions of a magazine, newspaper or journal\nb   Problems and solutions\nHOME ASSIGNMENTS COMPUTER SKILLS COMPUTER SECURITY\nCOMPUTER SECURITY\nHere are some important ‘do’s and don’t’s for computer security:\n• Make sure you install anti-virus software.   contain malware which could allow\nThis will protect your computer from viruses.   someone to hack into^2 your computer\nSome anti-virus products will also help to   and steal personal information such as\nblock spam^1.   passwords or bank details.\n• Update your anti-virus program regularly   • Always back up your files^3 and any\nto make sure you are always protected   documents (such as notes and assignments)\nagainst the latest threats.   you are working on. You can upload your\n• Never click on a link or open an attachment   files to a cloud^4 storage system or use a\nin an email if you do not know the person   memory stick^5. This means if your computer\nwho sent it.   crashes and you lose your files, you will\nalways have another copy.\n• Only download free applications from\ncompanies that you trust. Some apps\nto store data [also called a flash drive or USB stick]\n\nFootnotes:\n^1 stop unwanted emails\n^2 get into (a computer system) illegally\n^3 make a copy of your files\n^4 online\n^5 a small piece of equipment you connect to a computer",
+    "sections": [
+      {
+        "bold_spans": [
+          "Online Research",
+          "Problems and solutions",
+          "anti-virus software",
+          "hack",
+          "into",
+          "your",
+          "computer",
+          "block spam",
+          "Update",
+          "regularly",
+          "back",
+          "up",
+          "files",
+          "upload",
+          "click on a link",
+          "open an attachment",
+          "cloud",
+          "storage",
+          "memory",
+          "stick",
+          "crashes",
+          "download",
+          "applications",
+          "flash drive",
+          "USB stick"
+        ],
+        "content": "ONLINE RESEARCH PROGRAMS CAREERS ADMISSIONS CONTACT ...\nOnline Research\nWhat’s the best way to use the Internet for your research? Here’s our\nquick guide:\nA good place to start is by looking at a definition of your topic or\nyour essay question and making a note of any keywords. Use those to\ndo a web search and start reading through the results.\nYou may not find what you need first time, but there are a lot of online\nresources1 to help you search effectively. For example, many search\nengines have ‘hints and tips’ pages which show you how to use them\nmore efficiently and this can help you to refine your search2.\nIt’s important to evaluate sites critically3, so check who wrote the\ninformation and when.\nOne way to access reliable information is to subscribe to online\njournals4 to get more information on specific topics such as medicine,\nscience etc. You can often search by keyword in back issues5 to find\nolder articles that might be relevant.\nAnd remember, once you’ve found information you want to use, don’t\njust copy and paste it into your essay! You will need to rewrite the\ninformation in your own words. Be sure you keep a record of the\nsource so you can reference it correctly in your work.\n^1 useful online materials   ^3 think carefully about whether something is reliable\n^2 make your search more accurate (e.g. by searching   or truthful\nfor more words or changing the settings)   ^4 to pay for or ask to receive (journals) regularly\n^5 previous editions of a magazine, newspaper or journal\nb   Problems and solutions\nHOME ASSIGNMENTS COMPUTER SKILLS COMPUTER SECURITY\nCOMPUTER SECURITY\nHere are some important ‘do’s and don’t’s for computer security:\n• Make sure you install anti-virus software.   contain malware which could allow\nThis will protect your computer from viruses.   someone to hack into^2 your computer\nSome anti-virus products will also help to   and steal personal information such as\nblock spam^1.   passwords or bank details.\n• Update your anti-virus program regularly   • Always back up your files^3 and any\nto make sure you are always protected   documents (such as notes and assignments)\nagainst the latest threats.   you are working on. You can upload your\n• Never click on a link or open an attachment   files to a cloud^4 storage system or use a\nin an email if you do not know the person   memory stick^5. This means if your computer\nwho sent it.   crashes and you lose your files, you will\nalways have another copy.\n• Only download free applications from\ncompanies that you trust. Some apps\nto store data [also called a flash drive or USB stick]",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Online research"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "stop unwanted emails",
+      "2": "get into (a computer system) illegally",
+      "3": "make a copy of your files",
+      "4": "online",
+      "5": "a small piece of equipment you connect to a computer"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Using the Internet",
+  "toc_examples": [
+    "refine your search",
+    "open an attachment"
+  ],
+  "topics": [
+    "science_and_technology"
+  ],
+  "unit_key": "ECI-INT-U027",
+  "unit_number": 27
+}

@@ -1,0 +1,46 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5f74b4e49397b154abef58c2d794a18748c2155c206aa54188947087551d8d2d",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "part1:specific_topic:9",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-0be0775599bd",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+    "unit_identifier": "page_0003"
+  },
+  "cue_card_bullet_points": null,
+  "part": 1,
+  "prompt_questions": [
+    "Are there many advertisements in your country?",
+    "Why do you think there are so many advertisements now?",
+    "What are the various places where we see advertisements?",
+    "How do you feel about advertisements?"
+  ],
+  "quality_profile": {
+    "answer_verification": "missing_key",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "complete_clean",
+    "lifecycle_status": "reviewed",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "secondary_reputable",
+    "validation_flags": [
+      "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+    ]
+  },
+  "sample_transcript": null,
+  "section": "specific_topic",
+  "source_id": "NB26-SP-Q3",
+  "source_pages": [
+    3
+  ],
+  "source_topic_number": 9,
+  "speaking_id": "SP-NB26Q3-PART1-011",
+  "target_vocabulary": [],
+  "topic": "Advertisements"
+}

@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "5d6a16215ac2b4d4cc457c480905ed4714431bff7ce6b4d8f814fdb9cbdf64ad",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1524, 894, 8162, 2488], \"page\": 73}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 34,
+  "group_id": "QG-VOL02-04-RD03-G01",
+  "instruction_text": "Questions 27-34\nDo the following statements agree with the views of the writer in Reading Passage 3?\nIn boxes 27-34 on your answer sheet, write\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this",
+  "passage_id": "PASSAGE-VOL02-04-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "yes-no-not-given",
+  "shared_options": null,
+  "start_question_number": 27,
+  "word_limit_rule": null
+}

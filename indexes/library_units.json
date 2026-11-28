@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0.0",
+  "catalog": "curriculum/catalog_units.json",
+  "record_count": 444,
+  "line_number_base": 1,
+  "sources": {
+    "EVU-B2": {
+      "file": "curriculum/units/EVU-B2.jsonl",
+      "record_count": 101,
+      "numeric_unit_number_is_line_number": true
+    },
+    "EVU-ADV": {
+      "file": "curriculum/units/EVU-ADV.jsonl",
+      "record_count": 101,
+      "numeric_unit_number_is_line_number": true
+    },
+    "ECI-INT": {
+      "file": "curriculum/units/ECI-INT.jsonl",
+      "record_count": 60,
+      "numeric_unit_number_is_line_number": true
+    },
+    "ECI-ADV": {
+      "file": "curriculum/units/ECI-ADV.jsonl",
+      "record_count": 60,
+      "numeric_unit_number_is_line_number": true
+    },
+    "AVU": {
+      "file": "curriculum/units/AVU.jsonl",
+      "record_count": 62,
+      "line_by_unit_key": {
+        "AVU-RD-01": 1,
+        "AVU-RD-02": 2,
+        "AVU-RD-03": 3,
+        "AVU-RD-04": 4,
+        "AVU-RD-05": 5,
+        "AVU-RD-06": 6,
+        "AVU-REF-01": 7,
+        "AVU-REF-02": 8,
+        "AVU-REF-03": 9,
+        "AVU-REF-04": 10,
+        "AVU-REF-05": 11,
+        "AVU-U000": 12,
+        "AVU-U001": 13,
+        "AVU-U002": 14,
+        "AVU-U003": 15,
+        "AVU-U004": 16,
+        "AVU-U005": 17,
+        "AVU-U006": 18,
+        "AVU-U007": 19,
+        "AVU-U008": 20,
+        "AVU-U009": 21,
+        "AVU-U010": 22,
+        "AVU-U011": 23,
+        "AVU-U012": 24,
+        "AVU-U013": 25,
+        "AVU-U014": 26,
+        "AVU-U015": 27,
+        "AVU-U016": 28,
+        "AVU-U017": 29,
+        "AVU-U018": 30,
+        "AVU-U019": 31,
+        "AVU-U020": 32,
+        "AVU-U021": 33,
+        "AVU-U022": 34,
+        "AVU-U023": 35,
+        "AVU-U024": 36,
+        "AVU-U025": 37,
+        "AVU-U026": 38,
+        "AVU-U027": 39,
+        "AVU-U028": 40,
+        "AVU-U029": 41,
+        "AVU-U030": 42,
+        "AVU-U031": 43,
+        "AVU-U032": 44,
+        "AVU-U033": 45,
+        "AVU-U034": 46,
+        "AVU-U035": 47,
+        "AVU-U036": 48,
+        "AVU-U037": 49,
+        "AVU-U038": 50,
+        "AVU-U039": 51,
+        "AVU-U040": 52,
+        "AVU-U041": 53,
+        "AVU-U042": 54,
+        "AVU-U043": 55,
+        "AVU-U044": 56,
+        "AVU-U045": 57,
+        "AVU-U046": 58,
+        "AVU-U047": 59,
+        "AVU-U048": 60,
+        "AVU-U049": 61,
+        "AVU-U050": 62
+      }
+    },
+    "IVU-60": {
+      "file": "curriculum/units/IVU-60.jsonl",
+      "record_count": 25,
+      "numeric_unit_number_is_line_number": true
+    },
+    "IVU-65": {
+      "file": "curriculum/units/IVU-65.jsonl",
+      "record_count": 25,
+      "numeric_unit_number_is_line_number": true
+    },
+    "NB-PARA": {
+      "file": "curriculum/units/NB-PARA.jsonl",
+      "record_count": 10,
+      "line_by_unit_key": {
+        "NB-PARA-PRAC-CRIME": 1,
+        "NB-PARA-PRAC-EDU": 2,
+        "NB-PARA-PRAC-ENV": 3,
+        "NB-PARA-PRAC-TRANS": 4,
+        "NB-PARA-PRAC-WORK": 5,
+        "NB-PARA-T1-GEN": 6,
+        "NB-PARA-T1-WORDS": 7,
+        "NB-PARA-T2-GEN": 8,
+        "NB-PARA-T2-TOPICS": 9,
+        "NB-PARA-T2-WORDS": 10
+      }
+    }
+  },
+  "availability": "content",
+  "record_format": "Open the source file and confirm unit_key. Use material_file for theory and exercises and answer_key_file after the learner submits.",
+  "topic_units_file": "indexes/unit_topics.json",
+  "asset_note": "Read practice_assets with material_file. Read answer_assets only during feedback.",
+  "review_tests": {
+    "IVU-60-TEST-01": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-60/IVU-60-TEST-01.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-01_key.json",
+      "units": [
+        "IVU-60-U001",
+        "IVU-60-U002",
+        "IVU-60-U003",
+        "IVU-60-U004",
+        "IVU-60-U005"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-60/IVU-60-TEST-01.md"
+    },
+    "IVU-60-TEST-02": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-60/IVU-60-TEST-02.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-02_key.json",
+      "units": [
+        "IVU-60-U006",
+        "IVU-60-U007",
+        "IVU-60-U008",
+        "IVU-60-U009",
+        "IVU-60-U010"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-60/IVU-60-TEST-02.md"
+    },
+    "IVU-60-TEST-03": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-60/IVU-60-TEST-03.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-03_key.json",
+      "units": [
+        "IVU-60-U011",
+        "IVU-60-U012",
+        "IVU-60-U013",
+        "IVU-60-U014",
+        "IVU-60-U015"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-60/IVU-60-TEST-03.md"
+    },
+    "IVU-60-TEST-04": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-60/IVU-60-TEST-04.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-04_key.json",
+      "units": [
+        "IVU-60-U016",
+        "IVU-60-U017",
+        "IVU-60-U018",
+        "IVU-60-U019",
+        "IVU-60-U020"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-60/IVU-60-TEST-04.md"
+    },
+    "IVU-60-TEST-05": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-60/IVU-60-TEST-05.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-05_key.json",
+      "units": [
+        "IVU-60-U021",
+        "IVU-60-U022",
+        "IVU-60-U023",
+        "IVU-60-U024",
+        "IVU-60-U025"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-60/IVU-60-TEST-05.md"
+    },
+    "IVU-65-TEST-01": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-65/IVU-65-TEST-01.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-65/IVU-65-TEST-01_key.json",
+      "units": [
+        "IVU-65-U001",
+        "IVU-65-U002",
+        "IVU-65-U003",
+        "IVU-65-U004",
+        "IVU-65-U005"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-65/IVU-65-TEST-01.md"
+    },
+    "IVU-65-TEST-02": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-65/IVU-65-TEST-02.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-65/IVU-65-TEST-02_key.json",
+      "units": [
+        "IVU-65-U006",
+        "IVU-65-U007",
+        "IVU-65-U008",
+        "IVU-65-U009",
+        "IVU-65-U010"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-65/IVU-65-TEST-02.md"
+    },
+    "IVU-65-TEST-03": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-65/IVU-65-TEST-03.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-65/IVU-65-TEST-03_key.json",
+      "units": [
+        "IVU-65-U011",
+        "IVU-65-U012",
+        "IVU-65-U013",
+        "IVU-65-U014",
+        "IVU-65-U015"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-65/IVU-65-TEST-03.md"
+    },
+    "IVU-65-TEST-04": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-65/IVU-65-TEST-04.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-65/IVU-65-TEST-04_key.json",
+      "units": [
+        "IVU-65-U016",
+        "IVU-65-U017",
+        "IVU-65-U018",
+        "IVU-65-U019",
+        "IVU-65-U020"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-65/IVU-65-TEST-04.md"
+    },
+    "IVU-65-TEST-05": {
+      "question_file": "library/private/knowledge/vocabulary/review_tests/IVU-65/IVU-65-TEST-05.json",
+      "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-65/IVU-65-TEST-05_key.json",
+      "units": [
+        "IVU-65-U021",
+        "IVU-65-U022",
+        "IVU-65-U023",
+        "IVU-65-U024",
+        "IVU-65-U025"
+      ],
+      "learner_markdown_file": "library/private/knowledge/vocabulary/materials/IVU-65/IVU-65-TEST-05.md"
+    }
+  }
+}

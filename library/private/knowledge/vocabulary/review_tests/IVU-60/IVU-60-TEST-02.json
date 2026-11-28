@@ -1,0 +1,197 @@
+{
+  "answer_key_count": 30,
+  "answer_key_file": "library/private/knowledge/vocabulary/textbook_keys/IVU-60/IVU-60-TEST-02_key.json",
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "ocr_defects_corrected": [
+    "Removed scan watermark/artifact in line: irlanguage",
+    "Removed scan watermark/artifact in line: vWlplubienr",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q5 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q6 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q16 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q24 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q25 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q28 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q29 from source scan",
+    "Restored OCR-dropped question/options for IVU-60-TEST-02 Q30 from source scan"
+  ],
+  "physical_pages": [
+    58,
+    59
+  ],
+  "printed_pages": [
+    56,
+    57
+  ],
+  "questions": [
+    {
+      "options_line": "A see B differ C tell D distinguish",
+      "question_number": "1",
+      "stem": "People who are colour blind often can’t .. between red and green."
+    },
+    {
+      "options_line": "A Needless B Pointless C Regardless D Worthless",
+      "question_number": "2",
+      "stem": "Our car broke down twice on the way to the wedding. ..."
+    },
+    {
+      "options_line": "A in B for C to D of",
+      "question_number": "3",
+      "stem": "| hope the lecturer wasn't referring .. ... my assignment when he made that remark."
+    },
+    {
+      "options_line": "A eliminate B evolve C establish D elicit",
+      "question_number": "4",
+      "stem": "Languages . over time so dictionaries need to be regularly updated."
+    },
+    {
+      "options_line": "A incompetent B inaccurate C incoherent D incisive",
+      "question_number": "5",
+      "stem": "My teacher said my essay was ..................... . She said she couldn't follow my argument."
+    },
+    {
+      "options_line": "A say B speak C talk D tell",
+      "question_number": "6",
+      "stem": "It's important to teach children not to ..................... lies."
+    },
+    {
+      "options_line": "A got B increased C rose D reached",
+      "question_number": "7",
+      "stem": "These figures ..... ..a peak in 1982 when over 2 million new machines were sold."
+    },
+    {
+      "options_line": "A tip B journey C travel D travelling",
+      "question_number": "8",
+      "stem": "Air . is cheaper than other forms of long-distance transport in my country."
+    },
+    {
+      "options_line": "A affected B effected C influenced D involved",
+      "question_number": "9",
+      "stem": "A large number of houses were ..... . by the storm."
+    },
+    {
+      "options_line": "A affect B effect C damage D involvement",
+      "question_number": "10",
+      "stem": "Many people believe that violent computer games can have a harmful ... .. on children."
+    },
+    {
+      "options_line": "A rises B peaks C fluctuates D decreases",
+      "question_number": "11",
+      "stem": "The price of fresh fruit and vegetables considerably throughout the whole year."
+    },
+    {
+      "options_line": "A at B for C in D of",
+      "question_number": "12",
+      "stem": "The population of wild birds peaked .. approximately 400,000 before falling rapidly."
+    },
+    {
+      "options_line": "A alphabetical B chronological C numerical D historical",
+      "question_number": "13",
+      "stem": "My first job was to arrange the files into .. .. order from the oldest to the most recent."
+    },
+    {
+      "options_line": "A previous B imminent C subsequent D former",
+      "question_number": "14",
+      "stem": "The train whistle warned us of its .. departure."
+    },
+    {
+      "options_line": "A time B stage C era D times",
+      "question_number": "15",
+      "stem": "... to Say, we arrived two hours late. The majority of cave art was created in prehistoric"
+    },
+    {
+      "options_line": "A day B era C times D time",
+      "question_number": "16",
+      "stem": "Computer viruses are a modern-..................... problem."
+    },
+    {
+      "options_line": "A age B era C years D century",
+      "question_number": "17",
+      "stem": "| much prefer life in the twenty-first ... to that of the Middle Ages."
+    },
+    {
+      "options_line": "A long B along C so long D too long",
+      "question_number": "18",
+      "stem": "It can take ... time for people to get used to a new system."
+    },
+    {
+      "options_line": "A fauna B flora C agriculture D vegetation",
+      "question_number": "19",
+      "stem": "Many people are fascinated by the native... of Australia, especially koalas and kangaroos."
+    },
+    {
+      "options_line": "A feather B wing C beak D paw",
+      "question_number": "20",
+      "stem": "The mother bird carries food back to the nest in its"
+    },
+    {
+      "options_line": "A ecological B endangered C extinct D exotic",
+      "question_number": "21",
+      "stem": "We must try to protect... . animals, otherwise when a species disappears the whole ecosystem is affected."
+    },
+    {
+      "options_line": "A crops B contamination C pollution D pesticides",
+      "question_number": "22",
+      "stem": "| believe that farmers should be banned from using... near waterways."
+    },
+    {
+      "options_line": "A nature B native C natural D naturalist",
+      "question_number": "23",
+      "stem": "Zoos should try to re-create the animals’ .. habitat rather than keeping them in cages."
+    },
+    {
+      "options_line": "A habitat B water C soil D vegetation",
+      "question_number": "24",
+      "stem": "A plant is only as healthy as the ..................... it grows in."
+    },
+    {
+      "options_line": "A in B of C up D to",
+      "question_number": "25",
+      "stem": "It must have been amazing to be the first astronauts ..................... space."
+    },
+    {
+      "options_line": "A in B of C up D to",
+      "question_number": "26",
+      "stem": "I think we should spend more money taking care of our own ..................... ."
+    },
+    {
+      "options_line": "A Earth B atmosphere C planet D stars",
+      "question_number": "27",
+      "stem": "\\ think we should spend more money taking care of our own..."
+    },
+    {
+      "options_line": "A satellites B stations C systems D shuttles",
+      "question_number": "28",
+      "stem": "Navigation around the globe is a lot simpler thanks to the information we receive from ..................... ."
+    },
+    {
+      "options_line": "A suspend B survive C supply D sustain",
+      "question_number": "29",
+      "stem": "I don't think we will ever find another planet that can ..................... life."
+    },
+    {
+      "options_line": "A in B of C down D on",
+      "question_number": "30",
+      "stem": "I imagine astronauts spend a lot of time thinking about life ..................... Earth."
+    }
+  ],
+  "questions_parsed_count": 30,
+  "raw_text": "--- PAGE BREAK (Printed p.56 / PDF p.58) ---\n\nChoose the correct letter A, B, C or D.\n\n1\n\n13\n\n14\n\n56\n\nPeople who are colour blind often can’t\n\n.. between red and green.\nA see B differ C tell D distinguish\n\nOur car broke down twice on the way to the wedding. ...\nA Needless B Pointless C Regardless D Worthless\n\n| hope the lecturer wasn't referring .. ... my assignment when he made that remark.\nAin B for C to D of\n\nLanguages . over time so dictionaries need to be regularly updated.\nA eliminate B evolve C establish D elicit\n\nMy teacher said my essay was She said she couldn't follow my argument.\nA incompetent B inaccurate C incoherent D incisive\n\nIt’s important to teach children not to...\n\nA say B speak D tell\nThese figures ..... ..a peak in 1982 when over 2 million new machines were sold.\n\nA got B increased C rose D reached\nAir . is cheaper than other forms of long-distance transport in my country.\n\nA tip B journey C travel D travelling\n\nA large number of houses were ..... . by the storm.\n\nA affected B effected C influenced D involved\nMany people believe that violent computer games can have a harmful ... .. on children.\nA affect B effect C damage D involvement\n\nThe price of fresh fruit and vegetables considerably throughout the whole year.\nA rises B peaks C fluctuates D decreases\n\nThe population of wild birds peaked .. approximately 400,000 before falling rapidly.\nA at B for Cin D of\n\nMy first job was to arrange the files into .. .. order from the oldest to the most recent.\nA alphabetical B chronological C numerical D historical\n\nThe train whistle warned us of its .. departure.\nA previous B imminent C subsequent D former\n\n... to Say, we arrived two hours late.\n\n--- PAGE BREAK (Printed p.57 / PDF p.59) ---\n\n18\n\n20\n\n2\n\n2:\n\n8\n\n23\n\n24\n\n25\n\n26\n\n27\n\n28\n\n29\n\n30\n\nTest Two (Units 6-10)\n\nThe majority of cave art was created in prehistoric\nA time B stage C era D times\n\nComputer viruses are a modern-.\n\nA day B era D time\n| much prefer life in the twenty-first ... to that of the Middle Ages.\n\nA age B era C years D century\nIt can take ... time for people to get used to a new system.\n\nA long B along C so long D too long\n\nMany people are fascinated by the native... of Australia, especially koalas and kangaroos.\nA fauna B flora C agriculture D vegetation\n\nThe mother bird carries food back to the nest in its\nA feather B wing C beak D paw\n\nWe must try to protect... . animals, otherwise when a species disappears the whole ecosystem is affected.\nA ecological B endangered C extinct D exotic\n\n| believe that farmers should be banned from using... near waterways.\nA crops B contamination C pollution D pesticides\n\nZoos should try to re-create the animals’ .. habitat rather than keeping them in cages.\nA nature B native C natural D naturalist\n\nA plant is only as healthy as the.....\nA habitat B water\n\nD vegetation\n\nIt must have been amazing to be the first astronauts 5\nAin B of C up D to\n\n\\ think we should spend more money taking care of our own...\nA Earth B atmosphere C planet D stars\n\nI think we should spend more on space\nA explore B explorer C expansion D exploration\n\nNavigation around the globe is a lot simpler thanks to the information we receive from ....\n\nA satellites B stations C systems D shuttles\nI don’t think we will ever find another planet that can .. . life.\n\nA suspend B survive C supply D sustain\n| imagine astronauts spend a lot of time thinking about life... Earth.\n\nAin B of C down Don\n\n57",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "IVU-60",
+  "source_sha256": "9cbf654572ce5f698792df069d16a6b771e05da4f05b004fc4d261cddd599bbe",
+  "test_key": "IVU-60-TEST-02",
+  "test_number": 2,
+  "title": "Test Two (Units 6–10)",
+  "units_covered": [
+    "IVU-60-U006",
+    "IVU-60-U007",
+    "IVU-60-U008",
+    "IVU-60-U009",
+    "IVU-60-U010"
+  ]
+}

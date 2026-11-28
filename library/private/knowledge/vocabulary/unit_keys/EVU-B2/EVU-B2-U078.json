@@ -1,0 +1,24 @@
+{
+  "answer_key": {
+    "answers": {
+      "78.1": "2 e   3 h   4 g   5 a   6 b   7 f   8 d",
+      "78.2": "2 GM, WHO, DNA, carbs   4 scuba   6 radar, sonar\n3 PIN, ATM, IOU   5 NATO, MI6, CIA",
+      "78.3": "2 AKA/aka   4 high-tech   6 satnav\n3 laser   5 sonar",
+      "78.4": "1 RSVP\n2 PS\n3 RIP\n4 PTO"
+    },
+    "answers_by_exercise_id": {
+      "EX-EVU-B2-U078-78.1": "2 e   3 h   4 g   5 a   6 b   7 f   8 d",
+      "EX-EVU-B2-U078-78.2": "2 GM, WHO, DNA, carbs   4 scuba   6 radar, sonar\n3 PIN, ATM, IOU   5 NATO, MI6, CIA",
+      "EX-EVU-B2-U078-78.3": "2 AKA/aka   4 high-tech   6 satnav\n3 laser   5 sonar",
+      "EX-EVU-B2-U078-78.4": "1 RSVP\n2 PS\n3 RIP\n4 PTO"
+    },
+    "graphical_only_keys": [],
+    "missing_exercise_keys": [],
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "processing_version": "1.1.0",
+  "source_id": "EVU-B2",
+  "source_sha256": "ac9334752760f87ae2eee951e4fc65b342ac0973db9ecee5b8ab0bf28f86772f",
+  "unit_key": "EVU-B2-U078"
+}

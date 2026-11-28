@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "4110b8a49551f335bca39d126f6e03835b78eab45e148b544d56fd29f6c4e8fc",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1403, 4473, 8177, 4769], \"page\": 117}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL03-10-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "they can teach older family members what they learn at school.",
+    "B": "they go on to do much better throughout their time at school.",
+    "C": "they can read stories about their cultural background.",
+    "D": "they develop stronger relationships with their family than with their peers."
+  },
+  "passage_id": "PASSAGE-VOL03-10-RD03",
+  "prompt_text": "29 The writer believes that when young children have a firm grasp of their mother tongue",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-10-RD-029",
+  "question_number": 29,
+  "question_type": "multiple-choice-single"
+}

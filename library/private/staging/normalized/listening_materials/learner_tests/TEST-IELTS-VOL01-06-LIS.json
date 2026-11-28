@@ -1,0 +1,594 @@
+{
+  "audio_assets": [],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL01_T06/page3_plan-03.png"
+  ],
+  "limitations": [
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL01-06-LS-G01",
+          "instruction_text": "Question 1 - 10 Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "table-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "Type of holiday: 1.......",
+          "question_id": "Q-VOL01-06-LS-001",
+          "question_number": 1,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "e Meal: including 2...",
+          "question_id": "Q-VOL01-06-LS-002",
+          "question_number": 2,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "e Faclities: a pool, a nightclub and a 3....",
+          "question_id": "Q-VOL01-06-LS-003",
+          "question_number": 3,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "e Prices: reduce from 4 £...... to £315",
+          "question_id": "Q-VOL01-06-LS-004",
+          "question_number": 4,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "Stay ina 5... rom",
+          "question_id": "Q-VOL01-06-LS-005",
+          "question_number": 5,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "Rental for one week: 6 £",
+          "question_id": "Q-VOL01-06-LS-006",
+          "question_number": 6,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "...",
+          "options": null,
+          "prompt_text": "7 ... Cover: £30 e Premier cover: 8 ...£",
+          "question_id": "Q-VOL01-06-LS-007",
+          "question_number": 7,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "e Premier cover: 8 ...£",
+          "question_id": "Q-VOL01-06-LS-008",
+          "question_number": 8,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "The cheapest way of going to airport: by 9....",
+          "question_id": "Q-VOL01-06-LS-009",
+          "question_number": 9,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Pay by 10.....: no extra fee",
+          "question_id": "Q-VOL01-06-LS-010",
+          "question_number": 10,
+          "question_type": "table-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL01-06-LS01",
+      "section_number": 1,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 6 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 12,
+          "group_id": "QG-VOL01-06-LS-G02",
+          "instruction_text": "Questions 11-12 Choose two letter, A- E Which TWO items will participants receive when they check in?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 14,
+          "group_id": "QG-VOL01-06-LS-G03",
+          "instruction_text": "Question 13 and 14 Choose TWO letter, A- E Which TWO activities will be hosted in the first afternoon and evening?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 13,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL01-06-LS-G04",
+          "instruction_text": "Questions 15-20 Label the map below Write the correct letter, A-J, next to Questions 15-20",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 15,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "aclass list",
+            "B": "a face towel",
+            "C": "aname tag",
+            "D": "ashoe bag",
+            "E": "awater bottle"
+          },
+          "prompt_text": "Questions 11-12 Choose two letter, A- E Which TWO items will participants receive when they check in?",
+          "question_id": "Q-VOL01-06-LS-011",
+          "question_number": 11,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "aclass list",
+            "B": "a face towel",
+            "C": "aname tag",
+            "D": "ashoe bag",
+            "E": "awater bottle"
+          },
+          "prompt_text": "Questions 11-12 Choose two letter, A- E Which TWO items will participants receive when they check in?",
+          "question_id": "Q-VOL01-06-LS-012",
+          "question_number": 12,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "costume making",
+            "B": "amusical show",
+            "C": "an informal dance",
+            "D": "a talk on dance history",
+            "E": "adance test"
+          },
+          "prompt_text": "Question 13 and 14 Choose TWO letter, A- E Which TWO activities will be hosted in the first afternoon and evening?",
+          "question_id": "Q-VOL01-06-LS-013",
+          "question_number": 13,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "costume making",
+            "B": "amusical show",
+            "C": "an informal dance",
+            "D": "a talk on dance history",
+            "E": "adance test"
+          },
+          "prompt_text": "Question 13 and 14 Choose TWO letter, A- E Which TWO activities will be hosted in the first afternoon and evening?",
+          "question_id": "Q-VOL01-06-LS-014",
+          "question_number": 14,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": "15............",
+          "options": null,
+          "prompt_text": "15 shower room perenne",
+          "question_id": "Q-VOL01-06-LS-015",
+          "question_number": 15,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": null,
+          "prompt_text": "16 bunkroom sees",
+          "question_id": "Q-VOL01-06-LS-016",
+          "question_number": 16,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 games room Se",
+          "question_id": "Q-VOL01-06-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 reception Seer:",
+          "question_id": "Q-VOL01-06-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "...",
+          "options": null,
+          "prompt_text": "19 medical centre ow...",
+          "question_id": "Q-VOL01-06-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 store Eprgeneerens",
+          "question_id": "Q-VOL01-06-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL01-06-LS02",
+      "section_number": 2,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 6 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 22,
+          "group_id": "QG-VOL01-06-LS-G05",
+          "instruction_text": "Questions 21-22 Complete the notes below Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "end_question_number": 27,
+          "group_id": "QG-VOL01-06-LS-G06",
+          "instruction_text": "Questions 23-27 Answer the questions below Write NO MORE THAN THREE WORDS for each answer.",
+          "question_type": "short-answer",
+          "shared_options": null,
+          "start_question_number": 23,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL01-06-LS-G07",
+          "instruction_text": "Question 28-30 Choose THREE letters, A-H Which THREE modules will Karen study next year?",
+          "question_type": "multiple-choice-multi",
+          "shared_options": null,
+          "start_question_number": 28,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "21............",
+          "options": null,
+          "prompt_text": "e Check accuracy of the 21..... in the last section",
+          "question_id": "Q-VOL01-06-LS-021",
+          "question_number": 21,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "22............",
+          "options": null,
+          "prompt_text": "e Give more 22.....",
+          "question_id": "Q-VOL01-06-LS-022",
+          "question_number": 22,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "23............",
+          "options": null,
+          "prompt_text": "23 when will Karen give her presentation?",
+          "question_id": "Q-VOL01-06-LS-023",
+          "question_number": 23,
+          "question_type": "short-answer",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "24............",
+          "options": null,
+          "prompt_text": "24 what must she do during the presentation?",
+          "question_id": "Q-VOL01-06-LS-024",
+          "question_number": 24,
+          "question_type": "short-answer",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "25............",
+          "options": null,
+          "prompt_text": "25 by which date does she have to submit an abstract?",
+          "question_id": "Q-VOL01-06-LS-025",
+          "question_number": 25,
+          "question_type": "short-answer",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": null,
+          "prompt_text": "26 where will the presentation take place?",
+          "question_id": "Q-VOL01-06-LS-026",
+          "question_number": 26,
+          "question_type": "short-answer",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": null,
+          "prompt_text": "27 who will grade her presentation?",
+          "question_id": "Q-VOL01-06-LS-027",
+          "question_number": 27,
+          "question_type": "short-answer",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Communication Skills",
+            "B": "Data collection",
+            "C": "Discourse Analysis",
+            "D": "Language an Society",
+            "E": "Phonology",
+            "F": "Psy cholinguistics",
+            "G": "Research Methodology",
+            "H": "Social interaction"
+          },
+          "prompt_text": "Question 28-30 Choose THREE letters, A-H Which THREE modules will Karen study next year?",
+          "question_id": "Q-VOL01-06-LS-028",
+          "question_number": 28,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Communication Skills",
+            "B": "Data collection",
+            "C": "Discourse Analysis",
+            "D": "Language an Society",
+            "E": "Phonology",
+            "F": "Psy cholinguistics",
+            "G": "Research Methodology",
+            "H": "Social interaction"
+          },
+          "prompt_text": "Question 28-30 Choose THREE letters, A-H Which THREE modules will Karen study next year?",
+          "question_id": "Q-VOL01-06-LS-029",
+          "question_number": 29,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "Communication Skills",
+            "B": "Data collection",
+            "C": "Discourse Analysis",
+            "D": "Language an Society",
+            "E": "Phonology",
+            "F": "Psy cholinguistics",
+            "G": "Research Methodology",
+            "H": "Social interaction"
+          },
+          "prompt_text": "Question 28-30 Choose THREE letters, A-H Which THREE modules will Karen study next year?",
+          "question_id": "Q-VOL01-06-LS-030",
+          "question_number": 30,
+          "question_type": "multiple-choice-multi",
+          "word_limit": null,
+          "word_limit_rule": "letters_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-06-LS03",
+      "section_number": 3,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 6 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL01-06-LS-G08",
+          "instruction_text": "Questions 31-40 Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "31............",
+          "options": null,
+          "prompt_text": "It aimed to study birds which were 31.... In cities",
+          "question_id": "Q-VOL01-06-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "- Researchers were able to 32... rather than count the number of birds by",
+          "question_id": "Q-VOL01-06-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": "- Researchs studied bird’s companionship habits using a 33... system.",
+          "question_id": "Q-VOL01-06-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "- Research attached tags to birds’s legs to identify their 34..... over time.",
+          "question_id": "Q-VOL01-06-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": "- Human activities such 35.... Had a negative effect on the reproduction",
+          "question_id": "Q-VOL01-06-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": "- To increase birds’ rate of 36..... in various ways",
+          "question_id": "Q-VOL01-06-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": "- To reduce the dangers caused by 37... farms, e.g.., colliding with",
+          "question_id": "Q-VOL01-06-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": "- Researchers monitored the 38..... of birds’ nocturnal callings during flight",
+          "question_id": "Q-VOL01-06-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "....",
+          "options": null,
+          "prompt_text": "39 .... were taken to listion to birds’sounds - Data could be collected through noise derection devices placed at a great",
+          "question_id": "Q-VOL01-06-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        },
+        {
+          "blank_target": "....",
+          "options": null,
+          "prompt_text": "40 ....",
+          "question_id": "Q-VOL01-06-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD ONLY",
+          "word_limit_rule": "one_word_only"
+        }
+      ],
+      "section_id": "SEC-VOL01-06-LS04",
+      "section_number": 4,
+      "section_practice_mode": "transcript_based_study_only",
+      "section_readiness": "PARTIAL",
+      "title": "VOL 1 Test 6 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL01-06-LIS",
+  "test_number": 6,
+  "title": "IELTS VOL 1 Listening Test 6",
+  "track": "academic",
+  "volume": "VOL 1"
+}

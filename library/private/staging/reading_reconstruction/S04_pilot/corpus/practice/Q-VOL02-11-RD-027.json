@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "9683f81557659d2a94e41850b1e22944dc5e8e107a0df5abcc225ad0879c1da8",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1185, 4057, 8422, 4485], \"page\": 12}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-11-RD03-G01",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "writing probably developed independently of speech.",
+    "B": "clay tablets had not been invented at that time.",
+    "C": "the distant ruler would have spoken another language.",
+    "D": "evidence of writing has been discovered from an earlier period."
+  },
+  "passage_id": "PASSAGE-VOL02-11-RD03",
+  "prompt_text": "The researchers at the symposium regarded the story of the King of Uruk as\nridiculous because",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-11-RD-027",
+  "question_number": 27,
+  "question_type": "multiple-choice-single"
+}

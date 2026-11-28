@@ -1,0 +1,1570 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U018.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: work and study",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-001",
+      "collocation_type": "adjective + noun",
+      "expression": "exhaustive account",
+      "grammar_pattern": "adj + n",
+      "headword": "account",
+      "index_pdf_page": 164,
+      "normalized_expression": "exhaustive account",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-002",
+      "collocation_type": "adjective + noun",
+      "expression": "critical analysis",
+      "grammar_pattern": "adj + n",
+      "headword": "ample",
+      "index_pdf_page": 164,
+      "normalized_expression": "critical analysis",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "This essay provides a critical analysis^5 of international trade agreements."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] examination and judgement of something, done a detailed study or examination which"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-003",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "thrust of an argument",
+      "grammar_pattern": "v + prep + np",
+      "headword": "argument",
+      "index_pdf_page": 165,
+      "normalized_expression": "thrust of an argument",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-004",
+      "collocation_type": "collocational phrase",
+      "expression": "back up conclusions",
+      "grammar_pattern": "multiword phrase",
+      "headword": "back up",
+      "index_pdf_page": 165,
+      "normalized_expression": "back up conclusions",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "• Make sure you provide^6 a rationale for your study, and always back up your conclusions with evidence; never exaggerate any claims you make."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] (formal) give"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-005",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "make the case for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "case",
+      "index_pdf_page": 166,
+      "normalized_expression": "make the case for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "The book offers a vigorous^1 defence of free-market economics and makes the case for privatisation of all state-owned industries."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] a theory which can be used provisionally but very strong and forceful"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-006",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "put the case for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "case",
+      "index_pdf_page": 167,
+      "normalized_expression": "put the case for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "McGraw puts the case for single-sex primary education but he fails to tackle all of the issues that opponents of this approach to early schooling have raised."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-007",
+      "collocation_type": "verb + noun",
+      "expression": "confront issues",
+      "grammar_pattern": "v + np",
+      "headword": "confront",
+      "index_pdf_page": 168,
+      "normalized_expression": "confront issues",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "It confronts issues which are of current importance in developing countries."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-008",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "cover a lot of ground",
+      "grammar_pattern": "v + np + prep",
+      "headword": "cover",
+      "index_pdf_page": 168,
+      "normalized_expression": "cover a lot of ground",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "Although Kristov’s book covers a lot of ground, it does not offer a full explanation of the events leading to the civil war."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-009",
+      "collocation_type": "adjective + noun",
+      "expression": "in-depth critique",
+      "grammar_pattern": "adj + n",
+      "headword": "criticism",
+      "index_pdf_page": 169,
+      "normalized_expression": "in-depth critique",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "This is not simply a summary of your background reading, but an in-depth critique^5 of the most important books and articles, where you can show your awareness of current research."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] examination and judgement of something, done a detailed study or examination which"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-010",
+      "collocation_type": "adjective + noun",
+      "expression": "vigorous defence",
+      "grammar_pattern": "adj + n",
+      "headword": "defence",
+      "index_pdf_page": 169,
+      "normalized_expression": "vigorous defence",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-011",
+      "collocation_type": "verb + noun",
+      "expression": "do research",
+      "grammar_pattern": "v + np",
+      "headword": "do",
+      "index_pdf_page": 170,
+      "normalized_expression": "do research",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "assesses quality Common mistakes We say do research, NOT make research."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "The internet is a good place to do research."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-012",
+      "collocation_type": "verb + noun",
+      "expression": "research ethics",
+      "grammar_pattern": "v + np",
+      "headword": "establish",
+      "index_pdf_page": 171,
+      "normalized_expression": "research ethics",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "• If you are undertaking^3 a study which involves informants or volunteers, read the advice on research ethics^4 in the department handbook."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] (formal) carrying out; (informal) doing the main idea or opinion that is discussed",
+        "[^4] a system of standards which control how research experienced directly"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-013",
+      "collocation_type": "adjective + noun",
+      "expression": "full explanation",
+      "grammar_pattern": "adj + n",
+      "headword": "explanation",
+      "index_pdf_page": 172,
+      "normalized_expression": "full explanation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "Although Kristov’s book covers a lot of ground, it does not offer a full explanation of the events leading to the civil war."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-014",
+      "collocation_type": "verb + noun",
+      "expression": "present findings",
+      "grammar_pattern": "v + np",
+      "headword": "findings",
+      "index_pdf_page": 172,
+      "normalized_expression": "present findings",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "• All students are expected to submit a 5,000-word report, detailing their research project and presenting their findings."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-015",
+      "collocation_type": "adjective + noun",
+      "expression": "first-hand knowledge",
+      "grammar_pattern": "adj + n",
+      "headword": "first-hand",
+      "index_pdf_page": 172,
+      "normalized_expression": "first-hand knowledge",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-016",
+      "collocation_type": "verb + noun",
+      "expression": "formulate a theory",
+      "grammar_pattern": "v + np",
+      "headword": "formulate",
+      "index_pdf_page": 173,
+      "normalized_expression": "formulate a theory",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-017",
+      "collocation_type": "verb + noun",
+      "expression": "supports the hypothesis",
+      "grammar_pattern": "v + np",
+      "headword": "hypothesis",
+      "index_pdf_page": 175,
+      "normalized_expression": "supports the hypothesis",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "The purpose of your research is to see if your data supports the hypothesis^2."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] We usually do not say prove the hypothesis; prove is extremely detailed"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-018",
+      "collocation_type": "adjective + noun",
+      "expression": "working hypothesis",
+      "grammar_pattern": "adj + n",
+      "headword": "hypothesis",
+      "index_pdf_page": 175,
+      "normalized_expression": "working hypothesis",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "You will need to formulate a working hypothesis^1 when you begin your study."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] a theory which can be used provisionally but very strong and forceful"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-019",
+      "collocation_type": "verb + noun",
+      "expression": "research indicates",
+      "grammar_pattern": "v + np",
+      "headword": "indelible",
+      "index_pdf_page": 176,
+      "normalized_expression": "research indicates",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "Recent research indicates that sea levels are rising very rapidly."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-020",
+      "collocation_type": "verb + noun",
+      "expression": "tackle the issue",
+      "grammar_pattern": "v + np",
+      "headword": "issue",
+      "index_pdf_page": 176,
+      "normalized_expression": "tackle the issue",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "McGraw puts the case for single-sex primary education but he fails to tackle all of the issues that opponents of this approach to early schooling have raised."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-021",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "lay out the results",
+      "grammar_pattern": "v + prep + np",
+      "headword": "lay",
+      "index_pdf_page": 177,
+      "normalized_expression": "lay out the results",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-022",
+      "collocation_type": "noun + verb",
+      "expression": "literature review",
+      "grammar_pattern": "n + v",
+      "headword": "literature",
+      "index_pdf_page": 178,
+      "normalized_expression": "literature review",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "• A key section of your report will be a literature review."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-023",
+      "collocation_type": "verb + noun",
+      "expression": "provide a rationale",
+      "grammar_pattern": "v + np",
+      "headword": "provide",
+      "index_pdf_page": 182,
+      "normalized_expression": "provide a rationale",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-024",
+      "collocation_type": "noun + noun / compound",
+      "expression": "background reading",
+      "grammar_pattern": "n + n",
+      "headword": "reading",
+      "index_pdf_page": 182,
+      "normalized_expression": "background reading",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "This is not simply a summary of your background reading, but an in-depth critique^5 of the most important books and articles, where you can show your awareness of current research."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] examination and judgement of something, done a detailed study or examination which"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-025",
+      "collocation_type": "verb + noun",
+      "expression": "submit a report",
+      "grammar_pattern": "v + np",
+      "headword": "replacement",
+      "index_pdf_page": 183,
+      "normalized_expression": "submit a report",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-026",
+      "collocation_type": "verb + noun",
+      "expression": "select a research topic",
+      "grammar_pattern": "v + np",
+      "headword": "research",
+      "index_pdf_page": 183,
+      "normalized_expression": "select a research topic",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "• Select a research topic in discussion with your tutor."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-027",
+      "collocation_type": "verb + noun",
+      "expression": "undertake a study",
+      "grammar_pattern": "v + np",
+      "headword": "student",
+      "index_pdf_page": 186,
+      "normalized_expression": "undertake a study",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-028",
+      "collocation_type": "verb + noun",
+      "expression": "support the hypothesis",
+      "grammar_pattern": "v + np",
+      "headword": "support",
+      "index_pdf_page": 187,
+      "normalized_expression": "support the hypothesis",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "A",
+          "text": "The purpose of your research is to see if your data supports the hypothesis^2."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] We usually do not say prove the hypothesis; prove is extremely detailed"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-029",
+      "collocation_type": "verb + noun",
+      "expression": "test a theory",
+      "grammar_pattern": "v + np",
+      "headword": "test",
+      "index_pdf_page": 188,
+      "normalized_expression": "test a theory",
+      "original_examples": [],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U018-030",
+      "collocation_type": "verb + noun",
+      "expression": "formulate new theories",
+      "grammar_pattern": "v + np",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "formulate new theories",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 44,
+          "printed_page": 40,
+          "section_id": "B",
+          "text": "Physicists have recently begun to formulate new theories about the nature of the universe."
+        }
+      ],
+      "physical_page": 44,
+      "printed_page": 40,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "academic_language"
+      ],
+      "unit_key": "ECI-ADV-U018",
+      "unit_number": 18,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U018-18.1",
+        "exercise_number": "18.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 45,
+        "prerequisite_confidence": "high",
+        "printed_page": 41,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U018-006",
+          "COL-ECI-ADV-U018-008",
+          "COL-ECI-ADV-U018-014",
+          "COL-ECI-ADV-U018-019",
+          "COL-ECI-ADV-U018-020",
+          "COL-ECI-ADV-U018-022",
+          "COL-ECI-ADV-U018-023",
+          "COL-ECI-ADV-U018-027",
+          "COL-ECI-ADV-U018-029"
+        ],
+        "required_expressions": [
+          "put the case for",
+          "cover a lot of ground",
+          "present findings",
+          "research indicates",
+          "tackle the issue",
+          "literature review",
+          "provide a rationale",
+          "undertake a study",
+          "test a theory"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U018-006",
+            "evidence_source": "answer_key",
+            "expression": "put the case for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-008",
+            "evidence_source": "answer_key",
+            "expression": "cover a lot of ground",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-014",
+            "evidence_source": "answer_key",
+            "expression": "present findings",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-019",
+            "evidence_source": "answer_key",
+            "expression": "research indicates",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-020",
+            "evidence_source": "answer_key",
+            "expression": "tackle the issue",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-022",
+            "evidence_source": "answer_key",
+            "expression": "literature review",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-023",
+            "evidence_source": "prompt",
+            "expression": "provide a rationale",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-027",
+            "evidence_source": "answer_key",
+            "expression": "undertake a study",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-029",
+            "evidence_source": "answer_key",
+            "expression": "test a theory",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U018"
+      },
+      "annotated_content": "cover   indicate   present   provide   put\nreview   tackle   test   undertake\n1 It is a huge task to   a study involving hundreds of participants.\n2 Fischler   her findings at an international biochemistry conference last year.\n3 Chapter 2   the literature on urban regeneration and concludes that more\nresearch is needed.\n4 I have   a rationale for the study in the introduction to this essay.\n5 The research   that owning a pet increases life expectancy by five years.\n6 The next step was to   the theory by carrying out a set of experiments.\n7 The essay   a lot of ground.\n8 The book   a number of issues which were previously ignored.\n9 The lecturer   the case for a dramatic change in economic policy.",
+      "content": "cover   indicate   present   provide   put\nreview   tackle   test   undertake\n1 It is a huge task to   a study involving hundreds of participants.\n2 Fischler   her findings at an international biochemistry conference last year.\n3 Chapter 2   the literature on urban regeneration and concludes that more\nresearch is needed.\n4 I have   a rationale for the study in the introduction to this essay.\n5 The research   that owning a pet increases life expectancy by five years.\n6 The next step was to   the theory by carrying out a set of experiments.\n7 The essay   a lot of ground.\n8 The book   a number of issues which were previously ignored.\n9 The lecturer   the case for a dramatic change in economic policy.",
+      "exercise_id": "EX-ECI-ADV-U018-18.1",
+      "exercise_number": "18.1",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a verb from the box in the appropriate form.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 45,
+      "printed_page": 41,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U018"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U018-18.2",
+        "exercise_number": "18.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 45,
+        "prerequisite_confidence": "high",
+        "printed_page": 41,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U018-009",
+          "COL-ECI-ADV-U018-012",
+          "COL-ECI-ADV-U018-013",
+          "COL-ECI-ADV-U018-015",
+          "COL-ECI-ADV-U018-024",
+          "COL-ECI-ADV-U018-028"
+        ],
+        "required_expressions": [
+          "in-depth critique",
+          "research ethics",
+          "full explanation",
+          "first-hand knowledge",
+          "background reading",
+          "support the hypothesis"
+        ],
+        "required_target_count": 6,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U018-009",
+            "evidence_source": "answer_key",
+            "expression": "in-depth critique",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-012",
+            "evidence_source": "answer_key",
+            "expression": "research ethics",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-013",
+            "evidence_source": "answer_key",
+            "expression": "full explanation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-015",
+            "evidence_source": "answer_key",
+            "expression": "first-hand knowledge",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-024",
+            "evidence_source": "answer_key",
+            "expression": "background reading",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-028",
+            "evidence_source": "answer_key",
+            "expression": "support the hypothesis",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U018"
+      },
+      "annotated_content": "1 The system of standards for conducting research are described in the university’s research\nmanual. (ethic)\n2 You need to make an examination and judgement of the arguments which is very detailed. (depth,\ncritique)\n3 You need to read books and articles which give you information about the subject. (background)\n4 You do the analysis in order to find out whether the data indicate that your initial idea was correct.\n(hypothesis)\n5 All the interviewees were people who had knowledge of the situation from direct experience.\n(first)\n6 It is impossible to give a complete explanation of the decline of agriculture in the 1960s. (full)",
+      "content": "1 The system of standards for conducting research are described in the university’s research\nmanual. (ethic)\n2 You need to make an examination and judgement of the arguments which is very detailed. (depth,\ncritique)\n3 You need to read books and articles which give you information about the subject. (background)\n4 You do the analysis in order to find out whether the data indicate that your initial idea was correct.\n(hypothesis)\n5 All the interviewees were people who had knowledge of the situation from direct experience.\n(first)\n6 It is impossible to give a complete explanation of the decline of agriculture in the 1960s. (full)",
+      "exercise_id": "EX-ECI-ADV-U018-18.2",
+      "exercise_number": "18.2",
+      "hidden_key": true,
+      "instructions": "Rewrite each sentence using a form of the words in brackets.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 45,
+      "printed_page": 41,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U018"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U018-18.3",
+        "exercise_number": "18.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 45,
+        "prerequisite_confidence": "high",
+        "printed_page": 41,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U018-002",
+          "COL-ECI-ADV-U018-005",
+          "COL-ECI-ADV-U018-018",
+          "COL-ECI-ADV-U018-021",
+          "COL-ECI-ADV-U018-025"
+        ],
+        "required_expressions": [
+          "critical analysis",
+          "make the case for",
+          "working hypothesis",
+          "lay out the results",
+          "submit a report"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U018-002",
+            "evidence_source": "answer_key",
+            "expression": "critical analysis",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-005",
+            "evidence_source": "answer_key",
+            "expression": "make the case for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-018",
+            "evidence_source": "answer_key",
+            "expression": "working hypothesis",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-021",
+            "evidence_source": "answer_key",
+            "expression": "lay out the results",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-025",
+            "evidence_source": "answer_key",
+            "expression": "submit a report",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U018"
+      },
+      "annotated_content": "Write a   analysis of previous studies.\ncase\nForm a   hypothesis.\ncritical\nout your results in tables and diagrams.   lay\nyour report.   select\n1   a topic.   submit\nwork\nMake the   for studying the topic in the introduction.",
+      "content": "Write a   analysis of previous studies.\ncase\nForm a   hypothesis.\ncritical\nout your results in tables and diagrams.   lay\nyour report.   select\n1   a topic.   submit\nwork\nMake the   for studying the topic in the introduction.",
+      "exercise_id": "EX-ECI-ADV-U018-18.3",
+      "exercise_number": "18.3",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the box in the correct form. Then number the events in the order in which they would occur in real life.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 45,
+      "printed_page": 41,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U018"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U018-18.4",
+        "exercise_number": "18.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 45,
+        "prerequisite_confidence": "high",
+        "printed_page": 41,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U018-001",
+          "COL-ECI-ADV-U018-003",
+          "COL-ECI-ADV-U018-004",
+          "COL-ECI-ADV-U018-010",
+          "COL-ECI-ADV-U018-016"
+        ],
+        "required_expressions": [
+          "exhaustive account",
+          "thrust of an argument",
+          "back up conclusions",
+          "vigorous defence",
+          "formulate a theory"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U018-001",
+            "evidence_source": "answer_key",
+            "expression": "exhaustive account",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-003",
+            "evidence_source": "answer_key",
+            "expression": "thrust of an argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-004",
+            "evidence_source": "answer_key",
+            "expression": "back up conclusions",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-010",
+            "evidence_source": "answer_key",
+            "expression": "vigorous defence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U018-016",
+            "evidence_source": "answer_key",
+            "expression": "formulate a theory",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U018"
+      },
+      "annotated_content": "1 The trust of Torsten’s argument is that public transport can never replace the private car.\n2 Economists reformed a new theory of inflation in the late 1980s.\n3 It is important that we should front the issue of climate change immediately.\n4 In her essay, she put forward a vigorated defence of the European Union’s constitution.\n5 I shall not attempt to give an exhausting account of population growth in this essay.\n6 The article does not back down its conclusions with enough convincing evidence.",
+      "content": "1 The trust of Torsten’s argument is that public transport can never replace the private car.\n2 Economists reformed a new theory of inflation in the late 1980s.\n3 It is important that we should front the issue of climate change immediately.\n4 In her essay, she put forward a vigorated defence of the European Union’s constitution.\n5 I shall not attempt to give an exhausting account of population growth in this essay.\n6 The article does not back down its conclusions with enough convincing evidence.",
+      "exercise_id": "EX-ECI-ADV-U018-18.4",
+      "exercise_number": "18.4",
+      "hidden_key": true,
+      "instructions": "Correct the collocation errors in these sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 45,
+      "printed_page": 41,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U018"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "Over to you\nFind an article on the internet relating to an academic subject that is important to you. Print it out\nand highlight any useful collocations you notice in it.",
+  "physical_pages": [
+    44,
+    45
+  ],
+  "printed_pages": [
+    40,
+    41
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "a theory which can be used provisionally but very strong and forceful",
+      "2": "We usually do not say prove the hypothesis; prove is extremely detailed",
+      "3": "(formal) carrying out; (informal) doing the main idea or opinion that is discussed",
+      "4": "a system of standards which control how research experienced directly",
+      "5": "examination and judgement of something, done a detailed study or examination which",
+      "6": "(formal) give"
+    },
+    "raw_text": "A  Preparing for a research assignment\nHere is an extract from a study skills leaflet given to students at a university, containing advice on\nhow to tackle a research project. Note the collocations in bold.\n• All students are expected to submit a 5,000-word report, detailing their research\nproject and presenting their findings.\n• Select a research topic in discussion with your tutor. You will need to formulate a\nworking hypothesis^1 when you begin your study. The purpose of your research is to\nsee if your data supports the hypothesis^2.\n• If you are undertaking^3 a study which involves informants or volunteers, read the\nadvice on research ethics^4 in the department handbook.\n• A key section of your report will be a literature review. This is not simply a summary\nof your background reading, but an in-depth critique^5 of the most important books\nand articles, where you can show your awareness of current research.\n• Make sure you provide^6 a rationale for your study, and always back up your\nconclusions with evidence; never exaggerate any claims you make.\n• Wherever appropriate, you should lay out your results in the form of tables, charts\nand diagrams.\nmay change   is done\ntoo strong.   carefully and in great detail\n\nB  Other collocations often used in essays, reports and assignments\nThe book offers a vigorous^1 defence of free-market economics and makes the case for\nprivatisation of all state-owned industries. It confronts issues which are of current importance in\ndeveloping countries.\nMcGraw puts the case for single-sex primary education but he fails to tackle all of the issues that\nopponents of this approach to early schooling have raised.\nThis essay cannot give an exhaustive^2 account of climate change; it focuses only on the risk to sea\nlevels. Recent research indicates that sea levels are rising very rapidly.\nPhysicists have recently begun to formulate new theories about the nature of the universe. The big\nquestion is how to test these theories.\nAlthough Kristov’s book covers a lot of ground, it does not offer a full explanation of the events\nleading to the civil war. Indeed, the thrust^3 of Kristov’s argument is that such an account cannot be\nwritten, since the people with first-hand^4 knowledge of those events are no longer living.\nThis essay provides a critical analysis^5 of international trade agreements.\nassesses quality\nCommon mistakes\nWe say do research, NOT make research. The internet is a good place to do research.\n\nFootnotes:\n^1 a theory which can be used provisionally but very strong and forceful\n^2 We usually do not say prove the hypothesis; prove is extremely detailed\n^3 (formal) carrying out; (informal) doing the main idea or opinion that is discussed\n^4 a system of standards which control how research experienced directly\n^5 examination and judgement of something, done a detailed study or examination which\n^6 (formal) give",
+    "sections": [
+      {
+        "bold_spans": [
+          "submit a",
+          "report",
+          "presenting",
+          "findings",
+          "Select a research topic",
+          "working hypothesis",
+          "supports the hypothesis",
+          "undertaking",
+          "a study",
+          "research ethics",
+          "literature review",
+          "background reading",
+          "in-depth critique",
+          "provide",
+          "a rationale",
+          "back up your",
+          "conclusions",
+          "lay out your results"
+        ],
+        "content": "Here is an extract from a study skills leaflet given to students at a university, containing advice on\nhow to tackle a research project. Note the collocations in bold.\n• All students are expected to submit a 5,000-word report, detailing their research\nproject and presenting their findings.\n• Select a research topic in discussion with your tutor. You will need to formulate a\nworking hypothesis^1 when you begin your study. The purpose of your research is to\nsee if your data supports the hypothesis^2.\n• If you are undertaking^3 a study which involves informants or volunteers, read the\nadvice on research ethics^4 in the department handbook.\n• A key section of your report will be a literature review. This is not simply a summary\nof your background reading, but an in-depth critique^5 of the most important books\nand articles, where you can show your awareness of current research.\n• Make sure you provide^6 a rationale for your study, and always back up your\nconclusions with evidence; never exaggerate any claims you make.\n• Wherever appropriate, you should lay out your results in the form of tables, charts\nand diagrams.\nmay change   is done\ntoo strong.   carefully and in great detail",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Preparing for a research assignment"
+      },
+      {
+        "bold_spans": [
+          "vigorous",
+          "defence",
+          "makes the case for",
+          "confronts issues",
+          "puts the case for",
+          "tackle",
+          "the issues",
+          "exhaustive",
+          "account",
+          "research indicates",
+          "formulate new theories",
+          "test",
+          "theories",
+          "covers a lot of ground",
+          "full explanation",
+          "the thrust",
+          "of Kristov’s argument",
+          "first-hand",
+          "knowledge",
+          "critical analysis",
+          "Common mistakes",
+          "do research"
+        ],
+        "content": "The book offers a vigorous^1 defence of free-market economics and makes the case for\nprivatisation of all state-owned industries. It confronts issues which are of current importance in\ndeveloping countries.\nMcGraw puts the case for single-sex primary education but he fails to tackle all of the issues that\nopponents of this approach to early schooling have raised.\nThis essay cannot give an exhaustive^2 account of climate change; it focuses only on the risk to sea\nlevels. Recent research indicates that sea levels are rising very rapidly.\nPhysicists have recently begun to formulate new theories about the nature of the universe. The big\nquestion is how to test these theories.\nAlthough Kristov’s book covers a lot of ground, it does not offer a full explanation of the events\nleading to the civil war. Indeed, the thrust^3 of Kristov’s argument is that such an account cannot be\nwritten, since the people with first-hand^4 knowledge of those events are no longer living.\nThis essay provides a critical analysis^5 of international trade agreements.\nassesses quality\nCommon mistakes\nWe say do research, NOT make research. The internet is a good place to do research.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Other collocations often used in essays, reports and assignments"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "a theory which can be used provisionally but very strong and forceful",
+      "2": "We usually do not say prove the hypothesis; prove is extremely detailed",
+      "3": "(formal) carrying out; (informal) doing the main idea or opinion that is discussed",
+      "4": "a system of standards which control how research experienced directly",
+      "5": "examination and judgement of something, done a detailed study or examination which",
+      "6": "(formal) give"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Writing essays, assignments and reports • All students are expected to submit a 5,000-word report, detailing their research • Select a research topic in discussion with your tutor. You will need to formulate a • If you are undertaking^3 a study which involves informants or volunteers, read the • A key section of your report will be a literature review. This is not simply a summary • Make sure you provide^6 a rationale for your study, and always back up your • Wherever appropriate, you should lay out your results in the form of tables, charts",
+  "toc_examples": [
+    "working hypothesis",
+    "confront issues",
+    "critical analysis"
+  ],
+  "topics": [
+    "academic_language"
+  ],
+  "unit_key": "ECI-ADV-U018",
+  "unit_number": 18
+}

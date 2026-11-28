@@ -1,0 +1,37 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "10198ba262d7c6679533b9a99445a21d80fcb861332cf3929c9eef4d6bfbc304",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1447, 1045, 9027, 2413], \"page\": 18}]",
+    "relative_path": "private/raw/VOL 1/TEST 1/Test_1.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e5b05150afe",
+    "source_legacy_id": "SRC-011",
+    "source_sha256": "d20a5d7fdb7772b19141f2536d7b32f9e6e49f84e874bf47fe65e6044690fc00",
+    "unit_identifier": "source_pages"
+  },
+  "end_question_number": 36,
+  "group_id": "QG-VOL01-01-RD03-G02",
+  "instruction_text": "Questions 31-36\nDo the following statements agree with the claims of the writer in Reading Passage 3?\nIn boxes 31-36 on your answer sheet, write\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this",
+  "passage_id": "PASSAGE-VOL01-01-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_type": "yes-no-not-given",
+  "shared_options": null,
+  "start_question_number": 31,
+  "word_limit_rule": null
+}

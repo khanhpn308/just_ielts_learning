@@ -1,0 +1,125 @@
+{
+  "part2": {
+    "_provenance": {
+      "canonical_content_sha256": "1de7dd9c3172f8ff188a8aa404f4014b3d517f6e4be3ad5296b43e9d6f2c80c3",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part2_card:17",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0014"
+    },
+    "card_number": 17,
+    "cue_card_bullet_points": [
+      "When and where it was",
+      "What you did",
+      "Who you spent the evening with",
+      "And explain why it was enjoyable"
+    ],
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-06",
+        "group_title": "SỰ KIỆN & HOẠT ĐỘNG TẬP THỂ",
+        "sample_codes": [
+          "6.1",
+          "6.2"
+        ]
+      }
+    ],
+    "linked_part3_id": "SP-NB26Q3-PART3-017",
+    "part": 2,
+    "part3_questions_in_source": true,
+    "part3_questions_preview": [
+      "How do people get along in a big family?"
+    ],
+    "prompt_questions": [
+      "Describe an enjoyable evening you had with your friends"
+    ],
+    "quality_profile": {
+      "answer_verification": "consensus_key",
+      "explanation_verification": "source_provided",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": []
+    },
+    "sample_transcript": "[Cross-referenced from SP-NB26PAIR-GRP-06 (6.1 - Tổ chức sự kiện từ thiện cùng nhóm bạn - Dậy sớm, Làm việc nhóm)]\nI’m going to talk about a time when I successfully organized a happy event. Last month, my friends and I organized a small charity fair to raise money for poor children. Because we had a lot to prepare, I had to get up early at 5 AM that day. I worked in a group with four other classmates. We decorated the booths, sold handmade food, and played music. Working in a team was great because everyone was very cooperative and helpful. The event was a huge success. We raised a lot of money and saw many happy smiles from the children. I felt a great sense of accomplishment. It was an unforgettable day because we did something meaningful together as a team.",
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      14
+    ],
+    "speaking_id": "SP-NB26Q3-PART2-017",
+    "target_vocabulary": [
+      "Get up early",
+      "Cooperative",
+      "Accomplishment",
+      "Unforgettable",
+      "Cozy",
+      "Meaningful",
+      "Luxurious",
+      "Lasting memories"
+    ],
+    "topic": "Describe an enjoyable evening you had with your friends"
+  },
+  "part3": {
+    "_provenance": {
+      "canonical_content_sha256": "5b68ddc6cca58fcac1b1c4bc1ddc1241e7bc6ac214b7f4355cdb6270f98667ca",
+      "extractor_adapter": "pdftotext",
+      "extractor_version": "poppler-pdftotext",
+      "normalized_at": "2026-11-26T06:24:40Z",
+      "normalizer_version": "a07-ngocbach-2026-r1",
+      "processing_unit": "page",
+      "raw_block_locator": "part3_for_card:17",
+      "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/BỘ ĐÈ SPEAKING QUÝ 3_T9 ĐÊN T12_BY NGOCBACH.pdf",
+      "schema_version": "v0.2.0-normalized",
+      "source_file_id": "FILE-0be0775599bd",
+      "source_legacy_id": "UNKNOWN",
+      "source_sha256": "3eb2edef769f4591d333f0407989add638c622447d5aea1b492084aca7beccb0",
+      "unit_identifier": "page_0014"
+    },
+    "card_number": 17,
+    "cue_card_bullet_points": null,
+    "linked_pairing_groups": [
+      {
+        "group_id": "SP-NB26PAIR-GRP-06",
+        "group_title": "SỰ KIỆN & HOẠT ĐỘNG TẬP THỂ",
+        "sample_codes": [
+          "6.1",
+          "6.2"
+        ]
+      }
+    ],
+    "linked_part2_id": "SP-NB26Q3-PART2-017",
+    "part": 3,
+    "part3_questions_in_source": true,
+    "prompt_questions": [
+      "How do people get along in a big family?"
+    ],
+    "quality_profile": {
+      "answer_verification": "missing_key",
+      "explanation_verification": "missing_explanation",
+      "extraction_quality": "complete_clean",
+      "lifecycle_status": "reviewed",
+      "publication_permission": "private_copyrighted",
+      "source_fidelity": "secondary_reputable",
+      "validation_flags": [
+        "FORECAST_QUESTIONS_ONLY_NO_SAMPLE_ANSWER"
+      ]
+    },
+    "sample_transcript": null,
+    "source_id": "NB26-SP-Q3",
+    "source_pages": [
+      14
+    ],
+    "speaking_id": "SP-NB26Q3-PART3-017",
+    "target_vocabulary": [],
+    "topic": "Describe an enjoyable evening you had with your friends"
+  }
+}

@@ -1,0 +1,1708 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U055.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-001",
+      "collocation_type": "collocational phrase",
+      "expression": "advantages outweigh the disadvantages",
+      "grammar_pattern": "multiword phrase",
+      "headword": "advantage",
+      "index_pdf_page": 164,
+      "normalized_expression": "advantages outweigh the disadvantages",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-002",
+      "collocation_type": "noun + of + noun",
+      "expression": "other side of the argument",
+      "grammar_pattern": "n + of + n",
+      "headword": "argument",
+      "index_pdf_page": 165,
+      "normalized_expression": "other side of the argument",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "As soon as she decides that the advantages of Alton outweigh its disadvantages^4, then someone reminds her of the other side of the argument."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] are stronger than the disadvantages increasing difference"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-003",
+      "collocation_type": "verb + noun",
+      "expression": "strike a balance (between)",
+      "grammar_pattern": "v + np",
+      "headword": "balance",
+      "index_pdf_page": 165,
+      "normalized_expression": "strike a balance (between)",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-004",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "bear little resemblance to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "bear",
+      "index_pdf_page": 165,
+      "normalized_expression": "bear little resemblance to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "The two towns bear very little resemblance to^1 each other."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] don’t look at all like can’t be compared with"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-005",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "bear a striking resemblance to",
+      "grammar_pattern": "v + np + prep",
+      "headword": "bear",
+      "index_pdf_page": 165,
+      "normalized_expression": "bear a striking resemblance to",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-006",
+      "collocation_type": "collocational phrase",
+      "expression": "not bear comparison with",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bear",
+      "index_pdf_page": 165,
+      "normalized_expression": "not bear comparison with",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-007",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "draw a comparison between",
+      "grammar_pattern": "v + np + prep",
+      "headword": "between",
+      "index_pdf_page": 166,
+      "normalized_expression": "draw a comparison between",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "Karl:   Well, a teaching friend of mine once drew a comparison between teaching and gardening."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-008",
+      "collocation_type": "collocational phrase",
+      "expression": "bridge the gap",
+      "grammar_pattern": "multiword phrase",
+      "headword": "bridge",
+      "index_pdf_page": 166,
+      "normalized_expression": "bridge the gap",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "I wanted to be my pupils’ friend but I soon learnt that you can never totally bridge the gap between pupil and teacher."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-009",
+      "collocation_type": "verb + noun",
+      "expression": "clear distinction",
+      "grammar_pattern": "v + np",
+      "headword": "clear",
+      "index_pdf_page": 167,
+      "normalized_expression": "clear distinction",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "Because there is a clear distinction between the types of people who live in each place – there are far more young people in Belville – there is a yawning gap^2 between what the cinemas and theatres show."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] an enormous difference seem unimportant"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-010",
+      "collocation_type": "adjective + preposition/phrase",
+      "expression": "pale in comparison",
+      "grammar_pattern": "adj + pp",
+      "headword": "comparison",
+      "index_pdf_page": 168,
+      "normalized_expression": "pale in comparison",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "I find it very rewarding – the financial advantages of banking pale in comparison^2."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] an enormous difference seem unimportant"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-011",
+      "collocation_type": "prepositional phrase",
+      "expression": "in marked contrast to",
+      "grammar_pattern": "prep + np",
+      "headword": "contract",
+      "index_pdf_page": 168,
+      "normalized_expression": "in marked contrast to",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "This is in marked contrast to Belville, which is a rather ugly town."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-012",
+      "collocation_type": "verb + adverb",
+      "expression": "differ widely",
+      "grammar_pattern": "v + adv",
+      "headword": "differ",
+      "index_pdf_page": 169,
+      "normalized_expression": "differ widely",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "The options for eating out also differ widely."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-013",
+      "collocation_type": "adjective + noun",
+      "expression": "subtle difference",
+      "grammar_pattern": "adj + n",
+      "headword": "difference",
+      "index_pdf_page": 169,
+      "normalized_expression": "subtle difference",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-014",
+      "collocation_type": "noun + of + noun",
+      "expression": "world of difference",
+      "grammar_pattern": "n + of + n",
+      "headword": "difference",
+      "index_pdf_page": 169,
+      "normalized_expression": "world of difference",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "There is also a world of difference in the entertainment on offer in the two places."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-015",
+      "collocation_type": "adverb + adjective",
+      "expression": "entirely different",
+      "grammar_pattern": "adv + adj",
+      "headword": "different",
+      "index_pdf_page": 169,
+      "normalized_expression": "entirely different",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "Alton is a small town by the sea; Belville is entirely different as it is a large industrial town."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-016",
+      "collocation_type": "adverb + adjective",
+      "expression": "strikingly different",
+      "grammar_pattern": "adv + adj",
+      "headword": "different",
+      "index_pdf_page": 169,
+      "normalized_expression": "strikingly different",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "Which of these two strikingly different places do you think she should decide to move to?"
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-017",
+      "collocation_type": "collocational phrase",
+      "expression": "the advantages outweigh the disadvantages",
+      "grammar_pattern": "multiword phrase",
+      "headword": "dirty",
+      "index_pdf_page": 170,
+      "normalized_expression": "the advantages outweigh the disadvantages",
+      "original_examples": [],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-018",
+      "collocation_type": "adjective + noun",
+      "expression": "growing disparity",
+      "grammar_pattern": "adj + n",
+      "headword": "disparaging",
+      "index_pdf_page": 170,
+      "normalized_expression": "growing disparity",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "Anyway I think I’ve got the balance right now and I have no regrets at all about my career change – despite the growing disparity^4 between what I earn now and the salaries of my ex-colleagues still at the bank."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] are stronger than the disadvantages increasing difference"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-019",
+      "collocation_type": "adjective + noun",
+      "expression": "subtle distinction",
+      "grammar_pattern": "adj + n",
+      "headword": "distinction",
+      "index_pdf_page": 170,
+      "normalized_expression": "subtle distinction",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "Tom: Yes, I guess there’s a subtle distinction^3 between being friendly and being weak."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] extreme opposites also subtle difference"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-020",
+      "collocation_type": "adjective + noun",
+      "expression": "exact opposite",
+      "grammar_pattern": "adj + n",
+      "headword": "exact",
+      "index_pdf_page": 171,
+      "normalized_expression": "exact opposite",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "Belville is the exact opposite."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-021",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "compare favourably with",
+      "grammar_pattern": "v + np + prep",
+      "headword": "fat",
+      "index_pdf_page": 172,
+      "normalized_expression": "compare favourably with",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "Karl:   Yes, but in other respects teaching compares very favourably with banking."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-022",
+      "collocation_type": "adverb + adjective",
+      "expression": "fundamentally different",
+      "grammar_pattern": "adv + adj",
+      "headword": "fundamentally",
+      "index_pdf_page": 173,
+      "normalized_expression": "fundamentally different",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "Karl:   No, I decided to do something fundamentally different last year and retrained as a teacher."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-023",
+      "collocation_type": "adverb + adjective",
+      "expression": "fundamentally similar",
+      "grammar_pattern": "adv + adj",
+      "headword": "fundamentally",
+      "index_pdf_page": 173,
+      "normalized_expression": "fundamentally similar",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "The jobs are fundamentally similar but they are in different towns – Alton and Belville."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-024",
+      "collocation_type": "noun + noun / compound",
+      "expression": "yawning gap",
+      "grammar_pattern": "n + n",
+      "headword": "gap",
+      "index_pdf_page": 173,
+      "normalized_expression": "yawning gap",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "Because there is a clear distinction between the types of people who live in each place – there are far more young people in Belville – there is a yawning gap^2 between what the cinemas and theatres show."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] an enormous difference seem unimportant"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-025",
+      "collocation_type": "noun + noun / compound",
+      "expression": "polar opposite",
+      "grammar_pattern": "n + n",
+      "headword": "opposite",
+      "index_pdf_page": 180,
+      "normalized_expression": "polar opposite",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "To sum up, Alton and Belville are in many respects polar opposites^3."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] extreme opposites also subtle difference"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-026",
+      "collocation_type": "noun + of + noun",
+      "expression": "the other side of the argument",
+      "grammar_pattern": "n + of + n",
+      "headword": "organise",
+      "index_pdf_page": 180,
+      "normalized_expression": "the other side of the argument",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "As soon as she decides that the advantages of Alton outweigh its disadvantages^4, then someone reminds her of the other side of the argument."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] are stronger than the disadvantages increasing difference"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-027",
+      "collocation_type": "adjective + noun",
+      "expression": "wide variation",
+      "grammar_pattern": "adj + n",
+      "headword": "value",
+      "index_pdf_page": 189,
+      "normalized_expression": "wide variation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "A",
+          "text": "There is a wide variation in the cost of accommodation in the two towns."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U055-028",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "strike the balance between",
+      "grammar_pattern": "v + np + prep",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "strike the balance between",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 118,
+          "printed_page": 114,
+          "section_id": "B",
+          "text": "When I first started, I found it hard to strike the balance between being firm and being friendly."
+        }
+      ],
+      "physical_page": 118,
+      "printed_page": 114,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-ADV-U055",
+      "unit_number": 55,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U055-55.1",
+        "exercise_number": "55.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 119,
+        "prerequisite_confidence": "high",
+        "printed_page": 115,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U055-009",
+          "COL-ECI-ADV-U055-011",
+          "COL-ECI-ADV-U055-013",
+          "COL-ECI-ADV-U055-014",
+          "COL-ECI-ADV-U055-015",
+          "COL-ECI-ADV-U055-019",
+          "COL-ECI-ADV-U055-024",
+          "COL-ECI-ADV-U055-025",
+          "COL-ECI-ADV-U055-027"
+        ],
+        "required_expressions": [
+          "clear distinction",
+          "in marked contrast to",
+          "subtle difference",
+          "world of difference",
+          "entirely different",
+          "subtle distinction",
+          "yawning gap",
+          "polar opposite",
+          "wide variation"
+        ],
+        "required_target_count": 9,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U055-009",
+            "evidence_source": "answer_key",
+            "expression": "clear distinction",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-011",
+            "evidence_source": "answer_key",
+            "expression": "in marked contrast to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-013",
+            "evidence_source": "answer_key",
+            "expression": "subtle difference",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-014",
+            "evidence_source": "answer_key",
+            "expression": "world of difference",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-015",
+            "evidence_source": "answer_key",
+            "expression": "entirely different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-019",
+            "evidence_source": "answer_key",
+            "expression": "subtle distinction",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-024",
+            "evidence_source": "answer_key",
+            "expression": "yawning gap",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-025",
+            "evidence_source": "answer_key",
+            "expression": "polar opposite",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-027",
+            "evidence_source": "answer_key",
+            "expression": "wide variation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U055"
+      },
+      "annotated_content": "1 There is a   gap between the lives of the rich and the poor. The rich\nperson’s experience of life is entirely   from that of someone without\nmoney.\n2 Once you have read both   of the argument, you can draw your own\nconclusion.\n3 The two approaches are in many ways polar   .\n4 There is a world of   between your way of life and mine. Your living\narrangements are, for a start, in marked   to my own.\n5 There is a   distinction between lying and not telling the whole truth.\n6 There was a   variation between the exam marks of the stronger and the\nweaker candidates.",
+      "content": "1 There is a   gap between the lives of the rich and the poor. The rich\nperson’s experience of life is entirely   from that of someone without\nmoney.\n2 Once you have read both   of the argument, you can draw your own\nconclusion.\n3 The two approaches are in many ways polar   .\n4 There is a world of   between your way of life and mine. Your living\narrangements are, for a start, in marked   to my own.\n5 There is a   distinction between lying and not telling the whole truth.\n6 There was a   variation between the exam marks of the stronger and the\nweaker candidates.",
+      "exercise_id": "EX-ECI-ADV-U055-55.1",
+      "exercise_number": "55.1",
+      "hidden_key": true,
+      "instructions": "Look at A. Complete the sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 119,
+      "printed_page": 115,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U055"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U055-55.2",
+        "exercise_number": "55.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 119,
+        "prerequisite_confidence": "high",
+        "printed_page": 115,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U055-003",
+          "COL-ECI-ADV-U055-004",
+          "COL-ECI-ADV-U055-007",
+          "COL-ECI-ADV-U055-013",
+          "COL-ECI-ADV-U055-018",
+          "COL-ECI-ADV-U055-020",
+          "COL-ECI-ADV-U055-028"
+        ],
+        "required_expressions": [
+          "strike a balance (between)",
+          "bear little resemblance to",
+          "draw a comparison between",
+          "subtle difference",
+          "growing disparity",
+          "exact opposite",
+          "strike the balance between"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U055-003",
+            "evidence_source": "prompt",
+            "expression": "strike a balance (between)",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-004",
+            "evidence_source": "prompt",
+            "expression": "bear little resemblance to",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-007",
+            "evidence_source": "prompt",
+            "expression": "draw a comparison between",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-013",
+            "evidence_source": "prompt",
+            "expression": "subtle difference",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-018",
+            "evidence_source": "prompt",
+            "expression": "growing disparity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-020",
+            "evidence_source": "prompt",
+            "expression": "exact opposite",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-028",
+            "evidence_source": "prompt",
+            "expression": "strike the balance between",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U055"
+      },
+      "annotated_content": "1 Harula bears very little   a difference between the cheeses from these\ntwo regions.\n2 I find it hard to appreciate the subtle   b right balance between their studies and\ntheir social life.\n3 In my essay I attempted to draw a   c opposite of what we had predicted.\n4 My own painting doesn’t bear   d gap between artists and scientists.\n5 Our results were the exact   e disparity between the rich and the poor.\n6 Students may find it hard to strike the   f comparison between language learning and\nriding a bike.\n7 The conference’s aim is to bridge the   g resemblance to her sister.\n8 There seems to be a growing   h comparison with that of a trained artist.",
+      "content": "1 Harula bears very little   a difference between the cheeses from these\ntwo regions.\n2 I find it hard to appreciate the subtle   b right balance between their studies and\ntheir social life.\n3 In my essay I attempted to draw a   c opposite of what we had predicted.\n4 My own painting doesn’t bear   d gap between artists and scientists.\n5 Our results were the exact   e disparity between the rich and the poor.\n6 Students may find it hard to strike the   f comparison between language learning and\nriding a bike.\n7 The conference’s aim is to bridge the   g resemblance to her sister.\n8 There seems to be a growing   h comparison with that of a trained artist.",
+      "exercise_id": "EX-ECI-ADV-U055-55.2",
+      "exercise_number": "55.2",
+      "hidden_key": true,
+      "instructions": "Match the beginning of each sentence (1–8) with its ending (a–h).",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 119,
+      "printed_page": 115,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U055"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U055-55.3",
+        "exercise_number": "55.3",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 119,
+        "prerequisite_confidence": "partial",
+        "printed_page": 115,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U055-002",
+          "COL-ECI-ADV-U055-006",
+          "COL-ECI-ADV-U055-008",
+          "COL-ECI-ADV-U055-009",
+          "COL-ECI-ADV-U055-013",
+          "COL-ECI-ADV-U055-014",
+          "COL-ECI-ADV-U055-015",
+          "COL-ECI-ADV-U055-016",
+          "COL-ECI-ADV-U055-018",
+          "COL-ECI-ADV-U055-019",
+          "COL-ECI-ADV-U055-022",
+          "COL-ECI-ADV-U055-023",
+          "COL-ECI-ADV-U055-026"
+        ],
+        "required_expressions": [
+          "other side of the argument",
+          "not bear comparison with",
+          "bridge the gap",
+          "clear distinction",
+          "subtle difference",
+          "world of difference",
+          "entirely different",
+          "strikingly different",
+          "growing disparity",
+          "subtle distinction",
+          "fundamentally different",
+          "fundamentally similar",
+          "the other side of the argument"
+        ],
+        "required_target_count": 13,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U055-002",
+            "evidence_source": "answer_key",
+            "expression": "other side of the argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-006",
+            "evidence_source": "answer_key",
+            "expression": "not bear comparison with",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-008",
+            "evidence_source": "answer_key",
+            "expression": "bridge the gap",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-009",
+            "evidence_source": "answer_key",
+            "expression": "clear distinction",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-013",
+            "evidence_source": "answer_key",
+            "expression": "subtle difference",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-014",
+            "evidence_source": "answer_key",
+            "expression": "world of difference",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-015",
+            "evidence_source": "answer_key",
+            "expression": "entirely different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-016",
+            "evidence_source": "prompt",
+            "expression": "strikingly different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-018",
+            "evidence_source": "answer_key",
+            "expression": "growing disparity",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-019",
+            "evidence_source": "prompt",
+            "expression": "subtle distinction",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-022",
+            "evidence_source": "answer_key",
+            "expression": "fundamentally different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-023",
+            "evidence_source": "answer_key",
+            "expression": "fundamentally similar",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-026",
+            "evidence_source": "answer_key",
+            "expression": "the other side of the argument",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U055"
+      },
+      "annotated_content": "1 The two performers are entirely / highly / strikingly different.\n2 Politicians talk a lot about how to join / bridge / cross the gap between rich and poor.\ndictionary.cambridge.org\n3 Tessa’s work is OK, but it doesn’t make / work / bear comparison with yours.\n4 There is a deep / clear / subtle distinction between our points of view.\n5 There is a land / world / planet of difference between our two lifestyles.\n6 The two theories are fundamentally / strikingly / widely similar.\n7 There is a(n) growing / rising / extending disparity between the haves and the have-nots.\n8 It is important that you also hear the other edge / side / aspect of the argument.",
+      "content": "1 The two performers are entirely / highly / strikingly different.\n2 Politicians talk a lot about how to join / bridge / cross the gap between rich and poor.\ndictionary.cambridge.org\n3 Tessa’s work is OK, but it doesn’t make / work / bear comparison with yours.\n4 There is a deep / clear / subtle distinction between our points of view.\n5 There is a land / world / planet of difference between our two lifestyles.\n6 The two theories are fundamentally / strikingly / widely similar.\n7 There is a(n) growing / rising / extending disparity between the haves and the have-nots.\n8 It is important that you also hear the other edge / side / aspect of the argument.",
+      "exercise_id": "EX-ECI-ADV-U055-55.3",
+      "exercise_number": "55.3",
+      "hidden_key": true,
+      "instructions": "Choose the correct collocation. More than one option may be possible. Use a dictionary such as the Cambridge Online Dictionary to help you if necessary.",
+      "italic_spans": [
+        "entirely",
+        "highly",
+        "strikingly",
+        "join",
+        "bridge",
+        "cross",
+        "make",
+        "work",
+        "bear",
+        "deep",
+        "clear",
+        "subtle",
+        "land",
+        "world",
+        "planet",
+        "fundamentally",
+        "widely",
+        "growing",
+        "rising",
+        "extending",
+        "edge",
+        "side",
+        "aspect"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 119,
+      "printed_page": 115,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U055"
+    },
+    {
+      "alignment": {
+        "alignment_status": "mixed_external_or_untaught",
+        "exercise_id": "EX-ECI-ADV-U055-55.4",
+        "exercise_number": "55.4",
+        "flag_reasons": [
+          "open_ended_or_personal_response_task"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 119,
+        "prerequisite_confidence": "partial",
+        "printed_page": 115,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U055-001",
+          "COL-ECI-ADV-U055-010",
+          "COL-ECI-ADV-U055-012",
+          "COL-ECI-ADV-U055-016",
+          "COL-ECI-ADV-U055-017",
+          "COL-ECI-ADV-U055-021",
+          "COL-ECI-ADV-U055-022"
+        ],
+        "required_expressions": [
+          "advantages outweigh the disadvantages",
+          "pale in comparison",
+          "differ widely",
+          "strikingly different",
+          "the advantages outweigh the disadvantages",
+          "compare favourably with",
+          "fundamentally different"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U055-001",
+            "evidence_source": "answer_key",
+            "expression": "advantages outweigh the disadvantages",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-010",
+            "evidence_source": "answer_key",
+            "expression": "pale in comparison",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-012",
+            "evidence_source": "answer_key",
+            "expression": "differ widely",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-016",
+            "evidence_source": "answer_key",
+            "expression": "strikingly different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-017",
+            "evidence_source": "answer_key",
+            "expression": "the advantages outweigh the disadvantages",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-021",
+            "evidence_source": "answer_key",
+            "expression": "compare favourably with",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U055-022",
+            "evidence_source": "answer_key",
+            "expression": "fundamentally different",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U055"
+      },
+      "annotated_content": "1 (outweigh)\n2 (favourably)\n3 (fundamentally)\n4 (pale)\n5 (strikingly)\n6 (differ)",
+      "content": "1 (outweigh)\n2 (favourably)\n3 (fundamentally)\n4 (pale)\n5 (strikingly)\n6 (differ)",
+      "exercise_id": "EX-ECI-ADV-U055-55.4",
+      "exercise_number": "55.4",
+      "hidden_key": true,
+      "instructions": "Write sentences comparing life in the town with life in the country using the words in brackets in a collocation from this unit.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 119,
+      "printed_page": 115,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U055"
+    },
+    {
+      "alignment": {
+        "alignment_status": "prerequisite_uncertain",
+        "exercise_id": "EX-ECI-ADV-U055-55.5",
+        "exercise_number": "55.5",
+        "flag_reasons": [
+          "requires_external_dictionary_or_untaught_collocations"
+        ],
+        "flagged_for_alignment_review": true,
+        "physical_page": 119,
+        "prerequisite_confidence": "uncertain",
+        "printed_page": 115,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [],
+        "required_expressions": [],
+        "required_target_count": 0,
+        "required_targets": [],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U055"
+      },
+      "annotated_content": "contrast, outweigh and gap.\ndictionary.cambridge.org",
+      "content": "contrast, outweigh and gap.\ndictionary.cambridge.org",
+      "exercise_id": "EX-ECI-ADV-U055-55.5",
+      "exercise_number": "55.5",
+      "hidden_key": true,
+      "instructions": "Use a dictionary such as the Cambridge Online Dictionary to find two more collocations for",
+      "italic_spans": [
+        "contrast",
+        "outweigh",
+        "gap"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 119,
+      "printed_page": 115,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U055"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "comparison_and_contrast"
+  ],
+  "over_to_you": "",
+  "physical_pages": [
+    118,
+    119
+  ],
+  "printed_pages": [
+    114,
+    115
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "don’t look at all like can’t be compared with",
+      "2": "an enormous difference seem unimportant",
+      "3": "extreme opposites also subtle difference",
+      "4": "are stronger than the disadvantages increasing difference"
+    },
+    "raw_text": "A  Comparing two places\nEmily has been offered two different jobs. The jobs are fundamentally\nsimilar but they are in different towns – Alton and Belville. The two\ntowns bear very little resemblance to^1 each other. Alton is a small\ntown by the sea; Belville is entirely different as it is a large industrial\ntown. Alton is a beautiful old town which attracts a lot of tourists. This\nis in marked contrast to Belville, which is a rather ugly town. There is\na wide variation in the cost of accommodation in the two towns.\nThere is also a world of difference in the entertainment on offer in\nthe two places. Because there is a clear distinction between the types of people who live in\neach place – there are far more young people in Belville – there is a yawning gap^2 between\nwhat the cinemas and theatres show. Belville tends to have a lot of foreign films and original\nnew plays, and those are much more to Emily’s taste. The options for eating out also differ\nwidely. Although Alton is smaller, it has a lot of good restaurants, though they do tend to be\nrather expensive. Belville is the exact opposite. It has a small number of relatively inexpensive\nrestaurants.\nTo sum up, Alton and Belville are in many respects polar opposites^3. Emily is finding it hard\nto make up her mind. As soon as she decides that the advantages of Alton outweigh its\ndisadvantages^4, then someone reminds her of the other side of the argument. Which of\nthese two strikingly different places do you think she should decide to move to?\n\nB  Finding a balance\nTom:   How’s work going these days, Karl? Are you still at the bank?\nKarl:   No, I decided to do something fundamentally different\nlast year and retrained as a teacher.\nTom:   Wow! That’s a bit of a change! Your salary as a teacher\nsurely doesn’t bear comparison with^1 what you got as an\ninvestment banker.\nKarl:   Yes, but in other respects teaching compares very\nfavourably with banking. I find it very rewarding – the\nfinancial advantages of banking pale in comparison^2.\nTom:   So, what appeals to you so much about teaching?\nKarl:   Well, a teaching friend of mine once drew a comparison\nbetween teaching and gardening. Teachers tend children\nin much the same way as gardeners tend flowers. I love\ngardening, so perhaps that’s why I love teaching so much!\nTom:   But lots of people say it’s a very stressful job these days.\nKarl:   Perhaps. When I first started, I found it hard to strike the balance between being\nfirm and being friendly. I wanted to be my pupils’ friend but I soon learnt that you\ncan never totally bridge the gap between pupil and teacher.\nTom: Yes, I guess there’s a subtle distinction^3 between being friendly and being weak.\nKarl:   That’s right. Anyway I think I’ve got the balance right now and I have no regrets at\nall about my career change – despite the growing disparity^4 between what I earn\nnow and the salaries of my ex-colleagues still at the bank.\n\nFootnotes:\n^1 don’t look at all like can’t be compared with\n^2 an enormous difference seem unimportant\n^3 extreme opposites also subtle difference\n^4 are stronger than the disadvantages increasing difference",
+    "sections": [
+      {
+        "bold_spans": [
+          "fundamentally",
+          "similar",
+          "bear",
+          "little resemblance to",
+          "entirely different",
+          "in marked contrast to",
+          "wide variation",
+          "a world of difference",
+          "clear distinction",
+          "yawning gap",
+          "differ",
+          "widely",
+          "exact opposite",
+          "polar opposites",
+          "the advantages",
+          "outweigh its",
+          "disadvantages",
+          "side of the argument",
+          "strikingly different"
+        ],
+        "content": "Emily has been offered two different jobs. The jobs are fundamentally\nsimilar but they are in different towns – Alton and Belville. The two\ntowns bear very little resemblance to^1 each other. Alton is a small\ntown by the sea; Belville is entirely different as it is a large industrial\ntown. Alton is a beautiful old town which attracts a lot of tourists. This\nis in marked contrast to Belville, which is a rather ugly town. There is\na wide variation in the cost of accommodation in the two towns.\nThere is also a world of difference in the entertainment on offer in\nthe two places. Because there is a clear distinction between the types of people who live in\neach place – there are far more young people in Belville – there is a yawning gap^2 between\nwhat the cinemas and theatres show. Belville tends to have a lot of foreign films and original\nnew plays, and those are much more to Emily’s taste. The options for eating out also differ\nwidely. Although Alton is smaller, it has a lot of good restaurants, though they do tend to be\nrather expensive. Belville is the exact opposite. It has a small number of relatively inexpensive\nrestaurants.\nTo sum up, Alton and Belville are in many respects polar opposites^3. Emily is finding it hard\nto make up her mind. As soon as she decides that the advantages of Alton outweigh its\ndisadvantages^4, then someone reminds her of the other side of the argument. Which of\nthese two strikingly different places do you think she should decide to move to?",
+        "italic_spans": [],
+        "section_id": "A",
+        "title": "Comparing two places"
+      },
+      {
+        "bold_spans": [
+          "fundamentally different",
+          "doesn’t bear comparison with",
+          "compares",
+          "favourably with",
+          "pale in comparison",
+          "drew a comparison",
+          "between",
+          "strike the balance between",
+          "bridge the gap",
+          "subtle distinction",
+          "growing disparity"
+        ],
+        "content": "Tom:   How’s work going these days, Karl? Are you still at the bank?\nKarl:   No, I decided to do something fundamentally different\nlast year and retrained as a teacher.\nTom:   Wow! That’s a bit of a change! Your salary as a teacher\nsurely doesn’t bear comparison with^1 what you got as an\ninvestment banker.\nKarl:   Yes, but in other respects teaching compares very\nfavourably with banking. I find it very rewarding – the\nfinancial advantages of banking pale in comparison^2.\nTom:   So, what appeals to you so much about teaching?\nKarl:   Well, a teaching friend of mine once drew a comparison\nbetween teaching and gardening. Teachers tend children\nin much the same way as gardeners tend flowers. I love\ngardening, so perhaps that’s why I love teaching so much!\nTom:   But lots of people say it’s a very stressful job these days.\nKarl:   Perhaps. When I first started, I found it hard to strike the balance between being\nfirm and being friendly. I wanted to be my pupils’ friend but I soon learnt that you\ncan never totally bridge the gap between pupil and teacher.\nTom: Yes, I guess there’s a subtle distinction^3 between being friendly and being weak.\nKarl:   That’s right. Anyway I think I’ve got the balance right now and I have no regrets at\nall about my career change – despite the growing disparity^4 between what I earn\nnow and the salaries of my ex-colleagues still at the bank.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Finding a balance"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "don’t look at all like can’t be compared with",
+      "2": "an enormous difference seem unimportant",
+      "3": "extreme opposites also subtle difference",
+      "4": "are stronger than the disadvantages increasing difference"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "55 Comparing and contrasting",
+  "toc_examples": [
+    "bear little resemblance to",
+    "polar opposites",
+    "draw a"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-ADV-U055",
+  "unit_number": 55
+}

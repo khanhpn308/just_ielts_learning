@@ -1,0 +1,2375 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-INT/ECI-INT-U060.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Functions",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-001",
+      "collocation_type": "verb + noun",
+      "expression": "receive critical acclaim",
+      "grammar_pattern": "v + np",
+      "headword": "access",
+      "index_pdf_page": 162,
+      "normalized_expression": "receive critical acclaim",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "He has received critical acclaim^1 many times in the past."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] enthusiastic words"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-002",
+      "collocation_type": "noun + of + noun",
+      "expression": "round of applause",
+      "grammar_pattern": "n + of + n",
+      "headword": "applause",
+      "index_pdf_page": 163,
+      "normalized_expression": "round of applause",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "I hope you will give your blessing to the plan. [say you wish it well] Let’s give the winner a big clap / a round of applause."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-003",
+      "collocation_type": "adjective + noun",
+      "expression": "thunderous applause",
+      "grammar_pattern": "adj + n",
+      "headword": "applause",
+      "index_pdf_page": 163,
+      "normalized_expression": "thunderous applause",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The thunderous applause at the end of last night's performance was richly deserved."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-004",
+      "collocation_type": "adverb + verb",
+      "expression": "heartily approve",
+      "grammar_pattern": "adv + v",
+      "headword": "approve",
+      "index_pdf_page": 163,
+      "normalized_expression": "heartily approve",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "Her father warmly/heartily approves of her new boyfriend."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-005",
+      "collocation_type": "adverb + verb",
+      "expression": "warmly approve",
+      "grammar_pattern": "adv + v",
+      "headword": "approve",
+      "index_pdf_page": 163,
+      "normalized_expression": "warmly approve",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-006",
+      "collocation_type": "collocational phrase",
+      "expression": "pat on the back",
+      "grammar_pattern": "multiword phrase",
+      "headword": "back",
+      "index_pdf_page": 164,
+      "normalized_expression": "pat on the back",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "You deserve a pat on the back for such excellent marks! [you deserve praise]"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-007",
+      "collocation_type": "verb + noun",
+      "expression": "give someone a big clap",
+      "grammar_pattern": "v + np",
+      "headword": "big",
+      "index_pdf_page": 164,
+      "normalized_expression": "give someone a big clap",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "I hope you will give your blessing to the plan. [say you wish it well] Let’s give the winner a big clap / a round of applause."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-008",
+      "collocation_type": "adverb + verb",
+      "expression": "bitterly criticise",
+      "grammar_pattern": "adv + v",
+      "headword": "bitterly",
+      "index_pdf_page": 164,
+      "normalized_expression": "bitterly criticise",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-009",
+      "collocation_type": "verb + noun",
+      "expression": "give your blessing",
+      "grammar_pattern": "v + np",
+      "headword": "bleak",
+      "index_pdf_page": 164,
+      "normalized_expression": "give your blessing",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "I hope you will give your blessing to the plan. [say you wish it well] Let’s give the winner a big clap / a round of applause."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-010",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "come in for criticism",
+      "grammar_pattern": "v + prep + np",
+      "headword": "come in for",
+      "index_pdf_page": 167,
+      "normalized_expression": "come in for criticism",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "When you are criticised, you come in for criticism."
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "criticism   harsh [strong], constant,   The play came in for some harsh criticism."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-011",
+      "collocation_type": "adverb + verb",
+      "expression": "severely condemn",
+      "grammar_pattern": "adv + v",
+      "headword": "condemn",
+      "index_pdf_page": 167,
+      "normalized_expression": "severely condemn",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "condemn   severely   The banker was severely condemned for his dishonesty."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-012",
+      "collocation_type": "adjective + noun",
+      "expression": "universal condemnation",
+      "grammar_pattern": "adj + n",
+      "headword": "condemnation",
+      "index_pdf_page": 167,
+      "normalized_expression": "universal condemnation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "mean by (almost) everyone]   universal condemnation."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-013",
+      "collocation_type": "adjective + noun",
+      "expression": "wholesale condemnation",
+      "grammar_pattern": "adj + n",
+      "headword": "condemnation",
+      "index_pdf_page": 167,
+      "normalized_expression": "wholesale condemnation",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-014",
+      "collocation_type": "adverb + adjective",
+      "expression": "warmly congratulate",
+      "grammar_pattern": "adv + adj",
+      "headword": "conflict",
+      "index_pdf_page": 167,
+      "normalized_expression": "warmly congratulate",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "Of course, the cast cannot take full credit for its success; we must also warmly congratulate the director."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-015",
+      "collocation_type": "verb + noun",
+      "expression": "offer your congratulations",
+      "grammar_pattern": "v + np",
+      "headword": "conflict",
+      "index_pdf_page": 167,
+      "normalized_expression": "offer your congratulations",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-016",
+      "collocation_type": "adjective + noun",
+      "expression": "constant criticism",
+      "grammar_pattern": "adj + n",
+      "headword": "constant",
+      "index_pdf_page": 168,
+      "normalized_expression": "constant criticism",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-017",
+      "collocation_type": "adjective + noun",
+      "expression": "constructive criticism",
+      "grammar_pattern": "adj + n",
+      "headword": "constructive",
+      "index_pdf_page": 168,
+      "normalized_expression": "constructive criticism",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U060-60.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 129,
+          "printed_page": 125,
+          "text": "T F 8 If you give constructive criticism, you normally have a positive intention."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-018",
+      "collocation_type": "verb + noun",
+      "expression": "counter criticism",
+      "grammar_pattern": "v + np",
+      "headword": "counter",
+      "index_pdf_page": 168,
+      "normalized_expression": "counter criticism",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "You may respond to this criticism, you may counter the criticism [criticise your critic back] or you may dismiss the criticism [say it is untrue or unimportant]."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-019",
+      "collocation_type": "verb + noun",
+      "expression": "give credit",
+      "grammar_pattern": "v + np",
+      "headword": "credit",
+      "index_pdf_page": 168,
+      "normalized_expression": "give credit",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "We must also give credit to the production's wardrobe department."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-020",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "take full credit for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "credit",
+      "index_pdf_page": 168,
+      "normalized_expression": "take full credit for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "Of course, the cast cannot take full credit for its success; we must also warmly congratulate the director."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-021",
+      "collocation_type": "adjective + noun",
+      "expression": "harsh critic",
+      "grammar_pattern": "adj + n",
+      "headword": "critic",
+      "index_pdf_page": 168,
+      "normalized_expression": "harsh critic",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-022",
+      "collocation_type": "adjective + noun",
+      "expression": "outspoken critic",
+      "grammar_pattern": "adj + n",
+      "headword": "critic",
+      "index_pdf_page": 168,
+      "normalized_expression": "outspoken critic",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "a critic   harsh, outspoken [critic who   Actors fear him because he is such an outspoken critic."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-023",
+      "collocation_type": "adverb + adjective",
+      "expression": "highly critical",
+      "grammar_pattern": "adv + adj",
+      "headword": "critical",
+      "index_pdf_page": 168,
+      "normalized_expression": "highly critical",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-024",
+      "collocation_type": "adverb + adjective",
+      "expression": "sharply critical",
+      "grammar_pattern": "adv + adj",
+      "headword": "critical",
+      "index_pdf_page": 168,
+      "normalized_expression": "sharply critical",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "critical   highly and sharply   The writer is sharply critical of our political system."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-025",
+      "collocation_type": "adverb + verb",
+      "expression": "fiercely criticise",
+      "grammar_pattern": "adv + v",
+      "headword": "criticise",
+      "index_pdf_page": 168,
+      "normalized_expression": "fiercely criticise",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-026",
+      "collocation_type": "adverb + verb",
+      "expression": "roundly criticise",
+      "grammar_pattern": "adv + v",
+      "headword": "criticise",
+      "index_pdf_page": 168,
+      "normalized_expression": "roundly criticise",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "criticise   roundly [thoroughly],   He was roundly criticised for his rudeness."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-027",
+      "collocation_type": "verb + noun",
+      "expression": "dismiss criticism",
+      "grammar_pattern": "v + np",
+      "headword": "criticism",
+      "index_pdf_page": 168,
+      "normalized_expression": "dismiss criticism",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "You may respond to this criticism, you may counter the criticism [criticise your critic back] or you may dismiss the criticism [say it is untrue or unimportant]."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-028",
+      "collocation_type": "adjective + noun",
+      "expression": "harsh criticism",
+      "grammar_pattern": "adj + n",
+      "headword": "criticism",
+      "index_pdf_page": 168,
+      "normalized_expression": "harsh criticism",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "criticism   harsh [strong], constant,   The play came in for some harsh criticism."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-029",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "respond to criticism",
+      "grammar_pattern": "v + prep + np",
+      "headword": "criticism",
+      "index_pdf_page": 168,
+      "normalized_expression": "respond to criticism",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "You may respond to this criticism, you may counter the criticism [criticise your critic back] or you may dismiss the criticism [say it is untrue or unimportant]."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-030",
+      "collocation_type": "adjective + noun",
+      "expression": "dazzling production",
+      "grammar_pattern": "adj + n",
+      "headword": "dazzling",
+      "index_pdf_page": 169,
+      "normalized_expression": "dazzling production",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The actors had managed to put on a simply dazzling production."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-031",
+      "collocation_type": "adverb + verb",
+      "expression": "justly deserve",
+      "grammar_pattern": "adv + v",
+      "headword": "deserve",
+      "index_pdf_page": 169,
+      "normalized_expression": "justly deserve",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "He justly deserves all the rave reviews^2 he will undoubtedly receive from many others as well as myself."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] very enthusiastic reviews [informal]"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-032",
+      "collocation_type": "adverb + adjective",
+      "expression": "richly deserved",
+      "grammar_pattern": "adv + adj",
+      "headword": "deserve",
+      "index_pdf_page": 169,
+      "normalized_expression": "richly deserved",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The thunderous applause at the end of last night's performance was richly deserved."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-033",
+      "collocation_type": "verb + noun",
+      "expression": "express your disapproval",
+      "grammar_pattern": "v + np",
+      "headword": "disapproval",
+      "index_pdf_page": 170,
+      "normalized_expression": "express your disapproval",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-034",
+      "collocation_type": "noun + of + noun",
+      "expression": "frown of disapproval",
+      "grammar_pattern": "n + of + n",
+      "headword": "disapproval",
+      "index_pdf_page": 170,
+      "normalized_expression": "frown of disapproval",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "A person may show his/her disapproval or express his/her disapproval and this is often done by giving a look of disapproval or with a frown of disapproval."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-035",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "look of disapproval",
+      "grammar_pattern": "v + prep + np",
+      "headword": "disapproval",
+      "index_pdf_page": 170,
+      "normalized_expression": "look of disapproval",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "A person may show his/her disapproval or express his/her disapproval and this is often done by giving a look of disapproval or with a frown of disapproval."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-036",
+      "collocation_type": "verb + noun",
+      "expression": "show your disapproval",
+      "grammar_pattern": "v + np",
+      "headword": "disapproval",
+      "index_pdf_page": 170,
+      "normalized_expression": "show your disapproval",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-037",
+      "collocation_type": "collocational phrase",
+      "expression": "strongly disapprove of",
+      "grammar_pattern": "multiword phrase",
+      "headword": "disapprove",
+      "index_pdf_page": 170,
+      "normalized_expression": "strongly disapprove of",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "disapprove of   strongly, thoroughly   I strongly disapprove of smoking."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-038",
+      "collocation_type": "adverb + adjective",
+      "expression": "thoroughly disapprove",
+      "grammar_pattern": "adv + adj",
+      "headword": "disapprove",
+      "index_pdf_page": 170,
+      "normalized_expression": "thoroughly disapprove",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "disapprove of   strongly, thoroughly   I strongly disapprove of smoking."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-039",
+      "collocation_type": "verb + noun",
+      "expression": "give a performance",
+      "grammar_pattern": "v + np",
+      "headword": "give",
+      "index_pdf_page": 175,
+      "normalized_expression": "give a performance",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-040",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "speak highly of",
+      "grammar_pattern": "v + np + prep",
+      "headword": "highly",
+      "index_pdf_page": 177,
+      "normalized_expression": "speak highly of",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-INT-U060-60.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 129,
+          "printed_page": 125,
+          "text": "1 If you speak highly of someone, you praise them."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-041",
+      "collocation_type": "verb + noun",
+      "expression": "last night’s performance",
+      "grammar_pattern": "v + np",
+      "headword": "last",
+      "index_pdf_page": 179,
+      "normalized_expression": "last night’s performance",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-042",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "have nothing but praise for",
+      "grammar_pattern": "v + np + prep",
+      "headword": "nose",
+      "index_pdf_page": 182,
+      "normalized_expression": "have nothing but praise for",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "Praising I have nothing but praise for this production of Dragon Knights and offer my congratulations to all the cast."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-043",
+      "collocation_type": "adverb + verb",
+      "expression": "strenuously object",
+      "grammar_pattern": "adv + v",
+      "headword": "object",
+      "index_pdf_page": 182,
+      "normalized_expression": "strenuously object",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "B",
+          "text": "object to   strongly, strenuously [with a   Local residents strenuously objected to the development"
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-044",
+      "collocation_type": "adverb + verb",
+      "expression": "strongly object",
+      "grammar_pattern": "adv + v",
+      "headword": "object",
+      "index_pdf_page": 182,
+      "normalized_expression": "strongly object",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-045",
+      "collocation_type": "adjective + noun",
+      "expression": "outstanding performance",
+      "grammar_pattern": "adj + n",
+      "headword": "outstanding",
+      "index_pdf_page": 182,
+      "normalized_expression": "outstanding performance",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "James King, in particular, gave an outstanding performance."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-046",
+      "collocation_type": "verb + noun",
+      "expression": "receive a standing ovation",
+      "grammar_pattern": "v + np",
+      "headword": "oval",
+      "index_pdf_page": 182,
+      "normalized_expression": "receive a standing ovation",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The orchestra received a standing ovation for their performance of the symphony. [the audience liked the performance so much that they stood up to applaud] Your boss thinks the world of you."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-047",
+      "collocation_type": "verb + noun",
+      "expression": "sing someone’s praises",
+      "grammar_pattern": "v + np",
+      "headword": "praise",
+      "index_pdf_page": 184,
+      "normalized_expression": "sing someone’s praises",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "He’s always singing your praises to me. [informal] My parents always used to speak well/highly of that journalist."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": "informal",
+      "register_tags": [
+        "informal"
+      ],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-048",
+      "collocation_type": "verb + noun",
+      "expression": "win praise",
+      "grammar_pattern": "v + np",
+      "headword": "praise",
+      "index_pdf_page": 184,
+      "normalized_expression": "win praise",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-049",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "put on a production",
+      "grammar_pattern": "v + prep + np",
+      "headword": "production",
+      "index_pdf_page": 184,
+      "normalized_expression": "put on a production",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The actors had managed to put on a simply dazzling production."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-050",
+      "collocation_type": "noun + verb",
+      "expression": "rave review",
+      "grammar_pattern": "n + v",
+      "headword": "rave",
+      "index_pdf_page": 185,
+      "normalized_expression": "rave review",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "He justly deserves all the rave reviews^2 he will undoubtedly receive from many others as well as myself."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] very enthusiastic reviews [informal]"
+      ],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-051",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "speak well of",
+      "grammar_pattern": "v + np + prep",
+      "headword": "speak",
+      "index_pdf_page": 189,
+      "normalized_expression": "speak well of",
+      "original_examples": [],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-INT-U060-052",
+      "collocation_type": "verb + noun/phrase + preposition",
+      "expression": "think the world of someone",
+      "grammar_pattern": "v + np + prep",
+      "headword": "think",
+      "index_pdf_page": 191,
+      "normalized_expression": "think the world of someone",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 128,
+          "printed_page": 124,
+          "section_id": "INTRO",
+          "text": "The orchestra received a standing ovation for their performance of the symphony. [the audience liked the performance so much that they stood up to applaud] Your boss thinks the world of you."
+        }
+      ],
+      "physical_page": 128,
+      "printed_page": 124,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-INT",
+      "theory_sections": [
+        "INTRO"
+      ],
+      "topics": [
+        "abstract_concepts"
+      ],
+      "unit_key": "ECI-INT-U060",
+      "unit_number": 60,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U060-60.1",
+        "exercise_number": "60.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U060-002",
+          "COL-ECI-INT-U060-003",
+          "COL-ECI-INT-U060-014",
+          "COL-ECI-INT-U060-019",
+          "COL-ECI-INT-U060-020",
+          "COL-ECI-INT-U060-031",
+          "COL-ECI-INT-U060-032",
+          "COL-ECI-INT-U060-039"
+        ],
+        "required_expressions": [
+          "round of applause",
+          "thunderous applause",
+          "warmly congratulate",
+          "give credit",
+          "take full credit for",
+          "justly deserve",
+          "richly deserved",
+          "give a performance"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U060-002",
+            "evidence_source": "answer_key",
+            "expression": "round of applause",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-003",
+            "evidence_source": "answer_key",
+            "expression": "thunderous applause",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-014",
+            "evidence_source": "answer_key",
+            "expression": "warmly congratulate",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-019",
+            "evidence_source": "answer_key",
+            "expression": "give credit",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-020",
+            "evidence_source": "answer_key",
+            "expression": "take full credit for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-031",
+            "evidence_source": "answer_key",
+            "expression": "justly deserve",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-032",
+            "evidence_source": "answer_key",
+            "expression": "richly deserved",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-039",
+            "evidence_source": "answer_key",
+            "expression": "give a performance",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U060"
+      },
+      "annotated_content": "For this young violinist, Nuria Shilov, her performance ends with a\n(1)............................................ ovation and (2)............................................\napplause. Her playing has received critical (3)............................................\nin the last year in her home country, and now her talent has been\nrecognised by an international audience.\nNow the President of the National Badminton Federation\n(4)......................... congratulates Wang Shih-Ping on his (5).........................\ndeserved victory in this year’s tournament. His skilful playing has (6).......\n.........................a lot of praise from commentators, though he personally\nrefuses to (7)............................................ full credit for his achievements,\nand (8).................................credit instead to his manager, Karla Ennaise.\nWell, the team manager is ecstatic and is at this moment making a\nspeech (9)................................................. the praises of the captain, Blake\nSamson, and the rest of the team. And there is no doubt that they\n(10)............................deserve all this praise for such a remarkable victory.\nSo, at the end of this week’s quiz, the blue team have won. Let me\n(11)................................................. my congratulations to you all. You’ll be\ncoming back next week. And let’s give the losers a (12)................................\nof applause. The red team also played a great game.",
+      "content": "For this young violinist, Nuria Shilov, her performance ends with a\n(1)............................................ ovation and (2)............................................\napplause. Her playing has received critical (3)............................................\nin the last year in her home country, and now her talent has been\nrecognised by an international audience.\nNow the President of the National Badminton Federation\n(4)......................... congratulates Wang Shih-Ping on his (5).........................\ndeserved victory in this year’s tournament. His skilful playing has (6).......\n.........................a lot of praise from commentators, though he personally\nrefuses to (7)............................................ full credit for his achievements,\nand (8).................................credit instead to his manager, Karla Ennaise.\nWell, the team manager is ecstatic and is at this moment making a\nspeech (9)................................................. the praises of the captain, Blake\nSamson, and the rest of the team. And there is no doubt that they\n(10)............................deserve all this praise for such a remarkable victory.\nSo, at the end of this week’s quiz, the blue team have won. Let me\n(11)................................................. my congratulations to you all. You’ll be\ncoming back next week. And let’s give the losers a (12)................................\nof applause. The red team also played a great game.",
+      "exercise_id": "EX-ECI-INT-U060-60.1",
+      "exercise_number": "60.1",
+      "hidden_key": true,
+      "instructions": "Complete these extracts from TV programmes where the speakers are praising people.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U060-60.2",
+        "exercise_number": "60.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U060-004",
+          "COL-ECI-INT-U060-009",
+          "COL-ECI-INT-U060-017",
+          "COL-ECI-INT-U060-018",
+          "COL-ECI-INT-U060-026",
+          "COL-ECI-INT-U060-040",
+          "COL-ECI-INT-U060-042"
+        ],
+        "required_expressions": [
+          "heartily approve",
+          "give your blessing",
+          "constructive criticism",
+          "counter criticism",
+          "roundly criticise",
+          "speak highly of",
+          "have nothing but praise for"
+        ],
+        "required_target_count": 7,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U060-004",
+            "evidence_source": "prompt",
+            "expression": "heartily approve",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-009",
+            "evidence_source": "answer_key",
+            "expression": "give your blessing",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-017",
+            "evidence_source": "prompt",
+            "expression": "constructive criticism",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-018",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "counter criticism",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-026",
+            "evidence_source": "answer_key",
+            "expression": "roundly criticise",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-040",
+            "evidence_source": "prompt",
+            "expression": "speak highly of",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-042",
+            "evidence_source": "answer_key_and_prompt",
+            "expression": "have nothing but praise for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U060"
+      },
+      "annotated_content": "1 If you speak highly of someone, you praise them. T F\n2 If you have nothing but praise for someone, you do not approve of what they do. T F\n3 If you criticise someone roundly, you criticise them only slightly. T F\n4 If you heartily approve of something, you are in favour of it. T F\n5 If you counter criticism, you just accept it. T F\n6 If someone gives their blessing to something, they are against it. T F\n7 If you give someone a clap, it is usually because you like what they have done. T F\n8 If you give constructive criticism, you normally have a positive intention. T F",
+      "content": "1 If you speak highly of someone, you praise them. T F\n2 If you have nothing but praise for someone, you do not approve of what they do. T F\n3 If you criticise someone roundly, you criticise them only slightly. T F\n4 If you heartily approve of something, you are in favour of it. T F\n5 If you counter criticism, you just accept it. T F\n6 If someone gives their blessing to something, they are against it. T F\n7 If you give someone a clap, it is usually because you like what they have done. T F\n8 If you give constructive criticism, you normally have a positive intention. T F",
+      "exercise_id": "EX-ECI-INT-U060-60.2",
+      "exercise_number": "60.2",
+      "hidden_key": true,
+      "instructions": "Circle T (True) or F (False) after each statement. If you circle F, say why.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U060-60.3",
+        "exercise_number": "60.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U060-011",
+          "COL-ECI-INT-U060-012",
+          "COL-ECI-INT-U060-021",
+          "COL-ECI-INT-U060-022",
+          "COL-ECI-INT-U060-023",
+          "COL-ECI-INT-U060-027",
+          "COL-ECI-INT-U060-028",
+          "COL-ECI-INT-U060-029",
+          "COL-ECI-INT-U060-038",
+          "COL-ECI-INT-U060-043"
+        ],
+        "required_expressions": [
+          "severely condemn",
+          "universal condemnation",
+          "harsh critic",
+          "outspoken critic",
+          "highly critical",
+          "dismiss criticism",
+          "harsh criticism",
+          "respond to criticism",
+          "thoroughly disapprove",
+          "strenuously object"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U060-011",
+            "evidence_source": "answer_key",
+            "expression": "severely condemn",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-012",
+            "evidence_source": "answer_key",
+            "expression": "universal condemnation",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-021",
+            "evidence_source": "answer_key",
+            "expression": "harsh critic",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-022",
+            "evidence_source": "answer_key",
+            "expression": "outspoken critic",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-023",
+            "evidence_source": "answer_key",
+            "expression": "highly critical",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-027",
+            "evidence_source": "answer_key",
+            "expression": "dismiss criticism",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-028",
+            "evidence_source": "answer_key",
+            "expression": "harsh criticism",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-029",
+            "evidence_source": "answer_key",
+            "expression": "respond to criticism",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-038",
+            "evidence_source": "answer_key",
+            "expression": "thoroughly disapprove",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-043",
+            "evidence_source": "answer_key",
+            "expression": "strenuously object",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U060"
+      },
+      "annotated_content": "1 lot / He / in / for / criticism / a / of / came\n2 criticism / the / responded / of / to / disapprove / how / I / thoroughly / she\n3 him / condemned / lying / for / severely / judge / The\n4 disapproval / my / behaviour / of / want / I / express / to / her\n5 outspoken / were / but / dismissed / critics / he / The / criticisms / their\n6 comments / condemnation / His / universal / received\n7 objected / plan / We / and / strenuously / the / to / were / critical / it / highly / of\n8 always / a / government / been / I /critic / of / have / corrupt / harsh",
+      "content": "1 lot / He / in / for / criticism / a / of / came\n2 criticism / the / responded / of / to / disapprove / how / I / thoroughly / she\n3 him / condemned / lying / for / severely / judge / The\n4 disapproval / my / behaviour / of / want / I / express / to / her\n5 outspoken / were / but / dismissed / critics / he / The / criticisms / their\n6 comments / condemnation / His / universal / received\n7 objected / plan / We / and / strenuously / the / to / were / critical / it / highly / of\n8 always / a / government / been / I /critic / of / have / corrupt / harsh",
+      "exercise_id": "EX-ECI-INT-U060-60.3",
+      "exercise_number": "60.3",
+      "hidden_key": true,
+      "instructions": "Put the words in order to make sentences.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U060"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-INT-U060-60.4",
+        "exercise_number": "60.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 129,
+        "prerequisite_confidence": "high",
+        "printed_page": 125,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-INT-U060-006",
+          "COL-ECI-INT-U060-031",
+          "COL-ECI-INT-U060-042"
+        ],
+        "required_expressions": [
+          "pat on the back",
+          "justly deserve",
+          "have nothing but praise for"
+        ],
+        "required_target_count": 3,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-INT-U060-006",
+            "evidence_source": "answer_key",
+            "expression": "pat on the back",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-031",
+            "evidence_source": "answer_key",
+            "expression": "justly deserve",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-INT-U060-042",
+            "evidence_source": "answer_key",
+            "expression": "have nothing but praise for",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "INTRO"
+            ]
+          }
+        ],
+        "source_id": "ECI-INT",
+        "unit_key": "ECI-INT-U060"
+      },
+      "annotated_content": "This is the last exercise in this book. May we give you a pat on the................................................. for getting to this\npoint. Indeed, you................................................. deserve a................................................. clap. We have................................................. but\npraise for you and would like to................................................. you our warm congratulations!",
+      "content": "This is the last exercise in this book. May we give you a pat on the ................................................. for getting to this\npoint. Indeed, you ................................................. deserve a ................................................. clap. We have ................................................. but\npraise for you and would like to ................................................. you our warm congratulations!",
+      "exercise_id": "EX-ECI-INT-U060-60.4",
+      "exercise_number": "60.4",
+      "hidden_key": true,
+      "instructions": "Complete the collocations in this text.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 129,
+      "printed_page": 125,
+      "source_id": "ECI-INT",
+      "underlined_spans": [],
+      "unit_key": "ECI-INT-U060"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    128,
+    129
+  ],
+  "printed_pages": [
+    124,
+    125
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-INT",
+  "source_sha256": "670c7dd50c490d724ed5ba18c63da48057addfa73f0c6572a367a45a449fd39f",
+  "theory": {
+    "footnotes": {
+      "1": "enthusiastic words",
+      "2": "very enthusiastic reviews [informal]"
+    },
+    "raw_text": "Praising\nI have nothing but praise for this production of Dragon Knights and offer my congratulations\nto all the cast. The thunderous applause at the end of last night's performance was richly\ndeserved. The actors had managed to put on a simply dazzling production. James King, in\nparticular, gave an outstanding performance. Of course, the cast cannot take full credit for\nits success; we must also warmly congratulate the director. He has received critical acclaim^1\nmany times in the past. He justly deserves all the rave reviews^2 he will undoubtedly receive\nfrom many others as well as myself. We must also give credit to the production's wardrobe\ndepartment. I am sure they will also win a lot of praise for their original and exciting costumes.\nAlso note these collocations relating to praise:\nThe orchestra received a standing ovation for their performance of the symphony. [the audience\nliked the performance so much that they stood up to applaud]\nYour boss thinks the world of you. He’s always singing your praises to me. [informal]\nMy parents always used to speak well/highly of that journalist.\nHer father warmly/heartily approves of her new boyfriend.\nI hope you will give your blessing to the plan. [say you wish it well]\nLet’s give the winner a big clap / a round of applause.\nYou deserve a pat on the back for such excellent marks! [you deserve praise]\n\nB  Criticising\nWhen you are criticised, you come in for criticism. You may respond to this criticism, you may\ncounter the criticism [criticise your critic back] or you may dismiss the criticism [say it is untrue or\nunimportant].\nA person may show his/her disapproval or express his/her disapproval and this is often done by\ngiving a look of disapproval or with a frown of disapproval.\nword   collocates with   example\ncriticism   harsh [strong], constant,   The play came in for some harsh criticism.\nconstructive [useful]\ncritical   highly and sharply   The writer is sharply critical of our political system.\ncriticise   roundly [thoroughly],   He was roundly criticised for his rudeness.\nfiercely, bitterly\na critic   harsh, outspoken [critic who   Actors fear him because he is such an outspoken critic.\nsays exactly what s/he thinks]\ndisapprove of   strongly, thoroughly   I strongly disapprove of smoking.\ncondemn   severely   The banker was severely condemned for his dishonesty.\ncondemnation   wholesale, universal [both   The country’s aggressive behaviour has earned\nmean by (almost) everyone]   universal condemnation.\nobject to   strongly, strenuously [with a   Local residents strenuously objected to the development\nlot of effort]   plans.\n\nFootnotes:\n^1 enthusiastic words\n^2 very enthusiastic reviews [informal]",
+    "sections": [
+      {
+        "bold_spans": [
+          "Praising",
+          "nothing but praise for",
+          "offer my congratulations",
+          "thunderous applause",
+          "last",
+          "night's performance",
+          "richly",
+          "deserved",
+          "put on a",
+          "dazzling production",
+          "gave an outstanding performance",
+          "take full credit for",
+          "warmly congratulate",
+          "received critical acclaim",
+          "justly deserves",
+          "rave reviews",
+          "give credit",
+          "win",
+          "praise",
+          "received a standing ovation",
+          "thinks the world of",
+          "singing your praises",
+          "speak well/highly of",
+          "warmly/heartily approves",
+          "give your blessing",
+          "give",
+          "a big clap / a round of applause",
+          "a pat on the back"
+        ],
+        "content": "Praising\nI have nothing but praise for this production of Dragon Knights and offer my congratulations\nto all the cast. The thunderous applause at the end of last night's performance was richly\ndeserved. The actors had managed to put on a simply dazzling production. James King, in\nparticular, gave an outstanding performance. Of course, the cast cannot take full credit for\nits success; we must also warmly congratulate the director. He has received critical acclaim^1\nmany times in the past. He justly deserves all the rave reviews^2 he will undoubtedly receive\nfrom many others as well as myself. We must also give credit to the production's wardrobe\ndepartment. I am sure they will also win a lot of praise for their original and exciting costumes.\nAlso note these collocations relating to praise:\nThe orchestra received a standing ovation for their performance of the symphony. [the audience\nliked the performance so much that they stood up to applaud]\nYour boss thinks the world of you. He’s always singing your praises to me. [informal]\nMy parents always used to speak well/highly of that journalist.\nHer father warmly/heartily approves of her new boyfriend.\nI hope you will give your blessing to the plan. [say you wish it well]\nLet’s give the winner a big clap / a round of applause.\nYou deserve a pat on the back for such excellent marks! [you deserve praise]",
+        "italic_spans": [
+          "Dragon Knights"
+        ],
+        "section_id": "INTRO",
+        "title": "Overview"
+      },
+      {
+        "bold_spans": [
+          "come in for criticism",
+          "respond to this criticism",
+          "counter the criticism",
+          "dismiss the criticism",
+          "show his",
+          "her disapproval",
+          "express his",
+          "look of disapproval",
+          "frown of disapproval",
+          "word",
+          "collocates with",
+          "example",
+          "harsh criticism",
+          "sharply critical",
+          "roundly criticised",
+          "outspoken critic",
+          "strongly disapprove",
+          "of",
+          "severely condemned",
+          "universal",
+          "condemnation",
+          "strenuously objected",
+          "to"
+        ],
+        "content": "When you are criticised, you come in for criticism. You may respond to this criticism, you may\ncounter the criticism [criticise your critic back] or you may dismiss the criticism [say it is untrue or\nunimportant].\nA person may show his/her disapproval or express his/her disapproval and this is often done by\ngiving a look of disapproval or with a frown of disapproval.\nword   collocates with   example\ncriticism   harsh [strong], constant,   The play came in for some harsh criticism.\nconstructive [useful]\ncritical   highly and sharply   The writer is sharply critical of our political system.\ncriticise   roundly [thoroughly],   He was roundly criticised for his rudeness.\nfiercely, bitterly\na critic   harsh, outspoken [critic who   Actors fear him because he is such an outspoken critic.\nsays exactly what s/he thinks]\ndisapprove of   strongly, thoroughly   I strongly disapprove of smoking.\ncondemn   severely   The banker was severely condemned for his dishonesty.\ncondemnation   wholesale, universal [both   The country’s aggressive behaviour has earned\nmean by (almost) everyone]   universal condemnation.\nobject to   strongly, strenuously [with a   Local residents strenuously objected to the development\nlot of effort]   plans.",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Criticising"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "enthusiastic words",
+      "2": "very enthusiastic reviews [informal]"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Praising and criticising",
+  "toc_examples": [
+    "offer your congratulations",
+    "speak highly of"
+  ],
+  "topics": [
+    "abstract_concepts"
+  ],
+  "unit_key": "ECI-INT-U060",
+  "unit_number": 60
+}

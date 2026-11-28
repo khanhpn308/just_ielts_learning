@@ -1,0 +1,103 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "eff59956903d66b0e0d40b9f5f86582992ec23292381dc5ac7a2640bfd0db5a9",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1179, 2313, 8573, 3403], \"page\": 121}, {\"box\": [1173, 3762, 8797, 5066], \"page\": 121}, {\"box\": [1179, 5468, 8797, 8234], \"page\": 121}, {\"box\": [1173, 1287, 8736, 3566], \"page\": 122}, {\"box\": [1185, 3950, 8761, 5759], \"page\": 122}, {\"box\": [1179, 6135, 8773, 7944], \"page\": 122}, {\"box\": [1185, 8324, 8628, 8696], \"page\": 122}, {\"box\": [1185, 1287, 8628, 2377], \"page\": 123}, {\"box\": [1179, 2758, 8785, 3844], \"page\": 123}, {\"box\": [1179, 4228, 8797, 6272], \"page\": 123}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "A What has fins like a whale, skin like a lizard, and eyes like a moth? The future of engineering. Almost all living organisms are uniquely adapted to the environment in a which they live, some so well that scientists study them in the hope of replicating their natural designs in technology. This process, called biomimetics, is the crossroads where nature and engineering meet.\n\nB_ Perhaps the best example of biomimetics is Velcro. In 1948 a Swiss scientist, George de Mestral, had trouble removing a plant’s prickle which was stuck to his god’s fur, so he studied it under a microscope. Impresses by the stickiness of the prickle’s hooks, he copied the design, engineering a fastener made of two pieces. One piece has stiff hooks like the prickly, while the other has soft loops that allow the hooks to stick. De Mestral named his invention Velcro- a combination of words “velour” and “crochet”\n\nC Andrew Parker, a research fellow at the natural History Museum in London and at the University of Sydney, is a leading proponent of biomimetics- applying designs from nature to problems in engineering, materials science, medicine, and other fields. He has investigated iridescence in butterflies and beetles and antireflective coatings in month eyes- studies that have led to brighter screens for cellular phones and an anticounterfeiting technique so secret he cannot say which company is behind it. He is working to make cosmetics that mimic the natural sheen of diatoms (a type of algae) and, with the British Ministry of Defense to emulate the water- repellent properties of these same creatures. He even draws inspiration from nature’s past: on the eye of a 45- million- year- old fly trapped in amber that he studies in a museum in Poland, Parker noticed microscopic corrugations that reduced light reflection. This feature is now being built into solar panels.\n\nD_ To parker, every species, even those that have become extinct, is a success story, optimized by millions of years of natural selection. He asks: why not learn from this? Parker explained how the metallic sheen and dazzling colors of certain birds derive not from pigments but from neatly spaced microstructures that reflect specific wavelengths of light. Such structural color, fade- proof and more brilliant than pigment, is of great interest to people who manufacture paint and holograms on credit cards. Glowworms produce a cool light with almost zero energy loss (a normal light build wastes 98 percent of its energy as heat) and bombardier beetles have a highly effective combustion chamber in their posterior that heats chemicals and fires them at would- be predators.\n\nE For all nature's sophistication, many of its clever devices are made from sample substances like keratin, calcium, carbonate, and silica, which are manipulated into structures of fantastic complexity and toughness. The abalone, for example, makes its shell out calcium carbonate, the same stuff as soft chalk. Yet by coaxing this substance into walks of staggered, nanoscale bricks through a subtle play of proteins, it creates an armor 3000 times harder than chalk. Understanding the microscale and nanoscale structures responsible for a living materials exceptional properties is critical to re- creating it synthetically.\n\nF Though impressed by biological structures, Robert Cohen, an engineer at MIT in the United States, consider biology merely a starting point for innovation. You don’t have to reproduce a lizard skin to make a water- collection device or a moth eye to make an antireflective coating “Cohen says. The biological structure provides a clue to what is useful. But maybe you can do it better. Ultimately, he considers a biomimetics project a success only if it has the potential to make a useful tool for people. “Looking at pretty structures in nature is not sufficient say Cohen” what | want to know is, can we actually transform these structures into something with true utility in the real world?\n\nG_ This, of course, is the tricky bit. Potentially one of the most useful embodiments of natural design is the bio- inspired robot, which could be deployed in places where people would be too conspicuous bored to tears, or killed. But such robots are notoriously hard to build. Ronald Fearing, a professor of electrical engineering at the University of California, Berkeley, has taken on one of the biggest, challenges of all: to create a miniature robotic fly that is swift, small, and maneuverable enough for use in surveillance or search- and- rescue operations.\n\nH_ The key to making his micromechanical flying insect (MFI) work, Fearing says, is not to attempt to copy the fly, but to isolate the structures crucial to its feats of flying. The fly's wing is driven by 20 muscles, some of which only fire every fifth wing beat, and all you can do is wonder, “what on earth just happened there?” says Fearing Some things are just too mysterious and complex to be able to replicate\n\n| For all the power of the biomimetics paradigm, and the brilliant people who practice it, bio- inspiration has led to surprisingly few mass- produced products, and arguably only one household word- Velcro. Some biomimetists blame industry, whose short- term expectations about how soon project should be completed and become profitable clash with the time- consuming nature of biomimetics research. Others lament the difficulty in coordinating joint work among diverse academic and industrial disciplines, which is required to understand natural structures and mimic what they do. But the main reason biomimetics has not yet come of age is that from an engineering standpoint reproduce such intricate nanopuzzles. Nonetheless, the gap with nature is gradually closing.",
+  "paragraphs": [
+    {
+      "char_end": 379,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "A What has fins like a whale, skin like a lizard, and eyes like a moth? The future of engineering. Almost all living organisms are uniquely adapted to the environment in a which they live, some so well that scientists study them in the hope of replicating their natural designs in technology. This process, called biomimetics, is the crossroads where nature and engineering meet."
+    },
+    {
+      "char_end": 898,
+      "char_start": 381,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "B_ Perhaps the best example of biomimetics is Velcro. In 1948 a Swiss scientist, George de Mestral, had trouble removing a plant’s prickle which was stuck to his god’s fur, so he studied it under a microscope. Impresses by the stickiness of the prickle’s hooks, he copied the design, engineering a fastener made of two pieces. One piece has stiff hooks like the prickly, while the other has soft loops that allow the hooks to stick. De Mestral named his invention Velcro- a combination of words “velour” and “crochet”"
+    },
+    {
+      "char_end": 1869,
+      "char_start": 900,
+      "label": "C",
+      "sequence_index": 2,
+      "text": "C Andrew Parker, a research fellow at the natural History Museum in London and at the University of Sydney, is a leading proponent of biomimetics- applying designs from nature to problems in engineering, materials science, medicine, and other fields. He has investigated iridescence in butterflies and beetles and antireflective coatings in month eyes- studies that have led to brighter screens for cellular phones and an anticounterfeiting technique so secret he cannot say which company is behind it. He is working to make cosmetics that mimic the natural sheen of diatoms (a type of algae) and, with the British Ministry of Defense to emulate the water- repellent properties of these same creatures. He even draws inspiration from nature’s past: on the eye of a 45- million- year- old fly trapped in amber that he studies in a museum in Poland, Parker noticed microscopic corrugations that reduced light reflection. This feature is now being built into solar panels."
+    },
+    {
+      "char_end": 2648,
+      "char_start": 1871,
+      "label": "D",
+      "sequence_index": 3,
+      "text": "D_ To parker, every species, even those that have become extinct, is a success story, optimized by millions of years of natural selection. He asks: why not learn from this? Parker explained how the metallic sheen and dazzling colors of certain birds derive not from pigments but from neatly spaced microstructures that reflect specific wavelengths of light. Such structural color, fade- proof and more brilliant than pigment, is of great interest to people who manufacture paint and holograms on credit cards. Glowworms produce a cool light with almost zero energy loss (a normal light build wastes 98 percent of its energy as heat) and bombardier beetles have a highly effective combustion chamber in their posterior that heats chemicals and fires them at would- be predators."
+    },
+    {
+      "char_end": 3276,
+      "char_start": 2650,
+      "label": "E",
+      "sequence_index": 4,
+      "text": "E For all nature's sophistication, many of its clever devices are made from sample substances like keratin, calcium, carbonate, and silica, which are manipulated into structures of fantastic complexity and toughness. The abalone, for example, makes its shell out calcium carbonate, the same stuff as soft chalk. Yet by coaxing this substance into walks of staggered, nanoscale bricks through a subtle play of proteins, it creates an armor 3000 times harder than chalk. Understanding the microscale and nanoscale structures responsible for a living materials exceptional properties is critical to re- creating it synthetically."
+    },
+    {
+      "char_end": 3972,
+      "char_start": 3278,
+      "label": "F",
+      "sequence_index": 5,
+      "text": "F Though impressed by biological structures, Robert Cohen, an engineer at MIT in the United States, consider biology merely a starting point for innovation. You don’t have to reproduce a lizard skin to make a water- collection device or a moth eye to make an antireflective coating “Cohen says. The biological structure provides a clue to what is useful. But maybe you can do it better. Ultimately, he considers a biomimetics project a success only if it has the potential to make a useful tool for people. “Looking at pretty structures in nature is not sufficient say Cohen” what | want to know is, can we actually transform these structures into something with true utility in the real world?"
+    },
+    {
+      "char_end": 4539,
+      "char_start": 3974,
+      "label": "G",
+      "sequence_index": 6,
+      "text": "G_ This, of course, is the tricky bit. Potentially one of the most useful embodiments of natural design is the bio- inspired robot, which could be deployed in places where people would be too conspicuous bored to tears, or killed. But such robots are notoriously hard to build. Ronald Fearing, a professor of electrical engineering at the University of California, Berkeley, has taken on one of the biggest, challenges of all: to create a miniature robotic fly that is swift, small, and maneuverable enough for use in surveillance or search- and- rescue operations."
+    },
+    {
+      "char_end": 4957,
+      "char_start": 4541,
+      "label": "H",
+      "sequence_index": 7,
+      "text": "H_ The key to making his micromechanical flying insect (MFI) work, Fearing says, is not to attempt to copy the fly, but to isolate the structures crucial to its feats of flying. The fly's wing is driven by 20 muscles, some of which only fire every fifth wing beat, and all you can do is wonder, “what on earth just happened there?” says Fearing Some things are just too mysterious and complex to be able to replicate"
+    },
+    {
+      "char_end": 5728,
+      "char_start": 4959,
+      "label": "I",
+      "sequence_index": 8,
+      "text": "| For all the power of the biomimetics paradigm, and the brilliant people who practice it, bio- inspiration has led to surprisingly few mass- produced products, and arguably only one household word- Velcro. Some biomimetists blame industry, whose short- term expectations about how soon project should be completed and become profitable clash with the time- consuming nature of biomimetics research. Others lament the difficulty in coordinating joint work among diverse academic and industrial disciplines, which is required to understand natural structures and mimic what they do. But the main reason biomimetics has not yet come of age is that from an engineering standpoint reproduce such intricate nanopuzzles. Nonetheless, the gap with nature is gradually closing."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL02-08-RD02",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 2,
+  "skill": "reading",
+  "subtitle": null,
+  "test_id": "TEST-IELTS-VOL02-08-ACAD",
+  "title": "Nature's use Full designs",
+  "word_count": 931
+}

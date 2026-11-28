@@ -1,0 +1,265 @@
+{
+  "passage_id": "PASSAGE-VOL06-04-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL06-04-RD02.json",
+  "title": "How sleep helps us learn",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-04-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-014.json",
+          "question_id": "Q-VOL06-04-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-014": "SLOT-VOL06-04-RD-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-015.json",
+          "question_id": "Q-VOL06-04-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-015": "SLOT-VOL06-04-RD-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-016.json",
+          "question_id": "Q-VOL06-04-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-016": "SLOT-VOL06-04-RD-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-017.json",
+          "question_id": "Q-VOL06-04-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-017": "SLOT-VOL06-04-RD-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-018.json",
+          "question_id": "Q-VOL06-04-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-018": "SLOT-VOL06-04-RD-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-019.json",
+          "question_id": "Q-VOL06-04-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-019": "SLOT-VOL06-04-RD-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-04-RD02-G02.json",
+      "context": "Sleep and memory\nIn the past, most studies looking into how sleep helps us consolidate memories have used either animals or young adults as their subjects. But Rebecca Spencer noticed that her own research subjects did not appear to get as much 20 ………………………. from sleep as the subjects in other studies did. She wanted to know if a person's 21 ………………………. made any difference to the process of memory consolidation, so she conducted an experiment on children at the 22 ………………………. stage. She found that children who did not have a daytime sleep suffered a higher level of 23 ………………………. from the day's events, and were less able to remember things later.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-020.json",
+          "question_id": "Q-VOL06-04-RD-020",
+          "numbers": [
+            20
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-020": "SLOT-VOL06-04-RD-020"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-020": {
+              "end": 258,
+              "start": 245,
+              "token": "20 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-021.json",
+          "question_id": "Q-VOL06-04-RD-021",
+          "numbers": [
+            21
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-021": "SLOT-VOL06-04-RD-021"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-021": {
+              "end": 354,
+              "start": 341,
+              "token": "21 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-022.json",
+          "question_id": "Q-VOL06-04-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-022": "SLOT-VOL06-04-RD-022"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-022": {
+              "end": 478,
+              "start": 465,
+              "token": "22 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-023.json",
+          "question_id": "Q-VOL06-04-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-023": "SLOT-VOL06-04-RD-023"
+          },
+          "blanks": {
+            "SLOT-VOL06-04-RD-023": {
+              "end": 583,
+              "start": 570,
+              "token": "23 ………………………."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL06-04-RD02-G03.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-024.json",
+          "question_id": "Q-VOL06-04-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-024": "SLOT-VOL06-04-RD-024"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-025.json",
+          "question_id": "Q-VOL06-04-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-025": "SLOT-VOL06-04-RD-025"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL06-04-RD-026.json",
+          "question_id": "Q-VOL06-04-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL06-04-RD-026": "SLOT-VOL06-04-RD-026"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

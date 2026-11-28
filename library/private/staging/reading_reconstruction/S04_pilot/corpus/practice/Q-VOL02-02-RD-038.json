@@ -1,0 +1,43 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "671bd3976e298bc67dbb9951f51ead0f9625ffd488fe2ba31bb134307b1db446",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [1916, 4026, 6512, 4174], \"page\": 44}]",
+    "relative_path": "private/raw/VOL 2/reading/ĐỀ READING/FULL reading vol 2.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8e9d6307dedd",
+    "source_legacy_id": "SRC-064",
+    "source_sha256": "db63aac4752f851ca0932d693fd1f13e66815ed75749c577a30d092617063341",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": null,
+  "group_id": "QG-VOL02-02-RD03-G03",
+  "linked_principle_ids": [],
+  "options": {
+    "A": "Language could be learned more efficiently than it is.",
+    "B": "More research is needed into attitudes to communication.",
+    "C": "More time should be spent looking at tone and body language.",
+    "D": "Language must be important since we make an effort to acquire it."
+  },
+  "passage_id": "PASSAGE-VOL02-02-RD03",
+  "prompt_text": "What point is Bradley making about language learning?",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL02-02-RD-038",
+  "question_number": 38,
+  "question_type": "multiple-choice-single"
+}

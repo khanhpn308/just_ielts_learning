@@ -1,0 +1,234 @@
+{
+  "academic_register": "academic_formal",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/NB-PARA/NB-PARA-T2-TOPICS.json",
+    "status": "not_applicable",
+    "verification_status": "theory_and_examples_section"
+  },
+  "audio_required": false,
+  "component_type": "theory_topic_patterns",
+  "disciplinary_contexts": [
+    "criminology",
+    "law",
+    "ielts_task2_academic"
+  ],
+  "exercises": [],
+  "exercises_expected": false,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "comparison_and_contrast",
+    "register",
+    "argumentation"
+  ],
+  "paraphrase_groups": [
+    {
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "Người phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "Offenders",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "criminials",
+        "delinquents",
+        "law-breakers",
+        "law-violators",
+        "wrongdoers"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'juvenile delinquents' specifically refers to young offenders in legal/social contexts; 'wrongdoers' is broader and slightly literary/evaluative."
+      }
+    },
+    {
+      "collocation_frame": "(Criminal / delinquent / illegal / unlawful / law-breaking / law-violating / law-offending) + (acts / actions / activities)",
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "các hành động phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "Criminal",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "delinquent",
+        "illegal",
+        "unlawful",
+        "law-breaking",
+        "law-violating",
+        "law-offending"
+      ],
+      "source_restriction": "Source collocation frame: '(Criminal / delinquent / illegal / unlawful / law-breaking / law-violating / law-offending) + (acts / actions / activities)'.",
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "collocation_frame": "(Criminal / delinquent / illegal / unlawful / law-breaking / law-violating / law-offending) + (acts / actions / activities)",
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "các hành động phạm tội",
+      "origin_type": "original_source",
+      "original_expression": "acts",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "actions",
+        "activities"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "collocation_frame": "(to engage in / be involved in / participate in / get involved in / commit / perpetrate) + crimes",
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "dính líu/ liên quan đến tội phạm",
+      "origin_type": "original_source",
+      "original_expression": "to engage in",
+      "paraphrase_type": "grammatical_transformation",
+      "paraphrase_variants": [
+        "be involved in",
+        "participate in",
+        "get involved in",
+        "commit",
+        "perpetrate"
+      ],
+      "source_restriction": "Source collocation frame: '(to engage in / be involved in / participate in / get involved in / commit / perpetrate) + crimes'.",
+      "transformation_mechanisms": [
+        "voice_or_impersonal_restructuring",
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "Collocational grammar note: 'commit' and 'perpetrate' take 'crimes' directly without 'in', whereas 'engage in', 'be involved in', 'participate in', and 'get involved in' require 'in' before 'crimes/criminal activities'."
+      }
+    },
+    {
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tội phạm vị thành niên",
+      "origin_type": "original_source",
+      "original_expression": "juvenile criminals/delinquents",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "young criminals",
+        "criminals at a young age"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ]
+    },
+    {
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "cho vào tù",
+      "origin_type": "original_source",
+      "original_expression": "to put sb into prison",
+      "paraphrase_type": "lexical_substitution",
+      "paraphrase_variants": [
+        "to imprison sb",
+        "to put sb in jail",
+        "to send sb to prison",
+        "to sentence criminals to prison",
+        "to impose a prison sentence on sb"
+      ],
+      "transformation_mechanisms": [
+        "lexical_and_register_substitution"
+      ],
+      "tutor_notes": {
+        "origin_type": "tutor_generated",
+        "restriction_and_register_note": "'impose a prison sentence on sb' and 'sentence criminals to prison' are formal legal collocations; avoid 'put sb into prison' in high-band Task 2 writing."
+      }
+    },
+    {
+      "group_topic": "Crime",
+      "interchangeability_scope": "collocation_and_context_dependent",
+      "meaning_vi": "tội phạm vị thành niên",
+      "origin_type": "original_source",
+      "original_expression": "criminals who re-offend/commit crimes repeatedly",
+      "paraphrase_type": "lexical_and_grammatical",
+      "paraphrase_variants": [
+        "habitual criminals",
+        "repeat offenders"
+      ],
+      "transformation_mechanisms": [
+        "relative_clause_reduction",
+        "lexical_and_register_substitution"
+      ]
+    }
+  ],
+  "physical_pages": [
+    27,
+    28,
+    29
+  ],
+  "printed_pages": [
+    27,
+    28,
+    29
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "raw_text": "3. Particular topics\n\n- Crime\n+ Offenders = criminials = delinquents = law-breakers = law-violators = wrongdoers\n+ Criminal = delinquent = illegal = unlawful = law-breaking= law-violating = law-offending +\nacts = actions = activities\n+ to engage in = be involved in = participate in = get involved in = commit = perpetrate + crimes\n+ juvenile criminals/delinquents = young criminals = criminals at a young age\n+ to put sb into prison = to imprison sb = to put sb in jail = to send sb to prison = to sentence\ncriminals to prison = to impose a prison sentence on sb\n+ criminals who re-offend/commit crimes repeatedly = habitual criminals = repeat offenders\nDịch đại ý\n+ Người phạm tội\n+ các hành động phạm tội\n+ dính líu/ liên quan đến tội phạm\n+ tội phạm vị thành niên\n+ cho vào tù\n+ tội phạm vị thành niên\n\nExamples: (bổ sung ví dụ)\n+ Criminal activities increased during the Depression Era in the USA and Europe.\n+ The number of people participating in criminal activities increased, which led to many law-\nbreakers being sent to prison\n+ Imprisoning some criminals is getting harder, as it is easier for them to flee to other countries\nthan in the past.\n+ I would argue that long prison sentences should be imposed on wrongdoers who commit violent\ncrimes.\n+ Institutions for young offenders ought to provide vocational training courses, to give these\njuvenile criminals a chance to earn an honest living when they are released.\n+ Re-offending is a serious problem, as many prisoners return to a life of crime after serving their\nprison sentence.\nDịch đại ý\nVí dụ\n+ Các hoạt động phạm tội đã tăng lên trong thời kì khủng hoảng tại Mỹ và Châu Âu.\n+ Số lượng người tham gia vào các hoạt động tội phạm đã tăng lên, dẫn đến việc nhiều kẻ phạm\ntội bị bỏ tù.\n+ Việc bỏ tù một số tội phạm đã trở nên khó khăn hơn, vì chúng chạy trốn ra nước ngoài dễ hơn\ntrước kia.\n+ Tôi cho rằng các bản án tù lâu năm cần được áp dụng cho những kẻ phạm tội bạo lực.\n+ Các tổ chức dành cho tội phạm vị thành niên cần được cho học các khóa đào tạo nghề, để cho\nnhững trẻ vị thành niên này một cơ hội kiếm sống chân chính khi chúng được thả ra.\n+ Tái phạm tội là một vấn đề nghiêm trọng khi khá nhiều tội phạm đã quen lại cuộc sống phạm tội\nsau khi được phóng thích.\nTHỰC HÀNH",
+  "sentence_paraphrases": [],
+  "source_id": "NB-PARA",
+  "source_sha256": "f01e0a9b5ce0e60ec12a89fa35e9288bb379e4ca7d0d6f579d3b8763c1196637",
+  "task": "Writing Task 2",
+  "theory": {
+    "examples_en": [
+      "Criminal activities increased during the Depression Era in the USA and Europe.",
+      "The number of people participating in criminal activities increased, which led to many law-breakers being sent to prison",
+      "Imprisoning some criminals is getting harder, as it is easier for them to flee to other countries than in the past.",
+      "I would argue that long prison sentences should be imposed on wrongdoers who commit violent crimes.",
+      "Institutions for young offenders ought to provide vocational training courses, to give these juvenile criminals a chance to earn an honest living when they are released.",
+      "Re-offending is a serious problem, as many prisoners return to a life of crime after serving their prison sentence."
+    ],
+    "examples_vi": [
+      "Các hoạt động phạm tội đã tăng lên trong thời kì khủng hoảng tại Mỹ và Châu Âu.",
+      "Số lượng người tham gia vào các hoạt động tội phạm đã tăng lên, dẫn đến việc nhiều kẻ phạm tội bị bỏ tù.",
+      "Việc bỏ tù một số tội phạm đã trở nên khó khăn hơn, vì chúng chạy trốn ra nước ngoài dễ hơn trước kia.",
+      "Tôi cho rằng các bản án tù lâu năm cần được áp dụng cho những kẻ phạm tội bạo lực.",
+      "Các tổ chức dành cho tội phạm vị thành niên cần được cho học các khóa đào tạo nghề, để cho những trẻ vị thành niên này một cơ hội kiếm sống chân chính khi chúng được thả ra.",
+      "Tái phạm tội là một vấn đề nghiêm trọng khi khá nhiều tội phạm đã quen lại cuộc sống phạm tội sau khi được phóng thích. THỰC HÀNH"
+    ],
+    "raw_text": "3. Particular topics\n\n- Crime\n+ Offenders = criminials = delinquents = law-breakers = law-violators = wrongdoers\n+ Criminal = delinquent = illegal = unlawful = law-breaking= law-violating = law-offending +\nacts = actions = activities\n+ to engage in = be involved in = participate in = get involved in = commit = perpetrate + crimes\n+ juvenile criminals/delinquents = young criminals = criminals at a young age\n+ to put sb into prison = to imprison sb = to put sb in jail = to send sb to prison = to sentence\ncriminals to prison = to impose a prison sentence on sb\n+ criminals who re-offend/commit crimes repeatedly = habitual criminals = repeat offenders\nDịch đại ý\n+ Người phạm tội\n+ các hành động phạm tội\n+ dính líu/ liên quan đến tội phạm\n+ tội phạm vị thành niên\n+ cho vào tù\n+ tội phạm vị thành niên\n\nExamples: (bổ sung ví dụ)\n+ Criminal activities increased during the Depression Era in the USA and Europe.\n+ The number of people participating in criminal activities increased, which led to many law-\nbreakers being sent to prison\n+ Imprisoning some criminals is getting harder, as it is easier for them to flee to other countries\nthan in the past.\n+ I would argue that long prison sentences should be imposed on wrongdoers who commit violent\ncrimes.\n+ Institutions for young offenders ought to provide vocational training courses, to give these\njuvenile criminals a chance to earn an honest living when they are released.\n+ Re-offending is a serious problem, as many prisoners return to a life of crime after serving their\nprison sentence.\nDịch đại ý\nVí dụ\n+ Các hoạt động phạm tội đã tăng lên trong thời kì khủng hoảng tại Mỹ và Châu Âu.\n+ Số lượng người tham gia vào các hoạt động tội phạm đã tăng lên, dẫn đến việc nhiều kẻ phạm\ntội bị bỏ tù.\n+ Việc bỏ tù một số tội phạm đã trở nên khó khăn hơn, vì chúng chạy trốn ra nước ngoài dễ hơn\ntrước kia.\n+ Tôi cho rằng các bản án tù lâu năm cần được áp dụng cho những kẻ phạm tội bạo lực.\n+ Các tổ chức dành cho tội phạm vị thành niên cần được cho học các khóa đào tạo nghề, để cho\nnhững trẻ vị thành niên này một cơ hội kiếm sống chân chính khi chúng được thả ra.\n+ Tái phạm tội là một vấn đề nghiêm trọng khi khá nhiều tội phạm đã quen lại cuộc sống phạm tội\nsau khi được phóng thích.\nTHỰC HÀNH",
+    "sections": [
+      {
+        "content": "3. Particular topics",
+        "origin_type": "original_source",
+        "section_id": "S1",
+        "title": "General Overview"
+      },
+      {
+        "content": "+ Offenders = criminials = delinquents = law-breakers = law-violators = wrongdoers\n+ Criminal = delinquent = illegal = unlawful = law-breaking= law-violating = law-offending + acts = actions = activities\n+ to engage in = be involved in = participate in = get involved in = commit = perpetrate + crimes\n+ juvenile criminals/delinquents = young criminals = criminals at a young age\n+ to put sb into prison = to imprison sb = to put sb in jail = to send sb to prison = to sentence criminals to prison = to impose a prison sentence on sb\n+ criminals who re-offend/commit crimes repeatedly = habitual criminals = repeat offenders\nDịch đại ý\n+ Người phạm tội\n+ các hành động phạm tội\n+ dính líu/ liên quan đến tội phạm\n+ tội phạm vị thành niên\n+ cho vào tù\n+ tội phạm vị thành niên\nExamples: (bổ sung ví dụ)\n+ Criminal activities increased during the Depression Era in the USA and Europe.\n+ The number of people participating in criminal activities increased, which led to many law-breakers being sent to prison\n+ Imprisoning some criminals is getting harder, as it is easier for them to flee to other countries than in the past.\n+ I would argue that long prison sentences should be imposed on wrongdoers who commit violent crimes.\n+ Institutions for young offenders ought to provide vocational training courses, to give these juvenile criminals a chance to earn an honest living when they are released.\n+ Re-offending is a serious problem, as many prisoners return to a life of crime after serving their prison sentence.\nDịch đại ý\nVí dụ\n+ Các hoạt động phạm tội đã tăng lên trong thời kì khủng hoảng tại Mỹ và Châu Âu.\n+ Số lượng người tham gia vào các hoạt động tội phạm đã tăng lên, dẫn đến việc nhiều kẻ phạm tội bị bỏ tù.\n+ Việc bỏ tù một số tội phạm đã trở nên khó khăn hơn, vì chúng chạy trốn ra nước ngoài dễ hơn trước kia.\n+ Tôi cho rằng các bản án tù lâu năm cần được áp dụng cho những kẻ phạm tội bạo lực.\n+ Các tổ chức dành cho tội phạm vị thành niên cần được cho học các khóa đào tạo nghề, để cho những trẻ vị thành niên này một cơ hội kiếm sống chân chính khi chúng được thả ra.\n+ Tái phạm tội là một vấn đề nghiêm trọng khi khá nhiều tội phạm đã quen lại cuộc sống phạm tội sau khi được phóng thích. THỰC HÀNH",
+        "origin_type": "original_source",
+        "section_id": "S2",
+        "title": "Crime"
+      }
+    ],
+    "semantic_restrictions_source": [
+      "Crime collocation frame: '(Criminal / delinquent / illegal / unlawful / law-breaking / law-violating / law-offending) + (acts / actions / activities)'.",
+      "Crime verb collocation frame: '(to engage in / be involved in / participate in / get involved in / commit / perpetrate) + crimes'."
+    ],
+    "structural_patterns": []
+  },
+  "title": "Task 2 Paraphrasing: Topic-Based Patterns",
+  "topics": [
+    "crime_and_law",
+    "society_and_global_issues"
+  ],
+  "tutor_notes": [
+    {
+      "note": "Distinguish lexical substitution (swapping headwords/collocations within the same syntactic slot) from grammatical transformation (changing subject framing, voice, clause reduction, or nominalisation) before combining them into sentence-level paraphrases.",
+      "origin_type": "tutor_generated"
+    }
+  ],
+  "unit_key": "NB-PARA-T2-TOPICS",
+  "unit_number": "NB-PARA-T2-TOPICS"
+}

@@ -1,0 +1,38 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "a943640f599656297efd585747f712e2edad1b4aba816adc77e790db3bdea717",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [2597, 2308, 7863, 2462], \"page\": 110}, {\"box\": [1403, 2604, 5169, 2729], \"page\": 110}, {\"box\": [1702, 2860, 6565, 2991], \"page\": 110}, {\"box\": [1702, 3031, 6435, 3168], \"page\": 110}, {\"box\": [1702, 3202, 5040, 3333], \"page\": 110}, {\"box\": [1403, 3738, 2911, 3863], \"page\": 110}, {\"box\": [1702, 4000, 8855, 4125], \"page\": 110}, {\"box\": [1992, 4148, 3960, 4330], \"page\": 110}, {\"box\": [1702, 4342, 2597, 4473], \"page\": 110}, {\"box\": [1992, 4484, 7379, 4667], \"page\": 110}, {\"box\": [1992, 4684, 7839, 4815], \"page\": 110}, {\"box\": [2298, 4855, 4556, 4963], \"page\": 110}, {\"box\": [1992, 5031, 8734, 5162], \"page\": 110}, {\"box\": [2282, 5202, 3629, 5305], \"page\": 110}, {\"box\": [1992, 5373, 8750, 5504], \"page\": 110}, {\"box\": [2282, 5544, 4468, 5675], \"page\": 110}, {\"box\": [1992, 5715, 8169, 5846], \"page\": 110}, {\"box\": [2282, 5892, 4742, 5994], \"page\": 110}, {\"box\": [1702, 6063, 2613, 6194], \"page\": 110}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "blank_target": "9 ....................",
+  "group_id": "QG-VOL03-10-RD01-G02",
+  "linked_principle_ids": [],
+  "options": null,
+  "passage_id": "PASSAGE-VOL03-10-RD01",
+  "prompt_text": "9 ....................",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "question_id": "Q-VOL03-10-RD-009",
+  "question_number": 9,
+  "question_type": "note-completion"
+}

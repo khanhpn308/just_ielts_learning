@@ -1,0 +1,94 @@
+{
+  "academic_register": "academic_historical_scientific",
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/AVU/AVU-RD-04.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "component_type": "reading_supplementary",
+  "disciplinary_contexts": [
+    "history_of_science",
+    "astronomy",
+    "horology"
+  ],
+  "exercises": [
+    {
+      "content": "1 What did early civilisations use calendars for?\n2 What did they base their calendars on?\n3 Why did the lunar calendar have more significance in the tropics?\n4 How do temporal hours differ from ‘normal’ hours?\n5 Why do sundials and water clocks work less well in northern latitudes than round the\nMediterranean?",
+      "exercise_id": "EX-AVU-RD-04-1",
+      "exercise_number": "1",
+      "hidden_key": true,
+      "instructions": "Answer the questions about the text.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-04"
+    },
+    {
+      "content": "1 to base calendars ______ natural cycles\n2 periods of ______ and darkness\n3 the waxing and ______ of the moon\n4 to divide something ______ equal parts\n5 temporal hours varied ______ to the changing lengths of day and night\n6 remained in ______ for a century",
+      "exercise_id": "EX-AVU-RD-04-2",
+      "exercise_number": "2",
+      "hidden_key": true,
+      "instructions": "Complete the word combinations.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-04"
+    },
+    {
+      "content": "1 cycles | 3 waxing | 5 marked\n2 revolution | 4 civil | 6 adopted",
+      "exercise_id": "EX-AVU-RD-04-3",
+      "exercise_number": "3",
+      "hidden_key": true,
+      "instructions": "The following words have different meanings in this text from their more familiar everyday meaning. Explain their meanings (a) in this text and (b) in a non-academic context.",
+      "source_id": "AVU",
+      "unit_key": "AVU-RD-04"
+    }
+  ],
+  "exercises_expected": true,
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [
+    "comparison_and_contrast",
+    "cause_and_effect",
+    "definition_and_explanation"
+  ],
+  "physical_pages": [
+    115
+  ],
+  "printed_pages": [
+    113
+  ],
+  "processing_version": "1.2.0-a04-r1",
+  "source_id": "AVU",
+  "source_sha256": "433565b379693e1eeedd6fd7881d087552595c7c92060ac2ba5c86944758e7e5",
+  "theory": {
+    "language_help": [
+      "After studying a text, read through it again, paying particular attention to word combinations. Write down any interesting or useful ones that you notice."
+    ],
+    "raw_text": "Measuring time | to approximate the solar year. Each period of 10\ndays was marked by the appearance of special star\nACCORDING TO ARCHAEOLOGICAL EVIDENCE, the groups (constellations) called decans. The cosmic\nBabylonians, Egyptians and other early civilizations significance the Egyptians placed in the 12 decans\nbegan to measure time at least 5,000 years ago,\nintroducing calendars to organize and coordinate\ncommunal activities and public events, to schedule\nthe shipment of goods and, in particular, to regulate\ncycles of planting and harvesting. They based\ntheir calendars on three natural cycles: the solar\nday, marked by the successive periods of light and\ndarkness as the earth rotates on its axis; the lunar\nmonth, following the phases of the moon as it\norbits the earth; and the solar year, defined by the\nchanging seasons that accompany our planet’s\nrevolution around the sun.\nBefore the invention of artificial light, the moon\nhad greater social impact. And, for those living near\nthe equator in particular, its waxing and waning\nwas more conspicuous than the passing of the\nseasons. Hence, the calendars developed at the lower\nlatitudes were influenced more by the lunar cycle\nthan by the solar year. In more northern climes,\nhowever, where seasonal agriculture was important,\nthe solar year became more crucial. As the Roman\nEmpire expanded northward, it organized its\ncalendar for the most part around the solar year.\nThe Egyptians formulated a civil calendar\nhaving 12 months of 30 days, with five days added\nled them to develop a system in which each interval\nof darkness (and later each interval of daylight)\nwas divided into a dozen equal parts. These periods\nbecame known as temporal hours because their\nduration varied according to the changing length\nof days and nights with the passing of the seasons.\nSummer hours were long, winter ones short; only at\nthe spring and autumn equinoxes were the hours of\ndaylight and darkness equal. Temporal hours, which\nwere adopted by the Greeks and then the Romans\n(who spread them throughout Europe), remained in\nuse for more than 2,500 years.\nIngenious inventors devised sundials, which\nindicate time by the length or direction of the sun’s\nshadow, to track temporal hours during the day. The\nsundial’s nocturnal counterpart, the water clock, was\ndesigned to measure temporal hours at night. One\nof the first water clocks was a basin with a small hole\nnear the bottom through which the water dripped\nout. The falling water level denoted the passing\nhour as it dipped below hour lines inscribed on the\ninner surface. Although these devices performed\nsatisfactorily around the Mediterranean, they could\nnot always be depended on in the cloudy and often\nfreezing weather of northern Europe.",
+    "sections": [
+      {
+        "content": "Measuring time | to approximate the solar year. Each period of 10\ndays was marked by the appearance of special star\nACCORDING TO ARCHAEOLOGICAL EVIDENCE, the groups (constellations) called decans. The cosmic\nBabylonians, Egyptians and other early civilizations significance the Egyptians placed in the 12 decans\nbegan to measure time at least 5,000 years ago,\nintroducing calendars to organize and coordinate\ncommunal activities and public events, to schedule\nthe shipment of goods and, in particular, to regulate\ncycles of planting and harvesting. They based\ntheir calendars on three natural cycles: the solar\nday, marked by the successive periods of light and\ndarkness as the earth rotates on its axis; the lunar\nmonth, following the phases of the moon as it\norbits the earth; and the solar year, defined by the\nchanging seasons that accompany our planet’s\nrevolution around the sun.\nBefore the invention of artificial light, the moon\nhad greater social impact. And, for those living near\nthe equator in particular, its waxing and waning\nwas more conspicuous than the passing of the\nseasons. Hence, the calendars developed at the lower\nlatitudes were influenced more by the lunar cycle\nthan by the solar year. In more northern climes,\nhowever, where seasonal agriculture was important,\nthe solar year became more crucial. As the Roman\nEmpire expanded northward, it organized its\ncalendar for the most part around the solar year.\nThe Egyptians formulated a civil calendar\nhaving 12 months of 30 days, with five days added\nled them to develop a system in which each interval\nof darkness (and later each interval of daylight)\nwas divided into a dozen equal parts. These periods\nbecame known as temporal hours because their\nduration varied according to the changing length\nof days and nights with the passing of the seasons.\nSummer hours were long, winter ones short; only at\nthe spring and autumn equinoxes were the hours of\ndaylight and darkness equal. Temporal hours, which\nwere adopted by the Greeks and then the Romans\n(who spread them throughout Europe), remained in\nuse for more than 2,500 years.\nIngenious inventors devised sundials, which\nindicate time by the length or direction of the sun’s\nshadow, to track temporal hours during the day. The\nsundial’s nocturnal counterpart, the water clock, was\ndesigned to measure temporal hours at night. One\nof the first water clocks was a basin with a small hole\nnear the bottom through which the water dripped\nout. The falling water level denoted the passing\nhour as it dipped below hour lines inscribed on the\ninner surface. Although these devices performed\nsatisfactorily around the Mediterranean, they could\nnot always be depended on in the cloudy and often\nfreezing weather of northern Europe.",
+        "section_id": "TEXT",
+        "title": "Measuring time"
+      }
+    ],
+    "vocabulary_targets": [
+      {
+        "expression": "ACCORDING TO ARCHAEOLOGICAL EVIDENCE",
+        "font": "FrutigerLTStd-Bold",
+        "source_context": "ACCORDING TO ARCHAEOLOGICAL EVIDENCE, the"
+      }
+    ]
+  },
+  "title": "Measuring time",
+  "topics": [
+    "abstract_concepts",
+    "science_and_technology",
+    "academic_language"
+  ],
+  "unit_key": "AVU-RD-04",
+  "unit_number": "RD-04",
+  "unit_role": "supplementary_academic_reading"
+}

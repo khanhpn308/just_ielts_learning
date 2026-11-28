@@ -1,0 +1,124 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "487920e28cd999479f393c9de584de6671c8a383291278c78554c2e69a415fca",
+    "extractor_adapter": "S03D-integrated-reference",
+    "extractor_version": "S03D-20261128-r01",
+    "normalized_at": null,
+    "normalizer_version": "S04-provisional-import-v1",
+    "processing_unit": "page",
+    "raw_block_locator": "[{\"box\": [919, 1464, 8879, 2524], \"page\": 22}, {\"box\": [935, 2672, 8935, 3356], \"page\": 22}, {\"box\": [1524, 3504, 8855, 4194], \"page\": 22}, {\"box\": [1524, 4336, 8895, 5208], \"page\": 22}, {\"box\": [1524, 5350, 8790, 6416], \"page\": 22}, {\"box\": [895, 6541, 8790, 7436], \"page\": 22}, {\"box\": [1516, 7487, 8895, 8729], \"page\": 22}, {\"box\": [935, 8877, 8113, 9009], \"page\": 22}, {\"box\": [1516, 900, 8726, 2325], \"page\": 23}, {\"box\": [1516, 2473, 8831, 4085], \"page\": 23}, {\"box\": [935, 4234, 8734, 5664], \"page\": 23}, {\"box\": [935, 5806, 8903, 7396], \"page\": 23}, {\"box\": [1516, 7567, 8903, 8256], \"page\": 23}]",
+    "relative_path": "private/raw/VOL 3/Reading/Test 1-10.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-a1969491b2fb",
+    "source_legacy_id": "SRC-079",
+    "source_sha256": "498c1f830655031ca85581dfee157e0e2aec1dfb024fce5d0cc4ffa510df93ea",
+    "unit_identifier": "source_pages"
+  },
+  "audio_track_ref": null,
+  "narrative_text": "Learning to speak is automatic for almost all children, but learning to read requires elaborate instruction and conscious effort. Well aware of the difficulties, educators have given a great deal of thought to how they can best help children learn to read. No single method has triumphed. Indeed, heated arguments about the most appropriate form of reading instruction continue to polarise the teaching community.\n\nThree general approaches have been tried. In one, called whole-word instruction, children learn by rote how to recognise at a glance a vocabulary of 50 to 100 words. Then they gradually acquire other words, often through seeing them used over and over again in the context of a story.\n\nSpeakers of most languages learn the relationship between letters and the sounds associated with them (phonemes). That is, children are taught how to use their knowledge of the alphabet to sound out words. This procedure constitutes a second approach to teaching reading — phonics.\n\nMany schools have adopted a different approach: the whole-language method. The strategy here relies on the child’s experience with language. For example, students are offered engaging books and are encouraged to guess the words that they do not know by considering the context of the sentence or by looking for clues in the storyline and illustrations, rather than trying to sound them out.\n\nMany teachers adopted the whole-language approach because of its intuitive appeal. Making reading fun promises to keep children motivated, and learning to read depends more on what the student does than on what the teacher does. The presumed benefits of whole-language instruction — and the contrast to the perceived dullness of phonics — led to its growing acceptance across America during the 1990s, and a movement away from phonics.\n\nHowever, many linguists and psychologists objected strongly to the abandonment of phonics in American schools. Why was this so? In short, because research had clearly demonstrated that understanding how letters related to the component sounds in words is critically important in reading. This conclusion rests, in part, on knowledge of how experienced readers make sense of words on a page.\n\nAdvocates of whole-language instruction have argued forcefully that people often derive meanings directly from print without ever determining the sound of the word. Some psychologists today accept this view, but most believe that reading is typically a process of rapidly sounding out words mentally. Compelling evidence for this comes from experiments which show that subjects often confuse homophones (words that sound the same, such as ‘rose’ and ‘rows’). This supports the idea that readers convert strings of letters to sounds.\n\nIn order to evaluate different approaches to teaching reading, a number of experiments have been carried out, firstly with college students, then with school pupils. Investigators trained English-speaking college students to read using unfamiliar symbols such as Arabic letters (the phonics approach), while another group learned entire words associated with certain strings of Arabic letters (whole-word). Then both groups were required to read a new set of words constructed from the original characters. In general, readers who were taught the rules of phonics could read many more new words than those trained with a whole-word procedure.\n\nClassroom studies comparing phonics with either whole-word or whole-language instruction are also quite illuminating. One particularly persuasive study compared two programmes used in 20 first-grade classrooms. Half the students were offered traditional reading instruction, which included the use of phonics drills and applications. The other half were taught using an individualised method that drew from their experiences with language; these children produced their own booklets of stories and developed sets of words to be recognised (common components of the whole-language approach). This study found that the first group scored higher at year’s end on tests of reading and comprehension.\n\nIf researchers are so convinced about the need for phonics instruction, why does the debate continue? Because the controversy is enmeshed in the philosophical differences between traditional and progressive (or new) approaches, differences that have divided educators for years. The progressives challenge the results of laboratory tests and classroom studies on the basis of a broad philosophical scepticism about the values of such research. They champion student-centred learning and teacher empowerment. Sadly, they fail to realise that these very admirable educational values are equally consistent with the teaching of phonics.\n\nIf schools of education insisted that would-be reading teachers learned something about the vast research in linguistics and psychology that bears on reading, their graduates would be more eager to use phonics and would be prepared to do so effectively. They could allow their pupils to apply the principles of phonics while reading for pleasure. Using whole-language activities to supplement phonics instruction certainly helps to make reading fun and meaningful for children, so no one would want to see such tools discarded. Indeed, recent work has indicated that the combination of literature-based instruction and phonics is more powerful than either method used alone.\n\nTeachers need to strike a balance. But in doing so, we urge them to remember that reading must be grounded in a firm understanding of the connections between letters and sounds. Educators who deny this reality are neglecting decades of research. They are also neglecting the needs of their students.",
+  "paragraphs": [
+    {
+      "char_end": 413,
+      "char_start": 0,
+      "label": "A",
+      "sequence_index": 0,
+      "text": "Learning to speak is automatic for almost all children, but learning to read requires elaborate instruction and conscious effort. Well aware of the difficulties, educators have given a great deal of thought to how they can best help children learn to read. No single method has triumphed. Indeed, heated arguments about the most appropriate form of reading instruction continue to polarise the teaching community."
+    },
+    {
+      "char_end": 699,
+      "char_start": 415,
+      "label": "B",
+      "sequence_index": 1,
+      "text": "Three general approaches have been tried. In one, called whole-word instruction, children learn by rote how to recognise at a glance a vocabulary of 50 to 100 words. Then they gradually acquire other words, often through seeing them used over and over again in the context of a story."
+    },
+    {
+      "char_end": 982,
+      "char_start": 701,
+      "label": "3",
+      "sequence_index": 2,
+      "text": "Speakers of most languages learn the relationship between letters and the sounds associated with them (phonemes). That is, children are taught how to use their knowledge of the alphabet to sound out words. This procedure constitutes a second approach to teaching reading — phonics."
+    },
+    {
+      "char_end": 1374,
+      "char_start": 984,
+      "label": "4",
+      "sequence_index": 3,
+      "text": "Many schools have adopted a different approach: the whole-language method. The strategy here relies on the child’s experience with language. For example, students are offered engaging books and are encouraged to guess the words that they do not know by considering the context of the sentence or by looking for clues in the storyline and illustrations, rather than trying to sound them out."
+    },
+    {
+      "char_end": 1811,
+      "char_start": 1376,
+      "label": "5",
+      "sequence_index": 4,
+      "text": "Many teachers adopted the whole-language approach because of its intuitive appeal. Making reading fun promises to keep children motivated, and learning to read depends more on what the student does than on what the teacher does. The presumed benefits of whole-language instruction — and the contrast to the perceived dullness of phonics — led to its growing acceptance across America during the 1990s, and a movement away from phonics."
+    },
+    {
+      "char_end": 2203,
+      "char_start": 1813,
+      "label": "C",
+      "sequence_index": 5,
+      "text": "However, many linguists and psychologists objected strongly to the abandonment of phonics in American schools. Why was this so? In short, because research had clearly demonstrated that understanding how letters related to the component sounds in words is critically important in reading. This conclusion rests, in part, on knowledge of how experienced readers make sense of words on a page."
+    },
+    {
+      "char_end": 2737,
+      "char_start": 2205,
+      "label": "7",
+      "sequence_index": 6,
+      "text": "Advocates of whole-language instruction have argued forcefully that people often derive meanings directly from print without ever determining the sound of the word. Some psychologists today accept this view, but most believe that reading is typically a process of rapidly sounding out words mentally. Compelling evidence for this comes from experiments which show that subjects often confuse homophones (words that sound the same, such as ‘rose’ and ‘rows’). This supports the idea that readers convert strings of letters to sounds."
+    },
+    {
+      "char_end": 3381,
+      "char_start": 2739,
+      "label": "D",
+      "sequence_index": 7,
+      "text": "In order to evaluate different approaches to teaching reading, a number of experiments have been carried out, firstly with college students, then with school pupils. Investigators trained English-speaking college students to read using unfamiliar symbols such as Arabic letters (the phonics approach), while another group learned entire words associated with certain strings of Arabic letters (whole-word). Then both groups were required to read a new set of words constructed from the original characters. In general, readers who were taught the rules of phonics could read many more new words than those trained with a whole-word procedure."
+    },
+    {
+      "char_end": 4078,
+      "char_start": 3383,
+      "label": "9",
+      "sequence_index": 8,
+      "text": "Classroom studies comparing phonics with either whole-word or whole-language instruction are also quite illuminating. One particularly persuasive study compared two programmes used in 20 first-grade classrooms. Half the students were offered traditional reading instruction, which included the use of phonics drills and applications. The other half were taught using an individualised method that drew from their experiences with language; these children produced their own booklets of stories and developed sets of words to be recognised (common components of the whole-language approach). This study found that the first group scored higher at year’s end on tests of reading and comprehension."
+    },
+    {
+      "char_end": 4713,
+      "char_start": 4080,
+      "label": "E",
+      "sequence_index": 9,
+      "text": "If researchers are so convinced about the need for phonics instruction, why does the debate continue? Because the controversy is enmeshed in the philosophical differences between traditional and progressive (or new) approaches, differences that have divided educators for years. The progressives challenge the results of laboratory tests and classroom studies on the basis of a broad philosophical scepticism about the values of such research. They champion student-centred learning and teacher empowerment. Sadly, they fail to realise that these very admirable educational values are equally consistent with the teaching of phonics."
+    },
+    {
+      "char_end": 5389,
+      "char_start": 4715,
+      "label": "F",
+      "sequence_index": 10,
+      "text": "If schools of education insisted that would-be reading teachers learned something about the vast research in linguistics and psychology that bears on reading, their graduates would be more eager to use phonics and would be prepared to do so effectively. They could allow their pupils to apply the principles of phonics while reading for pleasure. Using whole-language activities to supplement phonics instruction certainly helps to make reading fun and meaningful for children, so no one would want to see such tools discarded. Indeed, recent work has indicated that the combination of literature-based instruction and phonics is more powerful than either method used alone."
+    },
+    {
+      "char_end": 5690,
+      "char_start": 5391,
+      "label": "12",
+      "sequence_index": 11,
+      "text": "Teachers need to strike a balance. But in doing so, we urge them to remember that reading must be grounded in a firm understanding of the connections between letters and sounds. Educators who deny this reality are neglecting decades of research. They are also neglecting the needs of their students."
+    }
+  ],
+  "passage_id": "PASSAGE-VOL03-02-RD03",
+  "quality_profile": {
+    "answer_verification": "unverified",
+    "explanation_verification": "missing_explanation",
+    "extraction_quality": "segmented_imperfect",
+    "lifecycle_status": "review_required",
+    "publication_permission": "private_copyrighted",
+    "source_fidelity": "unverified_community",
+    "validation_flags": [
+      "PROVISIONAL_STAGING_ONLY",
+      "INDEPENDENT_BATCH_REVIEW_SKIPPED"
+    ]
+  },
+  "sequence_number": 3,
+  "skill": "reading",
+  "subtitle": "By Keith Rayner an Barbara R Foorman",
+  "test_id": "TEST-IELTS-VOL03-02-ACAD",
+  "title": "How should reading be taught?",
+  "word_count": 867
+}

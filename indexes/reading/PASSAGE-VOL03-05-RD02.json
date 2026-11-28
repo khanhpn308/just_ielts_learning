@@ -1,0 +1,266 @@
+{
+  "passage_id": "PASSAGE-VOL03-05-RD02",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-05-RD02.json",
+  "title": "Should space be explored by robots or by humans?",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD02-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-014.json",
+          "question_id": "Q-VOL03-05-RD-014",
+          "numbers": [
+            14
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-014": "SLOT-VOL03-05-RD02-014"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-015.json",
+          "question_id": "Q-VOL03-05-RD-015",
+          "numbers": [
+            15
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-015": "SLOT-VOL03-05-RD02-015"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-016.json",
+          "question_id": "Q-VOL03-05-RD-016",
+          "numbers": [
+            16
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-016": "SLOT-VOL03-05-RD02-016"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-017.json",
+          "question_id": "Q-VOL03-05-RD-017",
+          "numbers": [
+            17
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-017": "SLOT-VOL03-05-RD02-017"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-018.json",
+          "question_id": "Q-VOL03-05-RD-018",
+          "numbers": [
+            18
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-018": "SLOT-VOL03-05-RD02-018"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-019.json",
+          "question_id": "Q-VOL03-05-RD-019",
+          "numbers": [
+            19
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-019": "SLOT-VOL03-05-RD02-019"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD02-G02.json",
+      "context": null,
+      "required_answer_count": 2,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-020.json",
+          "question_id": "Q-VOL03-05-RD-020",
+          "numbers": [
+            20,
+            21
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-020": "SLOT-VOL03-05-RD02-020",
+            "Q-VOL03-05-RD-021": "SLOT-VOL03-05-RD02-021"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-05-RD02-G03.json",
+      "context": "Humans in space - the Mars Outposts approach and its implications\nOne way of exploring space would be through collaboration between humans and robots. For example, when exploring the planet Mars, robots could be used to set up 22 ........... and do initial research before humans arrive. In other cases, humans could stay in orbiting 23 ............ and give orders to robots working on the surface of the planet. This would increase the speed of 24 ........... with the robots.\nIn such ways, robots might be used to work in space in commercial enterprises or 25........ However, the final aim of humankind may be the 26 ............ of space and this could in turn change people's attitudes towards Earth.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 0,
+        "words": 1
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-022.json",
+          "question_id": "Q-VOL03-05-RD-022",
+          "numbers": [
+            22
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-022": "SLOT-VOL03-05-RD02-022"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD02-022": {
+              "end": 241,
+              "start": 227,
+              "token": "22 ..........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-023.json",
+          "question_id": "Q-VOL03-05-RD-023",
+          "numbers": [
+            23
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-023": "SLOT-VOL03-05-RD02-023"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD02-023": {
+              "end": 349,
+              "start": 334,
+              "token": "23 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-024.json",
+          "question_id": "Q-VOL03-05-RD-024",
+          "numbers": [
+            24
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-024": "SLOT-VOL03-05-RD02-024"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD02-024": {
+              "end": 461,
+              "start": 447,
+              "token": "24 ..........."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-025.json",
+          "question_id": "Q-VOL03-05-RD-025",
+          "numbers": [
+            25
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-025": "SLOT-VOL03-05-RD02-025"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD02-025": {
+              "end": 570,
+              "start": 560,
+              "token": "25........"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-05-RD-026.json",
+          "question_id": "Q-VOL03-05-RD-026",
+          "numbers": [
+            26
+          ],
+          "slots": {
+            "Q-VOL03-05-RD-026": "SLOT-VOL03-05-RD02-026"
+          },
+          "blanks": {
+            "SLOT-VOL03-05-RD02-026": {
+              "end": 633,
+              "start": 618,
+              "token": "26 ............"
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

@@ -1,0 +1,205 @@
+{
+  "_provenance": {
+    "canonical_content_sha256": "6245b7793a5f859f3de0ba3b7b9a4ec5072ffc5e795a6ffd8890a2ebc8f78cc9",
+    "extractor_adapter": "pdftotext",
+    "extractor_version": "poppler-pdftotext",
+    "normalized_at": "2026-11-26T06:24:40Z",
+    "normalizer_version": "a07-ngocbach-2026-r1",
+    "processing_unit": "page",
+    "raw_block_locator": "nhom:5",
+    "relative_path": "private/raw/TÀI LIỆU THẦY NGOCBACH 2026/HƯỚNG DẪN GHÉP ĐỀ SPEAKING PART 2 MỚI NHẤT.pdf",
+    "schema_version": "v0.2.0-normalized",
+    "source_file_id": "FILE-8afe5663f6c3",
+    "source_legacy_id": "UNKNOWN",
+    "source_sha256": "10f2cd1ede38b8d83c53d26807612c9c2efa4cc15192de74d8ef7cf635093792",
+    "unit_identifier": "page_0004"
+  },
+  "applicable_prompts": [
+    "Describe a time when you changed an important decision of yours",
+    "Describe a time you made an important decision and were happy with the result",
+    "Describe an experience that you were proud of",
+    "Describe a change that you made recently",
+    "Describe a time when you changed an important opinion of yours",
+    "Describe a long-term goal/ambition you would like to achieve",
+    "Describe a plan that you had to change recently",
+    "An important decision that you made"
+  ],
+  "group_id": "SP-NB26PAIR-GRP-05",
+  "group_number": 5,
+  "matched_part2_ids": [
+    {
+      "card_number": 3,
+      "cue_prompt": "Describe a time when you changed an important decision of yours",
+      "matched_applicable_prompt": "Describe a time when you changed an important decision of yours",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-003"
+    },
+    {
+      "card_number": 5,
+      "cue_prompt": "Describe a time you made an important decision and were happy with the result",
+      "matched_applicable_prompt": "Describe a time you made an important decision and were happy with the result",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-005"
+    },
+    {
+      "card_number": 27,
+      "cue_prompt": "Describe an experience that you were proud of.",
+      "matched_applicable_prompt": "Describe an experience that you were proud of",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-027"
+    },
+    {
+      "card_number": 31,
+      "cue_prompt": "Describe a change that you made recently",
+      "matched_applicable_prompt": "Describe a change that you made recently",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-031"
+    },
+    {
+      "card_number": 32,
+      "cue_prompt": "Describe a time when you changed an important opinion of yours",
+      "matched_applicable_prompt": "Describe a time when you changed an important decision of yours",
+      "similarity": 0.935,
+      "speaking_id": "SP-NB26Q3-PART2-032"
+    },
+    {
+      "card_number": 34,
+      "cue_prompt": "Describe a long-term goal/ambition you would like to achieve",
+      "matched_applicable_prompt": "Describe a long-term goal/ambition you would like to achieve",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-034"
+    },
+    {
+      "card_number": 50,
+      "cue_prompt": "Describe a plan that you had to change recently",
+      "matched_applicable_prompt": "Describe a plan that you had to change recently",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-050"
+    },
+    {
+      "card_number": 52,
+      "cue_prompt": "An important decision that you made",
+      "matched_applicable_prompt": "An important decision that you made",
+      "similarity": 1.0,
+      "speaking_id": "SP-NB26Q3-PART2-052"
+    }
+  ],
+  "pages": [
+    4,
+    5
+  ],
+  "samples": [
+    {
+      "label": "Đổi ngành học sang Thiết kế - Quyết định/Mục tiêu",
+      "pages": [
+        5
+      ],
+      "sample_code": "5.1",
+      "sample_transcript": "I want to talk about a very important decision I made recently. A few months ago, I decided to change my university major from Accounting to Graphic Design. Originally, my parents wanted me to study Accounting because it is a stable job. I agreed with them at first. However, I soon realized that my true passion was art and design. Changing my major was a tough choice, but I had to follow my dream. My long-term goal is to become a successful designer. To do this, I had to change my study plans completely and work extra hard to catch up. Looking back, I am very proud of this decision. I feel much more motivated and passionate about my future now. It taught me that it is okay to change your mind if it leads to true happiness.",
+      "vocabulary": [
+        {
+          "expression": "Tough choice",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Quyết định/Lựa chọn khó khăn",
+          "pages": [
+            5
+          ],
+          "pos": "n",
+          "sample_code": "5.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Proud of",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Tự hào về...",
+          "pages": [
+            5
+          ],
+          "pos": "adj",
+          "sample_code": "5.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Passionate",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Đam mê, nhiệt huyết",
+          "pages": [
+            5
+          ],
+          "pos": "adj",
+          "sample_code": "5.1",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Happiness",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Sự hạnh phúc",
+          "pages": [
+            5
+          ],
+          "pos": "n",
+          "sample_code": "5.1",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 138
+    },
+    {
+      "label": "Thay đổi thói quen sức khỏe - Tự hào, Thay đổi gần đây",
+      "pages": [
+        5
+      ],
+      "sample_code": "5.2",
+      "sample_transcript": "I would like to share a positive change that I made recently. In the past, I had a very bad habit of staying up late to watch movies and waking up late. I thought this lifestyle was fine. However, my health started getting worse, and I always felt tired. Therefore, I changed my opinion and decided to adopt a healthier lifestyle. I made a plan to wake up at 6 AM every day to exercise. At first, it was a real struggle, and I wanted to give up. But I pushed myself. Now, I feel much more energetic and productive. I am extremely proud of this experience because I successfully overcame my laziness. It was an important decision that completely transformed my daily routine and improved my wellbeing.",
+      "vocabulary": [
+        {
+          "expression": "Healthier lifestyle",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Lối sống lành mạnh hơn",
+          "pages": [
+            5
+          ],
+          "pos": "n",
+          "sample_code": "5.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Energetic",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Tràn đầy năng lượng",
+          "pages": [
+            5
+          ],
+          "pos": "adj",
+          "sample_code": "5.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Transformed",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Thay đổi hoàn toàn",
+          "pages": [
+            5
+          ],
+          "pos": "v",
+          "sample_code": "5.2",
+          "source_id": "NB26-SP-PAIR"
+        },
+        {
+          "expression": "Well-being",
+          "group_id": "SP-NB26PAIR-GRP-05",
+          "meaning_vi": "Tình trạng sức khỏe, thể chất và tinh thần",
+          "pages": [
+            5
+          ],
+          "pos": "n",
+          "sample_code": "5.2",
+          "source_id": "NB26-SP-PAIR"
+        }
+      ],
+      "word_count": 128
+    }
+  ],
+  "source_id": "NB26-SP-PAIR",
+  "title": "QUYẾT ĐỊNH, THAY ĐỔI & MỤC TIÊU"
+}

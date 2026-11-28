@@ -1,0 +1,258 @@
+{
+  "passage_id": "PASSAGE-VOL03-01-RD01",
+  "passage_file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/PASSAGE-VOL03-01-RD01.json",
+  "title": "Fishbourne Roman Palace",
+  "disposition": "PRACTICE_CANDIDATE",
+  "assets": [],
+  "groups": [
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-01-RD01-G01.json",
+      "context": null,
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": null,
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-001.json",
+          "question_id": "Q-VOL03-01-RD-001",
+          "numbers": [
+            1
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-001": "SLOT-VOL03-01-RD01-001"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-002.json",
+          "question_id": "Q-VOL03-01-RD-002",
+          "numbers": [
+            2
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-002": "SLOT-VOL03-01-RD01-002"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-003.json",
+          "question_id": "Q-VOL03-01-RD-003",
+          "numbers": [
+            3
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-003": "SLOT-VOL03-01-RD01-003"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-004.json",
+          "question_id": "Q-VOL03-01-RD-004",
+          "numbers": [
+            4
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-004": "SLOT-VOL03-01-RD01-004"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-005.json",
+          "question_id": "Q-VOL03-01-RD-005",
+          "numbers": [
+            5
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-005": "SLOT-VOL03-01-RD01-005"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-006.json",
+          "question_id": "Q-VOL03-01-RD-006",
+          "numbers": [
+            6
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-006": "SLOT-VOL03-01-RD01-006"
+          },
+          "blanks": {},
+          "has_printed_prompt": true,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    },
+    {
+      "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/QG-VOL03-01-RD01-G02.json",
+      "context": "Fishbourne Palace\nCostruction\n• The first buildings on the site contained food for the 7...............\n• The palace building surrounded 8...............\n• In the 2nd and 3rd centuries colour was added to the 9............... of the palace.\nDiscovery\n• The first part of the palace to the found was part of a 10...............\nPossible inhabitants\n• Congidubnus -he is named in several writings\n• Sallustius Lucullu-he may have lived there until approximately 11............... AD\n• Verica -a British king\n• Catuarus-his 12............... Was found there\nPresent Day\n• A 13............... has been built on the site to help protect it.",
+      "required_answer_count": 1,
+      "labels": [],
+      "word_limit": {
+        "numbers": 1,
+        "words": 2
+      },
+      "assets": [],
+      "questions": [
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-007.json",
+          "question_id": "Q-VOL03-01-RD-007",
+          "numbers": [
+            7
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-007": "SLOT-VOL03-01-RD01-007"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-007": {
+              "end": 103,
+              "start": 87,
+              "token": "7..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-008.json",
+          "question_id": "Q-VOL03-01-RD-008",
+          "numbers": [
+            8
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-008": "SLOT-VOL03-01-RD01-008"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-008": {
+              "end": 153,
+              "start": 137,
+              "token": "8..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-009.json",
+          "question_id": "Q-VOL03-01-RD-009",
+          "numbers": [
+            9
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-009": "SLOT-VOL03-01-RD01-009"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-009": {
+              "end": 225,
+              "start": 209,
+              "token": "9..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-010.json",
+          "question_id": "Q-VOL03-01-RD-010",
+          "numbers": [
+            10
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-010": "SLOT-VOL03-01-RD01-010"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-010": {
+              "end": 326,
+              "start": 309,
+              "token": "10..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-011.json",
+          "question_id": "Q-VOL03-01-RD-011",
+          "numbers": [
+            11
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-011": "SLOT-VOL03-01-RD01-011"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-011": {
+              "end": 477,
+              "start": 460,
+              "token": "11..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-012.json",
+          "question_id": "Q-VOL03-01-RD-012",
+          "numbers": [
+            12
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-012": "SLOT-VOL03-01-RD01-012"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-012": {
+              "end": 538,
+              "start": 521,
+              "token": "12..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        },
+        {
+          "file": "library/private/staging/reading_reconstruction/S04_pilot/corpus/practice/Q-VOL03-01-RD-013.json",
+          "question_id": "Q-VOL03-01-RD-013",
+          "numbers": [
+            13
+          ],
+          "slots": {
+            "Q-VOL03-01-RD-013": "SLOT-VOL03-01-RD01-013"
+          },
+          "blanks": {
+            "SLOT-VOL03-01-RD01-013": {
+              "end": 588,
+              "start": 571,
+              "token": "13..............."
+            }
+          },
+          "has_printed_prompt": false,
+          "option_order": [],
+          "assets": []
+        }
+      ]
+    }
+  ],
+  "withheld_numbers": [],
+  "practice_slot_count": 13
+}

@@ -1,0 +1,677 @@
+{
+  "audio_assets": [],
+  "figures": [
+    "library/private/staging/normalized/assets/listening/figures/VOL07_T01/img-000.png"
+  ],
+  "limitations": [
+    "MISSING_ANSWER_KEY_LIMITATION",
+    "MISSING_TRANSCRIPT_LIMITATION",
+    "MISSING_AUDIO_LIMITATION"
+  ],
+  "material_role": "learner_test_only",
+  "practice_mode": "questions_without_audio",
+  "readiness": "PARTIAL",
+  "sections": [
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 10,
+          "group_id": "QG-VOL07-01-LS-G01",
+          "instruction_text": "Questions 1–10 Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 1,
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "1............",
+          "options": null,
+          "prompt_text": "a dining room with a good view of the 1_________",
+          "question_id": "Q-VOL07-01-LS-001",
+          "question_number": 1,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "2............",
+          "options": null,
+          "prompt_text": "a private garden for 2_________ and for the wedding ceremony",
+          "question_id": "Q-VOL07-01-LS-002",
+          "question_number": 2,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "3............",
+          "options": null,
+          "prompt_text": "+ room arranged with 3_________ tables",
+          "question_id": "Q-VOL07-01-LS-003",
+          "question_number": 3,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "4............",
+          "options": null,
+          "prompt_text": "+ table 4_________ included",
+          "question_id": "Q-VOL07-01-LS-004",
+          "question_number": 4,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "5............",
+          "options": null,
+          "prompt_text": "+ personalised printed 5_________",
+          "question_id": "Q-VOL07-01-LS-005",
+          "question_number": 5,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "6............",
+          "options": null,
+          "prompt_text": "a late-evening buffet with a choice of 6_________ and hot drinks",
+          "question_id": "Q-VOL07-01-LS-006",
+          "question_number": 6,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "7............",
+          "options": null,
+          "prompt_text": "Total cost of package: £ 7_________",
+          "question_id": "Q-VOL07-01-LS-007",
+          "question_number": 7,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "8............",
+          "options": null,
+          "prompt_text": "Can also recommend a 8_________ supplier (new company)",
+          "question_id": "Q-VOL07-01-LS-008",
+          "question_number": 8,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "9............",
+          "options": null,
+          "prompt_text": "Wedding coordinator Sarah 9_________",
+          "question_id": "Q-VOL07-01-LS-009",
+          "question_number": 9,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        },
+        {
+          "blank_target": "10............",
+          "options": null,
+          "prompt_text": "Date arranged for visit: 10_________ at 11.30 a.m",
+          "question_id": "Q-VOL07-01-LS-010",
+          "question_number": 10,
+          "question_type": "note-completion",
+          "word_limit": "ONE WORD AND/OR A NUMBER",
+          "word_limit_rule": "one_word_and_or_a_number"
+        }
+      ],
+      "section_id": "SEC-VOL07-01-LS01",
+      "section_number": 1,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 1 Section 1"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 16,
+          "group_id": "QG-VOL07-01-LS-G02",
+          "instruction_text": "Questions 11–16 What information does the tour guide give about each of the following products? Choose SIX correct letters, A-l, next to questions 11-16.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "A",
+              "text": "pure"
+            },
+            {
+              "label": "B",
+              "text": "expensive"
+            },
+            {
+              "label": "C",
+              "text": "perfumed"
+            },
+            {
+              "label": "D",
+              "text": "best value for money"
+            },
+            {
+              "label": "E",
+              "text": "imported"
+            },
+            {
+              "label": "F",
+              "text": "made in the village"
+            },
+            {
+              "label": "G",
+              "text": "popular overseas"
+            },
+            {
+              "label": "H",
+              "text": "prize-winning"
+            },
+            {
+              "label": "I",
+              "text": "coloured"
+            }
+          ],
+          "start_question_number": 11,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 20,
+          "group_id": "QG-VOL07-01-LS-G03",
+          "instruction_text": "Questions 17–20 Label the map below. Choose the correct letter, A-H, next to the questions",
+          "question_type": "diagram-label-completion",
+          "shared_options": null,
+          "start_question_number": 17,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "11............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "hand cream 11_________",
+          "question_id": "Q-VOL07-01-LS-011",
+          "question_number": 11,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "12............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "jam 12_________",
+          "question_id": "Q-VOL07-01-LS-012",
+          "question_number": 12,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "13............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "soaps 13_________",
+          "question_id": "Q-VOL07-01-LS-013",
+          "question_number": 13,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "14............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "candles 14_________",
+          "question_id": "Q-VOL07-01-LS-014",
+          "question_number": 14,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "15............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "ice cream 15_________",
+          "question_id": "Q-VOL07-01-LS-015",
+          "question_number": 15,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "16............",
+          "options": {
+            "A": "pure",
+            "B": "expensive",
+            "C": "perfumed",
+            "D": "best value for money",
+            "E": "imported",
+            "F": "made in the village",
+            "G": "popular overseas",
+            "H": "prize-winning",
+            "I": "coloured"
+          },
+          "prompt_text": "shampoo 16_________",
+          "question_id": "Q-VOL07-01-LS-016",
+          "question_number": 16,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "17............",
+          "options": null,
+          "prompt_text": "17 Wood",
+          "question_id": "Q-VOL07-01-LS-017",
+          "question_number": 17,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "18............",
+          "options": null,
+          "prompt_text": "18 China",
+          "question_id": "Q-VOL07-01-LS-018",
+          "question_number": 18,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "19............",
+          "options": null,
+          "prompt_text": "19 Wool",
+          "question_id": "Q-VOL07-01-LS-019",
+          "question_number": 19,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "20............",
+          "options": null,
+          "prompt_text": "20 Drinks",
+          "question_id": "Q-VOL07-01-LS-020",
+          "question_number": 20,
+          "question_type": "diagram-label-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-01-LS02",
+      "section_number": 2,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 1 Section 2"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 25,
+          "group_id": "QG-VOL07-01-LS-G04",
+          "instruction_text": "Questions 21–25 Choose the correct answer.",
+          "question_type": "multiple-choice-single",
+          "shared_options": null,
+          "start_question_number": 21,
+          "word_limit_rule": null
+        },
+        {
+          "end_question_number": 30,
+          "group_id": "QG-VOL07-01-LS-G05",
+          "instruction_text": "Questions 26–30 Which section will each of the following group members write up? Choose FIVE correct letters, A-G, next to questions 26-30.",
+          "question_type": "matching-features",
+          "shared_options": [
+            {
+              "label": "E",
+              "text": "Literature review"
+            },
+            {
+              "label": "F",
+              "text": "Methodology"
+            },
+            {
+              "label": "G",
+              "text": "Results"
+            }
+          ],
+          "start_question_number": 26,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": null,
+          "options": {
+            "A": "finished planting the experiment.",
+            "B": "taken an extended break.",
+            "C": "spent a lot of time in the laboratory."
+          },
+          "prompt_text": "21 Jen states that Irene has recently",
+          "question_id": "Q-VOL07-01-LS-021",
+          "question_number": 21,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "He is grateful for her contribution.",
+            "B": "He thinks she is stylish.",
+            "C": "He resents her avoiding lab work."
+          },
+          "prompt_text": "22 What is Bill's attitude toward Kim?",
+          "question_id": "Q-VOL07-01-LS-022",
+          "question_number": 22,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "would be easier for boys good at maths.",
+            "B": "would fail without Kim and Irene's input.",
+            "C": "is almost done because Kim has finished the data analysis."
+          },
+          "prompt_text": "23 Jen believes that their project",
+          "question_id": "Q-VOL07-01-LS-023",
+          "question_number": 23,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "she is always late with her work.",
+            "B": "she fails to keep in touch enough.",
+            "C": "she thinks the project is an easy grade."
+          },
+          "prompt_text": "24 Bill and Jen are irritated with Linda because",
+          "question_id": "Q-VOL07-01-LS-024",
+          "question_number": 24,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": null,
+          "options": {
+            "A": "is popular with everyone on the team.",
+            "B": "always reads all of her assignments.",
+            "C": "enjoys talking to Professor Cooper."
+          },
+          "prompt_text": "25 Jen was asked to join the team because she",
+          "question_id": "Q-VOL07-01-LS-025",
+          "question_number": 25,
+          "question_type": "multiple-choice-single",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "26............",
+          "options": {
+            "E": "Literature review",
+            "F": "Methodology",
+            "G": "Results"
+          },
+          "prompt_text": "Irene 26_________",
+          "question_id": "Q-VOL07-01-LS-026",
+          "question_number": 26,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "27............",
+          "options": {
+            "E": "Literature review",
+            "F": "Methodology",
+            "G": "Results"
+          },
+          "prompt_text": "Kim 27_________",
+          "question_id": "Q-VOL07-01-LS-027",
+          "question_number": 27,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "28............",
+          "options": {
+            "E": "Literature review",
+            "F": "Methodology",
+            "G": "Results"
+          },
+          "prompt_text": "Jen 28_________",
+          "question_id": "Q-VOL07-01-LS-028",
+          "question_number": 28,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "29............",
+          "options": {
+            "E": "Literature review",
+            "F": "Methodology",
+            "G": "Results"
+          },
+          "prompt_text": "Bill 29_________",
+          "question_id": "Q-VOL07-01-LS-029",
+          "question_number": 29,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "30............",
+          "options": {
+            "E": "Literature review",
+            "F": "Methodology",
+            "G": "Results"
+          },
+          "prompt_text": "Linda 30_________",
+          "question_id": "Q-VOL07-01-LS-030",
+          "question_number": 30,
+          "question_type": "matching-features",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-01-LS03",
+      "section_number": 3,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 1 Section 3"
+    },
+    {
+      "audio_asset_id": null,
+      "audio_status": "no_audio_reference",
+      "question_groups": [
+        {
+          "end_question_number": 40,
+          "group_id": "QG-VOL07-01-LS-G06",
+          "instruction_text": "Questions 31–40 Complete the notes below. Write NO MORE THAN TWO WORDS for each answer.",
+          "question_type": "note-completion",
+          "shared_options": null,
+          "start_question_number": 31,
+          "word_limit_rule": null
+        }
+      ],
+      "questions": [
+        {
+          "blank_target": "_________",
+          "options": null,
+          "prompt_text": "31 _________ transport was used for 60% of journeys  Buses:",
+          "question_id": "Q-VOL07-01-LS-031",
+          "question_number": 31,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "32............",
+          "options": null,
+          "prompt_text": "Problems – crowded and 32_________",
+          "question_id": "Q-VOL07-01-LS-032",
+          "question_number": 32,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "33............",
+          "options": null,
+          "prompt_text": " Cars were associated with 33_________",
+          "question_id": "Q-VOL07-01-LS-033",
+          "question_number": 33,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "34............",
+          "options": null,
+          "prompt_text": "iv. high 34_________ on cars",
+          "question_id": "Q-VOL07-01-LS-034",
+          "question_number": 34,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "35............",
+          "options": null,
+          "prompt_text": " Result of pressure form motorists – new 35_________ in Australia in 1949",
+          "question_id": "Q-VOL07-01-LS-035",
+          "question_number": 35,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "36............",
+          "options": null,
+          "prompt_text": " Main streets were congested and 36_________ (and usually straight)",
+          "question_id": "Q-VOL07-01-LS-036",
+          "question_number": 36,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "37............",
+          "options": null,
+          "prompt_text": " Roads had more 37_________",
+          "question_id": "Q-VOL07-01-LS-037",
+          "question_number": 37,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "38............",
+          "options": null,
+          "prompt_text": " Car use affected the 38_________ between people",
+          "question_id": "Q-VOL07-01-LS-038",
+          "question_number": 38,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "39............",
+          "options": null,
+          "prompt_text": " New types of 39_________ were designed to attract motorists",
+          "question_id": "Q-VOL07-01-LS-039",
+          "question_number": 39,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        },
+        {
+          "blank_target": "40............",
+          "options": null,
+          "prompt_text": " Less business in town centres because of introduction of 40_________",
+          "question_id": "Q-VOL07-01-LS-040",
+          "question_number": 40,
+          "question_type": "note-completion",
+          "word_limit": null,
+          "word_limit_rule": null
+        }
+      ],
+      "section_id": "SEC-VOL07-01-LS04",
+      "section_number": 4,
+      "section_practice_mode": "structurally_parsed_questions_only",
+      "section_readiness": "STRUCTURALLY_PARSED",
+      "title": "VOL 7 Test 1 Section 4"
+    }
+  ],
+  "test_id": "TEST-IELTS-VOL07-01-LIS",
+  "test_number": 1,
+  "title": "IELTS VOL 7 Listening Test 1",
+  "track": "academic",
+  "volume": "VOL 7"
+}

@@ -1,0 +1,2027 @@
+{
+  "answer_key": {
+    "file_path": "library/private/knowledge/vocabulary/unit_keys/ECI-ADV/ECI-ADV-U038.json",
+    "status": "extracted_authoritative_key",
+    "verification_status": "authoritative_textbook_key"
+  },
+  "audio_required": false,
+  "book_section": "Topics: the modern world",
+  "collocations": [
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-001",
+      "collocation_type": "verb + noun",
+      "expression": "adjourn a trial",
+      "grammar_pattern": "v + np",
+      "headword": "adjourn",
+      "index_pdf_page": 164,
+      "normalized_expression": "adjourn a trial",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-002",
+      "collocation_type": "verb + noun",
+      "expression": "deny all knowledge",
+      "grammar_pattern": "v + np",
+      "headword": "all",
+      "index_pdf_page": 164,
+      "normalized_expression": "deny all knowledge",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-003",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "appear in court",
+      "grammar_pattern": "v + prep + np",
+      "headword": "appear",
+      "index_pdf_page": 164,
+      "normalized_expression": "appear in court",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "in favour of Mr Hanry and awarded damages^5   not appear in court but later said that she felt"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] rising very fast ordered the organisation or person who"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-004",
+      "collocation_type": "verb + noun",
+      "expression": "award damages",
+      "grammar_pattern": "v + np",
+      "headword": "award",
+      "index_pdf_page": 165,
+      "normalized_expression": "award damages",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "in favour of Mr Hanry and awarded damages^5   not appear in court but later said that she felt"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^5] rising very fast ordered the organisation or person who"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-005",
+      "collocation_type": "verb + noun",
+      "expression": "be given a sentence",
+      "grammar_pattern": "v + np",
+      "headword": "be",
+      "index_pdf_page": 165,
+      "normalized_expression": "be given a sentence",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-006",
+      "collocation_type": "adjective + noun",
+      "expression": "good behaviour",
+      "grammar_pattern": "adj + n",
+      "headword": "behaviour",
+      "index_pdf_page": 165,
+      "normalized_expression": "good behaviour",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "sentences^1 even for committing   early for good behaviour is a"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] a sentence to be served in a prison or similar was suspended till a later time or date"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-007",
+      "collocation_type": "prepositional phrase",
+      "expression": "beyond reasonable doubt",
+      "grammar_pattern": "prep + np",
+      "headword": "beyond",
+      "index_pdf_page": 166,
+      "normalized_expression": "beyond reasonable doubt",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-008",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "bring to justice",
+      "grammar_pattern": "v + prep + np",
+      "headword": "bring",
+      "index_pdf_page": 166,
+      "normalized_expression": "bring to justice",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "serious miscarriages of justice^3   criminals were brought to justice."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] situation where innocent people are found guilty verdict which all the decision makers agree to"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-009",
+      "collocation_type": "verb + noun",
+      "expression": "dismiss a case",
+      "grammar_pattern": "v + np",
+      "headword": "case",
+      "index_pdf_page": 166,
+      "normalized_expression": "dismiss a case",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-010",
+      "collocation_type": "noun + verb",
+      "expression": "trumped-up charges",
+      "grammar_pattern": "n + v",
+      "headword": "channel",
+      "index_pdf_page": 167,
+      "normalized_expression": "trumped-up charges",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "trumped-up charges^4.   stand trial."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] invented and false accusations decide that the case is not worth considering"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-011",
+      "collocation_type": "noun + noun / compound",
+      "expression": "extenuating circumstances",
+      "grammar_pattern": "n + n",
+      "headword": "circumstances",
+      "index_pdf_page": 167,
+      "normalized_expression": "extenuating circumstances",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "to realise how damaging this is.   extenuating circumstances^6 –"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^6] circumstances that lessen the blame, also disagreed with the verdict and tried to change it"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-012",
+      "collocation_type": "noun + noun / compound",
+      "expression": "mitigating circumstances",
+      "grammar_pattern": "n + n",
+      "headword": "circumstances",
+      "index_pdf_page": 167,
+      "normalized_expression": "mitigating circumstances",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "institution mitigating circumstances"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-013",
+      "collocation_type": "verb + noun",
+      "expression": "commit a minor offence",
+      "grammar_pattern": "v + np",
+      "headword": "commit",
+      "index_pdf_page": 168,
+      "normalized_expression": "commit a minor offence",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-014",
+      "collocation_type": "collocational phrase",
+      "expression": "contest a verdict",
+      "grammar_pattern": "multiword phrase",
+      "headword": "contest",
+      "index_pdf_page": 168,
+      "normalized_expression": "contest a verdict",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-015",
+      "collocation_type": "collocational phrase",
+      "expression": "soaring crime rates",
+      "grammar_pattern": "multiword phrase",
+      "headword": "crime",
+      "index_pdf_page": 168,
+      "normalized_expression": "soaring crime rates",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-016",
+      "collocation_type": "noun + verb",
+      "expression": "custodial sentence",
+      "grammar_pattern": "n + v",
+      "headword": "custodial",
+      "index_pdf_page": 169,
+      "normalized_expression": "custodial sentence",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "always seem to receive custodial   sentence."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-017",
+      "collocation_type": "collocational phrase",
+      "expression": "remand in custody",
+      "grammar_pattern": "multiword phrase",
+      "headword": "custodial",
+      "index_pdf_page": 169,
+      "normalized_expression": "remand in custody",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "remanded in custody^2."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^2] serve the full amount of time send to prison until the trial begins or continues"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-018",
+      "collocation_type": "verb + noun",
+      "expression": "escape punishment",
+      "grammar_pattern": "v + np",
+      "headword": "escape",
+      "index_pdf_page": 171,
+      "normalized_expression": "escape punishment",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-019",
+      "collocation_type": "verb + noun",
+      "expression": "give evidence",
+      "grammar_pattern": "v + np",
+      "headword": "evidence",
+      "index_pdf_page": 171,
+      "normalized_expression": "give evidence",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "A key witness gave evidence today in the   In a unanimous verdict^3 today in Raylton"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] situation where innocent people are found guilty verdict which all the decision makers agree to"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-020",
+      "collocation_type": "adjective + noun",
+      "expression": "unreliable evidence",
+      "grammar_pattern": "adj + n",
+      "headword": "evidence",
+      "index_pdf_page": 171,
+      "normalized_expression": "unreliable evidence",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "basis of unreliable evidence or   childhood, or they’re not fit to"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-021",
+      "collocation_type": "verb + adjective",
+      "expression": "face trial",
+      "grammar_pattern": "v + adj",
+      "headword": "face",
+      "index_pdf_page": 172,
+      "normalized_expression": "face trial",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "No one should face trial on the   that someone had a deprived"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-022",
+      "collocation_type": "noun + noun / compound",
+      "expression": "mitigating factor",
+      "grammar_pattern": "n + n",
+      "headword": "factor",
+      "index_pdf_page": 172,
+      "normalized_expression": "mitigating factor",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-023",
+      "collocation_type": "verb + adjective",
+      "expression": "find guilty",
+      "grammar_pattern": "v + adj",
+      "headword": "find",
+      "index_pdf_page": 172,
+      "normalized_expression": "find guilty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "why financial criminals in the   put on trial and is found guilty"
+        },
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "to have seen the accused leaving Ms Bartram’s   found not guilty of murder."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A",
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-024",
+      "collocation_type": "verb + noun",
+      "expression": "find not guilty",
+      "grammar_pattern": "v + np",
+      "headword": "find",
+      "index_pdf_page": 172,
+      "normalized_expression": "find not guilty",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "to have seen the accused leaving Ms Bartram’s   found not guilty of murder."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-025",
+      "collocation_type": "collocational phrase",
+      "expression": "justice is served",
+      "grammar_pattern": "multiword phrase",
+      "headword": "justice",
+      "index_pdf_page": 177,
+      "normalized_expression": "justice is served",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-026",
+      "collocation_type": "noun + of + noun",
+      "expression": "miscarriage of justice",
+      "grammar_pattern": "n + of + n",
+      "headword": "justice",
+      "index_pdf_page": 177,
+      "normalized_expression": "miscarriage of justice",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "serious miscarriages of justice^3   criminals were brought to justice."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] situation where innocent people are found guilty verdict which all the decision makers agree to"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-027",
+      "collocation_type": "collocational phrase",
+      "expression": "overturn a verdict",
+      "grammar_pattern": "multiword phrase",
+      "headword": "overturn",
+      "index_pdf_page": 180,
+      "normalized_expression": "overturn a verdict",
+      "original_examples": [],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-028",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "put on trial",
+      "grammar_pattern": "v + prep + np",
+      "headword": "put on",
+      "index_pdf_page": 182,
+      "normalized_expression": "put on trial",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "why financial criminals in the   put on trial and is found guilty"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-029",
+      "collocation_type": "verb + preposition + noun",
+      "expression": "serve out a sentence",
+      "grammar_pattern": "v + prep + np",
+      "headword": "sentence",
+      "index_pdf_page": 184,
+      "normalized_expression": "serve out a sentence",
+      "original_examples": [
+        {
+          "exercise_id": "EX-ECI-ADV-U038-38.2",
+          "origin": "original_textbook_exercise",
+          "physical_page": 85,
+          "printed_page": 81,
+          "text": "4 If you serve out a sentence, you are released from prison early / kept in prison for the full amount of time / kept in prison for life."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-030",
+      "collocation_type": "verb + adjective",
+      "expression": "stand trial",
+      "grammar_pattern": "v + adj",
+      "headword": "stand",
+      "index_pdf_page": 186,
+      "normalized_expression": "stand trial",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "trumped-up charges^4.   stand trial."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^4] invented and false accusations decide that the case is not worth considering"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-031",
+      "collocation_type": "adjective + noun",
+      "expression": "unanimous verdict",
+      "grammar_pattern": "adj + n",
+      "headword": "unanimous",
+      "index_pdf_page": 189,
+      "normalized_expression": "unanimous verdict",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "A key witness gave evidence today in the   In a unanimous verdict^3 today in Raylton"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^3] situation where innocent people are found guilty verdict which all the decision makers agree to"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-032",
+      "collocation_type": "noun + verb",
+      "expression": "unreliable witness",
+      "grammar_pattern": "n + v",
+      "headword": "unreliable",
+      "index_pdf_page": 189,
+      "normalized_expression": "unreliable witness",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "unreliable witness."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "book_index",
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-033",
+      "collocation_type": "adjective + noun",
+      "expression": "minor offences",
+      "grammar_pattern": "adj + n",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "minor offences",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "A",
+          "text": "minor offences.   complete nonsense."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "A"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-034",
+      "collocation_type": "collocational phrase",
+      "expression": "The trial was adjourned",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "the trial was adjourned",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "The trial was adjourned^1 until March   the prosecution had failed to prove beyond"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [
+        "[^1] a sentence to be served in a prison or similar was suspended till a later time or date"
+      ],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-035",
+      "collocation_type": "collocational phrase",
+      "expression": "denied all knowledge",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "denied all knowledge",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "Mr Hanry had denied all knowledge of the   Mary Jones was released this morning aft er her"
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    },
+    {
+      "anti_collocations": [],
+      "collocation_id": "COL-ECI-ADV-U038-036",
+      "collocation_type": "collocational phrase",
+      "expression": "justice had been served",
+      "grammar_pattern": "multiword phrase",
+      "headword": "",
+      "index_pdf_page": null,
+      "normalized_expression": "justice had been served",
+      "original_examples": [
+        {
+          "origin": "original_textbook_theory",
+          "physical_page": 84,
+          "printed_page": 80,
+          "section_id": "B",
+          "text": "to him.   justice had been served."
+        }
+      ],
+      "physical_page": 84,
+      "printed_page": 80,
+      "provenance_tags": [
+        "theory_bold"
+      ],
+      "register": null,
+      "register_tags": [],
+      "semantic_distinctions": [],
+      "source_id": "ECI-ADV",
+      "theory_sections": [
+        "B"
+      ],
+      "topics": [
+        "crime_and_law"
+      ],
+      "unit_key": "ECI-ADV-U038",
+      "unit_number": 38,
+      "usage_conditions": []
+    }
+  ],
+  "exercises": [
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U038-38.1",
+        "exercise_number": "38.1",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U038-001",
+          "COL-ECI-ADV-U038-009",
+          "COL-ECI-ADV-U038-014",
+          "COL-ECI-ADV-U038-015",
+          "COL-ECI-ADV-U038-018",
+          "COL-ECI-ADV-U038-020",
+          "COL-ECI-ADV-U038-034",
+          "COL-ECI-ADV-U038-035"
+        ],
+        "required_expressions": [
+          "adjourn a trial",
+          "dismiss a case",
+          "contest a verdict",
+          "soaring crime rates",
+          "escape punishment",
+          "unreliable evidence",
+          "The trial was adjourned",
+          "denied all knowledge"
+        ],
+        "required_target_count": 8,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U038-001",
+            "evidence_source": "answer_key",
+            "expression": "adjourn a trial",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-009",
+            "evidence_source": "answer_key",
+            "expression": "dismiss a case",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-014",
+            "evidence_source": "answer_key",
+            "expression": "contest a verdict",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-015",
+            "evidence_source": "answer_key",
+            "expression": "soaring crime rates",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-018",
+            "evidence_source": "answer_key",
+            "expression": "escape punishment",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-020",
+            "evidence_source": "answer_key",
+            "expression": "unreliable evidence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-034",
+            "evidence_source": "answer_key",
+            "expression": "The trial was adjourned",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-035",
+            "evidence_source": "answer_key",
+            "expression": "denied all knowledge",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U038"
+      },
+      "annotated_content": "1 _An_ _increasing_ _number_ _of_ _crimes_ _per_ _head_ _of_ _the_ _population_ have been recorded in the last\n12 months.\n2 Why should young criminals _get_ _away_ _without_ _being_ _punished_ for crimes just because of\ntheir age?\n3 The lawyers _disagreed_ _with_ _the_ _court’s_ _decision_.\n4 The judge _threw_ _out_ the case because he felt the evidence was _not_ _strong_ _enough_.\n5 John Jones _said_ _he_ _didn’t_ _know_ _anything_ _about_ the robbery.\n6 The judge _said_ _that_ the trial _would_ _now_ _take_ _place_ next month.",
+      "content": "1 An increasing number of crimes per head of the population have been recorded in the last\n12 months.\n2 Why should young criminals get away without being punished for crimes just because of\ntheir age?\n3 The lawyers disagreed with the court’s decision.\n4 The judge threw out the case because he felt the evidence was not strong enough.\n5 John Jones said he didn’t know anything about the robbery.\n6 The judge said that the trial would now take place next month.",
+      "exercise_id": "EX-ECI-ADV-U038-38.1",
+      "exercise_number": "38.1",
+      "hidden_key": true,
+      "instructions": "Rewrite the underlined part of each of these extracts from conversations to make them sound more like extracts from newspaper reports.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [
+        "An",
+        "increasing",
+        "number",
+        "of",
+        "crimes",
+        "per",
+        "head",
+        "of",
+        "the",
+        "population",
+        "get",
+        "away",
+        "without",
+        "being",
+        "punished",
+        "disagreed",
+        "with",
+        "the",
+        "court’s",
+        "decision",
+        "threw",
+        "out",
+        "not",
+        "strong",
+        "enough",
+        "said",
+        "he",
+        "didn’t",
+        "know",
+        "anything",
+        "about",
+        "said",
+        "that",
+        "would",
+        "now",
+        "take",
+        "place"
+      ],
+      "unit_key": "ECI-ADV-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U038-38.2",
+        "exercise_number": "38.2",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U038-006",
+          "COL-ECI-ADV-U038-016",
+          "COL-ECI-ADV-U038-017",
+          "COL-ECI-ADV-U038-029"
+        ],
+        "required_expressions": [
+          "good behaviour",
+          "custodial sentence",
+          "remand in custody",
+          "serve out a sentence"
+        ],
+        "required_target_count": 4,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U038-006",
+            "evidence_source": "prompt",
+            "expression": "good behaviour",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-016",
+            "evidence_source": "prompt",
+            "expression": "custodial sentence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-017",
+            "evidence_source": "prompt",
+            "expression": "remand in custody",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-029",
+            "evidence_source": "prompt",
+            "expression": "serve out a sentence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U038"
+      },
+      "annotated_content": "1 Someone might get out of prison early for soaring / extenuating / good behaviour.\n2 If you get a custodial sentence, you go to prison / only serve the sentence if you commit another\ncrime / have to do some community service.\n3 If you are remanded in custody, you are allowed to go home / obliged to pay some money /\nkept in prison.\n4 If you serve out a sentence, you are released from prison early / kept in prison for the full\namount of time / kept in prison for life.\n5 If charges are trumped up, they are accurate / invented / exaggerated.",
+      "content": "1 Someone might get out of prison early for soaring / extenuating / good behaviour.\n2 If you get a custodial sentence, you go to prison / only serve the sentence if you commit another\ncrime / have to do some community service.\n3 If you are remanded in custody, you are allowed to go home / obliged to pay some money /\nkept in prison.\n4 If you serve out a sentence, you are released from prison early / kept in prison for the full\namount of time / kept in prison for life.\n5 If charges are trumped up, they are accurate / invented / exaggerated.",
+      "exercise_id": "EX-ECI-ADV-U038-38.2",
+      "exercise_number": "38.2",
+      "hidden_key": true,
+      "instructions": "Choose the correct collocation.",
+      "italic_spans": [
+        "soaring",
+        "extenuating",
+        "good",
+        "go to",
+        "prison",
+        "only serve the sentence if you commit another",
+        "crime",
+        "have to do some community service",
+        "allowed to go home",
+        "obliged to pay some money",
+        "kept in prison",
+        "released from prison early",
+        "kept in prison for the full",
+        "amount of time",
+        "kept in prison for life",
+        "accurate",
+        "invented",
+        "exaggerated"
+      ],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U038-38.3",
+        "exercise_number": "38.3",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U038-003",
+          "COL-ECI-ADV-U038-007",
+          "COL-ECI-ADV-U038-008",
+          "COL-ECI-ADV-U038-017",
+          "COL-ECI-ADV-U038-028"
+        ],
+        "required_expressions": [
+          "appear in court",
+          "beyond reasonable doubt",
+          "bring to justice",
+          "remand in custody",
+          "put on trial"
+        ],
+        "required_target_count": 5,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U038-003",
+            "evidence_source": "answer_key",
+            "expression": "appear in court",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-007",
+            "evidence_source": "answer_key",
+            "expression": "beyond reasonable doubt",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-008",
+            "evidence_source": "answer_key",
+            "expression": "bring to justice",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-017",
+            "evidence_source": "answer_key",
+            "expression": "remand in custody",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-028",
+            "evidence_source": "answer_key",
+            "expression": "put on trial",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U038"
+      },
+      "annotated_content": "1 He was put in trial for murder.\n2 He was later remanded on custody.\n3 The witness appeared on court for the first time today.\n4 The murderer was soon brought into justice.\n5 The case against Mr Sharp was proved over reasonable doubt.",
+      "content": "1 He was put in trial for murder.\n2 He was later remanded on custody.\n3 The witness appeared on court for the first time today.\n4 The murderer was soon brought into justice.\n5 The case against Mr Sharp was proved over reasonable doubt.",
+      "exercise_id": "EX-ECI-ADV-U038-38.3",
+      "exercise_number": "38.3",
+      "hidden_key": true,
+      "instructions": "Correct the mistakes with prepositions in the collocations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U038-38.4",
+        "exercise_number": "38.4",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U038-001",
+          "COL-ECI-ADV-U038-003",
+          "COL-ECI-ADV-U038-004",
+          "COL-ECI-ADV-U038-011",
+          "COL-ECI-ADV-U038-023",
+          "COL-ECI-ADV-U038-025",
+          "COL-ECI-ADV-U038-026",
+          "COL-ECI-ADV-U038-031",
+          "COL-ECI-ADV-U038-033",
+          "COL-ECI-ADV-U038-034",
+          "COL-ECI-ADV-U038-035",
+          "COL-ECI-ADV-U038-036"
+        ],
+        "required_expressions": [
+          "adjourn a trial",
+          "appear in court",
+          "award damages",
+          "extenuating circumstances",
+          "find guilty",
+          "justice is served",
+          "miscarriage of justice",
+          "unanimous verdict",
+          "minor offences",
+          "The trial was adjourned",
+          "denied all knowledge",
+          "justice had been served"
+        ],
+        "required_target_count": 12,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U038-001",
+            "evidence_source": "answer_key",
+            "expression": "adjourn a trial",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-003",
+            "evidence_source": "answer_key",
+            "expression": "appear in court",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-004",
+            "evidence_source": "answer_key",
+            "expression": "award damages",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-011",
+            "evidence_source": "answer_key",
+            "expression": "extenuating circumstances",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-023",
+            "evidence_source": "prompt",
+            "expression": "find guilty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-025",
+            "evidence_source": "answer_key",
+            "expression": "justice is served",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-026",
+            "evidence_source": "answer_key",
+            "expression": "miscarriage of justice",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-031",
+            "evidence_source": "answer_key",
+            "expression": "unanimous verdict",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-033",
+            "evidence_source": "answer_key",
+            "expression": "minor offences",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-034",
+            "evidence_source": "answer_key",
+            "expression": "The trial was adjourned",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-035",
+            "evidence_source": "answer_key",
+            "expression": "denied all knowledge",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-036",
+            "evidence_source": "answer_key",
+            "expression": "justice had been served",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U038"
+      },
+      "annotated_content": "1 Unfortunately, there have been a number of   of justice recently.\n2 The lawyer claimed that there were some   circumstances.\n3 This is the sixth time the accused has   in court.\n4 The jury was quick to reach a   verdict, finding the accused guilty.\n5 The accused   all knowledge of the crime, but no one believed her.\n6 Charles Weiss was   damages for the injury he had suffered.\n7 The newspaper said   had been served by the conviction of Joe Lee.\n8 The trial has been   until next week.\n9 He has been in court on several previous occasions but only for committing\noffences.",
+      "content": "1 Unfortunately, there have been a number of   of justice recently.\n2 The lawyer claimed that there were some   circumstances.\n3 This is the sixth time the accused has   in court.\n4 The jury was quick to reach a   verdict, finding the accused guilty.\n5 The accused   all knowledge of the crime, but no one believed her.\n6 Charles Weiss was   damages for the injury he had suffered.\n7 The newspaper said   had been served by the conviction of Joe Lee.\n8 The trial has been   until next week.\n9 He has been in court on several previous occasions but only for committing\noffences.",
+      "exercise_id": "EX-ECI-ADV-U038-38.4",
+      "exercise_number": "38.4",
+      "hidden_key": true,
+      "instructions": "Complete each sentence using a word from the opposite page.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U038"
+    },
+    {
+      "alignment": {
+        "alignment_status": "aligned_unit_targets",
+        "exercise_id": "EX-ECI-ADV-U038-38.5",
+        "exercise_number": "38.5",
+        "flag_reasons": [],
+        "flagged_for_alignment_review": false,
+        "physical_page": 85,
+        "prerequisite_confidence": "high",
+        "printed_page": 81,
+        "referenced_theory_sections": [],
+        "required_collocation_ids": [
+          "COL-ECI-ADV-U038-005",
+          "COL-ECI-ADV-U038-014",
+          "COL-ECI-ADV-U038-019",
+          "COL-ECI-ADV-U038-020",
+          "COL-ECI-ADV-U038-021",
+          "COL-ECI-ADV-U038-023",
+          "COL-ECI-ADV-U038-024",
+          "COL-ECI-ADV-U038-027",
+          "COL-ECI-ADV-U038-030",
+          "COL-ECI-ADV-U038-032"
+        ],
+        "required_expressions": [
+          "be given a sentence",
+          "contest a verdict",
+          "give evidence",
+          "unreliable evidence",
+          "face trial",
+          "find guilty",
+          "find not guilty",
+          "overturn a verdict",
+          "stand trial",
+          "unreliable witness"
+        ],
+        "required_target_count": 10,
+        "required_targets": [
+          {
+            "collocation_id": "COL-ECI-ADV-U038-005",
+            "evidence_source": "answer_key",
+            "expression": "be given a sentence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-014",
+            "evidence_source": "answer_key",
+            "expression": "contest a verdict",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-019",
+            "evidence_source": "answer_key",
+            "expression": "give evidence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-020",
+            "evidence_source": "answer_key",
+            "expression": "unreliable evidence",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-021",
+            "evidence_source": "answer_key",
+            "expression": "face trial",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-023",
+            "evidence_source": "answer_key",
+            "expression": "find guilty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-024",
+            "evidence_source": "answer_key",
+            "expression": "find not guilty",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-027",
+            "evidence_source": "answer_key",
+            "expression": "overturn a verdict",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": []
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-030",
+            "evidence_source": "answer_key",
+            "expression": "stand trial",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "A"
+            ]
+          },
+          {
+            "collocation_id": "COL-ECI-ADV-U038-032",
+            "evidence_source": "answer_key",
+            "expression": "unreliable witness",
+            "matches_referenced_section": true,
+            "taught_in_theory_sections": [
+              "B"
+            ]
+          }
+        ],
+        "source_id": "ECI-ADV",
+        "unit_key": "ECI-ADV-U038"
+      },
+      "annotated_content": "contest   face   evidence   evidence   guilty\nnot guilty   overturn   sentence   stand   witness\n1 find\n2 give\n3 trial\n4 unreliable\n5 verdict",
+      "content": "contest   face   evidence   evidence   guilty\nnot guilty   overturn   sentence   stand   witness\n1 find\n2 give\n3 trial\n4 unreliable\n5 verdict",
+      "exercise_id": "EX-ECI-ADV-U038-38.5",
+      "exercise_number": "38.5",
+      "hidden_key": true,
+      "instructions": "For each word, find two collocating words in the box. Then write sentences using each of the collocations.",
+      "italic_spans": [],
+      "origin_type": "original_textbook_exercise",
+      "physical_page": 85,
+      "printed_page": 81,
+      "source_id": "ECI-ADV",
+      "underlined_spans": [],
+      "unit_key": "ECI-ADV-U038"
+    }
+  ],
+  "integration": {
+    "independent_audit_status": "PENDING_A09_REVERIFICATION",
+    "integration_status": "INTEGRATED",
+    "processing_agent_readiness_claim": "LEARNING_READY",
+    "retrieval_restrictions": []
+  },
+  "language_functions": [],
+  "over_to_you": "",
+  "physical_pages": [
+    84,
+    85
+  ],
+  "printed_pages": [
+    80,
+    81
+  ],
+  "processing_version": "2.1.0-a03-r1",
+  "readiness_status": "LEARNING_READY",
+  "source_id": "ECI-ADV",
+  "source_sha256": "1162504a76346d5881745cc73ea992037c7c653a9614bfbd3cd6a40ead382773",
+  "theory": {
+    "footnotes": {
+      "1": "a sentence to be served in a prison or similar was suspended till a later time or date",
+      "2": "serve the full amount of time send to prison until the trial begins or continues",
+      "3": "situation where innocent people are found guilty verdict which all the decision makers agree to",
+      "4": "invented and false accusations decide that the case is not worth considering",
+      "5": "rising very fast ordered the organisation or person who",
+      "6": "circumstances that lessen the blame, also disagreed with the verdict and tried to change it"
+    },
+    "raw_text": "A  Expressing views about crime and punishment\nLook at these extracts from calls to a radio phone-in programme called Your Call to Jeremy,\nwhich on this occasion is about crime and punishment.\nHello, Jeremy. I want to know   My view is that if someone is\nwhy financial criminals in the   put on trial and is found guilty\nCity always seem to escape   and given a sentence, then they\npunishment while poor people   should have to serve out^2 their\nalways seem to receive custodial   sentence. Releasing someone\nsentences^1 even for committing   early for good behaviour is a\nminor offences.   complete nonsense.\nJeremy, I’d like to point out that   We’re facing soaring^5 crime rates\nthere have been a couple of   in this city and it’s about time the\nserious miscarriages of justice^3   criminals were brought to justice.\nrecently and people don’t seem   And I’m sick of hearing about\nto realise how damaging this is.   extenuating circumstances^6 –\nNo one should face trial on the   that someone had a deprived\nbasis of unreliable evidence or   childhood, or they’re not fit to\ntrumped-up charges^4.   stand trial. Rubbish!\ninstitution\nmitigating circumstances\n\nB  Courts and trials\nThese newspaper extracts contain typical collocations about courts and trials.\nA key witness gave evidence today in the   In a unanimous verdict^3 today in Raylton\nMisthorpe murder trial. The witness claimed   District Court, Clare Irene Wilson, 37, was\nto have seen the accused leaving Ms Bartram’s   found not guilty of murder. The judge said\nhouse. The trial was adjourned^1 until March   the prosecution had failed to prove beyond\n7th. The accused, 27-year-old Liam Grout, was   reasonable doubt that Ms Wilson was guilty.\nremanded in custody^2.\nMr Hanry had denied all knowledge of the   Mary Jones was released this morning aft er her\nalleged fraudulent business deal. His lawyers   lawyers successfully contested the verdict^6 which\nattempted to show that Derek Yardley was an   sentenced her to prison for three years. Th e\nunreliable witness. Despite suggestions that   judge, Mr James Egdon, overturned the verdict\nthe judge might dismiss the case^4, he found   in the Court of Appeal. Mary Jones herself did\nin favour of Mr Hanry and awarded damages^5   not appear in court but later said that she felt\nto him.   justice had been served.\nhas been responsible for causing injury or loss\nto pay money to the victim as compensation\n\nFootnotes:\n^1 a sentence to be served in a prison or similar was suspended till a later time or date\n^2 serve the full amount of time send to prison until the trial begins or continues\n^3 situation where innocent people are found guilty verdict which all the decision makers agree to\n^4 invented and false accusations decide that the case is not worth considering\n^5 rising very fast ordered the organisation or person who\n^6 circumstances that lessen the blame, also disagreed with the verdict and tried to change it",
+    "sections": [
+      {
+        "bold_spans": [
+          "put on trial",
+          "found guilty",
+          "escape",
+          "given a sentence",
+          "punishment",
+          "serve out",
+          "their",
+          "custodial",
+          "sentence",
+          "sentences",
+          "committing",
+          "good behaviour",
+          "minor offences",
+          "soaring",
+          "crime rates",
+          "miscarriages of justice",
+          "brought to justice",
+          "extenuating circumstances",
+          "face trial",
+          "unreliable evidence",
+          "trumped-up charges",
+          "stand trial",
+          "mitigating circumstances"
+        ],
+        "content": "Look at these extracts from calls to a radio phone-in programme called Your Call to Jeremy,\nwhich on this occasion is about crime and punishment.\nHello, Jeremy. I want to know   My view is that if someone is\nwhy financial criminals in the   put on trial and is found guilty\nCity always seem to escape   and given a sentence, then they\npunishment while poor people   should have to serve out^2 their\nalways seem to receive custodial   sentence. Releasing someone\nsentences^1 even for committing   early for good behaviour is a\nminor offences.   complete nonsense.\nJeremy, I’d like to point out that   We’re facing soaring^5 crime rates\nthere have been a couple of   in this city and it’s about time the\nserious miscarriages of justice^3   criminals were brought to justice.\nrecently and people don’t seem   And I’m sick of hearing about\nto realise how damaging this is.   extenuating circumstances^6 –\nNo one should face trial on the   that someone had a deprived\nbasis of unreliable evidence or   childhood, or they’re not fit to\ntrumped-up charges^4.   stand trial. Rubbish!\ninstitution\nmitigating circumstances",
+        "italic_spans": [
+          "Your Call to Jeremy"
+        ],
+        "section_id": "A",
+        "title": "Expressing views about crime and punishment"
+      },
+      {
+        "bold_spans": [
+          "gave evidence",
+          "unanimous verdict",
+          "found not guilty",
+          "The trial was adjourned",
+          "until",
+          "beyond",
+          "reasonable doubt",
+          "remanded in custody",
+          "denied all knowledge",
+          "contested the verdict",
+          "unreliable witness",
+          "overturned the verdict",
+          "dismiss the case",
+          "awarded damages",
+          "appear in court",
+          "justice had been served"
+        ],
+        "content": "These newspaper extracts contain typical collocations about courts and trials.\nA key witness gave evidence today in the   In a unanimous verdict^3 today in Raylton\nMisthorpe murder trial. The witness claimed   District Court, Clare Irene Wilson, 37, was\nto have seen the accused leaving Ms Bartram’s   found not guilty of murder. The judge said\nhouse. The trial was adjourned^1 until March   the prosecution had failed to prove beyond\n7th. The accused, 27-year-old Liam Grout, was   reasonable doubt that Ms Wilson was guilty.\nremanded in custody^2.\nMr Hanry had denied all knowledge of the   Mary Jones was released this morning aft er her\nalleged fraudulent business deal. His lawyers   lawyers successfully contested the verdict^6 which\nattempted to show that Derek Yardley was an   sentenced her to prison for three years. Th e\nunreliable witness. Despite suggestions that   judge, Mr James Egdon, overturned the verdict\nthe judge might dismiss the case^4, he found   in the Court of Appeal. Mary Jones herself did\nin favour of Mr Hanry and awarded damages^5   not appear in court but later said that she felt\nto him.   justice had been served.\nhas been responsible for causing injury or loss\nto pay money to the victim as compensation",
+        "italic_spans": [],
+        "section_id": "B",
+        "title": "Courts and trials"
+      }
+    ]
+  },
+  "theory_notes": {
+    "footnotes": {
+      "1": "a sentence to be served in a prison or similar was suspended till a later time or date",
+      "2": "serve the full amount of time send to prison until the trial begins or continues",
+      "3": "situation where innocent people are found guilty verdict which all the decision makers agree to",
+      "4": "invented and false accusations decide that the case is not worth considering",
+      "5": "rising very fast ordered the organisation or person who",
+      "6": "circumstances that lessen the blame, also disagreed with the verdict and tried to change it"
+    },
+    "not_warnings": [],
+    "special_boxes": []
+  },
+  "title": "Criminal justice",
+  "toc_examples": [
+    "custodial sentences",
+    "trumped-up charges",
+    "beyond"
+  ],
+  "topics": [
+    "crime_and_law"
+  ],
+  "unit_key": "ECI-ADV-U038",
+  "unit_number": 38
+}
