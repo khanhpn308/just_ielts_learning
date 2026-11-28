@@ -1,3 +1,2 @@
-# Speaking Part 3
-
-Add analytical discussion, comparisons, hypothetical reasoning and justification strategies as independent Markdown files with frontmatter.
+# Part 3 — gap
+No atomic Part 3 record here. Planned: analysis, comparison, hypotheticals, justification. Use [indexed sources](../../../indexes/principles_index.json); disclose gap.

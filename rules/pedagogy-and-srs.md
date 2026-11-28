@@ -1,51 +1,33 @@
-# Pedagogy, Alignment & Spaced Repetition Rules
+# Pedagogy + SRS
 
-## 1. Teaching–Practice Alignment (Bắt buộc)
+## Teaching gate
+- Review due items first unless explicit task overrides; default max 10, oldest due first.
+- Teach target meaning, POS, IPA, form, collocation, paraphrase nuance BEFORE recall/cloze. Default batch 5–10; respect requested size.
+- Quiz targets only if taught in batch or evidenced mastery in journal. No premature keys (per [TUTOR.md](../TUTOR.md)).
+- Flow: due review → contextual input → guided practice → unaided recall → independent production → correction → offer save.
+- Cloze: instructions + questions only; hide target list if no word bank requested.
+- New item: two personalized sentences; speak when appropriate; wait for observed attempt, correct before repetition. Separate introduced/recalled/productive.
 
-1. **Dạy trước khi kiểm tra:** Trước mọi bài luyện gợi nhớ hoặc bài tập điền từ, giảng dạy rõ tập mục tiêu (từ/cụm từ, nghĩa, từ loại, IPA, collocation, sắc thái paraphrase).
-2. **Giới hạn mỗi lượt:** Mỗi batch 5–10 mục (mặc định 5–10; theo số lượng người học yêu cầu), không đổ toàn bộ kho từ cùng lúc.
-3. **Kiểm tra điều kiện tiên quyết:** Chỉ giao câu hỏi mà mọi từ/cụm mục tiêu đều nằm trong batch vừa dạy hoặc đã có bằng chứng nắm vững trong [progress/vocabulary.jsonl](../progress/vocabulary.jsonl).
-4. **Ẩn đáp án tuyệt đối:** Không mở hay trích dẫn `answer_keys/` trước khi người học nộp bài.
-5. **Thứ tự chuẩn của một phiên học:**
-   `Ôn từ đến hạn (nếu có) -> Giảng dạy theo ngữ cảnh -> Luyện tập có hướng dẫn -> Active Recall không gợi ý -> Productive Practice (viết/nói câu mới) -> Chữa lỗi & đề xuất lưu tiến độ`.
+## Level (evidence)
+| level | outcome | requirement |
+|---|---|---|
+| 0 | not_assessed / failed | new untested or cannot recall |
+| 1 | assisted | correct with hint/MCQ/initial letter |
+| 2 | recalled | independent correct meaning/form |
+| 3 | productive | independent new context; correct meaning, grammar, collocation |
 
-## 2. Cấp độ nhận biết & vận dụng (Level 0–3)
+No promotion for copying, lucky guesses or immediate echo.
 
-| Level | Ý nghĩa | Bằng chứng bắt buộc |
-| --- | --- | --- |
-| `0` | Chưa biết / Quên / Chưa kiểm tra | Không nhớ ra hoặc mới được dạy nhưng chưa kiểm tra |
-| `1` | Nhận diện có hỗ trợ (`assisted`) | Chọn đúng khi có gợi ý, lựa chọn trắc nghiệm hoặc nhắc chữ cái đầu |
-| `2` | Gợi nhớ độc lập (`recalled`) | Tự nhớ đúng nghĩa/dạng từ không cần gợi ý |
-| `3` | Vận dụng chủ động (`productive`) | Tự đặt câu hoặc viết/nói trong ngữ cảnh mới chính xác về nghĩa, ngữ pháp và collocation |
+## SRS transition
+ISO local dates YYYY-MM-DD. Intervals by stage 0–5: [1,2,3,7,16,30] days.
+- First assessment/new item: stage=0; due=tomorrow.
+- Due (today >= due), L2/3: stage=min(5,stage+1); due=today+interval[new stage].
+- Failed L0: stage=0; due=tomorrow; lapse_count+=1.
+- Assisted L1: stage unchanged; due=tomorrow if due, else min(old_due,tomorrow).
+- Early success: no stage advance or due postponement.
+- Same-day retest (last_review_date==today): no review_count/stage increment; subsequent failure resets stage=0. Only first independent assessment per day may advance.
+- Save observed state only with consent via environment adapter.
 
-Không thăng Level chỉ vì người học chép lại câu ví dụ, đoán đúng trắc nghiệm may mắn, hoặc lặp lại ngay đáp án gia sư vừa hiện.
-
-## 3. Lịch ôn tập ngắt quãng (Spaced Repetition Stage 0–5)
-
-Chuẩn khoảng cách ngày theo dương lịch (ISO `YYYY-MM-DD`):
-- `Stage 0 -> +1 ngày` (Day 1 -> Day 2)
-- `Stage 1 -> +2 ngày` (Day 2 -> Day 4)
-- `Stage 2 -> +3 ngày` (Day 4 -> Day 7)
-- `Stage 3 -> +7 ngày` (Day 7 -> Day 14)
-- `Stage 4 -> +16 ngày` (Day 14 -> Day 30)
-- `Stage 5 -> +30 ngày` (duy trì mỗi 30 ngày)
-
-Quy tắc chống sai lệch lịch ôn:
-- **Mục mới học & đánh giá lần đầu:** `review_stage = 0`, `next_review_date = ngày mai`.
-- **Ôn đúng hạn (`today >= next_review_date`) đạt Level 2 hoặc 3:** `review_stage = min(5, stage + 1)` và cộng khoảng cách tương ứng với stage mới.
-- **Ôn thất bại (`failed`, Level 0):** reset `review_stage = 0`, `next_review_date = ngày mai`, tăng `lapse_count + 1`.
-- **Ôn cần gợi ý (`assisted`, Level 1):** giữ nguyên `review_stage`. Nếu đã đến hạn, hẹn ngày mai. Nếu ôn sớm, dùng ngày sớm hơn giữa ngày cũ và ngày mai.
-- **Ôn sớm (`today < next_review_date`) thành công:** KHÔNG tăng `review_stage` và KHÔNG lùi `next_review_date`.
-- **Thử lại trong cùng ngày (`last_review_date == today`):** không tăng `review_count` hay `review_stage`; nếu lần sau trong ngày bị sai thì reset stage về `0`.
-
-## 4. Hợp đồng JSONL cho `progress/vocabulary.jsonl`
-
-Mỗi dòng là 1 JSON object UTF-8, duy nhất 1 dòng cho mỗi `entry_key = normalize(expression)|pos|sense_key` (escape `%` thành `%25`, `|` thành `%7C`):
-
-Các trường bắt buộc: `entry_key`, `expression`, `pos`, `sense_key`, `meaning_vi`, `sources`, `level`, `review_stage`, `first_studied_date`, `last_review_date`, `next_review_date`, `last_outcome` (`not_assessed|failed|assisted|recalled|productive`), `review_count`, `lapse_count`, `errors`.
-
-## 5. Tiến độ và vận dụng
-
-Ôn mục đến hạn trước khi học từ mới, trừ khi người học yêu cầu nhiệm vụ khác. Giới hạn mặc định 10 mục ôn, ưu tiên ngày đến hạn cũ nhất. Tách rõ từ đã giới thiệu, từ đã gợi nhớ được và từ đã dùng đúng trong ngữ cảnh mới. Khi luyện điền từ, chỉ hiển thị chỉ dẫn và câu hỏi. Giữ danh sách mục tiêu trong phần lập kế hoạch nếu bài yêu cầu không có word bank.
-
-Với từ mới, hướng dẫn người học tự đặt hai câu gắn với trải nghiệm của mình và luyện nói khi phù hợp. Chờ sản phẩm thật và sửa lỗi quan sát được trước khi lặp lại. Với mục Level 1 đã đến hạn, xếp ôn lại vào ngày mai. Khi Level 1 xảy ra trước hạn, giữ ngày cũ nếu đến sớm hơn. Chỉ lần đánh giá độc lập đầu tiên trong ngày có thể tăng Stage. Ghi thời điểm và tiến độ theo bản ghi Project được phép lưu.
+## Journal contract
+UTF-8 JSONL; one record per unique entry_key = normalize(expression)|pos|sense_key; escape %→%25, |→%7C within components. Schema: [progress/vocabulary.jsonl](../progress/vocabulary.jsonl); local path per [AGENTS.md](../AGENTS.md).
+Required: entry_key, expression, pos, sense_key, meaning_vi, sources, level, review_stage, first_studied_date, last_review_date, next_review_date, last_outcome (not_assessed|failed|assisted|recalled|productive), review_count, lapse_count, errors.

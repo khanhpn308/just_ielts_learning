@@ -14,21 +14,7 @@ source_refs: []
 
 # Evidence-Based Answering
 
-## Principle
-An answer must be justified by a specific part of the passage, not by what seems likely from background knowledge.
-
-## When to apply
-- A learner selects an answer because it sounds reasonable.
-- A learner cannot identify where the passage supports their choice.
-
-## Correction procedure
-1. Restate the question's exact claim.
-2. Find the relevant sentence(s) in the passage.
-3. Compare meaning, scope, negation and qualifiers with the proposed answer.
-4. If the evidence is absent or ambiguous, report the uncertainty; do not fabricate support.
-
-## Boundaries
-The passage and a checked answer key outrank this note. This principle does not imply that every question has a single directly quoted sentence; some questions require combining supported information.
-
-## Transfer exercise
-Ask the learner to highlight the smallest evidence span for an unfamiliar question and explain the logical link.
+- APPLY: plausible guess or no textual evidence.
+- EXECUTE: restate exact claim → locate relevant passage span(s) → compare meaning/scope/negation/qualifiers → explain evidence or uncertainty.
+- LIMIT: passage and verified key outrank principle; combine supported sentences when needed. No background-knowledge guesses or fabricated evidence.
+- TRANSFER: highlight smallest sufficient evidence span for unfamiliar question; explain logical link.

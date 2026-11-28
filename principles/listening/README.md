@@ -1,3 +1,2 @@
-# Listening
-
-Plan: `core/` for phonological processing, predictive listening and reviewing audio; `parts/` for Part 1–4 considerations. Question types can be added as needed. Start with individual atomic files rather than copying an entire strategy book here.
+# Listening — route
+Select listening/general via [machine index](../../indexes/principles_index.json); read [core](core/accessible-listening.md) or [active listening strategy](../../knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md) as applicable. Part-specific coverage: [parts](parts/README.md). No invented missing strategies.

@@ -1,3 +1,2 @@
-# Academic Writing Task 1
-
-Place atomic strategies for describing charts, tables, maps, processes and overview selection here. Reference original chart data when correcting a response.
+# Task 1 — route
+No atomic task-specific record here. Process: NB26-WR-T1-PROCESS-001 + STRAT-NB26-PROC-001 from [index](../../../indexes/principles_index.json); not generic chart/map strategy. Read actual visual data; report unavailable strategies/figures. Planned: charts/tables/maps/overview.

@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 18:29–20:27; 20:47–21:01; 22:03–22:11
 
 # Accessible Reading for Automatic Recognition
 
-## Principle / strategy
-Đọc nội dung hiểu gần hết để củng cố khả năng nhận diện từ đã học.
-
-## When to apply
-Luyện đọc bổ trợ ngoài bài thi, đặc biệt khi còn xử lý từng từ chậm.
-
-## Procedure
-Chọn bài báo vừa sức hoặc bài IELTS Reading đã làm; đọc 15–20 phút tùy lịch; tập trung ý chính; nhận diện cụm quen; đặt câu với từ hữu ích.
-
-## Common mistakes
-Tra từng từ; chỉ đọc nội dung khó; xem đọc lại đề quen như điểm thi mới.
-
-## Boundaries and exceptions
-Không thay thế evidence-based answering hoặc bài luyện đề; 15–20 phút là đọc HOẶC nghe mỗi ngày.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01; 22:03–22:11. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Đọc lại một đoạn quen và tự tóm tắt ý chính bằng tiếng Anh.
+- APPLY: supplementary reading; slow word recognition.
+- EXECUTE: accessible article/completed IELTS passage → 15–20 min per schedule → main idea → recognize chunks → personalized sentence.
+- AVOID: lookup every word, only difficult texts, treating familiar passage as unseen score.
+- LIMIT: reading OR listening daily; not a substitute for test practice/evidence-based answering.
+- TRANSFER: independently summarize a familiar passage in English.
+- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01; 22:03–22:11. User transcript; procedure/transfer are tutor-derived. Original research unverified.

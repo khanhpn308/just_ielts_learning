@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 18:29–20:27; 20:47–21:01"]
 
 # Accessible Listening for Automatic Recognition
 
-## Principle / strategy
-Nghe nội dung hiểu gần hết, chỉ vướng vài từ mới, để gặp lại ngôn ngữ đã biết.
-
-## When to apply
-Luyện đầu vào bổ trợ cho fluency, không phải đang thi thử.
-
-## Procedure
-Chọn podcast/đoạn nghe vừa sức; nghe 15–20 phút hoặc phần nghe theo lịch; tập trung nghĩa; ghi ít cụm hữu ích; dùng lại khi nói.
-
-## Common mistakes
-Luôn chọn bài quá khó; dừng tra mọi từ; nhầm hoạt động này với chiến thuật trả lời đề thi.
-
-## Boundaries and exceptions
-15–20 phút là thời lượng đọc HOẶC nghe mỗi ngày theo nguồn, không phải bắt buộc riêng cho mỗi kỹ năng; giữ nguyên quy tắc đề thi.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Nghe một đoạn vừa sức và tóm tắt một ý bằng cụm đã gặp.
+- APPLY: fluency-support input, not a mock test.
+- EXECUTE: mostly comprehensible podcast/segment with few new words → 15–20 min or scheduled duration → focus meaning → collect few useful chunks → reuse in speech.
+- AVOID: excessively difficult input; lookup every word; treating this as test-answer strategy.
+- LIMIT: 15–20 min/day is reading OR listening, not both; preserve test restrictions.
+- TRANSFER: summarize one idea using a chunk from accessible audio.
+- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27; 20:47–21:01. User transcript; procedure/transfer are tutor-derived. Original research unverified.

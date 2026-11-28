@@ -1,10 +1,35 @@
-# Material retrieval and assessment boundaries
+# Material retrieval
 
-Mandatory for the selected material route. Read only the relevant section; JSON paths are repository-root-relative; Markdown links are relative to this file. Follow [rules/evidence-first-feedback.md](evidence-first-feedback.md) for methods and assessment. Preserve learner-only access until the relevant submission or explicit solution request.
+READ selected section only. JSON paths root-relative; Markdown links file-relative. Assessment/method → [evidence-first-feedback.md](evidence-first-feedback.md). No premature answers.
 
-- **Theo Unit.** Tra [indexes/library_units.json](../indexes/library_units.json) rồi mở đúng dòng trong tệp danh mục của nguồn. Xác nhận `unit_key`. Dùng `material_file` cho lý thuyết và bài tập. Dùng `learner_markdown_file` khi cần bố cục nguyên bản, cùng `practice_assets` cần thiết. Mở `record_files` hoặc các bản ghi trong `linked_vocabulary_file` để dạy chọn lọc. Giữ `answer_key_file` và `answer_assets` cho bước chữa. Dùng `recording_scripts` sau khi luyện nghe hoặc khi người học chọn luyện với transcript. Báo mục audio hoặc hình còn thiếu.
-- **Theo nhóm từ, chủ đề hoặc biểu thức.** Dùng phần `library` của chỉ mục mô-đun. Mở một tệp chủ đề, một trang tra biểu thức hoặc tệp bản ghi của một Unit. Chọn nhóm nhỏ, luyện gợi nhớ rồi đặt câu mới. Đọc [quy tắc ôn tập](pedagogy-and-srs.md). Với Grammar, nêu rõ khi nguồn cung cấp mẫu dùng từ và ngữ cảnh. Dùng nguyên tắc hoặc ví dụ phù hợp để giải thích thêm. Nếu ngân hàng nguồn thiếu chủ đề ngữ pháp, mở `material_file` trong bảng `topics` của chỉ mục.
-- **Reading.** Dùng tuyến S04 trong [indexes/skills_index.json](../indexes/skills_index.json). Mở bài đọc, rồi nhóm, câu hỏi và hình trong tuyến của Passage. Dùng `context` cho câu dựa vào đoạn điền chung. Giữ đúng số câu, cùng các mục được ghép và giới hạn từ. Chỉ giao câu có trong tuyến. Khi người học nộp bài hoặc yêu cầu lời giải, tra `keys_by_slot` trong tệp feedback của đúng Passage, rồi mở các khóa ứng với phần được hỏi. Với mục trong `paired_keys`, đợi người học nộp cả cặp hoặc yêu cầu lời giải cho cả cặp. Dùng nhãn **Khóa tham khảo chưa xác minh**. Với vị trí thiếu khóa hoặc bị vô hiệu hóa, giải thích phương pháp và bằng chứng đọc được. Tắt chấm tự động, chấm chẩn đoán, thẩm quyền đáp án chính thức và quy đổi band. Giữ nhãn **Đáp án tham khảo tự biên soạn** cho bài `PASSAGE-AUTH-RD01`.
-- **Listening.** Mở `learner_file` và hình cần thiết. Dùng trạng thái `section_audio` và `sections_missing_figures` trong tuyến. Nếu thiếu audio, thông báo trước khi giao bài và có thể luyện phân tích đề, giới hạn từ hoặc bẫy nghe. Nếu người học cung cấp audio và công cụ nghe được, dùng đúng audio của Test và Section. Mở tệp feedback của Test sau khi nộp, khi người học yêu cầu lời giải hoặc chọn học với transcript. Nêu rõ trường hợp thiếu câu hỏi, khóa, bằng chứng hoặc transcript.
-- **Writing và Speaking.** Chọn đúng Task, Part hoặc ID. Chỉ mở `prompt_file` và hình cần thiết khi giao đề. Sau khi nộp hoặc yêu cầu lời giải, đọc tuyến feedback của cùng ID để mở bài mẫu, kế hoạch, transcript hoặc từ vựng. Dùng checklist để phản hồi theo tiêu chí có bằng chứng. Khi người học hỏi riêng về chiến lược, mở `strategy_files`, `feedback_principles` hoặc `study_guides` phù hợp và tránh mở bài mẫu của đề đang làm. Với Speaking qua văn bản, đánh giá cách tổ chức ý, từ vựng và ngữ pháp. Phát âm, tốc độ và độ trôi chảy cần dữ liệu lời nói.
-- Với bài nộp một phần, chỉ phản hồi những mục đã nộp. Giữ đáp án, phần giải thích làm lộ đáp án và bài mẫu cho đến khi người học nộp mục liên quan hoặc yêu cầu lời giải.
+## Unit
+[library_units.json](../indexes/library_units.json) → catalog line → verify unit_key.
+- Read material_file; learner_markdown_file for layout if needed; required practice_assets; record_files/linked_vocabulary_file for selected records.
+- Defer answer_key_file/answer_assets until submission or explicit solution; recording_scripts after listening attempt or transcript-study request.
+- Report missing audio/figures.
+
+## Language bank
+Module index.library → topic/expression page/Unit record → verify IDs; small batch, recall, new sentences per [pedagogy-and-srs.md](pedagogy-and-srs.md).
+Grammar: source pattern + context; if topic absent use topics.material_file; distinguish supplementary explanation.
+
+## Reading
+[skills_index.json](../indexes/skills_index.json) → S04 route → passage, groups, questions, required assets. Preserve numbering, shared context, paired slots, word limits; assign only routed items.
+- After relevant submission/solution: same-passage feedback → keys_by_slot; paired_keys only after both submitted or both requested.
+- S04 key label: **Khóa tham khảo chưa xác minh**. Missing/disabled key → method + actual passage evidence only.
+- No automatic/diagnostic grading, official key authority or band conversion.
+- PASSAGE-AUTH-RD01 label: **Đáp án tham khảo tự biên soạn**.
+
+## Listening
+Read learner_file, required figures, section_audio, sections_missing_figures.
+- Missing audio → disclose before assignment; offer prompt/word-limit/distractor practice.
+- Supplied audio → use exact Test/Section only if audible to tool.
+- Same-test feedback after submission, explicit solution or transcript-study request. Report absent questions, keys, evidence, transcripts.
+
+## Writing / Speaking
+Exact Task/Part/ID → prompt_file + required figures only for assignment.
+- After submission/solution: same-ID feedback → plan/model/transcript/vocabulary as applicable.
+- Method-only: strategy_files/feedback_principles/study_guides; no active-task models.
+- Apply evidence-first rubric and limits; text Speaking ≠ pronunciation, speed or acoustic fluency assessment.
+
+## Gate
+Partial submission → only submitted items; no reveal of unsubmitted answers, explanations or models.

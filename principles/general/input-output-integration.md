@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 18:29–20:27"]
 
 # Input Output Integration
 
-## Principle / strategy
-Reading/Listening tạo nền cho Speaking nhưng không thay thế luyện nói chủ động.
-
-## When to apply
-Người học nhận ra ngôn ngữ khi nghe/đọc nhưng không tự diễn đạt.
-
-## Procedure
-Chọn đầu vào vừa sức; nhận diện cụm quen; tóm tắt hoặc nói lại ý bằng lời của mình; sửa và vận dụng sang ngữ cảnh mới.
-
-## Common mistakes
-Chỉ đọc/nghe thụ động; sao chép toàn bộ câu mẫu; đánh đồng receptive và productive knowledge.
-
-## Boundaries and exceptions
-Writing là ứng dụng mở rộng của tutor, không phải chiến thuật Writing trực tiếp từ transcript; không làm lộ đáp án đề đang thi.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Chọn một cụm đã gặp trong đoạn đọc/nghe và dùng trong câu nói mới.
+- APPLY: receptive recognition without production.
+- EXECUTE: accessible Reading/Listening → identify useful chunks → summarize/retell independently → correct → transfer.
+- AVOID: passive input, copying full examples, equating recognition with production.
+- LIMIT: input supports but cannot replace speaking; Writing extension is tutor-derived, not a direct source strategy. No active-test answer leakage.
+- TRANSFER: reuse one input chunk in a new spoken sentence.
+- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 18:29–20:27. User transcript; procedure/transfer are tutor-derived. Original research unverified.

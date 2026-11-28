@@ -1,5 +1,7 @@
-# IELTS Speaking Evaluation Checklist
+# Speaking — criterion checklist (not band descriptors)
 
-> **Giới hạn kênh văn bản:** Khi luyện Speaking qua tin nhắn chữ, gia sư chỉ đánh giá **Fluency & Coherence (tổ chức ý), Lexical Resource, Grammatical Range & Accuracy**. Không chấm điểm phát âm (Pronunciation) từ văn bản thuần túy.
+Text-only → assess observable coherence/organization (FC), LR and GRA. No pronunciation, speed, pauses, acoustic fluency or overall band from text. Audio claims require accessible audio.
 
-- Áp dụng nguyên tắc **Knowledge Transfer**: tái sử dụng cấu trúc ý cốt lõi và collocation tự nhiên cho nhiều câu hỏi mới thay vì học thuộc script.
+Transfer: reuse core ideas and natural collocations across new prompts; no script memorization.
+
+Apply [evidence-first feedback](../../../rules/evidence-first-feedback.md); no numeric band from checklist alone.

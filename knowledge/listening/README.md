@@ -1,5 +1,5 @@
-# Luyện Listening
+# Listening — availability gate
 
-Mở [chỉ mục kỹ năng](../../indexes/skills_index.json) và chọn Volume, Test và Section. Đọc tệp đề và hình trước. Tệp khóa và transcript dùng sau khi thử nghe, nộp bài hoặc yêu cầu lời giải.
+[skills_index.json](../../indexes/skills_index.json) → Volume/Test/Section → learner_file + figures. Feedback/keys/transcript only after attempt, submission or explicit solution/transcript-study request.
 
-Thư viện có 39 Test với câu hỏi và 0 Test có audio phát được. Khi thiếu audio, luyện nhận diện thông tin cần điền, giới hạn từ và các phương án nhiễu bằng [hướng dẫn nghe chủ động](strategies/LS-AUTH-001-active-listening-guide.md). Nếu người học cung cấp audio và gia sư nghe được, thực hành với đoạn đúng Section.
+Release: 39 tests with questions; 0 playable audio tests. Verify current [availability](../../indexes/availability.json). Missing audio → [active listening strategy](strategies/LS-AUTH-001-active-listening-guide.md) / prompt, word-limit, distractor drill. Provided audio → exact Section only if accessible.

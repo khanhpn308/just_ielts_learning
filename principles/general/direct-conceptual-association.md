@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 02:01–08:49"]
 
 # Direct Conceptual Association
 
-## Principle / strategy
-Liên kết trực tiếp ý nghĩa, hình ảnh, trải nghiệm với tiếng Anh; giảm dần sự phụ thuộc vào dịch thầm, không cấm tiếng Việt.
-
-## When to apply
-Người học mô tả việc ghép câu qua tiếng Việt hoặc dừng để dịch từng từ.
-
-## Procedure
-Chọn một ý đơn giản; hình dung tình huống; diễn đạt bằng cụm tiếng Anh đã học; lặp ở ngữ cảnh khác.
-
-## Common mistakes
-Ép ngừng dịch ngay; cho rằng mọi người đều phải trải qua một lộ trình giống nhau.
-
-## Boundaries and exceptions
-Tiếng Việt vẫn hữu ích khi cần hiểu chính xác; mô hình tâm lý trong transcript chưa được kiểm chứng độc lập.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 02:01–08:49. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Mô tả một đồ vật hoặc hoạt động quen thuộc bằng hai câu tiếng Anh mà không cần soạn câu tiếng Việt trước.
+- APPLY: word-by-word translation or slow lexical retrieval.
+- EXECUTE: connect meaning/image/experience directly to known English chunks; simple idea → visualize → express → reuse in another context.
+- AVOID: forced immediate elimination of Vietnamese; one fixed pathway for all learners.
+- LIMIT: Vietnamese support remains valid for precise comprehension; psychological model in source not independently verified.
+- TRANSFER: describe familiar object/activity in two English sentences without drafting Vietnamese first.
+- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 02:01–08:49. User transcript; procedure/transfer are tutor-derived. Original research unverified.

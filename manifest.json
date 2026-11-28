@@ -15,7 +15,7 @@
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175819895,
+  "total_checksummed_bytes": 175781572,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -44,8 +44,8 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "7fb88f515f50cfe87ed7e94fd7e0db05e75617e2d69bb46345d95a401af2e670",
-      "size_bytes": 7446
+      "sha256": "462e596305d463ffb88bfa76667308b49c3d803c9469f0154391a368795a2c42",
+      "size_bytes": 2571
     },
     {
       "path": "README.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": "ROADMAP.md",
-      "sha256": "e192c9facdf0b46b134ed7fdb760332a72afe821da59bf6a170e48ff6a09ad27",
-      "size_bytes": 2964
+      "sha256": "7b3440a26e2e3e2ec02f29e6740d7d6334ce315782a3160dbe7ffc47ffdab78e",
+      "size_bytes": 1448
     },
     {
       "path": "SETUP.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "7f45967c06bb5807367b957c3fdb9b4d4449dd892b7a5d8eea176781c8767493",
-      "size_bytes": 4377
+      "sha256": "815e0d51f6bb458b933c34ef7ca07b46d0cffb7718d23b84fa2e9464c2924dba",
+      "size_bytes": 3126
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -5074,13 +5074,13 @@
     },
     {
       "path": "knowledge/listening/README.md",
-      "sha256": "fb5934b888f49c044ad9902263b5bd1c041aea76e0e5532ce07697f4c6c47af8",
-      "size_bytes": 652
+      "sha256": "e765fe99217f05f8fe46a81af621257ace2b33d504c4cfe98d256fbee9fe9a08",
+      "size_bytes": 555
     },
     {
       "path": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
-      "sha256": "c8606acf5201c1ffdc9300ed83e3e6b4d52a76b1dbbdac28e08d01e8904f8ac9",
-      "size_bytes": 1056
+      "sha256": "05a016c0e8e03ec8f3b531d438369d81fb5d7af7084e7867a520c241f34d91f3",
+      "size_bytes": 819
     },
     {
       "path": "knowledge/paraphrases/answer_keys/crime_and_law_keys.json",
@@ -5159,13 +5159,13 @@
     },
     {
       "path": "knowledge/reading/unavailable_catalog.md",
-      "sha256": "e0f0d07b738481ce717fa1e2088299816daadcfd0121a562fae39ecd32d4aa42",
-      "size_bytes": 824
+      "sha256": "8e8da6806ebe7ea4340f93dee3a03807cfecf95c22c980aaf44f757d26b9b55a",
+      "size_bytes": 571
     },
     {
       "path": "knowledge/speaking/rubrics/speaking-band-checklists.md",
-      "sha256": "561dca1b021f4d57b234d835ccb14fafbcd34f2b1b1d1e58e5de3a62974d75a3",
-      "size_bytes": 496
+      "sha256": "2187e5ebf6c73097f9ad17142963191c97cf0f958c72a30f31af22f86e868a84",
+      "size_bytes": 460
     },
     {
       "path": "knowledge/speaking/tasks/SP-AUTH-001.json",
@@ -5234,8 +5234,8 @@
     },
     {
       "path": "knowledge/writing/rubrics/writing-band-checklists.md",
-      "sha256": "3abe77bdb79a7630e19692f650f3e69491c7151afbb973c994df18dd21b2bf31",
-      "size_bytes": 866
+      "sha256": "7e5afb2dd90fde96090081e5b95bc463d0d2ab0b24ded6231c8edfe614be6a9b",
+      "size_bytes": 698
     },
     {
       "path": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
@@ -28614,8 +28614,8 @@
     },
     {
       "path": "principles/README.md",
-      "sha256": "bb5a412c4d58a72e55a9d27cab16fedc1fb0c7b104e6e347a5e86bbe25983683",
-      "size_bytes": 1426
+      "sha256": "3bae22d2579416fbdc5bfe4679ccbb8dc24097e2e225d31758fb27b0b659a07a",
+      "size_bytes": 794
     },
     {
       "path": "principles/general/8_golden_principles",
@@ -28624,173 +28624,173 @@
     },
     {
       "path": "principles/general/README.md",
-      "sha256": "3a9e7d470de9a27f39d1349bf9b46f846ecf29175c26a3d9c952ab1fbaf6b84a",
-      "size_bytes": 364
+      "sha256": "ba1ce5b621f254ac6f2269fd019e5063a0b9b22d9fc76cbc17c446cc79133271",
+      "size_bytes": 283
     },
     {
       "path": "principles/general/direct-conceptual-association.md",
-      "sha256": "0f9dd27602d6479a8057dfc9712202b53fdea19ee2d7323e40c70b5a35e38f4d",
-      "size_bytes": 1505
+      "sha256": "879c6c089ae8e1ab347428bd498b82aefde92caa0c9ca84952ab9f369fe78369",
+      "size_bytes": 997
     },
     {
       "path": "principles/general/first-language-support.md",
-      "sha256": "ae4235cdf77cd5552bab5f360fb2dc8dcbd7c87aaf318a489c4484b05b17cf45",
-      "size_bytes": 1400
+      "sha256": "572310e42d8fc6c5cd9ef8df92fd2ce5ab1a2ef4f75fe5b81e0820b644077001",
+      "size_bytes": 922
     },
     {
       "path": "principles/general/input-output-integration.md",
-      "sha256": "1b82b3a405f19920ad12c23745e34715dc7311b51aaeb1e9f9f977cdd9868fef",
-      "size_bytes": 1443
+      "sha256": "32c9290994e686226ce315353c9e4ae166f949fddc09e3947144182555016dd4",
+      "size_bytes": 962
     },
     {
       "path": "principles/general/knowledge-to-automatic-skill.md",
-      "sha256": "a100b9157bbc407c6aafd3ff5cd8cf82f49e37429730c4b88035faec5eb22439",
-      "size_bytes": 1343
+      "sha256": "3251683e07472a059f9944b17c83a6695a04e12cbd6c10a5d40027f0ec46666c",
+      "size_bytes": 864
     },
     {
       "path": "principles/general/need-driven-vocabulary.md",
-      "sha256": "8a7a348ba8ed264817189e9def369d40a51baa4860d18c3da7a33c0ad8fe8bdd",
-      "size_bytes": 1404
+      "sha256": "1c5bc6575f3026dec2a45095d9e3ae0b08096ec749ba7cf9437755564a71e864",
+      "size_bytes": 949
     },
     {
       "path": "principles/general/personalized-vocabulary-production.md",
-      "sha256": "2a60fa0477d0b4e84a3924e0e9d7c3369236b70007caef5e7ac074475849a3d8",
-      "size_bytes": 1591
+      "sha256": "bd8c3686ef759b2d2f0ee3955d7cdd868f795fb1651e3ef405c6dc4022d63346",
+      "size_bytes": 1046
     },
     {
       "path": "principles/general/reusable-language-chunks.md",
-      "sha256": "d4ecc99a435b0fa4a2114ed4cceb6a45a64c21c669502abbdaac9ab1d4571b49",
-      "size_bytes": 1327
+      "sha256": "7e49d531f981b3a37223727fa8a9831b75e2f117577ff03b991fc98d494997ff",
+      "size_bytes": 901
     },
     {
       "path": "principles/general/weekly-fluency-schedule.md",
-      "sha256": "f294d082d16d4ce453ade16af812b9bcf4cb9287dee6b7b5427769d4eea23145",
-      "size_bytes": 4172
+      "sha256": "e70672f21588309ace846169c942b9d1b5be43c045f0f5e9d45ba9192f058b16",
+      "size_bytes": 2393
     },
     {
       "path": "principles/listening/README.md",
-      "sha256": "43dff94075090cbbdc683494ca6efecb5e50e7cef13a67e88cf3cc9f41d41684",
-      "size_bytes": 262
+      "sha256": "8e9684f1e07dbfd3ab22d3391c866ffee9e0057b97d0a6a0cf9b1e748f41f631",
+      "size_bytes": 351
     },
     {
       "path": "principles/listening/core/accessible-listening.md",
-      "sha256": "3daf66134299f7d9060b0de9581c87e1dd8a3031bd6ef4f90bea2403ee3d4b88",
-      "size_bytes": 1519
+      "sha256": "e4714b3fddd7adc853291db023c66b87ecc282a21ffa07f86a577e43f6c22a9b",
+      "size_bytes": 1036
     },
     {
       "path": "principles/listening/parts/README.md",
-      "sha256": "46b8f7f7a87fd53f9388e45e0caa728c0ff5a6910dc05ce3399957a5ebefd6ce",
-      "size_bytes": 170
+      "sha256": "5dadaaeb91ae6e0c067c573c41fb13fcb7de276312e9207342e0f50cfed0d972",
+      "size_bytes": 259
     },
     {
       "path": "principles/reading/README.md",
-      "sha256": "3851fea304064dd006a2ee72a7f2efadf174d566db47a9345437a0c6afe79047",
-      "size_bytes": 361
+      "sha256": "5d7d148177bd4802d632eb1aa3d9da1bcfb55bc1c9f609987a2afbd1bc794718",
+      "size_bytes": 247
     },
     {
       "path": "principles/reading/core/accessible-reading.md",
-      "sha256": "9295912cf0d4f95cb4e701bc7642b0d2014b3a532904cb49b9431bcdf8131f3b",
-      "size_bytes": 1501
+      "sha256": "c7a33b3de0db6e2977ea28c953d36088c60f89dfeae163bad6440347bf36aa48",
+      "size_bytes": 1042
     },
     {
       "path": "principles/reading/core/evidence-based-answering.md",
-      "sha256": "f2f94bea1e67ba3dc7312e26c2009254d33a7560ff1224808cd4ffa16830be42",
-      "size_bytes": 1169
+      "sha256": "06e216c50e3d343c1b8dc0b468379621548e9cd86aa3777153f6c9f59304b4da",
+      "size_bytes": 712
     },
     {
       "path": "principles/reading/question-types/matching-headings/README.md",
-      "sha256": "343bc02b38e960122f7e49c316ce74b6e54fa9fa4ac612fdb3faa9dd94804bf2",
-      "size_bytes": 261
+      "sha256": "810fde2dd1ed70d905fd57dbd4ac777e3a80daa53018383db2856b03626aa32e",
+      "size_bytes": 276
     },
     {
       "path": "principles/reading/question-types/matching-information/distractor-elimination.md",
-      "sha256": "729f5c8fa1b8779c6ed1381dacdb9581a9ad1c9f955a1ea72d91aa4b723f3e78",
-      "size_bytes": 2718
+      "sha256": "c0355bede00a5bf5140cef143f1528a2323583349f5cba7bf7b3b7dd2616b736",
+      "size_bytes": 1352
     },
     {
       "path": "principles/reading/question-types/matching-information/evidence-verification.md",
-      "sha256": "fa3cf0767090ec4ebf57ab934e933b665f6af0f75850a3f09eeea4b275b48e05",
-      "size_bytes": 2842
+      "sha256": "392c844ba14cce670a6b69b895559c09b4877a24568b33a7e525548a0ee7f94f",
+      "size_bytes": 1406
     },
     {
       "path": "principles/reading/question-types/matching-information/paragraph-reuse-and-instructions.md",
-      "sha256": "958c8574dd5943122b8b190495c10c57b3a950b215d02bde201d5512f23dd910",
-      "size_bytes": 2554
+      "sha256": "9fcd85777f858bc24d9452e39ec22148388e5dae3c10f37d8c8b3c0b3fa28f93",
+      "size_bytes": 1155
     },
     {
       "path": "principles/reading/question-types/matching-information/question-decomposition.md",
-      "sha256": "2597569b5267462e3c192cd00b90da705a2983408eb19cf5f17b71355d68fd37",
-      "size_bytes": 2527
+      "sha256": "80b0e86ebc1801704be76684da7ba6b2aa7568706d76765434189d2892971d1d",
+      "size_bytes": 1288
     },
     {
       "path": "principles/reading/question-types/matching-information/semantic-anchor-identification.md",
-      "sha256": "0f82a8e7e4e345389f0b5595ebc78fa29f26ba41e44161daea954f0f2d3c1fb8",
-      "size_bytes": 2789
+      "sha256": "ac3ae1dfc5ca11c69d8bd5459034e06f5e7c35ed04a98847bca6d68704996495",
+      "size_bytes": 1223
     },
     {
       "path": "principles/reading/question-types/true-false-not-given/false-vs-not-given.md",
-      "sha256": "d4aada796963c7a8717b69c1883da17d340181740694a9f52fec9d4f883ead91",
-      "size_bytes": 1279
+      "sha256": "6e2638ecb3d76922097da9b4846c6103a60ffb918d0b0b0c2e151a2dfae8131e",
+      "size_bytes": 834
     },
     {
       "path": "principles/speaking/README.md",
-      "sha256": "add82060c6ac15ba7012bd849bc64ad379c8bd7df5e80e3f16fec1abe94273d9",
-      "size_bytes": 197
+      "sha256": "c4776b8ba32524d6b8a8f86bf8d0c4d9f7dbefbf25262197b1c966f654aa0dfc",
+      "size_bytes": 332
     },
     {
       "path": "principles/speaking/core/4-3-2-fluency-practice.md",
-      "sha256": "cffecffdc2d0089a0f3df326e25ca1cb6d39c87b436f02e12508f58183360fbf",
-      "size_bytes": 1659
+      "sha256": "96856ea5eda6fc0f8f7a51ae2ef5eeaa0b599174be2e55ca334a8d5ea72a679a",
+      "size_bytes": 1081
     },
     {
       "path": "principles/speaking/core/correct-before-repetition.md",
-      "sha256": "b8172a6a2ba4da2fc20b048b95297f111fd8a7e785980748fc39c669abfd578c",
-      "size_bytes": 1440
+      "sha256": "6c77e41ec25349e253bfef764b961871d21e2396766b46db9c9aca1dedf5359a",
+      "size_bytes": 1043
     },
     {
       "path": "principles/speaking/core/daily-self-talk.md",
-      "sha256": "a83d57790caa2cf435de99b1fa69bb35a8cbb1531d466b26305da60df10a8cd5",
-      "size_bytes": 1391
+      "sha256": "753a4e72cf14a191a023513f54bf65df1aed3573f24604df7f64ecb928c3749a",
+      "size_bytes": 964
     },
     {
       "path": "principles/speaking/core/fluency-stability.md",
-      "sha256": "f819750da2bce330dfe8f851fc62ec803c6aa8dda84f0de9fc53a3729cdd71e9",
-      "size_bytes": 1394
+      "sha256": "7e350f974662445f9fb66a3b467405c19dabff92a58f93ca7836ce41941aba05",
+      "size_bytes": 965
     },
     {
       "path": "principles/speaking/core/monthly-speaking-progress.md",
-      "sha256": "628ac2191c384f23c163733a4477e984e0a18e211a66838b7900fab2c6e8745c",
-      "size_bytes": 1460
+      "sha256": "fa4cf174493c5a42f4d52859acb2eacb7c2e438096f2ce7bce148774f3193979",
+      "size_bytes": 986
     },
     {
       "path": "principles/speaking/part-1/README.md",
-      "sha256": "d26251891b58bf5b3b4a4bee38b37378e549bd36507e99e2c56fe017aa54ae99",
-      "size_bytes": 128
+      "sha256": "1f672ce418010bf0e416cf3de702fe204ca09bb8c8abaa57237b02708d481b56",
+      "size_bytes": 186
     },
     {
       "path": "principles/speaking/part-2/README.md",
-      "sha256": "bbf50d5f3d78174ab686650ecc7f31416c4ec01badb9d7271051af2294100272",
-      "size_bytes": 133
+      "sha256": "b363e756fae582aff3019f03ecd6d77e0e9b0a8b518183d52fe3d6115a718c11",
+      "size_bytes": 235
     },
     {
       "path": "principles/speaking/part-3/README.md",
-      "sha256": "789e6f659d58d7b4f2027d3059e3433764a80c33a80cf4f0f7c1c72466b36d43",
-      "size_bytes": 159
-    },
-    {
-      "path": "principles/writing/README.md",
-      "sha256": "94491deb42830fd4dda6015f9bafc2174a25a3091e536abae92240ac2e1c2b1f",
-      "size_bytes": 212
-    },
-    {
-      "path": "principles/writing/task-1/README.md",
-      "sha256": "440d7c34956c5c96fbcb4f7e5a41b3bd1a2026d846a084305017bbfb2224d2cd",
+      "sha256": "5bdb6bac3021c37a7fcfe75cddaa27877cab8d486057a358d6614878324c1f3b",
       "size_bytes": 185
     },
     {
+      "path": "principles/writing/README.md",
+      "sha256": "7871558ac1c789dd80dd56b139422c03f97d5fb590b3a34a1946531936e467c4",
+      "size_bytes": 322
+    },
+    {
+      "path": "principles/writing/task-1/README.md",
+      "sha256": "cd2b5a6bf81aa6448eee0d9ce9cf1e1218ac8ecfe6228ec00414031d17565907",
+      "size_bytes": 298
+    },
+    {
       "path": "principles/writing/task-2/README.md",
-      "sha256": "cc9dbb66a4c7a9d931e1c7831227914d9d969a7642ad2d5c4e05b9fb5c1946c8",
-      "size_bytes": 142
+      "sha256": "4c7011796cee87c52d0bd2afe8df7a8561a410143e0e8b9c47f26018ab4065d3",
+      "size_bytes": 284
     },
     {
       "path": "progress/curriculum.json",
@@ -28799,13 +28799,13 @@
     },
     {
       "path": "progress/errors/README.md",
-      "sha256": "e32a84dd16ee62d1925f7cc32b76c893dbf4ec189973736efe71ea0723c35428",
-      "size_bytes": 150
+      "sha256": "e887533f72fb1d37fcb63783a98a6cc7eee13575715fc39423a4597088058a41",
+      "size_bytes": 276
     },
     {
       "path": "progress/sessions/README.md",
-      "sha256": "ab9d805d69a3efc4922feada72e1f72a83a082ef3ec1dcf2b3a40c361be6a789",
-      "size_bytes": 182
+      "sha256": "6750313eb07c6a29d994f834ce0cb8d1f68ee6122eee19549abd8d9f71e1eb9a",
+      "size_bytes": 284
     },
     {
       "path": "progress/templates/error.md",
@@ -28829,28 +28829,28 @@
     },
     {
       "path": "rules/evidence-first-feedback.md",
-      "sha256": "ee58fedd1cdb7895727eca9ed2ae798ea02772cb6251c72a1fa4610bb731292e",
-      "size_bytes": 7828
+      "sha256": "d448ff002f21a5bfd1cbf23f58c34dd3ebcab8f5209d6487bacf3e34cc5e8620",
+      "size_bytes": 3302
     },
     {
       "path": "rules/github-progress-sync.md",
-      "sha256": "758eb258bfe2fa7290eeccddf16c7554c82ac77408489726a2c9f01a9b647bd1",
-      "size_bytes": 2822
+      "sha256": "88be9d136a74d962246eb62201a0cc7088c0ce3965e2c7ac0983e81c78557790",
+      "size_bytes": 1521
     },
     {
       "path": "rules/intent-routing.md",
-      "sha256": "d918d9b41d28acb175b3dee56f59d4f1d7fb15f70888f703bee59317c8613064",
-      "size_bytes": 6744
+      "sha256": "4fdcb99855846c0ea9478b9317eecc495f6d3777361493f19fecbadd8599d95d",
+      "size_bytes": 3106
     },
     {
       "path": "rules/material-retrieval.md",
-      "sha256": "ab6d54eaffc8e705e6b285771364c073308603734644370fde0eec2e92c69594",
-      "size_bytes": 4202
+      "sha256": "e5090080a64af29023a7767ead74d830d02d43574223d40c2a1ed0a84256c164",
+      "size_bytes": 2450
     },
     {
       "path": "rules/pedagogy-and-srs.md",
-      "sha256": "711db12e1e6dc0d762782c91f1e07f240c17eda5a32c02a1e6ee4d05ef18fc97",
-      "size_bytes": 4948
+      "sha256": "2e4687185f79b33e3ccc754288a61b5e442bf5098cdfe04e62394818ac74329b",
+      "size_bytes": 2301
     },
     {
       "path": "sources/README.md",

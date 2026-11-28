@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 18:35–20:07"]
 
 # Fluency Stability Over Speed
 
-## Principle / strategy
-Ưu tiên khả năng truy xuất ổn định và mạch lạc, không chỉ tốc độ nói.
-
-## When to apply
-Bản ghi có khoảng lặng dài, nhịp độ thất thường hoặc ngập ngừng tìm từ.
-
-## Procedure
-So sánh các đoạn có điều kiện tương đương; quan sát khoảng lặng và truy xuất cụm; luyện 4/3/2; kiểm tra chủ đề mới.
-
-## Common mistakes
-Đồng nhất số từ/phút với fluency hoặc band; ép nói nhanh.
-
-## Boundaries and exceptions
-Nghiên cứu được kể trong nguồn đo nhận diện từ; áp dụng sang chỉ số nói là suy luận sư phạm, không phải thước đo IELTS chính thức.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:35–20:07. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Nói lại cùng ý rõ và ít ngập ngừng hơn; so sánh bản ghi nếu có.
+- APPLY: evidenced long pauses, uneven pace, lexical hesitation.
+- EXECUTE: compare equivalent recordings; observe pause/chunk retrieval stability → 4/3/2 → new-topic check.
+- AVOID: WPM as fluency/band proxy; forced speed.
+- LIMIT: cited research concerns word recognition; speaking metrics are pedagogical inference, not official IELTS measure. Audio required for acoustic claims.
+- TRANSFER: repeat idea more clearly with fewer hesitations; compare actual recordings if available.
+- SOURCE: [SRC-LEARN-20261125-01](../../../sources/SRC-LEARN-20261125-01.md), 18:35–20:07. User transcript; procedure/transfer are tutor-derived. Original research unverified.

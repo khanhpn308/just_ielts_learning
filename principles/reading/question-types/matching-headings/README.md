@@ -1,3 +1,2 @@
-# Matching Headings
-
-Future atomic strategies should address identifying the paragraph's **main idea** rather than matching one repeated keyword or isolated example. Copy `templates/principle.md`; set `skill: reading` and `question_types: [matching-headings]`.
+# Matching Headings — gap
+No atomic Matching Headings record here. Planned focus: paragraph main idea, not repeated keyword/isolated example. Use relevant existing RD core via [index](../../../../indexes/principles_index.json); label gap; do not invent a verified strategy.

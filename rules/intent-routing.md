@@ -1,33 +1,34 @@
-# Định tuyến yêu cầu học
+# Intent routing
 
-Chấp nhận cách viết hoa, dấu câu và cách nói tương đương với các mẫu trong [indexes/request_router.json](../indexes/request_router.json). Với câu trả lời ngắn, xét bài đang làm trước. Ưu tiên yêu cầu chỉ rõ kỹ năng, chủ đề hoặc Unit. Dùng đường dẫn tính từ gốc repo và giữ cùng ref trong một lượt.
+MUST use [request_router.json](../indexes/request_router.json). Semantic matching, not exact commands. Resolve context, attachments and short submissions. Explicit task > active task > due review/default. Never require learner to know internal terms. Missing prompt/essay/figure/audio: assess supported scope or ask only for missing learning evidence.
 
-## Nhận diện tự động (không có cú pháp bắt buộc)
+## Dispatch
+| Intent | Action |
+|---|---|
+| LEARN_METHOD / VIEW_PRINCIPLES | Select skill; read actual principles; no automatic test |
+| LEARN_STRATEGY | Select question type; read applicable strategy |
+| PLAN_STUDY / FLUENCY_ROUTINE | GN-WF-001 for schedule; SP-CORE-001 + SP-CORE-002 for 4/3/2; wait for attempt |
+| DIAGNOSE_WEAKNESS | Evidence only; no unsupported personal diagnosis |
+| ASSESS_RESPONSE | Grade/review/correct productive submission (including follow-up); actual rubric and sources |
+| REVIEW_ERRORS / SUBMIT_ANSWERS | Same-item feedback for submitted/requested scope |
+| LEARN_VOCABULARY | Due review → active lesson → track → module default |
+| LEARN_COLLOCATION / LEARN_PARAPHRASE / LEARN_GRAMMAR | Requested topic → active topic → default_record_file |
+| LEARN_TOPIC | Resolve topic alias; e.g. Environment → environment_and_climate; topics_file → Unit records; unit_topics as needed |
+| LEARN_TEXTBOOK_UNIT | [library_units.json](../indexes/library_units.json); line_by_unit_key or declared line rule; verify unit_key; prefer existing <source>-U<3 digits> |
+| START_PRACTICE | Exact requested skill/Volume/Test/Passage/Task/Part; active/default only if unspecified |
+| VIEW_ROADMAP | [ROADMAP.md](../ROADMAP.md), tracks, availability |
+| VIEW_PROGRESS / RESUME / REVIEW_DUE_VOCABULARY / SAVE_PROGRESS | Environment state adapter; preserve real progress and due dates |
 
-Người học không cần biết intent, ID, principles, strategies, rubric hoặc cấu trúc repo. Các ví dụ chỉ minh họa. Tự đọc ngữ cảnh và bài gửi trực tiếp/đính kèm. "Chấm điểm cho tôi bài writing: ...", "Bài này được mấy band?", "Sửa đoạn tôi vừa nói" và câu trả lời Speaking trong bài đang học đều tự kích hoạt đánh giá tương ứng, không cần yêu cầu dùng repo. Nếu không có bài làm, chỉ xin bài làm; nếu thiếu đề hoặc âm thanh, nhận xét phần có bằng chứng và nêu giới hạn. Không lấy đề mặc định thay cho đề do người học cung cấp. "Tôi muốn luyện nói tiếng Anh" có thể bắt đầu bằng phương pháp/hoạt động phù hợp; "Cho tôi một đề Speaking" là giao đề. Khi không chắc skill từ ngữ cảnh, chỉ hỏi làm rõ mục tiêu học, không hỏi chọn file nội bộ. Hỏi "Hôm nay tôi nên học gì?" thì kiểm tra trạng thái và mục đến hạn trước khi đề xuất.
+Method/strategy/diagnosis/assessment/review/plan/fluency → [evidence-first-feedback.md](evidence-first-feedback.md) + [principles_index.json](../indexes/principles_index.json).
+Practice/learning/feedback → [material-retrieval.md](material-retrieval.md).
+State → [github-progress-sync.md](github-progress-sync.md) or [AGENTS.md](../AGENTS.md).
 
-Phân biệt ý định hỏi phương pháp với ý định làm bài. Với phương pháp, chiến thuật, đánh giá hoặc nhận xét, bắt buộc áp dụng [Evidence-first feedback](evidence-first-feedback.md). Đọc [indexes/principles_index.json](../indexes/principles_index.json) và mở nguồn thật; path JSON tính từ root. Link Markdown tính từ thư mục chứa file.
-
-| Yêu cầu | Cách thực hiện |
-| --- | --- |
-| Cách luyện một kỹ năng / xem nguyên tắc | LEARN_METHOD / VIEW_PRINCIPLES: chọn skill, mở nguồn thật, không tự giao đề |
-| Cách làm dạng câu hỏi | LEARN_STRATEGY: chọn question type, mở principle/strategy phù hợp |
-| Lập lịch học | PLAN_STUDY: đọc GN-WF-001, ROADMAP, điều chỉnh theo yêu cầu và tiến độ thực |
-| Phân tích điểm yếu | DIAGNOSE_WEAKNESS: đọc nguồn liên quan, chỉ kết luận trên bằng chứng thực |
-| Chấm / sửa Writing hoặc Speaking | ASSESS_RESPONSE: đọc rubric bắt buộc, đề nếu có, principle và strategy phù hợp rồi phản hồi theo bằng chứng; không suy ra band từ checklist ngắn |
-| Học từ vựng | Xem lịch ôn, bài đang dở rồi vị trí track. Mở bài hoặc bản ghi theo ID. Khi chưa có trạng thái, mở tệp mặc định của phần `library` trong chỉ mục |
-| Học collocation / Học paraphrase / Học ngữ pháp | Mở chỉ mục tương ứng. Dùng chủ đề người học muốn, chủ đề đang học nếu có tài liệu hoặc `default_record_file`. Dạy bằng bản ghi có ngữ cảnh và ví dụ đọc được |
-| Học chủ đề Environment | Dùng `environment_and_climate`. Đọc `topics_file` của mô-đun để lấy Unit có bản ghi. Mở tệp bản ghi của một Unit. Có thể tra thêm Unit theo `unit_topics` |
-| Tra từ hoặc cụm từ | Dùng `expression_directory` trong chỉ mục của mô-đun. Chuẩn hóa theo `expression_normalization`, chọn trang bằng ký tự đầu và khoảng `first`–`last`, rồi tra biểu thức hoặc ID. Với `entry_key` của SRS, lấy biểu thức trước dấu gạch đứng đầu tiên và xác nhận khóa đầy đủ trong tệp bản ghi. Dùng `record_path_pattern` và lọc đúng ID |
-| Học theo giáo trình | Tra mã nguồn trong [indexes/library_units.json](../indexes/library_units.json). Dùng `line_by_unit_key` nếu có hoặc số Unit làm số dòng nếu nguồn khai báo quy tắc đó. Với yêu cầu có số Unit, ưu tiên mã `<source>-U<ba chữ số>` nếu mã tồn tại trong danh mục. Đọc dòng, kiểm tra ID rồi mở tài liệu, bài tập hoặc hình của đúng Unit |
-| Reading VOL 6 Test 6 Passage 1 | Chuẩn hóa Volume thành `VOL06`. Theo `reading.library.by_volume`, Test `6`, Passage `1` rồi mở file của Passage và nhóm, câu, hình cần dùng. Khi người học chỉ nêu kỹ năng, dùng bài đang dở hoặc bài mặc định của mô-đun |
-| Listening VOL 9 Test 6 | Theo `listening.library.by_volume`, `VOL09`, Test `6`. Mở `learner_file`, xem các Section và trạng thái audio của từng Section. Nếu người học chỉ nêu kỹ năng, dùng bài đang dở hoặc bài mặc định |
-| Luyện Writing Task 2 | Tra `writing.library.by_part` rồi chọn `task-2`, mở `prompt_file`. Mặc định dùng `default_id` nếu người học chưa chỉ định đề hoặc chủ đề. Với Task 1 chọn ảnh đúng đề |
-| Luyện Speaking Part 2 | Tra `speaking.library.by_part` rồi chọn `part-2`. Mặc định dùng `default_part_2_id` nếu người học chưa chọn chủ đề. Mở tệp chỉ chứa cue card. Với Part khác, chọn đúng nhóm và chủ đề |
-| Xem lộ trình | Mở ROADMAP, tracks và availability. Giữ vị trí từng track khi người học chuyển track |
-| Xem tiến độ | Đọc bài đang làm, bản ghi Project và trạng thái GitHub cũ. Tóm tắt theo track, nêu mục đã làm, mục còn dở và mục đến hạn theo dữ liệu đọc được |
-| Tiếp tục học | Mở đúng ID của bài dở từ phiên hoặc bản ghi mới nhất. Khi chỉ có vị trí track thì mở Unit ở vị trí đó. Báo thiếu dữ liệu khi không tìm thấy bản ghi hoặc tài liệu |
-| Lưu kết quả buổi học | Ghi kết quả đã quan sát theo mẫu trong quy trình lưu. Chỉ tạo bản ghi khi người học yêu cầu hoặc đồng ý |
-| Nộp đáp án / Giải thích câu | Mở lời giải riêng của đúng bài và mục vừa nộp hoặc được yêu cầu. Giữ trạng thái kiểm chứng và giới hạn chấm của nguồn |
-| Ôn từ vựng hôm nay | Kiểm tra mục đến hạn. Dùng `entry_key` hoặc mã mục để lấy bản ghi tương ứng. Nếu mục thuộc bộ tự biên soạn, tiếp tục dùng đúng file của bộ đó |
-| Xem lịch học IELTS / Luyện Speaking 4/3/2 | Dùng chỉ mục nguyên tắc và chọn GN-WF-001 hoặc SP-CORE-001 cùng SP-CORE-002. Chờ bài làm trước khi chuyển lượt |
+## Exact retrieval
+- Expression: module `expression_directory` → normalize via `expression_normalization` → initial character + page first–last → record_path_pattern → exact record ID. SRS: expression before first pipe of entry_key, confirm full key; preserve authored set.
+- Reading: normalize volume (e.g. VOL06); reading.library.by_volume → test → passage.
+- Listening: listening.library.by_volume → test → learner_file; verify section/audio.
+- Writing: writing.library.by_part → prompt_file; default_id only when no specified prompt.
+- Speaking: speaking.library.by_part → cue card/questions; default_part_2_id when applicable.
+- "Hôm nay tôi nên học gì?" → current/due state before recommendation.
+- "Tôi muốn luyện nói" → method/activity; "Cho tôi một đề Speaking" → START_PRACTICE.
+- "Chấm điểm cho tôi bài writing: ..." → ASSESS_RESPONSE, automatic retrieval. Never assign default corpus prompt to external essay.

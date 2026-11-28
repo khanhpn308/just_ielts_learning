@@ -12,23 +12,9 @@ source_refs: ["SRC-LEARN-20261125-01 17:22–18:10"]
 
 # Need Driven Vocabulary Learning
 
-## Principle / strategy
-Bổ sung từ/cụm từ phát sinh từ nhu cầu diễn đạt thực tế.
-
-## When to apply
-Người học trực tiếp báo thiếu từ hoặc không diễn đạt được một ý cụ thể.
-
-## Procedure
-Ghi nhận ý cần diễn đạt; tra nguồn phù hợp; giảng từ/cụm; đặt câu; dùng lại ở tình huống tương tự.
-
-## Common mistakes
-Suy đoán thiếu từ chỉ vì làm sai một câu; bỏ toàn bộ giáo trình để chạy theo từ ngẫu nhiên.
-
-## Boundaries and exceptions
-Bổ trợ, không thay thế lộ trình 8 giáo trình và due reviews; không bịa nguồn từ vựng.
-
-## Source provenance
-[SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 17:22–18:10. Tóm tắt diễn giải từ transcript người dùng cung cấp; quy trình áp dụng và bài tập là phần hệ thống hóa của tutor. Chưa xác minh nghiên cứu gốc.
-
-## Transfer exercise
-Kể một hoạt động gần đây, xác định một khoảng trống thực tế rồi học và sử dụng cách diễn đạt.
+- APPLY: learner reports a specific lexical gap or cannot express an idea.
+- EXECUTE: capture intended meaning → retrieve suitable source → teach expression → new sentence → reuse in similar situation.
+- AVOID: inferring lexical gap solely from one wrong answer; random vocabulary replacing curriculum.
+- LIMIT: supplement 8 textbooks and due reviews; no fabricated source.
+- TRANSFER: recount recent activity; identify one actual gap; learn and use expression.
+- SOURCE: [SRC-LEARN-20261125-01](../../sources/SRC-LEARN-20261125-01.md), 17:22–18:10. User transcript; procedure/transfer are tutor-derived. Original research unverified.

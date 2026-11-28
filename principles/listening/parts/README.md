@@ -1,3 +1,2 @@
-# Listening Parts 1–4
-
-Create subfolders or atomic files only when there is a distinct listening strategy; avoid duplicating generic listening principles in each part.
+# Listening Parts 1–4 — gap
+No atomic part-specific records here. Use [principles index](../../../indexes/principles_index.json) + [skills index](../../../indexes/skills_index.json); report gaps. Maintenance: add distinct strategies only, no duplication.

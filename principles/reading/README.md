@@ -1,6 +1,2 @@
-# Reading
-
-- **Core principles:** `core/` — evidence, paraphrase, logical precision.
-- **Question types:** `question-types/` — True/False/Not Given, Yes/No/Not Given, Matching Headings, Matching Information, completion, multiple choice, etc.
-
-Identify the question type and the student's observable error *before* choosing a file from [INDEX](../INDEX.md).
+# Reading — route
+Identify actual question type + observed error. Select RD-* from [machine index](../../indexes/principles_index.json) or [INDEX.md](../INDEX.md); read relevant principle/dependencies. Missing type → disclose; no invented ID.

@@ -1,3 +1,2 @@
-# Speaking
-
-Plan: `core/` for fluency, pronunciation, lexical resource, and grammar; `part-1/`, `part-2/`, `part-3/` for task-specific practice. Use flexible topic ideas rather than fixed scripts.
+# Speaking — route
+[Machine index](../../indexes/principles_index.json) → SP-CORE + relevant GN; [skills index](../../indexes/skills_index.json) → rubric and supplementary Part 2 strategy. Read actual files. Flexible ideas, not scripts. Part-specific gaps: [1](part-1/README.md), [2](part-2/README.md), [3](part-3/README.md).
