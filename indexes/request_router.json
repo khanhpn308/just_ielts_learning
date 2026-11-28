@@ -41,7 +41,9 @@
     },
     "REVIEW_ERRORS": {
       "principles_index": "principles/INDEX.md",
-      "rules": "rules/pedagogy-and-srs.md"
+      "rules": "rules/pedagogy-and-srs.md",
+      "structured_principles_index": "indexes/principles_index.json",
+      "feedback_policy": "rules/evidence-first-feedback.md"
     },
     "SAVE_PROGRESS": {
       "protocol": "rules/github-progress-sync.md",
@@ -85,7 +87,9 @@
     "SUBMIT_ANSWERS": {
       "skills": "indexes/skills_index.json",
       "principles_index": "principles/INDEX.md",
-      "read_key": "only_after_submission_or_solution_request"
+      "read_key": "only_after_submission_or_solution_request",
+      "structured_principles_index": "indexes/principles_index.json",
+      "feedback_policy": "rules/evidence-first-feedback.md"
     },
     "REVIEW_DUE_VOCABULARY": {
       "legacy_journal": "progress/vocabulary.jsonl",
@@ -95,7 +99,59 @@
     },
     "FLUENCY_ROUTINE": {
       "principles_index": "principles/INDEX.md",
-      "skills": "indexes/skills_index.json"
+      "skills": "indexes/skills_index.json",
+      "structured_principles_index": "indexes/principles_index.json",
+      "feedback_policy": "rules/evidence-first-feedback.md"
+    },
+    "LEARN_METHOD": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true
+    },
+    "VIEW_PRINCIPLES": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true
+    },
+    "LEARN_STRATEGY": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true
+    },
+    "PLAN_STUDY": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true,
+      "roadmap": "ROADMAP.md",
+      "default_principle": "GN-WF-001"
+    },
+    "DIAGNOSE_WEAKNESS": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true
+    },
+    "ASSESS_RESPONSE": {
+      "principles_index": "indexes/principles_index.json",
+      "human_index": "principles/INDEX.md",
+      "skills_index": "indexes/skills_index.json",
+      "policy": "rules/evidence-first-feedback.md",
+      "read_full_sources": true,
+      "rubric_required_for": [
+        "writing",
+        "speaking"
+      ],
+      "evidence_required": true,
+      "read_key": "only_after_relevant_submission_or_explicit_solution_request"
     }
   },
   "release_version": "1.2.0",
@@ -208,6 +264,40 @@
       "intent": "START_PRACTICE",
       "skill": "speaking",
       "part": "part-2"
+    },
+    "Cách luyện Speaking hiệu quả": {
+      "intent": "LEARN_METHOD",
+      "skill": "speaking"
+    },
+    "Cách luyện Writing": {
+      "intent": "LEARN_METHOD",
+      "skill": "writing"
+    },
+    "Các nguyên tắc Reading": {
+      "intent": "VIEW_PRINCIPLES",
+      "skill": "reading"
+    },
+    "Cách làm Matching Information": {
+      "intent": "LEARN_STRATEGY",
+      "skill": "reading",
+      "question_type": "matching-information"
+    },
+    "Lập lịch học IELTS": {
+      "intent": "PLAN_STUDY"
+    },
+    "Chấm bài Writing Task 2": {
+      "intent": "ASSESS_RESPONSE",
+      "skill": "writing",
+      "part": "task-2"
+    },
+    "Sửa bài Speaking Part 2": {
+      "intent": "ASSESS_RESPONSE",
+      "skill": "speaking",
+      "part": "part-2"
+    },
+    "Tại sao tôi nói hay bị ngập ngừng": {
+      "intent": "DIAGNOSE_WEAKNESS",
+      "skill": "speaking"
     }
   },
   "library_retrieval": {
@@ -218,5 +308,6 @@
     "path_base": "repository_root",
     "feedback_read": "after_relevant_submission_or_explicit_solution_request",
     "transport": "GitHub exact path at fixed ref, then https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>"
-  }
+  },
+  "intent_selection": "Semantic routing: method/strategy questions -> LEARN_METHOD/LEARN_STRATEGY; submitted Writing/Speaking or assessment request -> ASSESS_RESPONSE; practice request -> START_PRACTICE. No answer material for method-only requests. Follow evidence-first policy."
 }

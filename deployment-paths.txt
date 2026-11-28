@@ -240,6 +240,7 @@ indexes/listening/feedback/TEST-IELTS-VOL09-06-LIS.json
 indexes/listening/feedback/TEST-IELTS-VOL09-07-LIS.json
 indexes/listening/feedback/TEST-IELTS-VOL09-08-LIS.json
 indexes/paraphrases_index.json
+indexes/principles_index.json
 indexes/reading/PASSAGE-VOL01-01-RD01.json
 indexes/reading/PASSAGE-VOL01-01-RD02.json
 indexes/reading/PASSAGE-VOL01-01-RD03.json
@@ -5756,6 +5757,7 @@ progress/templates/error.md
 progress/templates/session.md
 progress/templates/weekly-review.md
 progress/vocabulary.jsonl
+rules/evidence-first-feedback.md
 rules/github-progress-sync.md
 rules/intent-routing.md
 rules/pedagogy-and-srs.md

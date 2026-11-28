@@ -2,8 +2,15 @@
 
 Chấp nhận cách viết hoa, dấu câu và cách nói tương đương với các mẫu trong `indexes/request_router.json`. Với câu trả lời ngắn, xét bài đang làm trước. Ưu tiên yêu cầu chỉ rõ kỹ năng, chủ đề hoặc Unit. Dùng đường dẫn tính từ gốc repo và giữ cùng ref trong một lượt.
 
+Phân biệt ý định hỏi phương pháp với ý định làm bài. Với phương pháp, chiến thuật, đánh giá hoặc nhận xét, bắt buộc áp dụng [Evidence-first feedback](evidence-first-feedback.md). Đọc `indexes/principles_index.json` và mở nguồn thật; path JSON tính từ root. Link Markdown tính từ thư mục chứa file.
+
 | Yêu cầu | Cách thực hiện |
 | --- | --- |
+| Cách luyện một kỹ năng / xem nguyên tắc | LEARN_METHOD / VIEW_PRINCIPLES: chọn skill, mở nguồn thật, không tự giao đề |
+| Cách làm dạng câu hỏi | LEARN_STRATEGY: chọn question type, mở principle/strategy phù hợp |
+| Lập lịch học | PLAN_STUDY: đọc GN-WF-001, ROADMAP, điều chỉnh theo yêu cầu và tiến độ thực |
+| Phân tích điểm yếu | DIAGNOSE_WEAKNESS: đọc nguồn liên quan, chỉ kết luận trên bằng chứng thực |
+| Chấm / sửa Writing hoặc Speaking | ASSESS_RESPONSE: đọc rubric bắt buộc, đề nếu có, principle và strategy phù hợp rồi phản hồi theo bằng chứng; không suy ra band từ checklist ngắn |
 | Học từ vựng | Xem lịch ôn, bài đang dở rồi vị trí track. Mở bài hoặc bản ghi theo ID. Khi chưa có trạng thái, mở tệp mặc định của phần `library` trong chỉ mục |
 | Học collocation / Học paraphrase / Học ngữ pháp | Mở chỉ mục tương ứng. Dùng chủ đề người học muốn, chủ đề đang học nếu có tài liệu hoặc `default_record_file`. Dạy bằng bản ghi có ngữ cảnh và ví dụ đọc được |
 | Học chủ đề Environment | Dùng `environment_and_climate`. Đọc `topics_file` của mô-đun để lấy Unit có bản ghi. Mở tệp bản ghi của một Unit. Có thể tra thêm Unit theo `unit_topics` |

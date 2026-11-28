@@ -54,6 +54,12 @@
           "test": 6,
           "passage": 1
         }
+      },
+      "principle_retrieval": {
+        "index": "indexes/principles_index.json",
+        "skill": "reading",
+        "include_relevant_general": true,
+        "feedback_policy": "rules/evidence-first-feedback.md"
       }
     },
     "listening": {
@@ -93,6 +99,12 @@
         "strategy_file": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
         "academic_verification": "source_status_varies_preserve_item_labels",
         "publication_rights": "operator_confirmation_required"
+      },
+      "principle_retrieval": {
+        "index": "indexes/principles_index.json",
+        "skill": "listening",
+        "include_relevant_general": true,
+        "feedback_policy": "rules/evidence-first-feedback.md"
       }
     },
     "writing": {
@@ -142,6 +154,12 @@
         "academic_verification": "PENDING_A09_REVERIFICATION",
         "publication_rights": "operator_confirmation_required",
         "practice_policy": "Open prompt_file only during practice. After submission or a solution request open feedback file for same item."
+      },
+      "principle_retrieval": {
+        "index": "indexes/principles_index.json",
+        "skill": "writing",
+        "include_relevant_general": true,
+        "feedback_policy": "rules/evidence-first-feedback.md"
       }
     },
     "speaking": {
@@ -175,6 +193,12 @@
         "academic_verification": "PENDING_A09_REVERIFICATION",
         "publication_rights": "operator_confirmation_required",
         "practice_policy": "Open prompt_file only during practice. After submission or a solution request open feedback file for same item."
+      },
+      "principle_retrieval": {
+        "index": "indexes/principles_index.json",
+        "skill": "speaking",
+        "include_relevant_general": true,
+        "feedback_policy": "rules/evidence-first-feedback.md"
       }
     },
     "study_guides": [

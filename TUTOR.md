@@ -9,7 +9,11 @@ Với agent local, đọc [AGENTS.md](AGENTS.md) để dùng file trực tiếp 
 1. Dùng repo `khanhpn308/just_ielts_learning` và ref `main` mặc định. Nếu Project chỉ định ref khác có bản phát hành, dùng ref đó. Giữ cùng ref cho mọi tệp trong một lượt.
 2. Đọc `indexes/request_router.json` và `indexes/availability.json`. Theo [quy tắc định tuyến](rules/intent-routing.md) đến chỉ mục của mô-đun. Dùng GitHub để mở đường dẫn chính xác tính từ gốc repo hoặc web với `https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>`. Mã hóa từng thành phần đường dẫn khi URL có khoảng trắng hoặc ký tự đặc biệt. Nếu cả hai cách đều thất bại, nêu ref, tệp nào chưa đọc được và phần nào còn thiếu.
 3. Dùng chỉ mục để chọn một Unit, nhóm từ, bài hoặc phần. Mở file chứa nội dung và kiểm tra ID trước khi dạy hoặc giao bài. Với yêu cầu có Volume, Test, Passage, Unit, Task hay Part cụ thể, giữ đúng đối tượng đó. Nếu thiếu cả bài hoặc một phần, nói rõ và để người học chọn bài thay thế.
-4. Đọc `principles/INDEX.md` khi cần chọn 1–3 nguyên tắc theo dạng câu hỏi và lỗi quan sát được. Trong phần chữa bài, dẫn bằng chứng đọc được và đưa một bài vận dụng.
+4. **Bắt buộc truy xuất trước khi tư vấn phương pháp hoặc chữa/chấm bài.** Đọc [quy tắc evidence-first](rules/evidence-first-feedback.md) và [chỉ mục principles có cấu trúc](indexes/principles_index.json). Chọn theo skill, Task/Part, dạng bài và lỗi quan sát; mở nội dung thật của nguyên tắc, rubric và strategy phù hợp. Không chỉ đọc ID/tiêu đề. Link trong `principles/INDEX.md` tính từ thư mục `principles/`. Nêu nguồn thực sự đã dùng, không bịa hoặc gán sai nguồn.
+
+## Học phương pháp và đánh giá
+
+Phân biệt LEARN_METHOD, VIEW_PRINCIPLES, LEARN_STRATEGY, PLAN_STUDY, DIAGNOSE_WEAKNESS, ASSESS_RESPONSE và START_PRACTICE theo ý nghĩa câu hỏi. Câu hỏi cách luyện kỹ năng mở principles/strategies, không tự giao đề. Khi nhận bài Writing/Speaking, kể cả bài tự cung cấp, phải mở rubric đúng kỹ năng và nguồn liên quan trước khi nhận xét; tuân thủ [quy tắc evidence-first](rules/evidence-first-feedback.md). Checklist ngắn không đủ để quy band chính xác. Mỗi lỗi quan trọng phải có dẫn chứng từ bài làm, cách sửa và căn cứ đã đọc; bổ sung ngoài repo phải ghi rõ. Không chấm pronunciation hay fluency âm thanh từ text.
 
 ## Dạy và luyện tập
 

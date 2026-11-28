@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0.0",
+  "path_base": "repository_root",
+  "source_index": "principles/INDEX.md",
+  "generation": "Atomic records derived from canonical index. Update when canonical principles change; check frontmatter. Supplementary sources are separate.",
+  "atomic_count": 22,
+  "by_skill": {
+    "general": [
+      "GN-CORE-001",
+      "GN-CORE-002",
+      "GN-CORE-003",
+      "GN-VOC-001",
+      "GN-VOC-002",
+      "GN-VOC-003",
+      "GN-VOC-004",
+      "GN-WF-001"
+    ],
+    "reading": [
+      "RD-CORE-001",
+      "RD-CORE-002",
+      "RD-MI-001",
+      "RD-MI-002",
+      "RD-MI-003",
+      "RD-MI-004",
+      "RD-MI-005",
+      "RD-TFNG-001"
+    ],
+    "listening": [
+      "LS-CORE-001"
+    ],
+    "writing": [],
+    "speaking": [
+      "SP-CORE-001",
+      "SP-CORE-002",
+      "SP-CORE-003",
+      "SP-CORE-004",
+      "SP-CORE-005"
+    ]
+  },
+  "principles": {
+    "GN-CORE-001": {
+      "id": "GN-CORE-001",
+      "title": "Direct Conceptual Association",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "word_by_word_translation",
+        "slow_lexical_retrieval"
+      ],
+      "status": "draft",
+      "path": "principles/general/direct-conceptual-association.md"
+    },
+    "GN-CORE-002": {
+      "id": "GN-CORE-002",
+      "title": "Knowledge to Automatic Skill",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "recognition_without_production",
+        "slow_grammar_retrieval"
+      ],
+      "status": "draft",
+      "path": "principles/general/knowledge-to-automatic-skill.md"
+    },
+    "GN-CORE-003": {
+      "id": "GN-CORE-003",
+      "title": "Input Output Integration",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "input_without_output",
+        "recognition_without_production"
+      ],
+      "status": "draft",
+      "path": "principles/general/input-output-integration.md"
+    },
+    "GN-VOC-001": {
+      "id": "GN-VOC-001",
+      "title": "First Language as Temporary Support",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "translation_only_vocabulary",
+        "abstract_word_confusion"
+      ],
+      "status": "draft",
+      "path": "principles/general/first-language-support.md"
+    },
+    "GN-VOC-002": {
+      "id": "GN-VOC-002",
+      "title": "Personalized Vocabulary Production",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "passive_vocabulary",
+        "new_word_without_usage"
+      ],
+      "status": "draft",
+      "path": "principles/general/personalized-vocabulary-production.md"
+    },
+    "GN-VOC-003": {
+      "id": "GN-VOC-003",
+      "title": "Reusable Language Chunks",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "word_by_word_assembly",
+        "limited_collocation_retrieval"
+      ],
+      "status": "draft",
+      "path": "principles/general/reusable-language-chunks.md"
+    },
+    "GN-VOC-004": {
+      "id": "GN-VOC-004",
+      "title": "Need Driven Vocabulary Learning",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "observed_lexical_gap",
+        "unable_to_express_idea"
+      ],
+      "status": "draft",
+      "path": "principles/general/need-driven-vocabulary.md"
+    },
+    "GN-WF-001": {
+      "id": "GN-WF-001",
+      "title": "Weekly Fluency Practice Schedule",
+      "skill": "general",
+      "question_types": [],
+      "triggers": [
+        "weekly_study_plan",
+        "daily_fluency_practice",
+        "monthly_fluency_review"
+      ],
+      "status": "draft",
+      "path": "principles/general/weekly-fluency-schedule.md"
+    },
+    "LS-CORE-001": {
+      "id": "LS-CORE-001",
+      "title": "Accessible Listening for Automatic Recognition",
+      "skill": "listening",
+      "question_types": [],
+      "triggers": [
+        "slow_word_recognition",
+        "input_too_difficult",
+        "fluency_input"
+      ],
+      "status": "draft",
+      "path": "principles/listening/core/accessible-listening.md"
+    },
+    "RD-CORE-001": {
+      "id": "RD-CORE-001",
+      "title": "Evidence-Based Answering",
+      "skill": "reading",
+      "question_types": [],
+      "triggers": [
+        "missing_textual_evidence",
+        "guessing_from_background_knowledge"
+      ],
+      "status": "draft",
+      "path": "principles/reading/core/evidence-based-answering.md"
+    },
+    "RD-CORE-002": {
+      "id": "RD-CORE-002",
+      "title": "Accessible Reading for Automatic Recognition",
+      "skill": "reading",
+      "question_types": [],
+      "triggers": [
+        "slow_word_recognition",
+        "input_too_difficult",
+        "fluency_input"
+      ],
+      "status": "draft",
+      "path": "principles/reading/core/accessible-reading.md"
+    },
+    "RD-MI-001": {
+      "id": "RD-MI-001",
+      "title": "Question Decomposition",
+      "skill": "reading",
+      "question_types": [
+        "matching-information"
+      ],
+      "triggers": [
+        "searching_with_full_prompt",
+        "misidentifying_information_target"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/matching-information/question-decomposition.md"
+    },
+    "RD-MI-002": {
+      "id": "RD-MI-002",
+      "title": "Semantic Anchor Identification",
+      "skill": "reading",
+      "question_types": [
+        "matching-information"
+      ],
+      "triggers": [
+        "exact_keyword_dependency",
+        "unable_to_locate_candidate_paragraph"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/matching-information/semantic-anchor-identification.md"
+    },
+    "RD-MI-003": {
+      "id": "RD-MI-003",
+      "title": "Exact Information Evidence Verification",
+      "skill": "reading",
+      "question_types": [
+        "matching-information"
+      ],
+      "triggers": [
+        "choosing_paragraph_without_evidence",
+        "incomplete_question_match"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/matching-information/evidence-verification.md"
+    },
+    "RD-MI-004": {
+      "id": "RD-MI-004",
+      "title": "Topic-Match Distractor Elimination",
+      "skill": "reading",
+      "question_types": [
+        "matching-information"
+      ],
+      "triggers": [
+        "topic_match_not_information_match",
+        "premature_selection_on_keywords"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/matching-information/distractor-elimination.md"
+    },
+    "RD-MI-005": {
+      "id": "RD-MI-005",
+      "title": "Paragraph Reuse and Instruction Checks",
+      "skill": "reading",
+      "question_types": [
+        "matching-information"
+      ],
+      "triggers": [
+        "assuming_one_to_one_paragraph_mapping",
+        "ignoring_answer_reuse_instructions"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/matching-information/paragraph-reuse-and-instructions.md"
+    },
+    "RD-TFNG-001": {
+      "id": "RD-TFNG-001",
+      "title": "Distinguish FALSE from NOT GIVEN",
+      "skill": "reading",
+      "question_types": [
+        "true-false-not-given"
+      ],
+      "triggers": [
+        "confuse_false_not_given",
+        "unsupported_inference"
+      ],
+      "status": "draft",
+      "path": "principles/reading/question-types/true-false-not-given/false-vs-not-given.md"
+    },
+    "SP-CORE-001": {
+      "id": "SP-CORE-001",
+      "title": "Same Topic 4 3 2 Fluency Practice",
+      "skill": "speaking",
+      "question_types": [],
+      "triggers": [
+        "speaking_hesitation",
+        "word_by_word_assembly",
+        "fluency_practice"
+      ],
+      "status": "draft",
+      "path": "principles/speaking/core/4-3-2-fluency-practice.md"
+    },
+    "SP-CORE-002": {
+      "id": "SP-CORE-002",
+      "title": "Correct Errors Before Repetition",
+      "skill": "speaking",
+      "question_types": [],
+      "triggers": [
+        "repeated_grammar_error",
+        "repeated_collocation_error"
+      ],
+      "status": "draft",
+      "path": "principles/speaking/core/correct-before-repetition.md"
+    },
+    "SP-CORE-003": {
+      "id": "SP-CORE-003",
+      "title": "Daily Self Talk",
+      "skill": "speaking",
+      "question_types": [],
+      "triggers": [
+        "limited_speaking_exposure",
+        "unable_to_express_idea"
+      ],
+      "status": "draft",
+      "path": "principles/speaking/core/daily-self-talk.md"
+    },
+    "SP-CORE-004": {
+      "id": "SP-CORE-004",
+      "title": "Fluency Stability Over Speed",
+      "skill": "speaking",
+      "question_types": [],
+      "triggers": [
+        "long_pauses",
+        "uneven_speech",
+        "rushed_speech"
+      ],
+      "status": "draft",
+      "path": "principles/speaking/core/fluency-stability.md"
+    },
+    "SP-CORE-005": {
+      "id": "SP-CORE-005",
+      "title": "Monthly Speaking Progress Check",
+      "skill": "speaking",
+      "question_types": [],
+      "triggers": [
+        "monthly_fluency_review",
+        "memorization_without_transfer"
+      ],
+      "status": "draft",
+      "path": "principles/speaking/core/monthly-speaking-progress.md"
+    }
+  },
+  "rubrics": {
+    "writing": {
+      "path": "knowledge/writing/rubrics/writing-band-checklists.md",
+      "scope": "summary checklist, not full band descriptors"
+    },
+    "speaking": {
+      "path": "knowledge/speaking/rubrics/speaking-band-checklists.md",
+      "scope": "summary checklist, text-only restrictions"
+    }
+  },
+  "supplementary_sources": [
+    {
+      "id": "NB26-WR-T1-PROCESS-001",
+      "skill": "writing",
+      "scope": "Task 1 process only",
+      "path": "library/private/staging/normalized/ngocbach/principles/NB26-WR-T1-PROCESS-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "NB26-WR-SELFSTUDY-001",
+      "skill": "writing",
+      "scope": "Writing study workflow, not band criteria",
+      "path": "library/private/staging/normalized/ngocbach/principles/NB26-WR-SELFSTUDY-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "NB26-WR-PROMPT-ANALYSIS-001",
+      "skill": "writing",
+      "scope": "Task 2 prompt scope, applicable question types",
+      "path": "library/private/staging/normalized/ngocbach/principles/NB26-WR-PROMPT-ANALYSIS-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "NB26-SP-PART2-MERGE-001",
+      "skill": "speaking",
+      "scope": "Part 2 flexible story transfer, not scoring criteria",
+      "path": "library/private/staging/normalized/ngocbach/principles/NB26-SP-PART2-MERGE-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "STRAT-NB26-PROC-001",
+      "skill": "writing",
+      "scope": "Task 1 process only",
+      "path": "library/private/staging/normalized/ngocbach/writing/strategies/STRAT-NB26-PROC-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "STRAT-NB26-WR-001",
+      "skill": "writing",
+      "scope": "Writing self-study workflow",
+      "path": "library/private/staging/normalized/ngocbach/writing/strategies/STRAT-NB26-WR-001.md",
+      "status": "PENDING_A09_REVERIFICATION"
+    },
+    {
+      "id": "LS-AUTH-001",
+      "skill": "listening",
+      "scope": "Listening strategies; audio diagnosis requires audio",
+      "path": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+      "status": "tutor_authored"
+    }
+  ],
+  "method_defaults": {
+    "speaking": [
+      "SP-CORE-001",
+      "SP-CORE-002",
+      "SP-CORE-003",
+      "SP-CORE-004",
+      "SP-CORE-005"
+    ],
+    "reading": [
+      "RD-CORE-001",
+      "RD-CORE-002"
+    ],
+    "listening": [
+      "LS-CORE-001",
+      "LS-AUTH-001"
+    ],
+    "writing": [
+      "NB26-WR-SELFSTUDY-001",
+      "STRAT-NB26-WR-001"
+    ],
+    "general": [
+      "GN-CORE-002",
+      "GN-CORE-003",
+      "GN-WF-001"
+    ]
+  },
+  "note": "Read actual files before use. Draft/pending does not mean verified. No atomic Writing-specific records currently; use actual Writing rubric and applicable supplementary sources, not invented WR IDs."
+}

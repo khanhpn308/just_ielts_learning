@@ -10,12 +10,12 @@
   "publication_rights": "operator_confirmation_required_for_selected_source_materials",
   "academic_verification": "separate_per_module_and_item",
   "release_paths": "deployment-paths.txt",
-  "file_count": 5764,
-  "checksummed_file_count": 5763,
+  "file_count": 5766,
+  "checksummed_file_count": 5765,
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175786130,
+  "total_checksummed_bytes": 175811785,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -44,8 +44,8 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "005a2c8b38ccba588fae06d0f075648431e46f0bc5894fb21cf114562a9901fa",
-      "size_bytes": 5980
+      "sha256": "ad810c04e3a4315bc7978c35dfef38f82300b6b90e7e29b981f4e3224292b704",
+      "size_bytes": 6377
     },
     {
       "path": "README.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "6a9bc2e63927ae17aa915512cdaf608cf1baea9650a4d703c002276d291b5fcf",
-      "size_bytes": 6641
+      "sha256": "401a065a23faec72aaebc2999e139caed6e6268dbbb9fd501d94e204e45e8a4a",
+      "size_bytes": 7754
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -129,8 +129,8 @@
     },
     {
       "path": "deployment-paths.txt",
-      "sha256": "3ed7accd696e9ba247f3b8efa5eae80caaa9427a134400856c20cce219b36559",
-      "size_bytes": 451964
+      "sha256": "0241cf0a143a06d0a751d51c6d25d262b6b3392f025927ad17c4cc14725e4d49",
+      "size_bytes": 452027
     },
     {
       "path": "indexes/availability.json",
@@ -1248,6 +1248,11 @@
       "size_bytes": 3302
     },
     {
+      "path": "indexes/principles_index.json",
+      "sha256": "7ec37aaaa72f4aa5dd3ca4656d9b92219026429187bba3035244bd94792b0097",
+      "size_bytes": 12075
+    },
+    {
       "path": "indexes/reading/PASSAGE-VOL01-01-RD01.json",
       "sha256": "5baedc3e0a7efb53a3908d4475667e95ae13b10cbe4294d12ce73ac93e16ad1d",
       "size_bytes": 9049
@@ -2039,13 +2044,13 @@
     },
     {
       "path": "indexes/request_router.json",
-      "sha256": "0805868e2119ae46e18c82e0d32eb2bdda1fcb25e842924387d9a08d0f24a373",
-      "size_bytes": 6752
+      "sha256": "4aadffc614ccc342eb5e8aa15eefc24ba91fc250414be356dc9ff6e913cb3525",
+      "size_bytes": 10212
     },
     {
       "path": "indexes/skills_index.json",
-      "sha256": "4f665fc816c3a05c8ddef24ff00cf1649090c245c9b3ceec3b4b0724c2722c2d",
-      "size_bytes": 7633
+      "sha256": "6f8bc3b284e4409bd1652c691a38f23411ed32b4eb74d446c870b51ba8e05ef2",
+      "size_bytes": 8524
     },
     {
       "path": "indexes/speaking/feedback/SP-NB26PAIR-GRP-01.json",
@@ -28823,14 +28828,19 @@
       "size_bytes": 0
     },
     {
+      "path": "rules/evidence-first-feedback.md",
+      "sha256": "bddd0f7bf0fc5e9e7c00bb34b9f2c8463a9c2fce19f153fd212efc4e503a9733",
+      "size_bytes": 6570
+    },
+    {
       "path": "rules/github-progress-sync.md",
       "sha256": "d1be7372db266496d5b1a9874280b0bcae9c56ea7ce1108967434f02adb4d170",
       "size_bytes": 2740
     },
     {
       "path": "rules/intent-routing.md",
-      "sha256": "ba96e39fb0c888128e49f759ec0e640e29b427de0b59e132192f154c94e5714b",
-      "size_bytes": 4416
+      "sha256": "a73fe66ca65def0226e890f004f92b5dcf84b54bfcc19f368bdcfc024a7e8212",
+      "size_bytes": 5502
     },
     {
       "path": "rules/pedagogy-and-srs.md",
