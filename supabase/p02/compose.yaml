@@ -1,0 +1,80 @@
+name: ielts-p02
+services:
+  db:
+    image: supabase/postgres:17.6.1.136@sha256:f371b5f3f2ac0a05703f33d6e6134515fb2498cab708fb948a0aeb7481467c00
+    environment:
+      POSTGRES_PASSWORD: ${P02_DB_PASSWORD:?Generate local credentials}
+      P02_AUTH_DB_PASSWORD: ${P02_AUTH_DB_PASSWORD:?Generate local credentials}
+      P02_REST_DB_PASSWORD: ${P02_REST_DB_PASSWORD:?Generate local credentials}
+    volumes:
+      - ./init-roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-p02-roles.sql:ro
+    command: [postgres, -c, config_file=/etc/postgresql/postgresql.conf, -c, log_statement=none, -c, log_min_error_statement=panic, -c, log_parameter_max_length=0, -c, log_parameter_max_length_on_error=0, -c, log_min_messages=warning]
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, postgres]
+      interval: 1s
+      timeout: 3s
+      retries: 60
+  auth:
+    image: supabase/gotrue:v2.199.0@sha256:85c8323c05854ba911a8b2968c513e7e1b4cf7ebf75a30124ae923e7127cf01f
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:55421:9999"
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: http://127.0.0.1:55421
+      GOTRUE_SITE_URL: http://127.0.0.1:55422
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:${P02_AUTH_DB_PASSWORD}@db:5432/postgres?search_path=auth
+      GOTRUE_DISABLE_SIGNUP: "true"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_EXTERNAL_ANONYMOUS_USERS_ENABLED: "false"
+      GOTRUE_EXTERNAL_PHONE_ENABLED: "false"
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_ISSUER: http://127.0.0.1:55421
+      GOTRUE_JWT_EXP: 300
+      GOTRUE_JWT_SECRET: ${P02_JWT_SECRET:?Generate local credentials}
+      GOTRUE_LOG_LEVEL: fatal
+      GOTRUE_LOG_SQL: none
+  rest:
+    image: postgrest/postgrest:v14.18@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf
+    depends_on:
+      - db
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${P02_REST_DB_PASSWORD}@db:5432/postgres
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_DB_SCHEMAS: ielts_p02_api
+      PGRST_DB_EXTRA_SEARCH_PATH: pg_catalog
+      PGRST_JWT_SECRET: ${P02_JWT_SECRET}
+      PGRST_JWT_AUD: authenticated
+      PGRST_DB_MAX_ROWS: 1
+      PGRST_DB_POOL: 1
+      PGRST_LOG_LEVEL: crit
+  gateway:
+    image: python:3.12.12-alpine@sha256:2d91681153dd4b8cdb52d4fd34a17b9edbafa4dd3086143cfd4b6c3a84c1acb0
+    user: "65534:65534"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    depends_on:
+      - auth
+      - rest
+    ports:
+      - "127.0.0.1:55422:8080"
+    volumes:
+      - ./gateway.py:/app/gateway.py:ro
+    environment:
+      P02_AUTH_URL: http://auth:9999
+      P02_ISSUER: http://127.0.0.1:55421
+      P02_REST_URL: http://rest:3000
+    command: [python, /app/gateway.py]
+
+networks:
+  default:
+    driver: bridge

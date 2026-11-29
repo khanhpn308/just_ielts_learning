@@ -6,3 +6,6 @@
 .env.keys
 .env.local
 .env.*.local
+
+# P02 synthetic lab secrets and process evidence.
+p02/.local/
