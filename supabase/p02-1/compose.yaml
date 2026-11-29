@@ -1,0 +1,14 @@
+# Compose resolves these paths relative to the first file (supabase/p02).
+services:
+  auth:
+    environment:
+      GOTRUE_OAUTH_SERVER_ENABLED: "true"
+      GOTRUE_OAUTH_SERVER_ALLOW_DYNAMIC_REGISTRATION: "true"
+      GOTRUE_OAUTH_SERVER_AUTHORIZATION_PATH: /oauth/consent
+    pull_policy: never
+  db:
+    pull_policy: never
+  rest:
+    pull_policy: never
+  gateway:
+    pull_policy: never

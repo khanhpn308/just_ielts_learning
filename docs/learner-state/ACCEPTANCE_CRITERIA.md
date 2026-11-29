@@ -29,3 +29,16 @@ PASS: all P0 requirements and safety gates satisfied with reproducible evidence;
 - [x] Logical requirements, data contract, security, implementation sequence and planned tests drafted.
 - [ ] Owner review of default consent, SRS edge clarifications, security gateway and backup targets.
 - [ ] P01 physical schema/ERD and executable tests (next work package).
+
+## P02.1B distribution acceptance additions
+
+AC-15 remains open until actual cross-client write, receipt and read-back are verified. Retain ChatGPT and Codex in the gate and record equivalent support evidence or explicit limitations for every additional client target.
+
+| ID | Requirement | Test / expected outcome |
+|---|---|---|
+| AC-16 | NFR-11/12 | Install twice with separate projects, owners, OAuth grants and signing keys. Same event IDs stay independent. Each direction of foreign credentials and client misbinding fails. Verify direct RPC resource, permission and owner enforcement. |
+| AC-17 | FR-17/18 | Use eligible clients against one learner. Verify matching authoritative progress, revisions and receipt behavior, including fresh conversations. Record documented-only and unsupported client/account contexts explicitly. |
+| AC-18 | NFR-13 | Validate eligible hosted HTTPS OAuth, direct RPC guards and finite Streamable HTTP with learner computer off. Record Free-plan availability, limits, pause behavior and any separate client entitlement. |
+| AC-19 | NFR-14 | Install from clean checkout. Rehearse safe upgrade, key rotation, backup and restore. Compare state and receipts before and after. Keep operator rollback and recovery evidence. |
+
+Local passing checks are partial evidence for AC-16 and AC-17. Complete hosted and release-gate testing in P02.1C and P08. P09 validates the evidence independently.

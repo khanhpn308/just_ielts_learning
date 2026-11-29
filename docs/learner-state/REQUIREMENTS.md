@@ -37,3 +37,18 @@ Status: proposed, traceable to ACCEPTANCE_CRITERIA.md. MUST retain current pedag
 
 ## Decisions requiring implementation confirmation
 Standing consent defaults OFF; no broad automatic write granted at P00. Review-count and same-day edge semantics in DATA_CONTRACT.md are proposed clarifications, requiring P01/P04 fixture approval. Retest intervals for non-vocabulary errors are not specified in current corpus; store explicit planned date, do not invent mandatory policy. No confirmed runtime connector yet; P06 is a mandatory gate.
+
+## P02.1B distribution requirements
+
+The owner approved the distribution model. Existing identifiers and wording retain their original meanings. These P0 requirements add deployment, authentication and support coverage.
+
+| ID | MUST requirement |
+|---|---|
+| FR-17 | Resolve each authorized client account and Project context to the explicitly authenticated installation-local learner. Read the same committed state across clients. Preserve consent, revisions and receipt semantics when writes become available. |
+| FR-18 | Discover the versioned bounded MCP operations. Keep client installation, source access and confirmation handling in adapters with shared Tutor rules and business semantics. Report unavailable operations and unsupported account contexts accurately. |
+| NFR-11 | Provision and own an independent Supabase project using versioned artifacts. Keep data, credentials, OAuth grants, keys and administration isolated between installations. Central registration, telemetry and maintainer access remain optional only if separately authorized. |
+| NFR-12 | For remote MCP require verified issuer, signing key, expiry, subject, intended resource, approved client, live grant or session and operation permission. Enforce ownership and permission at each callable database boundary. |
+| NFR-13 | Offer a validated hosted option that can run with the learner computer off, within verified Free-tier constraints where eligible. Report project pauses, client subscription requirements and unsupported transport behavior. |
+| NFR-14 | Install from clean checkout and upgrade independently with reproducible version history, key rotation, state-preserving recovery, and owner-controlled backup and restore. |
+
+Trace each new requirement in [P02.1B traceability](p02-1/p02-1b/P02_1B_REQUIREMENTS_TRACEABILITY.md).

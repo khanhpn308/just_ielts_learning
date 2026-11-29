@@ -43,3 +43,7 @@ Proposed explicit edge fixtures for P04 (do not silently change current rule):
 
 ## Analytics definitions
 Unique new items: first introduction date; reviewed unique items vs number of assessment events vs review_count (daily capped) are separate; due count snapshot as of a specific date; retention rate = independent recalled/productive outcomes / eligible assessed review events with denominator and same-day treatment declared; error frequency = observed occurrences, not group count; reading/listening accuracy only verified eligible items; report unseen/repeat separately; writing/speaking rubric estimates unofficial with unavailable dimensions null. Session counts distinguish started vs completed. Duration totals only from measured/reported values, coverage disclosed.
+
+## P02.1B deployment and interface versions
+
+Scope logical identifiers and receipts to the installation and the verified owner. Keep P01 v1 wire schemas, typed events, payload equality, revisions and receipt semantics. Record installation UUID, project ref, schema migration versions, accepted event versions, policy IDs, MCP interface version and release commit in owner-controlled deployment metadata. Use `tools/list` to discover deployed operations and `initialize` for transport negotiation. Read-only pilot operations are `health_check`, `get_my_profile` and `get_event_receipt`. Future commands retain write semantics and consent checks. [Universal MCP contract](p02-1/p02-1b/UNIVERSAL_MCP_CONTRACT.md)

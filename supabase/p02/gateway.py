@@ -104,6 +104,12 @@ def call_tool(name, args, bearer):
 
 
 class Gateway(BaseHTTPRequestHandler):
+    allowed_origin = "http://127.0.0.1:55422"
+    auth_challenge = "Bearer"
+
+    def authorize(self, bearer):
+        return None if authenticate(bearer) else 401
+
     def setup(self):
         super().setup()
         self.connection.settimeout(5)
@@ -119,7 +125,7 @@ class Gateway(BaseHTTPRequestHandler):
         self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(body)))
         if status == 401:
-            self.send_header("WWW-Authenticate", "Bearer")
+            self.send_header("WWW-Authenticate", self.auth_challenge)
         self.end_headers()
         self.wfile.write(body)
 
@@ -134,7 +140,7 @@ class Gateway(BaseHTTPRequestHandler):
     def do_POST(self):
         if self.path != "/mcp":
             return self.error(404, "route not found")
-        if self.headers.get("Origin") not in (None, "http://127.0.0.1:55422"):
+        if self.headers.get("Origin") not in (None, self.allowed_origin):
             return self.error(403, "origin denied")
         if self.headers.get("Transfer-Encoding") or len(self.headers.get_all("Content-Length", [])) != 1:
             return self.error(400, "one content length required")
@@ -147,8 +153,9 @@ class Gateway(BaseHTTPRequestHandler):
             return self.error(415, "expected JSON")
         bearer = self.headers.get("Authorization", "")
         try:
-            if len(bearer) > 4096 or not authenticate(bearer):
-                return self.error(401, "authentication required")
+            status = 401 if len(bearer) > 4096 else self.authorize(bearer)
+            if status is not None:
+                return self.error(status, "authentication required" if status == 401 else "permission denied")
         except (OSError, ValueError, AttributeError):
             return self.error(502, "authentication unavailable")
         try:

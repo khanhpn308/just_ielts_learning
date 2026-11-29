@@ -1,0 +1,20 @@
+# Third Compose file after supabase/p02/compose.yaml and supabase/p02-1/compose.yaml.
+services:
+  auth:
+    ports: !override
+      - "127.0.0.1:${LAB_AUTH_PORT:?}:9999"
+    environment:
+      API_EXTERNAL_URL: http://127.0.0.1:${LAB_AUTH_PORT:?}
+      GOTRUE_JWT_ISSUER: http://127.0.0.1:${LAB_AUTH_PORT:?}
+      GOTRUE_SITE_URL: http://127.0.0.1:${LAB_MCP_PORT:?}
+      GOTRUE_HOOK_CUSTOM_ACCESS_TOKEN_ENABLED: "true"
+      GOTRUE_HOOK_CUSTOM_ACCESS_TOKEN_URI: pg-functions://postgres/ielts_p021b/access_token_hook
+  gateway:
+    ports: !override
+      - "127.0.0.1:${LAB_MCP_PORT:?}:8080"
+    volumes:
+      - ../p02-1/p02-1b/gateway.py:/app/oauth_gateway.py:ro
+    environment:
+      P02_ISSUER: http://127.0.0.1:${LAB_AUTH_PORT:?}
+      LAB_MCP_ORIGIN: http://127.0.0.1:${LAB_MCP_PORT:?}
+    command: [python, /app/oauth_gateway.py]

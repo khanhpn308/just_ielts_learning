@@ -32,3 +32,7 @@ Read-only role probe against the actual Supabase connection showed `current_user
 
 ## STOP
 No production schema changes, personal-data writes or authorization changes in P00. P02 must verify project API configuration and security advisors; P06 must prove restricted end-to-end read/write in real clients, including negative tests. Management SELECT 1 is insufficient.
+
+## P02.1B remote boundary
+
+Treat each deployment as a separate issuer, resource and database trust boundary. Use exact issuer and canonical resource matching, reviewed OAuth registrations, authorization code with S256, short access lifetimes and explicit revocation behavior. Bind learner access to the verified Supabase Auth subject and server-owned policy. Enforce permission in every exposed learner operation as well as at MCP ingress. Verify denied cross-installation requests and role escalation on the actual Data API. AI Projects are organizational contexts. Credential isolation between people sharing one account requires positive client evidence. Keep administration in an operator-only plane. [Identity model](p02-1/p02-1b/IDENTITY_AND_DEPLOYMENT_MODEL.md) · [OAuth security tests](p02-1/p02-1b/OAUTH_SECURITY_TEST_REPORT.md)

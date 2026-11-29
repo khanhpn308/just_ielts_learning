@@ -36,3 +36,7 @@ Previous read-only connectivity test: SELECT 1 returned 1; PostgreSQL 17.12; pub
 
 ## Limitations
 Actual .learner/ contents and private checkpoints not inspected; source normalization implementation and full corpus index not audited; no live writes or production configuration verification. Database role check is evidence of privilege, not proof of RLS protections. Official MCP and RLS documentation checked (see SECURITY_MODEL.md); changelog markdown endpoint could not be rendered by web fetch, recheck before implementation.
+
+## P02.1B audit addendum
+
+Keep the original findings tied to the stable main commit. P02.1B reviewed the approved P02 branch and preserved the previously untracked P02.1 artifacts and P00 ZIP. The runtime audit adds no production observations. [Baseline and actual checks](p02-1/p02-1b/P02_1B_IMPLEMENTATION_REPORT.md)

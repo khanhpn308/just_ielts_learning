@@ -1,0 +1,15 @@
+# Parsed against tunnel-client v0.0.21. OAuth discovery remains enabled.
+# Set CONTROL_PLANE_TUNNEL_ID and CONTROL_PLANE_API_KEY in the operator terminal.
+# This upstream demonstrates the current discovery blocker. Use doctor for diagnosis.
+config_version: 1
+control_plane:
+  api_key: env:CONTROL_PLANE_API_KEY
+mcp:
+  server_urls:
+    - channel: main
+      url: http://127.0.0.1:55422/mcp
+  oauth_discovery: auto
+health:
+  listen_addr: 127.0.0.1:0
+admin_ui:
+  open_browser: false

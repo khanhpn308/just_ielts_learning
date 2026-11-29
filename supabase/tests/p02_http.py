@@ -22,6 +22,8 @@ EVENTS = [f"00000000-0000-4000-8000-{n:012}" for n in (1, 2)]
 TOOLS = {"health_check", "get_my_profile", "get_event_receipt"}
 ENV_FILE = Path(sys.argv[1])
 MODE = sys.argv[2]
+if MODE == "provision" and len(sys.argv) == 4:
+    AUTH = f"http://127.0.0.1:{int(sys.argv[3])}"
 SECRETS = dict(line.split("=", 1) for line in ENV_FILE.read_text().splitlines())
 SENSITIVE = [*SECRETS.values(), *EMAILS, "P02-PRIVATE-PAYLOAD-CANARY"]
 OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))

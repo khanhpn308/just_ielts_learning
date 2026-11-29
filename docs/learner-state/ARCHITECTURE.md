@@ -40,3 +40,9 @@ No claims of mastery from copying, unsupported grades, or completed units from m
 
 ## OUTPUT / TRANSFER
 P01 must provide ERD, schema, constraints, indices, transaction boundaries and fixture plan. No DDL or live changes in P00.
+
+## P02.1B distribution decision
+
+The owner approved independent learner-operated deployments for v2.0. The earlier ADR-06 design remains the historical single-deployment baseline. ADR-08 extends it with one owner-controlled Supabase project per installation and a common restricted MCP interface consumed by multiple independently authenticated clients. The project Auth subject owns data inside the installation. Projects, conversations and provider identities only supply client context.
+
+Prefer short, stateless HTTPS MCP requests to a project-owned Edge Function, conditional on hosted resource-bound OAuth and direct RPC enforcement. Keep the local gateway and optional tunnel for isolated development. Publish versioned source and operational tooling through GitHub. Keep learner state, signing material, client registrations and operator access inside each installation. See [ADR-08](p02-1/p02-1b/ARCHITECTURE_DECISION_RECORD.md) and [change history](p02-1/p02-1b/ARCHITECTURE_CHANGE_IMPACT.md).
