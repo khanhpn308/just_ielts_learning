@@ -484,6 +484,14 @@ def main():
               "after", hashlib.sha256(wire(after)).hexdigest(), flush=True)
         pagination(client, outsider, foreign_token, a, owner_a, filters)
         byte_pages(client, a, owner_a, fixture)
+        if os.environ.get("P06_TUTOR") == "1":
+            sys.path.insert(0, str(lab.docs.parents[1] / "tutor/p06-2"))
+            from integration import verify
+            tutor_a, tutor_owner_a = lab.token_for("A")
+            tutor_b, tutor_owner_b = lab.token_for("B")
+            assert (tutor_owner_a, tutor_owner_b) == (owner_a, owner_b)
+            verify(Client(port, tutor_a).ready(), Client(port, tutor_b).ready(),
+                   p05, fixture, tutor_b, tutor_owner_a, tutor_owner_b)
         before_faults = p05.history_hash()
         upstream_faults(client)
         lab.check("P06.1 error paths leave authoritative learning hashes unchanged", p05.history_hash() == before_faults)
