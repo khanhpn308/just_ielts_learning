@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/v1/committed-event.schema.json",
+  "type": "object",
+  "properties": {
+    "learner_id": {
+      "$ref": "common.schema.json#/$defs/uuid"
+    },
+    "batch_id": {
+      "$ref": "common.schema.json#/$defs/uuid"
+    },
+    "batch_position": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "source_ref_id": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "received_at": {
+      "$ref": "common.schema.json#/$defs/instant"
+    },
+    "payload_hash": {
+      "$ref": "common.schema.json#/$defs/hash"
+    },
+    "committed_revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "commit_sequence": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "consent_basis": {
+      "enum": [
+        "explicit",
+        "standing",
+        "consent_change",
+        "operator_import"
+      ]
+    },
+    "consent_version": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    }
+  },
+  "required": [
+    "learner_id",
+    "batch_id",
+    "batch_position",
+    "source_ref_id",
+    "received_at",
+    "payload_hash",
+    "committed_revision",
+    "commit_sequence",
+    "consent_basis",
+    "consent_version"
+  ],
+  "$ref": "event.schema.json",
+  "unevaluatedProperties": false
+}

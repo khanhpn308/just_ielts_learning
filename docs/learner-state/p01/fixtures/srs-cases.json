@@ -1,0 +1,23 @@
+{
+  "policy": "srs-v1-draft",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "intervals_days": [1, 2, 3, 7, 16, 30],
+  "cases": [
+    {"id":"introduced","state":null,"event":"introduction_only","date":"2026-11-29","expected":{"level":0,"stage":0,"outcome":"not_assessed","last_review_date":null,"due":"2026-11-30","review_count":0,"lapse_count":0},"status":"confirm_initial_values"},
+    {"id":"first-day-assessment","state":{"stage":0,"due":"2026-11-30","last_review_date":null},"event":"recalled","date":"2026-11-29","expected":{"stage":0,"due":"2026-11-30","level":2},"status":"confirm_review_counter"},
+    {"id":"first-assessment-late","state":{"stage":0,"due":"2026-11-30","last_review_date":null},"event":"recalled","date":"2026-12-01","alternatives":[{"stage":0,"due":"2026-12-02"},{"stage":1,"due":"2026-12-03"}],"status":"owner_decision"},
+    {"id":"stage-progression","state":{"stage":0,"due":"2026-11-29","last_review_date":"2026-11-28"},"event":"recalled_at_each_due_date","dates":["2026-11-29","2026-12-01","2026-12-04","2026-12-11","2026-12-27","2027-01-26"],"expected_stages":[1,2,3,4,5,5],"expected_due_dates":["2026-12-01","2026-12-04","2026-12-11","2026-12-27","2027-01-26","2027-02-25"],"status":"planned"},
+    {"id":"early-productive","state":{"stage":2,"due":"2026-12-02"},"event":"productive_independent_new_context","date":"2026-11-29","expected":{"stage":2,"due":"2026-12-02","level":3},"status":"planned"},
+    {"id":"assisted-due","state":{"stage":2,"due":"2026-11-29"},"event":"assisted","date":"2026-11-29","expected":{"stage":2,"due":"2026-11-30","level":1},"status":"planned"},
+    {"id":"assisted-early","state":{"stage":2,"due":"2026-12-02"},"event":"assisted","date":"2026-11-29","expected":{"stage":2,"due":"2026-11-30","level":1},"status":"planned"},
+    {"id":"fail","state":{"stage":3,"due":"2026-11-29","lapse_count":3},"event":"failed","date":"2026-11-29","expected":{"stage":0,"due":"2026-11-30","level":0,"lapse_count":4},"status":"planned"},
+    {"id":"same-day-after-assistance","state":{"stage":2,"due":"2026-11-29","last_review_date":"2026-11-28"},"events":["assisted","recalled"],"date":"2026-11-29","alternatives":[{"stage":2,"due":"2026-11-30"},{"stage":3,"due":"2026-12-06"}],"status":"owner_decision"},
+    {"id":"same-day-after-success","state":{"stage":3,"due":"2026-12-06","last_review_date":"2026-11-29","review_count":5},"event":"recalled","date":"2026-11-29","expected":{"stage":3,"review_count":5},"status":"confirm_due"},
+    {"id":"same-day-failure","state":{"stage":3,"due":"2026-12-06","last_review_date":"2026-11-29","review_count":5,"lapse_count":1},"event":"failed","date":"2026-11-29","expected":{"stage":0,"due":"2026-11-30","review_count":5},"status":"confirm_lapse_policy"},
+    {"id":"copy","event":"immediate_echo","expected":{"assessment_credit":false},"status":"planned"},
+    {"id":"repeat-event","event":"identical_submission","expected":{"receipt":"ALREADY_COMMITTED","state_delta":0},"status":"planned"},
+    {"id":"midnight","events":["2026-11-28T16:59:59Z","2026-11-28T17:00:00Z","2026-11-29T00:01:00Z"],"expected_local_dates":["2026-11-28","2026-11-29","2026-11-29"],"status":"sql_date_checks_executed_reducer_planned"},
+    {"id":"late-offline","event":"old_assessment_with_no_receipt","expected":{"receipt":"CONFLICT","state_delta":0},"status":"planned"},
+    {"id":"legacy-unknown","state":{"level":null,"stage":null,"due":null,"review_count":null},"event":"imported_snapshot","expected":{"no_invented_assessments":true},"status":"sql_null_checks_executed_reducer_planned"}
+  ]
+}

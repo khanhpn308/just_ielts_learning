@@ -1,0 +1,26 @@
+# Index and query plan
+
+Use the authenticated owner on every query. Return the snapshot revision, bounded counts and an opaque signed cursor bound to owner, query shape, date bounds, sort and revision. Use keyset pagination with the final unique tie-breaker. A stale cursor gets an explicit refresh response. Default due limit 10, regular pages at most 50 by default and hard maximum 100 under an explicit permitted override. Fetch at most limit plus one internally to decide whether to return a next cursor. Bound date windows by query and summary bucket count to 50 by default, 100 maximum. P05 must size responses in bytes and test limit behavior.
+
+| Retrieval | Filter and sort | Index / next cursor |
+| --- | --- | --- |
+| Current state | Owner PK then bounded requested keys and projected fields. Include revision and explicit missing values. | Profiles PK, vocabulary/item PKs and tracks PK. Use requested key batch or key cursor. |
+| Active / unfinished | Exact requested ID or latest active/paused by saved revision. Return both statuses when ambiguous. | Session PK or `sessions_resume_idx`; revision descending, session UUID ascending. |
+| Today / yesterday / range | Compute learner-local today once, use half-open bounds and kind filter. Return first introductions and optional import coverage. | `items_first_date_idx`; date, entry key ascending. |
+| Items from a session | Exact session UUID. First introductions use first session key. Re-encounters and assessments are separate views. | `items_first_session_idx` or `events_session_idx`; date/key or commit sequence. |
+| Due / overdue | Oldest due first. Due is at or before `as_of`; overdue is strictly earlier. Skip unknown due. Read leaves schedule untouched. | `vocabulary_due_idx`; due date and key, with separate count query. |
+| Frequently forgotten | Count failed effective outcomes in a bounded window. Report unique failed days as separate metric. | `review_failures_idx`; count descending then entry key for aggregated pagination. |
+| Recurring errors | Count two or more occurrences by group in explicit date range. Return date bounds and unknown-date coverage. | `error_occurrences_date_idx`; count descending, group UUID. Group drill-down uses `error_group_history_idx` and `error_retest_history_idx`. |
+| Unresolved errors | Open, retest due or unknown. Filter skill when requested. | `errors_unresolved_idx`; retest due ascending, nulls last, then group UUID. |
+| Curriculum | Owner and optional track/topic. Exact status and unfinished item. | Profiles, track, topic and unit PKs; stable ID order. |
+| Attempt history | Owner, skill and optional scope or date window. Keep unseen, repeat, transfer and strategy distinct. | `attempts_skill_date_idx` or `attempts_date_idx`; local date descending, unknown last, then attempt UUID. |
+| Daily, weekly, monthly | Half-open learner dates. ISO Monday weeks and calendar months proposed. Aggregate in DB. | Day-leading item, session, event, review, error, retest and attempt indexes. Paginate bucket start. |
+| Event receipt | Exact owner and event ID, or ordered batch recovery. | Event PK and unique owner/batch/position. |
+
+Use explicit cursor predicates for mixed direction and nullable columns. For example an attempt cursor with known date resumes at a strictly earlier date, same date with greater UUID, or null date. A null-date cursor resumes only at null date with greater UUID. For the representative due SQL use `-infinity` and empty key as the internal initial cursor. First-page queries with no item date cursor can start at the requested interval. Reports use explicit denominators and distinguish independently recalled outcomes, unique reviewed items, raw assessments, daily-capped counts, retests and first introductions. P04 must settle retention eligibility and same-day denominators. Score only verified eligible attempts and label unofficial rubric evidence. Report duration coverage and unknowns.
+
+[Prepared SQL examples](../../../supabase/tests/p01_queries.sql)
+
+## Plan validation
+
+Execute `EXPLAIN (ANALYZE, BUFFERS, TIMING OFF)` for due and monthly summary in the synthetic runner. Tiny cardinalities can favor sequential or bitmap scans. P08 will generate 20,000 owner items, 100,000 review events, 10,000 error occurrences and 2,000 sessions, with skewed due dates, multiple sessions per day, unknown legacy fields, and at least two owners. Include ledger, projections, repeated IDs, realistic source/evidence byte sizes and both active and inactive rows. Run `ANALYZE`; collect plans, rows examined, buffer reads, database/table/index bytes, cache state, concurrency and p50/p95. Test first and later pages, bounded recap, monthly and recurring-error aggregations, and hostile owner filters under the actual restricted role. Collect cold/warm series with enough repeated samples to make p95 interpretable. P00 proposes p95 under 500 ms for due and under 2 s for a monthly summary. Compare actual quota usage at 70% and 85% thresholds after measuring. Add aggregates or index changes only for demonstrated cost. [PostgreSQL multicolumn indexes](https://www.postgresql.org/docs/17/indexes-multicolumn.html) · [Supabase disk usage](https://supabase.com/docs/guides/platform/database-size)

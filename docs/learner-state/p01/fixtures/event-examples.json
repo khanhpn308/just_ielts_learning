@@ -1,0 +1,762 @@
+{
+  "submissions": [
+    {
+      "batch_id": "00000000-0000-4000-8000-000000000064",
+      "events": [
+        {
+          "event_id": "00000000-0000-4000-8000-000000000001",
+          "event_type": "SESSION_OPENED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 0,
+          "payload": {
+            "skill": "mixed",
+            "activity_type": "lesson",
+            "environment": "synthetic",
+            "track_id": "PRIMARY_CORE",
+            "unit_key": "IVU-60-U001"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000002",
+          "event_type": "SESSION_PAUSED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 1,
+          "payload": {
+            "current_item": "SYNTH-Q01",
+            "next_action": "Resume at question 1"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000003",
+          "event_type": "SESSION_RESUMED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 2,
+          "payload": {},
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000004",
+          "event_type": "ITEM_INTRODUCED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 3,
+          "payload": {
+            "entry_key": "bank|noun|river",
+            "expression": "Bank",
+            "normalized_expression": "bank",
+            "pos": "noun",
+            "sense_key": "river",
+            "normalization_version": "repo-nfkc-casefold-v1",
+            "kind": "vocabulary",
+            "schedule_requested": true
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e",
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000005",
+          "event_type": "ITEM_REENCOUNTERED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 4,
+          "payload": {
+            "entry_key": "bank|noun|river",
+            "evidence_type": "practice"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e",
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000006",
+          "event_type": "ITEM_ASSESSED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 5,
+          "payload": {
+            "entry_key": "bank|noun|river",
+            "outcome": "productive",
+            "assistance": "none",
+            "assessment_kind": "productive_use",
+            "new_context": true,
+            "evidence": "Synthetic new context"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e",
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000007",
+          "event_type": "ATTEMPT_RECORDED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 6,
+          "payload": {
+            "attempt_id": "00000000-0000-4000-8000-00000000001f",
+            "skill": "reading",
+            "scope": "SYNTH-P01",
+            "attempt_type": "unseen",
+            "evidence_medium": "text",
+            "assessment_status": "qualitative",
+            "items": [
+              {
+                "item_id": "SYNTH-Q01",
+                "verification": "provisional",
+                "outcome": "observed"
+              }
+            ]
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e",
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000008",
+          "event_type": "ERROR_OBSERVED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 7,
+          "payload": {
+            "error_id": "00000000-0000-4000-8000-000000000020",
+            "group_id": "00000000-0000-4000-8000-000000000021",
+            "error_signature": "reading:scope",
+            "signature_version": "v1",
+            "skill": "reading",
+            "category": "scope",
+            "observed_evidence": "Synthetic mismatch",
+            "suspected_cause": "Unverified hypothesis",
+            "attempt_id": "00000000-0000-4000-8000-00000000001f",
+            "attempt_item_id": "SYNTH-Q01"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000009",
+          "event_type": "ERROR_RETESTED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 8,
+          "payload": {
+            "group_id": "00000000-0000-4000-8000-000000000021",
+            "result": "passed",
+            "independent": true,
+            "new_context": true,
+            "evidence": "Synthetic second context"
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000a",
+          "event_type": "UNIT_PROGRESS_UPDATED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 9,
+          "payload": {
+            "track_id": "PRIMARY_CORE",
+            "unit_key": "IVU-60-U001",
+            "status": "completed",
+            "evidence_item_ids": [
+              "SYNTH-Q01"
+            ]
+          },
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000b",
+          "event_type": "TOPIC_PROGRESS_UPDATED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 10,
+          "payload": {
+            "topic_id": "education_and_learning",
+            "status": "partial"
+          },
+          "source": {
+            "ref_kind": "user_material",
+            "user_material_id": "SYNTHETIC-001",
+            "verification": "unverified"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000c",
+          "event_type": "SESSION_CLOSED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 11,
+          "payload": {
+            "current_item": null
+          },
+          "session_id": "00000000-0000-4000-8000-00000000001e"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000d",
+          "event_type": "TRACK_SELECTED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 12,
+          "payload": {
+            "track_id": "EVU-B2"
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000e",
+          "event_type": "CONSENT_CHANGED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 13,
+          "payload": {
+            "save_consent": false
+          }
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-00000000000f",
+          "event_type": "LEGACY_BASELINE_IMPORTED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": null,
+          "local_date": null,
+          "timezone": null,
+          "utc_offset_seconds": null,
+          "expected_revision": 14,
+          "payload": {
+            "record_kind": "item",
+            "record_locator": "vocabulary:line-1",
+            "record_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "snapshot": {
+              "entry_key": "bank|noun|finance",
+              "expression": "bank",
+              "normalized_expression": "bank",
+              "pos": "noun",
+              "sense_key": "finance",
+              "normalization_version": "repo-nfkc-casefold-v1",
+              "kind": "vocabulary",
+              "first_studied_date": null,
+              "first_session_id": null,
+              "srs": {
+                "review_stage": null,
+                "review_count": null
+              }
+            }
+          },
+          "import_id": "00000000-0000-4000-8000-000000000022"
+        },
+        {
+          "event_id": "00000000-0000-4000-8000-000000000010",
+          "event_type": "CORRECTION_APPLIED",
+          "contract_version": 1,
+          "policy_version": "srs-v1-draft",
+          "observed_at": "2026-11-28T17:05:00Z",
+          "local_date": "2026-11-29",
+          "timezone": "Asia/Ho_Chi_Minh",
+          "utc_offset_seconds": 25200,
+          "expected_revision": 15,
+          "payload": {
+            "reason": "Synthetic correction for a misrecorded outcome",
+            "action": "void"
+          },
+          "correction_of_event_id": "00000000-0000-4000-8000-000000000006"
+        }
+      ]
+    }
+  ],
+  "invalid": [
+    {
+      "name": "forged_owner",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000001",
+            "event_type": "SESSION_OPENED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 0,
+            "payload": {
+              "skill": "mixed",
+              "activity_type": "lesson",
+              "environment": "synthetic",
+              "track_id": "PRIMARY_CORE",
+              "unit_key": "IVU-60-U001"
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "learner_id": "00000000-0000-4000-8000-00000000005a"
+          }
+        ]
+      }
+    },
+    {
+      "name": "server_receipt_on_submit",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000001",
+            "event_type": "SESSION_OPENED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 0,
+            "payload": {
+              "skill": "mixed",
+              "activity_type": "lesson",
+              "environment": "synthetic",
+              "track_id": "PRIMARY_CORE",
+              "unit_key": "IVU-60-U001"
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "received_at": "2026-11-28T17:05:00Z"
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing_session",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000004",
+            "event_type": "ITEM_INTRODUCED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 3,
+            "payload": {
+              "entry_key": "bank|noun|river",
+              "expression": "Bank",
+              "normalized_expression": "bank",
+              "pos": "noun",
+              "sense_key": "river",
+              "normalization_version": "repo-nfkc-casefold-v1",
+              "kind": "vocabulary",
+              "schedule_requested": true
+            },
+            "source": {
+              "ref_kind": "user_material",
+              "user_material_id": "SYNTHETIC-001",
+              "verification": "unverified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_source",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000004",
+            "event_type": "ITEM_INTRODUCED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 3,
+            "payload": {
+              "entry_key": "bank|noun|river",
+              "expression": "Bank",
+              "normalized_expression": "bank",
+              "pos": "noun",
+              "sense_key": "river",
+              "normalization_version": "repo-nfkc-casefold-v1",
+              "kind": "vocabulary",
+              "schedule_requested": true
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "source": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "productive_without_new_context",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000006",
+            "event_type": "ITEM_ASSESSED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 5,
+            "payload": {
+              "entry_key": "bank|noun|river",
+              "outcome": "productive",
+              "assistance": "none",
+              "assessment_kind": "productive_use",
+              "new_context": false,
+              "evidence": "Synthetic new context"
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "source": {
+              "ref_kind": "user_material",
+              "user_material_id": "SYNTHETIC-001",
+              "verification": "unverified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "provisional_item_outcome",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000007",
+            "event_type": "ATTEMPT_RECORDED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 6,
+            "payload": {
+              "attempt_id": "00000000-0000-4000-8000-00000000001f",
+              "skill": "reading",
+              "scope": "SYNTH-P01",
+              "attempt_type": "unseen",
+              "evidence_medium": "text",
+              "assessment_status": "qualitative",
+              "items": [
+                {
+                  "item_id": "SYNTH-Q01",
+                  "verification": "provisional",
+                  "outcome": "correct"
+                }
+              ]
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "source": {
+              "ref_kind": "user_material",
+              "user_material_id": "SYNTHETIC-001",
+              "verification": "unverified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "unverified_score",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000007",
+            "event_type": "ATTEMPT_RECORDED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 6,
+            "payload": {
+              "attempt_id": "00000000-0000-4000-8000-00000000001f",
+              "skill": "reading",
+              "scope": "SYNTH-P01",
+              "attempt_type": "unseen",
+              "evidence_medium": "text",
+              "assessment_status": "qualitative",
+              "items": [
+                {
+                  "item_id": "SYNTH-Q01",
+                  "verification": "provisional",
+                  "outcome": "observed"
+                }
+              ],
+              "correct": 2
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e",
+            "source": {
+              "ref_kind": "user_material",
+              "user_material_id": "SYNTHETIC-001",
+              "verification": "unverified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing_unit_evidence",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-00000000000a",
+            "event_type": "UNIT_PROGRESS_UPDATED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 9,
+            "payload": {
+              "track_id": "PRIMARY_CORE",
+              "unit_key": "IVU-60-U001",
+              "status": "completed",
+              "evidence_item_ids": []
+            },
+            "source": {
+              "ref_kind": "user_material",
+              "user_material_id": "SYNTHETIC-001",
+              "verification": "unverified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "unverified_root_cause",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000008",
+            "event_type": "ERROR_OBSERVED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 7,
+            "payload": {
+              "error_id": "00000000-0000-4000-8000-000000000020",
+              "group_id": "00000000-0000-4000-8000-000000000021",
+              "error_signature": "reading:scope",
+              "signature_version": "v1",
+              "skill": "reading",
+              "category": "scope",
+              "observed_evidence": "Synthetic mismatch",
+              "suspected_cause": "Unverified hypothesis",
+              "attempt_id": "00000000-0000-4000-8000-00000000001f",
+              "attempt_item_id": "SYNTH-Q01",
+              "verified_cause": "Synthetic unsupported assertion"
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e"
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid_date",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000001",
+            "event_type": "SESSION_OPENED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-02-30",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 0,
+            "payload": {
+              "skill": "mixed",
+              "activity_type": "lesson",
+              "environment": "synthetic",
+              "track_id": "PRIMARY_CORE",
+              "unit_key": "IVU-60-U001"
+            },
+            "session_id": "00000000-0000-4000-8000-00000000001e"
+          }
+        ]
+      }
+    },
+    {
+      "name": "correction_requires_target",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-000000000010",
+            "event_type": "CORRECTION_APPLIED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": "2026-11-28T17:05:00Z",
+            "local_date": "2026-11-29",
+            "timezone": "Asia/Ho_Chi_Minh",
+            "utc_offset_seconds": 25200,
+            "expected_revision": 15,
+            "payload": {
+              "reason": "Synthetic correction for a misrecorded outcome",
+              "action": "void"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "legacy_snapshot_must_match_kind",
+      "submission": {
+        "batch_id": "00000000-0000-4000-8000-000000000065",
+        "events": [
+          {
+            "event_id": "00000000-0000-4000-8000-00000000000f",
+            "event_type": "LEGACY_BASELINE_IMPORTED",
+            "contract_version": 1,
+            "policy_version": "srs-v1-draft",
+            "observed_at": null,
+            "local_date": null,
+            "timezone": null,
+            "utc_offset_seconds": null,
+            "expected_revision": 14,
+            "payload": {
+              "record_kind": "attempt",
+              "record_locator": "vocabulary:line-1",
+              "record_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+              "snapshot": {
+                "entry_key": "bank|noun|finance",
+                "expression": "bank",
+                "normalized_expression": "bank",
+                "pos": "noun",
+                "sense_key": "finance",
+                "normalization_version": "repo-nfkc-casefold-v1",
+                "kind": "vocabulary",
+                "first_studied_date": null,
+                "first_session_id": null,
+                "srs": {
+                  "review_stage": null,
+                  "review_count": null
+                }
+              }
+            },
+            "import_id": "00000000-0000-4000-8000-000000000022"
+          }
+        ]
+      }
+    }
+  ],
+  "receipt": {
+    "status": "COMMITTED",
+    "event_id": "00000000-0000-4000-8000-000000000003",
+    "batch_id": "00000000-0000-4000-8000-000000000064",
+    "received_at": "2026-11-28T17:05:30Z",
+    "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "committed_revision": 3,
+    "commit_sequence": 3
+  },
+  "committed-event": {
+    "event_id": "00000000-0000-4000-8000-000000000003",
+    "event_type": "SESSION_RESUMED",
+    "contract_version": 1,
+    "policy_version": "srs-v1-draft",
+    "observed_at": "2026-11-28T17:05:00Z",
+    "local_date": "2026-11-29",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "utc_offset_seconds": 25200,
+    "expected_revision": 2,
+    "payload": {},
+    "session_id": "00000000-0000-4000-8000-00000000001e",
+    "batch_id": "00000000-0000-4000-8000-000000000064",
+    "received_at": "2026-11-28T17:05:30Z",
+    "payload_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "committed_revision": 3,
+    "commit_sequence": 3,
+    "learner_id": "00000000-0000-4000-8000-000000000063",
+    "source_ref_id": null,
+    "batch_position": 3,
+    "consent_basis": "explicit",
+    "consent_version": 0
+  }
+}

@@ -1,0 +1,42 @@
+# P00 — Learner State Architecture
+
+Status: PROPOSED BASELINE / implementation not authorized by this document. Scope: IELTS Academic learner progress, release v2.0. Source baseline: `khanhpn308/just_ielts_learning@185a986e9e32a0f418fba2cec89d9c809d511f5a` (15 inspected files verified at that commit). Supabase PostgreSQL 17.12, Singapore, Free; connected administrative SQL verified. No production mutation during P00.
+
+## TRIGGER
+Every learning turn that reads or records personal progress. Repository maintenance remains a separate explicit workflow.
+
+## APPLY — architectural decisions
+- ADR-01: GitHub remains canonical for learning materials, identifiers, rubrics, availability, principles and curriculum definitions. Supabase is canonical for committed personal learner state. Do not duplicate the corpus or store learner results in Git.
+- ADR-02: Use relational state projections plus an append-only, versioned learning-event ledger. Typed event history is canonical for replay; do not maintain independently editable copies of history. Review and error occurrence records are typed event projections linked by event_id.
+- ADR-03: A bounded learner-facing API is mandatory. The existing administrative Supabase plugin is for setup and audited maintenance, not the routine Tutor data plane. Candidate: authenticated MCP or HTTPS/RPC gateway on Supabase, with an explicit tool allowlist. Confirm ChatGPT client support and learner-scoped authentication at P06; do not promise connectivity until tested.
+- ADR-04: PostgreSQL owns IDs/constraints, deterministic SRS, transaction boundaries, revision checks and server-generated commit receipts. The Tutor supplies evidence and requested operations, not computed next due dates or arbitrary SQL.
+- ADR-05: Local .learner/ and private chat checkpoints become pending-event outboxes/fallbacks after cutover. Pending data is not canonical; no silent fallback to old or empty state when cloud reads fail.
+- ADR-06: Single learner initially, but tenant ownership on every personal record. Time zone configurable (initial recommendation Asia/Ho_Chi_Minh). No public sign-up requirement. No separate always-on VPS in the MVP.
+- ADR-07: No automatic schema deployment, no modification of the corpus, no agent maintenance while studying. Migrations version-controlled and tested locally before production approval.
+
+## Data flow
+```
+ChatGPT / Codex -> Tutor (routing, evidence-first assessment)
+                   | read source -> GitHub pinned corpus ref
+                   | learner-scoped tools -> Auth + allowlisted API
+                                                |
+                             PostgreSQL transaction / SRS / projections
+                                                |
+                           event ledger + current state + bounded summaries
+                   | if failure -> private pending outbox, explicit status
+```
+
+## EXECUTE — learning turn
+1. Infer intent; retrieve exact relevant repository files. Pin source commit for the turn.
+2. Resolve authenticated learner, active session and requested state; explicit task overrides default review route. Use due query only if relevant.
+3. Teach or assess from observed evidence; preserve question/answer gates, source limitations and rubrics.
+4. Build typed events, keeping unique event IDs across retry. Save only under explicit or previously authorized standing consent; initial default is explicit save only.
+5. Gateway verifies ownership, limits, payload, expected revision and source identity format. Database serializes affected state, appends event and updates projections in one transaction.
+6. Return committed IDs and revision; verify by targeted read. On timeout, query receipt before retry; on rejection show actionable reason; on outage mark PENDING/NOT_SAVED and preserve supplied checkpoint.
+7. Close session only after associated events are committed or explicitly deferred; keep unfinished item if incomplete.
+
+## LIMIT
+No claims of mastery from copying, unsupported grades, or completed units from merely introduced material. No full histories in model context; use bounded cursors, due queues and aggregated reports. Data minimization: no full source passages, audio, answer keys, credentials or complete chat transcripts. Store limited learner-produced evidence/corrections only with consent. Normal event history is append-only; exceptional user-authorized export, correction and deletion must have a distinct privacy/maintenance path.
+
+## OUTPUT / TRANSFER
+P01 must provide ERD, schema, constraints, indices, transaction boundaries and fixture plan. No DDL or live changes in P00.

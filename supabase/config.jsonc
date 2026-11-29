@@ -1,0 +1,7 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "just_ielts_learning_p01",
+  "api": { "enabled": false },
+  "db": { "major_version": 17, "seed": { "enabled": false } },
+  "auth": { "enable_signup": false, "enable_anonymous_sign_ins": false }
+}

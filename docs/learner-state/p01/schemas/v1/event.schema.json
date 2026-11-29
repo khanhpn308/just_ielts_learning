@@ -1,0 +1,569 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/v1/event.schema.json",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "$ref": "common.schema.json#/$defs/uuid"
+    },
+    "event_type": {
+      "enum": [
+        "SESSION_OPENED",
+        "SESSION_PAUSED",
+        "SESSION_RESUMED",
+        "SESSION_CLOSED",
+        "ITEM_INTRODUCED",
+        "ITEM_REENCOUNTERED",
+        "ITEM_ASSESSED",
+        "ERROR_OBSERVED",
+        "ERROR_RETESTED",
+        "ATTEMPT_RECORDED",
+        "UNIT_PROGRESS_UPDATED",
+        "TOPIC_PROGRESS_UPDATED",
+        "TRACK_SELECTED",
+        "CONSENT_CHANGED",
+        "LEGACY_BASELINE_IMPORTED",
+        "CORRECTION_APPLIED"
+      ]
+    },
+    "contract_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "policy_version": {
+      "$ref": "common.schema.json#/$defs/identifier"
+    },
+    "observed_at": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/instant"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "local_date": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "timezone": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/identifier"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "utc_offset_seconds": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": -64800,
+          "maximum": 64800
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "session_id": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/source"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "expected_revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "payload": {
+      "type": "object"
+    },
+    "import_id": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "correction_of_event_id": {
+      "anyOf": [
+        {
+          "$ref": "common.schema.json#/$defs/uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "event_id",
+    "event_type",
+    "contract_version",
+    "policy_version",
+    "observed_at",
+    "local_date",
+    "timezone",
+    "utc_offset_seconds",
+    "expected_revision",
+    "payload"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SESSION_OPENED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/SESSION_OPENED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SESSION_PAUSED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/SESSION_PAUSED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SESSION_RESUMED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/SESSION_RESUMED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SESSION_CLOSED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/SESSION_CLOSED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ITEM_INTRODUCED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ITEM_INTRODUCED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ITEM_REENCOUNTERED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ITEM_REENCOUNTERED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ITEM_ASSESSED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ITEM_ASSESSED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ERROR_OBSERVED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ERROR_OBSERVED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ERROR_RETESTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ERROR_RETESTED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ATTEMPT_RECORDED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/ATTEMPT_RECORDED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "UNIT_PROGRESS_UPDATED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/UNIT_PROGRESS_UPDATED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "TOPIC_PROGRESS_UPDATED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/TOPIC_PROGRESS_UPDATED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "TRACK_SELECTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/TRACK_SELECTED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "CONSENT_CHANGED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/CONSENT_CHANGED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "LEGACY_BASELINE_IMPORTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/LEGACY_BASELINE_IMPORTED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "CORRECTION_APPLIED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "payloads.schema.json#/$defs/CORRECTION_APPLIED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "LEGACY_BASELINE_IMPORTED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "import_id"
+        ],
+        "properties": {
+          "import_id": {
+            "$ref": "common.schema.json#/$defs/uuid"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "import_id": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "CORRECTION_APPLIED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "correction_of_event_id"
+        ],
+        "properties": {
+          "correction_of_event_id": {
+            "$ref": "common.schema.json#/$defs/uuid"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "correction_of_event_id": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "not": {
+              "const": "LEGACY_BASELINE_IMPORTED"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "observed_at": {
+            "$ref": "common.schema.json#/$defs/instant"
+          },
+          "local_date": {
+            "$ref": "common.schema.json#/$defs/date"
+          },
+          "timezone": {
+            "$ref": "common.schema.json#/$defs/identifier"
+          },
+          "utc_offset_seconds": {
+            "type": "integer",
+            "minimum": -64800,
+            "maximum": 64800
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "observed_at": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "utc_offset_seconds": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "local_date": {
+            "$ref": "common.schema.json#/$defs/date"
+          },
+          "timezone": {
+            "$ref": "common.schema.json#/$defs/identifier"
+          },
+          "utc_offset_seconds": {
+            "type": "integer",
+            "minimum": -64800,
+            "maximum": 64800
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "SESSION_OPENED",
+              "SESSION_PAUSED",
+              "SESSION_RESUMED",
+              "SESSION_CLOSED",
+              "ITEM_INTRODUCED",
+              "ITEM_REENCOUNTERED",
+              "ITEM_ASSESSED",
+              "ERROR_OBSERVED",
+              "ERROR_RETESTED",
+              "ATTEMPT_RECORDED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "session_id"
+        ],
+        "properties": {
+          "session_id": {
+            "$ref": "common.schema.json#/$defs/uuid"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "ITEM_INTRODUCED",
+              "ITEM_REENCOUNTERED",
+              "ITEM_ASSESSED",
+              "ATTEMPT_RECORDED",
+              "UNIT_PROGRESS_UPDATED",
+              "TOPIC_PROGRESS_UPDATED"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "source"
+        ],
+        "properties": {
+          "source": {
+            "$ref": "common.schema.json#/$defs/source"
+          }
+        }
+      }
+    }
+  ]
+}

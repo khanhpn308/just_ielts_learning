@@ -1,0 +1,23 @@
+# Transaction design
+
+## Submission
+
+1. Authenticate, validate shape and request size, and resolve source evidence at a pinned ref outside the transaction. Take a verified authorization context that contains the owner and consent intent. Reject simulations and unobserved results.
+2. Use one PostgreSQL transaction at Read Committed. Acquire `SELECT ... FOR UPDATE` on the caller's profile. This is the single revision lock per learner. Different learners can proceed independently. Configure a short lock timeout, bound transaction duration, and keep network calls outside the lock. [PostgreSQL row locks](https://www.postgresql.org/docs/17/explicit-locking.html)
+3. Check an existing batch and its ordered committed events before checking the current revision or consent. Identical owner, batch ID, event order, stable IDs and normalized immutable request fields return original receipts, even after a later consent change. Compare payload hash and JSONB equality, session ID, type, source identity, observation timestamp/local fields, version, expected revision and provenance. Ignore server fields when comparing requests. A changed payload, metadata, order, or reuse in another batch is a conflict. Reject duplicates inside the new batch.
+4. For a new batch, verify consent and the initial expected owner revision under lock. Each event carries the next consecutive expected revision. A stale request never gets a silently refreshed revision. Validate event-specific ownership, lifecycle, source and timing. Insert the batch, append the events, apply projections, and update profile revision once to the final sequence. Check count and positions are exactly 1 through N. Force deferred FKs before returning a success. On any invalid event, roll back the entire transaction, including batch and revisions.
+5. Return receipts only after commit. On timeout, query the owner-scoped receipt and retry the same request if commit remains uncertain. Refresh the state before a new intentional submission. After a stale or late event conflict, keep the original pending checkpoint and ask for reconciliation. Two devices observing the same action without a shared event ID need semantic deduplication or explicit review.
+
+The draft uses sequential per-event revisions as replay order. SQL checks `expected + 1 = committed = sequence` and owner-scoped uniqueness. P03 must enforce no gaps, batch completeness, revision serialization, consent and authoritative projection updates. Permission to write to internal tables is reserved for reviewed transaction functions and authorized operators.
+
+Keep incomplete work in a paused session by default. When the learner explicitly defers remaining work and closes the session, preserve its exact item and carry the next action into a resumable checkpoint. P03 must enforce valid lifecycle transitions and reference integrity.
+
+## Offline and replay
+
+Maintain pending events privately with their stable IDs, prior revision and observation time. An already committed retry is safe. For unseen submissions, detect per-item and per-session temporal regressions even when the owner revision is current. Late historical evidence may enter through an explicit owner-reviewed import or correction. Preserve both the original observation and server receipt times.
+
+Replay by owner and ascending committed sequence, under the documented projection version. Copy provisioned profile fields and immutable reference/import metadata. Reduce legacy snapshots in their approved order, then process canonical observations and compensations. Leave unknown values unknown. Use the frozen local date and policy version, including the tzdb-derived offset recorded at ingress. Compare normalized hashes and counts of the rebuilt projections under a stable snapshot. Publish verified projections atomically. P03 implements replay and recovery. P04 implements SRS state transitions.
+
+## Correction
+
+Require explicit authorization, a reason, an earlier owned target and an operation permitted for the target type. V1 proposes void/replacement for assessment, error, practice attempt, unit progress or topic progress. Replacement keeps target identity and observation day and references same type. Validate dependent references and the supersession chain. Rebuild only the affected projection slice or refuse the correction when later dependent history would be silently rescheduled. The proposed effective projections derive from ledger observations plus corrections, with original rows available through the ledger for audit. Approve projection removal privileges and downstream repair behavior in P03/P04 before enabling corrections. Export and privacy erasure use separately authorized operations.

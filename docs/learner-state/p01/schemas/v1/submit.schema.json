@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/v1/submit.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "batch_id": {
+      "$ref": "common.schema.json#/$defs/uuid"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "event.schema.json",
+        "unevaluatedProperties": false
+      },
+      "maxItems": 100,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "batch_id",
+    "events"
+  ]
+}
