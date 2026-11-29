@@ -1,0 +1,16 @@
+# Test overlay for the pinned P02 images. No MCP write tools and no non-loopback ports.
+services:
+  auth:
+    ports: !override
+      - "127.0.0.1::9999"
+    environment:
+      API_EXTERNAL_URL: http://localhost:9999
+      GOTRUE_SITE_URL: http://localhost:9999
+      GOTRUE_JWT_ISSUER: http://p03-synthetic.invalid/auth
+  rest:
+    ports:
+      - "127.0.0.1::3000"
+    environment:
+      PGRST_DB_SCHEMAS: ielts_p02_api,ielts_p03_api
+      PGRST_DB_POOL: 5
+      PGRST_DB_TX_END: commit
