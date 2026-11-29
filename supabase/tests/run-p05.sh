@@ -4,8 +4,8 @@ umask 077
 export PYTHONDONTWRITEBYTECODE=1
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 case ${1:-} in
-  ''|--smoke|--scale) ;;
-  *) echo 'Usage: run-p05.sh [--smoke|--scale]' >&2; exit 2 ;;
+  ''|--smoke|--scale|--mcp) ;;
+  *) echo 'Usage: run-p05.sh [--smoke|--scale|--mcp]' >&2; exit 2 ;;
 esac
 [[ $(docker context inspect default --format '{{.Endpoints.docker.Host}}') == unix:///var/run/docker.sock ]]
 unset DOCKER_HOST DOCKER_CONTEXT COMPOSE_PROJECT_NAME COMPOSE_FILE COMPOSE_PROFILES COMPOSE_ENV_FILES
@@ -44,21 +44,29 @@ python3 supabase/tests/p02_http.py "$lab/foreign.env" provision "${foreign_port#
 psql_lab() {
   "${compose[@]}" exec -T db psql -h 127.0.0.1 -X -d postgres -v ON_ERROR_STOP=1 "$@"
 }
-psql_lab -U postgres -c 'select version()'
-for migration in supabase/migrations/*_p0[12345]_*.sql; do
-  printf 'Applying %s\n' "${migration##*/}"
-  psql_lab -U postgres --single-transaction < "$migration" >/dev/null
-done
-psql_lab -U postgres -Atc "
+provision_retrieval() {
+  local -n deployment=$1
+  local psql=("${deployment[@]}" exec -T db psql -h 127.0.0.1 -X -d postgres -v ON_ERROR_STOP=1)
+  "${psql[@]}" -U postgres -c 'select version()'
+  for migration in supabase/migrations/*_p0[12345]_*.sql; do
+    printf 'Applying %s\n' "${migration##*/}"
+    "${psql[@]}" -U postgres --single-transaction < "$migration" >/dev/null
+  done
+  "${psql[@]}" -U postgres -Atc "
   select not has_schema_privilege('authenticated','ielts_p05_api','usage')
     and not has_function_privilege('authenticated','ielts_p05_api.retrieve_v1(json)','execute')
     and not exists (select from ielts_p05_private.installation)" | grep -qx t
-printf '%s\n' 'PASS P05 migration installs a disabled RPC'
-psql_lab -U supabase_admin --single-transaction < supabase/p02/auth-grants.sql
-psql_lab -U supabase_admin --single-transaction < supabase/tests/p03_auth_grants.sql
-psql_lab -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql
-psql_lab -U postgres --single-transaction < supabase/tests/p03_fixtures.sql
-psql_lab -U postgres --single-transaction < supabase/p05/enable-lab.sql
+  printf '%s\n' 'PASS P05 migration installs a disabled RPC'
+  "${psql[@]}" -U supabase_admin --single-transaction < supabase/p02/auth-grants.sql
+  "${psql[@]}" -U supabase_admin --single-transaction < supabase/tests/p03_auth_grants.sql
+  "${psql[@]}" -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql
+  "${psql[@]}" -U postgres --single-transaction < supabase/tests/p03_fixtures.sql
+  "${psql[@]}" -U postgres --single-transaction < supabase/p05/enable-lab.sql
+  if [[ ${2:-} == --mcp ]]; then
+    "${psql[@]}" -U postgres --single-transaction < supabase/p06-1/auth-lab.sql
+  fi
+}
+provision_retrieval compose "${1:-}"
 "${compose[@]}" up -d rest retrieval
 retrieval_port=$("${compose[@]}" port retrieval 3000)
 [[ $retrieval_port == 127.0.0.1:* ]]
@@ -67,6 +75,15 @@ rest_port=$("${compose[@]}" port rest 3000)
 [[ $rest_port == 127.0.0.1:* ]]
 args=("$lab/lab.env" "http://$auth_port" "http://$rest_port" "$lab/foreign.env"
   "http://$foreign_port" "${compose[@]}")
+if [[ ${1:-} == --mcp ]]; then
+  provision_retrieval foreign --mcp
+  "${foreign[@]}" up -d retrieval
+  foreign_retrieval=$("${foreign[@]}" port retrieval 3000)
+  [[ $foreign_retrieval == 127.0.0.1:* ]]
+  export P06_FOREIGN_REST_URL="http://$foreign_retrieval"
+  python3.12 supabase/tests/p06_1_mcp.py "${args[@]}"
+  exit
+fi
 if [[ -z ${1:-} ]]; then
   python3 supabase/tests/p03_http.py "${args[@]}"
   python3.12 supabase/tests/p04_http.py "${args[@]}"

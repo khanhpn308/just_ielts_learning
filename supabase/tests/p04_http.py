@@ -249,16 +249,29 @@ def exercise_vectors(owner, token):
           f"p50={statistics.median(timings):.2f} ms p95={statistics.quantiles(timings, n=20, method='inclusive')[18]:.2f} ms "
           f"max={max(timings):.2f} ms", flush=True)
     print(f"MEASURE acceptance timeline offset {-SHIFT.days} calendar days", flush=True)
+    return token
 
 
-def probe(owner, token, e, introduction, status, code, **proof):
+def probe(owner, token, e, introduction, status, code, *, check_expiry=False, **proof):
     key = e["payload"]["entry_key"]
     before = snapshot(owner, key)
     rev = revision(owner)
     attest(owner, e, introduction, **proof)
-    result = lab.allowed(owner, token, batch(e), status, code)
+    request = batch(e)
+    lab.approve(owner, request)
+    if check_expiry:
+        # PostgREST allows clock skew. The RPC must still enforce the exact expiry.
+        expired = lab.rewrite_claims(token, exp=int(time.time()) - 1)
+        http_status, rejection = lab.rpc("submit_learning_events", request, expired)
+        assert (http_status, rejection.get("code")) == (403, "42501")
+        assert revision(owner) == rev and snapshot(owner, key) == before
+        assert lab.get_receipt(e["event_id"], token) == (200, None)
+        token = fresh_token(expired, owner)
+    result = lab.submit(request, token, status, code)
     assert snapshot(owner, key) == before and revision(owner) == rev
     assert lab.get_receipt(e["event_id"], token) == (200, None)
+    if check_expiry:
+        lab.check("recent JWT expiry reproduces HTTP 403 and fresh sign-in reaches the same batch's evidence gate", True)
     return result
 
 
@@ -283,6 +296,7 @@ def robustness(owner, token, other, other_token):
         ("BANK", "noun", "finance", "bank|noun|finance"),
         ("bank", "verb", "x", "bank|verb|x"),
     ]:
+        token = fresh_token(token, owner)
         payload = intro_payload(display, scheduled=False, sense=sense, pos=pos)
         e = event("ITEM_INTRODUCED", rev, payload, session, at, source=lab.source)
         attest(owner, e, e["event_id"], eligible=False)
@@ -309,6 +323,7 @@ def robustness(owner, token, other, other_token):
     finally:
         lab.sql(f"delete from learner_private.vocabulary_state where learner_id='{owner}' and entry_key={lab.sql_value(key)}")
 
+    token = fresh_token(token, owner)
     payload = intro_payload("Proof")
     key = payload["entry_key"]
     denied = event("ITEM_INTRODUCED", rev, payload, session, at, source=lab.source)
@@ -329,6 +344,7 @@ def robustness(owner, token, other, other_token):
     probe(owner, token, conflicting, conflicting["event_id"], "CONFLICT", "IDENTITY_CONFLICT")
     lab.check("ambiguous cross-kind and conflicting meaning mappings are withheld", True)
 
+    token = fresh_token(token, owner)
     intro = event("ITEM_INTRODUCED", rev, payload, session, at, source=lab.source)
     iid = intro["event_id"]
     e = event("ITEM_ASSESSED", rev + 1, assessment(key, "recalled"), session, at, source=lab.source)
@@ -376,8 +392,10 @@ def robustness(owner, token, other, other_token):
         ("productive without verified new context", "productive", {"new_context": False}),
         ("missing answer as failure", "failed", {"actual": False}),
     ]:
+        token = fresh_token(token, owner)
         e = event("ITEM_ASSESSED", rev, assessment(key, outcome), session, at, source=lab.source)
-        probe(owner, token, e, iid, "REJECTED", "ASSESSMENT_EVIDENCE_REQUIRED", **overrides)
+        probe(owner, token, e, iid, "REJECTED", "ASSESSMENT_EVIDENCE_REQUIRED",
+              check_expiry=name == "productive without verified new context", **overrides)
         lab.check(f"evidence gate denies {name}", True)
 
     for changes in ({"outcome": "proficient"}, {"assessment_kind": "guessed"}):
@@ -389,6 +407,7 @@ def robustness(owner, token, other, other_token):
     lab.check("invalid outcome and assessment kind rejected with exact synthetic authorization",
               snapshot(owner, key) == before and revision(owner) == rev)
 
+    token = fresh_token(token, owner)
     for policy in ("srs-v1-draft", "unregistered-policy"):
         unsupported = event("ITEM_ASSESSED", rev, assessment(key, "recalled"), session, at,
                             source=lab.source, policy_version=policy)
@@ -435,6 +454,7 @@ def robustness(owner, token, other, other_token):
                   receipts_match(result, lab.submit(attempt, token, "ALREADY_COMMITTED")))
     finally:
         lab.sql(f"update ielts_p03_private.synthetic_permissions set can_write=true where learner_id='{owner}'")
+    other_token = fresh_token(other_token, other, "B")
     lab.check("foreign learner cannot read assessment receipt", lab.get_receipt(first["event_id"], other_token) == (200, None))
     foreign = event("ITEM_ASSESSED", rev, assessment(key, "recalled"), lab.session_b, at, source=lab.source)
     probe(owner, token, foreign, iid, "REJECTED", "ACTIVE_SESSION_AND_SOURCE_REQUIRED")
@@ -461,6 +481,7 @@ def robustness(owner, token, other, other_token):
         ("deferred constraint failure", "review_history",
          "after insert on learner_private.review_history deferrable initially deferred", "INVALID_EVENT_DATA"),
     ]:
+        token = fresh_token(token, owner)
         if timing == "after update":
             trigger = f"create trigger p04_probe {timing} on learner_private.{relation}"
             error = "P0001"
@@ -654,7 +675,7 @@ def main():
         ("cafÉ\u001c\u001f K", "café k|noun|x"), ("οὐ", "ου\u0313|noun|x"),
     ]:
         lab.check(f"D05 reference {display!a}", lexical_identity(display, "noun", "x")[1] == expected)
-    exercise_vectors(owner, a)
+    a = exercise_vectors(owner, a)
     robustness(owner, a, other, b)
     logs = subprocess.run(lab.compose + ["logs", "--no-color"], capture_output=True,
                           check=True, timeout=10).stdout
