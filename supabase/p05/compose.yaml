@@ -1,0 +1,19 @@
+# Separate learner-facing listener. The existing rest service remains the P03/P04 test lane.
+services:
+  retrieval:
+    image: postgrest/postgrest:v14.18@sha256:c7cd7e265a85b05248abf53f4473fcec7e327c282d0bd0cf60f1551996d09fcf
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1::3000"
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${P02_REST_DB_PASSWORD}@db:5432/postgres
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_DB_SCHEMAS: ielts_p05_api
+      PGRST_DB_EXTRA_SEARCH_PATH: pg_catalog
+      PGRST_JWT_SECRET: ${P02_JWT_SECRET}
+      PGRST_JWT_AUD: authenticated
+      PGRST_DB_MAX_ROWS: 1
+      PGRST_DB_POOL: 5
+      PGRST_LOG_LEVEL: crit

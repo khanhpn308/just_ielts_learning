@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ielts:p05:retrieval-request:v1",
+  "title": "Selective retrieval request v1",
+  "type": "object",
+  "required": [
+    "version",
+    "operation"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": "selective-retrieval-v1"},
+    "operation": {"enum": ["get_due_reviews", "get_item_state", "list_studied_items", "get_recent_vocabulary", "get_review_history", "get_frequently_forgotten_items", "get_open_errors", "get_recurring_errors", "get_error_history", "get_my_sessions", "get_session_summary", "get_learning_roadmap", "get_progress_summary", "get_attempt_history", "get_my_profile", "get_event_receipt"]},
+    "filters": {"type": "object"},
+    "limit": {"type": "integer", "minimum": 1, "maximum": 100},
+    "large_page": {"type": "boolean"},
+    "cursor": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,2680}[.][A-Za-z0-9_-]{43}$"}
+  },
+  "$defs": {
+    "period": {"enum": ["today", "yesterday"]},
+    "activity": {"enum": ["introductions", "encounters", "assessments", "source_links"]},
+    "status": {"enum": ["candidates", "active", "paused", "closed", "unknown", "all"]},
+    "section": {"enum": ["tracks", "units", "topics"]},
+    "grain": {"enum": ["day", "week", "month"]},
+    "attempt_type": {"enum": ["unseen", "repeat", "transfer", "strategy", "unknown"]},
+    "skill": {"enum": ["vocabulary", "grammar", "reading", "listening", "writing", "speaking", "mixed"]},
+    "kind": {"enum": ["vocabulary", "collocation", "paraphrase", "pattern"]},
+    "from": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "to": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "as_of": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "session_id": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+    "source_ref_id": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+    "group_id": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+    "event_id": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+    "attempt_id": {"type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"},
+    "track_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "topic_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "scope": {"type": "string", "minLength": 1, "maxLength": 128},
+    "entry_keys": {"type": "array", "items": {"type": "string", "maxLength": 1000, "pattern": "^(?:[^|%]|%25|%7C)+[|](?:[^|%]|%25|%7C)+[|](?:[^|%]|%25|%7C)+$"}, "minItems": 1, "maxItems": 20, "uniqueItems": true},
+    "overdue_only": {"type": "boolean"}
+  },
+  "allOf": [
+    {"if": {"properties": {"operation": {"const": "get_due_reviews"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"as_of": {"$ref": "#/$defs/as_of"}, "overdue_only": {"$ref": "#/$defs/overdue_only"}}}}}},
+    {"if": {"properties": {"operation": {"const": "get_item_state"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"entry_keys": {"$ref": "#/$defs/entry_keys"}}, "required": ["entry_keys"]}}, "required": ["filters"], "not": {"anyOf": [{"required": ["limit"]}, {"required": ["large_page"]}, {"required": ["cursor"]}]}}},
+    {"if": {"properties": {"operation": {"const": "list_studied_items"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"entry_keys": {"$ref": "#/$defs/entry_keys"}, "period": {"$ref": "#/$defs/period"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}, "kind": {"$ref": "#/$defs/kind"}, "activity": {"$ref": "#/$defs/activity"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}, "not": {"anyOf": [{"required": ["period", "from"]}, {"required": ["period", "to"]}]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_recent_vocabulary"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"period": {"$ref": "#/$defs/period"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}, "activity": {"$ref": "#/$defs/activity"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}, "not": {"anyOf": [{"required": ["period", "from"]}, {"required": ["period", "to"]}]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_review_history"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"entry_keys": {"$ref": "#/$defs/entry_keys"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_frequently_forgotten_items"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}}, "required": ["from", "to"], "dependentRequired": {"from": ["to"], "to": ["from"]}}}, "required": ["filters"]}},
+    {"if": {"properties": {"operation": {"const": "get_open_errors"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"skill": {"$ref": "#/$defs/skill"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_recurring_errors"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"skill": {"$ref": "#/$defs/skill"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}}, "required": ["from", "to"], "dependentRequired": {"from": ["to"], "to": ["from"]}}}, "required": ["filters"]}},
+    {"if": {"properties": {"operation": {"const": "get_error_history"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"group_id": {"$ref": "#/$defs/group_id"}, "skill": {"$ref": "#/$defs/skill"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_my_sessions"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"skill": {"$ref": "#/$defs/skill"}, "status": {"$ref": "#/$defs/status"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_session_summary"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"session_id": {"$ref": "#/$defs/session_id"}, "skill": {"$ref": "#/$defs/skill"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}}, "required": ["session_id"]}}, "required": ["filters"], "not": {"anyOf": [{"required": ["limit"]}, {"required": ["large_page"]}, {"required": ["cursor"]}]}}},
+    {"if": {"properties": {"operation": {"const": "get_learning_roadmap"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"section": {"$ref": "#/$defs/section"}, "track_id": {"$ref": "#/$defs/track_id"}, "topic_id": {"$ref": "#/$defs/topic_id"}}}}}},
+    {"if": {"properties": {"operation": {"const": "get_progress_summary"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "grain": {"$ref": "#/$defs/grain"}}, "required": ["from", "to"], "dependentRequired": {"from": ["to"], "to": ["from"]}}}, "required": ["filters"]}},
+    {"if": {"properties": {"operation": {"const": "get_attempt_history"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"skill": {"$ref": "#/$defs/skill"}, "scope": {"$ref": "#/$defs/scope"}, "from": {"$ref": "#/$defs/from"}, "to": {"$ref": "#/$defs/to"}, "session_id": {"$ref": "#/$defs/session_id"}, "source_ref_id": {"$ref": "#/$defs/source_ref_id"}, "attempt_type": {"$ref": "#/$defs/attempt_type"}, "attempt_id": {"$ref": "#/$defs/attempt_id"}}, "dependentRequired": {"from": ["to"], "to": ["from"]}}}}},
+    {"if": {"properties": {"operation": {"const": "get_my_profile"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {}}}, "not": {"anyOf": [{"required": ["limit"]}, {"required": ["large_page"]}, {"required": ["cursor"]}]}}},
+    {"if": {"properties": {"operation": {"const": "get_event_receipt"}}}, "then": {"properties": {"filters": {"additionalProperties": false, "properties": {"event_id": {"$ref": "#/$defs/event_id"}}, "required": ["event_id"]}}, "required": ["filters"], "not": {"anyOf": [{"required": ["limit"]}, {"required": ["large_page"]}, {"required": ["cursor"]}]}}},
+    {"if": {"required": ["limit"], "properties": {"limit": {"minimum": 51}}}, "then": {"required": ["large_page"], "properties": {"large_page": {"const": true}}}}
+  ]
+}

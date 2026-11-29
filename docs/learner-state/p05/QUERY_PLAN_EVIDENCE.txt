@@ -1,0 +1,1035 @@
+P05 isolated run-p05.sh --scale
+PostgreSQL 17.6, actual nested EXPLAIN ANALYZE + BUFFERS plan nodes.
+Synthetic workload and operator diagnostics only. Learner UUIDs are redacted.
+Timing triplets are median, p95, and maximum.
+
+BENCH due_first {"samples": 40, "warmup": 5, "db_ms": [8.407, 13.857, 18.706], "http_ms": [10.113, 12.252, 17.588], "response_bytes": [5516], "records": 10, "matching": 14582}
+PLAN due_first
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 3
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=3 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 1
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=1 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_due_reviews'::text))
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=1 loops=1)
+Aggregate  (cost=768.90..768.91 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=309
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.00..659.70 rows=14555 width=4) (actual rows=14582 loops=1)
+        Buffers: shared hit=309
+        ->  Seq Scan on vocabulary_state v  (cost=0.00..659.70 rows=14555 width=4) (actual rows=14582 loops=1)
+              Filter: ((next_review_date <= '2024-10-15'::date) AND (learner_id = '<owner>'::uuid) AND ((policy_version)::text = 'learning-policy-v1'::text))
+              Rows Removed by Filter: 5458
+              Buffers: shared hit=309
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=0.90..9.03 rows=11 width=132) (actual rows=11 loops=1)
+  Buffers: shared hit=66
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.83..10766.63 rows=14555 width=132) (actual rows=11 loops=1)
+        Buffers: shared hit=66
+        ->  Nested Loop  (cost=0.83..10657.46 rows=14555 width=146) (actual rows=11 loops=1)
+              Buffers: shared hit=58
+              ->  Index Scan using vocabulary_due_idx on vocabulary_state v  (cost=0.41..1673.08 rows=14555 width=94) (actual rows=11 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (next_review_date <= '2024-10-15'::date))
+                    Filter: ((policy_version)::text = 'learning-policy-v1'::text)
+                    Buffers: shared hit=14
+              ->  Index Scan using learning_items_pkey on learning_items i  (cost=0.41..0.61 rows=1 width=107) (actual rows=1 loops=11)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND ((entry_key)::text = (v.entry_key)::text))
+                    Buffers: shared hit=44
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=2282
+END PLAN
+BENCH due_later {"samples": 40, "warmup": 5, "db_ms": [7.027, 9.343, 19.134], "http_ms": [11.487, 17.354, 22.138], "response_bytes": [5522], "records": 10, "matching": 14582}
+PLAN due_later
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 4
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=4 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 1
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=1 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_due_reviews'::text))
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=1 loops=1)
+Aggregate  (cost=768.90..768.91 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=309
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.00..659.70 rows=14555 width=4) (actual rows=14582 loops=1)
+        Buffers: shared hit=309
+        ->  Seq Scan on vocabulary_state v  (cost=0.00..659.70 rows=14555 width=4) (actual rows=14582 loops=1)
+              Filter: ((next_review_date <= '2024-10-15'::date) AND (learner_id = '<owner>'::uuid) AND ((policy_version)::text = 'learning-policy-v1'::text))
+              Rows Removed by Filter: 5458
+              Buffers: shared hit=309
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=0.90..9.07 rows=11 width=132) (actual rows=11 loops=1)
+  Buffers: shared hit=66
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.83..10778.71 rows=14505 width=132) (actual rows=11 loops=1)
+        Buffers: shared hit=66
+        ->  Nested Loop  (cost=0.83..10669.92 rows=14505 width=146) (actual rows=11 loops=1)
+              Buffers: shared hit=58
+              ->  Index Scan using vocabulary_due_idx on vocabulary_state v  (cost=0.42..1707.66 rows=14505 width=94) (actual rows=11 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (next_review_date <= '2024-10-15'::date) AND (ROW(next_review_date, (entry_key)::text) > ROW(('2024-01-08'::cstring)::date, 'scale word 2931|noun|s1'::text COLLATE "C")))
+                    Filter: ((policy_version)::text = 'learning-policy-v1'::text)
+                    Buffers: shared hit=14
+              ->  Index Scan using learning_items_pkey on learning_items i  (cost=0.41..0.61 rows=1 width=107) (actual rows=1 loops=11)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND ((entry_key)::text = (v.entry_key)::text))
+                    Buffers: shared hit=44
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=2362
+END PLAN
+BENCH recent_vocabulary {"samples": 40, "warmup": 5, "db_ms": [9.765, 12.001, 22.279], "http_ms": [13.949, 19.428, 28.126], "response_bytes": [11552], "records": 25, "matching": 1730}
+PLAN recent_vocabulary
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 4
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=4 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 2
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=2 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_recent_vocabulary'::text))
+        Rows Removed by Filter: 6
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=2 loops=1)
+Aggregate  (cost=1529.79..1529.80 rows=1 width=8) (actual rows=1 loops=1)
+  Buffers: shared hit=624
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=669.37..1525.38 rows=1739 width=0) (actual rows=1730 loops=1)
+        Buffers: shared hit=624
+        ->  Merge Left Join  (cost=669.37..1525.38 rows=1739 width=0) (actual rows=1730 loops=1)
+              Buffers: shared hit=624
+              ->  Sort  (cost=668.96..673.31 rows=1739 width=39) (actual rows=1730 loops=1)
+                    Sort Method: quicksort  Memory: 143kB
+                    Buffers: shared hit=451
+                    ->  Bitmap Heap Scan on learning_items i  (cost=114.58..575.36 rows=1739 width=39) (actual rows=1730 loops=1)
+                          Recheck Cond: ((learner_id = '<owner>'::uuid) AND (first_studied_date >= '2024-03-01'::date) AND (first_studied_date < '2024-04-01'::date))
+                          Filter: (kind = 'vocabulary'::learner_private.item_kind)
+                          Buffers: shared hit=451
+                          ->  Bitmap Index Scan on items_first_date_idx  (cost=0.00..114.15 rows=1739 width=0) (actual rows=1730 loops=1)
+                                Index Cond: ((learner_id = '<owner>'::uuid) AND (first_studied_date >= '2024-03-01'::date) AND (first_studied_date < '2024-04-01'::date))
+                                Buffers: shared hit=25
+              ->  Result  (cost=0.41..907.76 rows=17334 width=39) (actual rows=19964 loops=1)
+                    Buffers: shared hit=173
+                    ->  Index Only Scan using events_one_introduction_idx on learning_events e  (cost=0.41..907.76 rows=17334 width=39) (actual rows=19964 loops=1)
+                          Index Cond: (learner_id = '<owner>'::uuid)
+                          Heap Fetches: 0
+                          Buffers: shared hit=173
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=0.89..131.92 rows=26 width=132) (actual rows=26 loops=1)
+  Buffers: shared hit=135
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.83..8764.81 rows=1739 width=132) (actual rows=26 loops=1)
+        Buffers: shared hit=135
+        ->  Nested Loop Left Join  (cost=0.83..8751.76 rows=1739 width=131) (actual rows=26 loops=1)
+              Buffers: shared hit=134
+              ->  Index Scan using items_first_date_idx on learning_items i  (cost=0.41..910.25 rows=1739 width=115) (actual rows=26 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (first_studied_date >= '2024-03-01'::date) AND (first_studied_date < '2024-04-01'::date))
+                    Filter: (kind = 'vocabulary'::learner_private.item_kind)
+                    Buffers: shared hit=30
+              ->  Result  (cost=0.41..4.50 rows=1 width=71) (actual rows=1 loops=26)
+                    Buffers: shared hit=104
+                    ->  Index Scan using events_one_introduction_idx on learning_events e  (cost=0.41..4.50 rows=1 width=71) (actual rows=1 loops=26)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND ((entry_key)::text = (i.entry_key)::text))
+                          Buffers: shared hit=104
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=2983
+END PLAN
+BENCH exact_session {"samples": 40, "warmup": 5, "db_ms": [2.579, 3.873, 4.47], "http_ms": [6.493, 7.926, 18.83], "response_bytes": [4765], "records": 10, "matching": 10}
+PLAN exact_session
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 4
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=4 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 1
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=1 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_recent_vocabulary'::text))
+        Rows Removed by Filter: 6
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=1 loops=1)
+Aggregate  (cost=69.07..69.08 rows=1 width=8) (actual rows=1 loops=1)
+  Buffers: shared hit=44
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.83..68.98 rows=10 width=0) (actual rows=10 loops=1)
+        Buffers: shared hit=44
+        ->  Nested Loop Left Join  (cost=0.83..68.98 rows=10 width=0) (actual rows=10 loops=1)
+              Buffers: shared hit=44
+              ->  Index Scan using items_first_session_idx on learning_items i  (cost=0.41..24.55 rows=10 width=39) (actual rows=10 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (first_session_id = 'b94112f9-e4e3-f3f5-4dee-e82fa86b5177'::uuid) AND (first_studied_date IS NOT NULL))
+                    Filter: (kind = 'vocabulary'::learner_private.item_kind)
+                    Buffers: shared hit=13
+              ->  Result  (cost=0.41..4.43 rows=1 width=39) (actual rows=1 loops=10)
+                    Buffers: shared hit=31
+                    ->  Index Only Scan using events_one_introduction_idx on learning_events e  (cost=0.41..4.43 rows=1 width=39) (actual rows=1 loops=10)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND (entry_key = (i.entry_key)::text))
+                          Heap Fetches: 0
+                          Buffers: shared hit=31
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=0.89..109.12 rows=10 width=132) (actual rows=10 loops=1)
+  Buffers: shared hit=54
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.83..109.05 rows=10 width=132) (actual rows=10 loops=1)
+        Buffers: shared hit=54
+        ->  Nested Loop Left Join  (cost=0.83..108.98 rows=10 width=131) (actual rows=10 loops=1)
+              Buffers: shared hit=53
+              ->  Index Scan using items_first_session_idx on learning_items i  (cost=0.41..24.55 rows=10 width=115) (actual rows=10 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (first_session_id = 'b94112f9-e4e3-f3f5-4dee-e82fa86b5177'::uuid) AND (first_studied_date IS NOT NULL))
+                    Filter: (kind = 'vocabulary'::learner_private.item_kind)
+                    Buffers: shared hit=13
+              ->  Result  (cost=0.41..8.43 rows=1 width=71) (actual rows=1 loops=10)
+                    Buffers: shared hit=40
+                    ->  Index Scan using events_one_introduction_idx on learning_events e  (cost=0.41..8.43 rows=1 width=71) (actual rows=1 loops=10)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND ((entry_key)::text = (i.entry_key)::text))
+                          Buffers: shared hit=40
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=2263
+END PLAN
+BENCH frequently_forgotten {"samples": 40, "warmup": 5, "db_ms": [23.303, 30.374, 40.453], "http_ms": [27.058, 40.63, 49.955], "response_bytes": [7368], "records": 25, "matching": 366}
+PLAN frequently_forgotten
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 4
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=4 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 2
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=2 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_frequently_forgotten_items'::text))
+        Rows Removed by Filter: 10
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=2 loops=1)
+Aggregate  (cost=276.82..276.83 rows=1 width=40) (actual rows=1 loops=1)
+  Buffers: shared hit=12
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Sort  (cost=260.26..265.77 rows=2204 width=23) (actual rows=627 loops=1)
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=12
+        ->  Result  (cost=0.28..137.87 rows=2204 width=23) (actual rows=627 loops=1)
+              Buffers: shared hit=9
+              ->  Index Only Scan using review_failures_idx on review_history r  (cost=0.28..137.87 rows=2204 width=23) (actual rows=627 loops=1)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                    Heap Fetches: 0
+                    Buffers: shared hit=9
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=1862.66..1862.73 rows=26 width=136) (actual rows=26 loops=1)
+  Buffers: shared hit=750
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Sort  (cost=1862.60..1865.24 rows=1056 width=136) (actual rows=26 loops=1)
+        Sort Method: top-N heapsort  Memory: 44kB
+        Buffers: shared hit=750
+        ->  Hash Left Join  (cost=1746.79..1832.50 rows=1056 width=136) (actual rows=366 loops=1)
+              Buffers: shared hit=747
+              ->  Hash Join  (cost=1062.04..1131.78 rows=1056 width=78) (actual rows=366 loops=1)
+                    Buffers: shared hit=438
+                    ->  GroupAggregate  (cost=260.29..303.41 rows=2108 width=55) (actual rows=366 loops=1)
+                          Buffers: shared hit=12
+                            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                          ->  Sort  (cost=260.26..265.77 rows=2204 width=43) (actual rows=627 loops=1)
+                                Sort Method: quicksort  Memory: 64kB
+                                Buffers: shared hit=12
+                                ->  Result  (cost=0.28..137.87 rows=2204 width=43) (actual rows=627 loops=1)
+                                      Buffers: shared hit=9
+                                      ->  Index Only Scan using review_failures_idx on review_history r  (cost=0.28..137.87 rows=2204 width=43) (actual rows=627 loops=1)
+                                            Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                                            Heap Fetches: 0
+                                            Buffers: shared hit=9
+                    ->  Hash  (cost=676.50..676.50 rows=10020 width=62) (actual rows=20000 loops=1)
+                          Buffers: shared hit=426
+                          ->  Seq Scan on learning_items i  (cost=0.00..676.50 rows=10020 width=62) (actual rows=20000 loops=1)
+                                Filter: (learner_id = (InitPlan 1).col1)
+                                Rows Removed by Filter: 40
+                                Buffers: shared hit=426
+              ->  Hash  (cost=559.50..559.50 rows=10020 width=66) (actual rows=20000 loops=1)
+                    Buffers: shared hit=309
+                    ->  Result  (cost=0.00..559.50 rows=10020 width=66) (actual rows=20000 loops=1)
+                          Buffers: shared hit=309
+                          ->  Seq Scan on vocabulary_state v  (cost=0.00..559.50 rows=10020 width=66) (actual rows=20000 loops=1)
+                                Filter: (learner_id = (InitPlan 1).col1)
+                                Rows Removed by Filter: 40
+                                Buffers: shared hit=309
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=3023
+END PLAN
+BENCH recurring_errors {"samples": 40, "warmup": 5, "db_ms": [14.28, 22.207, 25.183], "http_ms": [19.511, 29.227, 34.167], "response_bytes": [15676], "records": 25, "matching": 112}
+PLAN recurring_errors
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 4
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=4 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 3
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=3 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_recurring_errors'::text))
+        Rows Removed by Filter: 14
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=3 loops=1)
+Aggregate  (cost=22.80..22.81 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.86..22.70 rows=1 width=0) (actual rows=0 loops=1)
+        Buffers: shared hit=2
+        ->  Nested Loop  (cost=0.86..22.70 rows=1 width=0) (actual rows=0 loops=1)
+              Buffers: shared hit=2
+              ->  Nested Loop  (cost=0.71..14.51 rows=1 width=32) (actual rows=0 loops=1)
+                    Buffers: shared hit=2
+                    ->  Index Scan using error_occurrences_date_idx on error_occurrences o  (cost=0.29..6.07 rows=1 width=48) (actual rows=0 loops=1)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date IS NULL))
+                          Filter: (import_id IS NULL)
+                          Buffers: shared hit=2
+                    ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..8.44 rows=1 width=32) (never executed)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND (event_id = o.event_id))
+                          Filter: (event_type = 'ERROR_OBSERVED'::learner_private.event_kind)
+              ->  Index Scan using error_groups_pkey on error_groups g  (cost=0.14..8.17 rows=1 width=32) (never executed)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (group_id = o.group_id))
+                    Filter: (skill = 'reading'::learner_private.skill)
+Aggregate  (cost=7525.88..7525.89 rows=1 width=8) (actual rows=1 loops=1)
+  Buffers: shared hit=4345
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=7511.29..7525.75 rows=36 width=0) (actual rows=112 loops=1)
+        Buffers: shared hit=4345
+        ->  Nested Loop Left Join  (cost=7511.29..7525.75 rows=36 width=0) (actual rows=112 loops=1)
+              Buffers: shared hit=4345
+              ->  Hash Join  (cost=7511.24..7523.23 rows=36 width=32) (actual rows=112 loops=1)
+                    Buffers: shared hit=4342
+                    ->  Seq Scan on error_groups g  (cost=0.00..11.55 rows=162 width=32) (actual rows=162 loops=1)
+                          Filter: ((learner_id = '<owner>'::uuid) AND (skill = 'reading'::learner_private.skill))
+                          Rows Removed by Filter: 8
+                          Buffers: shared hit=9
+                    ->  Hash  (cost=7510.79..7510.79 rows=36 width=16) (actual rows=112 loops=1)
+                          Buffers: shared hit=4333
+                          ->  Subquery Scan on o  (cost=7508.25..7510.79 rows=36 width=16) (actual rows=112 loops=1)
+                                Buffers: shared hit=4333
+                                ->  GroupAggregate  (cost=7508.25..7510.43 rows=36 width=32) (actual rows=112 loops=1)
+                                      Filter: (count(*) >= 2)
+                                      Buffers: shared hit=4333
+                                        ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                                        ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                                      ->  Sort  (cost=7508.19..7508.46 rows=109 width=16) (actual rows=865 loops=1)
+                                            Sort Method: quicksort  Memory: 25kB
+                                            Buffers: shared hit=4333
+                                            ->  Result  (cost=0.71..7504.50 rows=109 width=16) (actual rows=865 loops=1)
+                                                  Buffers: shared hit=4330
+                                                  ->  Nested Loop  (cost=0.71..7504.50 rows=109 width=16) (actual rows=865 loops=1)
+                                                        Buffers: shared hit=4330
+                                                        ->  Index Scan using error_occurrences_date_idx on error_occurrences o_1  (cost=0.29..1283.27 rows=869 width=48) (actual rows=865 loops=1)
+                                                              Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                                                              Filter: (import_id IS NULL)
+                                                              Buffers: shared hit=870
+                                                        ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..7.15 rows=1 width=32) (actual rows=1 loops=865)
+                                                              Index Cond: ((learner_id = '<owner>'::uuid) AND (event_id = o_1.event_id))
+                                                              Filter: (event_type = 'ERROR_OBSERVED'::learner_private.event_kind)
+                                                              Buffers: shared hit=3460
+              ->  Limit  (cost=0.05..0.05 rows=1 width=52) (actual rows=0 loops=112)
+                    Buffers: shared hit=3
+                      ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                    ->  Sort  (cost=0.01..0.02 rows=1 width=52) (actual rows=0 loops=112)
+                          Sort Method: quicksort  Memory: 25kB
+                          Buffers: shared hit=3
+                          ->  Result  (cost=0.00..0.00 rows=1 width=52) (actual rows=0 loops=112)
+                                ->  Seq Scan on error_retests t  (cost=0.00..0.00 rows=1 width=20) (actual rows=0 loops=112)
+                                      Filter: ((learner_id = g.learner_id) AND (group_id = g.group_id))
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=7527.80..7527.87 rows=26 width=136) (actual rows=26 loops=1)
+  Buffers: shared hit=4346
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Sort  (cost=7527.77..7527.86 rows=36 width=136) (actual rows=26 loops=1)
+        Sort Method: top-N heapsort  Memory: 70kB
+        Buffers: shared hit=4346
+        ->  Result  (cost=7511.84..7526.84 rows=36 width=136) (actual rows=112 loops=1)
+              Buffers: shared hit=4340
+              ->  Nested Loop Left Join  (cost=7511.84..7525.94 rows=36 width=445) (actual rows=112 loops=1)
+                    Buffers: shared hit=4339
+                    ->  Hash Join  (cost=7511.79..7523.78 rows=36 width=409) (actual rows=112 loops=1)
+                          Buffers: shared hit=4339
+                          ->  Seq Scan on error_groups g  (cost=0.00..11.55 rows=162 width=393) (actual rows=162 loops=1)
+                                Filter: ((learner_id = '<owner>'::uuid) AND (skill = 'reading'::learner_private.skill))
+                                Rows Removed by Filter: 8
+                                Buffers: shared hit=9
+                          ->  Hash  (cost=7511.34..7511.34 rows=36 width=32) (actual rows=112 loops=1)
+                                Buffers: shared hit=4330
+                                ->  Subquery Scan on o  (cost=7508.25..7511.34 rows=36 width=32) (actual rows=112 loops=1)
+                                      Buffers: shared hit=4330
+                                      ->  GroupAggregate  (cost=7508.25..7510.98 rows=36 width=32) (actual rows=112 loops=1)
+                                            Filter: (count(*) >= 2)
+                                            Buffers: shared hit=4330
+                                              ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                                              ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                                            ->  Sort  (cost=7508.19..7508.46 rows=109 width=20) (actual rows=865 loops=1)
+                                                  Sort Method: quicksort  Memory: 58kB
+                                                  Buffers: shared hit=4330
+                                                  ->  Result  (cost=0.71..7504.50 rows=109 width=20) (actual rows=865 loops=1)
+                                                        Buffers: shared hit=4330
+                                                        ->  Nested Loop  (cost=0.71..7504.50 rows=109 width=20) (actual rows=865 loops=1)
+                                                              Buffers: shared hit=4330
+                                                              ->  Index Scan using error_occurrences_date_idx on error_occurrences o_1  (cost=0.29..1283.27 rows=869 width=52) (actual rows=865 loops=1)
+                                                                    Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                                                                    Filter: (import_id IS NULL)
+                                                                    Buffers: shared hit=870
+                                                              ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..7.15 rows=1 width=32) (actual rows=1 loops=865)
+                                                                    Index Cond: ((learner_id = '<owner>'::uuid) AND (event_id = o_1.event_id))
+                                                                    Filter: (event_type = 'ERROR_OBSERVED'::learner_private.event_kind)
+                                                                    Buffers: shared hit=3460
+                    ->  Limit  (cost=0.05..0.05 rows=1 width=52) (actual rows=0 loops=112)
+                            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                          ->  Sort  (cost=0.01..0.02 rows=1 width=52) (actual rows=0 loops=112)
+                                Sort Method: quicksort  Memory: 25kB
+                                ->  Result  (cost=0.00..0.00 rows=1 width=52) (actual rows=0 loops=112)
+                                      ->  Seq Scan on error_retests t  (cost=0.00..0.00 rows=1 width=52) (actual rows=0 loops=112)
+                                            Filter: ((learner_id = g.learner_id) AND (group_id = g.group_id))
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=11314
+END PLAN
+BENCH monthly_summary {"samples": 40, "warmup": 5, "db_ms": [31.413, 42.617, 46.977], "http_ms": [40.028, 51.316, 57.393], "response_bytes": [1557], "records": 1, "matching": 1}
+PLAN monthly_summary
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 3
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=3 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 3
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=3 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_progress_summary'::text))
+        Rows Removed by Filter: 24
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=3 loops=1)
+Aggregate  (cost=2619.41..2619.43 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=618
+    ->  Aggregate  (cost=0.05..0.06 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+          ->  Result  (cost=0.00..0.00 rows=1 width=4) (actual rows=0 loops=1)
+                ->  Seq Scan on unit_progress  (cost=0.00..0.00 rows=1 width=4) (actual rows=0 loops=1)
+                      Filter: (learner_id = '<owner>'::uuid)
+    ->  Aggregate  (cost=0.05..0.06 rows=1 width=32) (actual rows=1 loops=1)
+            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+          ->  Result  (cost=0.00..0.00 rows=1 width=4) (actual rows=0 loops=1)
+                ->  Seq Scan on topic_progress  (cost=0.00..0.00 rows=1 width=4) (actual rows=0 loops=1)
+                      Filter: (learner_id = '<owner>'::uuid)
+    ->  Aggregate  (cost=609.64..609.65 rows=1 width=8) (actual rows=1 loops=1)
+          Buffers: shared hit=309
+            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+          ->  Result  (cost=0.00..609.60 rows=1 width=0) (actual rows=0 loops=1)
+                Buffers: shared hit=309
+                ->  Seq Scan on vocabulary_state vocabulary_state_1  (cost=0.00..609.60 rows=1 width=0) (actual rows=0 loops=1)
+                      Filter: (((policy_version)::text <> 'learning-policy-v1'::text) AND (learner_id = '<owner>'::uuid))
+                      Rows Removed by Filter: 20040
+                      Buffers: shared hit=309
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=0.00..609.60 rows=20000 width=8) (actual rows=20000 loops=1)
+        Buffers: shared hit=309
+        ->  Seq Scan on vocabulary_state  (cost=0.00..609.60 rows=20000 width=8) (actual rows=20000 loops=1)
+              Filter: ((learner_id = '<owner>'::uuid) AND ((policy_version)::text = 'learning-policy-v1'::text))
+              Rows Removed by Filter: 40
+              Buffers: shared hit=309
+Aggregate  (cost=12.51..12.52 rows=1 width=8) (actual rows=1 loops=1)
+  ->  Function Scan on generate_series series  (cost=0.01..10.01 rows=1000 width=0) (actual rows=1 loops=1)
+Nested Loop  (cost=1570.60..1570.70 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=17842
+    ->  Aggregate  (cost=93.22..93.23 rows=1 width=8) (actual rows=1 loops=1)
+          Buffers: shared hit=1755
+            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+          ->  Result  (cost=0.41..93.07 rows=50 width=0) (actual rows=1730 loops=1)
+                Buffers: shared hit=1755
+                ->  Index Scan using items_first_date_idx on learning_items  (cost=0.41..93.07 rows=50 width=0) (actual rows=1730 loops=1)
+                      Index Cond: ((learner_id = $1) AND (first_studied_date >= $2) AND (first_studied_date < $3))
+                      Filter: (import_id IS NULL)
+                      Buffers: shared hit=1755
+  ->  Nested Loop  (cost=1368.37..1368.45 rows=1 width=104) (actual rows=1 loops=1)
+        Buffers: shared hit=14352
+        ->  Nested Loop  (cost=1352.91..1352.96 rows=1 width=80) (actual rows=1 loops=1)
+              Buffers: shared hit=14188
+              ->  Nested Loop  (cost=1088.65..1088.68 rows=1 width=64) (actual rows=1 loops=1)
+                    Buffers: shared hit=9855
+                    ->  Aggregate  (cost=641.39..641.40 rows=1 width=24) (actual rows=1 loops=1)
+                          Buffers: shared hit=1103
+                            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                          ->  Sort  (cost=639.84..640.05 rows=87 width=27) (actual rows=185 loops=1)
+                                Sort Method: quicksort  Memory: 32kB
+                                Buffers: shared hit=1103
+                                ->  Result  (cost=0.42..637.03 rows=87 width=27) (actual rows=185 loops=1)
+                                      Buffers: shared hit=1100
+                                      ->  Index Scan using events_daily_idx on learning_events  (cost=0.42..637.03 rows=87 width=27) (actual rows=185 loops=1)
+                                            Index Cond: ((learner_id = $1) AND (local_date >= $2) AND (local_date < $3))
+                                            Filter: (event_type = ANY ('{ITEM_REENCOUNTERED,SESSION_CLOSED}'::learner_private.event_kind[]))
+                                            Rows Removed by Filter: 11807
+                                            Buffers: shared hit=1100
+                    ->  Aggregate  (cost=447.26..447.27 rows=1 width=40) (actual rows=1 loops=1)
+                          Buffers: shared hit=8752
+                            ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                          ->  Sort  (cost=442.85..443.47 rows=250 width=29) (actual rows=8661 loops=1)
+                                Sort Method: quicksort  Memory: 844kB
+                                Buffers: shared hit=8752
+                                ->  Result  (cost=0.42..432.89 rows=250 width=29) (actual rows=8661 loops=1)
+                                      Buffers: shared hit=8752
+                                      ->  Index Scan using reviews_daily_idx on review_history  (cost=0.42..432.89 rows=250 width=29) (actual rows=8661 loops=1)
+                                            Index Cond: ((learner_id = $1) AND (local_date >= $2) AND (local_date < $3))
+                                            Buffers: shared hit=8752
+              ->  Aggregate  (cost=264.26..264.27 rows=1 width=16) (actual rows=1 loops=1)
+                    Buffers: shared hit=4333
+                      ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                      ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                    ->  Sort  (cost=264.18..264.18 rows=3 width=16) (actual rows=865 loops=1)
+                          Sort Method: quicksort  Memory: 25kB
+                          Buffers: shared hit=4333
+                          ->  Result  (cost=0.71..264.15 rows=3 width=16) (actual rows=865 loops=1)
+                                Buffers: shared hit=4330
+                                ->  Nested Loop  (cost=0.71..264.15 rows=3 width=16) (actual rows=865 loops=1)
+                                      Buffers: shared hit=4330
+                                      ->  Index Scan using error_occurrences_date_idx on error_occurrences o  (cost=0.29..52.83 rows=25 width=48) (actual rows=865 loops=1)
+                                            Index Cond: ((learner_id = $1) AND (local_date >= $2) AND (local_date < $3))
+                                            Filter: (import_id IS NULL)
+                                            Buffers: shared hit=870
+                                      ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..8.44 rows=1 width=32) (actual rows=1 loops=865)
+                                            Index Cond: ((learner_id = $1) AND (event_id = o.event_id))
+                                            Filter: (event_type = 'ERROR_OBSERVED'::learner_private.event_kind)
+                                            Buffers: shared hit=3460
+        ->  Aggregate  (cost=15.46..15.47 rows=1 width=24) (actual rows=1 loops=1)
+              Buffers: shared hit=164
+                ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+              ->  Result  (cost=0.28..15.39 rows=5 width=4) (actual rows=173 loops=1)
+                    Buffers: shared hit=164
+                    ->  Index Scan using sessions_date_idx on study_sessions  (cost=0.28..15.39 rows=5 width=4) (actual rows=173 loops=1)
+                          Index Cond: ((learner_id = $1) AND (local_date >= $2) AND (local_date < $3))
+                          Buffers: shared hit=164
+  ->  Aggregate  (cost=108.99..109.00 rows=1 width=40) (actual rows=1 loops=1)
+        Buffers: shared hit=1735
+          ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+          ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+        ->  Result  (cost=0.70..108.91 rows=1 width=4) (actual rows=346 loops=1)
+              Buffers: shared hit=1735
+              ->  Nested Loop  (cost=0.70..108.91 rows=1 width=4) (actual rows=346 loops=1)
+                    Buffers: shared hit=1735
+                    ->  Index Scan using attempts_date_idx on practice_attempts a  (cost=0.28..24.38 rows=10 width=36) (actual rows=346 loops=1)
+                          Index Cond: ((learner_id = $1) AND (local_date >= $2) AND (local_date < $3))
+                          Buffers: shared hit=351
+                    ->  Index Scan using learning_events_pkey on learning_events e_1  (cost=0.42..8.44 rows=1 width=32) (actual rows=1 loops=346)
+                          Index Cond: ((learner_id = $1) AND (event_id = a.event_id))
+                          Filter: (event_type = 'ATTEMPT_RECORDED'::learner_private.event_kind)
+                          Buffers: shared hit=1384
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=53.37..69.43 rows=51 width=132) (actual rows=1 loops=1)
+  Buffers: shared hit=19258
+  ->  Result  (cost=53.37..368.37 rows=1000 width=132) (actual rows=1 loops=1)
+        Buffers: shared hit=19258
+        ->  Sort  (cost=53.37..55.87 rows=1000 width=108) (actual rows=1 loops=1)
+              Sort Method: quicksort  Memory: 25kB
+              Buffers: shared hit=3
+              ->  Function Scan on generate_series series  (cost=0.01..20.01 rows=1000 width=108) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=21822
+END PLAN
+BENCH practice_later {"samples": 40, "warmup": 5, "db_ms": [6.264, 8.363, 21.534], "http_ms": [9.615, 13.222, 20.978], "response_bytes": [7743], "records": 10, "matching": 346}
+PLAN practice_later
+Result  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+  Buffers: shared hit=2
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Nested Loop  (cost=0.15..3.13 rows=1 width=16) (actual rows=1 loops=1)
+        Buffers: shared hit=2
+        ->  Seq Scan on sessions s  (cost=0.00..1.95 rows=1 width=16) (actual rows=1 loops=1)
+              Filter: ((oauth_client_id IS NULL) AND (oauth_client_id IS NULL) AND (user_id = (InitPlan 1).col1) AND ((not_after IS NULL) OR (not_after > statement_timestamp())) AND ((id)::text = ((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'session_id'::text)))
+              Buffers: shared hit=1
+        ->  Seq Scan on synthetic_deployment d  (cost=0.00..1.02 rows=1 width=0) (actual rows=1 loops=1)
+              Filter: (((current_setting('request.jwt.claims'::text, true))::jsonb ->> 'iss'::text) = issuer)
+              Buffers: shared hit=1
+Result  (cost=3.08..3.09 rows=1 width=1) (actual rows=1 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 5
+          ->  Function Scan on json_each  (cost=0.00..1.00 rows=100 width=32) (actual rows=5 loops=1)
+    ->  HashAggregate  (cost=1.50..2.75 rows=33 width=32) (actual rows=0 loops=1)
+          Filter: (count(*) > 1)
+          Rows Removed by Filter: 3
+          ->  Function Scan on json_each json_each_1  (cost=0.00..1.00 rows=100 width=32) (actual rows=3 loops=1)
+Seq Scan on installation  (cost=0.00..1.01 rows=1 width=50) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+Result  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on read_permits p  (cost=0.04..1.51 rows=1 width=1) (actual rows=1 loops=1)
+        Filter: ((learner_id = '<owner>'::uuid) AND (operation = 'get_attempt_history'::text))
+        Rows Removed by Filter: 26
+        Buffers: shared hit=1
+Result  (cost=0.00..0.01 rows=1 width=1) (actual rows=1 loops=1)
+Result  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+  Buffers: shared hit=1
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Seq Scan on learner_profiles p  (cost=0.04..1.06 rows=1 width=25) (actual rows=1 loops=1)
+        Filter: (learner_id = '<owner>'::uuid)
+        Buffers: shared hit=1
+Function Scan on jsonb_each j  (cost=0.00..1.00 rows=100 width=64) (actual rows=3 loops=1)
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Aggregate  (cost=2855.33..2855.34 rows=1 width=8) (actual rows=1 loops=1)
+  Buffers: shared hit=1486
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=21.14..2855.15 rows=44 width=0) (actual rows=346 loops=1)
+        Buffers: shared hit=1486
+        ->  Nested Loop  (cost=21.14..2855.15 rows=44 width=0) (actual rows=346 loops=1)
+              Buffers: shared hit=1486
+              ->  Bitmap Heap Scan on practice_attempts a  (cost=20.72..125.68 rows=348 width=32) (actual rows=346 loops=1)
+                    Recheck Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                    Filter: (skill = 'reading'::learner_private.skill)
+                    Buffers: shared hit=102
+                    ->  Bitmap Index Scan on attempts_date_idx  (cost=0.00..20.63 rows=348 width=0) (actual rows=346 loops=1)
+                          Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                          Buffers: shared hit=5
+              ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..7.83 rows=1 width=32) (actual rows=1 loops=346)
+                    Index Cond: ((learner_id = '<owner>'::uuid) AND (event_id = a.event_id))
+                    Filter: (event_type = 'ATTEMPT_RECORDED'::learner_private.event_kind)
+                    Buffers: shared hit=1384
+Result  (cost=0.00..0.03 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Limit  (cost=1092.07..1184.44 rows=11 width=136) (actual rows=11 loops=1)
+  Buffers: shared hit=1489
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+    ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+  ->  Result  (cost=1092.00..1217.96 rows=15 width=136) (actual rows=11 loops=1)
+        Buffers: shared hit=1489
+        ->  Sort  (cost=1092.00..1092.04 rows=15 width=271) (actual rows=11 loops=1)
+              Sort Method: top-N heapsort  Memory: 33kB
+              Buffers: shared hit=1452
+              ->  Result  (cost=21.08..1091.71 rows=15 width=271) (actual rows=336 loops=1)
+                    Buffers: shared hit=1446
+                    ->  Nested Loop  (cost=21.08..1091.33 rows=15 width=167) (actual rows=336 loops=1)
+                          Buffers: shared hit=1446
+                          ->  Bitmap Heap Scan on practice_attempts a  (cost=20.66..130.84 rows=116 width=149) (actual rows=336 loops=1)
+                                Recheck Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                                Filter: ((skill = 'reading'::learner_private.skill) AND (ROW(COALESCE((('2000-01-01'::date - local_date))::bigint, '2147483648'::bigint), ((attempt_id)::text)::text) > ROW('-8856'::bigint, 'f3ada874-674a-ad45-c13d-c504890a4c60'::text COLLATE "C")))
+                                Rows Removed by Filter: 10
+                                Buffers: shared hit=102
+                                ->  Bitmap Index Scan on attempts_date_idx  (cost=0.00..20.63 rows=348 width=0) (actual rows=346 loops=1)
+                                      Index Cond: ((learner_id = '<owner>'::uuid) AND (local_date >= '2024-03-01'::date) AND (local_date < '2024-04-01'::date))
+                                      Buffers: shared hit=5
+                          ->  Index Scan using learning_events_pkey on learning_events e  (cost=0.42..8.27 rows=1 width=50) (actual rows=1 loops=336)
+                                Index Cond: ((learner_id = '<owner>'::uuid) AND (event_id = a.event_id))
+                                Filter: (event_type = 'ATTEMPT_RECORDED'::learner_private.event_kind)
+                                Buffers: shared hit=1344
+          ->  Aggregate  (cost=8.34..8.36 rows=1 width=32) (actual rows=1 loops=11)
+                Buffers: shared hit=33
+                  ->  Result  (cost=0.00..0.03 rows=1 width=16) (actual rows=1 loops=1)
+                ->  Result  (cost=0.28..8.30 rows=1 width=13) (actual rows=1 loops=11)
+                      Buffers: shared hit=33
+                      ->  Index Scan using attempt_items_pkey on attempt_items ai  (cost=0.28..8.30 rows=1 width=13) (actual rows=1 loops=11)
+                            Index Cond: ((learner_id = a.learner_id) AND (attempt_id = a.attempt_id))
+                            Buffers: shared hit=33
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.01 rows=1 width=32) (actual rows=1 loops=1)
+Result  (cost=0.00..0.26 rows=1 width=32) (actual rows=1 loops=1)
+  Buffers: shared hit=5488
+END PLAN
+COLD due_first {"samples": 20, "db_ms": [18.526, 25.957, 27.442], "evicted_blocks": [343, 14743], "shared_read_blocks": [343, 343]}
+COLD monthly_summary {"samples": 20, "db_ms": [79.487, 102.955, 113.514], "evicted_blocks": [343, 5165], "shared_read_blocks": [5165, 5165]}
+BYTE CAP 61936 41 41
+STORAGE database_bytes 377400467
+STORAGE relations (schema, relation, heap_and_toast_bytes, index_bytes, total_bytes)
+learner_private|learning_events|78323712|64077824|142401536
+ielts_p04_private|p04_observations|103915520|16023552|119939072
+learner_private|review_history|12976128|33824768|46800896
+learner_private|submission_batches|15605760|90112|15695872
+learner_private|error_occurrences|11771904|2768896|14540800
+learner_private|learning_items|3530752|6225920|9756672
+learner_private|vocabulary_state|2572288|3579904|6152192
+learner_private|item_sources|2392064|2236416|4628480
+learner_private|practice_attempts|843776|1589248|2433024
+learner_private|study_sessions|704512|663552|1368064
+learner_private|attempt_items|450560|319488|770048
+learner_private|error_groups|114688|90112|204800
+learner_private|policy_versions|49152|32768|81920
+learner_private|source_refs|49152|32768|81920
+ielts_p05_private|installation|49152|16384|65536
+learner_private|learner_profiles|49152|16384|65536
+ielts_p05_private|read_permits|49152|16384|65536
+ielts_p03_private|synthetic_deployment|49152|16384|65536
+ielts_p03_private|synthetic_source_scopes|49152|16384|65536
+ielts_p03_private|synthetic_permissions|40960|16384|57344
+learner_private|error_retests|8192|24576|32768
+learner_private|import_batches|8192|16384|24576
+ielts_p03_private|synthetic_save_intents|8192|8192|16384
+learner_private|topic_progress|8192|8192|16384
+learner_private|track_state|8192|8192|16384
+learner_private|unit_progress|8192|8192|16384
+STORAGE individual indexes (schema, index, bytes)
+learner_private|p03_item_event_idx|12886016
+learner_private|learning_events_learner_id_batch_id_batch_position_key|12558336
+learner_private|events_daily_idx|11362304
+learner_private|events_session_idx|11116544
+learner_private|review_item_idx|10330112
+learner_private|learning_events_pkey|9068544
+learner_private|reviews_daily_idx|8675328
+ielts_p04_private|p04_observations_pkey|8019968
+ielts_p04_private|p04_observations_learner_id_event_id_key|8003584
+learner_private|p04_one_count_per_day|7929856
+learner_private|review_history_pkey|6340608
+learner_private|learning_events_learner_id_commit_sequence_key|5660672
+learner_private|items_first_session_idx|2359296
+learner_private|item_sources_pkey|2236416
+learner_private|items_first_date_idx|2146304
+learner_private|vocabulary_due_idx|1892352
+learner_private|learning_items_pkey|1720320
+learner_private|vocabulary_state_pkey|1687552
+learner_private|events_one_introduction_idx|1425408
+learner_private|error_group_history_idx|1040384
+learner_private|error_occurrences_learner_id_event_id_key|655360
+learner_private|error_occurrences_pkey|630784
+learner_private|review_failures_idx|548864
+learner_private|practice_attempts_learner_id_attempt_id_session_id_key|360448
+learner_private|error_occurrences_date_idx|352256
+learner_private|attempt_items_pkey|319488
+learner_private|attempts_date_idx|319488
+learner_private|attempts_skill_date_idx|319488
+learner_private|practice_attempts_learner_id_event_id_key|294912
+learner_private|practice_attempts_pkey|294912
+learner_private|sessions_resume_idx|262144
+learner_private|study_sessions_pkey|180224
+learner_private|sessions_date_idx|172032
+learner_private|error_occurrences_learner_id_import_id_legacy_id_key|90112
+learner_private|submission_batches_pkey|90112
+learner_private|study_sessions_learner_id_import_id_legacy_id_key|49152
+learner_private|error_groups_learner_id_signature_version_error_signature_key|40960
+learner_private|errors_unresolved_idx|32768
+learner_private|error_groups_pkey|16384
+ielts_p05_private|installation_pkey|16384
+learner_private|learner_profiles_pkey|16384
+learner_private|policy_versions_pkey|16384
+learner_private|policy_versions_policy_version_contract_version_key|16384
+ielts_p05_private|read_permits_pkey|16384
+learner_private|source_refs_learner_id_ref_kind_repository_commit_sha_sourc_key|16384
+learner_private|source_refs_pkey|16384
+ielts_p03_private|synthetic_deployment_pkey|16384
+ielts_p03_private|synthetic_permissions_pkey|16384
+ielts_p03_private|synthetic_source_scopes_pkey|16384
+learner_private|error_retest_history_idx|8192
+learner_private|error_retests_date_idx|8192
+learner_private|error_retests_pkey|8192
+learner_private|import_batches_learner_id_source_fingerprint_key|8192
+learner_private|import_batches_pkey|8192
+ielts_p03_private|synthetic_save_intents_pkey|8192
+learner_private|topic_progress_pkey|8192
+learner_private|track_state_pkey|8192
+learner_private|unit_progress_pkey|8192
