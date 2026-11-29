@@ -42,3 +42,7 @@ AC-15 remains open until actual cross-client write, receipt and read-back are ve
 | AC-19 | NFR-14 | Install from clean checkout. Rehearse safe upgrade, key rotation, backup and restore. Compare state and receipts before and after. Keep operator rollback and recovery evidence. |
 
 Local passing checks are partial evidence for AC-16 and AC-17. Complete hosted and release-gate testing in P02.1C and P08. P09 validates the evidence independently.
+
+## P03.1 policy acceptance
+
+Use the [P03.1 policy fixtures](p03-1/POLICY_ACCEPTANCE_FIXTURES.md) for AC-01 through AC-10 where mapped, and for the relevant legacy and correction gates in AC-12 and AC-14. They define expected results and do not record runtime passes. AC-15 remains open. [Policy-to-event traceability](p03-1/P03_1_POLICY_FREEZE_REPORT.md#policy-reconciliation-and-implementation-map)

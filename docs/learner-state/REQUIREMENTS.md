@@ -52,3 +52,19 @@ The owner approved the distribution model. Existing identifiers and wording reta
 | NFR-14 | Install from clean checkout and upgrade independently with reproducible version history, key rotation, state-preserving recovery, and owner-controlled backup and restore. |
 
 Trace each new requirement in [P02.1B traceability](p02-1/p02-1b/P02_1B_REQUIREMENTS_TRACEABILITY.md).
+
+## P03.1 approved requirements
+
+The existing identifiers below now have versioned implementation criteria. Keep the original P00 text as historical context.
+
+| Requirements | Approved interpretation |
+| --- | --- |
+| FR-01, FR-10 | Resume the unique matching active or paused session. Present eligible candidates when ambiguous. Preserve and link a closed session's unfinished checkpoint when opening continuation. |
+| FR-02, FR-04, FR-13 | Use the pinned lexical normalizer, stable POS and sense, explicit item kinds and reviewed source reconciliation. Preserve unknown legacy history. |
+| FR-05, FR-06, NFR-07, NFR-08 | Apply S01–S15 with deterministic precedence, separate UTC observation and receipt times, and frozen local date, zone and offset. Replay by original policy. |
+| FR-07, FR-12 | Retain actual occurrences and supported retests. Independent new context is required for resolution. Reopen an established group on recurrence. |
+| FR-08, FR-09 | Require curriculum-specific completion evidence and reconcile exposure across refs. Keep coverage, estimates and unverified grades explicit. |
+| FR-14 | Keep ordinary history append-only. Separately authorize and validate compensation and its downstream replay. |
+| FR-15, FR-16, FR-18, NFR-02, NFR-10 | Support Manual Save and explicit Session-end Save with standing consent off until opt-in. Bind trusted authorization and client confirmation to exact proposed events. Require verified receipts and preserve interrupted work. |
+
+[Approved policy and scope](p03-1/APPROVED_LEARNING_POLICY_V1.md) · [Event and gate mapping](p03-1/P03_1_POLICY_FREEZE_REPORT.md#policy-reconciliation-and-implementation-map)

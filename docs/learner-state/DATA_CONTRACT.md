@@ -47,3 +47,7 @@ Unique new items: first introduction date; reviewed unique items vs number of as
 ## P02.1B deployment and interface versions
 
 Scope logical identifiers and receipts to the installation and the verified owner. Keep P01 v1 wire schemas, typed events, payload equality, revisions and receipt semantics. Record installation UUID, project ref, schema migration versions, accepted event versions, policy IDs, MCP interface version and release commit in owner-controlled deployment metadata. Use `tools/list` to discover deployed operations and `initialize` for transport negotiation. Read-only pilot operations are `health_check`, `get_my_profile` and `get_event_receipt`. Future commands retain write semantics and consent checks. [Universal MCP contract](p02-1/p02-1b/UNIVERSAL_MCP_CONTRACT.md)
+
+## P03.1 approved semantics
+
+The historical SRS proposals above are superseded for future `learning-policy-v1` events by [S01–S15 and their precedence](p03-1/SRS_TRANSITION_SPECIFICATION.md). The existing event and receipt shapes remain versioned. See the [approved policy](p03-1/APPROVED_LEARNING_POLICY_V1.md) and [session-end authorization and reporting contract](p03-1/SESSION_END_SAVE_CONTRACT.md) for the adopted identity, evidence, civil time, correction and lifecycle semantics.

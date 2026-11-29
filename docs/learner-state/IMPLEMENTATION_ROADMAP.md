@@ -30,3 +30,7 @@ TRIGGER: implement P01 only in just_ielts_learning. MUST READ all seven P00 docu
 ## P02.1B change history
 
 The revised sequence adds P02.1B and P02.1C and extends P03–P09 for owner-operated distribution. The original P01 and P02 results remain historical evidence. Unrelated policy approvals stay open. See [change impact](p02-1/p02-1b/ARCHITECTURE_CHANGE_IMPACT.md).
+
+## P03.1 policy freeze
+
+P03.1 records the approved policy and revised D06 between P03 and P04. The freeze report identifies the verified P03 baseline and the P04 handoff. Implement the approved scheduled-item transitions in the isolated P04 engine and verify commit and replay against the frozen fixtures. Apply future adapter, consent and lifecycle prerequisites at the gates in the freeze report. [Policy freeze report](p03-1/P03_1_POLICY_FREEZE_REPORT.md) · [P04 fixtures](p03-1/POLICY_ACCEPTANCE_FIXTURES.md)
