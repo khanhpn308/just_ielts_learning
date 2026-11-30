@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -117,6 +117,13 @@ case "$profile" in
   r3-controls)
     run_test r2-negative-control bash scripts/ci/run-r3-controls.sh baseline
     run_test r3-positive-control bash scripts/ci/run-r3-controls.sh fixed
+    ;;
+  r3-mutations)
+    run_test r3-mutation-baseline bash scripts/ci/run-r3-mutations.sh baseline
+    run_test r3-m1-registration-detected bash scripts/ci/run-r3-mutations.sh m1
+    run_test r3-m2-confirmation-detected bash scripts/ci/run-r3-mutations.sh m2
+    run_test r3-m3-masked-control bash scripts/ci/run-r3-mutations.sh m3
+    printf 'mutation_m3\tMASKED_IN_TESTED_SCENARIO_NOT_DETECTED\n' | tee -a "$summary"
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale
