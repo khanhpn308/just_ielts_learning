@@ -86,3 +86,14 @@ The opt-in `r3-mutations` profile checks the unmodified R3 baseline and three in
 | M3 | Final SESSION_CLOSED revalidation conditional | Earlier execution guard should still reject the activity-first scenario; a separate valid closure must succeed. If confirmed, this is masked in the tested scenario, **not detected** and not proof of global equivalence. |
 
 M1 supplements existing challenge 11A/11C by isolating the registration path; M2 exercises the wrong-digest assertion of 11D; M3 uses the activity-first closure ordering of 11C with a clean closure control. Setup failure, syntax failure, unrelated exception or an unexpected state fails the profile. A successful profile only establishes these specified observations; M3 remains an explicit acceptance limitation pending review of reachability and alternative scenarios. No claim of completed mutation acceptance is made before hosted execution. Use a unique `ielts-ci/r3-mutations/<suffix>` tag on the exact reviewed CI checkpoint.
+
+
+## Branch-based explicit dispatch (pilot)
+
+TRIGGER: Owner-approved execution of exactly one existing validation profile against a reviewed commit containing this workflow. Create a new branch named `ci/dispatch/<profile>/<full-40-character-commit-sha>` pointing to that exact commit. Do not modify or delete/recreate a dispatch branch to repeat evidence. The branch is an execution request, not a development branch or merge target. No default-branch changes are required.
+
+APPLY: The push workflow filters only the explicit dispatch namespace and existing tag namespace. Branch jobs require a newly created, non-deleted ref, an exact full SHA in the name matching both the event and checked-out commit, and the existing profile allowlist. Ordinary pushes remain excluded. Existing timeout, permissions, synthetic lab, credential isolation, bounded artifacts, and retention controls remain unchanged. One deterministic branch per profile and checkpoint prevents accidental duplicate creation; it is not a repository-wide spending cap or a guarantee against manual reruns. Never merge dispatch branches into main. Preserve evidence refs.
+
+EXECUTE: Use the GitHub connector's create_branch operation with the explicit SHA. Confirm the resulting ref and look for the corresponding actual Actions run. GitHub API ref creation may not deliver a matching push event; connector permissions or workflow policy can also prevent execution. This is a pilot until a real run is observed. Do not create another branch or tag for the same request without checking whether a run already exists. A failed job can be retried using the authorized rerun operation when appropriate. Existing tag activation remains the fallback.
+
+OUTPUT: Record the exact ref, commit, selected profile, run URL/ID, conclusion, and bounded summary. Branch creation alone is not execution evidence. No production activation or additional infrastructure is implied.
