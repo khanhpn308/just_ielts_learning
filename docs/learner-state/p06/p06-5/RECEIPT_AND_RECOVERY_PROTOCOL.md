@@ -23,3 +23,8 @@ P07 owns tested coordinated backups, a recovery window, capacity planning and pr
 Persist the registry independently of plans. A failed or uncertain capture remains pending until authoritative read-back or an exact qualified disposition. Retry and continue preserve pending activity; recover verifies a committed observation; deferral preserves the original record and cannot discard validated savable evidence. A retired plan does not erase pending work. The operational manifest enumerates all tables in the private schemas, including the new R3 tables; replay checks disposition provenance and rejects closed sessions with unresolved activity. Historical R2 reconciliation provenance on upgrade is an open review item. P07 must verify full-fidelity restoration, not just canonical projection rebuild.
 
 [R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
+
+
+## Final release status (2026-11-30)
+
+U1 is corrected by `20261130105056_p06_5_u1_legacy_provenance.sql` and verified on `2ec26f19f5297213c452b60c5e44f01cf763afe5` in CI #10. Ambiguous closed history requires maintenance review; valid historical records are not rewritten. Local/synthetic acceptance is complete within the exercised scope; hosted/production and independent audit remain outside it. See [current A–G decision](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md#current-ag-acceptance-localsynthetic-scope) and its final release evidence for scope, limitations and run references.

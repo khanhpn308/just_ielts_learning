@@ -28,3 +28,8 @@ The P06.3 bridge validates the exact immutable proof and copies its qualified fi
 Owner serialization covers activity intake, attestation, authorization, disposition, and chunk execution. Final closure verifies the exact last event and current checkpoint, unresolved evidence, open activities, intake binding, and unresolved fences. Retiring a manifest is not a disposition of session activity. No adapter may replace this path with direct model-controlled writes.
 
 [R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
+
+
+## Final release status (2026-11-30)
+
+U1 is corrected by `20261130105056_p06_5_u1_legacy_provenance.sql` and verified on `2ec26f19f5297213c452b60c5e44f01cf763afe5` in CI #10. Ambiguous closed history requires maintenance review; valid historical records are not rewritten. Local/synthetic acceptance is complete within the exercised scope; hosted/production and independent audit remain outside it. See [current A–G decision](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md#current-ag-acceptance-localsynthetic-scope) and its final release evidence for scope, limitations and run references.

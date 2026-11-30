@@ -20,3 +20,8 @@ The receipt and outcome lists are bounded by the 130-event manifest. The report 
 `pending_activities` exposes operational metadata for open activity, independently of observations. Qualified deferred activities are included in excluded work with a disposition identifier where available; the provenance of migrated historical dispositions is under review. `fully_saved` is a chunk-count property, not proof of closure: only an exact `CLOSED_VERIFIED` read-back authorizes a closure-success claim. The existing bounded observation, history and plan lists remain in place; R3 activity aggregation itself has no explicit row limit in the inspected SQL and must be evaluated before hosted adapter exposure.
 
 [R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
+
+
+## Final release status (2026-11-30)
+
+U1 is corrected by `20261130105056_p06_5_u1_legacy_provenance.sql` and verified on `2ec26f19f5297213c452b60c5e44f01cf763afe5` in CI #10. Ambiguous closed history requires maintenance review; valid historical records are not rewritten. Local/synthetic acceptance is complete within the exercised scope; hosted/production and independent audit remain outside it. See [current A–G decision](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md#current-ag-acceptance-localsynthetic-scope) and its final release evidence for scope, limitations and run references.

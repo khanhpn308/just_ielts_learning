@@ -15,3 +15,8 @@ End-without-save records a qualified native decision, revokes earlier scoped gra
 Before writes, execution checks the verified prefix, live revisions, checkpoint, grant and activity eligibility. The final `SESSION_CLOSED` conditional independently verifies mode, terminal chunk, close identity, active/paused checkpoint and its exact payload, remaining evidence, activity and intake/fence conditions. The owner lock prevents ordinary activity intake between the two checks. M3 was masked in the tested activity-first scenario (CI #5). CI #6 verified the distinct final identity predicate under a privileged persisted-grant fault; baseline rejected it and the M3 mutant committed. The ordinary activity-first case remains masked. Historical bare-UUID reconciliation must not be promoted to a qualified disposition solely by migration; current backfill provenance requires targeted verification.
 
 [R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
+
+
+## Final release status (2026-11-30)
+
+U1 is corrected by `20261130105056_p06_5_u1_legacy_provenance.sql` and verified on `2ec26f19f5297213c452b60c5e44f01cf763afe5` in CI #10. Ambiguous closed history requires maintenance review; valid historical records are not rewritten. Local/synthetic acceptance is complete within the exercised scope; hosted/production and independent audit remain outside it. See [current A–G decision](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md#current-ag-acceptance-localsynthetic-scope) and its final release evidence for scope, limitations and run references.

@@ -21,3 +21,8 @@ The local proof covers the approved P06.3 vocabulary scope and P03 synthetic ope
 Coordinate durable activity before presenting or accepting learning work, even without a manifest. The owner/installation/session registry is authoritative across gateway restarts. `COORDINATED`, `PRESENTED`, `CAPTURE_PENDING`, `CAPTURE_UNCERTAIN`, `CAPTURED`, `VALIDATED`, `UNSUPPORTED`, `ACCOUNTED`, `QUALIFIED_DEFERRED`, and `REJECTED` distinguish pending, eligible, accounted and explicitly disposed work. The native ingress must not infer durable capture from a local response. `activity_revision` tracks state changes; `intake_revision` tracks new work. The authorization snapshot binds the activity revision and digest, and registration stores a separate binding including the intake revision. Reconciliation and stop use exact qualified learner decisions, not arbitrary UUIDs. Historical upgrade provenance is under review; see the open finding in the R3 report.
 
 [R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
+
+
+## Final release status (2026-11-30)
+
+U1 is corrected by `20261130105056_p06_5_u1_legacy_provenance.sql` and verified on `2ec26f19f5297213c452b60c5e44f01cf763afe5` in CI #10. Ambiguous closed history requires maintenance review; valid historical records are not rewritten. Local/synthetic acceptance is complete within the exercised scope; hosted/production and independent audit remain outside it. See [current A–G decision](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md#current-ag-acceptance-localsynthetic-scope) and its final release evidence for scope, limitations and run references.
