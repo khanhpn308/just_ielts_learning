@@ -13,7 +13,10 @@ import urllib.parse
 import urllib.request
 from getpass import getpass
 
-BASE = "http://127.0.0.1:8766"
+BASE = os.environ.get("IELTS_PILOT_HTTPS_ORIGIN", "http://127.0.0.1:8766")
+HTTPS = BASE != "http://127.0.0.1:8766"
+if HTTPS and not re.fullmatch(r"https://[a-z0-9-]+\.trycloudflare\.com", BASE):
+    sys.exit("FAIL invalid_https_origin")
 RESOURCE = BASE + "/pilot-resource"
 CLIENT = "ielts-local-pilot"
 CALLBACK = "http://127.0.0.1:8765/callback"
@@ -44,6 +47,11 @@ def request(opener, url, data=None, token=None, origin=False):
     except urllib.error.HTTPError as exc:
         response = exc
     with response:
+        if HTTPS:
+            for cookie in response.headers.get_all("Set-Cookie", []):
+                attributes = {part.strip().lower() for part in cookie.split(";")[1:]}
+                if not {"secure", "httponly"} <= attributes:
+                    raise RuntimeError("insecure_cookie")
         return response.code, response.headers.get("Location"), response.read(65537).decode("utf-8", "replace")
 
 
@@ -67,7 +75,7 @@ def params(method="S256", resource=RESOURCE):
 
 def local_location(location):
     url = urllib.parse.urljoin(BASE, location or "")
-    if urllib.parse.urlsplit(url).netloc != urllib.parse.urlsplit(BASE).netloc:
+    if urllib.parse.urlsplit(url)[:2] != urllib.parse.urlsplit(BASE)[:2]:
         raise RuntimeError("unexpected_redirect")
     return url
 
@@ -141,7 +149,9 @@ def main():
     require(status == 400 and "access_token" not in json.loads(body),"refresh cannot expand resource")
     status, _, _ = request(a,BASE+"/token/revocation",dict(client_id=CLIENT,token=token,token_type_hint="access_token"))
     require(status == 200 and request(a,RESOURCE,token=token)[0] == 401,"revoked access token denied")
-    print("RESULT LOCAL_SYNTHETIC_ISSUER_PASS")
+    if HTTPS:
+        print("PASS HTTPS round trip with secure HttpOnly cookies")
+    print("RESULT " + ("HTTPS_SYNTHETIC_ISSUER_PASS" if HTTPS else "LOCAL_SYNTHETIC_ISSUER_PASS"))
 
 
 if __name__ == "__main__":
