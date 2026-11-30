@@ -13,8 +13,13 @@ const PORT = HTTPS ? 8767 : 8766;
 const ISSUER = publicOrigin ?? 'http://127.0.0.1:8766';
 const ISSUER_HOST = new URL(ISSUER).host;
 const RESOURCE = ISSUER + '/pilot-resource';
-const CLIENT = 'ielts-local-pilot';
-const CALLBACK = 'http://127.0.0.1:8765/callback';
+const CHATGPT_CALLBACK = process.env.IELTS_CHATGPT_CALLBACK;
+if (CHATGPT_CALLBACK !== undefined && (!HTTPS || !/^https:\/\/chatgpt\.com\/connector\/oauth\/[A-Za-z0-9_-]+$|^https:\/\/chatgpt\.com\/connector_platform_oauth_redirect$/.test(CHATGPT_CALLBACK))) {
+  throw new Error('Expected the exact ChatGPT callback URI shown by the app management UI.');
+}
+if (CHATGPT_CALLBACK !== undefined && !HTTPS) throw new Error('ChatGPT client requires HTTPS.');
+const CLIENT = CHATGPT_CALLBACK ? 'ielts-chatgpt-web-pilot' : 'ielts-local-pilot';
+const CALLBACK = CHATGPT_CALLBACK ?? 'http://127.0.0.1:8765/callback';
 const SUBJECT = 'synthetic-learner';
 const password = process.env.IELTS_PILOT_PASSWORD;
 delete process.env.IELTS_PILOT_PASSWORD;
@@ -35,7 +40,7 @@ const signingKey = { ...privateKey.export({ format: 'jwk' }), alg: 'RS256', use:
 const provider = new Provider(ISSUER, {
   clients: [{
     client_id: CLIENT, client_name: 'IELTS local synthetic pilot',
-    application_type: 'native', redirect_uris: [CALLBACK],
+    application_type: CHATGPT_CALLBACK ? 'web' : 'native', redirect_uris: [CALLBACK],
     response_types: ['code'], grant_types: ['authorization_code', 'refresh_token'],
     token_endpoint_auth_method: 'none',
   }],
@@ -151,6 +156,62 @@ async function interaction(req, res, url, match) {
   return provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
 }
 
+// Small synthetic protocol probe only; not the learner-state data plane.
+const metadataUrl = ISSUER + '/.well-known/oauth-protected-resource/pilot-resource';
+const challenge = 'Bearer resource_metadata="' + metadataUrl + '", scope="learner:read"';
+const tool = {
+  name: 'get_pilot_status', title: 'Read synthetic IELTS pilot status',
+  description: 'Read a fixed synthetic test profile after OAuth authorization. No real learner data.',
+  inputSchema: {type:'object', properties:{}, additionalProperties:false},
+  annotations: {readOnlyHint:true, destructiveHint:false, idempotentHint:true, openWorldHint:false},
+  securitySchemes: [{type:'oauth2',scopes:['learner:read']}],
+  _meta: {securitySchemes:[{type:'oauth2',scopes:['learner:read']}]},
+};
+async function validToken(req) {
+  const bearer = /^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization || '');
+  const at = bearer && await provider.AccessToken.find(bearer[1]);
+  const grant = at && await provider.Grant.find(at.grantId);
+  return Boolean(at && grant && !at.isExpired && !grant.isExpired &&
+    at.accountId === SUBJECT && at.clientId === CLIENT && resourceMatches(at.aud) && at.scopes.has('learner:read'));
+}
+async function syntheticMcp(req,res) {
+  if (req.method !== 'POST') return json(res,405,{error:'method_not_allowed'});
+  if (req.headers.origin && req.headers.origin !== ISSUER) return json(res,403,{error:'origin_denied'});
+  if (!/^application\/json(?:;|$)/i.test(req.headers['content-type'] || '')) return json(res,415,{error:'json_required'});
+  let size=0; const chunks=[];
+  for await(const part of req) {
+    size+=part.length;
+    if(size>16384) return json(res,413,{error:'request_too_large'});
+    chunks.push(part);
+  }
+  let msg;
+  try {msg=JSON.parse(Buffer.concat(chunks).toString('utf8'));} catch {return json(res,400,{jsonrpc:'2.0',id:null,error:{code:-32700,message:'Parse error'}});}
+  if (!msg || Array.isArray(msg) || msg.jsonrpc!=='2.0' || typeof msg.method!=='string')
+    return json(res,400,{jsonrpc:'2.0',id:null,error:{code:-32600,message:'Invalid request'}});
+  if (!Object.hasOwn(msg,'id')) {
+    if (msg.method==='notifications/initialized' || msg.method==='notifications/cancelled') {res.writeHead(202);return res.end();}
+    return json(res,400,{error:'invalid_notification'});
+  }
+  if (typeof msg.id!=='string' && !Number.isInteger(msg.id)) return json(res,400,{error:'invalid_id'});
+  const reply = result => json(res,200,{jsonrpc:'2.0',id:msg.id,result});
+  const fail = (code,message) => json(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
+  if(msg.method==='initialize') {
+    const versions=['2025-03-26','2025-06-18','2025-11-25'];
+    return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'ielts-oauth-pilot',version:'0.1.0'}});
+  }
+  if(msg.method==='ping') return reply({});
+  if(msg.method==='tools/list') return reply({tools:[tool]});
+  if(msg.method==='tools/call'){
+    if(msg.params?.name!==tool.name) return fail(-32602,'Unknown tool');
+    const args=msg.params?.arguments ?? {};
+    if(!args || typeof args!=='object' || Array.isArray(args) || Object.keys(args).length) return fail(-32602,'No arguments accepted');
+    if(!(await validToken(req))) return reply({isError:true,content:[{type:'text',text:'OAuth authorization required for synthetic pilot.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the synthetic pilot"']}});
+    const result={status:'OK',synthetic:true,subject:SUBJECT,scope:'learner:read'};
+    return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
+  }
+  return fail(-32601,'Method not found');
+}
+
 const server = http.createServer(async (req, res) => {
   try {
     if (req.socket.remoteAddress !== HOST) return json(res, 400, {error:'loopback_only'});
@@ -175,13 +236,18 @@ const server = http.createServer(async (req, res) => {
     if (url.origin !== ISSUER) return json(res,400,{error:'loopback_only'});
     const match = /^\/interaction\/([A-Za-z0-9_-]+)(?:\/(login|consent))?$/.exec(url.pathname);
     if (match) return await interaction(req, res, url, match);
+    if (HTTPS && (url.pathname === '/.well-known/oauth-protected-resource' || url.pathname === '/.well-known/oauth-protected-resource/pilot-resource')) {
+      if (req.method !== 'GET' || url.search) return json(res,405,{error:'method_not_allowed'});
+      return json(res,200,{resource:RESOURCE,authorization_servers:[ISSUER],scopes_supported:['learner:read'],bearer_methods_supported:['header']});
+    }
+    if (HTTPS && url.pathname === '/pilot-resource' && req.method === 'POST' && !url.search) return await syntheticMcp(req,res);
     if (url.pathname === '/pilot-resource') {
       if (req.method !== 'GET' || url.search) return json(res,405,{error:'method_not_allowed'});
       const bearer = /^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization || '');
       const at = bearer && await provider.AccessToken.find(bearer[1]);
       const grant = at && await provider.Grant.find(at.grantId);
       if (!at || !grant || at.isExpired || grant.isExpired || at.accountId !== SUBJECT || at.clientId !== CLIENT || !resourceMatches(at.aud) || !at.scopes.has('learner:read')) {
-        res.setHeader('WWW-Authenticate','Bearer error="invalid_token"');
+        res.setHeader('WWW-Authenticate', HTTPS ? challenge + ', error="invalid_token"' : 'Bearer error="invalid_token"');
         return json(res,401,{error:'invalid_token'});
       }
       return json(res,200,{status:'OK',subject:SUBJECT,scope:'learner:read',synthetic:true});
