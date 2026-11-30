@@ -2,7 +2,7 @@
 
 ## TRIGGER / status
 
-P06.5 R3 technical acceptance review. Implementation SHA `c71aed1ab9731ba5dbbce919eee270ea88bdbd38`; R2 baseline `a03043248de3073c981e0fd3fc97d06497514f4d`. CI/test/documentation checkpoint `7e00e8b393ed1f471a64f2358991ad2ea171e9be`. Main remains protected at `185a986e9e32a0f418fba2cec89d9c809d511f5a`. No production cutover. **Acceptance remains open**: targeted M3 outcome and upgrade provenance verification are outstanding, as are final integrity checks. This report does not authorize P06.6.
+P06.5 R3 technical acceptance review. Implementation SHA `c71aed1ab9731ba5dbbce919eee270ea88bdbd38`; R2 baseline `a03043248de3073c981e0fd3fc97d06497514f4d`. CI/test/documentation checkpoint `7e00e8b393ed1f471a64f2358991ad2ea171e9be`. Main remains protected at `185a986e9e32a0f418fba2cec89d9c809d511f5a`. No production cutover. **Acceptance remains open**: M3 fault outcome is verified; upgrade provenance verification and final integrity checks remain outstanding. This report does not authorize P06.6.
 
 ## Root cause and corrected design
 
@@ -30,9 +30,9 @@ The owner profile row lock serializes capture, authorization, activity, consent 
 | [Regression #2](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46390379609) | ee6b41a503a63f0997446453f42a0f0ea3a026bc | 21 unit tests, 93 MCP, 63 evidence, 59 consent markers; all exits 0; artifact 15364255071 |
 | [Controls #4](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46392671158) | 3c576cc3484b8a013182cfa8d2f68c048d1e84e0 | R2 negative 9 / 39 s; R3 positive 7 / 19 s; exits 0; artifact 15365156986 |
 | [Mutation #5](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46395585963) | ef2065440127bb6d07beb15c574886f1a68d0d6a | Baseline 9 / 86 s; M1 5 / 56 s; M2 6 / 58 s; M3 6 / 58 s; exits 0; artifact 15366366109 |
-| [M3 fault #6](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514) | 7e00e8b393ed1f471a64f2358991ad2ea171e9be | Dispatched; exact runtime outcome pending at report preparation |
+| [M3 fault #6](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514) | 7e00e8b393ed1f471a64f2358991ad2ea171e9be | Baseline 7 / 84 s; mutant 7 / 67 s; both exits 0; artifact 15368312852 |
 
-All CI core implementation paths are unchanged from R3. Paired controls are not mutations. M1 detects removal of the registration open-activity predicate; M2 detects removal of proposal-digest equality. M3 remained MASKED_IN_TESTED_SCENARIO_NOT_DETECTED because the earlier activity gate rejected closure. M3 fault #6 isolates a different predicate by changing the stored close_event_id and recomputing the outer manifest digest in a disposable lab; the original confirmed digest and chunk remain unchanged. Expected baseline result FINAL_CLOSURE_INCOMPLETE, no close/progress; mutant commits; clean controls succeed. This is privileged fault injection, not ordinary authorized-path reachability, and no result is assumed. Normal callers cannot edit grant documents.
+All CI core implementation paths are unchanged from R3. Paired controls are not mutations. M1 detects removal of the registration open-activity predicate; M2 detects removal of proposal-digest equality. M3 remained MASKED_IN_TESTED_SCENARIO_NOT_DETECTED because the earlier activity gate rejected closure. M3 fault #6 isolates a different predicate by changing the stored close_event_id and recomputing the outer manifest digest in a disposable lab; the original confirmed digest and chunk remain unchanged. Observed baseline FINAL_CLOSURE_INCOMPLETE, no close/progress; mutant commits; clean controls succeed. This is privileged fault injection, not ordinary authorized-path reachability, and not global reachability proof. Normal callers cannot edit grant documents.
 
 The owner reported local R3 full runtime/challenges 11A–G, two deterministic isolated-clone replays and upgrade PASS. The exact runner is committed, but this report distinguishes the owner's account from directly inspected hosted CI. Predecessor integrated labs install R3 while exercising predecessor authority paths, not all enabled R3 execution.
 
@@ -44,7 +44,7 @@ The owner reported local R3 full runtime/challenges 11A–G, two deterministic i
 | B | Ordered durable multi-batch manifest | Runtime runner order, policy split, predecessor proof and prefix recovery; owner-reported local; review open. |
 | C | Retry/restart no duplicate SRS/observations | Runtime exact receipt/capture retries and 11A/B/E/G; paired recovery controls verified; full local result owner-reported. |
 | D | Concurrent writers/revocation fail safely | Owner-lock serialization, 11C/11D, consent regression and M2; direct CI partial support plus reported full local result. |
-| E | Final closure only with verified predecessors | Paired controls, 11A/B/C/F, M1; M3 activity case masked; targeted fault run pending; upgrade provenance finding open. |
+| E | Final closure only with verified predecessors | Paired controls, 11A/B/C/F, M1; M3 activity case masked; targeted fault detected; upgrade provenance finding open. |
 | F | Authoritative completion reports | Separate read-back and exact receipts; 11E/F/G; owner-reported runtime; no hosted-client claim. |
 | G | Historical transaction/replay compatibility | Integrated history #1, predecessor regression #2; owner-reported R3 clone replays and upgrade; final integrity review and historical provenance open. |
 
@@ -73,6 +73,10 @@ P07 must restore exact batch documents, source references, both proof formats, g
 
 ## OUTPUT / final acceptance prerequisites
 
-- Exact M3 fault evidence and U1 reproduction/disposition.
+- U1 reproduction/disposition; M3 fault evidence has been verified.
 - Final scoped lint, syntax, secret/privacy and protected historical integrity checks, plus evidence review.
 - Final A–G decision with commit-bound evidence; no merge into main without owner approval.
+
+## Verified M3 fault result
+
+Run [46398493514](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514), SHA `7e00e8b393ed1f471a64f2358991ad2ea171e9be`, completed successfully. Job logs: baseline 7 PASS markers / exit 0 / 84 s; mutant 7 PASS markers / exit 0 / 67 s. Artifact `15368312852`. Summary reports `mutation_m3_fault=DETECTED_UNDER_PRIVILEGED_SYNTHETIC_FAULT` and `profile_result=PASS`. The intact final guard rejected the corrupted close identity, the mutant committed, and the clean closure controls succeeded. The ordinary activity-first M3 result remains masked; the privileged fault proves a distinct defensive predicate, not ordinary authorization bypass. No full regression rerun.

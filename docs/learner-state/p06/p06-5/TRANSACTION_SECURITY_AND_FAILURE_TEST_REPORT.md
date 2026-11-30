@@ -88,7 +88,7 @@ Timing includes the loopback Auth check and launcher round trips. The test print
 | [Remaining regression #2](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46390379609) | ee6b41a503a63f0997446453f42a0f0ea3a026bc | 21 deterministic tests; 93 MCP, 63 evidence, 59 consent markers; all exits 0 |
 | [Paired controls #4](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46392671158) | 3c576cc3484b8a013182cfa8d2f68c048d1e84e0 | R2 9 markers; R3 7 markers; both exits 0 |
 | [Mutation #5](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46395585963) | ef2065440127bb6d07beb15c574886f1a68d0d6a | Baseline 9, M1 5, M2 6, M3 6 markers; all exits 0; M3 masked |
-| [Targeted M3 fault #6](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514) | 7e00e8b393ed1f471a64f2358991ad2ea171e9be | Dispatched; runtime outcome pending at this report checkpoint |
+| [Targeted M3 fault #6](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514) | 7e00e8b393ed1f471a64f2358991ad2ea171e9be | Baseline 7 / 84 s, mutant 7 / 67 s, both exits 0; M3 detected under privileged synthetic fault; artifact 15368312852 |
 
 The owner reported a successful full local R3 runner including challenge 11A–G, two clone replays and R2-to-R3 upgrade after cluster isolation correction. This report does not convert the owner report to independent hosted evidence. The upgrade fixture covers unresolved fences, grants, observations and stops but does not establish historical bare-UUID reconciliation provenance. Final lint, secret/privacy and historical integrity verification remain pending. Do not accept P06.5 based on a profile exit alone.
 
