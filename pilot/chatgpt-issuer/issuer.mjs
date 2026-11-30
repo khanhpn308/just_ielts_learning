@@ -97,6 +97,9 @@ function json(res, status, value) {
 }
 function html(res, body) {
   headers(res);
+  // HTML form navigation must preserve the same-origin POST Origin header.
+  // No cross-origin Referer is sent. Keep strict Origin and CSRF checks.
+  res.setHeader('Referrer-Policy', 'same-origin');
   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
   res.end('<!doctype html><meta charset="utf-8"><title>IELTS local pilot</title><h1>IELTS synthetic pilot</h1>' + body);
 }
@@ -104,7 +107,14 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 }
 async function form(req) {
-  if (req.headers.origin !== ISSUER || !/^application\/x-www-form-urlencoded(?:;|$)/i.test(req.headers['content-type'] || '')) throw new Error('bad form');
+  if (req.headers.origin !== ISSUER) {
+    console.warn('PILOT_INTERACTION_REJECT', req.headers.origin === 'null' ? 'origin_null' : !req.headers.origin ? 'origin_missing' : 'origin_mismatch');
+    throw new Error('bad form');
+  }
+  if (!/^application\/x-www-form-urlencoded(?:;|$)/i.test(req.headers['content-type'] || '')) {
+    console.warn('PILOT_INTERACTION_REJECT content_type');
+    throw new Error('bad form');
+  }
   const parts = []; let size = 0;
   for await (const part of req) {
     size += part.length;
@@ -116,9 +126,14 @@ async function form(req) {
   return fields;
 }
 async function interaction(req, res, url, match) {
-  const details = await provider.interactionDetails(req, res);
+  let details;
+  try { details = await provider.interactionDetails(req, res); }
+  catch (err) { console.warn('PILOT_INTERACTION_REJECT interaction_state'); throw err; }
   const { uid, prompt, params } = details;
-  if (uid !== match[1] || params.client_id !== CLIENT || !resourceMatches(params.resource)) throw new Error('invalid interaction');
+  if (uid !== match[1] || params.client_id !== CLIENT || !resourceMatches(params.resource)) {
+    console.warn('PILOT_INTERACTION_REJECT interaction_binding');
+    throw new Error('invalid interaction');
+  }
   if (!['login','consent'].includes(prompt.name)) throw new Error('unsupported prompt');
   const token = csrf(uid, prompt.name);
   const action = '/interaction/' + encodeURIComponent(uid);
@@ -130,7 +145,10 @@ async function interaction(req, res, url, match) {
   }
   if (req.method !== 'POST' || match[2] !== prompt.name) return json(res, 405, {error:'method_not_allowed'});
   const data = await form(req);
-  if (!exact(data.get('csrf'), token)) return json(res, 403, {error:'invalid_interaction'});
+  if (!exact(data.get('csrf'), token)) {
+    console.warn('PILOT_INTERACTION_REJECT csrf');
+    return json(res, 403, {error:'invalid_interaction'});
+  }
   if (prompt.name === 'login') {
     if (Date.now() < blockedUntil) return json(res, 429, {error:'try_later'});
     if (typeof data.get('password') !== 'string' || !timingSafeEqual(hash(data.get('password')), expectedPassword)) {

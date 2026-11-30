@@ -47,6 +47,8 @@ def request(opener, url, data=None, token=None, origin=False):
     except urllib.error.HTTPError as exc:
         response = exc
     with response:
+        if response.code == 200 and "/interaction/" in url and data is None:
+            require(response.headers.get("Referrer-Policy") == "same-origin", "interaction form referrer policy")
         if HTTPS:
             for cookie in response.headers.get_all("Set-Cookie", []):
                 attributes = {part.strip().lower() for part in cookie.split(";")[1:]}
