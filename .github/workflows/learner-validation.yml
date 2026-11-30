@@ -23,6 +23,7 @@ on:
           - r3-resume
           - r3-controls
           - r3-mutations
+          - r3-m3-fault
           - scale
 
 permissions:
@@ -72,6 +73,7 @@ jobs:
               ielts-ci/r3-resume/*) profile=r3-resume ;;
               ielts-ci/r3-controls/*) profile=r3-controls ;;
               ielts-ci/r3-mutations/*) profile=r3-mutations ;;
+              ielts-ci/r3-m3-fault/*) profile=r3-m3-fault ;;
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
@@ -81,7 +83,7 @@ jobs:
             exit 2
           fi
           case "$profile" in
-            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|scale) ;;
+            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|scale) ;;
             *) exit 2 ;;
           esac
           printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
