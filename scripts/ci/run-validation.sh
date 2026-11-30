@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -43,6 +43,36 @@ run_test() {
   markers=$(awk '/^PASS( |$)/ {n++} END {print n+0}' "$log")
   units=$(awk '/^Ran [0-9]+ tests? in / {n+=$2} END {print n+0}' "$log")
   printf '%s\t%s\t%s\t%s\t%s\n' "$name" "$rc" "$markers" "$units" "$((SECONDS-started))" | tee -a "$summary"
+  if (( rc != 0 )); then
+    # Fixed labels only: never emit exception messages, assertion values or raw logs.
+    python3.12 - "$log" <<'PY' | tee -a "$summary"
+import re
+import sys
+from pathlib import Path
+from collections import Counter
+
+allowed = {"AssertionError", "RuntimeError", "ModuleNotFoundError", "ImportError",
+           "FileNotFoundError", "PermissionError", "TimeoutError", "OSError",
+           "KeyError", "ValueError", "TypeError", "AttributeError", "ReadFailure",
+           "ValidationError", "HTTPError", "CalledProcessError"}
+counts = Counter()
+with Path(sys.argv[1]).open(errors="replace") as stream:
+    for line in stream:
+        match = re.match(r"^([A-Za-z_][A-Za-z0-9_.]{0,120}):", line)
+        if match:
+            kind = match[1].rsplit(".", 1)[-1]
+            if kind in allowed:
+                counts[kind] += 1
+        if line.startswith("FAIL: "):
+            counts["unittest_failure"] += 1
+        elif line.startswith("ERROR: "):
+            counts["error_line"] += 1
+for label, count in sorted(counts.items()):
+    print(f"diagnostic\t{label}\t{count}")
+if not counts:
+    print("diagnostic\tUNCLASSIFIED\t1")
+PY
+  fi
   return "$rc"
 }
 case "$profile" in
@@ -60,8 +90,10 @@ case "$profile" in
   history)
     run_test integrated-history bash scripts/ci/run-integrated-history.sh
     ;;
-  r3-remaining)
-    run_test integrated-history bash scripts/ci/run-integrated-history.sh
+  r3-remaining|r3-resume)
+    if [[ "$profile" == r3-remaining ]]; then
+      run_test integrated-history bash scripts/ci/run-integrated-history.sh
+    fi
     run_test p062-deterministic bash tutor/p06-2/run.sh
     run_test p062-mcp-with-r3 bash scripts/ci/run-integrated-regression.sh p062
     run_test p063-with-r3 bash scripts/ci/run-integrated-regression.sh p063

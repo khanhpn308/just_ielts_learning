@@ -18,6 +18,7 @@ on:
           - regression
           - history
           - r3-remaining
+          - r3-resume
           - scale
 
 permissions:
@@ -54,6 +55,7 @@ jobs:
               ielts-ci/regression/*) profile=regression ;;
               ielts-ci/history/*) profile=history ;;
               ielts-ci/r3-remaining/*) profile=r3-remaining ;;
+              ielts-ci/r3-resume/*) profile=r3-resume ;;
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
@@ -61,12 +63,13 @@ jobs:
             profile="$REQUESTED_PROFILE"
           fi
           case "$profile" in
-            quick|p065|regression|history|r3-remaining|scale) ;;
+            quick|p065|regression|history|r3-remaining|r3-resume|scale) ;;
             *) exit 2 ;;
           esac
           printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
-          python3.12 -m pip install --disable-pip-version-check -r supabase/p05/test-requirements.txt
+          python3.12 -m pip install --disable-pip-version-check -r supabase/p06-1/requirements.txt
           python3.12 -c 'import sys, unicodedata; assert sys.version_info[:2] == (3,12); assert unicodedata.unidata_version == "15.0.0"'
+          python3.12 -c 'from jsonschema import FormatChecker; assert {"date", "date-time", "uuid"} <= FormatChecker().checkers.keys(), "Missing required JSON Schema format checkers"'
           if [[ "$profile" != quick ]]; then
             docker version
             docker compose version
