@@ -7,7 +7,7 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 root=$PWD
 mode=${1:-}
 case "$mode" in
-  baseline|upgrade-provenance) ref=a03043248de3073c981e0fd3fc97d06497514f4d ;;
+  baseline|upgrade-provenance|upgrade-fix-open|upgrade-fix-closed) ref=a03043248de3073c981e0fd3fc97d06497514f4d ;;
   fixed) ref=c71aed1ab9731ba5dbbce919eee270ea88bdbd38 ;;
   *) echo 'Usage: run-r3-controls.sh {baseline|fixed|upgrade-provenance}' >&2; exit 2 ;;
 esac
@@ -33,8 +33,12 @@ export R3_CONTROL_MODE="$mode"
 # Retain the exact historical runner's setup and cleanup, replacing only
 # the full scenario invocation and subsequent replay/upgrade phases.
 test_script=r3-controls.py
-if [[ "$mode" == upgrade-provenance ]]; then
+if [[ "$mode" == upgrade-provenance || "$mode" == upgrade-fix-open || "$mode" == upgrade-fix-closed ]]; then
   test_script=r3-upgrade-provenance.py
+  if [[ "$mode" != upgrade-provenance ]]; then
+    test_script=r3-u1-fix.py
+    cp "$root/scripts/ci/r3-u1-candidate.sql" supabase/tests/_ci_u1_fix.sql
+  fi
   r3=c71aed1ab9731ba5dbbce919eee270ea88bdbd38
   git -C "$root" show "$r3:supabase/migrations/20261130060000_p06_5_r3_session_activity.sql" > supabase/tests/_ci_u1_r3.sql
   git -C "$root" show "$r3:tutor/p06-5/submission.py" > supabase/tests/_ci_u1_r3_submission.py

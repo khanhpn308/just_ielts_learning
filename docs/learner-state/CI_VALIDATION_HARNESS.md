@@ -126,3 +126,11 @@ Run [46398493514](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## U1 legacy reconciliation upgrade diagnostic (pending)
 
 Profile `r3-upgrade-provenance` reproduces the actual bare-UUID R2 retirement with zero committed observation and without closing, applies exact R3 migration to the same disposable lab, inspects backfilled activity/disposition provenance, and attempts closure through the exact R3 gateway. It targets one source-level finding. Exit 0 with the fixed finding summary would mean the defect was reproduced, NOT that the acceptance gate passed. Any setup/unknown failure remains inconclusive. No production or canonical changes.
+
+## U1 verified reproduction and corrective candidate
+
+Run [46399433463](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46399433463), SHA `c53e823cbb5ab16d896cb13f88abcbb6c57fa45d`, completed with exit 0, 9 PASS markers, 38 seconds, `finding_u1=REPRODUCED_NOT_ACCEPTANCE_PASS`. U1 is a confirmed acceptance blocker. The additive SQL candidate in `scripts/ci/r3-u1-candidate.sql` conservatively restores unqualified historical deferrals to pending activity, increments both activity and intake revisions, and preserves canonical history and old fences. It refuses ambiguous already-closed history and unexpected provenance before writing. Profile `r3-u1-fix` verifies open-history recovery, idempotence, genuine qualified deferral and closure, and atomic refusal of ambiguous closed history in separate synthetic labs. Candidate is not a release migration and has not yet passed execution. No production writes. The local environment lacks the Supabase CLI; generate the release migration via the CLI after candidate verification. Final acceptance remains blocked.
+
+## Autonomous CI verification rule
+
+The agent must discover push runs through the authenticated repository workflow-run GET filtered by exact head SHA and event, verify the run branch, job conclusion and bounded summary, and record evidence before marking completion. Do not request manual WSL activation or screenshots when connector operations suffice. A pending run stays pending; a successful reproduction profile is not acceptance. Never imply continuous background monitoring in an ordinary chat session.

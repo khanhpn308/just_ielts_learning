@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -133,6 +133,11 @@ case "$profile" in
   r3-upgrade-provenance)
     run_test r3-u1-reproduction bash scripts/ci/run-r3-controls.sh upgrade-provenance
     printf 'finding_u1\tREPRODUCED_NOT_ACCEPTANCE_PASS\n' | tee -a "$summary"
+    ;;
+  r3-u1-fix)
+    run_test r3-u1-open-history bash scripts/ci/run-r3-controls.sh upgrade-fix-open
+    run_test r3-u1-closed-history bash scripts/ci/run-r3-controls.sh upgrade-fix-closed
+    printf 'finding_u1_fix\tCANDIDATE_VERIFIED\n' | tee -a "$summary"
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale
