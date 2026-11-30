@@ -50,7 +50,9 @@ bash "$p065_history"
 | Security | C, G | Confirm the restrictive historical policy still denies an exact legacy fixture intent for an enrolled owner. Reject wrong scope, digest, document and table/administrative access. Recheck native Auth sessions. Scan service logs for synthetic credentials and private canaries. |
 | Recovery clone | G | Compare two deterministic rebuilds of 16 canonical relations and the private operational hashes (including `activity_fences` invariant checks) against the original backup. Check P06.3 attestation and P04 proof linkage and both consent bases. |
 
-## Results
+## Historical results (pre-R3; not current acceptance)
+
+The following evidence is retained for historical traceability. Its prior R1/R2 labels and fence semantics are superseded by the exact-SHA sequence in the R3 report.
 
 ### Predecessor and integrated history validation
 
@@ -77,3 +79,17 @@ All predecessor suites and integrated history checks passed against the unchange
 Timing includes the loopback Auth check and launcher round trips. The test prints manifest and progress storage measurements for its disposable fixtures. Reuse the prior P05 scale evidence for unchanged read behavior. P07 owns a representative storage and recovery study. AC-11 and AC-15 remain open.
 
 [Historical test evidence](../../p04/TRANSACTION_SECURITY_AND_REPLAY_REPORT.md) · [P05 benchmark](../../p05/SECURITY_AND_QUERY_PERFORMANCE_REPORT.md#checkpoint-benchmark) · [Supabase Auth sessions](https://supabase.com/docs/guides/auth/sessions) · [Supabase Data API changelog](https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically)
+
+## R3 evidence update
+
+| Evidence | Exact tested SHA | Result |
+| --- | --- | --- |
+| [Integrated history #1](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46388995265) | ac508ccb606292f9d670863d68c25ddd0131a23e | 228 markers, exit 0; subsequent unrelated P06.2 setup failed |
+| [Remaining regression #2](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46390379609) | ee6b41a503a63f0997446453f42a0f0ea3a026bc | 21 deterministic tests; 93 MCP, 63 evidence, 59 consent markers; all exits 0 |
+| [Paired controls #4](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46392671158) | 3c576cc3484b8a013182cfa8d2f68c048d1e84e0 | R2 9 markers; R3 7 markers; both exits 0 |
+| [Mutation #5](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46395585963) | ef2065440127bb6d07beb15c574886f1a68d0d6a | Baseline 9, M1 5, M2 6, M3 6 markers; all exits 0; M3 masked |
+| [Targeted M3 fault #6](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46398493514) | 7e00e8b393ed1f471a64f2358991ad2ea171e9be | Dispatched; runtime outcome pending at this report checkpoint |
+
+The owner reported a successful full local R3 runner including challenge 11A–G, two clone replays and R2-to-R3 upgrade after cluster isolation correction. This report does not convert the owner report to independent hosted evidence. The upgrade fixture covers unresolved fences, grants, observations and stops but does not establish historical bare-UUID reconciliation provenance. Final lint, secret/privacy and historical integrity verification remain pending. Do not accept P06.5 based on a profile exit alone.
+
+[R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).

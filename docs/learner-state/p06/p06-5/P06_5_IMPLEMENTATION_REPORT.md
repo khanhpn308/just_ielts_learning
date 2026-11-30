@@ -4,7 +4,9 @@
 
 P06.5 branches from `948607412498d5336e80d997961287f2a9d61487`, the checked-out and remote `feat/v2-learner-state-p06-4` tip of `khanhpn308/just_ielts_learning`. The P05 checkpoint `59fa5948920dac855f25ff163de3a337e524074b` and main `185a986e9e32a0f418fba2cec89d9c809d511f5a` are ancestors. S1 is a preserved side branch at `6bd75ca0be0f398f164dc611db8d19880ce507e4`. The P00 archive matched SHA-256 `35602aa739c954b506ec084ab01b68735d8a4f51bd6c00c3863d5ac618270b0e`. All 16 P03 artifact hashes matched the policy freeze manifest.
 
-## Acceptance gates
+## Historical acceptance gates (pre-R3; superseded for current disposition)
+
+The following original implementation report uses its own gate grouping and records prior local evidence. It is retained for provenance, not treated as a current R3 verdict. See the R3 report for the original A–G acceptance mapping and current blockers.
 
 | Gate | Disposition |
 | --- | --- |
@@ -32,3 +34,9 @@ P06.5 branches from `948607412498d5336e80d997961287f2a9d61487`, the checked-out 
 P06.6 must qualify native confirmation and evidence provenance, cross-client assessment visibility, recovery on genuine client restart, current hosted resource and client binding, revocation and safe traces. Hosted execution and production writes stay disabled. The local lifecycle projector uses the approved synthetic policy. For a stale attested revision, the original observation remains pending until a reviewed evidence and authorization contract can qualify a revised event. P07 owns backup completeness, storage overhead and retention. `P02_1B_BLOCKED`, `S1_BLOCKED`, `WAIT_FOR_UPSTREAM`, AC-11 and AC-15 remain open.
 
 [Transaction evidence and commands](TRANSACTION_SECURITY_AND_FAILURE_TEST_REPORT.md) · [Closure and reconciliation](CONFLICT_AND_CLOSURE_INVARIANTS.md) · [P06.4 requirements](../p06-4/MIXED_POLICY_SUBMISSION_MANIFEST.md#p065-execution-requirements)
+
+## Current R3 checkpoint
+
+R3 implementation is `c71aed1ab9731ba5dbbce919eee270ea88bdbd38`, descended from R2 `a03043248de3073c981e0fd3fc97d06497514f4d`. The scoped diff is six implementation/test artifacts (2513 insertions, 24 deletions). CI integration has not changed the learning core. R3 replaces manifest-dependent coordination and bare-UUID retirement with session activity tracking and qualified decisions. Current disposition: **P06_5_BLOCKED for final acceptance review pending targeted M3 outcome, historical reconciliation upgrade provenance review, and final integrity evidence**. This is not a confirmed new runtime failure or a production verdict. P06.6 and production activation remain disabled.
+
+[R3 implementation, evidence, open findings and original A–G traceability](R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md).
