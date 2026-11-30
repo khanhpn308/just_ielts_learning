@@ -12,7 +12,7 @@ EXECUTE (WSL, Node.js 22 LTS or newer LTS):
     npm run check
     bash start.sh
 
-Retain/review the generated lockfile and commit it separately before any deployment or reproducible release. Direct dependency is pinned to 9.12.2; transitive dependency lock generation is pending because the authoring environment could not reach npm. No runtime verification yet. Start with a disposable worktree. No paid service required for this local test.
+Retain/review the generated lockfile and commit it separately before any deployment or reproducible release. Direct dependency is pinned to 9.12.2; transitive dependency lock generation is pending because the authoring environment could not reach npm. Owner-operated local runtime smoke test passed; see readiness report. Lockfile remains pending repository review. Start with a disposable worktree. No paid service required for this local test.
 
 In a second terminal in the same directory, run `python3 smoke.py` and enter the same synthetic password. It performs real local authorization, login/consent, token exchange, exact resource read, wrong-resource rejection and revocation, using a cookie jar and manual redirects. It never follows the registered callback or prints credentials/tokens. A successful run is local synthetic issuer evidence only. Stop with Ctrl+C in the issuer terminal; all issuer state is discarded.
 
