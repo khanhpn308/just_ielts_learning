@@ -88,6 +88,7 @@ end
 $$;
 SQL
   psql_upgrade -U postgres --single-transaction < supabase/migrations/20261130060000_p06_5_r3_session_activity.sql >/dev/null
+  psql_upgrade -U postgres --single-transaction < supabase/migrations/20261130105056_p06_5_u1_legacy_provenance.sql >/dev/null
   psql_upgrade -U supabase_admin -Atc "
     select count(*) = 1 from ielts_p065_private.manifests
     where (select count(*) from ielts_p065_private.activity_fences where reconciled_at is null) = 1

@@ -37,7 +37,7 @@ if [[ "$mode" == upgrade-provenance || "$mode" == upgrade-fix-open || "$mode" ==
   test_script=r3-upgrade-provenance.py
   if [[ "$mode" != upgrade-provenance ]]; then
     test_script=r3-u1-fix.py
-    cp "$root/scripts/ci/r3-u1-candidate.sql" supabase/tests/_ci_u1_fix.sql
+    cp "$root/supabase/migrations/20261130105056_p06_5_u1_legacy_provenance.sql" supabase/tests/_ci_u1_fix.sql
   fi
   r3=c71aed1ab9731ba5dbbce919eee270ea88bdbd38
   git -C "$root" show "$r3:supabase/migrations/20261130060000_p06_5_r3_session_activity.sql" > supabase/tests/_ci_u1_r3.sql

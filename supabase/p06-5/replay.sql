@@ -119,6 +119,18 @@ begin
   ) then raise exception 'invalid qualified disposition provenance'; end if;
   if exists (
     select from ielts_p065_private.session_activities a
+    where a.state = 'QUALIFIED_DEFERRED' and not exists (
+      select from ielts_p065_private.activity_dispositions d
+      where (d.learner_id,d.installation_id,d.session_id,d.disposition_id) =
+            (a.learner_id,a.installation_id,a.session_id,a.disposition_id)
+        and d.disposition = 'defer'
+        and a.activity_id = any(d.affected_activity_ids)
+        and (d.proposal->'activity_ids') ? a.activity_id::text
+        and a.disposition_reason is not distinct from d.reason
+    )
+  ) then raise exception 'deferred activity lacks qualified disposition provenance'; end if;
+  if exists (
+    select from ielts_p065_private.session_activities a
     join learner_private.study_sessions s on (s.learner_id,s.session_id) = (a.learner_id,a.session_id)
     where s.status = 'closed' and a.state not in ('ACCOUNTED','QUALIFIED_DEFERRED','REJECTED')
   ) then raise exception 'closed session has unresolved session activity'; end if;
