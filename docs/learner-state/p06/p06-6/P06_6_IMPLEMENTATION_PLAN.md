@@ -36,3 +36,8 @@ A capability inventory is not a security boundary or runtime grant. The first sl
 ## OUTPUT
 
 Record exact SHA, test suite results, client build/transport when applicable, missing evidence and next executable slice. Use existing CI dispatch and verify actual job conclusion and bounded summary; no screenshot/manual WSL requirement when connector suffices. Only mark a slice complete within verified scope.
+
+
+## P06.6A verified result
+
+Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46412325328), exact SHA `b4610bd0a47d11c704ecdb665a5c78049fbce8a3`, job 141826120995, artifact 15375730911, completed successfully. The bounded job log summary reports p066-capability-preflight exit 0, 2 PASS markers, 9 unittest cases, 1 second; profile_result=PASS. Verified artifact metadata, not downloaded contents. Protected baseline comparison passed. This completes P06.6A offline only; all actual live operations remain blocked until per-client qualification. No platform was connected and no learner data or backend changes occurred.

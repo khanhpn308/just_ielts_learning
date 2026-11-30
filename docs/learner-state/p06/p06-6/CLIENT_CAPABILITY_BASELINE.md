@@ -17,3 +17,8 @@ Keep the current private checkpoint/file workflow on the existing ChatGPT and lo
 Run `python3.12 tutor/p06-6/capabilities.py` to print a bounded offline diagnostic matrix. `bash scripts/ci/run-validation.sh p066-preflight` runs deterministic conformance and protected-path checks. This is not a discovery call, learner authentication or a live permission decision. The inventory code cannot grant learner access. No dynamic model-supplied capability flags are accepted. P06.6A completion requires CI evidence; do not infer it from a commit.
 
 Next slice: implement the shared native adapter reference bridge using existing P06.2–P06.5 interfaces; verify protected assessment and confirmation without changing the accepted backend.
+
+
+## P06.6A verified result
+
+Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46412325328), exact SHA `b4610bd0a47d11c704ecdb665a5c78049fbce8a3`, job 141826120995, artifact 15375730911, completed successfully. The bounded job log summary reports p066-capability-preflight exit 0, 2 PASS markers, 9 unittest cases, 1 second; profile_result=PASS. Verified artifact metadata, not downloaded contents. Protected baseline comparison passed. This completes P06.6A offline only; all actual live operations remain blocked until per-client qualification. No platform was connected and no learner data or backend changes occurred.

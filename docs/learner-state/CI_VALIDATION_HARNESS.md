@@ -176,3 +176,8 @@ Both summaries end in profile_result=PASS. The release runner executes the teste
 ## P06.6 initial capability profile
 
 `p066-preflight` executes only deterministic, credential-free capability checks and a protected-path comparison to the accepted P06.5 checkpoint `fe81ec41dd90b9dce14352c42d3d8bb001bb44d1`. It is not a live client conformance run or a hosted proof. See [P06.6 plan](p06/p06-6/P06_6_IMPLEMENTATION_PLAN.md). Execute with the existing exact-SHA branch dispatch; record actual results before completion.
+
+
+## P06.6A verified result
+
+Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46412325328), exact SHA `b4610bd0a47d11c704ecdb665a5c78049fbce8a3`, job 141826120995, artifact 15375730911, completed successfully. The bounded job log summary reports p066-capability-preflight exit 0, 2 PASS markers, 9 unittest cases, 1 second; profile_result=PASS. Verified artifact metadata, not downloaded contents. Protected baseline comparison passed. This completes P06.6A offline only; all actual live operations remain blocked until per-client qualification. No platform was connected and no learner data or backend changes occurred.
