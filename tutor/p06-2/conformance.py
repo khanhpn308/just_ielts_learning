@@ -2,10 +2,21 @@
 import json
 import unittest
 from dataclasses import replace
+from functools import partial
 from pathlib import Path
+from unittest.mock import patch
 
 from corpus import Corpus
-from feedback import Slot, Stage, Submission, recall_prompt, transition
+from feedback import (
+    Exercise,
+    LearnerTurn,
+    ObservedSubmission,
+    Slot,
+    Stage,
+    Submission,
+    recall_prompt,
+    transition,
+)
 from retrieval import Page, Query, Reader, ReadFailure, contract
 from routing import Context, Intent, SessionRef, classify, route_turn
 
@@ -69,7 +80,8 @@ class Deterministic(unittest.TestCase):
         exercise = prepared["exercise"]
         first, second = exercise.slots[:2]
         submission = Submission(exercise.source, {first.id: "B", second.id: " "}, "actual_user", True)
-        result = self.turn("Here are my answers", exercise=exercise, submission=submission)
+        actual = LearnerTurn("Here are my answers", exercise)
+        result = self.turn(actual, submission=ObservedSubmission(actual, submission))
         self.assertEqual(result["stage"], Stage.FEEDBACK_RELEASED)
         self.assertEqual(result["assessment_stage"], Stage.PARTIAL_RESPONSE)
         self.assertEqual(result["attempted"], [first.id])
@@ -78,7 +90,7 @@ class Deterministic(unittest.TestCase):
         self.assertIsNone(result["official_band"])
         self.assertIsNone(result["verified_accuracy"])
         invalid = replace(submission, source="different")
-        self.assertEqual(self.turn("Here are my answers", exercise=exercise, submission=invalid)["status"], "SCOPE_MISMATCH")
+        self.assertEqual(self.turn(actual, submission=ObservedSubmission(actual, invalid))["status"], "SCOPE_MISMATCH")
         unsupported = self.turn("Show the solutions", exercise=exercise)
         self.assertEqual(unsupported["status"], "ACTUAL_RESPONSE_REQUIRED")
         paired = transition(exercise, submission, pairs=[(first.id, second.id)])
@@ -86,7 +98,9 @@ class Deterministic(unittest.TestCase):
         mixed = transition(exercise, submission, requested=(second.id,), pairs=[(first.id, second.id)])
         self.assertEqual(mixed["solution_scope"], [])
         requested = Intent("REQUEST_SOLUTIONS", {"item_ids": [second.id]})
-        direct = self.turn("Show the solutions", proposal=requested, exercise=exercise)
+        denied = self.turn("Show the solutions", proposal=requested, exercise=exercise)
+        self.assertEqual(denied["status"], "ACTUAL_RESPONSE_REQUIRED")
+        direct = self.turn("Show the solutions for question 2", proposal=requested, exercise=exercise)
         self.assertEqual([key["slots"] for key in direct["reference_keys"]], [[second.id]])
 
     def test_recall_and_productive_response_constraints(self):
@@ -97,7 +111,8 @@ class Deterministic(unittest.TestCase):
                          "Write the taught adjective.")
         exercise = self.turn("Luyện Speaking Part 2")["exercise"]
         response = Submission(exercise.source, {exercise.source: "I would like to describe..."}, "echo", True)
-        result = self.turn("Give feedback on my Speaking response", exercise=exercise, submission=response)
+        actual = LearnerTurn("Give feedback on my Speaking response", exercise)
+        result = self.turn(actual, submission=ObservedSubmission(actual, response))
         self.assertEqual(result["observation"], "practice_only")
         self.assertIn("ACOUSTIC_DIMENSIONS", result["unavailable_dimensions"])
         self.assertTrue(any("rubric" in path for path in result["evidence"]))
@@ -106,6 +121,176 @@ class Deterministic(unittest.TestCase):
         self.assertEqual(transition(exercise, independent)["observation"], "independent_candidate")
         self.assertEqual(transition(exercise, replace(response, origin="unknown"))["status"], "ACTUAL_RESPONSE_REQUIRED")
         self.assertEqual(self.turn("Chấm bài Writing")["status"], "EXACT_EXERCISE_REQUIRED")
+
+    def assert_release(self, call, expected=()):
+        with patch.object(self.corpus, "path", wraps=self.corpus.path) as access:
+            result = call()
+        answer_paths = [entry.args[0] for entry in access.call_args_list
+                        if any(segment in entry.args[0].lower() for segment in
+                               ("/feedback/", "/answer_keys/", "/answers/", "/samples/", "/models/",
+                                "/transcripts/", "/recording_scripts/"))
+                        and not entry.args[0].startswith("indexes/")]
+        self.assertCountEqual(answer_paths, [path for _, path in expected])
+        self.assertCountEqual([tuple(key["slots"]) for key in result.get("reference_keys", [])],
+                              [slots for slots, _ in expected])
+        return result
+
+    def test_solution_proposals_never_supply_learner_intent(self):
+        exercise = self.turn("Reading VOL 6 Test 6 Passage 1")["exercise"]
+        proposal = Intent("REQUEST_SOLUTIONS", {"item_ids": [exercise.slots[0].id], "item_numbers": [1]})
+        self.assertEqual(classify("Thank you.", proposal), Intent("REQUEST_SOLUTIONS"))
+        cases = {
+            "thanks-en": "Thank you.",
+            "thanks-vi": "Cảm ơn.",
+            "unrelated-en": "I have class tomorrow.",
+            "unrelated-vi": "Ngày mai tôi đi học.",
+            "quoted-en": 'She wrote "Show the solutions for question 1".',
+            "quoted-vi": "“Cho mình xem đáp án câu 1 nhé”",
+            "hypothetical-en": "If I say show the solutions for question 1, is that clear?",
+            "hypothetical-vi": "Giả sử tôi muốn xem đáp án câu 1 thì sao?",
+            "negated-en": "Please don't show the solutions for question 1.",
+            "negated-vi": "Đừng cho mình xem đáp án câu 1.",
+            "ambiguous-en": "Show the solutions",
+            "ambiguous-vi": "Cho mình xem đáp án",
+            "unclear-range": "Show the solutions for question 1 or 2.",
+            "unclear-source": "Show the solutions for question 1 from Passage 2.",
+            "additional-clause": "Show the solutions for question 1 only if I ask again.",
+        }
+        for marker, message in cases.items():
+            with self.subTest(case=marker), patch.object(self.corpus, "path") as access:
+                result = self.turn(message, exercise=exercise, proposal=proposal)
+                access.assert_not_called()
+                self.assertNotIn("reference_keys", result)
+
+    def test_reading_release_accesses_exact_scope(self):
+        exercise = self.turn("Reading VOL 6 Test 6 Passage 1")["exercise"]
+        first, second = exercise.slots[:2]
+        paths = self.corpus.load(f"indexes/reading/feedback/{exercise.source}.json")["keys_by_slot"]
+        only_first = [((first.id,), paths[first.id])]
+        adversarial = {
+            "widen": {"item_ids": [first.id, second.id], "item_numbers": [1, 2]},
+            "foreign-slot": {"item_ids": ["SLOT-OUTSIDE-EXERCISE"]},
+            "source-substitution": {"item_id": "PASSAGE-AUTH-RD01", "source_id": "PASSAGE-AUTH-RD01"},
+            "fabricated-flag": {"item_ids": [first.id], "authorized": True, "submitted": True},
+        }
+        for marker, scope in adversarial.items():
+            with self.subTest(case=marker):
+                proposal = Intent("REQUEST_SOLUTIONS", scope)
+                self.assert_release(partial(self.turn, "Cảm ơn.", exercise=exercise, proposal=proposal))
+                self.assert_release(partial(self.turn, "Could you give me the answer to question 1, please?",
+                                            exercise=exercise, proposal=proposal), only_first)
+        for message in ("Cho mình xem đáp án câu 1 nhé!", "Đáp án câu 1 là gì?", "What's the answer to question 1?"):
+            with self.subTest(message=message):
+                self.assert_release(partial(self.turn, message, exercise=exercise), only_first)
+        self.assertEqual(self.assert_release(lambda: self.turn("Xem đáp án câu 999", exercise=exercise))["status"],
+                         "SCOPE_MISMATCH")
+        actual = LearnerTurn("Đây là đáp án của tôi: 1 B", exercise)
+        answers = {first.id: "B", second.id: " "}
+        response = Submission(exercise.source, answers, "actual_user", True)
+        answers[second.id] = "unobserved"
+        proposal = Intent("SUBMIT_ANSWERS", {"item_ids": [first.id, second.id], "authorized": True})
+        result = self.assert_release(lambda: self.turn(actual, submission=ObservedSubmission(actual, response),
+                                                       proposal=proposal), only_first)
+        self.assertEqual(result["attempted"], [first.id])
+        self.assertEqual(result["assessment_stage"], Stage.PARTIAL_RESPONSE)
+
+    def test_feedback_direct_calls_and_turn_reuse(self):
+        exercise = self.turn("Reading VOL 6 Test 6 Passage 1")["exercise"]
+        alternative = self.turn("Reading PASSAGE-AUTH-RD01")["exercise"]
+        first = exercise.slots[0]
+        proposal = Intent("REQUEST_SOLUTIONS", {"item_ids": [first.id]})
+        response = Submission(exercise.source, {first.id: "B"}, "actual_user", True)
+        old = LearnerTurn("Here are my answers", exercise)
+        observed = ObservedSubmission(old, response)
+        actual = LearnerTurn("Thank you.", exercise)
+        request = LearnerTurn("Show the solutions for question 1", exercise)
+        cases = {
+            "bare-intent": lambda: self.corpus.feedback(proposal, exercise, response),
+            "bare-message": lambda: self.corpus.feedback(request.message, exercise),
+            "unbound-submission": lambda: self.corpus.feedback(actual, exercise, response),
+            "fabricated-submission": lambda: self.turn("Here are my answers", exercise=exercise, submission=response),
+            "stale-observation": lambda: self.turn(actual, proposal=proposal, submission=observed),
+            "different-turn-same-text": lambda: self.turn(old.message, exercise=exercise, submission=observed),
+            "different-exercise": lambda: self.corpus.feedback(request, alternative),
+            "route-exercise-swap": lambda: self.turn(request, exercise=alternative),
+            "non-learner-input": lambda: self.turn(request, context=Context(actual_turn=False)),
+            "stale-active-intent": lambda: self.turn("What next?", exercise=exercise,
+                                                   context=Context(active_task=proposal)),
+        }
+        for marker, call in cases.items():
+            with self.subTest(case=marker), patch.object(self.corpus, "path") as access:
+                result = call()
+                access.assert_not_called()
+                self.assertNotIn("reference_keys", result)
+
+    def test_combined_reading_keys_stay_closed_for_partial_scope(self):
+        exercise = self.turn("Reading PASSAGE-AUTH-RD01")["exercise"]
+        scoped = self.turn("Reading PASSAGE-AUTH-RD01 question 1")["exercise"]
+        for active, message in ((exercise, "Cho mình xem đáp án câu 1"),
+                                (scoped, "Show all the answers for this exercise")):
+            result = self.assert_release(partial(self.turn, message, exercise=active))
+            self.assertEqual(result["key_limitation"], "FULL_SCOPE_REQUIRED_FOR_COMBINED_KEY")
+        actual = LearnerTurn("Đây là đáp án của tôi", exercise)
+        response = Submission(exercise.source, {exercise.slots[0].id: "A"}, "actual_user")
+        result = self.assert_release(lambda: self.turn(actual, submission=ObservedSubmission(actual, response)))
+        self.assertEqual(result["stage"], Stage.FEEDBACK_RELEASED)
+        path = "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json"
+        with patch.object(self.corpus, "path", wraps=self.corpus.path) as access:
+            result = self.turn("Cho mình xem tất cả đáp án nhé", exercise=exercise)
+        self.assertEqual(sum(entry.args == (path,) for entry in access.call_args_list), 1)
+        self.assertCountEqual([key["slots"] for key in result["reference_keys"]],
+                              [[slot.id] for slot in exercise.slots])
+
+    def test_real_paired_key_requires_both_slots_authorized_together(self):
+        exercise = self.turn("Reading VOL 3 Test 5 Passage 2")["exercise"]
+        index = self.corpus.load(f"indexes/reading/feedback/{exercise.source}.json")
+        pair = index["paired_keys"][0]
+        first, second = (next(slot for slot in exercise.slots if slot.id == key) for key in pair["slots"])
+        actual = LearnerTurn(f"Show me the answer for question {second.number}", exercise)
+        attempt = Submission(exercise.source, {first.id: "B"}, "actual_user")
+        self.assert_release(lambda: self.turn(actual, submission=ObservedSubmission(actual, attempt)))
+        expected = [(tuple(sorted(pair["slots"])), pair["file"])]
+        self.assert_release(lambda: self.turn(f"Xem đáp án câu {first.number} và {second.number}",
+                                              exercise=exercise), expected)
+        actual = LearnerTurn("Đây là đáp án của tôi", exercise)
+        self.assert_release(lambda: self.turn(actual, submission=ObservedSubmission(actual, attempt)))
+        attempt_both = Submission(exercise.source, {first.id: "B", second.id: "C"}, "actual_user")
+        self.assert_release(lambda: self.turn(actual, submission=ObservedSubmission(actual, attempt_both)), expected)
+
+    def test_listening_writing_speaking_and_recall_release_boundaries(self):
+        listening = Exercise("synthetic-listening", "listening", (Slot("l1", number=1), Slot("l2", number=2)))
+        writing = self.turn("Luyện Writing Task 1 WR-NB26PR-TASK1-001")["exercise"]
+        speaking = self.turn("Luyện Speaking Part 2")["exercise"]
+        recall = Exercise("synthetic-recall", "vocabulary", (Slot("v1", "SyntheticRecallTarget", taught=True),),
+                          private_projection=True, recall=True)
+        for exercise in (listening, writing, speaking, recall):
+            with self.subTest(skill=exercise.skill):
+                slot = exercise.slots[0]
+                model_solutions = Intent("REQUEST_SOLUTIONS", {"item_ids": [slot.id]})
+                denied = self.assert_release(partial(self.turn, "Cảm ơn.", exercise=exercise, proposal=model_solutions))
+                self.assertNotIn("evidence", denied)
+                unavailable = self.assert_release(partial(self.turn, "Show all the answers", exercise=exercise))
+                self.assertEqual(unavailable["status"], "SCOPED_SOLUTIONS_UNAVAILABLE")
+                actual = LearnerTurn("Đây là đáp án của tôi: one short response", exercise)
+                response = Submission(exercise.source, {slot.id: "one short response"}, "actual_user", True)
+                result = self.assert_release(partial(self.turn, actual, submission=ObservedSubmission(actual, response)))
+                self.assertEqual(result["attempted"], [slot.id])
+                self.assertIsNone(result["official_band"])
+                self.assertNotIn("SyntheticRecallTarget", str(result))
+                if exercise.skill in {"writing", "speaking"}:
+                    self.assertTrue(any("rubric" in path for path in result["evidence"]))
+                if exercise.skill == "listening":
+                    self.assertIn("AUDIO_BASED_ASSESSMENT", result["unavailable_dimensions"])
+        for name in ("LEARN_VOCABULARY", "REVIEW_DUE_VOCABULARY", "VIEW_PROGRESS"):
+            with self.subTest(recall_model_route=name), patch.object(self.corpus, "path") as access:
+                def no_backend(*_):
+                    self.fail("Recall reached target-bearing MCP retrieval")
+
+                self.assertEqual(self.turn("Thank you.", no_backend, exercise=recall, proposal=Intent(name))["status"],
+                                 "AWAITING_RESPONSE")
+                self.assertEqual(self.turn("What next?", no_backend, exercise=recall)["status"], "AWAITING_RESPONSE")
+                access.assert_not_called()
+        self.assertEqual(self.turn("Học từ vựng")["mode"], "teaching")
 
     def test_save_no_authorization_or_backend_on_no_save(self):
         def forbidden(*_):

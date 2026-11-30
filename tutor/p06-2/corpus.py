@@ -4,9 +4,19 @@ import re
 from itertools import islice
 from pathlib import Path
 
-from feedback import Exercise, Slot, Stage, transition
+from feedback import (
+    Exercise,
+    LearnerTurn,
+    ObservedSubmission,
+    Slot,
+    Stage,
+    Submission,
+    normalize,
+    solution_request,
+    transition,
+)
 from retrieval import ReadFailure
-from routing import INTENTS, normalize
+from routing import INTENTS
 
 
 class Corpus:
@@ -207,7 +217,8 @@ class Corpus:
         relative = row["prompt_file"]
         assets = self._assets(row.get("assets", []))
         return self.prepared(item, skill, [Slot(item)], self._text([relative]), assets,
-                             row.get("limitations", []), library, task_evidence=True)
+                             row.get("limitations", []), library, task_evidence=True,
+                             part=part, task_type=row.get("task_type"))
 
     def prepared(self, item, skill, slots, sources, assets, limits, library, **evidence):
         return {"status": "AWAITING_RESPONSE", "stage": Stage.AWAITING_RESPONSE,
@@ -236,7 +247,11 @@ class Corpus:
                 found.add(question["question_id"])
                 found.update(question["slots"].values())
                 for part, key in question["slots"].items():
-                    number = question["numbers"][0] if len(question["numbers"]) == 1 else question["blanks"].get(part)
+                    numbers_in_question = question["numbers"]
+                    number = numbers_in_question[0] if len(numbers_in_question) == 1 else question["blanks"].get(part)
+                    if number is None and len(numbers_in_question) > 1:
+                        prefix = question["question_id"].rsplit("-", 1)[0]
+                        number = next((n for n in numbers_in_question if part == f"{prefix}-{n:03}"), None)
                     if type(number) is not int:
                         number = None
                     if (not requested or key in requested or question["question_id"] in requested) and (
@@ -289,71 +304,89 @@ class Corpus:
                 selected = {
                     "task1_process_diagram": ("NB26-WR-T1-PROCESS-001", "STRAT-NB26-PROC-001"),
                     "task-2": ("NB26-WR-PROMPT-ANALYSIS-001", "STRAT-NB26-WR-001"),
-                }.get(scope.get("task_type", scope.get("part")), ())
+                }.get(scope.get("part") if scope.get("part") == "task-2" else scope.get("task_type"), ())
                 paths.extend(sources[key]["path"] for key in selected)
             elif scope.get("part") == "part-2":
                 paths.extend(library.get("feedback_principles", []))
         return {"evidence": self._text(paths)}
 
-    def feedback(self, intent, exercise, submission):
-        scope = intent.scope
-        if exercise and (("skill" in scope and exercise.skill != scope["skill"])
-                         or ("item_id" in scope and exercise.source != scope["item_id"])):
+    def feedback(self, turn, exercise=None, submission=None):
+        if not isinstance(turn, LearnerTurn):
+            return {"status": "RELEASE_AUTHORIZATION_REQUIRED", "stage": Stage.AWAITING_RESPONSE}
+        if exercise is not None and exercise is not turn.exercise:
             return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
-        requested = tuple(scope.get("item_ids", ())) if intent.name == "REQUEST_SOLUTIONS" else ()
-        if intent.name == "REQUEST_SOLUTIONS" and "item_numbers" in scope and exercise:
-            by_number = {slot.number: slot.id for slot in exercise.slots if slot.number is not None}
-            if set(scope["item_numbers"]) - by_number.keys():
-                return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
-            from_numbers = tuple(by_number[number] for number in scope["item_numbers"])
-            if requested and set(requested) != set(from_numbers):
-                return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
-            requested = from_numbers
-        result = transition(exercise, submission, requested=requested)
+        exercise = turn.exercise
+        numbers = solution_request(turn.message)
+        requested, observed = (), None
+        if numbers is not None and exercise:
+            if numbers:
+                matched = [slot for slot in exercise.slots if slot.number in numbers]
+                if len(matched) != len(set(numbers)) or {slot.number for slot in matched} != set(numbers):
+                    return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
+                requested = tuple(slot.id for slot in matched)
+            else:
+                requested = tuple(slot.id for slot in exercise.slots)
+        elif (isinstance(submission, ObservedSubmission) and submission.turn is turn
+              and isinstance(submission.response, Submission)):
+            observed = submission.response
+        result = transition(exercise, observed, requested=requested)
         if result["status"] != "ELIGIBLE":
             return result
-        evidence = self.evidence(scope | {"skill": exercise.skill}, intent.name)
-        result |= evidence
-        if (exercise.skill == "reading" and re.fullmatch(r"PASSAGE-VOL[0-9]{2}-[0-9]{2}-RD[0-9]{2}", exercise.source)
-                and self.private_projection and exercise.private_projection):
-            result |= self.reading_keys(exercise, submission, requested)
-        if (exercise.skill == "reading" and exercise.source == "PASSAGE-AUTH-RD01"
-                and self.private_projection and exercise.private_projection):
-            result |= self.authored_keys(result["solution_scope"])
+        scope = {"skill": exercise.skill, "part": exercise.part, "task_type": exercise.task_type}
+        result |= self.evidence(scope, "SUBMIT_ANSWERS" if observed else "REQUEST_SOLUTIONS")
+        if exercise.skill == "reading" and self.private_projection and exercise.private_projection:
+            if re.fullmatch(r"PASSAGE-VOL[0-9]{2}-[0-9]{2}-RD[0-9]{2}", exercise.source):
+                paths, metadata = self._reading_key_paths(exercise, observed, requested)
+                keys = []
+                for slots, path, questions in paths:
+                    key = self.load(path)
+                    if key["question_id"] not in questions:
+                        raise ReadFailure("FEEDBACK_SOURCE_MISMATCH")
+                    keys.append({"slots": list(slots), "data": {
+                        field: key[field] for field in ("target_value", "acceptable_alternates", "case_sensitive")
+                    }})
+                result |= metadata
+                if keys:
+                    result["reference_keys"] = keys
+            if exercise.source == "PASSAGE-AUTH-RD01":
+                item, eligible = self._authored_key_scope(result["solution_scope"])
+                if not eligible:
+                    result["key_limitation"] = "FULL_SCOPE_REQUIRED_FOR_COMBINED_KEY"
+                else:
+                    try:
+                        payload = self.load(item["answer_key_file"])
+                    except ReadFailure:
+                        result["key_limitation"] = f"SOURCE_UNAVAILABLE: {item['answer_key_file']}"
+                    else:
+                        if (payload["passage_id"] != item["passage_id"]
+                                or payload["question_set_id"] != "QSET-AUTH-RD01"
+                                or payload["answers"].keys() != eligible):
+                            raise ReadFailure("FEEDBACK_SOURCE_MISMATCH")
+                        result["reference_keys"] = [{"slots": [key], "data": payload["answers"][key]}
+                                                    for key in result["solution_scope"]]
+                        result["key_label"] = item["key_label_vi"]
         if result["attempted"] or result.get("reference_keys"):
             result |= {"assessment_stage": result["stage"], "stage": Stage.FEEDBACK_RELEASED, "status": "FEEDBACK_READY"}
         else:
             result["status"] = "SCOPED_SOLUTIONS_UNAVAILABLE"
         return result
 
-    def reading_keys(self, exercise, submission, requested):
+    def _reading_key_paths(self, exercise, submission, requested):
         relative = f"indexes/reading/feedback/{exercise.source}.json"
         try:
             index = self.load(relative)
         except ReadFailure:
-            return {"key_limitation": f"SOURCE_UNAVAILABLE: {relative}"}
+            return [], {"key_limitation": f"SOURCE_UNAVAILABLE: {relative}"}
         if index["passage_id"] != exercise.source:
             raise ReadFailure("FEEDBACK_SOURCE_MISMATCH")
         paired = index["paired_keys"]
         decision = transition(exercise, submission, requested=requested, pairs=[row["slots"] for row in paired])
         eligible = set(decision["solution_scope"])
         mapping = {slot.id: slot.question for slot in exercise.slots}
-        keys = {}
-        for slot, path in index["keys_by_slot"].items():
-            if slot in eligible:
-                keys[slot] = self.checked_key(path, {mapping[slot]})
-        for pair in paired:
-            if set(pair["slots"]) <= eligible:
-                keys[tuple(sorted(pair["slots"]))] = self.checked_key(
-                    pair["file"], {mapping[slot] for slot in pair["slots"]})
-        return {"reference_keys": [{"slots": [key] if isinstance(key, str) else list(key), "data": value}
-                                   for key, value in keys.items()], "key_label": index["label_vi"]}
-
-    def checked_key(self, path, questions):
-        key = self.load(path)
-        if key["question_id"] not in questions:
-            raise ReadFailure("FEEDBACK_SOURCE_MISMATCH")
-        return {field: key[field] for field in ("target_value", "acceptable_alternates", "case_sensitive")}
+        paths = [((slot,), path, {mapping[slot]}) for slot, path in index["keys_by_slot"].items() if slot in eligible]
+        paths.extend((tuple(sorted(pair["slots"])), pair["file"], {mapping[slot] for slot in pair["slots"]})
+                     for pair in paired if len(set(pair["slots"])) > 1 and set(pair["slots"]) <= eligible)
+        return paths, {"key_label": index["label_vi"], "solution_scope": sorted(eligible)}
 
     def authored_reading(self, index, scope):
         row = next(row for row in index["items"] if row["passage_id"] == "PASSAGE-AUTH-RD01")
@@ -382,16 +415,10 @@ class Corpus:
             return []
         return selected
 
-    def authored_keys(self, eligible):
+    def _authored_key_scope(self, requested):
         index = self.load("indexes/skills_index.json")["skills"]["reading"]
         item = next(row for row in index["items"] if row["passage_id"] == "PASSAGE-AUTH-RD01")
-        try:
-            payload = self.load(item["answer_key_file"])
-        except ReadFailure:
-            return {"key_limitation": f"SOURCE_UNAVAILABLE: {item['answer_key_file']}"}
-        if payload["passage_id"] != item["passage_id"] or payload["question_set_id"] != "QSET-AUTH-RD01":
-            raise ReadFailure("FEEDBACK_SOURCE_MISMATCH")
-        # The single authored key file is opened only inside the private projection.
-        return {"reference_keys": [{"slots": [key], "data": payload["answers"][key]}
-                                   for key in eligible if key in payload["answers"]],
-                "key_label": item["key_label_vi"]}
+        questions = self.load(item["question_file"])
+        eligible = {key for key, _, _ in self.authored_questions(questions, {})}
+        # shortcut: open the combined file only for full scope, use partial keys when separately addressable.
+        return item, eligible if eligible == set(requested) else set()

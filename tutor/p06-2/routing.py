@@ -1,12 +1,12 @@
 """Isolated, read-only dispatch for tutor-routing-v1."""
 import json
 import re
-import unicodedata
 from dataclasses import dataclass, field, replace
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from feedback import LearnerTurn, ObservedSubmission, Stage, normalize, solution_request
 from retrieval import Query, ReadFailure, contract, date_window, same_snapshot
 
 REGISTRY = json.loads(Path(__file__).with_name("intent-registry.v1.json").read_text())
@@ -51,10 +51,6 @@ class Context:
     default: Intent = field(default_factory=lambda: Intent("LEARN_VOCABULARY"))
 
 
-def normalize(text):
-    return " ".join(unicodedata.normalize("NFKC", text).casefold().replace("’", "'").split())
-
-
 def normalized_topic(text):
     return REGISTRY["topic_aliases"].get(text, text.replace(" ", "_"))
 
@@ -93,6 +89,8 @@ def classify(message, proposal=None, *, actual_turn=True):
     direct_action = action(text)
     if direct_action:
         return direct_action
+    if (numbers := solution_request(text)) is not None:
+        return Intent("REQUEST_SOLUTIONS", {"item_numbers": numbers} if numbers else {})
 
     scope = {}
     for skill, alias in (("reading", "đọc"), ("listening", "nghe"), ("writing", "viết"), ("speaking", "nói")):
@@ -132,7 +130,8 @@ def classify(message, proposal=None, *, actual_turn=True):
         return Intent("CONFIRM_ACTION")
     if proposal is not None and proposal.name in INTENTS and proposal.name not in PROPOSALS and name in {None, proposal.name}:
         name = proposal.name
-        scope = proposal.scope | scope
+        if INTENTS[name]["route"] != "feedback":
+            scope = proposal.scope | scope
     if name is None:
         return Intent("UNKNOWN")
     if name == "LEARN_TOPIC" and "topic_id" not in scope and fallback[0]:
@@ -155,7 +154,7 @@ def classify(message, proposal=None, *, actual_turn=True):
             scope["session_id"] = uid[1]
     if name == "LEARN_TEXTBOOK_UNIT":
         scope |= unit
-    if name in {"START_PRACTICE", "REQUEST_SOLUTIONS"}:
+    if name == "START_PRACTICE":
         if item:
             scope["item_id"] = item[1].upper()
         numbers = re.search(r"\b(?:questions?|câu)\s+(\d{1,3}(?:(?:, | and | và )\d{1,3})*)", text)
@@ -370,8 +369,6 @@ def validate_scope(intent, route):
         allowed = "mode " + SELECTORS.get(operation, "")
     elif route == "evidence":
         allowed = "skill part question_type principle_ids"
-    elif route == "feedback":
-        allowed = "skill part task_type item_id item_ids item_numbers principle_ids question_type"
     elif name == "START_PRACTICE":
         allowed = "skill volume test passage section part item_id item_ids item_numbers topic_id source_id"
     elif name == "VIEW_ROADMAP":
@@ -399,18 +396,23 @@ def validate_scope(intent, route):
             raise ReadFailure("INVALID_SCOPE")
 
 
-def _route(reader, corpus, intent, context, exercise, submission):
+def _route(reader, corpus, intent, context, turn, submission):
     name, scope = intent.name, intent.scope
     if name in {"DISCUSSION", "UNKNOWN", "CONFIRM_ACTION"}:
         return {"status": name}
+    if turn.exercise and turn.exercise.recall and (
+            name == "DEFAULT" or INTENTS[name]["route"] in {"corpus", "read", "session"}):
+        return {"status": "AWAITING_RESPONSE", "stage": Stage.AWAITING_RESPONSE}
     if name == "DEFAULT":
         if context.active_task and context.active_task.name in INTENTS.keys() - PROPOSALS:
-            return _route(reader, corpus, context.active_task, context, exercise, submission)
+            return _route(reader, corpus, context.active_task, context, turn, submission)
         page = reader.first(Query.build("get_due_reviews", limit=10))
         if page.data["records"]:
             return {"status": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS", "pages": [page]}
-        return _route(reader, corpus, context.default, context, exercise, submission)
+        return _route(reader, corpus, context.default, context, turn, submission)
     route = INTENTS[name]["route"]
+    if route == "feedback":
+        return corpus.feedback(turn, submission=submission)
     validate_scope(intent, route)
     if route == "proposal":
         return _propose(reader, intent, context)
@@ -439,20 +441,22 @@ def _route(reader, corpus, intent, context, exercise, submission):
         status = {"REVIEW_DUE_VOCABULARY": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS",
                   "CHECK_SYNC": "RECEIPT_LOOKUP_ONLY" if "event_id" in scope else "CONNECTION_ONLY"}.get(name, "OK")
         return {"status": status, "pages": pages}
-    if route == "feedback":
-        return corpus.feedback(intent, exercise, submission)
     return corpus.resolve(intent)
 
 
 def route_turn(message, reader, corpus, *, proposal=None, context=None, exercise=None, submission=None):
     context = context or Context()
-    intent = classify(message, proposal, actual_turn=context.actual_turn)
-    if intent.name == "UNKNOWN" and submission is not None and exercise is not None:
+    turn = message if isinstance(message, LearnerTurn) else LearnerTurn(message, exercise)
+    if exercise is not None and exercise is not turn.exercise:
+        return {"version": REGISTRY["version"], "intent": "UNKNOWN", "status": "SCOPE_MISMATCH"}
+    observed = isinstance(submission, ObservedSubmission) and submission.turn is turn
+    intent = classify(turn.message, None if observed else proposal, actual_turn=context.actual_turn)
+    if intent.name == "UNKNOWN" and observed:
         intent = Intent("SUBMIT_ANSWERS")
-    if intent.name == "UNKNOWN" and not message.strip():
+    if intent.name == "UNKNOWN" and not turn.message.strip():
         intent = Intent("DEFAULT")
     try:
-        result = _route(reader, corpus, intent, context, exercise, submission)
+        result = _route(reader, corpus, intent, context, turn, submission)
     except ReadFailure as exc:
         result = {"status": "UNAVAILABLE", "reason": exc.code}
     return {"version": REGISTRY["version"], "intent": intent.name, **result}

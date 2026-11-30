@@ -27,18 +27,48 @@ The isolated reference layer has no deployment wiring, listener, save transport 
 | `ROUTING_AND_INTEGRATION_TEST_REPORT.md` | Reproduction, test results and failure investigation |
 | `P06_2_IMPLEMENTATION_REPORT.md` | Scope, acceptance and handoff |
 
-## Acceptance gates
+## Initial acceptance record
 
 | Gate | Review result |
 | --- | --- |
 | A. Bounded dispatch | Pass. Deterministic intent fixtures, source selection, and actual scope-limited profile, summaries, vocabulary, errors and receipt reads. |
 | B. Exact sessions | Pass after fixture remediation. Independent P05 checkpoint and revision, exact UUID, opposing skill and owner, verified topic binding, candidate ambiguity and closed unfinished work. |
-| C. Feedback boundaries | Pass for the isolated controls. Partial and paired answers, independent evidence checks, recall target guard and unavailable grades. Client trace visibility remains unverified. |
+| C. Feedback boundaries | Initially recorded as pass. P06.3 baseline verification subsequently failed this gate. See the R2 disposition below. |
 | D. Cursor recovery | Pass. Actual stale cursor replacement and deterministic invalid-cursor, mismatched revision and incomplete page cases. |
 | E. Save proposals | Pass. Preview-only fields, quoted-action rejection and no-save operation absence. No Tutor mutation across either read-integrity window. |
 | F. Existing behavior | Pass. Fresh P06.1 protocol and denial regression. P01–P05 evidence is retained, including the original P03–P05 replay and scale rerun. |
 
 See the [test report](ROUTING_AND_INTEGRATION_TEST_REPORT.md) for commands, exit statuses and limits.
+
+## R2 answer-release remediation
+
+The starting P06.2 branch and its remote both resolved to `9bce21aa60f9574226b1331d8df36756392a0c52`. The tracked working tree was clean. P06.3's local baseline log reported one key for "Thank you." with a model solution proposal and zero with no proposal. The independent replay traced that result through `classify()`, `route_turn()`, `Corpus.feedback()`, the S04 feedback index, and the per-slot answer file.
+
+The classifier accepted the proposal's `REQUEST_SOLUTIONS` name and scope. The corpus treated those item IDs or numbers as an explicit request and opened the key without learner intent or a submission. This affected both S04 and authored Reading keys, including the direct feedback call. The submission side also accepted caller-supplied origin flags without a current-turn binding. Listening, Writing, Speaking and vocabulary had no equivalent key or model release in feedback. Vocabulary teaching and recap were a separate route to target-bearing records during recall.
+
+The corpus now resolves solution scope directly from the actual learner message and captured exercise. Attempted scope comes from a same-turn observation whose responses match that exercise. The two routes use their own eligible slots. Direct calls with a routing candidate or an unbound response fail closed. Per-slot Reading files open only within the eligible scope. The authored Reading key opens only for authorized coverage of its entire question set. Active independent recall blocks target-bearing teaching and recap dispatch until the adapter switches context. [Feedback boundary](PEDAGOGICAL_FEEDBACK_BOUNDARY.md)
+
+### Fresh acceptance gates
+
+| Gate | R2 disposition and evidence |
+| --- | --- |
+| A. Bounded dispatch | Pass. Bilingual fixtures, canonical intent coverage, method/source selection and scoped MCP reads. |
+| B. Exact sessions | Pass. Independently checked paused checkpoint, opposing owner/skill, revision-bound topic selection, ambiguity and closed continuation. |
+| C. Feedback boundaries | Pass for the isolated P06.2 reference layer. The reproduced inputs now open zero answer files. Bilingual explicit requests open only the requested files. Tests cover fabricated evidence, direct calls, replay, source/slot scope, paired and combined keys, qualitative feedback and real MCP checkpoint injection. |
+| D. Cursor recovery | Pass. Live stale cursor replacement and deterministic invalid and incomplete page cases. |
+| E. Save proposals | Pass. Save preview, no-save and quoted actions retain their original behavior. Both owners and all 18 relation hashes passed the read-integrity checks. |
+| F. Existing behavior | Pass. Combined live run exercised P06.1 protocol, access and failure cases. Fresh P03–P05 replay, correctness and scale regression also passed. |
+
+### R2 requirement traceability
+
+| Requirement | Implementation | Evidence |
+| --- | --- | --- |
+| Reproduce and constrain proposal routing | `routing.py`, including feedback dispatch and recall routing | Committed baseline trace, bilingual adversarial routing tests and live Gate C replay |
+| Establish learner request, submission and active scope independently | `feedback.py` turn and response binding, full-clause request matching and assessment transition | Explicit EN/VI requests, stale or fabricated submissions and conflicting proposals |
+| Enforce before access | `corpus.py` scoped feedback and file selection | Observed path access for ordinary, direct, scoped, paired and combined-key cases |
+| Keep other skills and instructional modes supported | `corpus.py` exercise metadata and rubric selection, `routing.py` recall guard | Listening, Writing, Speaking, vocabulary and teaching controls |
+| Treat retrieved data as data | `integration.py` actual MCP checkpoint with a reveal instruction | Follow-up denied before corpus access and post-close history verified |
+| Preserve prior behavior and scan the checkpoint | P06.2 runner and inherited P06.1/P05 suites | Fresh gates, regression and scan results in the [test report](ROUTING_AND_INTEGRATION_TEST_REPORT.md) |
 
 ## Follow-on dependencies
 
