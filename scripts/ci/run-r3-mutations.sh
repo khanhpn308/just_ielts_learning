@@ -6,6 +6,11 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 root=$PWD
 mode=${1:-}
+scenario=${2:-standard}
+case "$scenario:$mode" in
+  standard:*|closure-fault:baseline|closure-fault:m3) ;;
+  *) exit 2 ;;
+esac
 case "$mode" in
   baseline|m1|m2|m3) ref=c71aed1ab9731ba5dbbce919eee270ea88bdbd38 ;;
   *) echo 'Usage: run-r3-mutations.sh {baseline|m1|m2|m3}' >&2; exit 2 ;;
@@ -33,7 +38,9 @@ python3.12 "$root/scripts/ci/r3-mutate.py" "$mode"
 
 # Retain the exact historical runner's setup and cleanup, replacing only
 # the full scenario invocation and subsequent replay/upgrade phases.
-python3.12 - "$root/scripts/ci/r3-mutation-checks.py" <<'PY'
+test_script=r3-mutation-checks.py
+if [[ "$scenario" == closure-fault ]]; then test_script=r3-m3-fault.py; fi
+python3.12 - "$root/scripts/ci/$test_script" <<'PY'
 from pathlib import Path
 import sys
 
