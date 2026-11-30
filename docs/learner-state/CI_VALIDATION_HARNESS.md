@@ -207,3 +207,8 @@ profile_result	PASS
 - Artifact metadata: ID `15376147799`, name `validation-46414060289-1`, 307 bytes, digest `sha256:c66b59ae2f5e16eeb1e8bbbcedaece5c2988d0ad81d960ad680340feef153903`, created 2026-11-30T11:59:13Z, expires 2026-12-03T11:59:12Z, not expired at verification; associated run and head SHA match. Artifact contents were not independently downloaded.
 
 Disposition: `EXTENDED_REFERENCE_BRIDGE_PASS`. This verifies the local synthetic reference implementation only. Actual native UI, trusted platform confirmation/provenance, cache/trace isolation, OAuth/hosted execution and cross-client qualification remain unverified. P06.6B is not declared fully accepted; no live access, production deployment or main merge is authorized by this evidence.
+
+
+## P06.6C initial Codex read qualification
+
+`p066-codex-read` runs the pinned actual Codex CLI against existing P02 synthetic loopback fixture on a disposable GitHub-hosted runner. No model turns or hosted authentication. See [qualification scope](p06/p06-6/CODEX_LOCAL_QUALIFICATION.md). Pending actual CI evidence.
