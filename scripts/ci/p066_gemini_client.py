@@ -18,12 +18,17 @@ def verify_gemini(client, requests, *, cli_check=False):
         settings = {"mcpServers": {"p061": {"httpUrl": url,
                     "headers": {"Authorization": "Bearer " + client.token},
                     "trust": False, "timeout": 15000}},
+                    "security": {"folderTrust": {"enabled": True}},
                     "general": {"enableAutoUpdate": False},
                     "telemetry": {"enabled": False}}
         path = config / "settings.json"
         path.touch(mode=0o600)
         path.write_text(json.dumps(settings))
+        trust_file = config / "trustedFolders.json"
+        trust_file.touch(mode=0o600)
+        trust_file.write_text(json.dumps({str(root.resolve()): "TRUST_FOLDER"}))
         env = {"PATH": os.environ["PATH"], "HOME": directory,
+               "GEMINI_CLI_TRUSTED_FOLDERS_PATH": str(trust_file),
                "GEMINI_CLI_HOME": directory, "CI": "true", "NO_COLOR": "1",
                "P066_SYNTHETIC_BEARER": client.token}
         if cli_check:
@@ -31,10 +36,17 @@ def verify_gemini(client, requests, *, cli_check=False):
             result = subprocess.run(["gemini", "mcp", "list"], cwd=directory,
                                     env=env, capture_output=True, text=True, timeout=90)
             output = re.sub(r"\x1b\[[0-9;]*m", "", result.stdout + result.stderr)
-            fixture.lab.check("Gemini CLI actual MCP connectivity",
-                              result.returncode == 0 and any(
-                                  "p061:" in line and re.search(r"\bConnected\b", line)
-                                  for line in output.splitlines()))
+            connected = any("p061:" in line and re.search(r"\bConnected\b", line)
+                            for line in output.splitlines())
+            if result.returncode != 0 or not connected:
+                print("GEMINI_CLI_DIAGNOSTIC " + (
+                    "nonzero_exit" if result.returncode != 0 else
+                    "untrusted" if "untrusted" in output.lower() else
+                    "no_servers" if "No MCP servers configured" in output else
+                    "disconnected" if "Disconnected" in output else
+                    "disabled" if "Disabled" in output else
+                    "blocked" if "Blocked" in output else "unclassified"), flush=True)
+            fixture.lab.check("Gemini CLI actual MCP connectivity", result.returncode == 0 and connected)
         print("CONTROL_PHASE gemini_core_read", flush=True)
         result = subprocess.run(["node", os.environ["P066_GEMINI_PROBE"]],
                                 cwd=directory, env=env, capture_output=True, text=True,
