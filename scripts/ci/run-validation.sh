@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# Run the same explicit test profiles locally or on a disposable CI runner.
+set -euo pipefail
+umask 077
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
+profile=${1:-}
+case "$profile" in
+  quick|p065|regression|history|r3-remaining|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|scale} [new-report-directory]' >&2; exit 2 ;;
+esac
+if [[ -n "${2:-}" ]]; then
+  mkdir -m 700 -- "$2"
+  report=$(cd -- "$2" && pwd)
+else
+  report=$(mktemp -d)
+fi
+raw=$(mktemp -d)
+if [[ "${GITHUB_ACTIONS:-}" == true ]]; then
+  trap 'rm -rf -- "$raw"' EXIT
+else
+  echo "Local raw logs: $raw"
+fi
+summary="$report/summary.tsv"
+sha=$(git rev-parse HEAD)
+if [[ "${GITHUB_ACTIONS:-}" == true ]]; then
+  [[ "$sha" == "$GITHUB_SHA" ]]
+  [[ -z "$(git status --porcelain)" ]]
+fi
+tracked=clean
+git diff --quiet HEAD -- || tracked=modified
+{
+  printf 'commit\t%s\nprofile\t%s\ntracked_tree\t%s\n' "$sha" "$profile" "$tracked"
+  printf 'python\t%s\n' "$(python3.12 --version)"
+  printf 'suite\texit\tpass_markers\tunittest_count\tseconds\n'
+} > "$summary"
+echo "Summary: $summary"
+
+run_test() {
+  local name=$1
+  shift
+  local log="$raw/$name.log" rc=0 started=$SECONDS markers units
+  "$@" > "$log" 2>&1 || rc=$?
+  markers=$(awk '/^PASS( |$)/ {n++} END {print n+0}' "$log")
+  units=$(awk '/^Ran [0-9]+ tests? in / {n+=$2} END {print n+0}' "$log")
+  printf '%s\t%s\t%s\t%s\t%s\n' "$name" "$rc" "$markers" "$units" "$((SECONDS-started))" | tee -a "$summary"
+  return "$rc"
+}
+case "$profile" in
+  quick)
+    run_test p062-deterministic bash tutor/p06-2/run.sh
+    ;;
+  p065)
+    run_test p065-runtime-replay bash supabase/tests/run-p06-5.sh
+    ;;
+  regression)
+    run_test p062-live-mcp bash tutor/p06-2/run.sh --mcp
+    run_test p063 bash supabase/tests/run-p06-3.sh
+    run_test p064 bash supabase/tests/run-p06-4.sh
+    ;;
+  history)
+    run_test integrated-history bash scripts/ci/run-integrated-history.sh
+    ;;
+  r3-remaining)
+    run_test integrated-history bash scripts/ci/run-integrated-history.sh
+    run_test p062-deterministic bash tutor/p06-2/run.sh
+    run_test p062-mcp-with-r3 bash scripts/ci/run-integrated-regression.sh p062
+    run_test p063-with-r3 bash scripts/ci/run-integrated-regression.sh p063
+    run_test p064-with-r3 bash scripts/ci/run-integrated-regression.sh p064
+    ;;
+  scale)
+    run_test p05-scale bash supabase/tests/run-p05.sh --scale
+    ;;
+esac
+printf 'profile_result\tPASS\n' | tee -a "$summary"

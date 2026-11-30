@@ -1,0 +1,61 @@
+# Learner-state CI validation harness
+
+## TRIGGER
+Explicit owner-approved validation of a committed checkpoint. Ordinary pushes do not run CI. No scheduled runs. This is an operational harness, not a Tutor instruction.
+
+## MUST READ
+Relevant package acceptance criteria, original test runners, and latest validation summary. Never infer an acceptance gate from process exit alone.
+
+## APPLY
+- Use only disposable local Docker labs with synthetic fixtures, pinned images, Python 3.12 and existing pinned test requirements.
+- No hosted Supabase credentials, learner history, P00 ZIP, production connection, or AI API key.
+- Keep stable main, active Tutor, canonical corpus and historical artifacts unchanged.
+- Use one profile at a time, only when needed. Check GitHub Actions included usage and spending controls first. Private repository minutes and storage are limited; do not assume free unlimited compute.
+- Use standard hosted Linux runners. No self-hosted access to a learner workstation.
+- No raw log or database artifact upload. CI produces only bounded numeric summaries, including exit codes, pass-marker counts, unittest counts and elapsed seconds. For detailed diagnostics, rerun the affected suite locally with the same wrapper; raw local logs are private and should not be committed.
+- A test profile is evidence, not acceptance or production activation.
+
+## EXECUTE
+
+| Profile | Exact coverage | When |
+| --- | --- | --- |
+| quick | P06.2 deterministic routing and challenge | Routing or presentation changes |
+| p065 | P06.5 runtime and its two clone replays | P06.5 changes |
+| regression | P06.2 live MCP (includes deterministic), P06.3, P06.4 | Cross-package routing/evidence/consent changes |
+| history | P03–P05 correctness and historical replay with all P06 migrations installed; no scale | Migration / compatibility checkpoint |
+| r3-remaining | Integrated history, deterministic routing, live MCP, P06.3 and P06.4 with R3 installed | P06.5 R3 predecessor compatibility |
+| scale | Original P05 scale-only runner, original P01–P05 migrations | Explicit performance study; not final AC-11 |
+
+Local: `bash scripts/ci/run-validation.sh p065`. The wrapper returns the failing exit code and stops at the first failed suite. Local output names the summary and private raw-log directory.
+
+Hosted: the workflow is opt-in through an exact commit tag. It must exist in the tagged commit. Example, after the owner has approved using GitHub Actions minutes:
+
+```bash
+git status --short
+git rev-parse HEAD
+tag="ielts-ci/p065/$(git rev-parse --short=12 HEAD)"
+git tag "$tag" HEAD
+git push origin "refs/tags/$tag"
+```
+
+Change only the profile segment to run another profile. Use a unique suffix for a new run; never move an existing evidence tag. View Actions -> Learner-state validation -> run summary. The GitHub CLI (if installed and authenticated) can list and view runs; the ChatGPT GitHub connector can read job summaries/logs given the run ID. No agent polling loop is necessary.
+
+Manual workflow_dispatch is available once the workflow is on the default branch; do not merge to main merely to enable this. The tag route is designed for development branches. A workflow can be skipped or rejected by GitHub policy/permissions; verify the actual run and checked-out SHA.
+
+## AVOID
+- Running every suite on every push.
+- Treating a zero PASS-marker count as failure when unittest reports a successful exit.
+- Treating an incomplete summary or a cancelled run as PASS.
+- Reusing evidence for code or migrations that changed without an explicit impact assessment.
+- Publishing raw logs, secrets, corpus contents, or private learning data.
+- Changing expected results to pass CI.
+
+## LIMIT
+The initial harness is a review candidate, not a verified hosted execution. A first opt-in pilot is required. P06.5 R3 remains blocked on known baseline defects; the CI harness does not remediate them. The P06.5 runner must explicitly load any additive corrective migrations and new mandatory challenge tests. The history adapter fails if the original runner structure changes and loads every P06 migration; future migration compatibility must be reviewed. No production, hosted authorization, cross-client verification, independent audit, lint/secret-scan certification, P00 checksum verification or final AC-11 proof is implied. Run those separately as required.
+
+## OUTPUT / TRANSFER
+Report exact tested commit, profile, run ID/URL, each suite's exit and counts, and any failed, skipped or unverified gates. Store a short reference to evidence in the package report rather than copying complete logs. Only review/accept the relevant package after the original gates pass.
+
+## R3 integration checkpoint
+
+The first R3 validation branch is based on `c71aed1ab9731ba5dbbce919eee270ea88bdbd38`. Profile `r3-remaining` deliberately excludes scale and the already owner-run P06.5 suite. Its predecessor labs install the complete P06 migration set but retain the original predecessor fixtures and authority paths (the R3 executor is not enabled there). It tests schema coexistence and predecessor behavior, not actual hosted clients. The full P06.5 suite separately covers the enabled local execution path. Baseline negative controls and mutation tests are not implemented by this profile and remain mandatory before acceptance. CI summaries do not replace semantic review or a fresh secret/privacy scan. Run logs and counts must be checked; no result is inferred from creation of this branch.
