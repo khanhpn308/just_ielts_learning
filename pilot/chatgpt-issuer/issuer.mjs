@@ -75,6 +75,9 @@ const provider = new Provider(ISSUER, {
   },
 });
 provider.proxy = HTTPS;
+// Fixed diagnostic labels only; never print OAuth context, output, cookies or tokens.
+provider.on('authorization.success', () => console.log('PILOT_OAUTH authorization_response_generated'));
+provider.on('grant.success', () => console.log('PILOT_OAUTH token_grant_success'));
 
 // Strict local authorization policy in addition to library validation. No request-object/PAR
 // or other routes accepted as alternate ways to submit authorization parameters.
@@ -128,7 +131,19 @@ async function form(req) {
 async function interaction(req, res, url, match) {
   let details;
   try { details = await provider.interactionDetails(req, res); }
-  catch (err) { console.warn('PILOT_INTERACTION_REJECT interaction_state'); throw err; }
+  catch (err) {
+    const description = err?.error_description;
+    const known = {
+      'interaction session id cookie not found': 'cookie_missing',
+      'interaction session not found': 'interaction_missing_or_consumed',
+      'session not found': 'session_missing',
+      'session principal changed': 'session_principal_changed',
+    };
+    const reason = Object.hasOwn(known, description) ? known[description] : 'other';
+    console.warn('PILOT_INTERACTION_REJECT interaction_state ' + reason);
+    // No replay, no cached code, no new grant. Start a fresh flow from ChatGPT.
+    return json(res,409,{error:'interaction_unavailable',action:'return_to_chatgpt_and_check_connection_or_start_fresh'});
+  }
   const { uid, prompt, params } = details;
   if (uid !== match[1] || params.client_id !== CLIENT || !resourceMatches(params.resource)) {
     console.warn('PILOT_INTERACTION_REJECT interaction_binding');
@@ -171,7 +186,8 @@ async function interaction(req, res, url, match) {
     grant.addResourceScope(indicator, scopes.join(' '));
   }
   const grantId = await grant.save();
-  return provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
+  await provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
+  console.log('PILOT_OAUTH consent_response_generated');
 }
 
 // Small synthetic protocol probe only; not the learner-state data plane.
@@ -224,6 +240,7 @@ async function syntheticMcp(req,res) {
     const args=msg.params?.arguments ?? {};
     if(!args || typeof args!=='object' || Array.isArray(args) || Object.keys(args).length) return fail(-32602,'No arguments accepted');
     if(!(await validToken(req))) return reply({isError:true,content:[{type:'text',text:'OAuth authorization required for synthetic pilot.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the synthetic pilot"']}});
+    console.log('PILOT_OAUTH authenticated_synthetic_tool_call');
     const result={status:'OK',synthetic:true,subject:SUBJECT,scope:'learner:read'};
     return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
   }
