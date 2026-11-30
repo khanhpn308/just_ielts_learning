@@ -2,6 +2,7 @@
 
 No model turns. Only read-only calls through the existing retrieval MCP.
 """
+from contextlib import contextmanager
 import json
 import os
 from pathlib import Path
@@ -14,8 +15,8 @@ import time
 import p06_1_mcp as fixture
 
 
-def verify(client, requests):
-    values = {}
+@contextmanager
+def connected(client):
     with TemporaryDirectory(prefix="p066-codex-") as directory:
         path = Path(directory)
         (path / "config.toml").write_text(
@@ -67,17 +68,21 @@ def verify(client, requests):
                 expected = {row["name"] for row in fixture.TOOLS}
                 fixture.lab.check("P066 Codex discovery exact P06.1 read registry",
                                   len(expected) == 17 and set(discovered) == expected)
-                for label, name, args in requests:
-                    expected_value = client.call(name, args)
-                    reply = send("mcpServer/tool/call", {"threadId": thread_id, "server": "p061",
-                                 "tool": name, "arguments": args})
-                    value = reply.get("structuredContent") or reply.get("structured_content")
-                    if value is None:
-                        value = json.loads(reply["content"][0]["text"])
-                    fixture.lab.check("P066 Codex exact read " + label,
-                                      isinstance(value, dict) and value.get("status") == "OK"
-                                      and value == expected_value)
-                    values[label] = value
+                def read(requests):
+                    values = {}
+                    for label, name, args in requests:
+                        expected_value = client.call(name, args)
+                        reply = send("mcpServer/tool/call", {"threadId": thread_id, "server": "p061",
+                                     "tool": name, "arguments": args})
+                        value = reply.get("structuredContent") or reply.get("structured_content")
+                        if value is None:
+                            value = json.loads(reply["content"][0]["text"])
+                        fixture.lab.check("P066 Codex exact read " + label,
+                                          isinstance(value, dict) and value.get("status") == "OK"
+                                          and value == expected_value)
+                        values[label] = value
+                    return values
+                yield read
             finally:
                 proc.terminate()
                 try:
@@ -86,4 +91,7 @@ def verify(client, requests):
                     proc.kill()
                     proc.wait()
 
-    return values
+
+def verify(client, requests):
+    with connected(client) as read:
+        return read(requests)

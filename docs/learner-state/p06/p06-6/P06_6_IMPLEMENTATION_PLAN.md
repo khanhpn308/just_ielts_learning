@@ -46,3 +46,13 @@ Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## P06.6B reference status / P06.6C entry
 
 Extended reference bridge CI #14 passed (14 unit tests, 15 runtime PASS markers). Actual platform UI and native provenance remain open; begin Codex local transport qualification without closing the full P06.6B gate. See [Codex qualification](CODEX_LOCAL_QUALIFICATION.md).
+
+
+## Stage 3B — verified integrated read-back (2026-11-30)
+
+Run [46431231605](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46431231605), exact SHA `d30360e370919434942d23add43d80fcde41fec9`, job 141891248412, profile p066-codex-readback: completed successfully. Bounded job log: `p066-codex-readback\t0\t32\t0\t140`; `profile_result\tPASS`. Artifact metadata verified: 15384414262, validation-46431231605-1, not expired at verification; artifact bytes not independently downloaded. The corrected active-session revision fixture passes without changes to the accepted backend or acceptance assertions. Exact actual CLI discovery and fresh-process reads match direct MCP before approval, after registration, and after explicit execution; committed learning and closure receipts match P03 wire semantics, and retry/recovery and cross-owner isolation assertions pass. 32 is the count of PASS markers, not a count of actual Codex calls. Disposition: P06_6C_STAGE3B_SYNTHETIC_PASS. Actual learner-facing Codex confirmation, model turns, desktop/hosted qualification, and cache/trace evidence remain open.
+
+
+## Stage 4A — actual client continuity probe (pending CI)
+
+Extend the verified synthetic read-back profile with a persistent actual Codex app-server and ephemeral thread held open across approval, registration and explicit execution. Compare its profile, session, learning receipt, closure receipt and item state with the fresh-process reads at each checkpoint. Keep all Stage 3B assertions and the other-owner probe. No model turns, human UI, authentication changes or production use. This is a client continuity probe, not proof that real conversation/model caches are refreshed, nor qualification of a native Codex approval UI. Stage 4B requires an eligible actual learner-facing client and separately established native authority/visibility evidence; no simulated approval is credited as human approval. AC-15 and AC-17 remain open. Continue independent ChatGPT capability work when actual client qualification is blocked.

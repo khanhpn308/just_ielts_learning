@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path("scripts/ci").resolve()))
 from bridge import NativeBridge
 from native_console import review_save
 from integration_native_console import ScriptedLearner
-from p066_codex_readback_client import verify
+from p066_codex_readback_client import connected, verify
 
 import p06_1_mcp as fixture
 from p06_3_evidence import uid, proposal, event_id
@@ -65,52 +65,57 @@ def main():
     print("CONTROL_PHASE readback_mcp_start", flush=True)
     with fixture.serve(fixture.mcp.Server(0)) as port:
         client = fixture.Client(port, c.bearer).ready()
-        before_hash = fixture.p05.history_hash()
-        print("CONTROL_PHASE readback_before", flush=True)
-        before = verify(client, requests)
-        lab.check("Codex sees active session and neither pending event before approval",
-                  before["session"]["records"][0]["status"] == "active"
-                  and before["learning"]["records"] == before["closure"]["records"] == []
-                  and fixture.p05.history_hash() == before_hash)
+        with connected(client) as held_read:
+            before_hash = fixture.p05.history_hash()
+            print("CONTROL_PHASE readback_before", flush=True)
+            before = verify(client, requests)
+            held_before = held_read(requests)
+            lab.check("held Codex thread matches fresh client before save", held_before == before)
+            lab.check("Codex sees active session and neither pending event before approval",
+                      before["session"]["records"][0]["status"] == "active"
+                      and before["learning"]["records"] == before["closure"]["records"] == []
+                      and fixture.p05.history_hash() == before_hash)
 
-        print("CONTROL_PHASE readback_approve", flush=True)
-        writer = io.StringIO()
-        grant = review_save(bridge, action, ScriptedLearner(writer, True), writer)
-        assert grant["status"] == "REGISTERED"
-        approved_preview = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
-        assert approved_preview["proposal_digest"] == preview["proposal_digest"]
-        registered_hash = fixture.p05.history_hash()
-        print("CONTROL_PHASE readback_registered", flush=True)
-        registered = verify(client, requests)
-        lab.check("Codex still sees no new receipts before explicit execution",
-                  registered == before and registered_hash == before_hash
-                  and fixture.p05.history_hash() == registered_hash)
+            print("CONTROL_PHASE readback_approve", flush=True)
+            writer = io.StringIO()
+            grant = review_save(bridge, action, ScriptedLearner(writer, True), writer)
+            assert grant["status"] == "REGISTERED"
+            approved_preview = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
+            assert approved_preview["proposal_digest"] == preview["proposal_digest"]
+            registered_hash = fixture.p05.history_hash()
+            print("CONTROL_PHASE readback_registered", flush=True)
+            registered = verify(client, requests)
+            lab.check("held Codex thread sees no commit after registration", held_read(requests) == registered)
+            lab.check("Codex still sees no new receipts before explicit execution",
+                      registered == before and registered_hash == before_hash
+                      and fixture.p05.history_hash() == registered_hash)
 
-        print("CONTROL_PHASE readback_execute", flush=True)
-        fresh = NativeBridge(c.interaction(session), session)
-        selected = fresh.select_registered(grant["manifest_id"], grant["manifest_digest"])
-        assert selected["code"] == "NEXT_CHUNK_REQUIRED"
-        saved = fresh.resume_registered()
-        assert saved["status"] == "CLOSED_VERIFIED"
-        committed_hash = fixture.p05.history_hash()
-        print("CONTROL_PHASE readback_after", flush=True)
-        after = verify(client, requests)
-        lab.check("fresh Codex app-server reads closed checkpoint and committed learning and closure receipts",
-                  after["session"]["records"][0]["status"] == "closed"
-                  and len(after["learning"]["records"]) == len(after["closure"]["records"]) == 1
-                  and after["learning"]["records"][0]["event_id"] == learning_id
-                  and after["closure"]["records"][0]["event_id"] == close_id
-                  and after["learning"]["records"] == [lab.get_receipt(learning_id, c.bearer)[1]]
-                  and after["closure"]["records"] == [lab.get_receipt(close_id, c.bearer)[1]]
-                  and after["session"]["revision"] > before["session"]["revision"]
-                  and after["item"]["revision"] == after["session"]["revision"]
-                  and committed_hash != before_hash
-                  and fixture.p05.history_hash() == committed_hash)
-        print("CONTROL_PHASE readback_retry", flush=True)
-        lab.check("native retry preserves same verified receipts and canonical history",
-                  fresh.resume_registered()["receipts"] == saved["receipts"]
-                  and NativeBridge(c.interaction(session), session).recover_closed()["receipts"] == saved["receipts"]
-                  and fixture.p05.history_hash() == committed_hash)
+            print("CONTROL_PHASE readback_execute", flush=True)
+            fresh = NativeBridge(c.interaction(session), session)
+            selected = fresh.select_registered(grant["manifest_id"], grant["manifest_digest"])
+            assert selected["code"] == "NEXT_CHUNK_REQUIRED"
+            saved = fresh.resume_registered()
+            assert saved["status"] == "CLOSED_VERIFIED"
+            committed_hash = fixture.p05.history_hash()
+            print("CONTROL_PHASE readback_after", flush=True)
+            after = verify(client, requests)
+            lab.check("same held Codex thread sees committed state without restart", held_read(requests) == after)
+            lab.check("fresh Codex app-server reads closed checkpoint and committed learning and closure receipts",
+                      after["session"]["records"][0]["status"] == "closed"
+                      and len(after["learning"]["records"]) == len(after["closure"]["records"]) == 1
+                      and after["learning"]["records"][0]["event_id"] == learning_id
+                      and after["closure"]["records"][0]["event_id"] == close_id
+                      and after["learning"]["records"] == [lab.get_receipt(learning_id, c.bearer)[1]]
+                      and after["closure"]["records"] == [lab.get_receipt(close_id, c.bearer)[1]]
+                      and after["session"]["revision"] > before["session"]["revision"]
+                      and after["item"]["revision"] == after["session"]["revision"]
+                      and committed_hash != before_hash
+                      and fixture.p05.history_hash() == committed_hash)
+            print("CONTROL_PHASE readback_retry", flush=True)
+            lab.check("native retry preserves same verified receipts and canonical history",
+                      fresh.resume_registered()["receipts"] == saved["receipts"]
+                      and NativeBridge(c.interaction(session), session).recover_closed()["receipts"] == saved["receipts"]
+                      and fixture.p05.history_hash() == committed_hash)
         print("CONTROL_PHASE readback_foreign", flush=True)
         foreign = fixture.Client(port, c.foreign).ready()
         isolated = verify(foreign, requests[1:4])
