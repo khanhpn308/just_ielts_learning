@@ -71,3 +71,18 @@ Hosted run [46390379609](https://github.com/khanhpn308/just_ielts_learning/actio
 ## Recovery control pilot follow-up
 
 Run [46391753396](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46391753396) on `603658fc2af795dedb7f3c1546eb6682d87350a5` failed before any R2 PASS marker (exit 1, 25 seconds, UNCLASSIFIED). R3 was not executed. The original control wrapper set umask 077 before creating a worktree, making checked-out source files 0600 rather than 0644 (reproduced independently with a scratch Git repository). The PostgreSQL lab bind-mounts a SQL initialization file that needs normal service readability. This is a plausible setup cause, not a captured runtime exception. Create the checkout with umask 022 under the private 0700 temporary parent; leave credential and log creation under umask 077. Check the init file mode and add allowlisted setup phases and fixed error categories to failure diagnostics. No learning-core or test acceptance changes. Hosted verification remains pending.
+
+
+## R3 mutation validation (review candidate)
+
+Paired recovery run [46392671158](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46392671158), commit `3c576cc3484b8a013182cfa8d2f68c048d1e84e0`, succeeded: R2 negative control 9 PASS markers / 39 seconds, R3 positive control 7 PASS markers / 19 seconds. This verifies paired controls, not single-guard mutations.
+
+The opt-in `r3-mutations` profile checks the unmodified R3 baseline and three independent temporary variants of `c71aed1ab9731ba5dbbce919eee270ea88bdbd38`. Each uses a distinct detached worktree, disposable synthetic lab and original P06.5 setup/cleanup. It never modifies a tracked migration in the primary checkout or a deployed database. Exact source anchors must occur once. No historical, scale or full replay rerun is included.
+
+| Mutation | Omitted predicate | Required observation |
+| --- | --- | --- |
+| M1 | Registration-time open activity predicate | Baseline rejects an exact authorization with current activity metadata and no grant/manifest persists; mutant registers it despite coordinated activity. |
+| M2 | Confirmation proposal-digest equality | Baseline rejects wrong digest without disposition; mutant records a deferral despite mismatch. |
+| M3 | Final SESSION_CLOSED revalidation conditional | Earlier execution guard should still reject the activity-first scenario; a separate valid closure must succeed. If confirmed, this is masked in the tested scenario, **not detected** and not proof of global equivalence. |
+
+M1 supplements existing challenge 11A/11C by isolating the registration path; M2 exercises the wrong-digest assertion of 11D; M3 uses the activity-first closure ordering of 11C with a clean closure control. Setup failure, syntax failure, unrelated exception or an unexpected state fails the profile. A successful profile only establishes these specified observations; M3 remains an explicit acceptance limitation pending review of reachability and alternative scenarios. No claim of completed mutation acceptance is made before hosted execution. Use a unique `ielts-ci/r3-mutations/<suffix>` tag on the exact reviewed CI checkpoint.
