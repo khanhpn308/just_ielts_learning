@@ -59,6 +59,26 @@ create table ielts_p065_private.stops (
   stopped_at timestamptz not null default clock_timestamp(),
   primary key (learner_id,installation_id,action_id)
 );
+-- Durable activity fence blocking pre-existing incomplete closure plans across restarts.
+create table ielts_p065_private.activity_fences (
+  learner_id uuid not null,
+  installation_id uuid not null,
+  session_id uuid not null,
+  manifest_id uuid not null,
+  action_id uuid not null,
+  kind text not null check (kind in (
+    'begin_reading','begin_recall','hinted_recall','present','activity','submit','introduce','encounter'
+  )),
+  fenced_at timestamptz not null default clock_timestamp(),
+  reconciled_at timestamptz,
+  reconciled_by uuid,
+  primary key (learner_id,manifest_id,action_id,kind),
+  foreign key (learner_id,manifest_id) references ielts_p065_private.manifests (learner_id,manifest_id),
+  foreign key (installation_id,learner_id,session_id)
+    references ielts_p063_private.contexts (installation_id,owner_id,session_id)
+);
+create index p065_open_activity_fences on ielts_p065_private.activity_fences
+  (learner_id,installation_id,session_id,manifest_id) where reconciled_at is null;
 
 grant select on ielts_p064_private.enrollments to ielts_p065_executor;
 create policy p065_enrollment on ielts_p064_private.enrollments for select to ielts_p065_executor
@@ -87,7 +107,7 @@ $$;
 do $$
 declare rel text;
 begin
-  foreach rel in array array['manifests','progress','observed','stops']
+  foreach rel in array array['manifests','progress','observed','stops','activity_fences']
   loop
     execute format('alter table ielts_p065_private.%I enable row level security', rel);
     execute format('alter table ielts_p065_private.%I force row level security', rel);
@@ -118,6 +138,7 @@ begin
 end
 $$;
 grant update (blocked_reason,reconciled_by) on ielts_p065_private.manifests to ielts_p065_executor;
+grant update (reconciled_at,reconciled_by) on ielts_p065_private.activity_fences to ielts_p065_executor;
 grant select on learner_private.policy_versions to ielts_p065_executor;
 grant update (revision) on learner_private.learner_profiles to ielts_p065_executor;
 grant update (status,current_item,attempted_scope,observed_outcomes,next_action,closed_at,duration_seconds,revision)
@@ -463,6 +484,7 @@ begin
   end if;
   if body - (case operation
       when 'authorize' then array['session_id','grant_id','action','confirmation','opening','manifest']
+      when 'activity' then array['session_id','id','kind']
       when 'observe' then array['session_id','id','observed_at','kind']
       when 'list' then array['session_id']
       when 'snapshot' then array['session_id']
@@ -491,6 +513,13 @@ begin
         select from jsonb_array_elements(ielts_p065_private.unresolved(owner,installation,session_id,'[]')) o
         where o->>'event_id' is null) then
       return '{"status":"PENDING","reason":"REQUIRED_EVIDENCE_PENDING","manifest":null}';
+    end if;
+    if response->>'status' = 'OK' and exists (
+        select from ielts_p065_private.activity_fences f
+        join ielts_p065_private.manifests m using (learner_id,manifest_id)
+        where (f.learner_id,f.installation_id,f.session_id) = (owner,installation,request_scope.session_id)
+          and m.blocked_reason is null and f.reconciled_at is null) then
+      return '{"status":"PENDING","reason":"ACTIVITY_RECONCILIATION_REQUIRED","manifest":null}';
     end if;
     return response;
   end if;
@@ -522,6 +551,39 @@ begin
       'version','p06-4-grant-v1');
   end if;
 
+  if operation = 'activity' then
+    if checkpoint->>'status' = 'closed' or body - array['session_id','id','kind'] <> '{}'::jsonb
+       or (checkpoint is null and not exists (select from ielts_p063_private.contexts c
+         where (c.owner_id,c.installation_id,c.session_id) = (owner,installation,request_scope.session_id)))
+       or (body->>'id')::uuid is null or body->>'kind' not in (
+         'begin_reading','begin_recall','hinted_recall','present','activity','submit','introduce','encounter'
+       ) then
+      raise insufficient_privilege;
+    end if;
+    if exists (
+      select from ielts_p065_private.activity_fences f
+      where (f.learner_id,f.installation_id,f.session_id,f.action_id) =
+        (owner,installation,request_scope.session_id,(body->>'id')::uuid)
+        and f.kind is distinct from body->>'kind'
+    ) then
+      raise insufficient_privilege;
+    end if;
+    insert into ielts_p065_private.activity_fences (
+      learner_id,installation_id,session_id,manifest_id,action_id,kind
+    )
+    select owner,installation,session_id,m.manifest_id,(body->>'id')::uuid,body->>'kind'
+    from ielts_p065_private.manifests m
+    join ielts_p064_private.grants g on (m.learner_id,m.manifest_id) = (g.learner_id,g.grant_id)
+    where (m.learner_id,m.session_id) = (owner,request_scope.session_id)
+      and g.scope->>'installation_id' = installation::text
+      and g.manifest->>'mode' = 'session_end'
+      and m.blocked_reason is null
+      and g.revoked_at is null
+      and (select count(*) from ielts_p065_private.progress p
+        where (p.learner_id,p.manifest_id) = (m.learner_id,m.manifest_id)) < jsonb_array_length(g.manifest->'batches')
+    on conflict do nothing;
+    return '{"status":"OK"}';
+  end if;
   if operation = 'observe' then
     if checkpoint->>'status' = 'closed' or body - array['session_id','id','observed_at','kind'] <> '{}'::jsonb
        or (body->>'observed_at')::timestamptz > clock_timestamp()
@@ -566,6 +628,10 @@ begin
           and (select count(*) from ielts_p065_private.progress p
             where (p.learner_id,p.manifest_id) = (m.learner_id,m.manifest_id)) < jsonb_array_length(g.manifest->'batches')
           and m.blocked_reason is null;
+        update ielts_p065_private.activity_fences f set reconciled_at = stopped_at,
+            reconciled_by = (body->>'action_id')::uuid
+          where (f.learner_id,f.installation_id,f.session_id) = (owner,installation,request_scope.session_id)
+            and f.reconciled_at is null;
       else
         select s.stopped_at into stopped_at from ielts_p065_private.stops s
         where (s.learner_id,s.installation_id,s.session_id,s.action_id) =
@@ -627,6 +693,11 @@ begin
            and a.record #>> '{observation,observed_at}' = grant_record.action->>'observed_at'))
        or (manifest->>'mode' = 'session_end' and (
          ielts_p065_private.unresolved(owner,installation,session_id,manifest->'required_event_ids') <> '[]'
+         or exists (
+           select from ielts_p065_private.activity_fences f
+           join ielts_p065_private.manifests m using (learner_id,manifest_id)
+           where (f.learner_id,f.installation_id,f.session_id) = (owner,installation,request_scope.session_id)
+             and m.blocked_reason is null and f.reconciled_at is null)
          or (manifest #>> '{unfinished,current_item}' is not null
            and coalesce(btrim(manifest #>> '{unfinished,next_action}'),'') = ''))) then
       return '{"status":"PENDING","code":"REQUIRED_EVIDENCE_OR_CHECKPOINT_PENDING"}';
@@ -696,6 +767,9 @@ begin
         where (g.learner_id,g.grant_id) = (owner,request_scope.manifest_id) and g.revoked_at is null;
       update ielts_p065_private.manifests m set blocked_reason = 'RECONCILED', reconciled_by = (body->>'action_id')::uuid
         where (m.learner_id,m.manifest_id) = (owner,request_scope.manifest_id) and m.reconciled_by is null;
+      update ielts_p065_private.activity_fences f set reconciled_at = clock_timestamp(),
+          reconciled_by = (body->>'action_id')::uuid
+        where (f.learner_id,f.manifest_id) = (owner,request_scope.manifest_id) and f.reconciled_at is null;
       progress_record.blocked_reason := 'RECONCILED';
     end if;
   end if;
@@ -765,9 +839,15 @@ begin
       update ielts_p065_private.manifests m set blocked_reason = reason
         where (m.learner_id,m.manifest_id) = (owner,request_scope.manifest_id);
     end if;
-    if reason is null and manifest->>'mode' = 'session_end' and
-       ielts_p065_private.unresolved(owner,installation,session_id,manifest->'required_event_ids') <> '[]' then
-      reason := 'REQUIRED_EVIDENCE_PENDING';
+    if reason is null and manifest->>'mode' = 'session_end' then
+      if ielts_p065_private.unresolved(owner,installation,session_id,manifest->'required_event_ids') <> '[]' then
+        reason := 'REQUIRED_EVIDENCE_PENDING';
+      elsif exists (
+        select from ielts_p065_private.activity_fences f
+        where (f.learner_id,f.manifest_id) = (owner,request_scope.manifest_id) and f.reconciled_at is null
+      ) then
+        reason := 'ACTIVITY_RECONCILIATION_REQUIRED';
+      end if;
     end if;
   end if;
   if operation <> 'execute' or reason is not null then
@@ -783,7 +863,10 @@ begin
       or checkpoint->>'status' not in ('active','paused') or checkpoint is null
       or event->'payload' is distinct from ielts_p065_private.checkpoint_fields(checkpoint)
       or ielts_p065_private.unresolved(owner,installation,session_id,
-         jsonb_build_array(event->>'event_id')) <> '[]') then
+         jsonb_build_array(event->>'event_id')) <> '[]'
+      or exists (
+        select from ielts_p065_private.activity_fences f
+        where (f.learner_id,f.manifest_id) = (owner,request_scope.manifest_id) and f.reconciled_at is null)) then
     return ielts_p065_private.report(owner,manifest,prefix,checkpoint,profile.revision,pending,'FINAL_CLOSURE_INCOMPLETE');
   end if;
   if profile.revision > 0 and not exists (

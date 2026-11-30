@@ -1,11 +1,15 @@
 """Private local submission workflow, called only by the authenticated learner channel."""
 from consent import SaveIngress, scope_for
 from evidence import Rejected
-from ingress import MAX_ACTIONS
+from feedback import normalize
+from ingress import MAX_ACTIONS, canonical_uuid
 
 COMMITTED = {"COMMITTED", "ALREADY_COMMITTED"}
 OBSERVED_KINDS = {"submit", "introduce", "encounter", "activity"}
+PRESENTATION_KINDS = {"begin_reading", "begin_recall", "hinted_recall", "present"}
+FENCED_KINDS = PRESENTATION_KINDS | OBSERVED_KINDS
 CLOCK_FIELDS = ("observed_at", "local_date", "timezone", "utc_offset_seconds")
+REJECTED_STATUSES = {"DENIED", "NOT_SAVED", "REJECTED"}
 
 
 class Submission:
@@ -98,13 +102,27 @@ class DurableIngress(SaveIngress):
             if action_id in self._capture_retries and kind not in OBSERVED_KINDS:
                 self._live()
                 raise Rejected("OBSERVATION_ALREADY_BOUND", "RECONCILE")
-            if kind not in OBSERVED_KINDS:
+            if kind not in FENCED_KINDS:
                 return super().learner_action(action_id, kind, **kwargs)
             replay = action_id in self._actions
             retry = None if replay else self._capture_retries.get(action_id)
             if not replay and retry is None and len(self._actions) + len(self._capture_retries) >= MAX_ACTIONS:
                 self._live()
                 raise Rejected("EVIDENCE_UNAVAILABLE", "PENDING")
+            if not replay:
+                self._live()
+                canonical_uuid(action_id)
+                if self._stopped:
+                    raise Rejected("INTERACTION_ENDED")
+                if self._pending_stop:
+                    return {"status": "END_WITHOUT_SAVE_PENDING"}
+                if not self._opened:
+                    raise Rejected("AUTH_CONTEXT_REQUIRED")
+                if retry is None:
+                    self._check_activity_preconditions(kind, kwargs)
+                    blocked = self._coordinate_activity(action_id, kind)
+                    if blocked is not None:
+                        return blocked
             snapshot = (
                 self._latest, self._answered, self._recall_exposed, self._presentation, self._intro,
             )
@@ -116,6 +134,10 @@ class DurableIngress(SaveIngress):
                 if self._actions[action_id][0] != retry[0]:
                     self._rollback_capture(action_id, snapshot)
                     raise Rejected("OBSERVATION_ALREADY_BOUND", "RECONCILE")
+                blocked = self._coordinate_activity(action_id, kind)
+                if blocked is not None:
+                    self._rollback_capture(action_id, snapshot)
+                    return blocked
                 saved_clock = retry[1]
                 for target in (
                     result["observation"],
@@ -134,7 +156,12 @@ class DurableIngress(SaveIngress):
                 persisted = self.submission.call("observe", payload)
             except (OSError, ValueError, RuntimeError):
                 persisted = {}
-            if persisted.get("status") != "OK":
+            status = persisted.get("status")
+            if status in REJECTED_STATUSES:
+                self._rollback_capture(action_id, snapshot)
+                self._capture_retries.pop(action_id, None)
+                raise Rejected(persisted.get("code", "OBSERVATION_REJECTED"), status)
+            if status != "OK":
                 request_hmac = self._rollback_capture(action_id, snapshot)
                 if retry is None:
                     self._capture_retries[action_id] = (
@@ -144,6 +171,35 @@ class DurableIngress(SaveIngress):
                 return {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
             self._capture_retries.pop(action_id, None)
             return result
+
+    def _check_activity_preconditions(self, kind, kwargs):
+        if kind in PRESENTATION_KINDS | {"activity"} and self._exercise is not None:
+            raise Rejected("EVIDENCE_BINDING_MISMATCH")
+        if kind == "submit":
+            text = kwargs.get("text", "")
+            if self._exercise is None or self._exercise_id != kwargs.get("exercise_id") or not isinstance(text, str):
+                raise Rejected("EVIDENCE_BINDING_MISMATCH")
+            if self._answered:
+                raise Rejected("OBSERVATION_ALREADY_BOUND", "RECONCILE")
+            if not normalize(text):
+                raise Rejected("OBSERVATION_REQUIRED")
+        if kind in {"introduce", "encounter"} and (
+            self._exercise is not None or self._presentation is None or kwargs.get("exercise_id") != self._presentation
+        ):
+            raise Rejected("EVIDENCE_BINDING_MISMATCH")
+
+    def _coordinate_activity(self, action_id, kind):
+        try:
+            fenced = self.submission.call("activity", {"session_id": self._session, "id": action_id, "kind": kind})
+        except (OSError, ValueError, RuntimeError):
+            fenced = {}
+        status = fenced.get("status")
+        if status == "OK":
+            return None
+        if status in REJECTED_STATUSES:
+            default_code = "SESSION_ALREADY_CLOSED" if status == "DENIED" else "ACTIVITY_REJECTED"
+            raise Rejected(fenced.get("code", default_code), status)
+        return {"status": "PENDING", "code": fenced.get("code", "ACTIVITY_NOT_DURABLE")}
 
     def _rollback_capture(self, action_id, snapshot):
         self._latest, self._answered, self._recall_exposed, self._presentation, self._intro = snapshot

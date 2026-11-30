@@ -97,6 +97,16 @@ begin
     then raise exception 'invalid operational receipt progress'; end if;
   end loop;
   if exists (
+    select from ielts_p065_private.activity_fences f
+    join ielts_p064_private.grants g on (g.learner_id,g.grant_id) = (f.learner_id,f.manifest_id)
+    join ielts_p065_private.manifests m on (m.learner_id,m.manifest_id) = (f.learner_id,f.manifest_id)
+    where g.manifest->>'mode' <> 'session_end'
+       or (f.reconciled_at is null and (
+         select count(*) from ielts_p065_private.progress p
+         where (p.learner_id,p.manifest_id) = (f.learner_id,f.manifest_id)
+       ) >= jsonb_array_length(g.manifest->'batches'))
+  ) then raise exception 'open activity fence on non-pending or completed closure manifest'; end if;
+  if exists (
     select from learner_private.learning_events e
     where e.consent_basis = 'standing' and not exists (
       select from ielts_p065_private.progress p

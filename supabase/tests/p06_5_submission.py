@@ -61,16 +61,16 @@ class Scenario:
         self.bearer, self.owner = lab.token_for("A")
         self.foreign, self.foreign_owner = lab.token_for("B")
         self.installation = uid()
-        self.teaching, self.practice, self.unresolved, self.large, self.bytewise, self.competition = [
-            uid() for _ in range(6)
+        self.teaching, self.practice, self.unresolved, self.large, self.bytewise, self.competition, self.fenced = [
+            uid() for _ in range(7)
         ]
-        for revision, session in enumerate((self.competition, self.unresolved)):
+        for revision, session in enumerate((self.competition, self.unresolved, self.fenced)):
             opened = synthetic_open(session, revision)
             lab.approve(self.owner, opened)
             lab.submit(opened, self.bearer, "COMMITTED")
         self.legacy_receipt = opened["events"][0]["event_id"]
         setup(self.owner, self.installation, (
-            self.teaching, self.practice, self.unresolved, self.large, self.bytewise, self.competition,
+            self.teaching, self.practice, self.unresolved, self.large, self.bytewise, self.competition, self.fenced,
         ))
         enroll(self.owner, self.installation)
         lab.sql(f"insert into ielts_p065_private.lab_owners values ('{self.owner}','{self.installation}')")
@@ -548,18 +548,111 @@ def byte_manifest(s):
               state["status"] == "CLOSED_VERIFIED" and sum(map(len, state["receipts"])) == 96)
 
 
+def activity_fence_recovery(s):
+    adapter = s.interaction(s.fenced)
+    ref, chunks = s.plan(adapter)
+
+    def fail_activity(scope, operation, body):
+        if operation == "activity":
+            raise OSError("activity coordination unavailable")
+        return execute(scope, operation, body)
+
+    adapter.submission = s.submission(transport=fail_activity)
+    fenced_fail = adapter.learner_action(uid(), "begin_reading")
+    lab.check("unavailable durable activity coordination fails closed before presenting work",
+              fenced_fail == {"status": "PENDING", "code": "ACTIVITY_NOT_DURABLE"}
+              and adapter._exercise is None)
+
+    adapter.submission = s.client
+    reading = adapter.learner_action(uid(), "begin_reading")
+
+    def fail_observe(scope, operation, body):
+        if operation == "observe":
+            raise OSError("capture failed before commit")
+        return execute(scope, operation, body)
+
+    adapter.submission = s.submission(transport=fail_observe)
+    obs_id = uid()
+    failed = adapter.learner_action(obs_id, "submit", text="Synthetic fence response.",
+                                    exercise_id=reading["exercise_id"])
+    lab.check("failed pre-commit observe after authorized manifest returns CAPTURE_NOT_DURABLE with zero observed rows",
+              failed == {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
+              and lab.sql(f"select count(*) from ielts_p065_private.observed where session_id='{s.fenced}'") == "0"
+              and lab.sql(f"select count(*) from ielts_p065_private.activity_fences where session_id='{s.fenced}' "
+                          "and reconciled_at is null") == "2")
+
+    # Restart the gateway immediately without retrying the failed observation.
+    restarted = s.submission()
+    blocked_exec = restarted.call("execute", chunk(ref, chunks, 0))
+    blocked_resume = restarted.resume(ref)
+    fresh = s.interaction(s.fenced)
+    replan_action = uid()
+    fresh.learner_action(replan_action, "message", text="End the session")
+    blocked_prepare = fresh.prepare_save(replan_action)
+    lab.check("restarted gateway blocks prior final close and replanning despite zero observed rows",
+              blocked_exec["status"] == "PENDING" and blocked_exec["code"] == "ACTIVITY_RECONCILIATION_REQUIRED"
+              and blocked_resume["status"] == "PENDING" and blocked_resume["code"] == "ACTIVITY_RECONCILIATION_REQUIRED"
+              and blocked_resume["checkpoint"]["status"] == "active"
+              and blocked_prepare["status"] == "PENDING"
+              and blocked_prepare["reason"] == "ACTIVITY_RECONCILIATION_REQUIRED"
+              and blocked_prepare["manifest"] is None
+              and lab.sql(f"select count(*) from learner_private.learning_events "
+                          f"where session_id='{s.fenced}' and event_type='SESSION_CLOSED'") == "0")
+
+    reconciled = s.client.call("reconcile", ref | {"action_id": uid()})
+    ref2, close_chunks = s.plan(fresh, replan_action)
+    assert len(close_chunks) == 1
+    closed = s.submission().resume(ref2)
+    lab.check("explicit reconciliation unblocks replanned closure while keeping prior suffix retired",
+              reconciled["status"] == "CONFLICT" and reconciled["code"] == "RECONCILED"
+              and closed["status"] == "CLOSED_VERIFIED"
+              and lab.sql(f"select count(*) from ielts_p065_private.activity_fences where session_id='{s.fenced}' "
+                          "and reconciled_at is null") == "0")
+
+    try:
+        fresh.learner_action(uid(), "begin_reading")
+    except Rejected as error:
+        lab.check("closed session rejects new learning activity before presentation",
+                  error.result["status"] == "DENIED" and fresh._exercise is None)
+    else:
+        raise AssertionError("new learning activity was accepted after session closure")
+
+    def deny_observe(scope, operation, body):
+        if operation == "observe":
+            return {"status": "DENIED", "code": "SESSION_ALREADY_CLOSED"}
+        return execute(scope, operation, body)
+
+    # Verify an authoritative DENIED response on observe rejects without caching a retry.
+    active = s.interaction(s.unresolved)
+    active_reading = active.learner_action(uid(), "begin_reading")
+    active.submission = s.submission(transport=deny_observe)
+    rejected_obs = uid()
+    try:
+        active.learner_action(rejected_obs, "submit", text="Denied observation.",
+                              exercise_id=active_reading["exercise_id"])
+    except Rejected as error:
+        lab.check("authoritative observe denial rejects without caching retry state",
+                  error.result == {"status": "DENIED", "code": "SESSION_ALREADY_CLOSED"}
+                  and rejected_obs not in active._capture_retries)
+    else:
+        raise AssertionError("denied observe response was not rejected")
+
+
 def main():
     scenario = Scenario()
     intro = mixed_and_recovery(scenario)
     faults_and_srs(scenario, intro)
     competing_and_stop(scenario)
     unsupported(scenario)
+    activity_fence_recovery(scenario)
     large_manifest(scenario, intro)
     byte_manifest(scenario)
     logs = subprocess.run(lab.compose + ["logs", "--no-color", "db", "auth", "rest"],
                           capture_output=True, text=True, check=True, timeout=10).stdout
     lab.check("service logs omit credentials, bearer tokens and private evidence canaries",
-              not any(value in logs for value in [*lab.sensitive, OPENING["next_action"], "Synthetic practice response."]))
+              not any(value in logs for value in [
+                  *lab.sensitive, OPENING["next_action"], "Synthetic practice response.", "Synthetic fence response.",
+              ]))
     print("METRIC private manifest and progress bytes " + lab.sql("""
       select sum(pg_column_size(g.manifest)), sum(pg_column_size(m))
       from ielts_p064_private.grants g join ielts_p065_private.manifests m

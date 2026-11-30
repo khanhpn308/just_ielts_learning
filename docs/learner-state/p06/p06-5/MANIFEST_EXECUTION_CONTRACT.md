@@ -4,6 +4,7 @@ P06.5 uses the existing [manifest and grant versions](../p06-4/schemas/v1/author
 
 | Private operation | Effect |
 | --- | --- |
+| `activity` | Establishes a durable fence on any outstanding `session_end` manifest before presenting or accepting new learning activity under the owner lock, and denies new learning activity once the session is closed. |
 | `observe` | Retains the action UUID, kind and original observed time for potentially required work in the exact study session. Repeating the same observation metadata is idempotent. |
 | `snapshot` | Verifies the private preparation snapshot against durable unsupported work. |
 | `authorize` | Issues and registers the exact confirmed grant in one transaction. The trusted adapter uses the existing grant UUID derivation. |
