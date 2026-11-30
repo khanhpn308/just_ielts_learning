@@ -31,6 +31,12 @@ begin
  or not exists(select from pg_proc where oid='ielts_p063_private.context_v1(uuid,uuid,uuid,uuid,bigint)'::regprocedure and md5(prosrc)='615b47c7b7db5ba58aa647edc0609061' and pg_get_userbyid(proowner)='ielts_p063_authority' and prosecdef)
  or not exists(select from pg_proc where oid='ielts_p064_private.request_v1(jsonb,text,jsonb)'::regprocedure and md5(prosrc)='4a5fe21b12cdbcb5837e0461c1dcb5b3' and pg_get_userbyid(proowner)='ielts_p064_authority' and prosecdef)
  or not exists(select from pg_proc where oid='ielts_p065_private.request_v1(jsonb,text,jsonb)'::regprocedure and md5(prosrc)='19cadf3234b28066ccbb422fb62eb93c' and pg_get_userbyid(proowner)='ielts_p065_executor' and prosecdef)
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p063_authority'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p063_authority'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p064_authority'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p064_authority'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p065_executor'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p065_executor'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
  then raise exception 'R04_AUTH_OVERLAY_PRECONDITION'; end if;
 end $$;
 create schema ielts_r04_private;
@@ -136,13 +142,16 @@ begin
       or has_function_privilege(a.role_name,'ielts_r04_private.live_password_session(uuid,uuid,uuid)','EXECUTE'))
  or not exists(select from pg_proc where oid='ielts_p063_private.context_v1(uuid,uuid,uuid,uuid,bigint)'::regprocedure and pg_get_userbyid(proowner)='ielts_p063_authority' and prosecdef and position('ielts_r04_private.live_password_session(' in prosrc)>0 and position('auth.sessions' in prosrc)=0)
  or not has_function_privilege('ielts_p063_authority','ielts_r04_private.live_password_session(uuid,uuid,uuid)','EXECUTE')
- or pg_has_role('postgres','ielts_p063_authority','MEMBER')
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p063_authority'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p063_authority'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
  or not exists(select from pg_proc where oid='ielts_p064_private.request_v1(jsonb,text,jsonb)'::regprocedure and pg_get_userbyid(proowner)='ielts_p064_authority' and prosecdef and position('ielts_r04_private.live_password_session(' in prosrc)>0 and position('auth.sessions' in prosrc)=0)
  or not has_function_privilege('ielts_p064_authority','ielts_r04_private.live_password_session(uuid,uuid,uuid)','EXECUTE')
- or pg_has_role('postgres','ielts_p064_authority','MEMBER')
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p064_authority'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p064_authority'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
  or not exists(select from pg_proc where oid='ielts_p065_private.request_v1(jsonb,text,jsonb)'::regprocedure and pg_get_userbyid(proowner)='ielts_p065_executor' and prosecdef and position('ielts_r04_private.live_password_session(' in prosrc)>0 and position('auth.sessions' in prosrc)=0)
  or not has_function_privilege('ielts_p065_executor','ielts_r04_private.live_password_session(uuid,uuid,uuid)','EXECUTE')
- or pg_has_role('postgres','ielts_p065_executor','MEMBER')
+ or (select count(*) from pg_auth_members where member='postgres'::regrole and roleid='ielts_p065_executor'::regrole)<>1
+ or not exists(select from pg_auth_members where member='postgres'::regrole and roleid='ielts_p065_executor'::regrole and grantor='supabase_admin'::regrole and admin_option and not inherit_option and not set_option)
  then raise exception 'R04_AUTH_OVERLAY_POSTCONDITION'; end if;
 end $$;
 -- R04 operator-only read-only catalog gate, after inert P06 baseline.
