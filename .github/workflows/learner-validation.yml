@@ -3,6 +3,8 @@ name: Learner-state validation
 # Explicit opt-in only. Ordinary development pushes never start a runner.
 on:
   push:
+    branches:
+      - 'ci/dispatch/*/*'
     tags:
       - 'ielts-ci/**'
   workflow_dispatch:
@@ -32,6 +34,8 @@ concurrency:
 
 jobs:
   validate:
+    # Dispatch branches are single-use: updates/deletions do not execute tests.
+    if: github.event_name != 'push' || github.ref_type == 'tag' || (github.ref_type == 'branch' && github.event.created == true && github.event.deleted == false)
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -50,7 +54,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+          if [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_TYPE" == branch ]]; then
+            if [[ "$GITHUB_REF_NAME" =~ ^ci/dispatch/([a-z0-9-]+)/([0-9a-f]{40})$ ]]; then
+              profile="${BASH_REMATCH[1]}"
+              [[ "${BASH_REMATCH[2]}" == "$GITHUB_SHA" ]]
+              [[ "$(git rev-parse HEAD)" == "$GITHUB_SHA" ]]
+            else
+              echo "Invalid dispatch branch name" >&2; exit 2
+            fi
+          elif [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF_TYPE" == tag ]]; then
             case "$GITHUB_REF_NAME" in
               ielts-ci/quick/*) profile=quick ;;
               ielts-ci/p065/*) profile=p065 ;;
@@ -63,8 +75,10 @@ jobs:
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
-          else
+          elif [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
             profile="$REQUESTED_PROFILE"
+          else
+            exit 2
           fi
           case "$profile" in
             quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|scale) ;;
