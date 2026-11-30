@@ -1,0 +1,34 @@
+# R03 — hosted learner-state integration
+
+## R03.1: inert baseline installed (owner-approved pilot only)
+
+Source checkpoint: 7c4a35f83c5f5035e5a58827b5bdb6a538d307c3. On 2026-11-30 the connected Supabase management tool verified the isolated Free Singapore project just-ielts-pilot (PostgreSQL 17.12), no Auth users, application schemas or roles, and no migration history. The operator applied the six canonical migrations, unmodified and in repository order, with empty-pilot and inert-state guard assertions in a single managed migration:
+
+- 20261129023954_p01_learner_state.sql
+- 20261129023956_p01_learner_access.sql
+- 20261129032900_p02_restricted_runtime.sql
+- 20261129092921_p03_progress_engine.sql
+- 20261129111842_p04_srs.sql
+- 20261129131702_p05_retrieval.sql
+
+Hosted management migration version 20261130160342 / r03_p01_p05_inert_baseline. The canonical repository migration files were not edited. Do not run supabase db push or repair migration history blindly: the hosted aggregate migration history must be reconciled with the individual source versions before later CLI deployment. No P06 migrations applied.
+
+Verified via separate SQL queries: 19 canonical tables, 18/18 owner tables have enabled and forced RLS (policy_versions is global policy metadata); 0 Auth users, profiles, events, P05 installations and read permits; authenticated cannot execute retrieve_v1 or submit_learning_events. All four IELTS roles are NOLOGIN and NOBYPASSRLS. No actual learner data, privileged app key or remote learner operation enabled. The other Supabase project was not changed.
+
+## R03.2: hosted identity and authorization gate BLOCKED
+
+The existing P05 contract requires a real Supabase password session (issuer, audience, role, sub, expiry, session_id, active auth.sessions row, and no OAuth client_id), as well as operator read permission and owner RLS. The independent issuer's ChatGPT opaque access token is not a Supabase JWT. Do not forward it to Supabase, mint an impersonation token or use service_role/admin credentials in the tutor.
+
+Managed hosted Auth differs from the local test stack: schema auth is owned by supabase_admin; postgres lacks auth schema USAGE WITH GRANT OPTION and auth.uid EXECUTE WITH GRANT OPTION, is not a supabase_auth_admin member, and auth.sessions has RLS. All four application roles currently lack auth schema USAGE and session-id SELECT, despite auth.uid EXECUTE being available. P01's original grant did not create effective auth schema usage. Do not apply the local-only auth-grants, enable-lab or auth-lab scripts on hosted Supabase, relax RLS, elevate the runtime role, or replace authorized_owner with a privileged shortcut. Do not expose API schemas or set installation/permit rows yet.
+
+Supabase documentation now describes [Custom OIDC third-party integration](https://supabase.com/docs/guides/auth/third-party/custom-oidc), requiring HTTPS discovery, asymmetric JWTs, kid and role claim. This is an alternative to assess, not a fix already deployed: current issuer emits opaque MCP tokens, uses ephemeral keys, has a temporary URL, and the existing P05 session check and auth.users foreign key still need an explicit hosted identity/delegation design. Never grant the current temporary issuer arbitrary DB trust or accept a token for the wrong resource.
+
+Security advisor returned two warnings on public.rls_auto_enable() (anon/authenticated EXECUTE). Catalog inspection confirms its return type is event_trigger and it backs one event trigger; it was not created by the learner migrations. Do not assume an exploitable RPC or silently modify platform auto-RLS configuration. Review separately before release: https://supabase.com/docs/guides/database/database-linter?lint=0028_anon_security_definer_function_executable and https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable.
+
+## Next executable step (no real data)
+
+- In the isolated pilot project Authentication > Users, create one confirmed synthetic password user through the supported Auth UI, not a direct INSERT into auth.users. Do not reuse the previous OAuth pilot password or real email/password; use a reserved example address. Record only its non-secret UUID.
+- Operator-only `auth_probe.py` may verify an actual password login and exact UUID against the online Auth user endpoint, inspect required JWT contract claims and attempt local logout. Use a publishable key only, never service-role or admin credentials. It does not prove live-session revocation or enable P05. Runtime pending. No secrets are printed or written. `hosted-preflight.sql` checks effective grants and inert baseline.
+- Design and validate a supported hosted delegation boundary that retains actual identity, owner isolation, revocation and separate resource binding. Keep read/write fail-closed until that boundary passes; only then activate P05 read permits for this single synthetic owner and run actual ChatGPT get_progress_summary. P06 write activation and cross-project tests remain separate.
+
+No additional paid services were created. Do not confuse the Supabase management connector with learner authorization. R03.1 PASS (schema deployment only); R03.2 BLOCKED (hosted role/delegation), R03 full E2E pending.
