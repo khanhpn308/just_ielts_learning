@@ -1,5 +1,8 @@
 """Offline bridge tests using a deliberately simple private fake."""
 import unittest
+import json
+
+from native_review import render_review
 
 from bridge import MAX_PRIVATE_BYTES, NativeBridge
 
@@ -33,6 +36,29 @@ class Fake:
     def resume(self, reference):
         self.calls.append(("resume", reference))
         return {"status": "CLOSED_VERIFIED"}
+
+    def call(self, operation, body):
+        self.calls.append(("list", body))
+        return {"status": "OK", "session_id": "session", "manifests": [
+            {"manifest_id": "m", "manifest_digest": "digest"}]}
+
+    def read(self, reference):
+        self.calls.append(("read", reference))
+        return {"status": "PENDING", "code": "NEXT_CHUNK_REQUIRED",
+                "session_id": "session", "receipts": []}
+
+    def prepare_manifest_reconciliation(self, reference, action_id):
+        return {"status": "CONFIRMATION_REQUIRED", "proposal": {"session_id": "session"},
+                "proposal_digest": "review"}
+
+    def prepare_activity_reconciliation(self, *args, **kwargs):
+        return self.prepare_manifest_reconciliation(None, None)
+
+    def confirm_manifest_reconciliation(self, *args, **kwargs):
+        self.calls.append("reconciled")
+        return {"status": "OK"}
+
+    confirm_activity_reconciliation = confirm_manifest_reconciliation
 
     def recover_closed(self, session):
         self.calls.append(("recover", session))
@@ -99,6 +125,49 @@ class BridgeTests(unittest.TestCase):
         self.assertEqual(self.native.resume_registered()["code"], "EXACT_REFERENCE_REQUIRED")
         self.assertEqual(self.native.recover_closed()["status"], "CLOSED_VERIFIED")
         self.assertEqual(self.fake.calls, [("recover", "session")])
+
+
+    def test_settings_invalidate_preview(self):
+        self.native = NativeBridge(self.fake, "session", settings=self.fake)
+        self.native.prepare_save("a")
+        self.native.settings_action("state")
+        self.assertEqual(self.native.confirm_save("c", "digest", approved=True)["status"], "REJECTED")
+        self.assertNotIn("confirm", self.fake.calls)
+
+    def test_selection_is_read_only_and_exact(self):
+        wrong = self.native.select_registered("m", "wrong")
+        self.assertEqual(wrong["code"], "EXACT_REFERENCE_REQUIRED")
+        self.assertEqual(self.native.resume_registered()["code"], "EXACT_REFERENCE_REQUIRED")
+        good = self.native.select_registered("m", "digest")
+        self.assertEqual(good["code"], "NEXT_CHUNK_REQUIRED")
+        self.assertNotIn("resume", [c[0] for c in self.fake.calls if isinstance(c, tuple)])
+        self.assertEqual(self.native.resume_registered()["status"], "CLOSED_VERIFIED")
+
+    def test_reconciliation_kind_is_bound_and_one_shot(self):
+        self.native.select_registered("m", "digest")
+        self.native.prepare_manifest_reconciliation("a")
+        wrong = self.native.confirm_reconciliation("activity", "c", "review", approved=True)
+        self.assertEqual(wrong["status"], "REJECTED")
+        self.assertNotIn("reconciled", self.fake.calls)
+        self.native.prepare_manifest_reconciliation("a")
+        right = self.native.confirm_reconciliation("manifest", "c", "review", approved=True)
+        self.assertEqual(right["status"], "OK")
+        self.assertEqual(self.native.confirm_reconciliation("manifest", "c", "review", approved=True)["status"], "REJECTED")
+        self.assertEqual(self.native.resume_registered()["code"], "EXACT_REFERENCE_REQUIRED")
+
+    def test_save_and_reconciliation_preview_are_not_interchangeable(self):
+        self.native.prepare_save("a")
+        self.native.prepare_activity_reconciliation("b", "defer", "reason")
+        self.assertEqual(self.native.confirm_save("c", "digest", approved=True)["status"], "REJECTED")
+        self.assertNotIn("confirm", self.fake.calls)
+
+    def test_private_review_is_exact_inert_and_bounded(self):
+        preview = {"proposal": {"x": "\x1b[2J"}, "proposal_digest": "review"}
+        rendered = render_review(preview)
+        self.assertEqual(json.loads(rendered), preview)
+        self.assertNotIn("\x1b", rendered)
+        self.assertIsNone(render_review({"proposal": {"x": "x" * MAX_PRIVATE_BYTES}, "proposal_digest": "review"}))
+        self.assertIsNone(render_review({"proposal_digest": "review"}))
 
 
 if __name__ == "__main__":

@@ -9,3 +9,12 @@ EXECUTE: Run p066-bridge in CI: offline unit tests and a disposable real P06.5 l
 LIMIT: P06.6B is an initial local reference slice, not complete platform integration. The private native UI, qualified settings and reconciliation UI, recovery of pending manifests, actual client cache/trace boundaries and native provenance require subsequent work. Python callback/object separation alone is not a security boundary. No model receives a native object. All real client operations stay blocked per P06.6A. Test results pending until hosted CI verification.
 
 OUTPUT: Record exact tested SHA and bounded summary, then complete remaining bridge requirements before P06.6C qualification.
+
+
+## Initial CI result — verified
+
+Run [46413161845](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46413161845), SHA `4ef14a981abd72f0acbcbeb9481b8d4e2f5269c0`, job 141829020920, artifact metadata 15376206595, passed: p066-bridge-unit exit 0 / 9 unittest cases; p066-bridge-runtime exit 0 / 10 PASS markers / 84 seconds. profile_result=PASS. Artifact contents not independently downloaded. Initial slice only.
+
+## Extended reference bridge (pending CI)
+
+Add native-only settings delegation, exact manifest selection from authoritative list with separate read and resume, qualified manifest and activity reconciliation, and an inert complete JSON preview renderer. The native caller owns explicit approval, actual display and trusted ingress; no model tool exposes these operations. A new native action or settings operation invalidates outstanding bridge preview; cross-kind confirmation is refused. Recovery uses exact current list membership, never guessed IDs or silently selected latest plans. An incomplete list remains explicitly marked; no completeness claim. The preview renderer is bounded, preserves all fields and escapes control characters; it is not a tested actual platform UI. Current tests include read-only selection after restart, explicit resume, qualified reconciliation and settings. The backend, previous migrations and corpus remain unchanged. Actual client UI and provenance, protected cache/trace boundaries and cross-client evidence remain open. Do not mark P06.6B fully accepted solely on these tests.

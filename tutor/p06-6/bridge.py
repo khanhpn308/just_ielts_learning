@@ -35,8 +35,9 @@ class NativeBridge:
     This class is not an authentication or authorization implementation.
     """
 
-    def __init__(self, ingress, session):
+    def __init__(self, ingress, session, *, settings=None):
         self._ingress = ingress
+        self._settings = settings
         self._session = session
         self._lock = RLock()
         self._preview = None
@@ -77,13 +78,13 @@ class NativeBridge:
             if (result.get("session_id") == self._session
                     and isinstance(result.get("manifest"), dict)
                     and isinstance(result.get("proposal_digest"), str)):
-                self._preview = result["proposal_digest"]
+                self._preview = ("save", result["proposal_digest"])
             return result
 
     def confirm_save(self, confirmation_id, displayed_digest, *, approved):
         with self._lock:
             expected, self._preview = self._preview, None
-            if approved is not True or expected is None or displayed_digest != expected:
+            if approved is not True or expected != ("save", displayed_digest):
                 return {"status": "REJECTED", "code": "CONFIRMATION_REQUIRED_OR_MISMATCH"}
             result = self._private(self._ingress.confirm, confirmation_id, displayed_digest, approved=True)
             if result.get("status") == "REGISTERED":
@@ -97,6 +98,7 @@ class NativeBridge:
 
     def resume_registered(self):
         with self._lock:
+            self._preview = None
             if self._reference is None:
                 return {"status": "PENDING", "code": "EXACT_REFERENCE_REQUIRED"}
             return self._private(self._ingress.submission.resume, dict(self._reference))
@@ -104,6 +106,84 @@ class NativeBridge:
     def recover_closed(self):
         with self._lock:
             return self._private(self._ingress.submission.recover_closed, self._session)
+
+    def settings_action(self, operation, action_id=None):
+        """Native settings only; the existing Settings object owns authorization."""
+        with self._lock:
+            self._preview = None
+            if self._settings is None or operation not in ("state", "enable", "disable"):
+                return {"status": "PENDING", "code": "SETTINGS_UNAVAILABLE"}
+            return self._private(self._settings.learner_action, operation, action_id)
+
+    def list_registered(self):
+        """Private bounded read, never an implicit selection or execution."""
+        with self._lock:
+            result = self._private(self._ingress.submission.call, "list",
+                                   {"session_id": self._session})
+            if result.get("status") != "OK":
+                return result
+            if (result.get("session_id") != self._session
+                    or not isinstance(result.get("manifests"), list)
+                    or len(result["manifests"]) > 21):
+                return dict(UNAVAILABLE)
+            return result
+
+    def select_registered(self, manifest_id, manifest_digest):
+        """Select an exact listed reference and read it; do not execute here."""
+        with self._lock:
+            self._preview = self._reference = None
+            result = self.list_registered()
+            if result.get("status") != "OK":
+                return result
+            matches = [row for row in result["manifests"] if isinstance(row, dict)
+                       and isinstance(manifest_id, str) and isinstance(manifest_digest, str)
+                       and row.get("manifest_id") == manifest_id
+                       and row.get("manifest_digest") == manifest_digest]
+            if len(matches) != 1:
+                return {"status": "PENDING", "code": "EXACT_REFERENCE_REQUIRED"}
+            reference = {"session_id": self._session, "manifest_id": manifest_id,
+                         "manifest_digest": manifest_digest}
+            state = self._private(self._ingress.submission.read, reference)
+            if state.get("session_id") == self._session and isinstance(state.get("receipts"), list):
+                self._reference = reference
+            return state
+
+    def prepare_manifest_reconciliation(self, action_id):
+        with self._lock:
+            self._preview = None
+            if self._reference is None:
+                return {"status": "PENDING", "code": "EXACT_REFERENCE_REQUIRED"}
+            result = self._private(self._ingress.prepare_manifest_reconciliation,
+                                   dict(self._reference), action_id)
+            return self._retain_review("manifest", result)
+
+    def prepare_activity_reconciliation(self, action_id, disposition, reason, *, activity_ids=None):
+        with self._lock:
+            self._preview = None
+            result = self._private(self._ingress.prepare_activity_reconciliation,
+                                   action_id, disposition, reason, activity_ids=activity_ids)
+            return self._retain_review("activity", result)
+
+    def _retain_review(self, kind, result):
+        proposal = result.get("proposal")
+        if (result.get("status") == "CONFIRMATION_REQUIRED" and isinstance(proposal, dict)
+                and proposal.get("session_id") == self._session
+                and isinstance(result.get("proposal_digest"), str)):
+            self._preview = (kind, result["proposal_digest"])
+        return result
+
+    def confirm_reconciliation(self, kind, confirmation_id, displayed_digest, *, approved):
+        with self._lock:
+            expected, self._preview = self._preview, None
+            if (kind not in ("manifest", "activity") or approved is not True
+                    or expected != (kind, displayed_digest)):
+                return {"status": "REJECTED", "code": "CONFIRMATION_REQUIRED_OR_MISMATCH"}
+            confirm = (self._ingress.confirm_manifest_reconciliation if kind == "manifest"
+                       else self._ingress.confirm_activity_reconciliation)
+            result = self._private(confirm, confirmation_id, displayed_digest, approved=True)
+            # After any decision, obtain a fresh selection before another execution.
+            self._reference = None
+            return result
 
     def model_callback(self):
         """Register only this callback. Never expose private preview or raw route."""

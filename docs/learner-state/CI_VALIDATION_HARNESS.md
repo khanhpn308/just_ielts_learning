@@ -181,3 +181,13 @@ Both summaries end in profile_result=PASS. The release runner executes the teste
 ## P06.6A verified result
 
 Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46412325328), exact SHA `b4610bd0a47d11c704ecdb665a5c78049fbce8a3`, job 141826120995, artifact 15375730911, completed successfully. The bounded job log summary reports p066-capability-preflight exit 0, 2 PASS markers, 9 unittest cases, 1 second; profile_result=PASS. Verified artifact metadata, not downloaded contents. Protected baseline comparison passed. This completes P06.6A offline only; all actual live operations remain blocked until per-client qualification. No platform was connected and no learner data or backend changes occurred.
+
+
+
+## Initial CI result — verified
+
+Run [46413161845](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46413161845), SHA `4ef14a981abd72f0acbcbeb9481b8d4e2f5269c0`, job 141829020920, artifact metadata 15376206595, passed: p066-bridge-unit exit 0 / 9 unittest cases; p066-bridge-runtime exit 0 / 10 PASS markers / 84 seconds. profile_result=PASS. Artifact contents not independently downloaded. Initial slice only.
+
+## Extended reference bridge (pending CI)
+
+Add native-only settings delegation, exact manifest selection from authoritative list with separate read and resume, qualified manifest and activity reconciliation, and an inert complete JSON preview renderer. The native caller owns explicit approval, actual display and trusted ingress; no model tool exposes these operations. A new native action or settings operation invalidates outstanding bridge preview; cross-kind confirmation is refused. Recovery uses exact current list membership, never guessed IDs or silently selected latest plans. An incomplete list remains explicitly marked; no completeness claim. The preview renderer is bounded, preserves all fields and escapes control characters; it is not a tested actual platform UI. Current tests include read-only selection after restart, explicit resume, qualified reconciliation and settings. The backend, previous migrations and corpus remain unchanged. Actual client UI and provenance, protected cache/trace boundaries and cross-client evidence remain open. Do not mark P06.6B fully accepted solely on these tests.
