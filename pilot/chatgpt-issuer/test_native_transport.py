@@ -1,0 +1,118 @@
+"""Offline transport contract; fake driver, no database or user credentials."""
+import tempfile
+import unittest
+from pathlib import Path
+from native_auth import Denied, OWNER
+from native_transport import NativeTransport, RestrictedConnection, HOST, INGRESS, SAVE, ROLE_CHECK
+
+INSTALL = "11111111-1111-4111-8111-111111111111"
+AUTH = "22222222-2222-4222-8222-222222222222"
+SESSION = "33333333-3333-4333-8333-333333333333"
+EXP = 9999999999
+
+class Identity:
+    live = True
+    def verify(self, bearer):
+        if not self.live or bearer != "bound":
+            raise Denied("TOKEN_NOT_BOUND")
+        return OWNER, AUTH, EXP
+
+class Driver:
+    def __init__(self):
+        self.calls = []
+        self.role = None
+        self.wrong = False
+        self.fail = False
+    def __call__(self, **kwargs):
+        self.calls.append(("connect", kwargs))
+        self.role = kwargs["user"]
+        return self
+    def __enter__(self): return self
+    def __exit__(self, *args): return False
+    def cursor(self): return self
+    def execute(self, query, params):
+        self.calls.append((query, params))
+        self.query = query
+        if self.fail and query != ROLE_CHECK:
+            raise RuntimeError("secret diagnostic")
+    def fetchone(self):
+        if self.query == ROLE_CHECK:
+            return (self.role, self.role, not self.wrong, True, False, True, True, True, True, True)
+        return ("Asia/Ho_Chi_Minh",) if "context_v1" in self.query else ({"status": "OK"},)
+
+class Contract(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.cert = Path(self.temp.name) / "ca"
+        self.cert.write_text("fake CA path fixture")
+        self.identity, self.driver = Identity(), Driver()
+        self.ingress = RestrictedConnection(INGRESS, "ingress-fixture", self.cert, connect=self.driver)
+        self.save = RestrictedConnection(SAVE, "save-fixture", self.cert, connect=self.driver)
+        self.transport = NativeTransport(session=self.identity, bearer="bound", installation=INSTALL,
+                                         resource="urn:pilot", client="native", ingress=self.ingress, save=self.save)
+        self.scope = dict(installation_id=INSTALL, owner_id=OWNER, auth_session_id=AUTH,
+                          jwt_expiry=EXP, resource="urn:pilot", client="native")
+        self.params = (INSTALL, OWNER, SESSION, AUTH, EXP)
+
+    def test_tls_and_ingress(self):
+        self.assertEqual(self.transport.authority("context_v1", self.params), "Asia/Ho_Chi_Minh")
+        opts = self.driver.calls[0][1]
+        self.assertEqual((opts["host"], opts["port"], opts["sslmode"], opts["user"]),
+                         (HOST, 5432, "verify-full", INGRESS))
+        self.assertEqual(opts["sslrootcert"], str(self.cert.resolve()))
+        self.assertEqual(self.driver.calls[-1][1], self.params)
+
+    def test_save_and_parameter_binding(self):
+        self.assertEqual(self.transport.durable(self.scope, "read", {"note": "'; select 1"}), {"status": "OK"})
+        self.assertEqual(self.driver.calls[0][1]["user"], SAVE)
+        query, params = self.driver.calls[-1]
+        self.assertNotIn("select 1", query)
+        self.assertIn("select 1", params[2])
+
+    def test_consent(self):
+        self.assertEqual(self.transport.consent(self.scope, "snapshot", {}), {"status": "OK"})
+        self.assertIn("p064_private", self.driver.calls[-1][0])
+
+    def test_wrong_scope_and_operation(self):
+        for scope, op in ((self.scope | {"owner_id": SESSION}, "read"),
+                          (self.scope | {"client": "other"}, "read"), (self.scope, "enable")):
+            with self.assertRaises(Denied):
+                self.transport.durable(scope, op, {})
+        with self.assertRaises(Denied):
+            self.transport.authority("arbitrary_sql", self.params)
+        with self.assertRaises(Denied):
+            self.transport.authority("context_v1", (INSTALL, SESSION, SESSION, AUTH, EXP))
+        self.assertEqual(self.driver.calls, [])
+
+    def test_revocation(self):
+        self.identity.live = False
+        with self.assertRaises(Denied):
+            self.transport.durable(self.scope, "read", {})
+        self.assertEqual(self.driver.calls, [])
+
+    def test_role_mismatch(self):
+        self.driver.wrong = True
+        with self.assertRaisesRegex(Denied, "NATIVE_DB_ROLE_MISMATCH"):
+            self.transport.authority("context_v1", self.params)
+        self.assertEqual(len(self.driver.calls), 2)
+
+    def test_unknown_outcome_sanitized(self):
+        self.driver.fail = True
+        with self.assertRaisesRegex(OSError, "^NATIVE_DB_UNAVAILABLE_OR_OUTCOME_UNKNOWN$"):
+            self.transport.durable(self.scope, "execute", {})
+
+    def test_no_admin_or_same_password(self):
+        with self.assertRaises(Denied):
+            RestrictedConnection("postgres", "fixture", self.cert, connect=self.driver)
+        duplicate = RestrictedConnection(SAVE, "ingress-fixture", self.cert, connect=self.driver)
+        with self.assertRaises(Denied):
+            NativeTransport(session=self.identity, bearer="bound", installation=INSTALL,
+                            resource="urn:pilot", client="native", ingress=self.ingress, save=duplicate)
+
+    def test_missing_ca(self):
+        with self.assertRaises(Denied):
+            RestrictedConnection(INGRESS, "fixture", self.cert.with_name("missing"), connect=self.driver)
+
+if __name__ == "__main__":
+    unittest.main()

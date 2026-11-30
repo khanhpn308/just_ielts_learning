@@ -32,8 +32,9 @@ def clock(zone):
                             zone.key, int(local.utcoffset().total_seconds())), strict=True))
 
 
-def scope_for(installation, resource, client, bearer):
-    owner, auth_session, expiry = native_session(bearer)
+def scope_for(installation, resource, client, bearer, *, session_verifier=None):
+    verifier = native_session if session_verifier is None else session_verifier
+    owner, auth_session, expiry = verifier(bearer)
     return {"installation_id": canonical_uuid(installation), "resource": resource, "client": client,
             "owner_id": canonical_uuid(owner), "auth_session_id": canonical_uuid(auth_session),
             "jwt_expiry": expiry}
@@ -89,8 +90,9 @@ class SaveIngress(Ingress):
     """One isolated native interaction. Confirmation matches the exact private material shown to the learner."""
 
     def __init__(self, installation, session, bearer, authority, catalog, reader, corpus, *,
-                 resource, client, request, opening_checkpoint, receipts=None):
-        super().__init__(installation, session, bearer, authority, catalog, reader, corpus)
+                 resource, client, request, opening_checkpoint, receipts=None, session_verifier=None):
+        super().__init__(installation, session, bearer, authority, catalog, reader, corpus,
+                         session_verifier=session_verifier)
         self._context = (installation, resource, client, bearer)
         self._request = request
         self._opening_checkpoint = json.loads(json.dumps(opening_checkpoint))
@@ -165,7 +167,7 @@ class SaveIngress(Ingress):
         self._preview = None
         self._latest = None
         body = {"session_id": self._session, "action": action_context}
-        stored = self._request(scope_for(*self._context), "stop", body)
+        stored = self._request(scope_for(*self._context, session_verifier=self._session_verifier), "stop", body)
         if stored["status"] != "OK":
             return {"status": "STOPPED_LOCALLY", "authoritative_state": "UNAVAILABLE"}
         disposition = "NO_LOCAL_SUBMISSION_IN_FLIGHT"
@@ -175,7 +177,7 @@ class SaveIngress(Ingress):
             except (OSError, ValueError):
                 disposition = "UNKNOWN"
             if disposition != "UNKNOWN":
-                refreshed = self._request(scope_for(*self._context), "snapshot", {"session_id": self._session})
+                refreshed = self._request(scope_for(*self._context, session_verifier=self._session_verifier), "snapshot", {"session_id": self._session})
                 if refreshed["status"] == "OK":
                     stored = refreshed
                 else:
@@ -194,7 +196,7 @@ class SaveIngress(Ingress):
             if self._exercise is not None:
                 return {"status": "PENDING", "code": "ASSESSMENT_CONTEXT_ACTIVE"}
             zone = self._live()
-            scope = scope_for(*self._context)
+            scope = scope_for(*self._context, session_verifier=self._session_verifier)
             native = self._save_actions.get(action_id)
             if automatic:
                 # A native observer may ask for standing-consent evaluation after a captured outcome.
@@ -240,7 +242,7 @@ class SaveIngress(Ingress):
             self._live()
             scope, native, manifest = self._preview
             self._preview = None
-            if scope_for(*self._context) != scope or digest(manifest) != displayed_digest:
+            if scope_for(*self._context, session_verifier=self._session_verifier) != scope or digest(manifest) != displayed_digest:
                 return {"status": "REJECTED", "code": "CONFIRMATION_MISMATCH"}
             confirmation_id = canonical_uuid(confirmation_id)
             grant_id = str(uuid5(UUID(confirmation_id), "p06-4-grant-v1:" + displayed_digest))

@@ -1,0 +1,155 @@
+"""R04.3 candidate: private native transport, no provisioning or public endpoint.
+
+The trusted operator bootstrap supplies the actual DB driver and credentials.
+Direct pilot endpoint only. No pooler fallback, no admin login, no settings.
+This module is not an MCP tool and must never be exposed to a model.
+"""
+import json
+from pathlib import Path
+from uuid import UUID
+
+from native_auth import Denied, OWNER
+
+HOST = "db.lltwknjrtxqmsosmjuwv.supabase.co"
+INGRESS = "ielts_r04_ingress"
+SAVE = "ielts_r04_save"
+GROUPS = {INGRESS: "ielts_p063_ingress", SAVE: "ielts_p064_save"}
+AUTHORITY = {
+    "context_v1": "select ielts_p063_private.context_v1(%s::uuid,%s::uuid,%s::uuid,%s::uuid,%s::bigint)",
+    "evidence_v1": "select ielts_p063_private.evidence_v1(%s::uuid,%s::uuid,%s::uuid,%s::uuid,%s::bigint,%s::uuid)",
+    "attest_v1": "select ielts_p063_private.attest_v1(%s::uuid,%s::uuid,%s::uuid,%s::uuid,%s::bigint,%s::jsonb)",
+}
+CONSENT_OPS = frozenset({"candidates", "snapshot", "issue", "stop", "revoke"})
+DURABLE_OPS = frozenset({"snapshot", "authorize", "activity", "observe", "receipt", "list", "stop",
+                         "register", "reconcile", "execute", "read", "present_activity", "reject_activity",
+                         "leave_activity", "uncertain", "reconcile_activity"})
+ROLE_CHECK = """select session_user::text, current_user::text,
+       r.rolcanlogin and not (r.rolsuper or r.rolbypassrls or r.rolcreaterole
+                            or r.rolcreatedb or r.rolreplication),
+       pg_has_role(session_user, %s, 'USAGE'),
+       pg_has_role(session_user, %s, 'MEMBER'),
+       not pg_has_role(session_user, 'postgres', 'MEMBER'),
+       not pg_has_role(session_user, 'ielts_p063_authority', 'MEMBER'),
+       not pg_has_role(session_user, 'ielts_p064_authority', 'MEMBER'),
+       not pg_has_role(session_user, 'ielts_p065_executor', 'MEMBER'),
+       not pg_has_role(session_user, 'ielts_p064_settings', 'MEMBER')
+  from pg_catalog.pg_roles r where r.rolname = session_user"""
+MAX_JSON = 2_097_152
+
+
+def canonical_uuid(value):
+    if not isinstance(value, str) or str(UUID(value)) != value:
+        raise Denied("NATIVE_SCOPE_DENIED")
+    return value
+
+
+def document(value):
+    if not isinstance(value, dict):
+        raise Denied("NATIVE_DOCUMENT_DENIED")
+    raw = json.dumps(value, ensure_ascii=False, allow_nan=False)
+    if len(raw.encode("utf-8")) > MAX_JSON:
+        raise Denied("NATIVE_DOCUMENT_DENIED")
+    return raw
+
+
+class RestrictedConnection:
+    """Fixed connection configuration. Driver must implement psycopg 3 semantics."""
+
+    def __init__(self, role, password, rootcert, *, connect):
+        if role not in GROUPS or not isinstance(password, str) or not password:
+            raise Denied("NATIVE_ROLE_DENIED")
+        if not isinstance(rootcert, (str, Path)) or not Path(rootcert).is_file():
+            raise Denied("NATIVE_CA_REQUIRED")
+        self._role = role
+        self._password = password
+        self._rootcert = str(Path(rootcert).resolve())
+        self._connect = connect
+
+    def _run(self, statement, params):
+        opposite = GROUPS[SAVE if self._role == INGRESS else INGRESS]
+        try:
+            # Explicit keyword parameters, never a caller-supplied DSN.
+            with self._connect(host=HOST, hostaddr="", port=5432, dbname="postgres",
+                               user=self._role, password=self._password,
+                               sslmode="verify-full", sslrootcert=self._rootcert,
+                               connect_timeout=10, gssencmode="disable",
+                               options="-c statement_timeout=12000 -c lock_timeout=5000 -c search_path=pg_catalog",
+                               autocommit=False) as conn:
+                with conn.cursor() as cur:
+                    cur.execute(ROLE_CHECK, (GROUPS[self._role], opposite))
+                    expected = (self._role, self._role, True, True, False, True, True, True, True, True)
+                    if cur.fetchone() != expected:
+                        raise Denied("NATIVE_DB_ROLE_MISMATCH")
+                    cur.execute(statement, params)
+                    row = cur.fetchone()
+                    if row is None or len(row) != 1:
+                        raise Denied("NATIVE_DB_RESULT_INVALID")
+                    return row[0]
+        except Denied:
+            raise
+        except Exception:
+            # Commit outcome may be unknown. Existing durable receipt logic must
+            # reconcile, never interpret transport failure as a successful save.
+            raise OSError("NATIVE_DB_UNAVAILABLE_OR_OUTCOME_UNKNOWN") from None
+
+
+class NativeTransport:
+    """Bind exact native identity, installation and client; never trust model scope."""
+
+    def __init__(self, *, session, bearer, installation, resource, client, ingress, save):
+        if (type(ingress) is not RestrictedConnection or ingress._role != INGRESS
+                or type(save) is not RestrictedConnection or save._role != SAVE
+                or ingress._password == save._password):
+            raise Denied("NATIVE_ROLE_SEPARATION_REQUIRED")
+        self._session = session
+        self._bearer = bearer
+        self._installation = canonical_uuid(installation)
+        if not isinstance(resource, str) or not resource or not isinstance(client, str) or not client:
+            raise Denied("NATIVE_SCOPE_DENIED")
+        self._resource, self._client = resource, client
+        self._ingress, self._save = ingress, save
+        self._binding = self._session.verify(bearer)
+        if self._binding[0] != OWNER:
+            raise Denied("NATIVE_SCOPE_DENIED")
+
+    def verify(self, bearer):
+        binding = self._session.verify(bearer)
+        if binding != self._binding:
+            raise Denied("NATIVE_SCOPE_DENIED")
+        return binding
+
+    def _scope(self):
+        owner, auth_session, expiry = self.verify(self._bearer)
+        return dict(installation_id=self._installation, resource=self._resource, client=self._client,
+                    owner_id=owner, auth_session_id=auth_session, jwt_expiry=expiry)
+
+    def authority(self, function, params):
+        scope = self._scope()
+        if function not in AUTHORITY or not isinstance(params, tuple):
+            raise Denied("NATIVE_OPERATION_DENIED")
+        length = 5 if function == "context_v1" else 6
+        if len(params) != length or params[:2] != (self._installation, scope["owner_id"]) or params[3:5] != (
+                scope["auth_session_id"], scope["jwt_expiry"]):
+            raise Denied("NATIVE_SCOPE_DENIED")
+        canonical_uuid(params[2])
+        if function == "evidence_v1":
+            canonical_uuid(params[5])
+        if function == "attest_v1":
+            params = params[:5] + (document(params[5]),)
+        return self._ingress._run(AUTHORITY[function], params)
+
+    def _request(self, scope, operation, body, *, allowed, statement):
+        if operation not in allowed or scope != self._scope():
+            raise Denied("NATIVE_SCOPE_OR_OPERATION_DENIED")
+        result = self._save._run(statement, (document(scope), operation, document(body)))
+        if not isinstance(result, dict):
+            raise Denied("NATIVE_DB_RESULT_INVALID")
+        return result
+
+    def consent(self, scope, operation, body):
+        return self._request(scope, operation, body, allowed=CONSENT_OPS,
+                             statement="select ielts_p064_private.request_v1(%s::jsonb,%s::text,%s::jsonb)")
+
+    def durable(self, scope, operation, body):
+        return self._request(scope, operation, body, allowed=DURABLE_OPS,
+                             statement="select ielts_p065_private.request_v1(%s::jsonb,%s::text,%s::jsonb)")

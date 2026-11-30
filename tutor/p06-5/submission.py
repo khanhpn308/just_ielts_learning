@@ -23,12 +23,13 @@ def _expires_at(observed_at, seconds=300):
 
 
 class Submission:
-    def __init__(self, installation, resource, client, bearer, request):
+    def __init__(self, installation, resource, client, bearer, request, *, session_verifier=None):
         self.identity = (installation, resource, client, bearer)
         self.request = request
+        self._session_verifier = session_verifier
 
     def call(self, operation, body):
-        return self.request(scope_for(*self.identity), operation, body)
+        return self.request(scope_for(*self.identity, session_verifier=self._session_verifier), operation, body)
 
     def read(self, reference):
         try:
@@ -361,7 +362,7 @@ class DurableIngress(SaveIngress):
                 return {"status": "REJECTED", "code": "NO_ACTIVE_INTERACTION"}
             zone = self._live()
             action_id = canonical_uuid(action_id)
-            scope = scope_for(*self._context)
+            scope = scope_for(*self._context, session_verifier=self._session_verifier)
             meta = self.submission.call("list", {"session_id": self._session})
             if meta.get("status") != "OK":
                 return meta
@@ -400,7 +401,7 @@ class DurableIngress(SaveIngress):
             self._live()
             scope, reference, action_context, proposal = self._manifest_reconcile_preview
             self._manifest_reconcile_preview = None
-            if scope_for(*self._context) != scope or digest(proposal) != displayed_digest:
+            if scope_for(*self._context, session_verifier=self._session_verifier) != scope or digest(proposal) != displayed_digest:
                 return {"status": "REJECTED", "code": "CONFIRMATION_MISMATCH"}
             confirmation = {
                 "id": canonical_uuid(confirmation_id),
@@ -420,7 +421,7 @@ class DurableIngress(SaveIngress):
                 return {"status": "REJECTED", "code": "INVALID_DISPOSITION"}
             zone = self._live()
             action_id = canonical_uuid(action_id)
-            scope = scope_for(*self._context)
+            scope = scope_for(*self._context, session_verifier=self._session_verifier)
             snap = self.submission.call("snapshot", {"session_id": self._session})
             if "activity_revision" not in snap or "activity_digest" not in snap:
                 return snap
@@ -473,7 +474,7 @@ class DurableIngress(SaveIngress):
             self._live()
             scope, action_context, proposal = self._reconcile_preview
             self._reconcile_preview = None
-            if scope_for(*self._context) != scope or digest(proposal) != displayed_digest:
+            if scope_for(*self._context, session_verifier=self._session_verifier) != scope or digest(proposal) != displayed_digest:
                 return {"status": "REJECTED", "code": "CONFIRMATION_MISMATCH"}
             confirmation = {
                 "id": canonical_uuid(confirmation_id),
@@ -492,7 +493,7 @@ class DurableIngress(SaveIngress):
             return {"status": "PENDING", "code": "STOP_READBACK_UNAVAILABLE", "session_id": self._session}
         if meta.get("status") != "OK":
             return meta
-        scope = scope_for(*self._context)
+        scope = scope_for(*self._context, session_verifier=self._session_verifier)
         proposal = {
             "version": "p06-5-stop-v1",
             "owner_id": scope["owner_id"],

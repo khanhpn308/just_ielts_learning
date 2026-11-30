@@ -187,6 +187,7 @@ case "$profile" in
     ;;
   r04-native-auth)
     run_test r04-native-auth-unit python3.12 pilot/chatgpt-issuer/test_native_auth.py
+    run_test r04-native-transport-unit python3.12 pilot/chatgpt-issuer/test_native_transport.py
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale

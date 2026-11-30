@@ -68,10 +68,12 @@ def result_only(result):
 
 
 class Ingress:
-    def __init__(self, installation, session, bearer, authority, catalog, reader, corpus):
+    def __init__(self, installation, session, bearer, authority, catalog, reader, corpus, *, session_verifier=None):
         self._installation = canonical_uuid(installation)
         self._session = canonical_uuid(session)
         self._bearer = bearer
+        # Trusted bootstrap only; model proposal methods cannot choose a verifier.
+        self._session_verifier = native_session if session_verifier is None else session_verifier
         self._authority = authority
         self._catalog = catalog
         self._reader = reader
@@ -97,7 +99,7 @@ class Ingress:
 
     def _login(self):
         try:
-            owner, auth_session, expiry = native_session(self._bearer)
+            owner, auth_session, expiry = self._session_verifier(self._bearer)
             if type(expiry) is not int or expiry <= datetime.now(UTC).timestamp():
                 raise ValueError
             return (self._installation, canonical_uuid(owner), self._session, canonical_uuid(auth_session), expiry)
