@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/p06-4/v1/authorization.schema.json",
+  "$defs": {
+    "uuid": {"type": "string", "pattern": "^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$"},
+    "digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "revision": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "mode": {"enum": ["manual", "session_end", "pause_save", "auto"]},
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["installation_id", "owner_id", "resource", "client", "auth_session_id", "jwt_expiry"],
+      "properties": {
+        "installation_id": {"$ref": "#/$defs/uuid"},
+        "owner_id": {"$ref": "#/$defs/uuid"},
+        "resource": {"type": "string", "minLength": 1, "maxLength": 240},
+        "client": {"type": "string", "minLength": 1, "maxLength": 80},
+        "auth_session_id": {"$ref": "#/$defs/uuid"},
+        "jwt_expiry": {"type": "integer", "minimum": 1}
+      }
+    },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "observed_at", "local_date", "timezone", "utc_offset_seconds"],
+      "properties": {
+        "id": {"$ref": "#/$defs/uuid"},
+        "kind": {"$ref": "#/$defs/mode"},
+        "observed_at": {"type": "string", "format": "date-time"},
+        "local_date": {"type": "string", "format": "date"},
+        "timezone": {"type": "string", "minLength": 1, "maxLength": 100},
+        "utc_offset_seconds": {"type": "integer", "minimum": -50400, "maximum": 50400}
+      }
+    },
+    "confirmation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "decision", "proposal_digest"],
+      "properties": {
+        "id": {"$ref": "#/$defs/uuid"},
+        "decision": {"const": "approved"},
+        "proposal_digest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "current_item": {"type": ["string", "null"], "maxLength": 240},
+        "next_action": {"type": ["string", "null"], "maxLength": 2000},
+        "attempted_scope": {"type": ["string", "null"], "maxLength": 2000},
+        "observed_outcomes": {"type": ["string", "null"], "maxLength": 2000}
+      }
+    },
+    "pending": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "reason", "required"],
+      "properties": {
+        "id": {"$ref": "#/$defs/uuid"},
+        "reason": {"type": "string", "maxLength": 80},
+        "required": {"type": "boolean"}
+      }
+    },
+    "attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "kind", "id", "event_digest", "evidence_digest", "depends_on"],
+      "properties": {
+        "event_id": {"$ref": "#/$defs/uuid"},
+        "kind": {"const": "attestation"},
+        "id": {"$ref": "#/$defs/uuid"},
+        "event_digest": {"$ref": "#/$defs/digest"},
+        "evidence_digest": {"$ref": "#/$defs/digest"},
+        "depends_on": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/uuid"}]}
+      }
+    },
+    "native_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "kind", "id"],
+      "properties": {
+        "event_id": {"$ref": "#/$defs/uuid"},
+        "kind": {"enum": ["action", "opening"]},
+        "id": {"$ref": "#/$defs/uuid"}
+      }
+    },
+    "batch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document", "digest", "policy"],
+      "properties": {
+        "document": {"$ref": "https://schemas.just-ielts-learning.example/v1/submit.schema.json"},
+        "digest": {"$ref": "#/$defs/digest"},
+        "policy": {"enum": ["p03-synthetic-v1", "learning-policy-v1"]}
+      }
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "policy", "mode", "operation", "consent_basis", "action_id", "installation_id",
+                   "owner_id", "resource", "session_id", "initial_owner_revision", "initial_session_revision",
+                   "session_status", "consent_version", "required_event_ids", "evidence", "batches",
+                   "close_event_id", "pending", "unfinished"],
+      "properties": {
+        "version": {"const": "p06-4-manifest-v1"},
+        "policy": {"const": "learning-policy-v1"},
+        "mode": {"$ref": "#/$defs/mode"},
+        "operation": {"enum": ["append_observations", "append_and_pause", "append_and_close"]},
+        "consent_basis": {"enum": ["explicit", "standing"]},
+        "action_id": {"$ref": "#/$defs/uuid"},
+        "installation_id": {"$ref": "#/$defs/uuid"},
+        "owner_id": {"$ref": "#/$defs/uuid"},
+        "resource": {"type": "string", "minLength": 1, "maxLength": 240},
+        "session_id": {"$ref": "#/$defs/uuid"},
+        "initial_owner_revision": {"$ref": "#/$defs/revision"},
+        "initial_session_revision": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/revision"}]},
+        "session_status": {"enum": ["active", "paused", null]},
+        "consent_version": {"$ref": "#/$defs/revision"},
+        "required_event_ids": {
+          "type": "array", "minItems": 1, "maxItems": 130, "uniqueItems": true,
+          "items": {"$ref": "#/$defs/uuid"}
+        },
+        "evidence": {
+          "type": "array", "minItems": 1, "maxItems": 130,
+          "items": {"oneOf": [{"$ref": "#/$defs/attestation"}, {"$ref": "#/$defs/native_evidence"}]}
+        },
+        "batches": {"type": "array", "minItems": 1, "maxItems": 130, "items": {"$ref": "#/$defs/batch"}},
+        "close_event_id": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/uuid"}]},
+        "pending": {"type": "array", "maxItems": 128, "items": {"$ref": "#/$defs/pending"}},
+        "unfinished": {"$ref": "#/$defs/checkpoint"}
+      }
+    },
+    "grant_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "status", "grant_id", "manifest_digest", "issued_at", "expires_at",
+                   "revoked_at", "write_authorized"],
+      "properties": {
+        "version": {"const": "p06-4-grant-v1"},
+        "status": {"const": "AUTHORIZED_PENDING"},
+        "grant_id": {"$ref": "#/$defs/uuid"},
+        "manifest_digest": {"$ref": "#/$defs/digest"},
+        "issued_at": {"type": "string", "format": "date-time"},
+        "expires_at": {"type": "string", "format": "date-time"},
+        "revoked_at": {"type": "null"},
+        "write_authorized": {"const": false}
+      }
+    },
+    "grant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "grant_id", "scope", "action", "confirmation", "manifest", "manifest_digest",
+                   "issued_at", "expires_at", "revoked_at"],
+      "properties": {
+        "version": {"const": "p06-4-grant-v1"},
+        "grant_id": {"$ref": "#/$defs/uuid"},
+        "scope": {"$ref": "#/$defs/scope"},
+        "action": {"$ref": "#/$defs/action"},
+        "confirmation": {"$ref": "#/$defs/confirmation"},
+        "manifest": {"$ref": "#/$defs/manifest"},
+        "manifest_digest": {"$ref": "#/$defs/digest"},
+        "issued_at": {"type": "string", "format": "date-time"},
+        "expires_at": {"type": "string", "format": "date-time"},
+        "revoked_at": {"type": ["string", "null"], "format": "date-time"}
+      }
+    }
+  }
+}

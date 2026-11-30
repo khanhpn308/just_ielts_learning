@@ -1,0 +1,5 @@
+{
+  "oversized": {"event_count": 101},
+  "mixed_policy": {"expected_run_order": ["p03-synthetic-v1", "learning-policy-v1", "p03-synthetic-v1"]},
+  "unsupported": {"required": true, "reason": "REQUIRED_EVIDENCE_PENDING"}
+}

@@ -1,0 +1,14 @@
+# Session-end planning
+
+1. Resolve D14 with the trusted current context or an explicit scoped selector. If several owned candidates match or the search is incomplete, require a choice. Use the candidate revision to guide selection and require a fresh exact snapshot before any grant.
+2. Read authoritative owner revision, session lifecycle, checkpoint and last observed activity. Stop on unknown or unavailable state. A closed session is terminal and may return its stored checkpoint.
+3. Collect actual observations in the selected session. The database verifies P06.3 event and evidence digests, scope, ownership, installation, Auth context and introduction dependencies. Exact commits are summary references. Missing, stale, unsupported or ambiguous mandatory evidence leaves the plan pending. A partial or failed attempt stays in its actual evidence class.
+4. Preserve unfinished checkpoint fields and the next action. A privately begun session can include its original `SESSION_OPENED` only with trusted opening evidence, a stable session UUID, authoritative absence and actual qualified work. Use the original opening time and checkpoint. Never use a new empty session to satisfy an end request.
+5. Order verified observations and lifecycle in the immutable manifest. Place opening first if needed and the one close last. A paused checkpoint with no new work can form a close-only plan. Late observations in a paused session remain pending. A successful close would preserve any unfinished item and next step. Curriculum completion requires separately qualified evidence.
+6. Show the bounded session checkpoint, proposed outcomes, committed IDs, pending reasons and remaining work to the authenticated learner. Collect confirmation for this exact plan. Issue a preparation grant only after revision, evidence and authorization checks. Report the actual pending disposition.
+
+P06.4 qualifies P06.3's scheduled vocabulary scopes and native opening, pause and end proposal evidence. Practice, error, curriculum and other unsupported event families remain pending when mandatory. A future qualified attempt must precede a dependent error or completion. The current planner preserves the original attempt status and never creates a synthetic resume, timestamp, grade or completion.
+
+A no-save response reports the authoritative state measured at read-back after known in-flight receipt reconciliation. P06.4 emits no learning events during stop. The local interaction can stop while storage still shows an active or paused checkpoint. The applicable committed history remains available.
+
+[Approved lifecycle policy](../../p03-1/APPROVED_LEARNING_POLICY_V1.md#d14-session-lifecycle) · [P06.2 selection](../p06-2/SESSION_SELECTION_AND_RESUME_CONTRACT.md) · [P05 snapshot](../../p05/PAGINATION_AND_SNAPSHOT_CONTRACT.md) · [P06.3 validation](../p06-3/LEXICAL_AND_ASSESSMENT_VALIDATION.md)
