@@ -66,3 +66,8 @@ Run [46432242794](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## Actual platform qualification blockers (2026-11-30)
 
 Codex CLI actual protocol continuity is verified in synthetic CI #21. Human-facing native confirmation/assessment, real conversation traces, live learner identity and account/workspace qualification remain open; this is not a completed actual client write adapter. The current ChatGPT demo connector returned a missing tunnel-client heartbeat error on a synthetic echo call. See [ChatGPT readiness checkpoint](CHATGPT_PROJECT_READINESS.md). Hosted issuer and client eligibility remain independent prerequisites. Keep live capability flags blocked; do not change the P06.5 acceptance or canonical corpus. Next independently executable work: additional CLI reference adapters and bounded cross-client synthetic verification, retaining blocked actual client gates.
+
+
+## P06.6E initial synthetic qualification
+
+See [Gemini CLI qualification](GEMINI_CLI_QUALIFICATION.md). Pending CI. Antigravity and Gemini Chat remain documented-only.

@@ -287,3 +287,8 @@ Extend the verified synthetic read-back profile with a persistent actual Codex a
 ## Stage 4A — verified actual CLI thread continuity (2026-11-30)
 
 Run [46432242794](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46432242794), exact SHA `d4fd8ad09dcf2c951ae85e9efd96797b47bf55fe`, job 141894756952, profile p066-codex-readback: workflow and job completed successfully. Bounded summary: `p066-codex-readback\t0\t51\t0\t101`; `profile_result\tPASS`. Artifact metadata: 15385178841, validation-46432242794-1, not expired; artifact bytes not independently downloaded. All Stage 3B assertions remain present. The same actual pinned Codex app-server and ephemeral thread sees the exact five scoped reads before approval, after registration and after execution, matching independent fresh-process reads each time. The test additionally retains retry/recovery, canonical history checks and separate synthetic learner isolation. 51 counts PASS markers, not actual Codex requests. Disposition: P06_6C_STAGE4A_SYNTHETIC_PASS. Explicit MCP calls in an app-server thread are not model turns, proof of conversation cache behavior, or evidence of a human-facing Codex UI. The scripted native reference review is not actual client-native authority. No live write, personal data, hosted OAuth, production deployment or AC-15/17 acceptance. Main and P06.5 baseline refs verified unchanged before this documentation update.
+
+
+## P06.6E / Gemini CLI connection and core read-back
+
+Profile `p066-gemini-readback` adds pinned actual Gemini CLI connection and explicit core transport reads to the existing synthetic Codex/native read-back scenario. No model turns or live account. Pending CI.

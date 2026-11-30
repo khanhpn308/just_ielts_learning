@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|p066-gemini-readback|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|p066-gemini-readback|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -181,6 +181,9 @@ case "$profile" in
     ;;
   p066-codex-readback)
     run_test p066-codex-readback bash scripts/ci/run-p066-codex-readback.sh
+    ;;
+  p066-gemini-readback)
+    run_test p066-gemini-readback bash scripts/ci/run-p066-gemini-readback.sh
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale

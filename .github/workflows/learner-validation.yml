@@ -35,6 +35,7 @@ on:
           - p066-codex-retrieval
           - p066-native-review
           - p066-codex-readback
+          - p066-gemini-readback
           - scale
 
 permissions:
@@ -96,6 +97,7 @@ jobs:
               ielts-ci/p066-codex-retrieval/*) profile=p066-codex-retrieval ;;
               ielts-ci/p066-native-review/*) profile=p066-native-review ;;
               ielts-ci/p066-codex-readback/*) profile=p066-codex-readback ;;
+              ielts-ci/p066-gemini-readback/*) profile=p066-gemini-readback ;;
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
@@ -105,7 +107,7 @@ jobs:
             exit 2
           fi
           case "$profile" in
-            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|scale) ;;
+            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|p066-gemini-readback|scale) ;;
             *) exit 2 ;;
           esac
           printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
