@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -98,6 +98,10 @@ case "$profile" in
     run_test p062-mcp-with-r3 bash scripts/ci/run-integrated-regression.sh p062
     run_test p063-with-r3 bash scripts/ci/run-integrated-regression.sh p063
     run_test p064-with-r3 bash scripts/ci/run-integrated-regression.sh p064
+    ;;
+  r3-controls)
+    run_test r2-negative-control bash scripts/ci/run-r3-controls.sh baseline
+    run_test r3-positive-control bash scripts/ci/run-r3-controls.sh fixed
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale
