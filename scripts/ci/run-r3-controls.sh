@@ -20,9 +20,15 @@ cleanup() {
   rm -rf -- "$tmp"
 }
 trap cleanup EXIT
-git worktree add --detach "$checkout" "$ref" >/dev/null
+echo "CONTROL_PHASE checkout_start"
+# Keep normal checkout readability for Docker bind-mounted fixtures.
+# The temporary parent remains private; logs and credentials use umask 077.
+(umask 022; git worktree add --detach "$checkout" "$ref" >/dev/null)
+echo "CONTROL_PHASE checkout_done"
 [[ "$(git -C "$checkout" rev-parse HEAD)" == "$ref" ]]
 cd -- "$checkout"
+[[ "$(stat -c %a supabase/p02/init-roles.sql)" == 644 ]]
+echo "CONTROL_PHASE mount_permissions_ok"
 export R3_CONTROL_MODE="$mode"
 # Retain the exact historical runner's setup and cleanup, replacing only
 # the full scenario invocation and subsequent replay/upgrade phases.
@@ -44,4 +50,6 @@ call = source[start:end].replace("p06_5_submission.py", "_ci_r3_controls.py", 1)
 (test_dir / "_ci_r3_controls.sh").write_text(source[:start] + call + "\n")
 PY
 bash -n supabase/tests/_ci_r3_controls.sh
+echo "CONTROL_PHASE lab_start"
 bash supabase/tests/_ci_r3_controls.sh
+echo "CONTROL_PHASE lab_done"

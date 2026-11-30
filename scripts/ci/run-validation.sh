@@ -56,8 +56,21 @@ allowed = {"AssertionError", "RuntimeError", "ModuleNotFoundError", "ImportError
            "KeyError", "ValueError", "TypeError", "AttributeError", "ReadFailure",
            "ValidationError", "HTTPError", "CalledProcessError"}
 counts = Counter()
+phases = {"checkout_start", "checkout_done", "mount_permissions_ok", "lab_start", "lab_done"}
+last_phase = None
 with Path(sys.argv[1]).open(errors="replace") as stream:
     for line in stream:
+        if line.startswith("CONTROL_PHASE ") and line.strip().split(" ", 1)[1] in phases:
+            last_phase = line.strip().split(" ", 1)[1]
+        lowered = line.lower()
+        if "permission denied" in lowered:
+            counts["permission_denied"] += 1
+        if "no space left on device" in lowered:
+            counts["disk_space"] += 1
+        if "dependency failed to start" in lowered or "container is unhealthy" in lowered:
+            counts["container_unhealthy"] += 1
+        if "not a valid object name" in lowered or "invalid reference" in lowered:
+            counts["git_ref_unavailable"] += 1
         match = re.match(r"^([A-Za-z_][A-Za-z0-9_.]{0,120}):", line)
         if match:
             kind = match[1].rsplit(".", 1)[-1]
@@ -67,6 +80,8 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
             counts["unittest_failure"] += 1
         elif line.startswith("ERROR: "):
             counts["error_line"] += 1
+if last_phase is not None:
+    print(f"control_phase\t{last_phase}")
 for label, count in sorted(counts.items()):
     print(f"diagnostic\t{label}\t{count}")
 if not counts:
