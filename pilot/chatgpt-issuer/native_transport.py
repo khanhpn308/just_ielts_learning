@@ -5,6 +5,7 @@ Direct pilot endpoint only. No pooler fallback, no admin login, no settings.
 This module is not an MCP tool and must never be exposed to a model.
 """
 import json
+import os
 from pathlib import Path
 from uuid import UUID
 
@@ -66,6 +67,9 @@ class RestrictedConnection:
         self._connect = connect
 
     def _run(self, statement, params):
+        # libpq also reads environment variables; reject ambient configuration.
+        if any(key.startswith("PG") for key in os.environ):
+            raise Denied("NATIVE_LIBPQ_ENVIRONMENT_DENIED")
         opposite = GROUPS[SAVE if self._role == INGRESS else INGRESS]
         try:
             # Explicit keyword parameters, never a caller-supplied DSN.
@@ -96,7 +100,7 @@ class RestrictedConnection:
 class NativeTransport:
     """Bind exact native identity, installation and client; never trust model scope."""
 
-    def __init__(self, *, session, bearer, installation, resource, client, ingress, save):
+    def __init__(self, *, session, bearer, installation, resource, client, ingress, save, learning_session=None):
         if (type(ingress) is not RestrictedConnection or ingress._role != INGRESS
                 or type(save) is not RestrictedConnection or save._role != SAVE
                 or ingress._password == save._password):
@@ -104,6 +108,7 @@ class NativeTransport:
         self._session = session
         self._bearer = bearer
         self._installation = canonical_uuid(installation)
+        self._learning_session = canonical_uuid(learning_session) if learning_session is not None else None
         if not isinstance(resource, str) or not resource or not isinstance(client, str) or not client:
             raise Denied("NATIVE_SCOPE_DENIED")
         self._resource, self._client = resource, client
@@ -132,6 +137,8 @@ class NativeTransport:
                 scope["auth_session_id"], scope["jwt_expiry"]):
             raise Denied("NATIVE_SCOPE_DENIED")
         canonical_uuid(params[2])
+        if self._learning_session is not None and params[2] != self._learning_session:
+            raise Denied("NATIVE_SCOPE_DENIED")
         if function == "evidence_v1":
             canonical_uuid(params[5])
         if function == "attest_v1":
@@ -141,6 +148,9 @@ class NativeTransport:
     def _request(self, scope, operation, body, *, allowed, statement):
         if operation not in allowed or scope != self._scope():
             raise Denied("NATIVE_SCOPE_OR_OPERATION_DENIED")
+        if (not isinstance(body, dict) or (self._learning_session is not None
+                and "session_id" in body and body["session_id"] != self._learning_session)):
+            raise Denied("NATIVE_SCOPE_DENIED")
         result = self._save._run(statement, (document(scope), operation, document(body)))
         if not isinstance(result, dict):
             raise Denied("NATIVE_DB_RESULT_INVALID")

@@ -121,6 +121,17 @@ class HostedNativeSession:
             raise Denied("SESSION_CHANGED")
         return bound
 
+    def _retrieve(self, request):
+        # Private transport: caller must validate the exact P05 request contract.
+        token = self._token
+        self.verify(token)
+        status, doc = self._transport("/rest/v1/rpc/retrieve_v1", "POST",
+                                      {"request": request}, token, "ielts_p05_api")
+        self.verify(token)
+        if status != 200 or not isinstance(doc, dict):
+            raise Denied("PROFILE_READ_REJECTED")
+        return doc
+
     def _profile_request(self, token):
         return self._transport("/rest/v1/rpc/retrieve_v1", "POST",
                                {"request": {"version": VERSION, "operation": "get_my_profile", "filters": {}}},

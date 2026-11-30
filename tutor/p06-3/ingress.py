@@ -33,13 +33,14 @@ from feedback import (
     normalize,
     recall_prompt,
 )
-from gateway import AUTH_URL, ISSUER, authenticate
 from routing import INTENTS, Context, Intent, SessionRef, action, route_turn
 
 MAX_ACTIONS = 64
 
 
 def native_session(bearer):
+    # Only the default lab verifier loads the environment-bound lab gateway.
+    from gateway import AUTH_URL, ISSUER, authenticate
     if (ISSUER != "http://p03-synthetic.invalid/auth"
             or not re.fullmatch(r"http://127[.]0[.]0[.]1:[0-9]{1,5}", AUTH_URL)
             or not isinstance(bearer, str) or len(bearer) > 8192 or not authenticate("Bearer " + bearer)):
