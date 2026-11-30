@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -138,6 +138,10 @@ case "$profile" in
     run_test r3-u1-open-history bash scripts/ci/run-r3-controls.sh upgrade-fix-open
     run_test r3-u1-closed-history bash scripts/ci/run-r3-controls.sh upgrade-fix-closed
     printf 'finding_u1_fix\tCANDIDATE_VERIFIED\n' | tee -a "$summary"
+    ;;
+  r3-u1-scaffold)
+    run_test r3-u1-cli-scaffold bash scripts/ci/generate-u1-migration.sh
+    awk -F '\t' '$1 == "migration_file" && $2 ~ /^[0-9]+_p06_5_u1_legacy_provenance\.sql$/ && length($2) == length("20261130060000_p06_5_u1_legacy_provenance.sql") { print; n++ } END { if (n != 1) exit 2 }' "$raw/r3-u1-cli-scaffold.log" | tee -a "$summary"
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale
