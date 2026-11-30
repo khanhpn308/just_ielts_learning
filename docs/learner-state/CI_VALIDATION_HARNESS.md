@@ -212,3 +212,17 @@ Disposition: `EXTENDED_REFERENCE_BRIDGE_PASS`. This verifies the local synthetic
 ## P06.6C initial Codex read qualification
 
 `p066-codex-read` runs the pinned actual Codex CLI against existing P02 synthetic loopback fixture on a disposable GitHub-hosted runner. No model turns or hosted authentication. See [qualification scope](p06/p06-6/CODEX_LOCAL_QUALIFICATION.md). Pending actual CI evidence.
+
+
+## P06.6C initial Codex read — verified CI evidence (2026-11-30)
+
+Run [46419272604](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46419272604), profile `p066-codex-read`, tested SHA `bb20013e2a6d7519b43b6a8dd7cec1729153297d`, job `141849902857`: completed successfully. Bounded summary (exact tab-separated fields):
+
+```text
+p066-codex-read	0	7	0	46
+profile_result	PASS
+```
+
+Exit 0, seven PASS markers, zero unittest cases, 46 seconds; profile PASS at 2026-11-30T12:31:25.2064702Z. The tested runner gates on Codex CLI 0.172.0 and successful historical P02 synthetic read fixture, including exact three-tool discovery, own profile and receipt, cross-owner receipt denial and administrative denial. Artifact metadata verified: ID `15377439375`, name `validation-46419272604-1`, 294 bytes, digest `sha256:2680973165b8ced84876e40022c75063d3f1a1b2a9ada91ca2a07e1e4af52fbb`, created 2026-11-30T12:31:26Z, expires 2026-12-03T12:31:25Z, not expired at verification; associated run and SHA match. Artifact contents not independently downloaded.
+
+Disposition: `P06_6C_HISTORICAL_READ_PASS`. Actual CLI transport against historical P02 synthetic fixture only. P06 learner-state read contract, P06.6 writes, native UI/confirmation, cache/trace isolation, hosted OAuth and cross-client qualification remain open. No production or main merge authorized.
