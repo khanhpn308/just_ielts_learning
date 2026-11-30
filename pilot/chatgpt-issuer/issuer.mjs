@@ -2,6 +2,7 @@
 import http from 'node:http';
 import { createHash, createHmac, generateKeyPairSync, randomBytes, timingSafeEqual } from 'node:crypto';
 import Provider, { errors } from 'oidc-provider';
+import { openHostedSession, OWNER, OPERATIONS } from './hosted.mjs';
 
 const HOST = '127.0.0.1';
 const publicOrigin = process.env.IELTS_PILOT_HTTPS_ORIGIN;
@@ -20,7 +21,9 @@ if (CHATGPT_CALLBACK !== undefined && (!HTTPS || !/^https:\/\/chatgpt\.com\/conn
 if (CHATGPT_CALLBACK !== undefined && !HTTPS) throw new Error('ChatGPT client requires HTTPS.');
 const CLIENT = CHATGPT_CALLBACK ? 'ielts-chatgpt-web-pilot' : 'ielts-local-pilot';
 const CALLBACK = CHATGPT_CALLBACK ?? 'http://127.0.0.1:8765/callback';
-const SUBJECT = 'synthetic-learner';
+const HOSTED = process.env.IELTS_HOSTED_READ === '1';
+if (HOSTED && (!HTTPS || !CHATGPT_CALLBACK)) throw new Error('Hosted pilot requires HTTPS and ChatGPT callback.');
+const SUBJECT = HOSTED ? OWNER : 'synthetic-learner';
 const password = process.env.IELTS_PILOT_PASSWORD;
 delete process.env.IELTS_PILOT_PASSWORD;
 if (!password || password.length < 16 || password.length > 128) {
@@ -36,6 +39,13 @@ const exact = (a, b) => typeof a === 'string' && typeof b === 'string' && timing
 const resourceMatches = value => value === RESOURCE || (Array.isArray(value) && value.length === 1 && value[0] === RESOURCE);
 const { privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
 const signingKey = { ...privateKey.export({ format: 'jwk' }), alg: 'RS256', use: 'sig', kid: randomBytes(16).toString('hex') };
+
+let hostedKey = process.env.IELTS_HOSTED_KEY;
+let hostedPassword = process.env.IELTS_HOSTED_PASSWORD;
+delete process.env.IELTS_HOSTED_KEY;
+delete process.env.IELTS_HOSTED_PASSWORD;
+const hosted = HOSTED ? await openHostedSession({key:hostedKey,password:hostedPassword}) : null;
+hostedKey=undefined; hostedPassword=undefined;
 
 const provider = new Provider(ISSUER, {
   clients: [{
@@ -156,7 +166,7 @@ async function interaction(req, res, url, match) {
     const hidden = '<input type="hidden" name="csrf" value="' + token + '">';
     if (prompt.name === 'login') return html(res, '<p>Local synthetic identity only. Never enter a real account password.</p><form method="post" action="' + action + '/login">' + hidden + '<label>Pilot password <input type="password" name="password" required></label><button>Sign in</button></form>');
     if (details.session?.accountId !== SUBJECT) throw new Error('unexpected subject');
-    return html(res, '<p>Client: ' + escapeHtml(CLIENT) + '</p><p>Resource: ' + escapeHtml(RESOURCE) + '</p><p>Requested scopes: ' + escapeHtml(params.scope || '') + '</p><p>Read-only synthetic data; no real database access.</p><form method="post" action="' + action + '/consent">' + hidden + '<button name="decision" value="approve">Approve</button> <button name="decision" value="deny">Deny</button></form>');
+    return html(res, '<p>Client: ' + escapeHtml(CLIENT) + '</p><p>Resource: ' + escapeHtml(RESOURCE) + '</p><p>Requested scopes: ' + escapeHtml(params.scope || '') + '</p><p>' + (HOSTED ? 'Read only: operator-linked synthetic Supabase account. No real learner data. One grant per process.' : 'Read-only synthetic data; no real database access.') + '</p><form method="post" action="' + action + '/consent">' + hidden + '<button name="decision" value="approve">Approve</button> <button name="decision" value="deny">Deny</button></form>');
   }
   if (req.method !== 'POST' || match[2] !== prompt.name) return json(res, 405, {error:'method_not_allowed'});
   const data = await form(req);
@@ -186,6 +196,7 @@ async function interaction(req, res, url, match) {
     grant.addResourceScope(indicator, scopes.join(' '));
   }
   const grantId = await grant.save();
+  if (hosted) hosted.bind(grantId);
   await provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
   console.log('PILOT_OAUTH consent_response_generated');
 }
@@ -205,9 +216,10 @@ async function validToken(req) {
   const bearer = /^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization || '');
   const at = bearer && await provider.AccessToken.find(bearer[1]);
   const grant = at && await provider.Grant.find(at.grantId);
-  return Boolean(at && grant && !at.isExpired && !grant.isExpired &&
-    at.accountId === SUBJECT && at.clientId === CLIENT && resourceMatches(at.aud) && at.scopes.has('learner:read'));
+  return at && grant && !at.isExpired && !grant.isExpired && grant.accountId === SUBJECT && grant.clientId === CLIENT &&
+    at.accountId === SUBJECT && at.clientId === CLIENT && resourceMatches(at.aud) && at.scopes.has('learner:read') ? at : null;
 }
+const availableTools = HOSTED ? OPERATIONS.map(name=>({...tool,name,title:name==='get_my_profile'?'Read learner profile':'Read learning progress (last 30 days)',description:'Read the authorized synthetic Supabase learner via P05. No arguments; no write access.'})) : [tool];
 async function syntheticMcp(req,res) {
   if (req.method !== 'POST') return json(res,405,{error:'method_not_allowed'});
   if (req.headers.origin && req.headers.origin !== ISSUER) return json(res,403,{error:'origin_denied'});
@@ -234,12 +246,23 @@ async function syntheticMcp(req,res) {
     return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'ielts-oauth-pilot',version:'0.1.0'}});
   }
   if(msg.method==='ping') return reply({});
-  if(msg.method==='tools/list') return reply({tools:[tool]});
+  if(msg.method==='tools/list') return reply({tools:availableTools});
   if(msg.method==='tools/call'){
-    if(msg.params?.name!==tool.name) return fail(-32602,'Unknown tool');
+    if(!availableTools.some(t=>t.name===msg.params?.name)) return fail(-32602,'Unknown tool');
     const args=msg.params?.arguments ?? {};
     if(!args || typeof args!=='object' || Array.isArray(args) || Object.keys(args).length) return fail(-32602,'No arguments accepted');
-    if(!(await validToken(req))) return reply({isError:true,content:[{type:'text',text:'OAuth authorization required for synthetic pilot.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the synthetic pilot"']}});
+    const authorized = await validToken(req);
+    if(!authorized) return reply({isError:true,content:[{type:'text',text:'OAuth authorization required for synthetic pilot.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the synthetic pilot"']}});
+    if (hosted) {
+      try {
+        const result=await hosted.read(authorized.grantId,msg.params.name);
+        if (!(await validToken(req))) throw new Error('PILOT_GRANT_REVOKED');
+        return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
+      } catch(e) {
+        console.warn('PILOT_HOSTED read_rejected', /^HOSTED_HTTP_[0-9]{3}$/.test(e?.message||'')?e.message:'DENIED_OR_UNAVAILABLE');
+        return reply({isError:true,content:[{type:'text',text:'Hosted pilot read unavailable. No progress was retrieved.'}]});
+      }
+    }
     console.log('PILOT_OAUTH authenticated_synthetic_tool_call');
     const result={status:'OK',synthetic:true,subject:SUBJECT,scope:'learner:read'};
     return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
@@ -306,4 +329,8 @@ server.requestTimeout = 15000;
 server.headersTimeout = 10000;
 server.listen(PORT,HOST,()=>console.log('READY ' + (HTTPS ? 'HTTPS synthetic issuer at ' : 'local synthetic issuer at ') + ISSUER));
 // Short-lived public pilot; no background service or persistent grants.
-if (HTTPS) setTimeout(() => process.exit(0), 30 * 60 * 1000).unref();
+let stopping=false;
+async function stop(){if(stopping)return;stopping=true;server.close();if(hosted)await hosted.close();process.exit(0);}
+process.once('SIGINT',stop);
+process.once('SIGTERM',stop);
+if (HTTPS) setTimeout(stop, 30 * 60 * 1000).unref();

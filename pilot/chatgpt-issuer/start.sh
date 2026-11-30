@@ -12,4 +12,12 @@ fi
 read -rs -p 'Independent synthetic pilot password: ' IELTS_PILOT_PASSWORD
 printf '\n'
 export IELTS_PILOT_PASSWORD
+if [[ "${IELTS_HOSTED_READ:-}" == 1 ]]; then
+    printf '%s\n' 'Single synthetic Supabase learner only. Credentials stay in this WSL process; no service-role keys.'
+    read -rs -p 'Supabase publishable key: ' IELTS_HOSTED_KEY
+    printf '\n'
+    read -rs -p 'Synthetic Supabase Auth password: ' IELTS_HOSTED_PASSWORD
+    printf '\n'
+    export IELTS_HOSTED_KEY IELTS_HOSTED_PASSWORD
+fi
 exec node issuer.mjs
