@@ -1,0 +1,99 @@
+name: Learner-state validation
+
+# Explicit opt-in only. Ordinary development pushes never start a runner.
+on:
+  push:
+    tags:
+      - 'ielts-ci/**'
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Validation profile
+        required: true
+        type: choice
+        default: quick
+        options:
+          - quick
+          - p065
+          - regression
+          - history
+          - scale
+
+permissions:
+  contents: read
+
+concurrency:
+  group: learner-validation-${{ github.sha }}-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Resolve profile and install pinned test dependencies
+        id: profile
+        env:
+          REQUESTED_PROFILE: ${{ inputs.profile }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            case "$GITHUB_REF_NAME" in
+              ielts-ci/quick/*) profile=quick ;;
+              ielts-ci/p065/*) profile=p065 ;;
+              ielts-ci/regression/*) profile=regression ;;
+              ielts-ci/history/*) profile=history ;;
+              ielts-ci/scale/*) profile=scale ;;
+              *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
+            esac
+          else
+            profile="$REQUESTED_PROFILE"
+          fi
+          case "$profile" in
+            quick|p065|regression|history|scale) ;;
+            *) exit 2 ;;
+          esac
+          printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
+          python3.12 -m pip install --disable-pip-version-check -r supabase/p05/test-requirements.txt
+          python3.12 -c 'import sys, unicodedata; assert sys.version_info[:2] == (3,12); assert unicodedata.unidata_version == "15.0.0"'
+          if [[ "$profile" != quick ]]; then
+            docker version
+            docker compose version
+            [[ "$(docker context inspect default --format '{{.Endpoints.docker.Host}}')" == unix:///var/run/docker.sock ]]
+          fi
+      - name: Run selected validation
+        env:
+          PROFILE: ${{ steps.profile.outputs.profile }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/ci/run-validation.sh "$PROFILE" "$RUNNER_TEMP/ielts-validation"
+      - name: Publish bounded validation summary
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$RUNNER_TEMP/ielts-validation/summary.tsv" ]]; then
+            {
+              echo '### Learner-state validation'
+              echo
+              sed 's/^/    /' "$RUNNER_TEMP/ielts-validation/summary.tsv"
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo 'Validation did not reach the test runner.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/ielts-validation/summary.tsv
+          if-no-files-found: ignore
+          retention-days: 3
