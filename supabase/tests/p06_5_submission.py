@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 import p03_http as lab
 from consent import Settings, clock, scope_for
 from corpus import Corpus
-from evidence import EVIDENCE_NOTE, PIN, ROOT, Catalog
+from evidence import EVIDENCE_NOTE, PIN, ROOT, Catalog, Rejected
 from p05_http import history_hash
 from p06_3_evidence import call, event_id, proposal, uid
 from p06_3_evidence import sql_runtime as evidence_sql
@@ -382,20 +382,74 @@ def unsupported(s):
     lab.sql(f"update learner_private.study_sessions set next_action={lab.sql_value(OPENING['next_action'])} where {target}")
     ref, chunks = s.plan(adapter)
     reading = adapter.learner_action(uid(), "begin_reading")
-    observed = adapter.learner_action(uid(), "submit", text="Synthetic practice response.",
+
+    def fail_observe(scope, operation, body):
+        if operation == "observe":
+            raise OSError("capture failed before commit")
+        return execute(scope, operation, body)
+
+    adapter.submission = s.submission(transport=fail_observe)
+    obs_id = uid()
+    failed = adapter.learner_action(obs_id, "submit", text="Synthetic practice response.",
+                                    exercise_id=reading["exercise_id"])
+    lab.check("failed durable metadata capture rejects observation without advancing state",
+              failed == {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
+              and adapter.route()["status"] == "ASSESSMENT_CONTEXT_REQUIRED"
+              and adapter.validate(obs_id, {})["code"] == "OBSERVATION_REQUIRED"
+              and lab.sql(f"select count(*) from ielts_p065_private.observed where observation_id='{obs_id}'") == "0")
+    try:
+        adapter.learner_action(obs_id, "submit", text="Different response.", exercise_id=reading["exercise_id"])
+    except Rejected as error:
+        lab.check("failed capture retry rejects changed observation content",
+                  error.result["code"] == "OBSERVATION_ALREADY_BOUND")
+    else:
+        raise AssertionError("changed content on failed capture retry was accepted")
+    adapter.submission = s.client
+    observed = adapter.learner_action(obs_id, "submit", text="Synthetic practice response.",
                                       exercise_id=reading["exercise_id"])["observation"]
     adapter.learner_action(uid(), "leave", exercise_id=reading["exercise_id"])
+
+    dropped_observe = True
+
+    def drop_observe(scope, operation, body):
+        nonlocal dropped_observe
+        result = execute(scope, operation, body)
+        if operation == "observe" and dropped_observe:
+            dropped_observe = False
+            raise TimeoutError("observe response lost after commit")
+        return result
+
+    reading2 = adapter.learner_action(uid(), "begin_reading")
+    adapter.submission = s.submission(transport=drop_observe)
+    uncertain_id = uid()
+    uncertain = adapter.learner_action(uncertain_id, "submit", text="Uncertain observe response.",
+                                       exercise_id=reading2["exercise_id"])
+    adapter.submission = s.client
+    retried = adapter.learner_action(uncertain_id, "submit", text="Uncertain observe response.",
+                                     exercise_id=reading2["exercise_id"])["observation"]
+    lab.check("uncertain observe commit fails closed and exact retry preserves original timestamp",
+              uncertain == {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
+              and retried["observation_id"] == uncertain_id
+              and lab.sql(
+                  f"select observed_at = {lab.sql_value(retried['observed_at'])}::timestamptz "
+                  f"from ielts_p065_private.observed where observation_id='{uncertain_id}'") == "t")
+    adapter.learner_action(uid(), "leave", exercise_id=reading2["exercise_id"])
+
     action = uid()
     adapter.learner_action(action, "message", text="End the session")
     fresh = s.interaction(s.unresolved)
     fresh.learner_action(action, "message", text="End the session")
     pending = fresh.prepare_save(action)
     rejected = s.client.call("execute", chunk(ref, chunks, 0))
+    resumed = s.submission().resume(ref)
     lab.check("late unsupported work blocks a previously authorized final close across restart",
               pending["reason"] == "REQUIRED_EVIDENCE_PENDING" and pending["manifest"] is None
               and rejected["code"] == "REQUIRED_EVIDENCE_PENDING"
-              and rejected["checkpoint"]["status"] == "active"
-              and rejected["pending_observations"][0]["observation_id"] == observed["observation_id"])
+              and resumed["status"] == "PENDING" and resumed["code"] == "REQUIRED_EVIDENCE_PENDING"
+              and resumed["checkpoint"]["status"] == "active"
+              and {row["observation_id"] for row in resumed["pending_observations"]} == {
+                  observed["observation_id"], uncertain_id,
+              })
     lab.check("admin and direct manifest table operations are denied to the runtime login",
               sql_runtime("SAVE", "select * from ielts_p065_private.manifests;").returncode != 0
               and sql_runtime("SAVE", "create table ielts_p065_private.unauthorized (n int);").returncode != 0

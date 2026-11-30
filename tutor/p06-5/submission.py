@@ -1,7 +1,11 @@
 """Private local submission workflow, called only by the authenticated learner channel."""
 from consent import SaveIngress, scope_for
+from evidence import Rejected
+from ingress import MAX_ACTIONS
 
 COMMITTED = {"COMMITTED", "ALREADY_COMMITTED"}
+OBSERVED_KINDS = {"submit", "introduce", "encounter", "activity"}
+CLOCK_FIELDS = ("observed_at", "local_date", "timezone", "utc_offset_seconds")
 
 
 class Submission:
@@ -87,36 +91,69 @@ class DurableIngress(SaveIngress):
             return request(scope, operation, body)
 
         super().__init__(*args, request=prepare_or_authorize, **kwargs)
-        self._capture_pending = {}
+        self._capture_retries = {}
 
     def learner_action(self, action_id, kind, **kwargs):
         with self._lock:
+            if action_id in self._capture_retries and kind not in OBSERVED_KINDS:
+                self._live()
+                raise Rejected("OBSERVATION_ALREADY_BOUND", "RECONCILE")
+            if kind not in OBSERVED_KINDS:
+                return super().learner_action(action_id, kind, **kwargs)
+            replay = action_id in self._actions
+            retry = None if replay else self._capture_retries.get(action_id)
+            if not replay and retry is None and len(self._actions) + len(self._capture_retries) >= MAX_ACTIONS:
+                self._live()
+                raise Rejected("EVIDENCE_UNAVAILABLE", "PENDING")
+            snapshot = (
+                self._latest, self._answered, self._recall_exposed, self._presentation, self._intro,
+            )
             result = super().learner_action(action_id, kind, **kwargs)
             capture = result.get("observation")
-            if kind in {"submit", "introduce", "encounter", "activity"} and capture:
-                self._capture_pending[action_id] = {
-                    "session_id": self._session, "id": action_id, "kind": kind, "observed_at": capture["observed_at"],
-                }
-                try:
-                    self._persist_captures()
-                except (OSError, ValueError):
-                    return result | {"durable_capture": "PENDING"}
+            if replay or not capture:
+                return result
+            if retry is not None:
+                if self._actions[action_id][0] != retry[0]:
+                    self._rollback_capture(action_id, snapshot)
+                    raise Rejected("OBSERVATION_ALREADY_BOUND", "RECONCILE")
+                saved_clock = retry[1]
+                for target in (
+                    result["observation"],
+                    self._captures[action_id][0]["observation"],
+                    self._actions[action_id][1]["observation"],
+                ):
+                    target.update(saved_clock)
+                capture = result["observation"]
+            payload = {
+                "session_id": self._session,
+                "id": action_id,
+                "kind": kind,
+                "observed_at": capture["observed_at"],
+            }
+            try:
+                persisted = self.submission.call("observe", payload)
+            except (OSError, ValueError, RuntimeError):
+                persisted = {}
+            if persisted.get("status") != "OK":
+                request_hmac = self._rollback_capture(action_id, snapshot)
+                if retry is None:
+                    self._capture_retries[action_id] = (
+                        request_hmac,
+                        {key: capture[key] for key in CLOCK_FIELDS},
+                    )
+                return {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
+            self._capture_retries.pop(action_id, None)
             return result
 
-    def _persist_captures(self):
-        for action_id, capture in list(self._capture_pending.items()):
-            if self.submission.call("observe", capture).get("status") != "OK":
-                raise ValueError("CAPTURE_NOT_DURABLE")
-            del self._capture_pending[action_id]
+    def _rollback_capture(self, action_id, snapshot):
+        self._latest, self._answered, self._recall_exposed, self._presentation, self._intro = snapshot
+        request_hmac = self._actions.pop(action_id)[0]
+        self._captures.pop(action_id, None)
+        self._observation_states.pop(action_id, None)
+        return request_hmac
 
     def prepare_save(self, action_id, *, automatic=False):
         with self._lock:
-            # Preserve the predecessor's zero-read protected mode.
-            if self._exercise is None and not self._stopped:
-                try:
-                    self._persist_captures()
-                except (OSError, ValueError):
-                    return {"status": "PENDING", "code": "CAPTURE_NOT_DURABLE"}
             state = super().prepare_save(action_id, automatic=automatic)
             if state.get("status") == "ALREADY_CLOSED" and state.get("mode") == "session_end":
                 return self.submission.recover_closed(self._session)
