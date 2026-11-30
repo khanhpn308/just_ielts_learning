@@ -29,7 +29,8 @@ def main():
     presented = bridge.action(uid(), "present")
     captured = bridge.action(uid(), "encounter", exercise_id=presented["exercise_id"],
                              introduction=c.intro_event_id)["observation"]
-    rev = int(lab.state(c.owner).split(":")[0]) + 1
+    # ChallengeContext has already opened the session. No SESSION_OPENED predecessor.
+    rev = int(lab.state(c.owner).split(":")[0])
     payload = {"entry_key": c.catalog.key, "evidence_type": "authored-reencounter"}
     validated = bridge.validate_current(proposal(captured, "ITEM_REENCOUNTERED", payload, rev))
     assert validated["status"] == "VALIDATED"

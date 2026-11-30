@@ -267,3 +267,8 @@ The `p066-codex-readback` profile combines the previously verified private refer
 ### Stage 3B first execution (not accepted)
 
 Run [46430242635](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46430242635), tested SHA `1a13d6c9284915ae43b055b2b701078bb4329ca3`, job 141887749329, artifact metadata 15382713974: exit 1, five PASS markers, 69 seconds, last phase lab_start, diagnostic UNCLASSIFIED. This does not establish a backend defect or an adapter regression. Add bounded phase and test-source-line diagnostics without emitting raw fixture values, tokens, exception messages or learner data. Re-run the same substantive assertions; no backend/schema changes.
+
+
+### Stage 3B fixture correction (pending verification)
+
+Run [46430770063](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46430770063), SHA `7d9dc9df0801a9b97a0d29906582d9887da256e8`, job 141889618531, exit 1 / five PASS markers / 69 seconds, reached readback_decline and failed at _ci_p066_readback.py:43. Source inspection found that the new encounter fixture used owner_revision + 1 even though ChallengeContext has already opened the session. The accepted planning contract requires current revision for the first new event of an existing active session (see planning.py:134 and the established active-session fixture in p06_5_challenge.py). Correct only this test input; no acceptance assertions or backend controls changed. Runtime confirmation of this diagnosis is pending.
