@@ -107,6 +107,22 @@ begin
        ) >= jsonb_array_length(g.manifest->'batches'))
   ) then raise exception 'open activity fence on non-pending or completed closure manifest'; end if;
   if exists (
+    select from ielts_p065_private.activity_dispositions d
+    where ielts_p064_private.digest_v1(d.proposal) is distinct from d.proposal_digest
+       or d.confirmation->>'proposal_digest' is distinct from d.proposal_digest
+       or d.confirmation->>'decision' is distinct from 'approved'
+       or d.proposal->>'owner_id' is distinct from d.learner_id::text
+       or d.proposal->>'installation_id' is distinct from d.installation_id::text
+       or d.proposal->>'session_id' is distinct from d.session_id::text
+       or d.proposal->>'auth_session_id' is distinct from d.auth_session_id::text
+       or d.proposal->>'action_id' is distinct from d.action_id::text
+  ) then raise exception 'invalid qualified disposition provenance'; end if;
+  if exists (
+    select from ielts_p065_private.session_activities a
+    join learner_private.study_sessions s on (s.learner_id,s.session_id) = (a.learner_id,a.session_id)
+    where s.status = 'closed' and a.state not in ('ACCOUNTED','QUALIFIED_DEFERRED','REJECTED')
+  ) then raise exception 'closed session has unresolved session activity'; end if;
+  if exists (
     select from learner_private.learning_events e
     where e.consent_basis = 'standing' and not exists (
       select from ielts_p065_private.progress p

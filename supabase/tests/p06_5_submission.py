@@ -115,6 +115,18 @@ class Scenario:
         """)
 
 
+def reconcile_via_native(adapter, reference):
+    preview = adapter.prepare_manifest_reconciliation(reference, uid())
+    assert preview["status"] == "CONFIRMATION_REQUIRED", preview
+    return adapter.confirm_manifest_reconciliation(uid(), preview["proposal_digest"], approved=True)
+
+
+def reconcile_activity_via_native(adapter, disposition, reason, *, activity_ids=None):
+    preview = adapter.prepare_activity_reconciliation(uid(), disposition, reason, activity_ids=activity_ids)
+    assert preview["status"] == "CONFIRMATION_REQUIRED", preview
+    return adapter.confirm_activity_reconciliation(uid(), preview["proposal_digest"], approved=True)
+
+
 def chunk(ref, chunks, index):
     return ref | {"chunk": index, "chunk_digest": chunks[index]["digest"]}
 
@@ -326,7 +338,8 @@ def competing_and_stop(s):
     lab.check("concurrent exact plans at one revision yield one commit and one explicit conflict",
               {r["status"] for r in results} == {"COMMITTED", "CONFLICT"} and s.revision() == start + 1)
     losing = ref if results[0]["status"] == "CONFLICT" else competing
-    loser = s.client.call("reconcile", losing | {"action_id": uid()})
+    loser_adapter = first if losing == ref else other
+    loser = reconcile_via_native(loser_adapter, losing)
     lab.check("reconciliation freezes the losing plan and preserves the authoritative checkpoint",
               loser["status"] == "CONFLICT" and loser["code"] == "RECONCILED"
               and loser["owner_revision"] == start + 1)
@@ -510,8 +523,9 @@ def large_manifest(s, intro):
     lab.check("no-save reconciles the committed prefix without closing the session",
               stopped["status"] == "ENDED_WITHOUT_SAVE" and stopped["checkpoint"]["status"] == "active"
               and stopped["prior_submissions"][0]["committed_chunks"] == 3)
-    retired = s.client.call("reconcile", ref | {"action_id": uid()})
-    replacement, close = s.plan(s.interaction(s.large))
+    fresh_large = s.interaction(s.large)
+    retired = reconcile_via_native(fresh_large, ref)
+    replacement, close = s.plan(fresh_large)
     assert len(close) == 1
     state = s.client.resume(replacement)
     lab.check("fresh authorization closes an explicitly reconciled prefix with no duplicate observations",
@@ -599,15 +613,32 @@ def activity_fence_recovery(s):
               and lab.sql(f"select count(*) from learner_private.learning_events "
                           f"where session_id='{s.fenced}' and event_type='SESSION_CLOSED'") == "0")
 
-    reconciled = s.client.call("reconcile", ref | {"action_id": uid()})
+    bare_reconcile = s.client.call("reconcile", ref | {"action_id": uid()})
+    lab.check("bare UUID reconcile cannot retire a manifest or clear unresolved activity",
+              bare_reconcile.get("code") == "INVALID_REQUEST"
+              and lab.sql(f"select count(*) from ielts_p065_private.session_activities where session_id='{s.fenced}' "
+                          "and state not in ('ACCOUNTED','QUALIFIED_DEFERRED','REJECTED')") == "2")
+
+    reconciled = reconcile_via_native(fresh, ref)
+    still_blocked = fresh.prepare_save(replan_action)
+    lab.check("manifest reconciliation retires only the plan and leaves unresolved activity pending",
+              reconciled["status"] == "CONFLICT" and reconciled["code"] == "RECONCILED"
+              and still_blocked["status"] == "PENDING"
+              and still_blocked["reason"] == "ACTIVITY_RECONCILIATION_REQUIRED"
+              and still_blocked["manifest"] is None)
+
+    deferred = reconcile_activity_via_native(fresh, "defer", "LEARNER_ABANDONED_DRAFT")
     ref2, close_chunks = s.plan(fresh, replan_action)
     assert len(close_chunks) == 1
     closed = s.submission().resume(ref2)
-    lab.check("explicit reconciliation unblocks replanned closure while keeping prior suffix retired",
-              reconciled["status"] == "CONFLICT" and reconciled["code"] == "RECONCILED"
+    lab.check("qualified learner deferral unblocks replanned closure while keeping prior suffix retired and metadata intact",
+              deferred["status"] == "OK" and deferred["disposition"] == "defer"
               and closed["status"] == "CLOSED_VERIFIED"
+              and len(closed["excluded"]) >= 2
               and lab.sql(f"select count(*) from ielts_p065_private.activity_fences where session_id='{s.fenced}' "
-                          "and reconciled_at is null") == "0")
+                          "and reconciled_at is null") == "0"
+              and lab.sql(f"select count(*) from ielts_p065_private.session_activities where session_id='{s.fenced}' "
+                          "and state='QUALIFIED_DEFERRED'") == "2")
 
     try:
         fresh.learner_action(uid(), "begin_reading")
