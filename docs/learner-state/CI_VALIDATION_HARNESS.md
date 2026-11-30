@@ -134,3 +134,15 @@ Run [46399433463](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## Autonomous CI verification rule
 
 The agent must discover push runs through the authenticated repository workflow-run GET filtered by exact head SHA and event, verify the run branch, job conclusion and bounded summary, and record evidence before marking completion. Do not request manual WSL activation or screenshots when connector operations suffice. A pending run stays pending; a successful reproduction profile is not acceptance. Never imply continuous background monitoring in an ordinary chat session.
+
+
+## Verified U1 corrective candidate result
+
+Run [46400879838](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46400879838), SHA `d90efc1a1b23d82c2ea660a4c1cf707fa07c0a96`, exact push branch `ci/dispatch/r3-u1-fix/d90efc1a1b23d82c2ea660a4c1cf707fa07c0a96`, completed successfully. Job `141786725293`; artifact `15369014656`. The bounded log summary reports:
+
+| Suite | Exit | PASS markers | Seconds |
+| --- | ---: | ---: | ---: |
+| r3-u1-open-history | 0 | 12 | 33 |
+| r3-u1-closed-history | 0 | 9 | 15 |
+
+`finding_u1_fix=CANDIDATE_VERIFIED`; `profile_result=PASS`. The open-history test verifies restoration of pending activity, preservation of historical records, idempotence, qualified deferral and subsequent verified closure. The closed-history test verifies atomic refusal of an ambiguous legacy closure. This is verification of the candidate in isolated synthetic labs, not a released migration, comprehensive upgrade coverage, or final P06.5 acceptance. Integrate the additive migration with the production-disabled development migration sequence, verify affected regression, upgrade and replay, and complete final integrity checks before acceptance. Do not automatically reopen already closed history. No live database modifications.

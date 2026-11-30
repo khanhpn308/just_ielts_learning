@@ -84,3 +84,15 @@ Run [46398493514](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## U1 verified reproduction and corrective candidate
 
 Run [46399433463](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46399433463), SHA `c53e823cbb5ab16d896cb13f88abcbb6c57fa45d`, completed with exit 0, 9 PASS markers, 38 seconds, `finding_u1=REPRODUCED_NOT_ACCEPTANCE_PASS`. U1 is a confirmed acceptance blocker. The additive SQL candidate in `scripts/ci/r3-u1-candidate.sql` conservatively restores unqualified historical deferrals to pending activity, increments both activity and intake revisions, and preserves canonical history and old fences. It refuses ambiguous already-closed history and unexpected provenance before writing. Profile `r3-u1-fix` verifies open-history recovery, idempotence, genuine qualified deferral and closure, and atomic refusal of ambiguous closed history in separate synthetic labs. Candidate is not a release migration and has not yet passed execution. No production writes. The local environment lacks the Supabase CLI; generate the release migration via the CLI after candidate verification. Final acceptance remains blocked.
+
+
+## Verified U1 corrective candidate result
+
+Run [46400879838](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46400879838), SHA `d90efc1a1b23d82c2ea660a4c1cf707fa07c0a96`, exact push branch `ci/dispatch/r3-u1-fix/d90efc1a1b23d82c2ea660a4c1cf707fa07c0a96`, completed successfully. Job `141786725293`; artifact `15369014656`. The bounded log summary reports:
+
+| Suite | Exit | PASS markers | Seconds |
+| --- | ---: | ---: | ---: |
+| r3-u1-open-history | 0 | 12 | 33 |
+| r3-u1-closed-history | 0 | 9 | 15 |
+
+`finding_u1_fix=CANDIDATE_VERIFIED`; `profile_result=PASS`. The open-history test verifies restoration of pending activity, preservation of historical records, idempotence, qualified deferral and subsequent verified closure. The closed-history test verifies atomic refusal of an ambiguous legacy closure. This is verification of the candidate in isolated synthetic labs, not a released migration, comprehensive upgrade coverage, or final P06.5 acceptance. Integrate the additive migration with the production-disabled development migration sequence, verify affected regression, upgrade and replay, and complete final integrity checks before acceptance. Do not automatically reopen already closed history. No live database modifications.
