@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -150,6 +150,9 @@ case "$profile" in
     ;;
   r3-final-integrity)
     run_test r3-final-integrity bash scripts/ci/run-final-integrity.sh
+    ;;
+  p066-preflight)
+    run_test p066-capability-preflight bash scripts/ci/run-p066-preflight.sh
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale

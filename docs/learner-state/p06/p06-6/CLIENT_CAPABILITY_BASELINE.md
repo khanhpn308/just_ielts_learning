@@ -1,0 +1,19 @@
+# P06.6 — Capability baseline and preflight
+
+Source: pinned [P02.1B compatibility matrix](../../p02-1/p02-1b/CLIENT_COMPATIBILITY_MATRIX.md), [P02.1B implementation report](../../p02-1/p02-1b/P02_1B_IMPLEMENTATION_REPORT.md), and [P06.5 release report](../p06-5/R3_SESSION_ACTIVITY_AND_RECONCILIATION_REPORT.md). The vendor-document observations are historical as of the source's stated date, not newly verified current entitlements.
+
+| Target | Evidence already present | Current P06.6 live disposition |
+| --- | --- | --- |
+| ChatGPT Project | Historical transport demo only; no learner-state read/write proof | BLOCKED |
+| Codex local | Historical pinned CLI loopback bearer read proof | BLOCKED pending current scoped read and native write qualification |
+| Codex hosted | Documented transport; hosted issuer not qualified | BLOCKED |
+| Antigravity IDE | Documented only | BLOCKED |
+| Gemini Chat | Documented only; actual account eligibility not verified | BLOCKED |
+| Gemini CLI | Documented only, separate from Chat | BLOCKED |
+| Local reference | Synthetic P06.5 implementation accepted | BLOCKED for live learner access |
+
+Keep the current private checkpoint/file workflow on the existing ChatGPT and local Codex contexts, not as an authoritative cloud save. No client has a qualified P06.6 write path at this checkpoint.
+
+Run `python3.12 tutor/p06-6/capabilities.py` to print a bounded offline diagnostic matrix. `bash scripts/ci/run-validation.sh p066-preflight` runs deterministic conformance and protected-path checks. This is not a discovery call, learner authentication or a live permission decision. The inventory code cannot grant learner access. No dynamic model-supplied capability flags are accepted. P06.6A completion requires CI evidence; do not infer it from a commit.
+
+Next slice: implement the shared native adapter reference bridge using existing P06.2–P06.5 interfaces; verify protected assessment and confirmation without changing the accepted backend.

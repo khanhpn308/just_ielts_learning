@@ -29,6 +29,7 @@ on:
           - r3-u1-scaffold
           - r3-u1-release
           - r3-final-integrity
+          - p066-preflight
           - scale
 
 permissions:
@@ -84,6 +85,7 @@ jobs:
               ielts-ci/r3-u1-scaffold/*) profile=r3-u1-scaffold ;;
               ielts-ci/r3-u1-release/*) profile=r3-u1-release ;;
               ielts-ci/r3-final-integrity/*) profile=r3-final-integrity ;;
+              ielts-ci/p066-preflight/*) profile=p066-preflight ;;
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
@@ -93,14 +95,14 @@ jobs:
             exit 2
           fi
           case "$profile" in
-            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|scale) ;;
+            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|scale) ;;
             *) exit 2 ;;
           esac
           printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
           python3.12 -m pip install --disable-pip-version-check -r supabase/p06-1/requirements.txt
           python3.12 -c 'import sys, unicodedata; assert sys.version_info[:2] == (3,12); assert unicodedata.unidata_version == "15.0.0"'
           python3.12 -c 'from jsonschema import FormatChecker; assert {"date", "date-time", "uuid"} <= FormatChecker().checkers.keys(), "Missing required JSON Schema format checkers"'
-          if [[ "$profile" != quick && "$profile" != r3-u1-scaffold && "$profile" != r3-final-integrity ]]; then
+          if [[ "$profile" != quick && "$profile" != r3-u1-scaffold && "$profile" != r3-final-integrity && "$profile" != p066-preflight ]]; then
             docker version
             docker compose version
             [[ "$(docker context inspect default --format '{{.Endpoints.docker.Host}}')" == unix:///var/run/docker.sock ]]
