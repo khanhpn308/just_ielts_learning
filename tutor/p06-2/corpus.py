@@ -5,6 +5,7 @@ from itertools import islice
 from pathlib import Path
 
 from feedback import (
+    AssessmentMode,
     Exercise,
     LearnerTurn,
     ObservedSubmission,
@@ -44,7 +45,11 @@ class Corpus:
         except (OSError, ValueError) as exc:
             raise ReadFailure(f"SOURCE_UNAVAILABLE: {relative}") from exc
 
-    def resolve(self, intent):
+    def resolve(self, intent, *, mode=None):
+        if mode is not AssessmentMode.CLEAR:
+            return {"status": "ASSESSMENT_CONTEXT_REQUIRED", "stage": Stage.AWAITING_RESPONSE}
+        if INTENTS.get(intent.name, {}).get("route") not in {"corpus", "evidence"}:
+            return {"status": "UNSUPPORTED_ROUTE"}
         self.load("indexes/request_router.json")
         availability = self.load("indexes/availability.json")
         if intent.name == "VIEW_ROADMAP":
@@ -315,6 +320,12 @@ class Corpus:
             return {"status": "RELEASE_AUTHORIZATION_REQUIRED", "stage": Stage.AWAITING_RESPONSE}
         if exercise is not None and exercise is not turn.exercise:
             return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
+        try:
+            return self._feedback(turn, submission)
+        except Exception:  # noqa: BLE001 - file and adapter failures may contain protected data
+            return {"status": "UNAVAILABLE", "reason": "FEEDBACK_UNAVAILABLE"}
+
+    def _feedback(self, turn, submission):
         exercise = turn.exercise
         numbers = solution_request(turn.message)
         requested, observed = (), None
@@ -332,6 +343,17 @@ class Corpus:
         result = transition(exercise, observed, requested=requested)
         if result["status"] != "ELIGIBLE":
             return result
+        if exercise.skill == "vocabulary":
+            # Slot identifiers and unscoped evidence can disclose recall targets.
+            attempted = len(result["attempted"])
+            return {
+                "status": "FEEDBACK_READY" if attempted else "SCOPED_SOLUTIONS_UNAVAILABLE",
+                "stage": Stage.FEEDBACK_RELEASED if attempted else result["stage"],
+                "assessment_stage": result["stage"],
+                "attempted_count": attempted,
+                **{key: result[key] for key in ("observation", "grading", "unavailable_dimensions",
+                                                "verified_accuracy", "official_band", "estimated_band")},
+            }
         scope = {"skill": exercise.skill, "part": exercise.part, "task_type": exercise.task_type}
         result |= self.evidence(scope, "SUBMIT_ANSWERS" if observed else "REQUEST_SOLUTIONS")
         if exercise.skill == "reading" and self.private_projection and exercise.private_projection:

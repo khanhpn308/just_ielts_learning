@@ -16,6 +16,13 @@ class Stage(StrEnum):
     FEEDBACK_RELEASED = "FEEDBACK_RELEASED"
 
 
+class AssessmentMode(StrEnum):
+    CLEAR = "CLEAR"
+    ACTIVE = "ACTIVE"
+    UNVERIFIED = "UNVERIFIED"
+    MISMATCH = "MISMATCH"
+
+
 class Slot(NamedTuple):
     id: str
     target: str | None = None

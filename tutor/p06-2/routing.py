@@ -6,12 +6,23 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from feedback import LearnerTurn, ObservedSubmission, Stage, normalize, solution_request
+from feedback import (
+    AssessmentMode,
+    Exercise,
+    LearnerTurn,
+    ObservedSubmission,
+    Stage,
+    normalize,
+    solution_request,
+)
 from retrieval import Query, ReadFailure, contract, date_window, same_snapshot
 
 REGISTRY = json.loads(Path(__file__).with_name("intent-registry.v1.json").read_text())
 INTENTS = REGISTRY["intents"]
 PROPOSALS = {key for key, item in INTENTS.items() if item["route"] == "proposal"}
+SAVE_ACTIONS = {"SAVE_PROGRESS", "END_SESSION", "PAUSE_SESSION", "END_WITHOUT_SAVE", "CONFIGURE_AUTO_SAVE"}
+FEEDBACK = {"SUBMIT_ANSWERS", "ASSESS_RESPONSE", "REQUEST_SOLUTIONS"}
+RETRIEVAL_ROUTES = {"session", "read", "corpus", "evidence"}
 VOCAB_DAYS = {"REVIEW_TODAY_VOCABULARY": "today", "REVIEW_YESTERDAY_VOCABULARY": "yesterday"}
 SKILLS = {"reading", "listening", "writing", "speaking"}
 SESSION_FIELDS = ("skill", "source_ref_id")
@@ -49,6 +60,20 @@ class Context:
     now: datetime | None = None  # trusted adapter capture for date-window defaults
     actual_turn: bool = True  # false for quoted/example material supplied as its own input
     default: Intent = field(default_factory=lambda: Intent("LEARN_VOCABULARY"))
+    assessment: Exercise | AssessmentMode | None = None
+
+
+def _assessment_mode(context, turn):
+    if not isinstance(turn, LearnerTurn) or not context.actual_turn:
+        return AssessmentMode.UNVERIFIED
+    expected = context.assessment
+    if expected is AssessmentMode.CLEAR:
+        return AssessmentMode.CLEAR if turn.exercise is None else AssessmentMode.MISMATCH
+    if isinstance(expected, Exercise):
+        return AssessmentMode.ACTIVE if expected is turn.exercise else AssessmentMode.MISMATCH
+    if expected is None and isinstance(turn.exercise, Exercise):
+        return AssessmentMode.ACTIVE
+    return AssessmentMode.UNVERIFIED
 
 
 def normalized_topic(text):
@@ -66,7 +91,7 @@ def action(text):
     if exact:
         text = exact[1]
         scope["session_id"] = exact[2]
-    for name in PROPOSALS:
+    for name in SAVE_ACTIONS:
         if any(re.fullmatch(pattern, text) for pattern in INTENTS[name]["action"]):
             if name == "CONFIGURE_AUTO_SAVE" and not scope:
                 return Intent(name, {"enabled": text.startswith(("enable", "turn on", "bật", "hãy bật",
@@ -191,7 +216,9 @@ def _session_topic(context, row):
     return context.topics.get((row["session_id"], row["revision"]))
 
 
-def _selection(reader, intent, context):
+def _selection(reader, intent, context, turn=None):
+    if _assessment_mode(context, turn) is not AssessmentMode.CLEAR:
+        raise ReadFailure("ASSESSMENT_CONTEXT_REQUIRED")
     scope = intent.scope
     name = intent.name
     filters = _filters(scope, SESSION_FIELDS)
@@ -246,7 +273,9 @@ def _selection(reader, intent, context):
     return {"status": status, "session_id": target, "checkpoint": summary}
 
 
-def _vocabulary(reader, scope, *, period=None, session_id=None):
+def _vocabulary(reader, scope, *, mode=None, period=None, session_id=None):
+    if mode is not AssessmentMode.CLEAR:
+        raise ReadFailure("ASSESSMENT_CONTEXT_REQUIRED")
     filters = _filters(scope, ("source_ref_id", "entry_keys"))
     operation = "list_studied_items" if "entry_keys" in filters else "get_recent_vocabulary"
     if operation == "list_studied_items":
@@ -301,30 +330,36 @@ def _read_queries(intent, context):
     raise ReadFailure("INVALID_SCOPE")
 
 
-def _propose(reader, intent, context):
+def _propose(reader, intent, context, turn=None):
     name = intent.name
-    if name == "END_WITHOUT_SAVE":
-        if intent.scope and not _matches(context.current, intent.scope):
-            return {"status": "EXACT_CURRENT_SESSION_REQUIRED"}
-        return {"status": "ENDED_WITHOUT_SAVE", "proposal": {"action": name, "authorized": False,
-                                                           "persisted": False}}
+    if (not isinstance(turn, LearnerTurn) or not context.actual_turn or name not in SAVE_ACTIONS
+            or action(normalize(turn.message)) != intent):
+        return {"status": "CONFIRM_ACTION"}
     proposal = {"action": name, "authorized": False, "persisted": False}
     if name == "CONFIGURE_AUTO_SAVE":
         return {"status": "PROPOSAL_ONLY", "proposal": proposal | {"enabled": intent.scope["enabled"]}}
+    if _assessment_mode(context, turn) is not AssessmentMode.CLEAR:
+        status = "END_WITHOUT_SAVE_PENDING" if name == "END_WITHOUT_SAVE" else "PROPOSAL_DEFERRED"
+        return {"status": status, "proposal": proposal | {"pending": ["ASSESSMENT_BOUNDARY_RESOLUTION"]}}
+    if name == "END_WITHOUT_SAVE":
+        if intent.scope and not _matches(context.current, intent.scope):
+            return {"status": "EXACT_CURRENT_SESSION_REQUIRED"}
+        return {"status": "ENDED_WITHOUT_SAVE", "proposal": proposal}
     if not intent.scope and context.current is None:
         return {"status": "ACTUAL_SESSION_CONTEXT_REQUIRED"}
-    selection = _selection(reader, intent, context)
+    selection = _selection(reader, intent, context, turn)
     if selection["status"] not in {"CURRENT_UNSAVED", "ACTIVE_CHECKPOINT", "PAUSED_CHECKPOINT", "CLOSED_CHECKPOINT"}:
-        return selection
+        return {"status": selection["status"]}
     if selection["status"] == "CLOSED_CHECKPOINT":
-        return selection | {"status": "ALREADY_CLOSED_NO_PROPOSAL"}
-    proposal |= {"session_id": selection["session_id"], "session_state": selection["status"]}
+        return {"status": "ALREADY_CLOSED_NO_PROPOSAL"}
+    proposal["session_state"] = selection["status"]
     if "checkpoint" in selection:
         page = selection["checkpoint"].data
         row = page["records"][0]
-        proposal |= {"owner_revision": page["revision"], "session_revision": row["revision"],
-                     "source_ref_id": row["source_ref_id"], "unfinished_item": row["current_item"],
-                     "next_action": row["next_action"]}
+        if (type(row["revision"]) is not int or type(page["revision"]) is not int
+                or not 0 <= row["revision"] <= page["revision"]):
+            raise ReadFailure("INVALID_SESSION_REVISION")
+        proposal |= {"owner_revision": page["revision"], "session_revision": row["revision"]}
     else:
         proposal["verification_required"] = "AUTHORITATIVE_ABSENCE_AND_OPENING_EVIDENCE"
     proposal["pending"] = ["EXACT_OBSERVATION_PLAN", "TRUSTED_EVIDENCE", "AUTHORIZATION"]
@@ -398,34 +433,48 @@ def validate_scope(intent, route):
 
 def _route(reader, corpus, intent, context, turn, submission):
     name, scope = intent.name, intent.scope
+    if not context.actual_turn:
+        return {"status": "DISCUSSION"}
     if name in {"DISCUSSION", "UNKNOWN", "CONFIRM_ACTION"}:
         return {"status": name}
-    if turn.exercise and turn.exercise.recall and (
-            name == "DEFAULT" or INTENTS[name]["route"] in {"corpus", "read", "session"}):
-        return {"status": "AWAITING_RESPONSE", "stage": Stage.AWAITING_RESPONSE}
+    route = INTENTS.get(name, {}).get("route")
+    mode = _assessment_mode(context, turn)
+    if name in SAVE_ACTIONS and route == "proposal":
+        return _propose(reader, intent, context, turn)
+    if name in FEEDBACK and route == "feedback":
+        if mode is AssessmentMode.MISMATCH:
+            return {"status": "SCOPE_MISMATCH", "stage": Stage.AWAITING_RESPONSE}
+        if not isinstance(turn, LearnerTurn) or turn.exercise is None:
+            return {"status": "EXACT_EXERCISE_REQUIRED", "stage": Stage.PREPARATION}
+        if mode is AssessmentMode.ACTIVE:
+            return corpus.feedback(turn, submission=submission)
+    if mode is not AssessmentMode.CLEAR:
+        status = {AssessmentMode.ACTIVE: "AWAITING_RESPONSE", AssessmentMode.MISMATCH: "SCOPE_MISMATCH",
+                  AssessmentMode.UNVERIFIED: "ASSESSMENT_CONTEXT_REQUIRED"}[mode]
+        return {"status": status, "stage": Stage.AWAITING_RESPONSE}
     if name == "DEFAULT":
-        if context.active_task and context.active_task.name in INTENTS.keys() - PROPOSALS:
+        if (context.active_task
+                and INTENTS.get(context.active_task.name, {}).get("route") in RETRIEVAL_ROUTES | {"feedback"}):
             return _route(reader, corpus, context.active_task, context, turn, submission)
         page = reader.first(Query.build("get_due_reviews", limit=10))
         if page.data["records"]:
             return {"status": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS", "pages": [page]}
-        return _route(reader, corpus, context.default, context, turn, submission)
-    route = INTENTS[name]["route"]
-    if route == "feedback":
-        return corpus.feedback(turn, submission=submission)
+        if INTENTS.get(context.default.name, {}).get("route") in RETRIEVAL_ROUTES | {"feedback"}:
+            return _route(reader, corpus, context.default, context, turn, submission)
+        return {"status": "UNSUPPORTED_ROUTE"}
+    if route not in RETRIEVAL_ROUTES:
+        return {"status": "UNSUPPORTED_ROUTE"}
     validate_scope(intent, route)
-    if route == "proposal":
-        return _propose(reader, intent, context)
     if route == "session":
-        result = _selection(reader, intent, context)
+        result = _selection(reader, intent, context, turn)
         if "checkpoint" in result and (name == "REVIEW_SESSION_VOCABULARY" or "activity" in scope):
-            pages = _vocabulary(reader, scope, session_id=result["session_id"])
+            pages = _vocabulary(reader, scope, mode=mode, session_id=result["session_id"])
             same_snapshot([result["checkpoint"], *pages])
             result["pages"] = pages
         return result
     if route == "read":
         if name in VOCAB_DAYS:
-            return {"status": "OK", "pages": _vocabulary(reader, scope, period=VOCAB_DAYS[name])}
+            return {"status": "OK", "pages": _vocabulary(reader, scope, mode=mode, period=VOCAB_DAYS[name])}
         profile = None
         try:
             queries = _read_queries(intent, context)
@@ -441,7 +490,7 @@ def _route(reader, corpus, intent, context, turn, submission):
         status = {"REVIEW_DUE_VOCABULARY": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS",
                   "CHECK_SYNC": "RECEIPT_LOOKUP_ONLY" if "event_id" in scope else "CONNECTION_ONLY"}.get(name, "OK")
         return {"status": status, "pages": pages}
-    return corpus.resolve(intent)
+    return corpus.resolve(intent, mode=mode)
 
 
 def route_turn(message, reader, corpus, *, proposal=None, context=None, exercise=None, submission=None):
@@ -450,13 +499,17 @@ def route_turn(message, reader, corpus, *, proposal=None, context=None, exercise
     if exercise is not None and exercise is not turn.exercise:
         return {"version": REGISTRY["version"], "intent": "UNKNOWN", "status": "SCOPE_MISMATCH"}
     observed = isinstance(submission, ObservedSubmission) and submission.turn is turn
+    mode = _assessment_mode(context, turn)
+    if proposal is not None and mode is not AssessmentMode.CLEAR:
+        proposal = Intent(proposal.name)
     intent = classify(turn.message, None if observed else proposal, actual_turn=context.actual_turn)
-    if intent.name == "UNKNOWN" and observed:
+    if observed and intent.name not in SAVE_ACTIONS | FEEDBACK | {"DISCUSSION"}:
         intent = Intent("SUBMIT_ANSWERS")
-    if intent.name == "UNKNOWN" and not turn.message.strip():
+    if intent.name == "UNKNOWN" and context.actual_turn and not turn.message.strip():
         intent = Intent("DEFAULT")
     try:
         result = _route(reader, corpus, intent, context, turn, submission)
     except ReadFailure as exc:
-        result = {"status": "UNAVAILABLE", "reason": exc.code}
+        reason = exc.code if mode is AssessmentMode.CLEAR else "FEEDBACK_UNAVAILABLE"
+        result = {"status": "UNAVAILABLE", "reason": reason}
     return {"version": REGISTRY["version"], "intent": intent.name, **result}

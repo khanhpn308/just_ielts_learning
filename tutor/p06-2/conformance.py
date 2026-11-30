@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 from corpus import Corpus
 from feedback import (
+    AssessmentMode,
     Exercise,
     LearnerTurn,
     ObservedSubmission,
@@ -33,6 +34,9 @@ class Deterministic(unittest.TestCase):
         self.calls = []
 
     def turn(self, text, backend=None, **options):
+        context = options.get("context", Context())
+        if not (isinstance(text, LearnerTurn) or options.get("exercise")):
+            options["context"] = replace(context, assessment=AssessmentMode.CLEAR)
         return route_turn(text, Reader(backend), self.corpus, **options)
 
     def test_bilingual_fixtures_and_legacy_registry(self):
@@ -274,7 +278,10 @@ class Deterministic(unittest.TestCase):
                 actual = LearnerTurn("Đây là đáp án của tôi: one short response", exercise)
                 response = Submission(exercise.source, {slot.id: "one short response"}, "actual_user", True)
                 result = self.assert_release(partial(self.turn, actual, submission=ObservedSubmission(actual, response)))
-                self.assertEqual(result["attempted"], [slot.id])
+                if exercise.skill == "vocabulary":
+                    self.assertEqual(result["attempted_count"], 1)
+                else:
+                    self.assertEqual(result["attempted"], [slot.id])
                 self.assertIsNone(result["official_band"])
                 self.assertNotIn("SyntheticRecallTarget", str(result))
                 if exercise.skill in {"writing", "speaking"}:

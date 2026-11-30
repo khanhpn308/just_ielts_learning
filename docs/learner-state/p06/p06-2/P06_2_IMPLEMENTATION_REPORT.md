@@ -75,3 +75,36 @@ The corpus now resolves solution scope directly from the actual learner message 
 P06.3 needs independently verified source identity and scope, actual learner-origin observations, stable observation IDs, evidence modality and a trusted issuer with replayable provenance. P06.4 and P06.5 own the scoped authorization, stable batch/event IDs, submission, receipt verification and recovery work. New lineage for closed continuation and live assessment visibility still require their respective contracts.
 
 Retain `P02_1B_BLOCKED`, `S1_BLOCKED` and `WAIT_FOR_UPSTREAM`. AC-11 and AC-15 remain open. Hosted OAuth, verified retention and accuracy, IELTS band estimates, automated error resolution and production saves remain unavailable. [P06 dependency record](../p06-1/P06_INTEGRATION_DEPENDENCIES.md) · [P00 acceptance criteria](../../ACCEPTANCE_CRITERIA.md)
+
+## R3 complete pedagogical boundary
+
+P06.3 overturned the R2 Gate C disposition by reproducing a recall target leak through manual save. R2 had blocked selected route categories. Proposals could still reach exact session retrieval and return the target in the preview. Candidate and terminal selection paths could also propagate raw checkpoint data. This affected both the Tutor result and any observer of the original tool response. [Reproduction, complete data-flow inventory and intent-by-state coverage](ROUTING_AND_INTEGRATION_TEST_REPORT.md#r3-reproduction-and-data-flow)
+
+The dispatch gate defaults to withholding retrieval for active, unverified and mismatched assessment context. Its enumerated exceptions are scoped R2 feedback and zero-read handling for actual save-related actions. Feedback derives authorization from the actual request or same-turn observed response. The gate removes model-proposed scope before protected dispatch. It checks assessment state before any default read, profile lookup, corpus resolution, session discovery or checkpoint retrieval. Unknown route categories fail closed. Session and vocabulary helpers also require clear context.
+
+Save, end and pause requests during assessment return `PROPOSAL_DEFERRED`. No-save returns `END_WITHOUT_SAVE_PENDING`. Auto-save configuration returns the requested boolean as an unauthorized proposal. The actions leave the captured exercise and observations in adapter-owned state. A verified clear context allows session resolution for regular preparation. The preview is limited to fixed status, lifecycle and validated revisions. Ambiguous or closed results omit the stored checkpoint and selection rows. Exact checkpoint data remains authoritative for later trusted retrieval and execution. D06, deployed Tutor, corpus, predecessor runtime and historical artifacts remain at their baseline versions.
+
+### R3 requirements traceability
+
+| Requirement | Code or contract | Verification |
+| --- | --- | --- |
+| Complete mediation and default denial before transport | `routing.py`, `corpus.py`, adjusted shared and pedagogical contracts | Complete registry challenge, unknown categories and same-category future intents, direct helper calls, default and fallback tests |
+| Safe save handling and minimal projection | `routing.py`, intent matrix | English and Vietnamese requests, pending end and pause, closed and ambiguous status paths, real MCP canary and projection mutation |
+| Full observable boundary and safe failures | `retrieval.py`, `corpus.py`, `challenge.py`, `integration.py` | Zero calls under protection, both live wire representations, schema-valid nested canaries, raw exception and log checks |
+| Exercise and feedback scope integrity | `feedback.py`, `routing.py`, `corpus.py` | Partial, scoped, stale, conflicting, copied and echo controls, paired S04 and authored combined keys, Reading R2 tripwire |
+| Independent challenge and predecessor preservation | `challenge.py`, opt-in integration, `run.sh` | Historical and mutation controls, deterministic and live suites, fresh P05 smoke, retained replay and scale evidence |
+
+### R3 acceptance gates
+
+| Gate | R3 disposition |
+| --- | --- |
+| A. Bounded dispatch | Pass. All 33 registered intents have explicit challenge cases. The original 47 bilingual routing fixtures and normal reading, teaching, evidence and state routes passed. |
+| B. Exact sessions | Pass. Real exact UUID and revision, opposing owner/skill, multiple candidates, scoped topic and closed continuation. Protected requests made zero session reads. |
+| C. Feedback boundaries | Pass for the reference layer. Both original defects fail on historical implementations and pass on R3. The independent challenge covered final values, corpus opens, real MCP calls, both wire representations and failure paths. |
+| D. Cursor recovery | Pass. Live stale cursor replacement and deterministic invalid, mismatched and incomplete page checks. |
+| E. Save proposals | Pass. Actual actions, zero-call deferral, minimal ready previews and no-write behavior. Both owner revisions and all 18 relation hashes matched around the challenge. |
+| F. Existing behavior | Pass. Fresh P06.1 and P05 smoke regressions. Retained verified P03–P05 replay and scale evidence. |
+
+R3 changes the six reference or test modules `routing.py`, `retrieval.py`, `feedback.py`, `corpus.py`, `conformance.py`, and `integration.py`. It adds `challenge.py` and links it through `run.sh`. It updates the feedback and shared routing contracts, the intent matrix, this traceability report and the routing test report.
+
+P06.3 owns trusted current-exercise capture and lifecycle transitions, verified learner provenance, exercise identity and modality, durable observation identity and replay protection. The reference can compare a captured exercise with the adapter's current object and requires verified clear context for ordinary reads. P06.4 and P06.5 own authorization and persistence. The live lab used the existing Python protocol client. Production client visibility, direct tool access, cached pages and traces still need deployment verification.

@@ -67,10 +67,13 @@ class Reader:
         try:
             args = query.arguments(cursor)
             request = contract.request_for(query.operation, args)
-        except (KeyError, ValueError, TypeError, ValidationError) as exc:
-            raise ReadFailure("INVALID_SCOPE") from exc
+        except (KeyError, ValueError, TypeError, ValidationError):
+            raise ReadFailure("INVALID_SCOPE") from None
         try:
             data = deepcopy(self.call(query.operation, args))
+        except Exception:  # noqa: BLE001 - transport exceptions can contain raw responses
+            raise ReadFailure("RETRIEVAL_UNAVAILABLE") from None
+        try:
             if (data.keys() == {"status", "code"} and data["status"] == "REJECTED"
                     and data["code"] in GATEWAY_ERRORS):
                 raise ReadFailure(data["code"])
@@ -84,8 +87,8 @@ class Reader:
                 raise ValueError("invalid health result")
         except ReadFailure:
             raise
-        except Exception as exc:
-            raise ReadFailure("RETRIEVAL_UNAVAILABLE") from exc
+        except (ValueError, TypeError, KeyError, AttributeError, ValidationError):
+            raise ReadFailure("RETRIEVAL_UNAVAILABLE") from None
         if data["status"] != "OK":
             raise ReadFailure(data["code"])
         return data
