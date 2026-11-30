@@ -188,6 +188,22 @@ Run [46412325328](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 
 Run [46413161845](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46413161845), SHA `4ef14a981abd72f0acbcbeb9481b8d4e2f5269c0`, job 141829020920, artifact metadata 15376206595, passed: p066-bridge-unit exit 0 / 9 unittest cases; p066-bridge-runtime exit 0 / 10 PASS markers / 84 seconds. profile_result=PASS. Artifact contents not independently downloaded. Initial slice only.
 
-## Extended reference bridge (pending CI)
+## Extended reference bridge (implementation; CI verified below)
 
 Add native-only settings delegation, exact manifest selection from authoritative list with separate read and resume, qualified manifest and activity reconciliation, and an inert complete JSON preview renderer. The native caller owns explicit approval, actual display and trusted ingress; no model tool exposes these operations. A new native action or settings operation invalidates outstanding bridge preview; cross-kind confirmation is refused. Recovery uses exact current list membership, never guessed IDs or silently selected latest plans. An incomplete list remains explicitly marked; no completeness claim. The preview renderer is bounded, preserves all fields and escapes control characters; it is not a tested actual platform UI. Current tests include read-only selection after restart, explicit resume, qualified reconciliation and settings. The backend, previous migrations and corpus remain unchanged. Actual client UI and provenance, protected cache/trace boundaries and cross-client evidence remain open. Do not mark P06.6B fully accepted solely on these tests.
+
+## Extended reference bridge — verified CI evidence (2026-11-30)
+
+- Run [46414060289](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46414060289); profile `p066-bridge`; tested SHA `a71f7d983c623756561b81355f606e88ed9ca795`; run and job `141832124272` completed successfully.
+- Bounded summary (tab-separated fields, preserved exactly):
+
+```text
+p066-bridge-unit	0	0	14	0
+p066-bridge-runtime	0	15	0	64
+profile_result	PASS
+```
+
+- Unit: 14 cases, exit 0. Runtime: 15 PASS markers, exit 0, 64 seconds. Profile PASS at 2026-11-30T11:59:12.0492374Z.
+- Artifact metadata: ID `15376147799`, name `validation-46414060289-1`, 307 bytes, digest `sha256:c66b59ae2f5e16eeb1e8bbbcedaece5c2988d0ad81d960ad680340feef153903`, created 2026-11-30T11:59:13Z, expires 2026-12-03T11:59:12Z, not expired at verification; associated run and head SHA match. Artifact contents were not independently downloaded.
+
+Disposition: `EXTENDED_REFERENCE_BRIDGE_PASS`. This verifies the local synthetic reference implementation only. Actual native UI, trusted platform confirmation/provenance, cache/trace isolation, OAuth/hosted execution and cross-client qualification remain unverified. P06.6B is not declared fully accepted; no live access, production deployment or main merge is authorized by this evidence.
