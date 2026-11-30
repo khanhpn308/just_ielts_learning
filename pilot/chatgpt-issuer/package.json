@@ -1,0 +1,16 @@
+{
+  "name": "ielts-chatgpt-issuer-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node issuer.mjs",
+    "check": "node --check issuer.mjs"
+  },
+  "dependencies": {
+    "oidc-provider": "9.12.2"
+  }
+}
