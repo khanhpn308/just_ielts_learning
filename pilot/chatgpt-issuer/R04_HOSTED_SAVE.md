@@ -17,3 +17,12 @@ native_auth.py: private terminal only, exact pilot owner/project, publishable ke
 6. Do not merge main, enable real learner writes, or claim AC-15 until these gates and long-lived identity/connectivity requirements pass.
 
 All hosted migration history must be reconciled before CLI db push. Production untouched.
+
+
+## R04.2A validation (2026-12-01 ICT)
+
+PASS_R04_INERT_GATE returned by executing exact r04-inert-check.sql on the hosted pilot. CI #25 (46477381042), exact tested commit b5acc4586a62f4edd4c8ec817532a62a640483ee, job 142055082114, bounded summary r04-native-auth-unit exit 0 / 9 unittest cases / profile_result PASS; artifact metadata 15406890811. These are mocked transport tests, not a hosted native JWT test. No R03 plugin reconnection, no write activation.
+
+## R04.2B candidate managed Auth session overlay
+
+Live catalog confirmed all three original authority function bodies exactly equal canonical migration source (not merely matching names); respective MD5 615b47c7b7db5ba58aa647edc0609061, 4a5fe21b12cdbcb5837e0461c1dcb5b3, 19cadf3234b28066ccbb422fb62eb93c. Original authority roles cannot access managed auth schema. r04-hosted-native-auth-boundary.sql replaces exactly one session predicate in each authority with a private boolean lookup; it additionally requires exact pilot owner, trusted physical login and existing owner-installation context/enrollment. This hosted-specific candidate has no login or enrollment creation and no client execute grants. Auth lookup owner postgres is intentionally privileged only for the narrow boolean check; existing learner-data authority ownership, RLS, resource/client checks, expiry, and consent/manifest logic remain unchanged. Native login names are fixed and reserved for this isolated pilot. No service key. SQL guards require canonical bodies and inert state, deny unknown session and public access, and remove temporary role grants. Positive real native login and hosted JWT save still pending; do not enroll until those boundaries are qualified.
