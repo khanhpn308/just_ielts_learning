@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 
 const input = JSON.parse(readFileSync(0, "utf8"));
 const url = new URL(input.url);
-if (url.protocol !== "http:" || url.hostname !== "127.0.0.1" || url.pathname !== "/mcp")
+if (url.protocol !== "http:" || url.hostname !== "127.0.0.1" || url.pathname !== "/mcp/retrieval-v1")
   throw new Error("LOCAL_LAB_REQUIRED");
 const ctx = {
   sanitizationConfig: { enableEnvironmentVariableRedaction: true,

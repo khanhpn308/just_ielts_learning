@@ -136,6 +136,6 @@ if __name__ == "__main__":
         # CI publishes only whitelisted phase and numeric source line, never values.
         frames = traceback.extract_tb(exc.__traceback__)
         for frame in frames:
-            if Path(frame.filename).name in ("_ci_p066_readback.py", "p066_codex_readback_client.py"):
+            if Path(frame.filename).name in ("_ci_p066_readback.py", "p066_codex_readback_client.py", "p066_gemini_client.py"):
                 print(f"READBACK_TEST_LINE {Path(frame.filename).name}:{frame.lineno}", flush=True)
         raise

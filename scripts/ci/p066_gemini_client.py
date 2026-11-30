@@ -27,6 +27,7 @@ def verify_gemini(client, requests, *, cli_check=False):
                "GEMINI_CLI_HOME": directory, "CI": "true", "NO_COLOR": "1",
                "P066_SYNTHETIC_BEARER": client.token}
         if cli_check:
+            print("CONTROL_PHASE gemini_cli_list", flush=True)
             result = subprocess.run(["gemini", "mcp", "list"], cwd=directory,
                                     env=env, capture_output=True, text=True, timeout=90)
             output = re.sub(r"\x1b\[[0-9;]*m", "", result.stdout + result.stderr)
@@ -34,6 +35,7 @@ def verify_gemini(client, requests, *, cli_check=False):
                               result.returncode == 0 and any(
                                   "p061:" in line and re.search(r"\bConnected\b", line)
                                   for line in output.splitlines()))
+        print("CONTROL_PHASE gemini_core_read", flush=True)
         result = subprocess.run(["node", os.environ["P066_GEMINI_PROBE"]],
                                 cwd=directory, env=env, capture_output=True, text=True,
                                 input=json.dumps({"url": url, "tools": [t["name"] for t in fixture.TOOLS],
