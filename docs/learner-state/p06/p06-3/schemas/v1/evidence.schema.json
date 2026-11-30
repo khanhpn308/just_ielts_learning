@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/p06-3/v1/evidence.schema.json",
+  "$defs": {
+    "uuid": {"$ref": "https://schemas.just-ielts-learning.example/v1/common.schema.json#/$defs/uuid"},
+    "event": {
+      "$ref": "https://schemas.just-ielts-learning.example/v1/event.schema.json",
+      "unevaluatedProperties": false
+    },
+    "scope": {"enum": ["LEXICAL_INTRODUCTION", "LEXICAL_ENCOUNTER", "OBJECTIVE_EXACT_FORM"]},
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "installation_id", "owner_id", "auth_session_id", "session_id", "client",
+        "observation_id", "exercise_id", "activity_ref", "source", "action", "mode", "medium", "observed_at", "local_date",
+        "timezone", "utc_offset_seconds"],
+      "properties": {
+        "version": {"const": "p06-3-observation-v1"},
+        "installation_id": {"$ref": "#/$defs/uuid"},
+        "owner_id": {"$ref": "#/$defs/uuid"},
+        "auth_session_id": {"$ref": "#/$defs/uuid"},
+        "session_id": {"$ref": "#/$defs/uuid"},
+        "client": {"const": "p06-3-local-fixture"},
+        "observation_id": {"$ref": "#/$defs/uuid"},
+        "exercise_id": {"$ref": "#/$defs/uuid"},
+        "activity_ref": {"enum": ["EX-AUTH-VOC-EDU-01:3", "VOC-AUTH-EDU-001", "EVU-ADV-U001", "PASSAGE-AUTH-RD01:1"]},
+        "source": {"$ref": "https://schemas.just-ielts-learning.example/v1/common.schema.json#/$defs/source"},
+        "action": {"enum": ["introduce", "encounter", "submit", "open", "activity"]},
+        "mode": {"enum": ["teaching", "independent", "assisted", "qualitative"]},
+        "medium": {"const": "text"},
+        "observed_at": {"$ref": "https://schemas.just-ielts-learning.example/v1/common.schema.json#/$defs/instant"},
+        "local_date": {"type": "string", "format": "date"},
+        "timezone": {"type": "string", "minLength": 1, "maxLength": 128},
+        "utc_offset_seconds": {"type": "integer", "minimum": -64800, "maximum": 64800}
+      }
+    },
+    "capture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["observation"],
+      "properties": {
+        "observation": {"$ref": "#/$defs/observation"},
+        "response": {"type": "string", "minLength": 1, "maxLength": 1000}
+      },
+      "if": {"properties": {"observation": {"properties": {"action": {"const": "submit"}}}}},
+      "then": {"required": ["response"]},
+      "else": {"not": {"required": ["response"]}}
+    },
+    "proposal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "event"],
+      "properties": {
+        "version": {"const": "p06-3-assessment-proposal-v1"},
+        "event": {"$ref": "#/$defs/event"}
+      }
+    },
+    "validated": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "scope", "observation", "event", "introduction_event_id", "eligible"],
+      "properties": {
+        "version": {"const": "p06-3-evidence-v1"},
+        "scope": {"$ref": "#/$defs/scope"},
+        "observation": {"$ref": "#/$defs/observation"},
+        "event": {"$ref": "#/$defs/event"},
+        "introduction_event_id": {"$ref": "#/$defs/uuid"},
+        "eligible": {"type": "boolean"}
+      }
+    },
+    "attestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "observation_id", "event_id", "event_digest", "evidence_digest", "scope", "policy_version"],
+      "properties": {
+        "version": {"const": "p06-3-attestation-v1"},
+        "observation_id": {"$ref": "#/$defs/uuid"},
+        "event_id": {"$ref": "#/$defs/uuid"},
+        "event_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "evidence_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "scope": {"$ref": "#/$defs/scope"},
+        "policy_version": {"const": "learning-policy-v1"}
+      }
+    },
+    "result": {
+      "oneOf": [
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["status", "attestation", "write_authorized"],
+          "properties": {
+            "status": {"enum": ["VALIDATED", "ALREADY_VALIDATED"]},
+            "attestation": {"$ref": "#/$defs/attestation"},
+            "write_authorized": {"const": false}
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false,
+          "required": ["status", "code"],
+          "properties": {
+            "status": {"enum": ["REJECTED", "PENDING", "RECONCILE"]},
+            "code": {"enum": ["AUTH_CONTEXT_REQUIRED", "OBSERVATION_REQUIRED", "OBSERVATION_ALREADY_BOUND",
+              "INVALID_PROPOSAL", "EVIDENCE_BINDING_MISMATCH", "INTRODUCTION_REQUIRED",
+              "LEXICAL_IDENTITY_MISMATCH", "ASSESSMENT_CLAIM_MISMATCH", "INDEPENDENCE_UNVERIFIED",
+              "SEMANTIC_VALIDATION_UNAVAILABLE", "MISMATCH_OBSERVED",
+              "ACTIVITY_OBSERVED", "EXPOSURE_UNRESOLVED", "EVENT_UNSUPPORTED", "EVIDENCE_UNAVAILABLE"]}
+          }
+        }
+      ]
+    }
+  }
+}
