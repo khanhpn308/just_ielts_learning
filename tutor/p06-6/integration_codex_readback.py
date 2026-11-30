@@ -2,6 +2,7 @@
 import io
 import json
 from pathlib import Path
+import traceback
 import sys
 import time
 
@@ -20,9 +21,11 @@ lab = fixture.lab
 
 
 def main():
+    print("CONTROL_PHASE readback_context", flush=True)
     c = ChallengeContext()
     session = c.sessions[0]
     bridge = NativeBridge(c.interaction(session), session)
+    print("CONTROL_PHASE readback_capture", flush=True)
     presented = bridge.action(uid(), "present")
     captured = bridge.action(uid(), "encounter", exercise_id=presented["exercise_id"],
                              introduction=c.intro_event_id)["observation"]
@@ -32,6 +35,7 @@ def main():
     assert validated["status"] == "VALIDATED"
     learning_id = event_id(captured["observation_id"])
 
+    print("CONTROL_PHASE readback_decline", flush=True)
     action = uid()
     bridge.action(action, "message", text="End the session")
     writer = io.StringIO()
@@ -57,32 +61,38 @@ def main():
         except OSError:
             pass
         time.sleep(.25)
+    print("CONTROL_PHASE readback_mcp_start", flush=True)
     with fixture.serve(fixture.mcp.Server(0)) as port:
         client = fixture.Client(port, c.bearer).ready()
         before_hash = fixture.p05.history_hash()
+        print("CONTROL_PHASE readback_before", flush=True)
         before = verify(client, requests)
         lab.check("Codex sees active session and neither pending event before approval",
                   before["session"]["records"][0]["status"] == "active"
                   and before["learning"]["records"] == before["closure"]["records"] == []
                   and fixture.p05.history_hash() == before_hash)
 
+        print("CONTROL_PHASE readback_approve", flush=True)
         writer = io.StringIO()
         grant = review_save(bridge, action, ScriptedLearner(writer, True), writer)
         assert grant["status"] == "REGISTERED"
         approved_preview = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
         assert approved_preview["proposal_digest"] == preview["proposal_digest"]
         registered_hash = fixture.p05.history_hash()
+        print("CONTROL_PHASE readback_registered", flush=True)
         registered = verify(client, requests)
         lab.check("Codex still sees no new receipts before explicit execution",
                   registered == before and registered_hash == before_hash
                   and fixture.p05.history_hash() == registered_hash)
 
+        print("CONTROL_PHASE readback_execute", flush=True)
         fresh = NativeBridge(c.interaction(session), session)
         selected = fresh.select_registered(grant["manifest_id"], grant["manifest_digest"])
         assert selected["code"] == "NEXT_CHUNK_REQUIRED"
         saved = fresh.resume_registered()
         assert saved["status"] == "CLOSED_VERIFIED"
         committed_hash = fixture.p05.history_hash()
+        print("CONTROL_PHASE readback_after", flush=True)
         after = verify(client, requests)
         lab.check("fresh Codex app-server reads closed checkpoint and committed learning and closure receipts",
                   after["session"]["records"][0]["status"] == "closed"
@@ -95,10 +105,12 @@ def main():
                   and after["item"]["revision"] == after["session"]["revision"]
                   and committed_hash != before_hash
                   and fixture.p05.history_hash() == committed_hash)
+        print("CONTROL_PHASE readback_retry", flush=True)
         lab.check("native retry preserves same verified receipts and canonical history",
                   fresh.resume_registered()["receipts"] == saved["receipts"]
                   and NativeBridge(c.interaction(session), session).recover_closed()["receipts"] == saved["receipts"]
                   and fixture.p05.history_hash() == committed_hash)
+        print("CONTROL_PHASE readback_foreign", flush=True)
         foreign = fixture.Client(port, c.foreign).ready()
         isolated = verify(foreign, requests[1:4])
         lab.check("other synthetic learner sees no saved session or receipts",
@@ -107,4 +119,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        # CI publishes only whitelisted phase and numeric source line, never values.
+        frames = traceback.extract_tb(exc.__traceback__)
+        for frame in frames:
+            if Path(frame.filename).name in ("_ci_p066_readback.py", "p066_codex_readback_client.py"):
+                print(f"READBACK_TEST_LINE {Path(frame.filename).name}:{frame.lineno}", flush=True)
+        raise

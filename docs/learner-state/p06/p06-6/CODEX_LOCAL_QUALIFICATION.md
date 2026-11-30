@@ -61,3 +61,8 @@ Run [46429247879](https://github.com/khanhpn308/just_ielts_learning/actions/runs
 ## Stage 3B — integrated Codex read-back (pending CI)
 
 The `p066-codex-readback` profile combines the previously verified private reference review and actual pinned Codex CLI 0.172.0 in one disposable synthetic P06.5/P05 installation. A new validated vocabulary encounter and session closure are prepared; the actual Codex app-server reads profile, session, both exact event receipts and item state before approval, after registration and after explicit execution. Each new client process compares structured read results with direct MCP; verifies active/closed checkpoint, absent/present exact receipts, revision, canonical history stability across reads and retry, and another synthetic learner's empty scoped reads. The independent scripted native channel performs the save, not Codex tools. This is not a real human confirmation, an actual Codex UI, a live write client, or hosted OAuth qualification. No production connection. Pending evidence.
+
+
+### Stage 3B first execution (not accepted)
+
+Run [46430242635](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46430242635), tested SHA `1a13d6c9284915ae43b055b2b701078bb4329ca3`, job 141887749329, artifact metadata 15382713974: exit 1, five PASS markers, 69 seconds, last phase lab_start, diagnostic UNCLASSIFIED. This does not establish a backend defect or an adapter regression. Add bounded phase and test-source-line diagnostics without emitting raw fixture values, tokens, exception messages or learner data. Re-run the same substantive assertions; no backend/schema changes.

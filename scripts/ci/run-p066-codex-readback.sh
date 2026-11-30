@@ -38,9 +38,13 @@ if source.count(marker) != 1:
     raise SystemExit("P06.5 runner contract changed")
 changes = [
     ('-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml)', '-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml -f supabase/p05/compose.yaml)'),
-    ('"${compose[@]}" up -d rest\n', '''psql_lab -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql >/dev/null
+    ('"${compose[@]}" up -d rest\n', '''echo "CONTROL_PHASE readback_p05_auth_grants"
+psql_lab -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql >/dev/null
+echo "CONTROL_PHASE readback_p05_enable"
 psql_lab -U postgres --single-transaction < supabase/p05/enable-lab.sql >/dev/null
+echo "CONTROL_PHASE readback_p061_auth"
 psql_lab -U postgres --single-transaction < supabase/p06-1/auth-lab.sql >/dev/null
+echo "CONTROL_PHASE readback_retrieval_start"
 "${compose[@]}" up -d rest retrieval
 retrieval=$("${compose[@]}" port retrieval 3000)
 [[ $retrieval == 127.0.0.1:* ]]
@@ -55,6 +59,7 @@ end = source.index("\n", start)
 while source[end - 1] == "\\":
     end = source.index("\n", end + 1)
 call = source[start:end].replace("p06_5_submission.py", "_ci_p066_readback.py", 1)
+call = 'echo "CONTROL_PHASE readback_python_start"\n' + call
 (test_dir / "_ci_p066_readback.py").write_bytes(Path(sys.argv[1]).read_bytes())
 (test_dir / "_ci_p066_readback.sh").write_text(source[:start] + call + "\n")
 PY

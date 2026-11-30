@@ -57,11 +57,20 @@ allowed = {"AssertionError", "RuntimeError", "ModuleNotFoundError", "ImportError
            "ValidationError", "HTTPError", "CalledProcessError"}
 counts = Counter()
 phases = {"checkout_start", "checkout_done", "mount_permissions_ok", "lab_start", "lab_done"}
+phases.update({"readback_p05_auth_grants", "readback_p05_enable", "readback_p061_auth",
+               "readback_retrieval_start", "readback_python_start", "readback_context",
+               "readback_capture", "readback_decline", "readback_mcp_start", "readback_before",
+               "readback_approve", "readback_registered", "readback_execute", "readback_after",
+               "readback_retry", "readback_foreign"})
 last_phase = None
+readback_lines = []
 with Path(sys.argv[1]).open(errors="replace") as stream:
     for line in stream:
         if line.startswith("CONTROL_PHASE ") and line.strip().split(" ", 1)[1] in phases:
             last_phase = line.strip().split(" ", 1)[1]
+        location = re.fullmatch(r"READBACK_TEST_LINE (_ci_p066_readback\.py|p066_codex_readback_client\.py):([0-9]{1,4})", line.strip())
+        if location:
+            readback_lines.append(location[0].split(" ", 1)[1])
         lowered = line.lower()
         if "permission denied" in lowered:
             counts["permission_denied"] += 1
@@ -82,6 +91,8 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
             counts["error_line"] += 1
 if last_phase is not None:
     print(f"control_phase\t{last_phase}")
+for location in readback_lines[-4:]:
+    print(f"test_location\t{location}")
 for label, count in sorted(counts.items()):
     print(f"diagnostic\t{label}\t{count}")
 if not counts:
