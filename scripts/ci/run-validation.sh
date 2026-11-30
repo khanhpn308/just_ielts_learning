@@ -5,8 +5,8 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.."
 profile=${1:-}
 case "$profile" in
-  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|scale) ;;
-  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|scale} [new-report-directory]' >&2; exit 2 ;;
+  quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|scale) ;;
+  *) echo 'Usage: run-validation.sh {quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|scale} [new-report-directory]' >&2; exit 2 ;;
 esac
 if [[ -n "${2:-}" ]]; then
   mkdir -m 700 -- "$2"
@@ -163,6 +163,10 @@ case "$profile" in
     ;;
   p066-codex-retrieval)
     run_test p066-codex-retrieval bash scripts/ci/run-p066-codex-retrieval.sh
+    ;;
+  p066-native-review)
+    run_test p066-native-review-unit python3.12 tutor/p06-6/test_native_console.py
+    run_test p066-native-review-runtime bash scripts/ci/run-p066-native-review.sh
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale

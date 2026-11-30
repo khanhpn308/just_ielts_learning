@@ -46,3 +46,8 @@ Exit 0, 75 PASS markers, zero unittest cases, 80 seconds; profile PASS at 2026-1
 Artifact metadata verified: ID `15377974587`, name `validation-46420080992-1`, 298 bytes, digest `sha256:99772f82e974a5d94418482e8756f0f88cd47bae43c3eca98484bf4f70bdd9d1`, created 2026-11-30T12:36:59Z, expires 2026-12-03T12:36:58Z, not expired at verification; associated run and SHA match. Artifact bytes were not independently downloaded.
 
 Disposition: `P06_6C_RETRIEVAL_PASS` for synthetic local read qualification only. Native UI and confirmation, write and receipt lifecycle qualification, live learner/account qualification, hosted OAuth and cross-client validation remain open. No production or main merge authorized.
+
+
+## Stage 3A — private native review and receipt lifecycle (pending CI)
+
+The separate reference review function displays the full bounded inert save preview to private caller-owned streams, flushes it, and requires an exact explicit approval line bound to the displayed digest. Decline, EOF, wrong digest and display failures cannot register through this function. A successful approval only registers a plan; native selection and execution are separate. The real P06.5 synthetic lab tests refusal without writes, registration, restart, explicit execution and exact receipt retry/recovery. The scripted CI learner is not a human or a Codex UI; the reference function cannot authenticate its streams. Do not register it as a model tool or connect untrusted input. The actual Codex native interaction channel, user identity and model/client trace boundary are still unqualified. No live write capability or production connection is enabled. Profile `p066-native-review` runs unit and synthetic runtime tests. Pending CI evidence.
