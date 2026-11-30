@@ -97,3 +97,19 @@ APPLY: The push workflow filters only the explicit dispatch namespace and existi
 EXECUTE: Use the GitHub connector's create_branch operation with the explicit SHA. Confirm the resulting ref and look for the corresponding actual Actions run. GitHub API ref creation may not deliver a matching push event; connector permissions or workflow policy can also prevent execution. This is a pilot until a real run is observed. Do not create another branch or tag for the same request without checking whether a run already exists. A failed job can be retried using the authorized rerun operation when appropriate. Existing tag activation remains the fallback.
 
 OUTPUT: Record the exact ref, commit, selected profile, run URL/ID, conclusion, and bounded summary. Branch creation alone is not execution evidence. No production activation or additional infrastructure is implied.
+
+
+## Verified branch-dispatch pilot and mutation evidence
+
+Run [46395585963](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46395585963), workflow run number 5, was triggered by GitHub connector branch creation (push event) on `ci/dispatch/r3-mutations/ef2065440127bb6d07beb15c574886f1a68d0d6a`. Run metadata and checkout logs confirm exact SHA `ef2065440127bb6d07beb15c574886f1a68d0d6a`. The job completed successfully; artifact `15366366109` contains the bounded summary. The job logs report:
+
+| Suite | Exit | PASS markers | Seconds |
+| --- | ---: | ---: | ---: |
+| r3-mutation-baseline | 0 | 9 | 86 |
+| r3-m1-registration-detected | 0 | 5 | 56 |
+| r3-m2-confirmation-detected | 0 | 6 | 58 |
+| r3-m3-masked-control | 0 | 6 | 58 |
+
+`profile_result=PASS`; `mutation_m3=MASKED_IN_TESTED_SCENARIO_NOT_DETECTED`. M1 and M2 demonstrated the specified adverse outcomes in independently mutated disposable labs. M3's earlier execution gate still rejected the activity-first scenario; the clean closure control succeeded. M3 is not killed and global equivalence is not established. Review reachability and any remaining unique final-closure predicates before final acceptance. Do not rerun the completed profile solely to update reports.
+
+Branch dispatch is verified for this repository and checkpoint. It does not imply support for arbitrary repositories or identities. Preserve the dispatch branch as an evidence reference. The GitHub connector's generic authenticated GET for repository workflow runs can retrieve push-triggered runs by exact head SHA and event; the commit workflow-runs convenience operation is PR-filtered. Verify the exact branch, SHA, run ID, job conclusion and log summary before accepting any future run. No manual WSL activation is required for this verified dispatch path.
