@@ -45,3 +45,23 @@
 !cloud-runtime/test-oidc-adapter.mjs
 !cloud-runtime/issuer.mjs
 !cloud-runtime/native-read.mjs
+
+# Narrow immutable authored pilot bundle, not the full library.
+!cloud-runtime/pinned_catalog.py
+!cloud-runtime/test_pinned_catalog.py
+!indexes/
+!indexes/vocabulary_index.json
+!indexes/library_units.json
+!curriculum/
+!curriculum/tracks.json
+!curriculum/topics.json
+!curriculum/units/
+!curriculum/units/EVU-ADV.jsonl
+!knowledge/
+!knowledge/vocabulary/
+!knowledge/vocabulary/topics/
+!knowledge/vocabulary/topics/education_and_learning.json
+!knowledge/vocabulary/exercises/
+!knowledge/vocabulary/exercises/education_and_learning_practice.json
+!knowledge/vocabulary/answer_keys/
+!knowledge/vocabulary/answer_keys/education_and_learning_keys.json

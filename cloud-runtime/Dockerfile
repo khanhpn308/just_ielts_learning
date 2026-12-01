@@ -25,6 +25,14 @@ COPY supabase/p06-1/contract.py /app/supabase/p06-1/
 COPY supabase/p04/lexical.py /app/supabase/p04/
 COPY docs/learner-state/ /app/docs/learner-state/
 COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs cloud-runtime/mcp-read.mjs cloud-runtime/test-mcp-read.mjs cloud-runtime/oidc-adapter.mjs cloud-runtime/oidc-storage.py cloud-runtime/test-oidc-adapter.mjs cloud-runtime/issuer.mjs cloud-runtime/native-read.mjs /app/cloud-runtime/
+# Exact authored pilot dependencies; no .git, learner state, or whole corpus.
+COPY indexes/vocabulary_index.json indexes/library_units.json /app/cloud-catalog/indexes/
+COPY curriculum/tracks.json curriculum/topics.json /app/cloud-catalog/curriculum/
+COPY curriculum/units/EVU-ADV.jsonl /app/cloud-catalog/curriculum/units/
+COPY knowledge/vocabulary/topics/education_and_learning.json /app/cloud-catalog/knowledge/vocabulary/topics/
+COPY knowledge/vocabulary/exercises/education_and_learning_practice.json /app/cloud-catalog/knowledge/vocabulary/exercises/
+COPY knowledge/vocabulary/answer_keys/education_and_learning_keys.json /app/cloud-catalog/knowledge/vocabulary/answer_keys/
+COPY cloud-runtime/pinned_catalog.py cloud-runtime/test_pinned_catalog.py /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
@@ -34,5 +42,8 @@ RUN python /app/cloud-runtime/verify-runtime.py \
  && cd /app/pilot/chatgpt-issuer && npm run check && node --test test_ui_pilot.mjs
 RUN node --test /app/cloud-runtime/test-server.mjs /app/cloud-runtime/test-mcp-read.mjs /app/cloud-runtime/test-oidc-adapter.mjs
 RUN node --check /app/cloud-runtime/issuer.mjs && node --check /app/cloud-runtime/native-read.mjs
+# Fail the candidate build if any source blob or inherited semantic check fails.
+RUN python /app/cloud-runtime/pinned_catalog.py /app/cloud-catalog \
+ && python /app/cloud-runtime/test_pinned_catalog.py
 EXPOSE 10000
 CMD ["node", "/app/cloud-runtime/server.mjs"]
