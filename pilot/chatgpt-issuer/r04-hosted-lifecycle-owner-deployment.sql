@@ -92,12 +92,24 @@ BEGIN
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO original_meta FROM pg_proc WHERE oid=target;
     original := pg_get_functiondef(target);
-    before_text := change.old_body;
-    after_text := change.new_body;
+    -- SQL Editor/Windows clipboard may convert literal LF into CRLF.
+    -- Normalize patch literals only, never the stored function or expected hash.
+    before_text := replace(change.old_body, chr(13)||chr(10), chr(10));
+    after_text := replace(change.new_body, chr(13)||chr(10), chr(10));
+    IF strpos(before_text,chr(13))>0 OR strpos(after_text,chr(13))>0
+    THEN RAISE EXCEPTION 'R04_UNEXPECTED_PATCH_LINE_ENDING'; END IF;
     expected := change.occurrence_count;
     IF (length(original)-length(replace(original,before_text,''))) <> expected*length(before_text)
       OR strpos(original,after_text)>0 THEN RAISE EXCEPTION 'R04_LIFECYCLE_ANCHOR_MISMATCH'; END IF;
     EXECUTE replace(original,before_text,after_text);
+    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM
+        CASE change.signature
+          WHEN 'ielts_p03_private.project_v1(learner_private.learning_events)' THEN '96f7049918c97b0ffc2af5836470423c'
+          WHEN 'ielts_p03_private.resolve_reducer(text,smallint)' THEN '2288ad0e5b9ab4dd72088e07a228d273'
+          WHEN 'ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)' THEN '22e5f11f9c583d8ec652a89cae1a3676'
+          WHEN 'ielts_p064_private.request_v1(jsonb,text,jsonb)' THEN '21b485951b70d23f9afaf28337cdf033'
+        END
+    THEN RAISE EXCEPTION 'R04_PATCH_FINGERPRINT_MISMATCH: %', change.signature; END IF;
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO final_meta FROM pg_proc WHERE oid=target;
     IF final_meta IS DISTINCT FROM original_meta THEN
@@ -134,12 +146,24 @@ BEGIN
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO original_meta FROM pg_proc WHERE oid=target;
     original := pg_get_functiondef(target);
-    before_text := change.old_body;
-    after_text := change.new_body;
+    -- SQL Editor/Windows clipboard may convert literal LF into CRLF.
+    -- Normalize patch literals only, never the stored function or expected hash.
+    before_text := replace(change.old_body, chr(13)||chr(10), chr(10));
+    after_text := replace(change.new_body, chr(13)||chr(10), chr(10));
+    IF strpos(before_text,chr(13))>0 OR strpos(after_text,chr(13))>0
+    THEN RAISE EXCEPTION 'R04_UNEXPECTED_PATCH_LINE_ENDING'; END IF;
     expected := change.occurrence_count;
     IF (length(original)-length(replace(original,before_text,''))) <> expected*length(before_text)
       OR strpos(original,after_text)>0 THEN RAISE EXCEPTION 'R04_LIFECYCLE_ANCHOR_MISMATCH'; END IF;
     EXECUTE replace(original,before_text,after_text);
+    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM
+        CASE change.signature
+          WHEN 'ielts_p03_private.project_v1(learner_private.learning_events)' THEN '96f7049918c97b0ffc2af5836470423c'
+          WHEN 'ielts_p03_private.resolve_reducer(text,smallint)' THEN '2288ad0e5b9ab4dd72088e07a228d273'
+          WHEN 'ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)' THEN '22e5f11f9c583d8ec652a89cae1a3676'
+          WHEN 'ielts_p064_private.request_v1(jsonb,text,jsonb)' THEN '21b485951b70d23f9afaf28337cdf033'
+        END
+    THEN RAISE EXCEPTION 'R04_PATCH_FINGERPRINT_MISMATCH: %', change.signature; END IF;
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO final_meta FROM pg_proc WHERE oid=target;
     IF final_meta IS DISTINCT FROM original_meta THEN
@@ -169,11 +193,14 @@ BEGIN
  ) AS e(signature,body_md5)
  LEFT JOIN pg_proc p ON p.oid=to_regprocedure(e.signature)
  WHERE md5(p.prosrc) IS DISTINCT FROM e.body_md5
- ) OR ielts_p03_private.resolve_reducer('session-lifecycle-v1',1::smallint) IS DISTINCT FROM 'session-lifecycle-project-v1'
- OR has_function_privilege('authenticated','ielts_p03_api.submit_learning_events(json)','EXECUTE')
- OR EXISTS (SELECT FROM learner_private.learning_events)
+ ) THEN RAISE EXCEPTION 'R04_DEPLOYMENT_POST_FINGERPRINT'; END IF;
+ IF ielts_p03_private.resolve_reducer('session-lifecycle-v1',1::smallint) IS DISTINCT FROM 'session-lifecycle-project-v1'
+ THEN RAISE EXCEPTION 'R04_DEPLOYMENT_POST_RESOLVER'; END IF;
+ IF has_function_privilege('authenticated','ielts_p03_api.submit_learning_events(json)','EXECUTE')
+ THEN RAISE EXCEPTION 'R04_DEPLOYMENT_POST_DIRECT_WRITE'; END IF;
+ IF EXISTS (SELECT FROM learner_private.learning_events)
  OR EXISTS (SELECT FROM ielts_p064_private.enrollments)
- THEN RAISE EXCEPTION 'R04_DEPLOYMENT_POSTCONDITION'; END IF;
+ THEN RAISE EXCEPTION 'R04_DEPLOYMENT_POST_EMPTY_BASELINE'; END IF;
  IF current_user <> 'postgres' OR session_user <> 'postgres'
  OR pg_has_role('postgres','ielts_p064_authority','SET')
  OR pg_has_role('postgres','ielts_p064_authority','USAGE')
