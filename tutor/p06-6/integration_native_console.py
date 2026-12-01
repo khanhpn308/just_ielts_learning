@@ -9,6 +9,8 @@ sys.path.insert(0, str(Path("tutor/p06-6").resolve()))
 from bridge import NativeBridge
 from native_console import review_save
 from save_orchestration import register_save, resume_save
+from datetime import datetime, timezone
+from session_recovery import Recovery, OPERATIONS
 from native_capture import capture_encounter
 from native_recall import capture_recall
 from native_first_save import first_save
@@ -310,6 +312,19 @@ def qualify_save_readback():
               and after[0]["revision"] == before[0]["revision"] + 1
               and after[1]["records"][0]["status"] == "active"
               and committed_hash != initial_hash)
+    # F03: independent conversation restores a real disposable-lab save via P05.
+    restored = Recovery(read_client(c.bearer), OPERATIONS).restore(
+        "Tiếp tục học", now=datetime.now(timezone.utc),
+        candidate_keys=[c.catalog.key], receipt_ids=[event], session_id=session)
+    lab.check("MVP integration: new conversation recovers verified save and item state",
+              restored["revision"] == verified["revision"]
+              and restored["receipts"][event] == verified["receipts"][0]
+              and restored["save_state"] == "REFERENCED_RECEIPTS_PRESENT"
+              and restored["item_states"][c.catalog.key]["classification"] == "PREVIOUSLY_STUDIED"
+              and restored["checkpoint"]["session_id"] == session
+              and restored["next_action"] == "CONTINUE_ACTIVE_CHECKPOINT"
+              and restored["write_performed"] is False
+              and p05.history_hash() == committed_hash)
     lab.check("repeat execution returns exact receipt without new event",
               fresh.resume_registered()["receipts"] == saved["receipts"]
               and attempts == [0] and p05.history_hash() == committed_hash)
