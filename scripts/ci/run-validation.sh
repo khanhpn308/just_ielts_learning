@@ -61,7 +61,9 @@ phases.update({"readback_p05_auth_grants", "readback_p05_enable", "readback_p061
                "readback_retrieval_start", "readback_python_start", "readback_context",
                "readback_capture", "readback_decline", "readback_mcp_start", "readback_before",
                "readback_approve", "readback_registered", "readback_execute", "readback_after",
-               "readback_retry", "readback_foreign", "gemini_cli_list", "gemini_core_read"})
+               "readback_retry", "readback_foreign", "gemini_cli_list", "gemini_core_read",
+               "lifecycle_patch", "lifecycle_resolver", "lifecycle_direct_deny",
+               "lifecycle_first_save", "lifecycle_transitions"})
 last_phase = None
 readback_lines = []
 with Path(sys.argv[1]).open(errors="replace") as stream:
@@ -71,6 +73,9 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
         location = re.fullmatch(r"READBACK_TEST_LINE (_ci_p066_readback\.py|p066_codex_readback_client\.py):([0-9]{1,4})", line.strip())
         if location:
             readback_lines.append(location[0].split(" ", 1)[1])
+        lifecycle = re.fullmatch(r"LIFECYCLE_DIAGNOSTIC (R04_LIFECYCLE_FUNCTION_MISSING|R04_LIFECYCLE_ANCHOR_MISMATCH|R04_LIFECYCLE_METADATA_CHANGED|LIFECYCLE_DDL_OWNERSHIP|LIFECYCLE_DDL_FAILED)", line.strip())
+        if lifecycle:
+            counts[lifecycle[1]] += 1
         lowered = line.lower()
         if "permission denied" in lowered:
             counts["permission_denied"] += 1

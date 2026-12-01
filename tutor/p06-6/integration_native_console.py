@@ -338,8 +338,28 @@ def qualify_first_save():
     from planning import HOSTED_LIFECYCLE
 
     # Candidate SQL is applied only to this disposable CI database.
-    lab.sql(Path('pilot/chatgpt-issuer/r04-lifecycle-policy-candidate.sql').read_text())
+    # postgres is the restricted fixture operator, not the owner of every
+    # function. Apply candidate DDL using the existing disposable lab admin,
+    # never the runtime or hosted database. Publish fixed diagnostic labels only.
+    import subprocess
+    print("CONTROL_PHASE lifecycle_patch", flush=True)
+    command = list(lab.psql)
+    command[command.index("-U") + 1] = "supabase_admin"
+    result = subprocess.run(command, input=Path(
+        "pilot/chatgpt-issuer/r04-lifecycle-policy-candidate.sql").read_text(),
+        text=True, capture_output=True, timeout=30, check=False)
+    if result.returncode:
+        errors = ("R04_LIFECYCLE_FUNCTION_MISSING", "R04_LIFECYCLE_ANCHOR_MISMATCH",
+                  "R04_LIFECYCLE_METADATA_CHANGED")
+        label = next((e for e in errors if e in result.stderr), None)
+        if label is None:
+            label = ("LIFECYCLE_DDL_OWNERSHIP" if "must be owner" in result.stderr
+                     or "permission denied" in result.stderr else "LIFECYCLE_DDL_FAILED")
+        print("LIFECYCLE_DIAGNOSTIC " + label, flush=True)
+        raise RuntimeError("Lifecycle candidate application failed")
+    print("CONTROL_PHASE lifecycle_resolver", flush=True)
     assert lab.sql("select ielts_p03_private.resolve_reducer('session-lifecycle-v1',1::smallint)") == 'session-lifecycle-project-v1'
+    print("CONTROL_PHASE lifecycle_direct_deny", flush=True)
     foreign, foreign_owner = lab.token_for('B')
     bad = lab.batch(lab.lifecycle('OPENED',0,0,OPENING,session=uid(),zone=lab.zone_b)
                     | {'policy_version':HOSTED_LIFECYCLE})
@@ -347,6 +367,7 @@ def qualify_first_save():
     lab.submit(bad,foreign,'REJECTED','POLICY_BLOCKED')
     lab.check('new lifecycle policy rejects direct P03 write',lab.state(foreign_owner)=='0:0:0')
 
+    print("CONTROL_PHASE lifecycle_first_save", flush=True)
     bearer, owner = lab.token_for("A")
     installation, session = uid(), uid()
     catalog = Catalog()
@@ -403,6 +424,7 @@ def qualify_first_save():
     lab.check("opening uses hosted lifecycle policy and introduction retains SRS policy",
               lab.sql(f"select string_agg(policy_version,',' order by commit_sequence) from learner_private.learning_events where learner_id='{owner}'")
               == HOSTED_LIFECYCLE + ",learning-policy-v1")
+    print("CONTROL_PHASE lifecycle_transitions", flush=True)
     for message, mode, state, kind in (("Pause the session and save progress","pause_save","paused","SESSION_PAUSED"),
                                        ("Kết thúc buổi học","session_end","closed","SESSION_CLOSED")):
         act = uid()
