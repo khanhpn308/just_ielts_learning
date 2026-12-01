@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path("tutor/p06-6").resolve()))
 from bridge import NativeBridge
 from native_console import review_save
 from native_capture import capture_encounter
+from native_recall import capture_recall
 
 import p03_http as lab
 from p06_3_evidence import uid, proposal, event_id
@@ -97,5 +98,51 @@ def main():
               and counts() == committed)
 
 
+def qualify_recall():
+    c = ChallengeContext()
+    # Separate synthetic sessions/interaction instances, no teaching in the
+    # active recall bridge. This is not evidence of real-world independence.
+    for session, answer, hinted, outcome in zip(
+            c.sessions, (c.catalog.expression, c.catalog.expression, "không nhớ", "unsupported answer"),
+            (False, True, False, False), ("recalled", "assisted", "failed", None)):
+        bridge = NativeBridge(c.interaction(session), session)
+        display = io.StringIO()
+        before = lab.sql(f"select count(*) from learner_private.learning_events where session_id='{session}'")
+        revision = int(lab.state(c.owner).split(":")[0])
+
+        class ScriptedRecall:
+            def readline(self, size):
+                assert size == 1002
+                shown = json.loads(display.getvalue().split("\nEnter ")[0])
+                assert shown["prompt"].startswith(c.catalog.prompt)
+                assert c.catalog.expression.casefold() not in shown["prompt"].casefold()
+                assert shown["mode"] == ("assisted" if hinted else "independent")
+                return answer + "\n"
+
+        result = capture_recall(bridge, ScriptedRecall(), display, catalog=c.catalog,
+                                introduction=c.intro_event_id, revision=revision, hinted=hinted)
+        lab.check("recall capture commits no learning event before consent",
+                  lab.sql(f"select count(*) from learner_private.learning_events where session_id='{session}'") == before)
+        if outcome is None:
+            lab.check("unsupported answer remains pending, no false grade", result["status"] == "PENDING")
+            continue
+        lab.check("exact recall evidence " + outcome,
+                  result["status"] == "VALIDATED" and result["outcome"] == outcome
+                  and result["write_authorized"] is False)
+        assert bridge.action(uid(), "leave", exercise_id=result["exercise_id"])["status"] == "EXERCISE_LEFT"
+        action = uid()
+        bridge.action(action, "message", text="End the session")
+        writer = io.StringIO()
+        declined = review_save(bridge, action, ScriptedLearner(writer, False), writer)
+        assert declined["status"] == "REJECTED"
+        preview = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
+        events = [e for batch in preview["manifest"]["batches"] for e in batch["document"]["events"]]
+        event = next(e for e in events if e["event_id"] == result["attestation"]["event_id"])
+        lab.check("review contains exact qualified assessment " + outcome,
+                  event["event_type"] == "ITEM_ASSESSED" and event["payload"]["outcome"] == outcome
+                  and lab.sql(f"select count(*) from learner_private.learning_events where session_id='{session}'") == before)
+
+
 if __name__ == "__main__":
     main()
+    qualify_recall()
