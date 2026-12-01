@@ -312,19 +312,6 @@ def qualify_save_readback():
               and after[0]["revision"] == before[0]["revision"] + 1
               and after[1]["records"][0]["status"] == "active"
               and committed_hash != initial_hash)
-    # F03: independent conversation restores a real disposable-lab save via P05.
-    restored = Recovery(read_client(c.bearer), OPERATIONS).restore(
-        "Tiếp tục học", now=datetime.now(timezone.utc),
-        candidate_keys=[c.catalog.key], receipt_ids=[event], session_id=session)
-    lab.check("MVP integration: new conversation recovers verified save and item state",
-              restored["revision"] == verified["revision"]
-              and restored["receipts"][event] == verified["receipts"][0]
-              and restored["save_state"] == "REFERENCED_RECEIPTS_PRESENT"
-              and restored["item_states"][c.catalog.key]["classification"] == "PREVIOUSLY_STUDIED"
-              and restored["checkpoint"]["session_id"] == session
-              and restored["next_action"] == "CONTINUE_ACTIVE_CHECKPOINT"
-              and restored["write_performed"] is False
-              and p05.history_hash() == committed_hash)
     lab.check("repeat execution returns exact receipt without new event",
               fresh.resume_registered()["receipts"] == saved["receipts"]
               and attempts == [0] and p05.history_hash() == committed_hash)
@@ -386,6 +373,25 @@ def qualify_save_readback():
               and foreign.first(Query.build("get_session_summary", {"session_id": session})).data["records"] == []
               and foreign.first(Query.build("get_item_state", {"entry_keys": [c.catalog.key]})).data["records"][0]["found"] is False
               and p05.history_hash() == committed_hash)
+
+    # F03: use an independent authenticated reader, after accepted save tests.
+    print("CONTROL_PHASE mvp_save_recovery", flush=True)
+    restored = Recovery(new_reader, OPERATIONS).restore(
+        "Tiếp tục học", now=datetime.now(timezone.utc),
+        candidate_keys=[c.catalog.key], receipt_ids=[event], session_id=session)
+    checks = (
+        ("revision", restored.get("revision") == verified["revision"]),
+        ("receipt", (restored.get("receipts") or {}).get(event) == verified["receipts"][0]),
+        ("save_state", restored.get("save_state") == "REFERENCED_RECEIPTS_PRESENT"),
+        ("item", (restored.get("item_states") or {}).get(c.catalog.key, {}).get("classification") == "PREVIOUSLY_STUDIED"),
+        ("checkpoint", (restored.get("checkpoint") or {}).get("session_id") == session),
+        ("next_action", restored.get("next_action") == "CONTINUE_ACTIVE_CHECKPOINT"),
+        ("read_only", restored.get("write_performed") is False and p05.history_hash() == committed_hash),
+    )
+    for label, passed in checks:
+        if not passed:
+            print("MVP_RECOVERY_CHECK " + label, flush=True)
+        lab.check("MVP integration recovery: " + label, passed)
 
 
 def qualify_first_save():

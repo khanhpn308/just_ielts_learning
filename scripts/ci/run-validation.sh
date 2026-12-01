@@ -65,7 +65,7 @@ phases.update({"readback_p05_auth_grants", "readback_p05_enable", "readback_p061
                "lifecycle_patch", "lifecycle_resolver", "lifecycle_direct_deny",
                "lifecycle_first_save", "lifecycle_transitions", "lifecycle_mixed_replay", "session_boundary_patch", "trusted_approval_candidate", "trusted_consent_e2e",
                "consent_first_save", "consent_forged_check", "consent_operator_review",
-               "consent_direct_and_tamper", "consent_registration_fault", "consent_registration_retry"})
+               "consent_direct_and_tamper", "consent_registration_fault", "consent_registration_retry", "mvp_save_recovery"})
 last_phase = None
 readback_lines = []
 with Path(sys.argv[1]).open(errors="replace") as stream:
@@ -81,6 +81,9 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
         lifecycle = re.fullmatch(r"LIFECYCLE_DIAGNOSTIC (R04_LIFECYCLE_FUNCTION_MISSING|R04_LIFECYCLE_ANCHOR_MISMATCH|R04_LIFECYCLE_METADATA_CHANGED|LIFECYCLE_DDL_OWNERSHIP|LIFECYCLE_DDL_FAILED)", line.strip())
         if lifecycle:
             counts[lifecycle[1]] += 1
+        mvp = re.fullmatch(r"MVP_RECOVERY_CHECK (revision|receipt|save_state|item|checkpoint|next_action|read_only)", line.strip())
+        if mvp:
+            counts["MVP_RECOVERY_" + mvp[1]] += 1
         lowered = line.lower()
         if "permission denied" in lowered:
             counts["permission_denied"] += 1
