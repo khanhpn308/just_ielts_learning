@@ -70,11 +70,11 @@ BEGIN
     ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$if e.policy_version <> 'p03-synthetic-v1' or e.contract_version <> 1 then$old$, $new$if e.contract_version <> 1 or (e.policy_version <> 'p03-synthetic-v1' and not (
     e.policy_version = 'session-lifecycle-v1' and e.event_type in ('SESSION_OPENED','SESSION_PAUSED','SESSION_CLOSED')
     and e.source_ref_id is null and not (p ? 'track_id' or p ? 'unit_key')
-  )) then$new$, 1),
+  )) then$new$, 1, '96f7049918c97b0ffc2af5836470423c'),
     ($sig$ielts_p03_private.resolve_reducer(text,smallint)$sig$, $old$('p03-synthetic-v1', 'p03-project-v1', 'draft')$old$, $new$('p03-synthetic-v1', 'p03-project-v1', 'draft')
        or ((policy_version, reducer_version, policy_status) =
          ('session-lifecycle-v1','session-lifecycle-project-v1','approved')
-         and intervals_days = array[1,2,3,7,16,30]::smallint[])$new$, 1),
+         and intervals_days = array[1,2,3,7,16,30]::smallint[])$new$, 1, '2288ad0e5b9ab4dd72088e07a228d273'),
     ($sig$ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)$sig$, $old$    when 'p04-srs-v1' then$old$, $new$    when 'session-lifecycle-project-v1' then
       if e.event_type not in ('SESSION_OPENED','SESSION_PAUSED','SESSION_CLOSED')
          or (write_ledger and current_user <> 'ielts_p065_executor') then
@@ -84,8 +84,8 @@ BEGIN
         perform ielts_p03_private.append_event(e);
       end if;
       perform ielts_p03_private.project_v1(e);
-    when 'p04-srs-v1' then$new$, 1)
-  ) AS specs(signature, old_body, new_body, occurrence_count)
+    when 'p04-srs-v1' then$new$, 1, '22e5f11f9c583d8ec652a89cae1a3676')
+  ) AS specs(signature, old_body, new_body, occurrence_count, expected_hash)
   LOOP
     target := to_regprocedure(change.signature);
     IF target IS NULL THEN RAISE EXCEPTION 'R04_LIFECYCLE_FUNCTION_MISSING'; END IF;
@@ -102,13 +102,7 @@ BEGIN
     IF (length(original)-length(replace(original,before_text,''))) <> expected*length(before_text)
       OR strpos(original,after_text)>0 THEN RAISE EXCEPTION 'R04_LIFECYCLE_ANCHOR_MISMATCH'; END IF;
     EXECUTE replace(original,before_text,after_text);
-    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM
-        CASE change.signature
-          WHEN 'ielts_p03_private.project_v1(learner_private.learning_events)' THEN '96f7049918c97b0ffc2af5836470423c'
-          WHEN 'ielts_p03_private.resolve_reducer(text,smallint)' THEN '2288ad0e5b9ab4dd72088e07a228d273'
-          WHEN 'ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)' THEN '22e5f11f9c583d8ec652a89cae1a3676'
-          WHEN 'ielts_p064_private.request_v1(jsonb,text,jsonb)' THEN '21b485951b70d23f9afaf28337cdf033'
-        END
+    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM change.expected_hash
     THEN RAISE EXCEPTION 'R04_PATCH_FINGERPRINT_MISMATCH: %', change.signature; END IF;
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO final_meta FROM pg_proc WHERE oid=target;
@@ -138,8 +132,8 @@ DECLARE
 BEGIN
   FOR change IN SELECT * FROM (VALUES
     ($sig$ielts_p064_private.request_v1(jsonb,text,jsonb)$sig$, $old$event->>'policy_version' = 'p03-synthetic-v1'$old$, $new$(event->>'policy_version' = 'session-lifecycle-v1' or
-          (event->>'policy_version' = 'p03-synthetic-v1' and scope->>'resource' <> 'urn:ielts:r04:hosted-pilot'))$new$, 3)
-  ) AS specs(signature, old_body, new_body, occurrence_count)
+          (event->>'policy_version' = 'p03-synthetic-v1' and scope->>'resource' <> 'urn:ielts:r04:hosted-pilot'))$new$, 3, '21b485951b70d23f9afaf28337cdf033')
+  ) AS specs(signature, old_body, new_body, occurrence_count, expected_hash)
   LOOP
     target := to_regprocedure(change.signature);
     IF target IS NULL THEN RAISE EXCEPTION 'R04_LIFECYCLE_FUNCTION_MISSING'; END IF;
@@ -156,13 +150,7 @@ BEGIN
     IF (length(original)-length(replace(original,before_text,''))) <> expected*length(before_text)
       OR strpos(original,after_text)>0 THEN RAISE EXCEPTION 'R04_LIFECYCLE_ANCHOR_MISMATCH'; END IF;
     EXECUTE replace(original,before_text,after_text);
-    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM
-        CASE change.signature
-          WHEN 'ielts_p03_private.project_v1(learner_private.learning_events)' THEN '96f7049918c97b0ffc2af5836470423c'
-          WHEN 'ielts_p03_private.resolve_reducer(text,smallint)' THEN '2288ad0e5b9ab4dd72088e07a228d273'
-          WHEN 'ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)' THEN '22e5f11f9c583d8ec652a89cae1a3676'
-          WHEN 'ielts_p064_private.request_v1(jsonb,text,jsonb)' THEN '21b485951b70d23f9afaf28337cdf033'
-        END
+    IF (SELECT md5(prosrc) FROM pg_proc WHERE oid=target) IS DISTINCT FROM change.expected_hash
     THEN RAISE EXCEPTION 'R04_PATCH_FINGERPRINT_MISMATCH: %', change.signature; END IF;
     SELECT jsonb_build_array(proowner,proacl,proconfig,prosecdef,provolatile,proparallel)
       INTO final_meta FROM pg_proc WHERE oid=target;
