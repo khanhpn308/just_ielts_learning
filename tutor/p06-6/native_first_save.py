@@ -52,7 +52,7 @@ def exact_first_manifest(manifest, *, owner, installation, resource, session, op
 
 
 def first_save(native, reader, learner_input, private_output, *, catalog, owner,
-               installation, resource, session, lifecycle_policy=SYNTHETIC):
+               installation, resource, session, lifecycle_policy=SYNTHETIC, bind_receipts=None):
     """One fresh synthetic learner, one item, explicit approval, verified readback.
 
     A failure may leave durable activity or an authorized manifest. Do not
@@ -117,6 +117,8 @@ def first_save(native, reader, learner_input, private_output, *, catalog, owner,
             return grant
         reference = {"manifest_id": grant["manifest_id"], "manifest_digest": grant["manifest_digest"],
                      "session_id": session}
+        if bind_receipts is not None:
+            bind_receipts(event_ids)
         precommit = snapshot(reader, session, catalog.key, event_ids)
         if (precommit[:3] != before or any(p["records"] for p in precommit[3:])):
             return pending()
