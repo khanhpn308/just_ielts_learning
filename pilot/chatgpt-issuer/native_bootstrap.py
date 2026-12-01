@@ -46,6 +46,7 @@ def _read_only(call, operations, *, authority=False):
 
 def _compose(auth, transport, learning_session, *, catalog, corpus, opening_checkpoint):
     from bridge import NativeBridge
+    from planning import HOSTED_LIFECYCLE
     from retrieval import Reader
     from submission import DurableIngress, Submission
 
@@ -59,7 +60,7 @@ def _compose(auth, transport, learning_session, *, catalog, corpus, opening_chec
                              catalog, Reader(lambda op, args: read_transport(auth, op, args)), corpus,
                              resource=RESOURCE, client=CLIENT,
                              request=_read_only(transport.consent, READ_CONSENT),
-                             opening_checkpoint=opening_checkpoint,
+                             opening_checkpoint=opening_checkpoint, lifecycle_policy=HOSTED_LIFECYCLE,
                              submission=durable, session_verifier=verifier)
     return NativeBridge(ingress, learning_session)
 

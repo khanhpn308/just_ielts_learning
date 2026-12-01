@@ -12,6 +12,8 @@ TRANSITIONS = {"session_end": "SESSION_CLOSED", "pause_save": "SESSION_PAUSED"}
 CLOCK = ("observed_at", "local_date", "timezone", "utc_offset_seconds")
 CHECKPOINT = ("current_item", "next_action", "attempted_scope", "observed_outcomes")
 SYNTHETIC = "p03-synthetic-v1"
+HOSTED_LIFECYCLE = "session-lifecycle-v1"
+LIFECYCLE_POLICIES = frozenset({SYNTHETIC, HOSTED_LIFECYCLE})
 POLICY = "learning-policy-v1"
 VERSION = "p06-4-manifest-v1"
 MAX_EVENTS = 100
@@ -66,18 +68,22 @@ def batches(session_id, events):
     return result
 
 
-def lifecycle(session, capture, event_type, payload, revision):
+def lifecycle(session, capture, event_type, payload, revision, *, lifecycle_policy=SYNTHETIC):
+    if lifecycle_policy not in LIFECYCLE_POLICIES or event_type not in {"SESSION_OPENED", *TRANSITIONS.values()}:
+        raise ValueError("LIFECYCLE_POLICY_DENIED")
     event = {
         "event_id": str(uuid5(UUID(session), VERSION + ":" + event_type + ":" + capture["id"])),
         "event_type": event_type, "session_id": session, "expected_revision": revision,
-        "contract_version": 1, "policy_version": SYNTHETIC, "payload": payload,
+        "contract_version": 1, "policy_version": lifecycle_policy, "payload": payload,
         **{key: capture[key] for key in CLOCK},
     }
     check_shape("proposal", {"version": "p06-3-assessment-proposal-v1", "event": event})
     return event
 
 
-def prepare(scope, session, snapshot, mode, action, opening=None, pending=()):
+def prepare(scope, session, snapshot, mode, action, opening=None, pending=(), *, lifecycle_policy=SYNTHETIC):
+    if lifecycle_policy not in LIFECYCLE_POLICIES:
+        raise ValueError("LIFECYCLE_POLICY_DENIED")
     """The caller supplies only authenticated action context and server-owned observation records."""
     checkpoint = snapshot["checkpoint"]
     revision = snapshot["owner_revision"]
@@ -106,7 +112,7 @@ def prepare(scope, session, snapshot, mode, action, opening=None, pending=()):
     if not checkpoint:
         if not opening or not (snapshot["observations"] or report["pending"]):
             return report | {"reason": "NO_OBSERVED_SESSION_WORK"}
-        opened = lifecycle(session, opening, "SESSION_OPENED", opening["checkpoint"], revision)
+        opened = lifecycle(session, opening, "SESSION_OPENED", opening["checkpoint"], revision, lifecycle_policy=lifecycle_policy)
         add(opened, {"kind": "opening", "id": opening["id"]})
         latest = opened["observed_at"]
         report["unfinished"] = {key: opening["checkpoint"].get(key) for key in CHECKPOINT}
@@ -155,7 +161,7 @@ def prepare(scope, session, snapshot, mode, action, opening=None, pending=()):
             return report | {"reason": "STALE_ACTION_TIME"}
         if mode == "session_end" and report["unfinished"].get("current_item") and not report["unfinished"].get("next_action"):
             return report | {"reason": "UNFINISHED_CHECKPOINT_INCOMPLETE"}
-        event = lifecycle(session, action, TRANSITIONS[mode], report["unfinished"], revision + len(events))
+        event = lifecycle(session, action, TRANSITIONS[mode], report["unfinished"], revision + len(events), lifecycle_policy=lifecycle_policy)
         add(event, {"kind": "action", "id": action["id"]})
     if not events:
         return report | {"status": "NO_NEW_OBSERVATIONS"}

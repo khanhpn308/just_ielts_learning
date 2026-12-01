@@ -41,7 +41,8 @@ begin
          or v.level is null or v.review_stage is null or v.last_outcome is null
          or v.review_count is null or v.lapse_count is null)
      or exists (select from learner_private.learning_events l
-       where l.policy_version not in ('p03-synthetic-v1','learning-policy-v1') or l.consent_basis not in ('explicit','standing')) then
+       where (l.policy_version not in ('p03-synthetic-v1','learning-policy-v1','session-lifecycle-v1')
+           or (l.policy_version = 'session-lifecycle-v1' and l.event_type not in ('SESSION_OPENED','SESSION_PAUSED','SESSION_CLOSED'))) or l.consent_basis not in ('explicit','standing')) then
     raise exception 'unsupported history or projection in P06.5 replay';
   end if;
   if exists (
@@ -134,6 +135,15 @@ begin
     join learner_private.study_sessions s on (s.learner_id,s.session_id) = (a.learner_id,a.session_id)
     where s.status = 'closed' and a.state not in ('ACCOUNTED','QUALIFIED_DEFERRED','REJECTED')
   ) then raise exception 'closed session has unresolved session activity'; end if;
+  if exists (
+    select from learner_private.learning_events e
+    where e.policy_version = 'session-lifecycle-v1' and not exists (
+      select from ielts_p065_private.progress p
+      join ielts_p064_private.grants g on (g.learner_id,g.grant_id) = (p.learner_id,p.manifest_id)
+      where (p.learner_id,p.batch_id) = (e.learner_id,e.batch_id)
+        and (g.manifest->'required_event_ids') ? e.event_id::text
+    )
+  ) then raise exception 'unbound lifecycle event'; end if;
   if exists (
     select from learner_private.learning_events e
     where e.consent_basis = 'standing' and not exists (

@@ -335,6 +335,17 @@ def qualify_first_save():
     from evidence import Catalog, PIN, ROOT
     from corpus import Corpus
     from submission import Submission, DurableIngress
+    from planning import HOSTED_LIFECYCLE
+
+    # Candidate SQL is applied only to this disposable CI database.
+    lab.sql(Path('pilot/chatgpt-issuer/r04-lifecycle-policy-candidate.sql').read_text())
+    assert lab.sql("select ielts_p03_private.resolve_reducer('session-lifecycle-v1',1::smallint)") == 'session-lifecycle-project-v1'
+    foreign, foreign_owner = lab.token_for('B')
+    bad = lab.batch(lab.lifecycle('OPENED',0,0,OPENING,session=uid(),zone=lab.zone_b)
+                    | {'policy_version':HOSTED_LIFECYCLE})
+    lab.approve(foreign_owner,bad)
+    lab.submit(bad,foreign,'REJECTED','POLICY_BLOCKED')
+    lab.check('new lifecycle policy rejects direct P03 write',lab.state(foreign_owner)=='0:0:0')
 
     bearer, owner = lab.token_for("A")
     installation, session = uid(), uid()
@@ -365,7 +376,8 @@ def qualify_first_save():
     sub = Submission(installation, RESOURCE, CLIENT, bearer, execute)
     native = NativeBridge(DurableIngress(installation, session, bearer, lambda *args: call("A",*args),
         catalog, Reader(read_call), Corpus(ROOT,PIN,private_projection=True), resource=RESOURCE,
-        client=CLIENT, request=request, opening_checkpoint=OPENING, submission=sub), session)
+        client=CLIENT, request=request, opening_checkpoint=OPENING, submission=sub,
+        lifecycle_policy=HOSTED_LIFECYCLE), session)
     out = io.StringIO()
 
     class ScriptedFirst:
@@ -381,13 +393,30 @@ def qualify_first_save():
 
     result = first_save(native, Reader(read_call), ScriptedFirst(), out,
                         catalog=catalog, owner=owner, installation=installation,
-                        resource=RESOURCE, session=session)
+                        resource=RESOURCE, session=session, lifecycle_policy=HOSTED_LIFECYCLE)
     lab.check("fresh synthetic introduction and opening saved only after exact separate review",
               result["status"] == "FIRST_SAVE_VERIFIED" and result["revision"] == 2
               and int(lab.state(owner).split(":")[0]) == 2)
     lab.check("first-save path refuses non-fresh learner before another capture",
               first_save(native, Reader(read_call), ScriptedFirst(), out, catalog=catalog, owner=owner,
-                         installation=installation, resource=RESOURCE, session=session)["code"] == "NOT_FRESH_LEARNER")
+                         installation=installation, resource=RESOURCE, session=session, lifecycle_policy=HOSTED_LIFECYCLE)["code"] == "NOT_FRESH_LEARNER")
+    lab.check("opening uses hosted lifecycle policy and introduction retains SRS policy",
+              lab.sql(f"select string_agg(policy_version,',' order by commit_sequence) from learner_private.learning_events where learner_id='{owner}'")
+              == HOSTED_LIFECYCLE + ",learning-policy-v1")
+    for message, mode, state, kind in (("Pause the session and save progress","pause_save","paused","SESSION_PAUSED"),
+                                       ("Kết thúc buổi học","session_end","closed","SESSION_CLOSED")):
+        act = uid()
+        native.action(act,"message",text=message)
+        writer = io.StringIO()
+        grant = review_save(native,act,ScriptedLearner(writer,True,mode),writer)
+        assert grant["status"] == "REGISTERED"
+        report = json.loads(writer.getvalue().rsplit("\nType ",1)[0])
+        event = report["manifest"]["batches"][-1]["document"]["events"][-1]
+        assert event["policy_version"] == HOSTED_LIFECYCLE and event["event_type"] == kind
+        result = native.resume_registered()
+        lab.check("new lifecycle transition " + kind, result["fully_saved"] is True
+                  and result["checkpoint"]["status"] == state
+                  and lab.sql(f"select policy_version from learner_private.learning_events where event_id='{event['event_id']}'") == HOSTED_LIFECYCLE)
 
 
 if __name__ == "__main__":

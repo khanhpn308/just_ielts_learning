@@ -7,7 +7,7 @@ from uuid import UUID, uuid5
 from evidence import Rejected
 from feedback import normalize
 from ingress import Ingress, canonical_uuid, native_session
-from planning import CLOCK, digest, prepare
+from planning import CLOCK, digest, prepare, SYNTHETIC, LIFECYCLE_POLICIES
 from routing import action
 
 MODES = {
@@ -90,11 +90,14 @@ class SaveIngress(Ingress):
     """One isolated native interaction. Confirmation matches the exact private material shown to the learner."""
 
     def __init__(self, installation, session, bearer, authority, catalog, reader, corpus, *,
-                 resource, client, request, opening_checkpoint, receipts=None, session_verifier=None):
+                 resource, client, request, opening_checkpoint, receipts=None, session_verifier=None, lifecycle_policy=SYNTHETIC):
         super().__init__(installation, session, bearer, authority, catalog, reader, corpus,
                          session_verifier=session_verifier)
         self._context = (installation, resource, client, bearer)
         self._request = request
+        if lifecycle_policy not in LIFECYCLE_POLICIES:
+            raise ValueError("LIFECYCLE_POLICY_DENIED")
+        self._lifecycle_policy = lifecycle_policy
         self._opening_checkpoint = json.loads(json.dumps(opening_checkpoint))
         self._opening = None
         self._save_actions = {}
@@ -222,7 +225,8 @@ class SaveIngress(Ingress):
             attested = {row["reference"]["id"] for row in snapshot["observations"]}
             pending = [state for key, state in self._observation_states.items() if key not in attested]
             try:
-                report = prepare(scope, self._session, snapshot, native["kind"], native, self._opening, pending)
+                report = prepare(scope, self._session, snapshot, native["kind"], native, self._opening, pending,
+                                 lifecycle_policy=self._lifecycle_policy)
             except (ValueError, KeyError, TypeError):
                 self._preview = None
                 return {"status": "PENDING", "code": "CHECKPOINT_OR_PLAN_UNAVAILABLE"}

@@ -18,6 +18,11 @@ with counts as (
    exists(select from learner_private.policy_versions where policy_version='learning-policy-v1'
      and policy_status='approved') as approved_learning_policy,
    exists(select from learner_private.policy_versions where policy_version='p03-synthetic-v1') as lab_lifecycle_policy_present,
+   exists(select from learner_private.policy_versions where policy_version='session-lifecycle-v1'
+     and contract_version=1 and reducer_version='session-lifecycle-project-v1' and policy_status='approved')
+     as hosted_lifecycle_policy_present,
+   coalesce(ielts_p03_private.resolve_reducer('session-lifecycle-v1',1::smallint)='session-lifecycle-project-v1',false)
+     as hosted_lifecycle_reducer_resolves,
    has_function_privilege('authenticated','ielts_p05_api.retrieve_v1(json)','EXECUTE') as p05_read_enabled,
    has_function_privilege('authenticated','ielts_p03_api.submit_learning_events(json)','EXECUTE') as direct_write_enabled,
    exists(select from pg_proc where oid=to_regprocedure('ielts_r04_private.live_password_session(uuid,uuid,uuid)')) as native_boundary_present
@@ -27,7 +32,7 @@ select *, case
    or contexts<>0 or enrollments<>0 or pilot_owners<>0 or sources<>0
    or restricted_logins<>2 or not approved_learning_policy or not p05_read_enabled
    or direct_write_enabled or not native_boundary_present then 'STOP_BASELINE_MISMATCH'
- when not lab_lifecycle_policy_present then 'BLOCKED_LIFECYCLE_POLICY'
+ when not (hosted_lifecycle_policy_present and hosted_lifecycle_reducer_resolves) then 'BLOCKED_LIFECYCLE_POLICY'
  else 'REVIEW_REQUIRED_NOT_WRITE_AUTHORIZED'
  end as readiness
 from counts;

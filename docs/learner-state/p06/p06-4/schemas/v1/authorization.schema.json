@@ -92,7 +92,7 @@
       "properties": {
         "document": {"$ref": "https://schemas.just-ielts-learning.example/v1/submit.schema.json"},
         "digest": {"$ref": "#/$defs/digest"},
-        "policy": {"enum": ["p03-synthetic-v1", "learning-policy-v1"]}
+        "policy": {"enum": ["p03-synthetic-v1", "learning-policy-v1", "session-lifecycle-v1"]}
       }
     },
     "manifest": {

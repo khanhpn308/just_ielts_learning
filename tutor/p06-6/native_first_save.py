@@ -9,7 +9,7 @@ from uuid import UUID, uuid4, uuid5
 
 from evidence import POLICY, event_id
 from native_console import review_save
-from planning import VERSION
+from planning import VERSION, SYNTHETIC, LIFECYCLE_POLICIES
 from retrieval import Query, same_snapshot
 
 
@@ -24,7 +24,7 @@ def snapshot(reader, session, entry_key, events=()):
 
 
 def exact_first_manifest(manifest, *, owner, installation, resource, session, opening_id,
-                         introduction_id, introduction):
+                         introduction_id, introduction, lifecycle_policy=SYNTHETIC):
     """Restrict the reference run to exactly one opening and one introduction."""
     try:
         if (manifest["owner_id"], manifest["installation_id"], manifest["resource"],
@@ -40,8 +40,9 @@ def exact_first_manifest(manifest, *, owner, installation, resource, session, op
             return False
         first, second = events
         return (
-            (first["event_id"], first["event_type"], first["session_id"], first["expected_revision"]) ==
-            (opening_id, "SESSION_OPENED", session, 0)
+            lifecycle_policy in LIFECYCLE_POLICIES
+            and (first["event_id"], first["event_type"], first["session_id"], first["expected_revision"],
+                 first["policy_version"]) == (opening_id, "SESSION_OPENED", session, 0, lifecycle_policy)
             and (second["event_id"], second["event_type"], second["session_id"], second["expected_revision"],
                  second["policy_version"], second["payload"]) ==
             (introduction_id, "ITEM_INTRODUCED", session, 1, POLICY, introduction)
@@ -51,7 +52,7 @@ def exact_first_manifest(manifest, *, owner, installation, resource, session, op
 
 
 def first_save(native, reader, learner_input, private_output, *, catalog, owner,
-               installation, resource, session):
+               installation, resource, session, lifecycle_policy=SYNTHETIC):
     """One fresh synthetic learner, one item, explicit approval, verified readback.
 
     A failure may leave durable activity or an authorized manifest. Do not
@@ -109,7 +110,8 @@ def first_save(native, reader, learner_input, private_output, *, catalog, owner,
         def check(manifest):
             return exact_first_manifest(manifest, owner=owner, installation=installation,
                 resource=resource, session=session, opening_id=opening_id,
-                introduction_id=introduction_id, introduction=catalog.introduction)
+                introduction_id=introduction_id, introduction=catalog.introduction,
+                lifecycle_policy=lifecycle_policy)
         grant = review_save(native, action, learner_input, private_output, check_manifest=check)
         if grant.get("status") != "REGISTERED":
             return grant
@@ -131,6 +133,7 @@ def first_save(native, reader, learner_input, private_output, *, catalog, owner,
                 or items[0]["item"]["first_session_id"] != session
                 or any(len(rows) != 1 or rows[0]["event_id"] != eid
                        or rows[0]["committed_revision"] != index
+                       or rows[0]["policy_version"] != (lifecycle_policy if index == 1 else POLICY)
                        for index, (rows,eid) in enumerate(zip(receipts,event_ids),1))):
             return pending()
         return {"status": "FIRST_SAVE_VERIFIED", "reference": reference,
