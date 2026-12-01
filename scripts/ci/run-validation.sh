@@ -193,6 +193,7 @@ case "$profile" in
     PYTHONPATH=tutor/p06-6:tutor/p06-5:tutor/p06-4:tutor/p06-3:tutor/p06-2:supabase/p04:supabase/p06-1:supabase/p02 \
       run_test r04-native-recall-unit python3.12 tutor/p06-6/test_native_recall.py
     run_test p066-native-review-bridge-unit python3.12 tutor/p06-6/test_bridge.py
+    PYTHONPATH=tutor/p06-6:tutor/p06-5:tutor/p06-4:tutor/p06-3:tutor/p06-2:supabase/p04:supabase/p06-1:supabase/p02 \
     run_test p066-native-review-unit python3.12 tutor/p06-6/test_native_console.py
     run_test p066-native-review-runtime bash scripts/ci/run-p066-native-review.sh
     ;;
