@@ -16,7 +16,7 @@ function bridge(dsn,doc){
     child.on('error',()=>{clearTimeout(timer);fail();});
     child.stdin.on('error',fail);
     child.stdout.on('data',c=>{size+=c.length;if(size>LIMIT){child.kill('SIGKILL');fail();}else output.push(c);});
-    child.on('close',code=>{clearTimeout(timer);if(code!==0){const m=/^OIDC_STORAGE_OPERATION_DENIED_(INPUT|DSN|CONNECT|ROLE_CHECK|QUERY)_(?:[A-Z0-9]{5}|NONE)\s*$/.exec(diagnostic);if(m)console.error(m[0].trim());return fail();}try{resolve(JSON.parse(Buffer.concat(output).toString('utf8')));}catch{fail();}});
+    child.on('close',code=>{clearTimeout(timer);if(code!==0){const m=/^OIDC_STORAGE_OPERATION_DENIED_(INPUT|DSN|CA_FILE|CONNECT|PASSWORD|POOLER_USER|TLS|NETWORK|LIMIT|ROLE_CHECK|QUERY)_(?:[A-Z0-9]{5}|NONE)\s*$/.exec(diagnostic);if(m)console.error(m[0].trim());return fail();}try{resolve(JSON.parse(Buffer.concat(output).toString('utf8')));}catch{fail();}});
     child.stdin.end(JSON.stringify(doc));
   });
 }

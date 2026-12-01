@@ -100,6 +100,9 @@ def main():
     params = conninfo_to_dict(dsn)
     if params.get("user") not in (ROLE, ROLE + ".lltwknjrtxqmsosmjuwv") or params.get("sslmode") != "verify-full" or not params.get("sslrootcert") or not params.get("host") or params.get("service") or params.get("options"):
         raise ValueError("restricted TLS connection required")
+    STAGE = "CA_FILE"
+    if not os.path.isfile(params["sslrootcert"]) or not os.access(params["sslrootcert"], os.R_OK):
+        raise ValueError("CA_FILE_UNREADABLE")
     STAGE = "CONNECT"
     with psycopg.connect(dsn, connect_timeout=5, application_name="ielts_cloud_oidc") as conn:
         STAGE = "ROLE_CHECK"
@@ -122,5 +125,17 @@ if __name__ == "__main__":
         # Fixed stage and SQLSTATE only, never exception messages or connection details.
         state = getattr(exc, "sqlstate", None)
         state = state if isinstance(state, str) and re.fullmatch(r"[A-Z0-9]{5}", state) else "NONE"
+        if STAGE == "CONNECT":
+            msg = str(exc).lower()
+            if any(x in msg for x in ("password authentication failed", "authentication failed", "wrong password", "invalid password")):
+                STAGE = "PASSWORD"
+            elif any(x in msg for x in ("tenant or user not found", "role does not exist", "user not found")):
+                STAGE = "POOLER_USER"
+            elif any(x in msg for x in ("certificate", "ssl error", "tls error", "sslmode")):
+                STAGE = "TLS"
+            elif any(x in msg for x in ("timeout", "timed out", "network is unreachable", "connection refused", "no route to host", "could not translate host", "name or service not known")):
+                STAGE = "NETWORK"
+            elif "connection limit" in msg or "too many connections" in msg:
+                STAGE = "LIMIT"
         print("OIDC_STORAGE_OPERATION_DENIED_" + STAGE + "_" + state,file=sys.stderr)
         sys.exit(1)
