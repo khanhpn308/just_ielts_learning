@@ -172,3 +172,5 @@ R04.7C.9 CI 46604330493 at 2902878: 40 unit tests + 72 runtime PASS markers. Liv
 
 ## R04.7C.11 — trusted consent end-to-end candidate (2026-12-01 ICT)
 CI 46606456599 on e815db4 SUCCESS: 40 unit +90 runtime markers. Added exact full-request operator review and a disposable-lab-only operation release for manual first-save. Real manifest exercise includes forged valid confirmation without independent row, decline, direct P064 issue denied, substituted manifest, fault injection during registration with rollback of approval/grant/manifest, exact registration retry and verified P05 ledger receipt. The operator fixture is scripted in CI, not independent human-authentication evidence. Hosted session owner wrapper from e815db4 passed read-only rehearsal, not deployed by this checkpoint. Cloud still snapshot-only deployment pending and writer disabled. No main merge.
+
+R04.7C.11 fixture correction before acceptance: use actual newline escapes in the scripted operator review reader, matching private review output. No authorization or acceptance gate changed. Supersede the initial CI dispatch with the corrected SHA.

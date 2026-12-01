@@ -528,11 +528,11 @@ def qualify_first_save():
             def readline(self, size):
                 assert size == 80
                 rendered = operator_out.getvalue()
-                envelope = json.loads(rendered.split("\\nRequest digest: ",1)[0])
+                envelope = json.loads(rendered.split("\nRequest digest: ",1)[0])
                 assert envelope == {"scope":scope,"body":body}
                 _, request_digest, revision = operator_prepare(scope,body)
                 assert revision == 0 and body["manifest"] == reviewed["manifest"]
-                return "APPROVE "+request_digest+"\\n" if self.approve else "DECLINE\\n"
+                return "APPROVE "+request_digest+"\n" if self.approve else "DECLINE\n"
         # Two separate operator interactions; no approval on decline.
         lab.check("independent operator decline stores no approval",
                   operator_review(scope,body,OperatorDecision(False),operator_out,stored) is False
