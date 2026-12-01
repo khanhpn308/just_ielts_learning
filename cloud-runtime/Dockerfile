@@ -33,6 +33,7 @@ COPY knowledge/vocabulary/topics/education_and_learning.json /app/cloud-catalog/
 COPY knowledge/vocabulary/exercises/education_and_learning_practice.json /app/cloud-catalog/knowledge/vocabulary/exercises/
 COPY knowledge/vocabulary/answer_keys/education_and_learning_keys.json /app/cloud-catalog/knowledge/vocabulary/answer_keys/
 COPY cloud-runtime/pinned_catalog.py cloud-runtime/test_pinned_catalog.py /app/cloud-runtime/
+COPY cloud-runtime/native-preflight.py cloud-runtime/native-preflight.mjs cloud-runtime/test_native_preflight.py cloud-runtime/test-native-preflight.mjs /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
@@ -45,5 +46,7 @@ RUN node --check /app/cloud-runtime/issuer.mjs && node --check /app/cloud-runtim
 # Fail the candidate build if any source blob or inherited semantic check fails.
 RUN python /app/cloud-runtime/pinned_catalog.py /app/cloud-catalog \
  && python /app/cloud-runtime/test_pinned_catalog.py
+RUN python /app/cloud-runtime/test_native_preflight.py \
+ && node --test /app/cloud-runtime/test-native-preflight.mjs
 EXPOSE 10000
 CMD ["node", "/app/cloud-runtime/server.mjs"]
