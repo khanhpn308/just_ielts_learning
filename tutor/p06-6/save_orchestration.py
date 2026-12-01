@@ -12,7 +12,8 @@ from planning import digest, VERSION
 from retrieval import Query, same_snapshot
 
 EXPLICIT_MODES = {"manual", "pause_save", "session_end"}
-MAX_EVENTS = 100
+MAX_EVENTS = 130
+RECEIPT_FIELDS = ("event_id", "batch_id", "committed_revision", "commit_sequence", "payload_hash")
 
 
 def _pending(code, reference=None):
@@ -97,20 +98,34 @@ def resume_save(native, reader, reference, reviewed_manifest, *, execute=False):
         safe_ref = {key: reference[key] for key in
                     ("session_id", "manifest_id", "manifest_digest")}
         state = native.select_registered(safe_ref["manifest_id"], safe_ref["manifest_digest"])
+        if state.get("session_id") != session or state.get("mode") != reviewed_manifest["mode"]:
+            return _pending("EXACT_REFERENCE_REQUIRED", safe_ref)
         if execute is True and state.get("code") == "NEXT_CHUNK_REQUIRED":
             state = native.resume_registered()
         if state.get("fully_saved") is not True:
             return {"status": state.get("status", "PENDING"),
                     "code": state.get("code", "SAVE_NOT_VERIFIED"), "reference": safe_ref}
+        if state.get("session_id") != session or state.get("mode") != reviewed_manifest["mode"]:
+            return _pending("EXACT_REFERENCE_REQUIRED", safe_ref)
+        mode = reviewed_manifest["mode"]
+        if (mode == "session_end" and state.get("status") != "CLOSED_VERIFIED"
+                or mode == "pause_save" and (state.get("code") != "BATCHES_VERIFIED"
+                    or (state.get("checkpoint") or {}).get("status") != "paused")
+                or mode == "manual" and state.get("code") != "OBSERVATIONS_VERIFIED"):
+            return _pending(state.get("code", "LIFECYCLE_READBACK_REQUIRED"), safe_ref)
+        engine_receipts = [receipt for chunk in state["receipts"] for receipt in chunk]
+        if len(engine_receipts) != len(events):
+            return _pending("RECEIPT_MISMATCH", safe_ref)
         pages = [reader.first(Query.build("get_event_receipt", {"event_id": e["event_id"]}))
                  for e in events]
         same_snapshot(pages)
         receipts = []
-        for event, page in zip(events, pages, strict=True):
+        for event, page, engine_receipt in zip(events, pages, engine_receipts, strict=True):
             rows = page.data["records"]
             if (len(rows) != 1 or rows[0]["event_id"] != event["event_id"]
                     or rows[0]["committed_revision"] != event["expected_revision"] + 1
-                    or rows[0]["policy_version"] != event["policy_version"]):
+                    or rows[0]["policy_version"] != event["policy_version"]
+                    or any(rows[0][field] != engine_receipt[field] for field in RECEIPT_FIELDS)):
                 return _pending("RECEIPT_MISMATCH", safe_ref)
             receipts.append(rows[0])
         return {"status": "SAVE_VERIFIED", "reference": safe_ref,
