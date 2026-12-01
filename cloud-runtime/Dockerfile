@@ -28,7 +28,7 @@ COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
- && python -c "import urllib.request; urllib.request.urlretrieve(\'https://supabase.com/prod-ca-2021.crt\', \'/app/supabase-root.crt\')" \
+ && python -c "import urllib.request; urllib.request.urlretrieve('https://supabase.com/prod-ca-2021.crt', '/app/supabase-root.crt')" \
  && openssl x509 -in /app/supabase-root.crt -noout -checkend 0 \
  && useradd --create-home --uid 10001 ielts
 USER 10001:10001
