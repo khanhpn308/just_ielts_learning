@@ -83,7 +83,7 @@ def operator(path, rootcert, mode):
     print("RESULT R04_OPERATOR_APPROVAL_STORED")
 
 
-def learner(path, rootcert, mode):
+def learner(path, rootcert, mode, recovery=None):
     if os.path.lexists(path):
         raise Denied("R04_REQUEST_PATH_IN_USE")
     auth = HostedNativeSession(getpass.getpass("Supabase publishable key: "))
@@ -93,6 +93,7 @@ def learner(path, rootcert, mode):
                     ingress_password=getpass.getpass("Ingress DB password: "),
                     save_password=getpass.getpass("Save DB password: "),
                     learner_input=sys.stdin, private_output=sys.stdout,
+                    recovery=recovery,
                     independent_approval=lambda scope, body: handoff(path, scope, body))
         if result.get("status") != "FIRST_SAVE_VERIFIED" or result.get("revision") != 2:
             print("STOP R04_FIRST_SAVE_UNVERIFIED. Preserve the request and reconcile before any retry.")
@@ -113,6 +114,7 @@ def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("terminal", choices=("learner", "operator"))
     args.add_argument("request", type=Path)
+    args.add_argument("--recover-from", type=Path, help="Original private A07 request file (learner only)")
     args.add_argument("--mode", choices=(DIRECT, SESSION_POOLER), default=SESSION_POOLER)
     args.add_argument("--rootcert", type=Path, default=Path.home() / ".config/just-ielts/certs/supabase-root.crt")
     options = args.parse_args()
@@ -121,8 +123,12 @@ def main():
     warnings.filterwarnings("error", category=getpass.GetPassWarning)
     if input("Isolated synthetic pilot only. Type PILOT: ") != "PILOT":
         raise Denied("CANCELLED")
-    run = learner if options.terminal == "learner" else operator
-    return run(options.request, options.rootcert, options.mode)
+    if options.terminal == "operator":
+        if options.recover_from is not None:
+            raise Denied("R04_RECOVERY_LEARNER_ONLY")
+        return operator(options.request, options.rootcert, options.mode)
+    recovery = load_request(options.recover_from) if options.recover_from is not None else None
+    return learner(options.request, options.rootcert, options.mode, recovery)
 
 
 if __name__ == "__main__":

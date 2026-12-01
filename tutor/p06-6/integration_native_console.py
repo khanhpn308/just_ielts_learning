@@ -11,7 +11,7 @@ from native_console import review_save
 from save_orchestration import register_save, resume_save
 from native_capture import capture_encounter
 from native_recall import capture_recall
-from native_first_save import first_save
+from native_first_save import first_save, recover_first_save
 
 import p03_http as lab
 from p06_3_evidence import uid, proposal, event_id
@@ -588,6 +588,7 @@ def qualify_first_save():
     from planning import digest as manifest_digest
     reviewed = {}
     approval_rows = []
+    interrupted = {}
 
     def stored(scope, body, revision):
         # Only this independent disposable operator fixture writes approvals.
@@ -670,17 +671,9 @@ def qualify_first_save():
         finally:
             lab.sql("drop trigger r04_registration_fault on ielts_p065_private.manifests;"
                     "drop function ielts_p065_private.r04_registration_fault();")
-        print("CONTROL_PHASE consent_registration_retry", flush=True)
-        result = execute(scope,operation,body)
-        lab.check("exact independent approval registers without committing events",
-                  result.get("status")=="REGISTERED"
-                  and lab.sql(f"select consumed_xid is not null from ielts_r04_approval.approvals where approval_id='{approval_rows[0]}'")=="t"
-                  and lab.state(owner)=="0:0:0")
-        lab.check("exact authorization retry is idempotent",
-                  execute(scope,operation,body).get("status")=="REGISTERED"
-                  and lab.sql("select count(*) from ielts_p064_private.grants")=="1"
-                  and lab.sql("select count(*) from ielts_p065_private.manifests")=="1")
-        return result
+        print("CONTROL_PHASE a07_interruption_before_registration", flush=True)
+        interrupted.update(scope=scope, body=body)
+        return {"status": "PENDING"}
     for _ in range(40):
         try:
             if p05.direct(bearer, p05.document("get_my_profile"))[0] == 200:
@@ -722,9 +715,91 @@ def qualify_first_save():
     result = first_save(native, Reader(read_call), ScriptedFirst(), out,
                         catalog=catalog, owner=owner, installation=installation,
                         resource=hosted_resource, session=session, lifecycle_policy=HOSTED_LIFECYCLE)
-    lab.check("fresh synthetic introduction and opening saved only after exact separate review",
+    assert result["status"] == "PENDING"
+    del native
+    old = approval_rows[0]
+    lab.sql(f"update ielts_r04_approval.approvals set approved_at=clock_timestamp()-interval '4 minutes',"
+            f"expires_at=clock_timestamp()-interval '2 minutes' where approval_id='{old}'")
+    archive = f"select md5(a::text) from ielts_r04_approval.approvals a where approval_id='{old}';"
+    evidence = "select md5(a::text) from ielts_p063_private.attestations a;"
+    before = lab.sql(archive + evidence)
+    lab.check("interrupted A07 retains exact pending introduction and accounted presentation",
+              lab.sql("select string_agg(state,',' order by kind) from ielts_p065_private.session_activities")
+              == "VALIDATED,ACCOUNTED" and lab.state(owner) == "0:0:0")
+    assert execute(hosted_scope, "authorize", interrupted["body"]) == {"status": "DENIED"}
+    patch = Path("pilot/chatgpt-issuer/r04-hosted-first-save-recovery.sql").read_text()
+    # The disposable guards above retain the fixture's Auth check and UUIDs.
+    for schema, hosted_hash in (("p064", "9060b4b1b1039f1225607c88aa6d4f2e"),
+                                ("p065", "1181b7aea53e5528c6d5a5b6a4d83980")):
+        local_hash = lab.sql(f"select md5(prosrc) from pg_proc where oid="
+                             f"'ielts_{schema}_private.request_v1(jsonb,text,jsonb)'::regprocedure")
+        patch = patch.replace(hosted_hash, local_hash)
+    lab.sql("create role ielts_r04_operator; create role ielts_r04_ingress; create role ielts_r04_save;")
+    patch = ("GRANT ielts_p064_authority TO postgres WITH ADMIN TRUE, INHERIT FALSE, SET FALSE;\n"
+             "SET SESSION AUTHORIZATION postgres;\n" + patch)
+    rehearsal = subprocess.run(command, input=patch, text=True, capture_output=True, check=True, timeout=30)
+    assert "R04_HOSTED_FIRST_SAVE_RECOVERY_CHECKED" in rehearsal.stdout
+    subprocess.run(command, input=patch.replace("ROLLBACK;", "COMMIT;"), text=True,
+                   capture_output=True, check=True, timeout=30)
+    bearer, same_owner = lab.token_for("A")
+    assert same_owner == owner
+    current = scope_for(installation, hosted_resource, hosted_client, bearer)
+    assert current["auth_session_id"] != hosted_scope["auth_session_id"]
+    recovered = {}
+
+    def recovery_request(scope, operation, body):
+        from uuid import UUID, uuid5
+
+        if operation != "authorize":
+            return execute(scope, operation, body)
+        assert scope == current and body["opening"]["recovery_approval_id"] == old
+        assert body["manifest"]["required_event_ids"] == interrupted["body"]["manifest"]["required_event_ids"]
+        assert execute(scope, operation, body) == {"status": "DENIED"}
+        direct = request(scope, "issue", body)
+        assert direct == {"status": "REJECTED", "code": "EVIDENCE_MISMATCH"}, direct
+        digest = operator_prepare(scope, body)[1]
+
+        def store(approved_scope, approved_body, revision):
+            lab.sql("insert into ielts_r04_approval.approvals "
+                    "(approval_id,grant_id,scope,request_body,approved_revision,expires_at) values ("
+                    f"'{approved_body['confirmation']['id']}','{approved_body['grant_id']}',"
+                    f"{literal(approved_scope)},{literal(approved_body)},{revision},clock_timestamp()+interval '2 minutes')")
+
+        assert operator_review(scope, body, io.StringIO("APPROVE " + digest + "\n"), io.StringIO(), store)
+        tampered = body | {"opening": body["opening"] | {"recovery_approval_id": uid()}}
+        assert execute(scope, operation, tampered) == {"status": "DENIED"}
+        bad_confirmation = uid()
+        bad_grant = str(uuid5(UUID(bad_confirmation),
+                              "p06-4-grant-v1:" + body["confirmation"]["proposal_digest"]))
+        tampered |= {"grant_id": bad_grant, "confirmation": body["confirmation"] | {"id": bad_confirmation}}
+        store(scope, tampered, 0)
+        assert execute(scope, operation, tampered) == {"status": "DENIED"}
+        assert lab.sql(f"select consumed_xid is null from ielts_r04_approval.approvals "
+                       f"where approval_id='{bad_confirmation}'") == "t"
+        result = execute(scope, operation, body)
+        assert result.get("status") == "REGISTERED", result
+        assert execute(scope, operation, body).get("status") == "REGISTERED"
+        recovered.update(body=body)
+        return result
+
+    durable = Submission(installation, hosted_resource, hosted_client, bearer, recovery_request)
+    original = operator_prepare(interrupted["scope"], interrupted["body"])[0]
+    original = (original["scope"], original["body"], 0)
+    out = io.StringIO()
+    assert recover_first_save(durable, Reader(read_call), ScriptedLearner(out, False, "manual"), out,
+                              original=original, current=current, catalog=catalog)["status"] == "REJECTED"
+    assert not recovered
+    out = io.StringIO()
+    result = recover_first_save(durable, Reader(read_call), ScriptedLearner(out, True, "manual"), out,
+                                original=original, current=current, catalog=catalog)
+    lab.check("cross-session A07 recovery saves only after fresh learner and independent operator review",
               result["status"] == "FIRST_SAVE_VERIFIED" and result["revision"] == 2
-              and int(lab.state(owner).split(":")[0]) == 2)
+              and int(lab.state(owner).split(":")[0]) == 2
+              and lab.sql(archive + evidence) == before
+              and lab.sql("select count(*) from ielts_p064_private.grants") == "1"
+              and lab.sql("select count(*) from ielts_p065_private.manifests") == "1")
+    assert durable.resume(result["reference"])["fully_saved"] is True
+    native = build_native(hosted_resource, hosted_client, recovery_request)
     lab.check("first-save path refuses non-fresh learner before another capture",
               first_save(native, Reader(read_call), ScriptedFirst(), out, catalog=catalog, owner=owner,
                          installation=installation, resource=hosted_resource, session=session, lifecycle_policy=HOSTED_LIFECYCLE)["code"] == "NOT_FRESH_LEARNER")

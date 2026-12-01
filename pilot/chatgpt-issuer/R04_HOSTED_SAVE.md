@@ -298,3 +298,60 @@ COMMIT;
 ```
 
 Run the enrollment audit again and require zero durable owners. If an in-flight save may have completed, use authenticated P05 readback to establish the ledger state.
+
+### Recover an A07 interruption before registration
+
+Use this procedure when the exact hosted writer is already enabled, revision is zero, there are no learning events, grants or manifests, and the original unconsumed approval has expired. The recovery reuses the original event IDs, observation, attestation, and activity revision and digest. The newly authenticated learner reviews the same two events under a new save action. The independent operator reviews a new request that identifies the original approval. PostgreSQL checks this link during the transaction that claims the new approval and registers the manifest. The original approval remains expired and unconsumed.
+
+From the repository root on the reviewed `feat/cloud-save` commit, prepare the two owner artifacts.
+
+```bash
+umask 077
+a07_review=$(mktemp -d)
+a07_patch=pilot/chatgpt-issuer/r04-hosted-first-save-recovery.sql
+test "$(tail -n 1 "$a07_patch")" = 'ROLLBACK;' &&
+  sed '$cCOMMIT;' "$a07_patch" > "$a07_review/recovery-deploy.sql" &&
+  sha256sum "$a07_patch" "$a07_review/recovery-deploy.sql"
+```
+
+In the verified pilot project's SQL Editor, the project owner runs the reviewed `$a07_patch` as a single rollback rehearsal. Require `R04_HOSTED_FIRST_SAVE_RECOVERY_CHECKED` and a successful rollback. Then run the separately authorized `$a07_review/recovery-deploy.sql` as a single transaction and require the same marker and a successful commit. Use the read-only enrollment audit to confirm revision zero with zero events, grants and manifests. This is the only deployment artifact for this recovery.
+
+Use the original private request file. If both copies are unavailable, the owner can export it with a read-only connection using the verified dashboard CA and the original approval UUID from the audit. Transfer that private file to the learner.
+
+```bash
+umask 077
+a07_archive=$(mktemp -d)
+read -r -p 'Original approval UUID: ' a07_original_id
+env -i PATH="$PATH" TERM="${TERM:-dumb}" \
+  PGHOST=aws-1-ap-southeast-1.pooler.supabase.com PGPORT=5432 PGDATABASE=postgres \
+  PGUSER=postgres.lltwknjrtxqmsosmjuwv PGSSLMODE=verify-full \
+  PGSSLROOTCERT="$HOME/.config/just-ielts/certs/supabase-root.crt" \
+  psql -X -W -At -v ON_ERROR_STOP=1 -v approval_id="$a07_original_id" \
+    -o "$a07_archive/original.json" -f - <<'SQL'
+SELECT jsonb_build_object('scope',scope,'body',request_body)
+FROM ielts_r04_approval.approvals
+WHERE approval_id=:'approval_id'::uuid AND approved_revision=0
+  AND consumed_xid IS NULL AND expires_at<=statement_timestamp();
+SQL
+test -s "$a07_archive/original.json" && chmod 600 "$a07_archive/original.json"
+```
+
+In both private terminals, use the environment setup in step 5 above. In the learner terminal, supply the original mode `0600` file and use a new path for the new request.
+
+```bash
+a07_recovery=$(mktemp -d)
+read -r -p 'Path to the original private request file: ' a07_original
+"$a07_venv/bin/python" pilot/chatgpt-issuer/native_first_save_cli.py \
+  learner "$a07_recovery/request.json" --recover-from "$a07_original"
+```
+
+Type `PILOT`, sign in, and confirm the displayed manifest with `APPROVE <manifest digest>`. Send the new request and its digest through the private handoff. In the independent operator terminal use the existing operator command on the **new** request.
+
+```bash
+a07_operator_dir=$(mktemp -d)
+read -r -p 'Path to the newly received request: ' a07_received_request
+install -m 600 -- "$a07_received_request" "$a07_operator_dir/request.json"
+"$a07_venv/bin/python" pilot/chatgpt-issuer/native_first_save_cli.py operator "$a07_operator_dir/request.json"
+```
+
+After `R04_OPERATOR_APPROVAL_STORED`, the learner enters `STORED` while the approval and new Auth session are still live. Accept only the two original P05 receipts at revisions 1 and 2 and `R04_HOSTED_FIRST_SAVE_VERIFIED revision=2`. If registration or execution is uncertain, inspect the exact manifest and P05 receipts before another attempt. This command is scoped to recovery before registration.

@@ -127,7 +127,8 @@ def _first_save_request(transport, independent_approval):
 
 
 def hosted_first_save(auth, *, rootcert, ingress_password, save_password,
-                      learner_input, private_output, independent_approval, mode=DIRECT):
+                      learner_input, private_output, independent_approval, mode=DIRECT,
+                      recovery=None):
     """Run only the fixed synthetic first save over released private interfaces.
 
     The caller provides genuine native Auth, TLS-verified restricted DB logins
@@ -163,13 +164,19 @@ def hosted_first_save(auth, *, rootcert, ingress_password, save_password,
         return {"status": "PENDING", "code": "HOSTED_DURABLE_WRITER_UNAVAILABLE"}
     if (snapshot.get("status") != "OK" or snapshot.get("owner_revision") != 0
             or snapshot.get("checkpoint") is not None or snapshot.get("auto_save") is not False
-            or snapshot.get("observations") != [] or snapshot.get("pending_activities") != []):
+            or snapshot.get("pending_activities") != []
+            or (recovery is None and snapshot.get("observations") != [])):
         return {"status": "PENDING", "code": "HOSTED_FIRST_SAVE_NOT_READY"}
     catalog = Catalog()
     readback = PrivateReadback(auth, PILOT_SESSION, catalog.key)
     request = _first_save_request(transport, independent_approval)
     durable = Submission(PILOT_INSTALLATION, RESOURCE, CLIENT, auth._token, request,
                          session_verifier=transport.verify)
+    if recovery is not None:
+        from native_first_save import recover_first_save
+        return recover_first_save(durable, readback.reader(), learner_input, private_output,
+                                  original=recovery, current=transport._scope(), catalog=catalog,
+                                  bind_receipts=readback.bind_receipts)
     ingress = DurableIngress(PILOT_INSTALLATION, PILOT_SESSION, auth._token, transport.authority,
                              catalog, Reader(lambda op, args: read_transport(auth, op, args)),
                              Corpus(ROOT, PIN, private_projection=True), resource=RESOURCE, client=CLIENT,
