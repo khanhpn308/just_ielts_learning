@@ -176,6 +176,7 @@ case "$profile" in
     run_test p066-codex-retrieval bash scripts/ci/run-p066-codex-retrieval.sh
     ;;
   p066-native-review)
+    run_test r04-native-capture-unit python3.12 tutor/p06-6/test_native_capture.py
     run_test p066-native-review-unit python3.12 tutor/p06-6/test_native_console.py
     run_test p066-native-review-runtime bash scripts/ci/run-p066-native-review.sh
     ;;

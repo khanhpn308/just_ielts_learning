@@ -7,9 +7,10 @@ import sys
 sys.path.insert(0, str(Path("tutor/p06-6").resolve()))
 from bridge import NativeBridge
 from native_console import review_save
+from native_capture import capture_encounter
 
 import p03_http as lab
-from p06_3_evidence import uid
+from p06_3_evidence import uid, proposal, event_id
 from p06_5_challenge import ChallengeContext
 
 
@@ -40,6 +41,27 @@ def main():
         return lab.sql(f"select status from learner_private.study_sessions where session_id='{session}'")
 
     initial = counts()
+    capture_display = io.StringIO()
+
+    class ScriptedEncounter:
+        """CI-only response after verifying the exact displayed pinned item."""
+        def readline(self, size):
+            assert size == 16
+            displayed = json.loads(capture_display.getvalue().split("\nType ")[0])
+            assert displayed == {"expression": c.catalog.expression,
+                                 "meaning_vi": c.catalog.introduction["meaning_vi"]}
+            return "SEEN\n"
+
+    captured = capture_encounter(bridge, ScriptedEncounter(), capture_display,
+                                 introduction=c.intro_event_id)
+    assert captured["status"] == "OBSERVED"
+    obs = captured["observation"]
+    rev = int(lab.state(c.owner).split(":")[0])
+    payload = {"entry_key": c.catalog.key, "evidence_type": "authored-reencounter"}
+    validated = bridge.validate_current(proposal(obs, "ITEM_REENCOUNTERED", payload, rev))
+    lab.check("private encounter acknowledgement yields qualified re-encounter, not a committed event",
+              validated["status"] == "VALIDATED" and counts() == initial)
+    learning_id = event_id(obs["observation_id"])
     action = uid()
     bridge.action(action, "message", text="End the session")
     writer = io.StringIO()
@@ -53,6 +75,7 @@ def main():
               granted["status"] == "REGISTERED" and status() == "active")
     before_execution = counts()
     assert before_execution != initial
+    assert lab.sql(f"select count(*) from learner_private.learning_events where event_id='{learning_id}'") == "0"
 
     fresh = NativeBridge(c.interaction(session), session)
     assert fresh.resume_registered()["code"] == "EXACT_REFERENCE_REQUIRED"
@@ -63,6 +86,8 @@ def main():
     receipt = fresh.resume_registered()
     lab.check("separate native execution verifies closure", receipt["status"] == "CLOSED_VERIFIED"
               and status() == "closed" and receipt["receipts"])
+    lab.check("exact acknowledged encounter committed once after separate approval and execution",
+              lab.sql(f"select count(*) from learner_private.learning_events where event_id='{learning_id}'") == "1")
     committed = counts()
     again = fresh.resume_registered()
     recovered = NativeBridge(c.interaction(session), session).recover_closed()
