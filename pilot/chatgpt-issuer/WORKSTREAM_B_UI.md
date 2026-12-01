@@ -10,3 +10,6 @@ Use a trusted host adapter; never accept a model assertion of consent or verifie
 
 ## Validation
 Existing r04-ui-pilot profile executes test_ui_pilot.mjs (includes new UI/contract cases). Browser script syntax tested; real ChatGPT rendering and hosted save are separate qualification gates.
+
+## F04 verified save presentation
+The dashboard now accepts a private host's server-originated VERIFIED_SAVE presentation with the exact reviewed digest in tool-result _meta.manifestDigest. Render only matching persisted, non-mock, unique-event receipts and positive revision. This is not a write tool or user consent source; no public tool in this pilot emits the envelope until authorized host integration is available. Do not connect untrusted/model-provided envelopes or treat UI rendering tests as Cloud persistence. Existing read and mock modes remain unchanged.

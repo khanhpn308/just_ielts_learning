@@ -102,6 +102,24 @@ function browserApp(progressView,previewView,outcomeView,createReviewController)
  function accept(r){
   if(accepted||r?.isError){if(!accepted)put('progress-status','Không tải được dữ liệu.');return;}
   const d=r?.structuredContent;
+  // Only a server tool-result from the private host may carry a verified
+  // presentation. This is readback rendering, not authorization to save.
+  if(d?.status==='VERIFIED_SAVE'){
+   const digest=r._meta?.manifestDigest;
+   if(typeof digest!=='string'||!(/^[a-f0-9]{64}$/).test(digest)
+      ||outcomeView(d,digest,'real').phase!=='saved'
+      ||!Number.isSafeInteger(d.revision)||d.revision<1
+      ||new Set(d.receipt.events).size!==d.receipt.events.length
+      ||!d.receipt.events.every(id=>typeof id==='string'&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(id))){
+    put('progress-status','Không xác minh được biên nhận lưu.');return;
+   }
+   accepted=true;put('source','Supabase Cloud — biên nhận từ host đã xác minh');
+   put('progress-status','Đã xác minh lưu xuống Supabase. Revision '+d.revision+'.');
+   append(stats,'li','Sự kiện đã lưu: '+d.receipt.events.length);
+   append(stats,'li','Database revision: '+d.revision);
+   put('limitations','Đây là biên nhận của giao dịch, không phải tổng tiến độ học tập.');
+   return;
+  }
   if(d?.source==='supabase_p05'&&d.pilot===true&&progressView(d)){
    accepted=true;put('source','Dữ liệu Supabase thật — tài khoản kiểm thử, chỉ đọc');progress(d);return;
   }

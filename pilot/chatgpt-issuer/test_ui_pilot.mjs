@@ -97,6 +97,16 @@ const hostedBrowser=fakeBrowser();
 hostedBrowser.receive({method:'ui/notifications/tool-result',params:{structuredContent:{...fixture3.structuredContent.progress,source:'supabase_p05',pilot:true}}});
 check('B DOM hosted read has no save controls',hostedBrowser.get('source').textContent.includes('chỉ đọc')&&hostedBrowser.get('review').hidden===true&&hostedBrowser.messages.filter(x=>x.method==='tools/call').length===0);
 
+const actualReceipt={status:'VERIFIED_SAVE',synthetic:false,persisted:true,digest:'a'.repeat(64),revision:2,receipt:{verified:true,manifest_digest:'a'.repeat(64),events:['00000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000002']}};
+const receiptMessage=(d,meta={manifestDigest:actualReceipt.digest})=>({method:'ui/notifications/tool-result',params:{structuredContent:d,_meta:meta}});
+const receiptBrowser=fakeBrowser();
+receiptBrowser.receive(receiptMessage(actualReceipt));
+check('F04 hosted receipt presentation no write control',receiptBrowser.get('progress-status').textContent.includes('Đã xác minh lưu')&&receiptBrowser.get('stats').children.length===2&&receiptBrowser.get('review').hidden===true);
+for(const [bad,meta] of [[{...actualReceipt,persisted:false},undefined],[{...actualReceipt,synthetic:true},undefined],[{...actualReceipt,revision:0},undefined],[{...actualReceipt,receipt:{...actualReceipt.receipt,events:[actualReceipt.receipt.events[0],actualReceipt.receipt.events[0]]}},undefined],[actualReceipt,{manifestDigest:'b'.repeat(64)}]]){
+ const b=fakeBrowser();b.receive(receiptMessage(bad,meta));
+ check('F04 invalid receipt not displayed as saved',b.get('progress-status').textContent.includes('Không xác minh')&&b.get('stats').children.length===0);
+}
+
 let now2=0;const expires=makeMockLearning({now:()=>now2});const expired2=expires.call('a','show_mock_learning',{});now2=120000;
 check('B expired mock rejected',expires.call('a','complete_mock_learning',expired2._meta).isError===true);
 
