@@ -300,6 +300,12 @@
     "Tại sao tôi nói hay bị ngập ngừng": {
       "intent": "DIAGNOSE_WEAKNESS",
       "skill": "speaking"
+    },
+    "Ôn tập từ vựng": {
+      "intent": "REVIEW_DUE_VOCABULARY"
+    },
+    "Sửa lỗi sai": {
+      "intent": "REVIEW_ERRORS"
     }
   },
   "library_retrieval": {

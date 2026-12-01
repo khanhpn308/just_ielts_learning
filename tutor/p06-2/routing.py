@@ -431,6 +431,38 @@ def validate_scope(intent, route):
             raise ReadFailure("INVALID_SCOPE")
 
 
+DAILY_LANGUAGE = {"LEARN_VOCABULARY", "LEARN_COLLOCATION"}
+
+
+def _daily_teaching(reader, corpus, intent, context, mode, *, due_page=None):
+    """Read-only study selection; never issue events or infer item history.
+
+    An exact requested topic/unit/expression bypasses the daily default.
+    This runs only after the existing assessment boundary is clear.
+    """
+    if due_page is None:
+        try:
+            due_page = reader.first(Query.build("get_due_reviews", limit=10))
+        except ReadFailure as exc:
+            return corpus.resolve(intent, mode=mode) | {
+                "daily_review_status": "UNAVAILABLE",
+                "daily_review_reason": exc.code,
+                "item_history_status": "UNKNOWN",
+            }
+    if due_page.data["records"] or due_page.data["has_more"]:
+        # Existing recap contract: target-bearing pages are NOT a blind-recall prompt.
+        return {"status": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS", "pages": [due_page],
+                "daily_review_status": "DUE", "next_action": "PRIVATE_RECALL_REQUIRED"}
+    active = context.active_task
+    if active and active.scope and (active.name == intent.name
+            or (intent.name == "LEARN_VOCABULARY" and active.name == "LEARN_TEXTBOOK_UNIT")):
+        validate_scope(active, "corpus")
+        intent = active
+    return corpus.resolve(intent, mode=mode) | {
+        "daily_review_status": "EMPTY", "item_history_status": "UNKNOWN",
+    }
+
+
 def _route(reader, corpus, intent, context, turn, submission):
     name, scope = intent.name, intent.scope
     if not context.actual_turn:
@@ -457,8 +489,10 @@ def _route(reader, corpus, intent, context, turn, submission):
                 and INTENTS.get(context.active_task.name, {}).get("route") in RETRIEVAL_ROUTES | {"feedback"}):
             return _route(reader, corpus, context.active_task, context, turn, submission)
         page = reader.first(Query.build("get_due_reviews", limit=10))
-        if page.data["records"]:
+        if page.data["records"] or page.data["has_more"]:
             return {"status": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS", "pages": [page]}
+        if context.default.name in DAILY_LANGUAGE and not context.default.scope:
+            return _daily_teaching(reader, corpus, context.default, context, mode, due_page=page)
         if INTENTS.get(context.default.name, {}).get("route") in RETRIEVAL_ROUTES | {"feedback"}:
             return _route(reader, corpus, context.default, context, turn, submission)
         return {"status": "UNSUPPORTED_ROUTE"}
@@ -490,6 +524,8 @@ def _route(reader, corpus, intent, context, turn, submission):
         status = {"REVIEW_DUE_VOCABULARY": "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS",
                   "CHECK_SYNC": "RECEIPT_LOOKUP_ONLY" if "event_id" in scope else "CONNECTION_ONLY"}.get(name, "OK")
         return {"status": status, "pages": pages}
+    if name in DAILY_LANGUAGE and not scope:
+        return _daily_teaching(reader, corpus, intent, context, mode)
     return corpus.resolve(intent, mode=mode)
 
 

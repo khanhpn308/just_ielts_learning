@@ -45,5 +45,16 @@
   ["Tắt tự động lưu", "CONFIGURE_AUTO_SAVE"],
   ["\"Save my progress\"", "DISCUSSION"],
   ["If I say save my progress, what happens?", "DISCUSSION"],
-  ["Ví dụ: kết thúc buổi học", "DISCUSSION"]
+  ["Ví dụ: kết thúc buổi học", "DISCUSSION"],
+  ["Xem tiến độ", "VIEW_PROGRESS"],
+  ["Học từ vựng", "LEARN_VOCABULARY"],
+  ["Học collocation", "LEARN_COLLOCATION"],
+  ["Học chủ đề Environment", "LEARN_TOPIC"],
+  ["Ôn tập từ vựng", "REVIEW_DUE_VOCABULARY"],
+  ["Luyện Reading", "START_PRACTICE"],
+  ["Luyện Listening", "START_PRACTICE"],
+  ["Luyện Writing", "START_PRACTICE"],
+  ["Luyện Speaking", "START_PRACTICE"],
+  ["Sửa lỗi sai", "REVIEW_ERRORS"],
+  ["Tiếp tục học", "RESUME"]
 ]

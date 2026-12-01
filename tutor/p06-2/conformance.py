@@ -299,6 +299,86 @@ class Deterministic(unittest.TestCase):
                 access.assert_not_called()
         self.assertEqual(self.turn("Học từ vựng")["mode"], "teaching")
 
+    def test_daily_commands_and_source_provenance(self):
+        from challenge import backend_document
+
+        # All thirteen learner commands have an actual router entry.
+        commands = self.corpus.load("indexes/request_router.json")["commands"]
+        for message in ("Xem lộ trình", "Xem tiến độ", "Học từ vựng", "Học collocation",
+                        "Học chủ đề Environment", "Ôn tập từ vựng", "Luyện Reading",
+                        "Luyện Listening", "Luyện Writing", "Luyện Speaking", "Sửa lỗi sai",
+                        "Tiếp tục học", "Lưu kết quả buổi học"):
+            with self.subTest(message=message):
+                self.assertEqual(classify(message).name, commands[message]["intent"])
+        self.assertEqual(classify("Học chủ đề Environment").scope["topic_id"], "environment_and_climate")
+
+        def due(operation, args):
+            self.calls.append((operation, args))
+            return backend_document(operation, args)
+
+        for message in ("Học từ vựng", "Học collocation"):
+            result = self.turn(message, due)
+            self.assertEqual(result["status"], "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS")
+            self.assertEqual(result["next_action"], "PRIVATE_RECALL_REQUIRED")
+            self.assertNotIn("banks", result)
+        self.assertEqual(self.calls, [("get_due_reviews", {"limit": 10})] * 2)
+
+        def empty(operation, args):
+            data = backend_document(operation, args)
+            if operation == "get_due_reviews":
+                data.update(records=[], returned_count=0, total_matching=0,
+                            meta={"due": 0, "overdue": 0})
+            return data
+
+        for message, bank in (("Học từ vựng", "vocabulary"), ("Học collocation", "collocations")):
+            result = self.turn(message, empty)
+            self.assertEqual(result["status"], "TEACHING_READY")
+            self.assertEqual(result["daily_review_status"], "EMPTY")
+            self.assertEqual(result["item_history_status"], "UNKNOWN")
+            self.assertTrue(result["banks"][bank])
+            field = self.corpus.load(f"indexes/{bank}_index.json")["library"]["record_id_field"]
+            for record, source in zip(result["banks"][bank], result["record_sources"][bank], strict=True):
+                self.assertEqual(source["record_id"], record[field])
+                self.assertEqual(source["ref"], self.corpus.ref)
+                self.assertTrue(any(json.loads(line)[field] == record[field]
+                                    for line in self.corpus.path(source["path"]).read_text(
+                                        encoding="utf-8").splitlines()))
+
+        offline = self.turn("Học từ vựng")
+        self.assertEqual(offline["daily_review_status"], "UNAVAILABLE")
+        self.assertEqual(offline["item_history_status"], "UNKNOWN")
+        self.assertEqual(offline["status"], "TEACHING_READY")
+
+        def forbidden(*_):
+            self.fail("Explicit topic should not trigger unrelated due read")
+
+        self.assertEqual(self.turn("Học chủ đề Environment", forbidden)["topic_id"],
+                         "environment_and_climate")
+        due_only = self.turn("Ôn tập từ vựng", empty)
+        self.assertNotIn("banks", due_only)
+        self.assertEqual(due_only["pages"][0].data["records"], [])
+        self.assertEqual(self.turn("Sửa lỗi sai", due)["pages"][0].query.operation, "get_open_errors")
+
+    def test_daily_recovery_and_manual_save_mock(self):
+        from challenge import backend_document
+
+        current = SessionRef(A, "reading")
+        context = Context(current=current)
+        resumed = self.turn("Tiếp tục học", backend_document, context=context)
+        self.assertEqual(resumed["status"], "PAUSED_CHECKPOINT")
+        self.assertEqual(resumed["session_id"], A)
+        row = resumed["checkpoint"].data["records"][0]
+        self.assertTrue(row["current_item"])
+        self.assertTrue(row["next_action"])
+        proposal = self.turn("Lưu kết quả buổi học", backend_document, context=context)
+        self.assertEqual(proposal["status"], "PROPOSAL_ONLY")
+        self.assertEqual(proposal["proposal"]["action"], "SAVE_PROGRESS")
+        self.assertFalse(proposal["proposal"]["authorized"])
+        self.assertFalse(proposal["proposal"]["persisted"])
+        self.assertEqual(self.turn("Tiếp tục học")["reason"], "CAPABILITY_UNAVAILABLE")
+        # A new chat cannot infer completion or authorize a save from history alone.
+        self.assertEqual(self.turn("Lưu kết quả buổi học")["status"], "ACTUAL_SESSION_CONTEXT_REQUIRED")
+
     def test_save_no_authorization_or_backend_on_no_save(self):
         def forbidden(*_):
             self.fail("Unexpected backend call")
