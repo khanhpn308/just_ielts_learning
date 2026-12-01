@@ -18,23 +18,21 @@ def require(condition, label):
 
 def denied(call, label):
     try:
-        result = call()
+        call()
     except Denied as exc:
         require(str(exc) == label, "R04_UNEXPECTED_DENIAL")
     else:
-        # Diagnostic only: never accept a returned JSON document as the
-        # expected SQLSTATE denial. Do not print returned learner data.
-        if isinstance(result, dict):
-            status = result.get("status")
-            code = result.get("code")
-            safe_status = status if status in ("OK", "REJECTED", "NOT_SAVED", "PENDING") else "OTHER"
-            safe_code = code if code in ("INVALID_REQUEST", "GRANT_SCOPE_MISMATCH", "AUTH_CONTEXT_REQUIRED",
-                                        "FORBIDDEN", "PERMISSION_DENIED", "INVALID_SCOPE") else (
-                                        "NONE" if code is None else "OTHER")
-            print("DIAGNOSTIC unexpected snapshot response:", safe_status, safe_code, flush=True)
-        else:
-            print("DIAGNOSTIC unexpected non-document response", flush=True)
         raise Denied("R04_EXPECTED_DENIAL_MISSING")
+
+
+def server_snapshot_denied(call):
+    # P064 catches insufficient_privilege itself, returning precisely this
+    # data-free JSON envelope. A transport exception is not this contract.
+    result = call()
+    require(type(result) is dict and result == {"status": "DENIED"},
+            "R04_EXPECTED_SERVER_DENIAL_MISSING")
+    print("PASS exact server response: DENIED (no data)")
+
 
 
 def qualify(auth, ingress, save):
@@ -65,8 +63,7 @@ def qualify(auth, ingress, save):
     other = NativeTransport(session=auth, bearer=bearer, installation=wrong_install,
                             resource=RESOURCE, client=CLIENT, ingress=ingress, save=save,
                             learning_session=SESSION)
-    denied(lambda: other.consent(other._scope(), "snapshot", {"session_id": SESSION}),
-           "NATIVE_SNAPSHOT_PERMISSION_DENIED")
+    server_snapshot_denied(lambda: other.consent(other._scope(), "snapshot", {"session_id": SESSION}))
     print("PASS save server rejects incorrect installation")
     # P064 owner-level snapshot is not a session enrollment boundary.
     denied(lambda: transport.consent(scope, "snapshot", {"session_id": wrong_session}),
