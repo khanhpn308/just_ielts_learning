@@ -13,7 +13,7 @@ export const learningTools=[
 ];
 export function progressView(data){
  const count=x=>Number.isSafeInteger(x)&&x>=0?x:null;
- if(data?.version!=='selective-retrieval-v1'||data.status!=='OK'||data.operation!=='get_progress_summary'||!Array.isArray(data.records))return null;
+ if(data?.version!=='selective-retrieval-v1'||data.status!=='OK'||data.operation!=='get_progress_summary'||!Array.isArray(data.records)||data.records.some(x=>!x||typeof x!=='object'||Array.isArray(x)))return null;
  const state=data.meta?.current_state||{};
  const daily=data.records.map(x=>({date:typeof x.bucket_start==='string'?x.bucket_start:null,newItems:count(x.introduced_items),reviews:count(x.assessment_events),errors:count(x.error_occurrences),opened:count(x.sessions_opened),closed:count(x.sessions_closed),practice:count(x.practice_attempts)}));
  const sum=key=>data.has_more===false&&daily.every(x=>x[key]!==null)?daily.reduce((a,x)=>a+x[key],0):null;
@@ -37,7 +37,7 @@ export function outcomeView(result,expectedDigest,mode){
  if(mode==='real'&&result.synthetic===false&&result.persisted===true&&result.status==='VERIFIED_SAVE'&&result.receipt?.verified===true&&result.receipt?.manifest_digest===expectedDigest&&Array.isArray(result.receipt?.events)&&result.receipt.events.length>0)return {phase:'saved',retry:false,receipt:result.receipt};
  return {phase:'failed',retry:false};
 }
-export function createReviewController({mode,digest,submit,changed}){
+export function createReviewController({mode,digest,submit,changed,classify=outcomeView}){
  let state={phase:'preview',retry:false};
  const set=value=>{state=value;changed?.(state);};
  return Object.freeze({
@@ -45,7 +45,7 @@ export function createReviewController({mode,digest,submit,changed}){
   cancel(){if(state.phase==='preview'){set({phase:'cancelled',retry:false});return true;}return false;},
   async confirm(){if(state.phase!=='preview'&&!(state.phase==='failed'&&state.retry))return false;
    set({phase:'saving',retry:false});
-   try{set(outcomeView(await submit(),digest,mode));}catch{set({phase:'failed',retry:false});}return true;
+   try{set(classify(await submit(),digest,mode));}catch{set({phase:'failed',retry:false});}return true;
   }
  });
 }
@@ -115,7 +115,7 @@ function browserApp(progressView,previewView,outcomeView,createReviewController)
   put('manifest',JSON.stringify(p.manifest,null,2));
   const args={nonce:r._meta.nonce,digest:r._meta.digest};
   let id=10;
-  controller=createReviewController({mode:'mock',digest:args.digest,changed:renderState,submit:()=>new Promise((resolve,reject)=>{
+  controller=createReviewController({mode:'mock',digest:args.digest,changed:renderState,classify:outcomeView,submit:()=>new Promise((resolve,reject)=>{
    const rid=++id;request={rid,resolve,reject};
    post({id:rid,method:'tools/call',params:{name:'complete_mock_learning',arguments:args}});
    setTimeout(()=>{if(request?.rid===rid){request=null;reject(new Error('timeout'));}},12000);
