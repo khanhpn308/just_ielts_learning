@@ -7,7 +7,8 @@ from unittest.mock import patch
 from uuid import uuid4
 
 from native_auth import Denied
-from native_bootstrap import CLIENT, RESOURCE, _compose, pinned_driver, read_transport
+from native_bootstrap import (CLIENT, RESOURCE, PILOT_INSTALLATION, PILOT_SESSION,
+                              _compose, _first_save_request, pinned_driver, read_transport)
 from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, SESSION_POOLER, POOLER_HOST
 from test_native_transport import Identity, Driver, INSTALL, SESSION, AUTH, EXP
 from native_auth import OWNER
@@ -79,6 +80,40 @@ class Integration(unittest.TestCase):
             with self.assertRaisesRegex(Denied, "R04_QUALIFICATION_WRITE_DISABLED"):
                 fn(*args)
         self.assertEqual(self.driver.calls, [])
+
+    def test_first_save_authorization_requires_independent_exact_request(self):
+        from operator_approval import canonical
+        from hashlib import sha256
+        from uuid import UUID, uuid5
+        scope = {"owner_id": OWNER, "installation_id": PILOT_INSTALLATION, "resource": RESOURCE,
+                 "client": CLIENT, "auth_session_id": AUTH, "jwt_expiry": EXP}
+        action, confirmation = str(uuid4()), str(uuid4())
+        manifest = {"owner_id": OWNER, "installation_id": PILOT_INSTALLATION, "resource": RESOURCE,
+                    "session_id": PILOT_SESSION, "action_id": action, "mode": "manual",
+                    "consent_basis": "explicit", "operation": "append_observations", "pending": [],
+                    "initial_owner_revision": 0, "required_event_ids": [str(uuid4()), str(uuid4())]}
+        digest = sha256(canonical(manifest)).hexdigest()
+        body = {"session_id": PILOT_SESSION, "grant_id": str(uuid5(UUID(confirmation), "p06-4-grant-v1:" + digest)),
+                "action": {"id": action, "kind": "manual"}, "opening": {},
+                "confirmation": {"id": confirmation, "decision": "approved", "proposal_digest": digest},
+                "manifest": manifest, "expected_activity_revision": 1, "expected_activity_digest": "a"*64}
+        calls = []
+        class Transport:
+            def durable(self, *args):
+                calls.append(args)
+                # Server denial remains authoritative even after operator reply.
+                return {"status": "DENIED"}
+        request = _first_save_request(Transport(), lambda *_: False)
+        self.assertEqual(request(scope, "authorize", body)["code"], "INDEPENDENT_APPROVAL_NOT_RECEIVED")
+        self.assertEqual(calls, [])
+        request = _first_save_request(Transport(), lambda *_: True)
+        self.assertEqual(request(scope, "authorize", body), {"status": "DENIED"})
+        self.assertEqual(calls, [(scope, "authorize", body)])
+        for operation in ("issue", "register", "stop", "reconcile"):
+            with self.assertRaisesRegex(Denied, "R04_FIRST_SAVE_OPERATION_DENIED"):
+                request(scope, operation, body)
+        with self.assertRaises(Denied):
+            _first_save_request(Transport(), None)
 
     def test_other_learning_session_denied(self):
         with self.assertRaises(Denied):

@@ -14,8 +14,8 @@ BEGIN
       WHERE issuer = 'http://p03-synthetic.invalid/auth'
   ) THEN RAISE EXCEPTION 'DISPOSABLE_LAB_REQUIRED'; END IF;
   FOR change IN SELECT * FROM (VALUES
-    ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$or event_doc->>'policy_version' is distinct from 'learning-policy-v1'$old$, $new$or event_doc->>'policy_version' is distinct from
-      'learning-policy-v1' and not (kind = 'ERROR_OBSERVED' and event_doc->>'policy_version' = 'p03-synthetic-v1')$new$),
+    ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$or event_doc->>'policy_version' is distinct from 'learning-policy-v1'$old$, $new$or not coalesce(event_doc->>'policy_version' = 'learning-policy-v1'
+      or (kind = 'ERROR_OBSERVED' and event_doc->>'policy_version' = 'p03-synthetic-v1'),false)$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$('ITEM_ASSESSED','OBJECTIVE_EXACT_FORM')), false)$old$, $new$('ITEM_ASSESSED','OBJECTIVE_EXACT_FORM'), ('ERROR_OBSERVED','OBJECTIVE_ERROR_OBSERVED')), false)$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$('ITEM_REENCOUNTERED','encounter'), ('ITEM_ASSESSED','submit')), false)$old$, $new$('ITEM_REENCOUNTERED','encounter'), ('ITEM_ASSESSED','submit'), ('ERROR_OBSERVED','submit')), false)$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$case when kind = 'ITEM_ASSESSED' then 'EX-AUTH-VOC-EDU-01:3'$old$, $new$case when kind in ('ITEM_ASSESSED','ERROR_OBSERVED') then 'EX-AUTH-VOC-EDU-01:3'$new$),
