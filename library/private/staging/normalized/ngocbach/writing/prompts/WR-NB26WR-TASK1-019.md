@@ -28,3 +28,7 @@ No cars
 1991
 2001
 ```
+
+## Visual Assets
+
+- `cropped_stimulus` (p.138): `library/private/staging/normalized/assets/supplemented/writing/WR-NB26WR-TASK1-019_p138_chart_01.png`

@@ -69,9 +69,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_LAYOUT_FLATTENED_UPSTREAM"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [
     "definition_and_explanation",
@@ -369,5 +367,9 @@
   ],
   "unit_key": "AVU-U019",
   "unit_number": 19,
-  "unit_role": "core_teaching_unit"
+  "unit_role": "core_teaching_unit",
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p048_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p049_exercise_01.png"
+  ]
 }

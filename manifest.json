@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "release_version": "1.2.0",
-  "generated_at": "2026-11-28T16:00:43+00:00",
+  "generated_at": "2026-12-01T11:22:42Z",
   "target_repository": "khanhpn308/just_ielts_learning",
   "target_ref": "main",
   "target_visibility": "public",
@@ -10,12 +10,12 @@
   "publication_rights": "operator_confirmation_required_for_selected_source_materials",
   "academic_verification": "separate_per_module_and_item",
   "release_paths": "deployment-paths.txt",
-  "file_count": 5767,
-  "checksummed_file_count": 5766,
+  "file_count": 5833,
+  "checksummed_file_count": 5832,
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175781572,
+  "total_checksummed_bytes": 224214444,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -34,7 +34,8 @@
     "listening",
     "writing",
     "speaking",
-    "principles"
+    "principles",
+    "visual_assets"
   ],
   "files": [
     {
@@ -59,8 +60,8 @@
     },
     {
       "path": "SETUP.md",
-      "sha256": "0ae03edc009518f969dff3556304fc04f8ccbd7d788df0b53618e54417a649ca",
-      "size_bytes": 9913
+      "sha256": "5e4f3e72d8a629732c5b072ca5b19144cc52aee882e3a8a7db62196d799b921d",
+      "size_bytes": 10699
     },
     {
       "path": "TUTOR.md",
@@ -89,8 +90,8 @@
     },
     {
       "path": "curriculum/units/AVU.jsonl",
-      "sha256": "ca054bc389376df7a28c21e68c1030568d9ecd460f4517cdd73bee403690f0df",
-      "size_bytes": 56925
+      "sha256": "8ff506c3484d72bad4a8c7049bde1b3de404353590d8f9a8b76e71e0791067ba",
+      "size_bytes": 60053
     },
     {
       "path": "curriculum/units/ECI-ADV.jsonl",
@@ -104,13 +105,13 @@
     },
     {
       "path": "curriculum/units/EVU-ADV.jsonl",
-      "sha256": "2d2f37342f5f0f25ab2b16fac05f85e7a4c408ab78bdc816a9dcd843d2ca36ea",
-      "size_bytes": 90137
+      "sha256": "8f08d5d0092f4c0cd4ad78d65a668851c45653025cf70a37f0fe12b3b64809b7",
+      "size_bytes": 95677
     },
     {
       "path": "curriculum/units/EVU-B2.jsonl",
-      "sha256": "ef9f6ff963ed1d606b7c61edf48a3bb44f73b82cb637e53bfe526e8be5b6ca52",
-      "size_bytes": 92144
+      "sha256": "5f7a59e2d3b5cd6bfebf3a34fe3c74d2717e4efa0d7775f1f3e8aa98a8421cba",
+      "size_bytes": 98747
     },
     {
       "path": "curriculum/units/IVU-60.jsonl",
@@ -129,13 +130,13 @@
     },
     {
       "path": "deployment-paths.txt",
-      "sha256": "a38435400e738fb2ecbf0d430d886fc1e3428287437e2db3c0389aac7ee2dd4a",
-      "size_bytes": 452055
+      "sha256": "05c2fd4383aed839e48b03d4b258b9a3484abd377ef89f37198ba678453ff917",
+      "size_bytes": 458224
     },
     {
       "path": "indexes/availability.json",
-      "sha256": "4bd87f7c3cc1096800777ab7be0995c5ff1febde2cb9236cae252e319755127a",
-      "size_bytes": 4064
+      "sha256": "33cc9abdffc9251039432c1415aa9035df278437cccb57ee8de93b77b4b39ea8",
+      "size_bytes": 4371
     },
     {
       "path": "indexes/collocations_index.json",
@@ -4503,6 +4504,11 @@
       "size_bytes": 9566
     },
     {
+      "path": "indexes/visual_assets_index.json",
+      "sha256": "6290aac720d72b354d53433e3a7688c2139d0b9f6427cece5e9ac29cfbce22f1",
+      "size_bytes": 39510
+    },
+    {
       "path": "indexes/vocabulary_index.json",
       "sha256": "d764f0360a57304859994f3460cb77c1fbea67c11fa785769879ffa37f706830",
       "size_bytes": 14921
@@ -5004,8 +5010,8 @@
     },
     {
       "path": "indexes/writing/task-1.json",
-      "sha256": "38f7c7507d4537b405e337dc3e424d5305f461b01a1df9bbbd97961fd6e08b92",
-      "size_bytes": 24294
+      "sha256": "0403dfaf720f43b4a3c6bbe34b31b96519ea4a1b3e097d68da57c64053330630",
+      "size_bytes": 24459
     },
     {
       "path": "indexes/writing/task-2.json",
@@ -13014,8 +13020,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U000.json",
-      "sha256": "7f7dcebd18d8ee0bdb347f966738f3b449ee95fdf88cf9659c1e003b9e646bbd",
-      "size_bytes": 11233
+      "sha256": "b2fa33b23c0aebbe7c651b53d1172b67e923a4f67a60ab4b27bb19b301ce8e31",
+      "size_bytes": 11404
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U001.json",
@@ -13109,8 +13115,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U019.json",
-      "sha256": "1fb2aa558f9df3999060f61f4fc7f5365923cbeeae53a824affe2a153626d1fd",
-      "size_bytes": 19063
+      "sha256": "aae192d67b3fc388b030851dc8103d39f0e4d2a755d37a2f5c928b1e1058b766",
+      "size_bytes": 19234
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U020.json",
@@ -13189,8 +13195,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U035.json",
-      "sha256": "9ba46654b52854fc8bbb45fe56941f239fa6ed475d8f539684ccc54dca5ff6a7",
-      "size_bytes": 23923
+      "sha256": "14a13e7fc3c407c0801f3a43b41dae22371be98ba1a23aff0f7937481e4f1d31",
+      "size_bytes": 24094
     },
     {
       "path": "library/private/knowledge/vocabulary/units/AVU/AVU-U036.json",
@@ -13869,8 +13875,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U001.json",
-      "sha256": "764316f220f43e1021ddf98619724cecd7abb193095c69eb085925db90df5523",
-      "size_bytes": 45300
+      "sha256": "7e70dc0dd158cfa2703eaf0ab940b3ba9f08f2f7436981903e6ba490346f15b7",
+      "size_bytes": 45378
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U002.json",
@@ -13944,8 +13950,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U016.json",
-      "sha256": "44ad14aa720d721f6ce36df953c06d49495d16fd9dc160d83a056dac909a6b0b",
-      "size_bytes": 25818
+      "sha256": "b4b47911eecfe7d6fb434599fe9863464d230e556a828bc7dafc53a1947912e4",
+      "size_bytes": 25896
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U017.json",
@@ -13964,18 +13970,18 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U020.json",
-      "sha256": "8abf0417bb6ba08c8d262365e41164d9e0f73ca16ea870c0d8be4ba87c7a7df5",
-      "size_bytes": 32937
+      "sha256": "3767f15fe47b5643e9971027a44ea6fe4e28399a90f358f508825f3e068fadc5",
+      "size_bytes": 33017
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U021.json",
-      "sha256": "c475f4eb707f90d2c05ea2fa4749a9cae59e76c2a6a900bde628b5908fb0a48e",
-      "size_bytes": 58352
+      "sha256": "4b28ebb12871efb4f7316bed162caed327b5ef273f6f2a2823ce4fd03103da86",
+      "size_bytes": 58430
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U022.json",
-      "sha256": "3c26e9c5a0ca139facdae7e7ee910a0f7c172092331822cf96764edf8a7c59ef",
-      "size_bytes": 41821
+      "sha256": "11382636e07eaf05005d63366197e25bbfd25242a391a45411d1f619141cdcd7",
+      "size_bytes": 41899
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U023.json",
@@ -14034,8 +14040,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U034.json",
-      "sha256": "30fb3b0e50b5f3c6f1491355fc7fb53ee86ee07be21569c6be3489f564ee23ec",
-      "size_bytes": 35286
+      "sha256": "a275862cd5b10e58a61bffd5d94b15318f4327156c59b923d26fecdf0cdb9d53",
+      "size_bytes": 35468
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U035.json",
@@ -14054,13 +14060,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U038.json",
-      "sha256": "cbe50ae1348066d1eb58e7b765479a170c58f7c32ddfe31b2ca2353635c2de82",
-      "size_bytes": 36072
+      "sha256": "71d216ab2ef05204703659661a59c1530b03456208f539bcf68bf3e95eb591a4",
+      "size_bytes": 36152
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U039.json",
-      "sha256": "4dd091c74eee32ac4f85c9d7fcfda5a14756b42845aa19aef64f7fddff623d68",
-      "size_bytes": 47182
+      "sha256": "cd647ebd4cbbf1c4288007cd50c446339408fa99940393f0906e7f863791ecc7",
+      "size_bytes": 47364
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U040.json",
@@ -14104,8 +14110,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U048.json",
-      "sha256": "e773a3eed1ffff17d1b18bf378a98333d233ae0dc4338730593726d42e83dc34",
-      "size_bytes": 56114
+      "sha256": "457833a3138b710e7348f7fdd0e14022d22cba838056df20a4eb8ddfa170ab5b",
+      "size_bytes": 56296
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U049.json",
@@ -14144,8 +14150,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U056.json",
-      "sha256": "7324c043e9541f05243233ce386d8ace80a8e4d3730c0b4c0a44f75c549fb6b0",
-      "size_bytes": 33349
+      "sha256": "7093d1987bdee35baa3e1d295aae23099a75db076e19f7028397b73854693017",
+      "size_bytes": 33427
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U057.json",
@@ -14154,8 +14160,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U058.json",
-      "sha256": "9205914b46e9c8ecfc75c7b08e90d6bb6222fda06a651f723caffb6f3cc25b27",
-      "size_bytes": 36984
+      "sha256": "4196e0b95281ee3d2ff8da40b76cff0d4035d4b109b2dba8a323afd5ba792ef8",
+      "size_bytes": 37166
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U059.json",
@@ -14189,8 +14195,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U065.json",
-      "sha256": "f23c4a3c4e69ec3339d296da1951f7e9632861d180f47782989de8f8b42e85f9",
-      "size_bytes": 56670
+      "sha256": "d5b7ac60fe6c94c3ee42aca61475cebcca9841d0c35cb906d34d9968d32876a6",
+      "size_bytes": 56852
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U066.json",
@@ -14309,8 +14315,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U089.json",
-      "sha256": "721742e7c162b8ae9e0e74fe4da84fd00db6f988098a9cd920c3efcd59a68fcc",
-      "size_bytes": 47485
+      "sha256": "c95893b44c73f55a3806a061d79bb751d90e13ad91b5d70fd93dfc1bde9c1172",
+      "size_bytes": 47667
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U090.json",
@@ -14344,8 +14350,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U096.json",
-      "sha256": "9a5db70b460d4936ebf25c90390142699c150d9e61044f039d16a9bb9a43b130",
-      "size_bytes": 23279
+      "sha256": "aee725e15692bc1884b35cbfb998ea91e20593d29950e00ad6f299246e41e84d",
+      "size_bytes": 23461
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-ADV/EVU-ADV-U097.json",
@@ -14374,8 +14380,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U001.json",
-      "sha256": "b4d14fba4a10ae26a13de799898df716b79c92ce0d4deb680eae2c8f9ca2d250",
-      "size_bytes": 13509
+      "sha256": "a71c60322896ebefcffe6c1334aa61f2b1cc09528fb0a9385f2f1b7b005125e7",
+      "size_bytes": 13687
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U002.json",
@@ -14384,8 +14390,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U003.json",
-      "sha256": "d665e83d69a7e1c1bc021acc5a8b57256367d863a5fab966689516c12d49719e",
-      "size_bytes": 26724
+      "sha256": "3f4e4a042bc542b9c40b438d910e4975c697bb6a48f7d2b9eceeb938260ccbe2",
+      "size_bytes": 26902
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U004.json",
@@ -14399,8 +14405,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U006.json",
-      "sha256": "34dda3eccc5da25e30cedf62336afc1c79b8a8c57ab92d0c5c089b86939e1725",
-      "size_bytes": 32803
+      "sha256": "dc340afdd0c6b2815baea1e08a3d8ba33af4eb0507451faa2012dad7d0096263",
+      "size_bytes": 32981
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U007.json",
@@ -14414,13 +14420,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U009.json",
-      "sha256": "bebf480ebb4782d4273df011a7c1df01d507ca6db5265f95b4d1140f4c86d395",
-      "size_bytes": 24796
+      "sha256": "e379915f989b4fb12af6c7c71603b1517483e1748228bf4eadb155fc762cb12c",
+      "size_bytes": 24874
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U010.json",
-      "sha256": "d5132047e0fb1e66aca13c569c6b4a7c00a640a16d715c78c2bc4c0ac460ca34",
-      "size_bytes": 36944
+      "sha256": "8b28aa3aa9fc9ab77eb65f4781a4e88b65e8a393b3e2ae9fdb6e6ba32dfa847a",
+      "size_bytes": 37122
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U011.json",
@@ -14464,8 +14470,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U019.json",
-      "sha256": "c09bd7b51b5f32f818238bbdc5dcbeb3ad6e1d2aa2c17f3e8114e539c8e1054e",
-      "size_bytes": 46304
+      "sha256": "678be359bce190f3380384d041df0268362be436c622ab29b12f9484c1f5bcb2",
+      "size_bytes": 46482
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U020.json",
@@ -14504,13 +14510,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U027.json",
-      "sha256": "05f3d76dd7535565dd4afdb85834a0367d07620abaeee799293924091d3118d1",
-      "size_bytes": 32684
+      "sha256": "3a0d164d87e118a60a54e1b8c38bec386aaf664a88d95738c37fd733eccc99b8",
+      "size_bytes": 32862
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U028.json",
-      "sha256": "2d32371c6e91ba326c27ada6d1190354e1c5a9a18fc88fab0e3de90bdf749e08",
-      "size_bytes": 37084
+      "sha256": "7f1987567c3fc3f4634c8f74b0455bc67c81dfcfcd315773593fe489a48ba96a",
+      "size_bytes": 37262
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U029.json",
@@ -14539,8 +14545,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U034.json",
-      "sha256": "1103b8b32dcc954350fe207776a6a7810e1fbfb90848158b4aba530fb23fc5d2",
-      "size_bytes": 51449
+      "sha256": "82b4e2f99355a996991d009914371640d7c4ae46e34383606bed16331c0f5adb",
+      "size_bytes": 51527
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U035.json",
@@ -14549,8 +14555,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U036.json",
-      "sha256": "bc0bfe14cabab9f175672b0ca2b823626d526775e0fa42f7f7dd3009d5c35dc7",
-      "size_bytes": 27975
+      "sha256": "4ac6e35aa725fb036a21d64f639eac19784273dd7a4198f7703d7f188605dd82",
+      "size_bytes": 28051
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U037.json",
@@ -14604,13 +14610,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U047.json",
-      "sha256": "855dc9ac1cdf7518c110be1765afcf62a22a6eded02269e037cffc847378e22c",
-      "size_bytes": 33873
+      "sha256": "b16bfd3655966984013b8ca0a974b0b61549fe8bfe54306426f4ada2b416605d",
+      "size_bytes": 34051
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U048.json",
-      "sha256": "43c76a3573c2cd93e0dd0919969d70a4bf985f87c772e5ce3d791d4a61fa5904",
-      "size_bytes": 34842
+      "sha256": "84991cf0112fd929ce9bd3e18dda59054fcf8ed1f2d8860b3808ad1f9b8edf2f",
+      "size_bytes": 34920
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U049.json",
@@ -14629,8 +14635,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U052.json",
-      "sha256": "5df190747b0625b09abe9ad62729960a6c5188344d770d35c0bb6d126524a5f0",
-      "size_bytes": 25025
+      "sha256": "5720238bdb11aeb6cb13c8f2706acddb6acfe07337eac8db2fcb27259a065d36",
+      "size_bytes": 25207
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U053.json",
@@ -14679,13 +14685,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U062.json",
-      "sha256": "a1767963cb8b3915783dacb864786f18c94bce6e455ee92b563822bbe8948cf8",
-      "size_bytes": 27262
+      "sha256": "1e8119ba330a5811dd4ca6243fa89b6782aa135c690477bb4779977b6f2e74be",
+      "size_bytes": 27340
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U063.json",
-      "sha256": "c1bdd5424e57bfb4db0b6dd59f036128e5ce0fbe022d7f777ae30942f54f3c78",
-      "size_bytes": 30572
+      "sha256": "cee129401b17c494f35dd7136d956bd1c62e82a75270e99e4a37d4c972ca6f73",
+      "size_bytes": 30650
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U064.json",
@@ -14694,8 +14700,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U065.json",
-      "sha256": "e5427c57caf38ee35a9a0340a4b3040fdddad8357012ed5135508951a248c48c",
-      "size_bytes": 25842
+      "sha256": "382e4a8d639cba00b0d3e23c6fc736d6e4e9c7fe296699b6087ea67b47e4200d",
+      "size_bytes": 26020
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U066.json",
@@ -14719,8 +14725,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U070.json",
-      "sha256": "8b2c03fe8debdee78918ffdb3ff0902265400e5c6d25a09872c5631a1ba4dc02",
-      "size_bytes": 41715
+      "sha256": "4ab61dad95f2ab88b4a6a726cc113c4241062191dc855a7579471c0a12c6b8e1",
+      "size_bytes": 41793
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U071.json",
@@ -14764,8 +14770,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U079.json",
-      "sha256": "c9d031e06129eadd5f7d6ef30de321b5f4028e8b4c393802534025ad52733d60",
-      "size_bytes": 27178
+      "sha256": "c69e70b2d4c507dd28ff3bdbd7f121c0840af94864f5756017600871737ee890",
+      "size_bytes": 27356
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U080.json",
@@ -14779,8 +14785,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U082.json",
-      "sha256": "e02cbd6ddc2c93c0e8a77cecb991af9aa8103841aaf1c57bb554bda17c39c387",
-      "size_bytes": 25606
+      "sha256": "cda3f4c8fc500ea773915e8a99b6e7aa98941cab7a142231bd790f343fcedd58",
+      "size_bytes": 25784
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U083.json",
@@ -14814,8 +14820,8 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U089.json",
-      "sha256": "13eefac97bff60fd4b6c90086461c52b44161bcce0a228bedad1a7d2ac58bfee",
-      "size_bytes": 16732
+      "sha256": "8e932b63fa1de0a5a12bb1cf841a2a38ca49ce75de73f988259797ecf367e892",
+      "size_bytes": 16808
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U090.json",
@@ -14859,13 +14865,13 @@
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U098.json",
-      "sha256": "00196571442a35b4b63d564f5ba8634d354e0ad7ab15bb5780b67e0bfd4c1565",
-      "size_bytes": 14365
+      "sha256": "7c5e51cf6b37aa6875481e354c7887d1e296ff370bcf8fc5bb5f487d6c6b4c14",
+      "size_bytes": 14543
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U099.json",
-      "sha256": "00a642922b0e973e8b4c5fbd1607aab1f60a4f64f70d567a631271e84642077b",
-      "size_bytes": 6935
+      "sha256": "ef554992e6d032242698a0a649dba7f53bde008b15b49ea34b6cda12bbb6f7d7",
+      "size_bytes": 7117
     },
     {
       "path": "library/private/knowledge/vocabulary/units/EVU-B2/EVU-B2-U100.json",
@@ -15516,6 +15522,331 @@
       "path": "library/private/staging/normalized/assets/ngocbach/NB26-WR/embedded/NB26-WR_img-014.png",
       "sha256": "db85ac56fdce98d0d37b0166fa588240440b99945c13c64b119f4315b1dcdad9",
       "size_bytes": 369689
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U000_p010_theory_01.png",
+      "sha256": "8ec7a0428f36fc288eb7c6bb826a6d248eee574b595df4b50a8183145676cb71",
+      "size_bytes": 447190
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U000_p011_exercise_01.png",
+      "sha256": "4e6c3f9c67bab7b7ef2595fed9cec83e4ac7ac25c076d7b95384d587c7ec4608",
+      "size_bytes": 295521
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p048_theory_01.png",
+      "sha256": "fc3ec94433864827bbd11e950f2a206b88e5cbb899f7398ceeb1b3daa63642e8",
+      "size_bytes": 481318
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p049_exercise_01.png",
+      "sha256": "ccdec896745fa8c5df337fda62b5a778c5383431a35ae6a1e975ae253e9f4cca",
+      "size_bytes": 386194
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U035_p080_theory_01.png",
+      "sha256": "17d794635e40bf42a8187a29610c988de3a1ebd5d55fcf047fcec1e5d329fb36",
+      "size_bytes": 514073
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U035_p081_exercise_01.png",
+      "sha256": "354f430ebdfbc7b9bed5c9dea22f3d8552e200ad360849d5168b46d06c39c22f",
+      "size_bytes": 520229
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U001_p010_theory_01.png",
+      "sha256": "3398f7d680b2b07beb25b67b1d71f8b41d75f475f19cbbf5fa1b1b9661aa69ab",
+      "size_bytes": 838200
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U016_p040_theory_01.png",
+      "sha256": "aad1a91a135b3ae31518fe1ef732ff5ed7d0146bc7f03d0491ecd68a8e89be0d",
+      "size_bytes": 638756
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U020_p049_exercise_01.png",
+      "sha256": "8de0b945afad6b15e2ad6b59e76b789e78dfe751350ec75b603c934b58a7e9ab",
+      "size_bytes": 474932
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U021_p050_theory_01.png",
+      "sha256": "84e7bc4b3f20dd9bddbf7eb325e9b61815955c8a58f7b25bad7ec269f13500ba",
+      "size_bytes": 931597
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U022_p052_theory_01.png",
+      "sha256": "9e6236b39dc2d438e455aa32dd64ed1b1918b7972f9d9f4e1b8f664f89c7eb1f",
+      "size_bytes": 579440
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p076_theory_01.png",
+      "sha256": "9ec656eafa33884ab46f5c3062d1351707754f7826b3e8232ec044bb3a10d230",
+      "size_bytes": 552110
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p077_exercise_01.png",
+      "sha256": "200fdbeb4dfc66dc920cf1c6edac2b0dd5d71319b84c54b7168a8a2cf4b7203d",
+      "size_bytes": 435839
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U038_p085_exercise_01.png",
+      "sha256": "53589f5ce36771634ac3577b0b16684ad6d96db753f778984f180e6fe5243a22",
+      "size_bytes": 367937
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U039_p086_theory_01.png",
+      "sha256": "4df259ba49da831735d501e673c7035e1174fda4a27c93a1f0fa3af9fd91be04",
+      "size_bytes": 670145
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U039_p087_exercise_01.png",
+      "sha256": "dbbdce8e3fa51bdec29b0f5d9620e458a07609c8c4a8ce4b01df3254288d45f3",
+      "size_bytes": 334814
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U048_p104_theory_01.png",
+      "sha256": "8c99ea401c550d6469637ba9fd8e2299c0c1140e6cdaa13c397b28fe591fb429",
+      "size_bytes": 566217
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U048_p105_exercise_01.png",
+      "sha256": "8aea21320af077a64c56350007c3293bbbd6770f15d3ca0a895d7c7a67ae7722",
+      "size_bytes": 555722
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U056_p120_theory_01.png",
+      "sha256": "423a9bc1d183508ceb8b7ee582ab2f129807245c7a33d3e2ed6431bc8fa06d81",
+      "size_bytes": 613326
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p124_theory_01.png",
+      "sha256": "2465e0cc4fcf2f417c551bbcf0317c3f1eb45625215316215639c641f1733042",
+      "size_bytes": 717650
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p125_exercise_01.png",
+      "sha256": "5ffe1f07e66953456348796676fc70e05dc4d8885e80a208baa62456a13c68f4",
+      "size_bytes": 733163
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U065_p138_theory_01.png",
+      "sha256": "3173bb2e803f97263bb61bdc484a97cd970decb42bf31edb2e2545f628357767",
+      "size_bytes": 555542
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U065_p139_exercise_01.png",
+      "sha256": "86b6af37fba15d169008213e36663a4ddf87ec23e2e125b902e6db7722b9d58a",
+      "size_bytes": 439703
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U089_p186_theory_01.png",
+      "sha256": "d1b1df036ad503af3b63001b4ca147f4a3b8828d18589be86a3e2cb2a3bd2b3c",
+      "size_bytes": 607578
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U089_p187_exercise_01.png",
+      "sha256": "71eff772afcf1857e526054acd532d25695298f438e27cca433191e72474609e",
+      "size_bytes": 452067
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p200_theory_01.png",
+      "sha256": "2220c5a78ec7a12159bb8cd81091c3188192692abc49ab095a063a45863e93c0",
+      "size_bytes": 645042
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p201_exercise_01.png",
+      "sha256": "b0527e029445e907b729e78989cb8585fbb24cc8d805fd3cb1c9fc2e4b54699d",
+      "size_bytes": 451947
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U001_p009_theory_01.png",
+      "sha256": "b237e5687829ce7e51247b38df06669aa20558624f9d6a973f7a09b04616b3b7",
+      "size_bytes": 878453
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U001_p010_exercise_01.png",
+      "sha256": "eced8c56cfa0db3e9ce10fdcda0cc5440fbc02b9224c7c5a4743221ba6f7e36e",
+      "size_bytes": 619363
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p013_theory_01.png",
+      "sha256": "9440bbf52b85e677763808569333f0bcb4a24b0d89c6c4c6d14e4ed04a667cb5",
+      "size_bytes": 701388
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p014_exercise_01.png",
+      "sha256": "cf5b551a2c4846a5d249df8b33875f482152bd9f7513293045d457f8a6933b25",
+      "size_bytes": 698166
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p019_theory_01.png",
+      "sha256": "eee0c1ac75337ea10fa3a12ac0900fa6fdc8b98ff3a32c5801e64f78b488b839",
+      "size_bytes": 1255269
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p020_exercise_01.png",
+      "sha256": "9744de695e88eb091c550023f80ef02bcef3f393bed8b2769b2898588f6cbf91",
+      "size_bytes": 1185059
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U009_p026_exercise_01.png",
+      "sha256": "84c02bbc2f2541a75fb0459117091d44bbd8d18464bdd63e7ba0a54bb0b8b5fa",
+      "size_bytes": 1046398
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U010_p027_theory_01.png",
+      "sha256": "af1b92cf0c9d58c79b0abf8c8b3e3b3f30ce75885ea4f49894e4c894d485ea88",
+      "size_bytes": 754653
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U010_p028_exercise_01.png",
+      "sha256": "c478efd6fd7c6f241522ecc2a075898fc1ef034b5d27d47330970e81d24a3aff",
+      "size_bytes": 910227
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U019_p045_theory_01.png",
+      "sha256": "3d3f4449f4152e46640c896088749aec61227e36208f62cb44f87e7e805be9bf",
+      "size_bytes": 1090094
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U019_p046_exercise_01.png",
+      "sha256": "2f22b7643fd6f6081cf9222bac5d12e13d8fc16003c70629452028993b08bca4",
+      "size_bytes": 1016529
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p061_theory_01.png",
+      "sha256": "31b28c4d7c023fe6743a231375ff81ce7d83d809389920991ade84c3dd844c4c",
+      "size_bytes": 1274799
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p062_exercise_01.png",
+      "sha256": "1c1b88fc5dcc3a2a3f2abd185f575d120a730b62e8c6a2d165718db35b2c515f",
+      "size_bytes": 747111
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p063_theory_01.png",
+      "sha256": "52d1f23a6216b0bdad3b911b462e4dc2199b479be87b1d4c6744f8350f3f42bb",
+      "size_bytes": 746403
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p064_exercise_01.png",
+      "sha256": "1cdd5de64c972a35e34852ae000891a182c521b60c53d5707d90f41f0fcb0e26",
+      "size_bytes": 668918
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U034_p076_exercise_01.png",
+      "sha256": "2c543d6cd85b0a3940709d4ebe325ac89e6e47b830a785bc524de6e8b1b91d54",
+      "size_bytes": 938037
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U036_p079_theory_01.png",
+      "sha256": "0269f51b1a919cd0dc5e0acbb27086a974e372514b4b7f3d20a7f8750b67345a",
+      "size_bytes": 1342018
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U047_p101_theory_01.png",
+      "sha256": "f7cee46a03ca8940401a2662111faee0818214a9e2a6ae942c2459d53d1636a2",
+      "size_bytes": 1363711
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U047_p102_exercise_01.png",
+      "sha256": "ddb53f83ce2b2686cdb4e0890d994081a3788430d1ee60b57bddd3085e0b2b3f",
+      "size_bytes": 1077892
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U048_p104_exercise_01.png",
+      "sha256": "4addaa777e125965d59d8a3feb02ed164cb140c0805164fcbd1f64831e8a437d",
+      "size_bytes": 1146970
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p111_theory_01.png",
+      "sha256": "057ed37314aa3554f2f0083a7756c03b1f11bff32c14b72ac2156a39afabfbd8",
+      "size_bytes": 658588
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p112_exercise_01.png",
+      "sha256": "ef487cdfccbce5817ab8e8576c43c72f8c6610b57b7ad8c3bac85ff841d46b75",
+      "size_bytes": 554423
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U062_p132_exercise_01.png",
+      "sha256": "0f95125ade5b7f6cbe0199c80229a7f652072567835b61216e0b079a44bbdd7f",
+      "size_bytes": 1337251
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U063_p134_exercise_01.png",
+      "sha256": "1094cdd804232ddee74c6fc5fa1afa4e30ef6882f2acb3c968831d6d4bfcab59",
+      "size_bytes": 1042927
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U065_p137_theory_01.png",
+      "sha256": "edf54dc32307978cdacba16f7a44456501da06789c9eaa73d6d81f4c9abebff2",
+      "size_bytes": 904185
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U065_p138_exercise_01.png",
+      "sha256": "e51935b0290d4be6407d1d1f9ff4153161245311317d69ed13a91020d27d226d",
+      "size_bytes": 916437
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U070_p148_exercise_01.png",
+      "sha256": "7d0775a6d1ac0eaffb7c044cff8f2814931b42c94fbd4579d6a595ab86297f5b",
+      "size_bytes": 738276
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U079_p165_theory_01.png",
+      "sha256": "ea71703a922f6128f8393d094e064d9fdab11f0a4344a82c3d226d64774421d1",
+      "size_bytes": 698861
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U079_p166_exercise_01.png",
+      "sha256": "15f4496545c96dbd2de86fb38f9f46ef2fcb305c1e87a5b0193be62a7d49796c",
+      "size_bytes": 780212
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U082_p171_theory_01.png",
+      "sha256": "91b95f091f64a6e8277a9df62b97f68eab15411f318e182c9a59e9078a2830fc",
+      "size_bytes": 573074
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U082_p172_exercise_01.png",
+      "sha256": "12af62054ae8cc399a62f64dbde0210132b6edec3ac7bc9476d1b891636dbabe",
+      "size_bytes": 821544
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U089_p185_theory_01.png",
+      "sha256": "068438edc106031870a4d8de9ae80d1271b14f9df071edbdf17c3339d5c1b30c",
+      "size_bytes": 893855
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U098_p203_theory_01.png",
+      "sha256": "e15e77c3420efad29fcda1c004753cecfe2a00dcd1a13585bf4e01e0e4eca349",
+      "size_bytes": 728105
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U098_p204_exercise_01.png",
+      "sha256": "fbe99bbba55a69056bf3401c1762532a9ec49b1334a4dad262d2ef0c3314eb74",
+      "size_bytes": 900871
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U099_p205_theory_01.png",
+      "sha256": "c6da25229eb2555589c977dd60da7f6d547fc3e6c923c47482f948cff43a851d",
+      "size_bytes": 1158775
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U099_p206_exercise_01.png",
+      "sha256": "8f56dfa991ae9301b9bef21c954597be6b3efa0c4c0ddc3dff390698ab8aa492",
+      "size_bytes": 835678
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/writing/WR-NB26WR-TASK1-019_p138_chart_01.png",
+      "sha256": "69d7059e9a279712834261b3f2e1dd4857389aafd0db5140f56690a409c92772",
+      "size_bytes": 26772
+    },
+    {
+      "path": "library/private/staging/normalized/assets/supplemented/writing/WR-VOL01T10-TASK1-001_p020_stimulus_01.png",
+      "sha256": "5e0718aea9245c9d1d96125e2b6af476e9e1e76e08e476aa717d4d179fe385f7",
+      "size_bytes": 526589
     },
     {
       "path": "library/private/staging/normalized/assets/vol1/WR-VOL01T01-TASK1-001_stimulus.png",
@@ -16894,8 +17225,8 @@
     },
     {
       "path": "library/private/staging/normalized/ngocbach/writing/prompts/WR-NB26WR-TASK1-019.md",
-      "sha256": "1f80f16bd73811554ef07bf2385ea106b399d71ecdebb8663362bc0fb8b344c6",
-      "size_bytes": 562
+      "sha256": "cd64a381fecaf3f400d8a3182a538f27f491599e54d9e49d767269ee8773d28c",
+      "size_bytes": 714
     },
     {
       "path": "library/private/staging/normalized/ngocbach/writing/prompts/WR-NB26WR-TASK1-020.md",
@@ -17084,8 +17415,8 @@
     },
     {
       "path": "library/private/staging/normalized/ngocbach/writing/prompts/WR-VOL01T10-TASK1-001.md",
-      "sha256": "5fa43457f230bb8a967851b1118354597be0661be2c376cf4e06fc814bd9a8e1",
-      "size_bytes": 1881
+      "sha256": "4316806cc1133e2d199827eccade83eefacac7698ded2a1a189cd2db39caabc8",
+      "size_bytes": 2019
     },
     {
       "path": "library/private/staging/normalized/ngocbach/writing/prompts/WR-VOL01T10-TASK2-001.md",
@@ -28844,8 +29175,8 @@
     },
     {
       "path": "rules/material-retrieval.md",
-      "sha256": "e5090080a64af29023a7767ead74d830d02d43574223d40c2a1ed0a84256c164",
-      "size_bytes": 2450
+      "sha256": "37a9d94676b38848d0f2c7564829e2668c92345c6818b8a227bebb87c728ce48",
+      "size_bytes": 2554
     },
     {
       "path": "rules/pedagogy-and-srs.md",
@@ -28864,8 +29195,8 @@
     },
     {
       "path": "sources/library-integration.md",
-      "sha256": "a038508d6a0a7362b2d008354651a0a4c29499d5ae4db491d78782949e89fc8d",
-      "size_bytes": 5338
+      "sha256": "4029df7bc7d32562d5ca01c6735af8994a96c741f33d2736da9fb74e3ee3c9e6",
+      "size_bytes": 6018
     }
   ]
 }

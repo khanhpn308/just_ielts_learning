@@ -73,9 +73,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "Go to Cambridge Dictionaries Online at http://dictionary.cambridge.org, select the Cambridge\nAdvanced Learner’s Dictionary and look up the adjective damp. Click on the Visual Thesaurus. How\nmany of the words do you know? Choose four words you don’t know and look them up. Record\nthem in your notebook.",
@@ -542,5 +540,9 @@
   "unit_number": 3,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p013_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p014_exercise_01.png"
   ]
 }

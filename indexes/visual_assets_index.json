@@ -1,0 +1,1075 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T11:20:26Z",
+  "asset_root": "library/private/staging/normalized/assets/supplemented",
+  "format": "png",
+  "summary": {
+    "total_items_tracked": 45,
+    "items_with_supplemented_assets": 41,
+    "items_source_missing_visual": 4,
+    "total_supplemented_assets": 65
+  },
+  "items": {
+    "AVU-U000": {
+      "module": "textbook_units",
+      "source_id": "AVU",
+      "title": "Before you start",
+      "source_pdf": "vocabulary_books/AVU.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "AVU-U000_p010_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U000_p010_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 10,
+          "width": 1313,
+          "height": 1825,
+          "bytes": 447190,
+          "sha256": "8ec7a0428f36fc288eb7c6bb826a6d248eee574b595df4b50a8183145676cb71"
+        },
+        {
+          "asset_id": "AVU-U000_p011_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U000_p011_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 11,
+          "width": 1169,
+          "height": 1787,
+          "bytes": 295521,
+          "sha256": "4e6c3f9c67bab7b7ef2595fed9cec83e4ac7ac25c076d7b95384d587c7ec4608"
+        }
+      ]
+    },
+    "AVU-U019": {
+      "module": "textbook_units",
+      "source_id": "AVU",
+      "title": "The social and academic environment",
+      "source_pdf": "vocabulary_books/AVU.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "AVU-U019_p048_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p048_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 48,
+          "width": 1316,
+          "height": 1825,
+          "bytes": 481318,
+          "sha256": "fc3ec94433864827bbd11e950f2a206b88e5cbb899f7398ceeb1b3daa63642e8"
+        },
+        {
+          "asset_id": "AVU-U019_p049_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U019_p049_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 49,
+          "width": 1201,
+          "height": 1787,
+          "bytes": 386194,
+          "sha256": "ccdec896745fa8c5df337fda62b5a778c5383431a35ae6a1e975ae253e9f4cca"
+        }
+      ]
+    },
+    "AVU-U035": {
+      "module": "textbook_units",
+      "source_id": "AVU",
+      "title": "Graphs and diagrams",
+      "source_pdf": "vocabulary_books/AVU.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "AVU-U035_p080_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U035_p080_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 80,
+          "width": 1309,
+          "height": 1825,
+          "bytes": 514073,
+          "sha256": "17d794635e40bf42a8187a29610c988de3a1ebd5d55fcf047fcec1e5d329fb36"
+        },
+        {
+          "asset_id": "AVU-U035_p081_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/AVU/AVU-U035_p081_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 81,
+          "width": 1197,
+          "height": 1787,
+          "bytes": 520229,
+          "sha256": "354f430ebdfbc7b9bed5c9dea22f3d8552e200ad360849d5168b46d06c39c22f"
+        }
+      ]
+    },
+    "EVU-ADV-U001": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Cramming for success: study and academic work",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U001_p010_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U001_p010_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 10,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 838200,
+          "sha256": "3398f7d680b2b07beb25b67b1d71f8b41d75f475f19cbbf5fa1b1b9661aa69ab"
+        }
+      ]
+    },
+    "EVU-ADV-U016": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Free time: relaxation and leisure",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U016_p040_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U016_p040_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 40,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 638756,
+          "sha256": "aad1a91a135b3ae31518fe1ef732ff5ed7d0146bc7f03d0491ecd68a8e89be0d"
+        }
+      ]
+    },
+    "EVU-ADV-U020": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "The performance arts: reviews and critiques",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U020_p049_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U020_p049_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 49,
+          "width": 1365,
+          "height": 1847,
+          "bytes": 474932,
+          "sha256": "8de0b945afad6b15e2ad6b59e76b789e78dfe751350ec75b603c934b58a7e9ab"
+        }
+      ]
+    },
+    "EVU-ADV-U021": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "The visual arts",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U021_p050_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U021_p050_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 50,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 931597,
+          "sha256": "84e7bc4b3f20dd9bddbf7eb325e9b61815955c8a58f7b25bad7ec269f13500ba"
+        }
+      ]
+    },
+    "EVU-ADV-U022": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Talking about books",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U022_p052_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U022_p052_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 52,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 579440,
+          "sha256": "9e6236b39dc2d438e455aa32dd64ed1b1918b7972f9d9f4e1b8f664f89c7eb1f"
+        }
+      ]
+    },
+    "EVU-ADV-U034": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Here to help: customer service",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U034_p076_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p076_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 76,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 552110,
+          "sha256": "9ec656eafa33884ab46f5c3062d1351707754f7826b3e8232ec044bb3a10d230"
+        },
+        {
+          "asset_id": "EVU-ADV-U034_p077_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p077_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 77,
+          "width": 1343,
+          "height": 1847,
+          "bytes": 435839,
+          "sha256": "200fdbeb4dfc66dc920cf1c6edac2b0dd5d71319b84c54b7168a8a2cf4b7203d"
+        }
+      ]
+    },
+    "EVU-ADV-U038": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Talking about language",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U038_p085_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U038_p085_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 85,
+          "width": 1348,
+          "height": 1847,
+          "bytes": 367937,
+          "sha256": "53589f5ce36771634ac3577b0b16684ad6d96db753f778984f180e6fe5243a22"
+        }
+      ]
+    },
+    "EVU-ADV-U039": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "History: since the dawn of civilisation",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U039_p086_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U039_p086_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 86,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 670145,
+          "sha256": "4df259ba49da831735d501e673c7035e1174fda4a27c93a1f0fa3af9fd91be04"
+        },
+        {
+          "asset_id": "EVU-ADV-U039_p087_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U039_p087_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 87,
+          "width": 1349,
+          "height": 1847,
+          "bytes": 334814,
+          "sha256": "dbbdce8e3fa51bdec29b0f5d9620e458a07609c8c4a8ce4b01df3254288d45f3"
+        }
+      ]
+    },
+    "EVU-ADV-U048": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "The media: internet and email",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U048_p104_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U048_p104_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 104,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 566217,
+          "sha256": "8c99ea401c550d6469637ba9fd8e2299c0c1140e6cdaa13c397b28fe591fb429"
+        },
+        {
+          "asset_id": "EVU-ADV-U048_p105_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U048_p105_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 105,
+          "width": 1385,
+          "height": 1847,
+          "bytes": 555722,
+          "sha256": "8aea21320af077a64c56350007c3293bbbd6770f15d3ca0a895d7c7a67ae7722"
+        }
+      ]
+    },
+    "EVU-ADV-U056": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Technology and its impact",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U056_p120_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U056_p120_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 120,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 613326,
+          "sha256": "423a9bc1d183508ceb8b7ee582ab2f129807245c7a33d3e2ed6431bc8fa06d81"
+        }
+      ]
+    },
+    "EVU-ADV-U058": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Energy: from fossil fuels to windmills",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U058_p124_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p124_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 124,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 717650,
+          "sha256": "2465e0cc4fcf2f417c551bbcf0317c3f1eb45625215316215639c641f1733042"
+        },
+        {
+          "asset_id": "EVU-ADV-U058_p125_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p125_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 125,
+          "width": 1351,
+          "height": 1847,
+          "bytes": 733163,
+          "sha256": "5ffe1f07e66953456348796676fc70e05dc4d8885e80a208baa62456a13c68f4"
+        }
+      ]
+    },
+    "EVU-ADV-U065": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "All the colours of the rainbow",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U065_p138_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U065_p138_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 138,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 555542,
+          "sha256": "3173bb2e803f97263bb61bdc484a97cd970decb42bf31edb2e2545f628357767"
+        },
+        {
+          "asset_id": "EVU-ADV-U065_p139_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U065_p139_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 139,
+          "width": 1346,
+          "height": 1847,
+          "bytes": 439703,
+          "sha256": "86b6af37fba15d169008213e36663a4ddf87ec23e2e125b902e6db7722b9d58a"
+        }
+      ]
+    },
+    "EVU-ADV-U089": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "English: a global language",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U089_p186_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U089_p186_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 186,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 607578,
+          "sha256": "d1b1df036ad503af3b63001b4ca147f4a3b8828d18589be86a3e2cb2a3bd2b3c"
+        },
+        {
+          "asset_id": "EVU-ADV-U089_p187_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U089_p187_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 187,
+          "width": 1350,
+          "height": 1847,
+          "bytes": 452067,
+          "sha256": "71eff772afcf1857e526054acd532d25695298f438e27cca433191e72474609e"
+        }
+      ]
+    },
+    "EVU-ADV-U096": {
+      "module": "textbook_units",
+      "source_id": "EVU-ADV",
+      "title": "Connotation: making associations",
+      "source_pdf": "vocabulary_books/EVU-ADV.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-ADV-U096_p200_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p200_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 200,
+          "width": 1403,
+          "height": 1847,
+          "bytes": 645042,
+          "sha256": "2220c5a78ec7a12159bb8cd81091c3188192692abc49ab095a063a45863e93c0"
+        },
+        {
+          "asset_id": "EVU-ADV-U096_p201_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p201_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 201,
+          "width": 1343,
+          "height": 1847,
+          "bytes": 451947,
+          "sha256": "b0527e029445e907b729e78989cb8585fbb24cc8d805fd3cb1c9fc2e4b54699d"
+        }
+      ]
+    },
+    "EVU-B2-U001": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Learning vocabulary",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U001_p009_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U001_p009_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 9,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 878453,
+          "sha256": "b237e5687829ce7e51247b38df06669aa20558624f9d6a973f7a09b04616b3b7"
+        },
+        {
+          "asset_id": "EVU-B2-U001_p010_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U001_p010_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 10,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 619363,
+          "sha256": "eced8c56cfa0db3e9ce10fdcda0cc5440fbc02b9224c7c5a4743221ba6f7e36e"
+        }
+      ]
+    },
+    "EVU-B2-U003": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Using your dictionary",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U003_p013_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p013_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 13,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 701388,
+          "sha256": "9440bbf52b85e677763808569333f0bcb4a24b0d89c6c4c6d14e4ed04a667cb5"
+        },
+        {
+          "asset_id": "EVU-B2-U003_p014_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U003_p014_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 14,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 698166,
+          "sha256": "cf5b551a2c4846a5d249df8b33875f482152bd9f7513293045d457f8a6933b25"
+        }
+      ]
+    },
+    "EVU-B2-U006": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "The weather",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U006_p019_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p019_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 19,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1255269,
+          "sha256": "eee0c1ac75337ea10fa3a12ac0900fa6fdc8b98ff3a32c5801e64f78b488b839"
+        },
+        {
+          "asset_id": "EVU-B2-U006_p020_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p020_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 20,
+          "width": 1614,
+          "height": 2455,
+          "bytes": 1185059,
+          "sha256": "9744de695e88eb091c550023f80ef02bcef3f393bed8b2769b2898588f6cbf91"
+        }
+      ]
+    },
+    "EVU-B2-U009": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Idioms describing people",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U009_p026_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U009_p026_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 26,
+          "width": 1610,
+          "height": 2455,
+          "bytes": 1046398,
+          "sha256": "84c02bbc2f2541a75fb0459117091d44bbd8d18464bdd63e7ba0a54bb0b8b5fa"
+        }
+      ]
+    },
+    "EVU-B2-U010": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Relationships",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U010_p027_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U010_p027_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 27,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 754653,
+          "sha256": "af1b92cf0c9d58c79b0abf8c8b3e3b3f30ce75885ea4f49894e4c894d485ea88"
+        },
+        {
+          "asset_id": "EVU-B2-U010_p028_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U010_p028_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 28,
+          "width": 1623,
+          "height": 2455,
+          "bytes": 910227,
+          "sha256": "c478efd6fd7c6f241522ecc2a075898fc1ef034b5d27d47330970e81d24a3aff"
+        }
+      ]
+    },
+    "EVU-B2-U019": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Art and literature",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U019_p045_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U019_p045_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 45,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1090094,
+          "sha256": "3d3f4449f4152e46640c896088749aec61227e36208f62cb44f87e7e805be9bf"
+        },
+        {
+          "asset_id": "EVU-B2-U019_p046_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U019_p046_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 46,
+          "width": 1625,
+          "height": 2448,
+          "bytes": 1016529,
+          "sha256": "2f22b7643fd6f6081cf9222bac5d12e13d8fc16003c70629452028993b08bca4"
+        }
+      ]
+    },
+    "EVU-B2-U027": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Clothes",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U027_p061_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p061_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 61,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1274799,
+          "sha256": "31b28c4d7c023fe6743a231375ff81ce7d83d809389920991ade84c3dd844c4c"
+        },
+        {
+          "asset_id": "EVU-B2-U027_p062_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p062_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 62,
+          "width": 1627,
+          "height": 2448,
+          "bytes": 747111,
+          "sha256": "1c1b88fc5dcc3a2a3f2abd185f575d120a730b62e8c6a2d165718db35b2c515f"
+        }
+      ]
+    },
+    "EVU-B2-U028": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Health and medicine",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U028_p063_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p063_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 63,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 746403,
+          "sha256": "52d1f23a6216b0bdad3b911b462e4dc2199b479be87b1d4c6744f8350f3f42bb"
+        },
+        {
+          "asset_id": "EVU-B2-U028_p064_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p064_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 64,
+          "width": 1657,
+          "height": 2448,
+          "bytes": 668918,
+          "sha256": "1cdd5de64c972a35e34852ae000891a182c521b60c53d5707d90f41f0fcb0e26"
+        }
+      ]
+    },
+    "EVU-B2-U034": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Computers",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U034_p076_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U034_p076_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 76,
+          "width": 1627,
+          "height": 2448,
+          "bytes": 938037,
+          "sha256": "2c543d6cd85b0a3940709d4ebe325ac89e6e47b830a785bc524de6e8b1b91d54"
+        }
+      ]
+    },
+    "EVU-B2-U036": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Social media",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U036_p079_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U036_p079_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 79,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1342018,
+          "sha256": "0269f51b1a919cd0dc5e0acbb27086a974e372514b4b7f3d20a7f8750b67345a"
+        }
+      ]
+    },
+    "EVU-B2-U047": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "What your body does",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U047_p101_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U047_p101_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 101,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1363711,
+          "sha256": "f7cee46a03ca8940401a2662111faee0818214a9e2a6ae942c2459d53d1636a2"
+        },
+        {
+          "asset_id": "EVU-B2-U047_p102_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U047_p102_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 102,
+          "width": 1622,
+          "height": 2448,
+          "bytes": 1077892,
+          "sha256": "ddb53f83ce2b2686cdb4e0890d994081a3788430d1ee60b57bddd3085e0b2b3f"
+        }
+      ]
+    },
+    "EVU-B2-U048": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Praising and criticising",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U048_p104_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U048_p104_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 104,
+          "width": 1623,
+          "height": 2448,
+          "bytes": 1146970,
+          "sha256": "4addaa777e125965d59d8a3feb02ed164cb140c0805164fcbd1f64831e8a437d"
+        }
+      ]
+    },
+    "EVU-B2-U052": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Numbers and shapes",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U052_p111_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p111_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 111,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 658588,
+          "sha256": "057ed37314aa3554f2f0083a7756c03b1f11bff32c14b72ac2156a39afabfbd8"
+        },
+        {
+          "asset_id": "EVU-B2-U052_p112_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p112_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 112,
+          "width": 1629,
+          "height": 2448,
+          "bytes": 554423,
+          "sha256": "ef487cdfccbce5817ab8e8576c43c72f8c6610b57b7ad8c3bac85ff841d46b75"
+        }
+      ]
+    },
+    "EVU-B2-U062": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Condition",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U062_p132_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U062_p132_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 132,
+          "width": 1630,
+          "height": 2448,
+          "bytes": 1337251,
+          "sha256": "0f95125ade5b7f6cbe0199c80229a7f652072567835b61216e0b079a44bbdd7f"
+        }
+      ]
+    },
+    "EVU-B2-U063": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Cause, reason, purpose and result",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U063_p134_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U063_p134_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 134,
+          "width": 1622,
+          "height": 2448,
+          "bytes": 1042927,
+          "sha256": "1094cdd804232ddee74c6fc5fa1afa4e30ef6882f2acb3c968831d6d4bfcab59"
+        }
+      ]
+    },
+    "EVU-B2-U065": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Addition",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U065_p137_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U065_p137_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 137,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 904185,
+          "sha256": "edf54dc32307978cdacba16f7a44456501da06789c9eaa73d6d81f4c9abebff2"
+        },
+        {
+          "asset_id": "EVU-B2-U065_p138_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U065_p138_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 138,
+          "width": 1656,
+          "height": 2448,
+          "bytes": 916437,
+          "sha256": "e51935b0290d4be6407d1d1f9ff4153161245311317d69ed13a91020d27d226d"
+        }
+      ]
+    },
+    "EVU-B2-U070": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Suffixes",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U070_p148_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U070_p148_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 148,
+          "width": 1627,
+          "height": 2448,
+          "bytes": 738276,
+          "sha256": "7d0775a6d1ac0eaffb7c044cff8f2814931b42c94fbd4579d6a595ab86297f5b"
+        }
+      ]
+    },
+    "EVU-B2-U079": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Multi-word expressions",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U079_p165_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U079_p165_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 165,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 698861,
+          "sha256": "ea71703a922f6128f8393d094e064d9fdab11f0a4344a82c3d226d64774421d1"
+        },
+        {
+          "asset_id": "EVU-B2-U079_p166_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U079_p166_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 166,
+          "width": 1626,
+          "height": 2448,
+          "bytes": 780212,
+          "sha256": "15f4496545c96dbd2de86fb38f9f46ef2fcb305c1e87a5b0193be62a7d49796c"
+        }
+      ]
+    },
+    "EVU-B2-U082": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Homophones and homographs",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U082_p171_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U082_p171_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 171,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 573074,
+          "sha256": "91b95f091f64a6e8277a9df62b97f68eab15411f318e182c9a59e9078a2830fc"
+        },
+        {
+          "asset_id": "EVU-B2-U082_p172_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U082_p172_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 172,
+          "width": 1621,
+          "height": 2448,
+          "bytes": 821544,
+          "sha256": "12af62054ae8cc399a62f64dbde0210132b6edec3ac7bc9476d1b891636dbabe"
+        }
+      ]
+    },
+    "EVU-B2-U089": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Expressions with do and make",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U089_p185_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U089_p185_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 185,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 893855,
+          "sha256": "068438edc106031870a4d8de9ae80d1271b14f9df071edbdf17c3339d5c1b30c"
+        }
+      ]
+    },
+    "EVU-B2-U098": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "Proverbs",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U098_p203_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U098_p203_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 203,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 728105,
+          "sha256": "e15e77c3420efad29fcda1c004753cecfe2a00dcd1a13585bf4e01e0e4eca349"
+        },
+        {
+          "asset_id": "EVU-B2-U098_p204_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U098_p204_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 204,
+          "width": 1630,
+          "height": 2448,
+          "bytes": 900871,
+          "sha256": "fbe99bbba55a69056bf3401c1762532a9ec49b1334a4dad262d2ef0c3314eb74"
+        }
+      ]
+    },
+    "EVU-B2-U099": {
+      "module": "textbook_units",
+      "source_id": "EVU-B2",
+      "title": "The language of signs and notices",
+      "source_pdf": "vocabulary_books/EVU-B2.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "EVU-B2-U099_p205_theory_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U099_p205_theory_01.png",
+          "role": "theory_visual",
+          "pdf_page": 205,
+          "width": 1881,
+          "height": 2494,
+          "bytes": 1158775,
+          "sha256": "c6da25229eb2555589c977dd60da7f6d547fc3e6c923c47482f948cff43a851d"
+        },
+        {
+          "asset_id": "EVU-B2-U099_p206_exercise_01",
+          "path": "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U099_p206_exercise_01.png",
+          "role": "exercise_visual",
+          "pdf_page": 206,
+          "width": 1626,
+          "height": 2448,
+          "bytes": 835678,
+          "sha256": "8f56dfa991ae9301b9bef21c954597be6b3efa0c4c0ddc3dff390698ab8aa492"
+        }
+      ]
+    },
+    "WR-NB26WR-TASK1-019": {
+      "module": "writing",
+      "source_id": "NB26-WR",
+      "title": "The chart below shows the change in percentage for household cars in a European ",
+      "source_pdf": "TÀI LIỆU THẦY NGOCBACH 2026/SÁCH HƯỚNG DẪN IELTS WRITING 2026 BY NGOCBACH.pdf",
+      "status": "SUPPLEMENTED",
+      "assets": [
+        {
+          "asset_id": "WR-NB26WR-TASK1-019_p138_chart_01",
+          "path": "library/private/staging/normalized/assets/supplemented/writing/WR-NB26WR-TASK1-019_p138_chart_01.png",
+          "role": "task1_stimulus",
+          "pdf_page": 138,
+          "width": 1207,
+          "height": 782,
+          "bytes": 26772,
+          "sha256": "69d7059e9a279712834261b3f2e1dd4857389aafd0db5140f56690a409c92772"
+        }
+      ]
+    },
+    "WR-VOL01T10-TASK1-001": {
+      "module": "writing",
+      "source_id": "VOL01-T10",
+      "title": "The charts below give information about educational levels in Glasgow, a city in",
+      "source_pdf": "VOL 1/TEST 10/test_10.pdf",
+      "status": "ENHANCED_WITH_SOURCE_LIMITATION",
+      "limitations": [
+        "UPSTREAM_PARTIAL",
+        "LOW_CONTRAST_PIE_SHADING_IN_SOURCE_SCAN",
+        "NO_SAMPLE_ANSWER_IN_SOURCE"
+      ],
+      "assets": [
+        {
+          "asset_id": "WR-VOL01T10-TASK1-001_p020_stimulus_01",
+          "path": "library/private/staging/normalized/assets/supplemented/writing/WR-VOL01T10-TASK1-001_p020_stimulus_01.png",
+          "role": "task1_stimulus_enhanced",
+          "pdf_page": 20,
+          "width": 926,
+          "height": 931,
+          "bytes": 526589,
+          "sha256": "5e0718aea9245c9d1d96125e2b6af476e9e1e76e08e476aa717d4d179fe385f7",
+          "note": "Contrast-enhanced crop from source scan; source glare remains."
+        }
+      ]
+    },
+    "TEST-IELTS-VOL06-02-LIS": {
+      "module": "listening",
+      "source_id": "VOL06-T02",
+      "title": "IELTS VOL 6 Listening Test 2 (Section 2)",
+      "source_file": "VOL 6/LISTENING/Full Listening VOL 6.docx",
+      "status": "SOURCE_MISSING_VISUAL",
+      "reason": "Source docx embeds only a 1x1 transparent placeholder (word/media/image1.png, 70 bytes); external figure source required.",
+      "assets": []
+    },
+    "TEST-IELTS-VOL06-03-LIS": {
+      "module": "listening",
+      "source_id": "VOL06-T03",
+      "title": "IELTS VOL 6 Listening Test 3 (Section 2)",
+      "source_file": "VOL 6/LISTENING/Full Listening VOL 6.docx",
+      "status": "SOURCE_MISSING_VISUAL",
+      "reason": "Source docx embeds only a 1x1 transparent placeholder (word/media/image1.png, 70 bytes); external figure source required.",
+      "assets": []
+    },
+    "TEST-IELTS-VOL06-05-LIS": {
+      "module": "listening",
+      "source_id": "VOL06-T05",
+      "title": "IELTS VOL 6 Listening Test 5 (Section 2)",
+      "source_file": "VOL 6/LISTENING/Full Listening VOL 6.docx",
+      "status": "SOURCE_MISSING_VISUAL",
+      "reason": "Source docx embeds only a 1x1 transparent placeholder (word/media/image1.png, 70 bytes); external figure source required.",
+      "assets": []
+    },
+    "TEST-IELTS-VOL06-06-LIS": {
+      "module": "listening",
+      "source_id": "VOL06-T06",
+      "title": "IELTS VOL 6 Listening Test 6 (Section 2)",
+      "source_file": "VOL 6/LISTENING/Full Listening VOL 6.docx",
+      "status": "SOURCE_MISSING_VISUAL",
+      "reason": "Source docx embeds only a 1x1 transparent placeholder (word/media/image1.png, 70 bytes); external figure source required.",
+      "assets": []
+    }
+  }
+}

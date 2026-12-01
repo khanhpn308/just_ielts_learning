@@ -4,6 +4,7 @@
 WITH gates AS (
  SELECT
   to_regnamespace('ielts_r04_approval') IS NULL AS approval_schema_absent,
+  NOT EXISTS(SELECT FROM pg_roles WHERE rolname='ielts_r04_operator') AS operator_role_absent,
   EXISTS (SELECT FROM pg_proc WHERE oid=to_regprocedure('ielts_p064_private.request_v1(jsonb,text,jsonb)')
    AND md5(prosrc)='21b485951b70d23f9afaf28337cdf033'
    AND pg_get_userbyid(proowner)='ielts_p064_authority' AND prosecdef
@@ -34,10 +35,14 @@ WITH gates AS (
   NOT EXISTS(SELECT FROM ielts_p065_private.lab_owners)
    AND NOT EXISTS(SELECT FROM ielts_p03_private.synthetic_permissions WHERE can_write)
    AND NOT has_function_privilege('authenticated','ielts_p03_api.submit_learning_events(json)','EXECUTE') AS writer_closed,
-  (SELECT count(*) FROM ielts_p05_private.read_permits)=5 AS read_permit_count
+  (SELECT count(*) FROM ielts_p05_private.read_permits)=5 AS read_permit_count,
+  (SELECT count(*)=15 AND bool_and(c.relrowsecurity AND c.relforcerowsecurity)
+   FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+   WHERE n.nspname IN ('ielts_p063_private','ielts_p064_private','ielts_p065_private')
+    AND c.relkind='r') AS private_rls_intact
 )
 SELECT gates.*,
- CASE WHEN approval_schema_absent AND p064_baseline AND p065_baseline AND original_role_boundaries
-  AND enrollment_counts AND empty_learning_baseline AND writer_closed AND read_permit_count
+ CASE WHEN approval_schema_absent AND operator_role_absent AND p064_baseline AND p065_baseline AND original_role_boundaries
+  AND enrollment_counts AND empty_learning_baseline AND writer_closed AND read_permit_count AND private_rls_intact
  THEN 'BASELINE_MATCH' ELSE 'BASELINE_MISMATCH' END AS result
 FROM gates;

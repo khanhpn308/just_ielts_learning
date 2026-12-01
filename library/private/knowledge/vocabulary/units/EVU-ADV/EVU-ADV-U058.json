@@ -51,9 +51,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "Write a short composition of about 75–100 words on the present and future energy sources your\ncountry uses now and is likely to develop in the future. Use words and expressions from this unit.",
@@ -664,5 +662,9 @@
   "unit_number": 58,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p124_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U058_p125_exercise_01.png"
   ]
 }

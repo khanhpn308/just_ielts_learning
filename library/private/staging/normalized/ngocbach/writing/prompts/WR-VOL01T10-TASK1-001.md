@@ -35,3 +35,4 @@ Women (all ages): University Degree 29% (dark); remaining slices are 32% and 39%
 ## Visual Assets
 
 - `cropped_stimulus` (p.20): `library/private/staging/normalized/assets/vol1/WR-VOL01T10-TASK1-001_stimulus.png`
+- `enhanced_stimulus` (p.20): `library/private/staging/normalized/assets/supplemented/writing/WR-VOL01T10-TASK1-001_p020_stimulus_01.png`

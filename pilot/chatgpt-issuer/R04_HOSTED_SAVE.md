@@ -193,3 +193,108 @@ CI 46616387175 on 873120031eb0c06a0166b6b0618148d28643e347 SUCCESS: 48 unit test
 The private native_bootstrap.hosted_first_save entry point connects the existing fixed pilot Auth, restricted TLS transport, independent exact-request approval channel, durable save engine and scoped authenticated P05 first-save readback. The existing qualification_bridge remains read-only. This is not a writer release, enrollment or approval-storage implementation. It requires the independently authenticated operator capability; the server remains authoritative for claiming the exact persisted approval. Runtime cannot issue a direct P064 grant or register a manifest independently. The initial scoped P065 snapshot fails closed when durable enrollment is absent. No admin SQL fallback, no synthetic direct write, no model tool, no auto-save.
 
 Live database inspection on 2026-12-01: one context and enrollment, two restricted logins, zero durable owners, manifests and events, revision 0, five read permits, approval schema absent, authenticated direct writer disabled. No hosted save executed. The remaining deployment dependency is the authorized combined independent approval and session-bound writer release and the operator-owned approval storage/credentials. Existing disposable SQL is not a hosted migration. Do not create approvals from a model or invoke learning DML using the management connector. No new workstream or acceptance stage.
+
+### A07 project-owner procedure
+
+Use `feat/cloud-save` with the reviewed A07 changes on top of `77edac766810bc7ca6b6ff25401345a653991bb7`. The owner must authorize the exact artifacts for the isolated Supabase project `lltwknjrtxqmsosmjuwv`. The established hosted DDL interface is the project owner's SQL Editor. Use private owner `psql` for DDL only if the deployment review explicitly approves it. The owner needs a verified dashboard CA and TLS enforcement for private database connections. The native terminals require Python 3.12, the pinned dependencies, access to the pinned corpus Git objects, and three separately held database passwords. The learner holds the two existing runtime passwords and the synthetic Auth password. The independent operator holds the new operator password. Keep shell tracing and terminal recording off.
+
+Run these read-only files in the verified project before rehearsal. Require `BASELINE_MATCH`, `exact_binding=true`, `exact_source=true`, revision `0`, zero events and durable owners, four `PASS_CATALOG_ONLY` results, and `READBACK_PERMITS_PRESENT_NOT_WRITE_AUTHORIZED` with all four required reads true.
+
+```text
+pilot/chatgpt-issuer/r04-hosted-security-post-rollback-audit.sql
+pilot/chatgpt-issuer/r04-hosted-enrollment-audit.sql
+pilot/chatgpt-issuer/r04-runtime-catalog-audit.sql
+pilot/chatgpt-issuer/r04-first-save-readiness.sql
+```
+
+Generate the exact SQL files for deployment review in WSL or Linux, from the repository root.
+
+```bash
+set -euo pipefail
+umask 077
+a07_review=$(mktemp -d)
+a07_sql=pilot/chatgpt-issuer
+a07_security=$a07_sql/r04-hosted-cloud-security-rehearsal.sql
+a07_writer=$a07_sql/r04-hosted-writer-release.sql
+test "$(tail -n 1 "$a07_security")" = 'ROLLBACK;'
+test "$(tail -n 1 "$a07_writer")" = 'ROLLBACK;'
+{ sed '$d' "$a07_security"; sed '0,/^BEGIN;$/d' "$a07_writer"; } > "$a07_review/rehearsal.sql"
+sed '$cCOMMIT;' "$a07_security" > "$a07_review/security-deploy.sql"
+sed '$cCOMMIT;' "$a07_writer" > "$a07_review/writer-deploy.sql"
+sha256sum "$a07_review"/*.sql
+```
+
+1. Have the deployment reviewer authorize the checksummed files. In the pilot SQL Editor, execute `rehearsal.sql` as one transaction ending in `ROLLBACK;`. Require no errors and the final in-transaction result `R04_HOSTED_WRITER_CHECKED_REVISION_0`. The preceding phase also emits `R04_HOSTED_SECURITY_CHECKED_WRITER_CLOSED`. Confirm the rollback. Independently rerun the four read-only files in a fresh connection and require the same baseline. A missing final marker, SQL error, metadata drift or baseline mismatch stops deployment.
+2. Execute the reviewed `security-deploy.sql` as one transaction. Require `R04_HOSTED_SECURITY_CHECKED_WRITER_CLOSED` and successful commit. Rerun the enrollment, runtime and readback audits. Require the same empty ledger, zero durable owners, and exact runtime ACLs. The two guarded body hashes must be `771cd7d5bb9587c48f2dab95fc29d85d` and `2076cd9d08400e0563b94a55978ef718`. The new `ielts_r04_operator` role must still be `NOLOGIN`.
+3. Provision the independent operator password privately before releasing the writer. Use the dashboard CA and the exact pilot Session Pooler if the owner has verified access to it. At the owner `psql` prompt, `\conninfo` must show TLS and the exact pooler. Require `postgres` in all three identity columns. Enter a unique password when `\password ielts_r04_operator` prompts twice. Transfer it only through the owner's private credential channel. Leave the role `NOLOGIN` until the reviewed writer transaction commits.
+
+```bash
+env -i PATH="$PATH" TERM="${TERM:-dumb}" \
+  PGHOST=aws-1-ap-southeast-1.pooler.supabase.com PGPORT=5432 PGDATABASE=postgres \
+  PGUSER=postgres.lltwknjrtxqmsosmjuwv PGSSLMODE=verify-full \
+  PGSSLROOTCERT="$HOME/.config/just-ielts/certs/supabase-root.crt" psql -X -W
+```
+
+```text
+\conninfo
+SELECT session_user, current_user, current_database();
+\password ielts_r04_operator
+\q
+```
+
+4. Execute the separately approved `writer-deploy.sql`. Require `R04_HOSTED_WRITER_CHECKED_REVISION_0` and successful commit. Rerun the enrollment, runtime and readback audits. Require exactly one durable owner, an empty ledger at revision `0`, and both `synthetic_write` and `direct_write` false. The procedure preserves the provider-managed memberships and the original P064 and P065 function ACLs. Verify the operator and stored body versions with this read-only query before opening the native terminals.
+
+```sql
+SELECT rolname, rolcanlogin FROM pg_roles WHERE rolname='ielts_r04_operator';
+SELECT p.oid::regprocedure AS function_signature, md5(prosrc) AS body_hash
+FROM pg_proc p WHERE p.oid IN ('ielts_p064_private.request_v1(jsonb,text,jsonb)'::regprocedure,
+                             'ielts_p065_private.request_v1(jsonb,text,jsonb)'::regprocedure)
+ORDER BY p.oid::regprocedure::text;
+```
+
+Expect the operator login to be true and P064/P065 body hashes `9060b4b1b1039f1225607c88aa6d4f2e` and `1181b7aea53e5528c6d5a5b6a4d83980`. Stop if the project owner or the approved DDL interface is unavailable. The management connector and lab profiles do not substitute for the hosted rollback or the owner's review.
+
+5. In each private terminal, prepare the environment. Clear any exported `PG*` settings before invoking the terminal script. The default connection is the exact previously qualified Session Pooler on port 5432. Both PostgreSQL connections enforce `verify-full` with the dashboard CA and TLS on the backend. The operator terminal uses the same checks with its own restricted role. If a reviewed direct connection is available, pass `--mode direct`.
+
+```bash
+umask 077
+a07_venv=$(mktemp -d)
+python3.12 -m venv "$a07_venv"
+"$a07_venv/bin/python" -m pip install --disable-pip-version-check \
+  -r supabase/p06-1/requirements.txt -r pilot/chatgpt-issuer/native-requirements.txt
+while IFS= read -r a07_pg_env; do
+  if [[ $a07_pg_env == PG* ]]; then unset "$a07_pg_env"; fi
+done < <(compgen -e)
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONPATH=tutor/p06-6:tutor/p06-5:tutor/p06-4:tutor/p06-3:tutor/p06-2:supabase/p04:supabase/p06-1:supabase/p02
+```
+
+Learner terminal. Use a fresh path outside the repository. Type `PILOT`, enter credentials at the hidden prompts, acknowledge the presented item with `SEEN`, and review the complete manifest before typing `APPROVE <manifest digest>`. The learner program will write the exact authorization request to a new mode `0600` file and display its request digest.
+
+```bash
+a07_learner_dir=$(mktemp -d)
+"$a07_venv/bin/python" pilot/chatgpt-issuer/native_first_save_cli.py learner "$a07_learner_dir/request.json"
+```
+
+Independent operator terminal. Receive the handoff through a private channel. Compare the request digest to the learner's displayed digest. Review the complete request before typing `APPROVE <request digest>`. Only after `RESULT R04_OPERATOR_APPROVAL_STORED` should the operator tell the learner to enter `STORED`. The approval expires after four minutes and the native Auth session must still be live. For a decline, each terminal can enter `DECLINE` at its confirmation prompt.
+
+```bash
+a07_operator_dir=$(mktemp -d)
+read -r -p 'Path to the privately received request file: ' a07_received_request
+install -m 600 -- "$a07_received_request" "$a07_operator_dir/request.json"
+"$a07_venv/bin/python" pilot/chatgpt-issuer/native_first_save_cli.py operator "$a07_operator_dir/request.json"
+```
+
+The learner terminal must report the two authenticated P05 receipt lines, `SESSION_OPENED` at revision 1 and `ITEM_INTRODUCED` at revision 2, followed by `RESULT R04_HOSTED_FIRST_SAVE_VERIFIED revision=2`. Record only the minimal acceptance evidence. A decline, missing approval, digest mismatch, expired or failed authentication, receipt mismatch, or `STOP` leaves the run unaccepted. On an uncertain result, preserve the private request and have the owner inspect current revision, manifests and P05 receipts before any retry. The first-save command requires a fresh ledger and cannot be used to replay an uncertain run. Keep the evidence private and reconcile the owner-applied SQL entries before any future migration push.
+
+If the owner needs to close the writer after activation, stop both native terminals and have the owner use the approved incident procedure to drain in-flight restricted save connections. Remove only the exact durable enrollment in an authorized owner transaction. Existing approvals, manifests and ledger receipts remain available for reconciliation.
+
+```sql
+BEGIN;
+DELETE FROM ielts_p065_private.lab_owners
+ WHERE (learner_id,installation_id)=('6855d7d4-12b0-49db-a09c-f3f6b35a2d3d','35a55b55-ab3e-4e32-a375-843ea602bdae');
+ALTER ROLE ielts_r04_operator NOLOGIN;
+COMMIT;
+```
+
+Run the enrollment audit again and require zero durable owners. If an in-flight save may have completed, use authenticated P05 readback to establish the ledger state.

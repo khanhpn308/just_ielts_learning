@@ -5,7 +5,7 @@ from pathlib import Path
 from native_auth import Denied, OWNER
 from native_transport import (NativeTransport, RestrictedConnection, HOST, POOLER_HOST, PROJECT_REF,
                               DIRECT, SESSION_POOLER, INGRESS, SAVE, ROLE_CHECK,
-                              BACKEND_TLS_CHECK, SESSION_SETTINGS)
+                              BACKEND_TLS_CHECK, SESSION_SETTINGS, OPERATOR, OPERATOR_CHECK)
 
 INSTALL = "11111111-1111-4111-8111-111111111111"
 AUTH = "22222222-2222-4222-8222-222222222222"
@@ -50,6 +50,10 @@ class Driver:
             return self.backend_ssl, self.correct_db
         if self.query == ROLE_CHECK:
             return (self.role, self.role, not self.wrong, True, False, True, True, True, True, True)
+        if self.query == OPERATOR_CHECK:
+            return (self.role, self.role, not self.wrong, True, True, True, True, True)
+        if self.query.startswith("insert into ielts_r04_approval.approvals"):
+            return (True,)
         return ("Asia/Ho_Chi_Minh",) if "context_v1" in self.query else ({"status": "OK"},)
 
 class Contract(unittest.TestCase):
@@ -85,6 +89,30 @@ class Contract(unittest.TestCase):
     def test_consent(self):
         self.assertEqual(self.transport.consent(self.scope, "snapshot", {}), {"status": "OK"})
         self.assertIn("p064_private", self.driver.calls[-1][0])
+
+    def test_operator_storage_uses_separate_tls_login_and_bound_insert(self):
+        from native_first_save_cli import INSERT_APPROVAL, store_approval
+
+        body = {"confirmation": {"id": AUTH}, "grant_id": SESSION}
+        connection = RestrictedConnection(OPERATOR, "operator-fixture", self.cert,
+                                          connect=self.driver, mode=SESSION_POOLER)
+        with self.assertRaisesRegex(Denied, "R04_OPERATOR_CONNECTION_REQUIRED"):
+            store_approval(self.save, self.scope, body, 0)
+        self.assertEqual(self.driver.calls, [])
+        self.driver.wrong = True
+        with self.assertRaisesRegex(Denied, "NATIVE_DB_ROLE_MISMATCH"):
+            store_approval(connection, self.scope, body, 0)
+        self.assertEqual(self.driver.calls[-1][0], OPERATOR_CHECK)
+        self.driver.calls.clear()
+        self.driver.wrong = False
+        store_approval(connection, self.scope, body, 0)
+        options = self.driver.calls[0][1]
+        self.assertEqual((options["user"], options["sslmode"], options["sslrootcert"]),
+                         (f"{OPERATOR}.{PROJECT_REF}", "verify-full", str(self.cert)))
+        statement, parameters = self.driver.calls[-1]
+        self.assertEqual(statement, INSERT_APPROVAL)
+        self.assertEqual(parameters[:2], (AUTH, SESSION))
+        self.assertEqual(parameters[-1], 0)
 
     def test_wrong_scope_and_operation(self):
         for scope, op in ((self.scope | {"owner_id": SESSION}, "read"),

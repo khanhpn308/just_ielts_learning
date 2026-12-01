@@ -4,7 +4,7 @@ READ selected section only. JSON paths root-relative; Markdown links file-relati
 
 ## Unit
 [library_units.json](../indexes/library_units.json) → catalog line → verify unit_key.
-- Read material_file; learner_markdown_file for layout if needed; required practice_assets; record_files/linked_vocabulary_file for selected records.
+- Read material_file; learner_markdown_file for layout if needed; required practice_assets (check [visual_assets_index.json](../indexes/visual_assets_index.json) when supplemented visuals exist); record_files/linked_vocabulary_file for selected records.
 - Defer answer_key_file/answer_assets until submission or explicit solution; recording_scripts after listening attempt or transcript-study request.
 - Report missing audio/figures.
 

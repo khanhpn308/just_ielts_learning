@@ -84,9 +84,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "21.7 Over to you\nVisit the websites of well-known museums and art galleries and look at some of the works of\nart in them. Use words from this unit to describe the works you see.",
@@ -975,5 +973,8 @@
   "unit_number": 21,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U021_p050_theory_01.png"
   ]
 }

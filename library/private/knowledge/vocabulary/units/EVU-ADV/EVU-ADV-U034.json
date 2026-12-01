@@ -51,9 +51,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "To find more vocabulary connected with customer service on the internet, visit the websites\nof online stores and read their terms and conditions, privacy policy, etc. Note down useful\nwords that you find.",
@@ -641,5 +639,9 @@
   "unit_number": 34,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p076_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U034_p077_exercise_01.png"
   ]
 }

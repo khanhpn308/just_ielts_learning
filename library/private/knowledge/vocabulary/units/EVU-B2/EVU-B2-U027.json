@@ -73,9 +73,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "Describe in as much detail as you can how you are dressed. Use as many words as you can from this unit.",
@@ -837,5 +835,9 @@
   "unit_number": 27,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p061_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U027_p062_exercise_01.png"
   ]
 }

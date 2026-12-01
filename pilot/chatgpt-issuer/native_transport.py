@@ -18,6 +18,7 @@ DIRECT = "direct"
 SESSION_POOLER = "session_pooler"
 INGRESS = "ielts_r04_ingress"
 SAVE = "ielts_r04_save"
+OPERATOR = "ielts_r04_operator"
 GROUPS = {INGRESS: "ielts_p063_ingress", SAVE: "ielts_p064_save"}
 AUTHORITY = {
     "context_v1": "select ielts_p063_private.context_v1(%s::uuid,%s::uuid,%s::uuid,%s::uuid,%s::bigint)",
@@ -42,6 +43,15 @@ ROLE_CHECK = """select session_user::text, current_user::text,
 BACKEND_TLS_CHECK = """select coalesce((select ssl and version in ('TLSv1.2', 'TLSv1.3')
   from pg_catalog.pg_stat_ssl where pid = pg_catalog.pg_backend_pid()), false),
   current_database() = 'postgres'"""
+OPERATOR_CHECK = """select session_user::text, current_user::text,
+  r.rolcanlogin and not (r.rolsuper or r.rolbypassrls or r.rolcreaterole
+                        or r.rolcreatedb or r.rolreplication or r.rolinherit),
+  not exists (select from pg_catalog.pg_auth_members where member = r.oid),
+  has_column_privilege(r.oid, 'ielts_r04_approval.approvals', 'request_body', 'INSERT'),
+  not has_any_column_privilege(r.oid, 'ielts_r04_approval.approvals', 'SELECT,UPDATE'),
+  not has_table_privilege(r.oid, 'ielts_r04_approval.approvals', 'DELETE,TRUNCATE'),
+  not has_schema_privilege(r.oid, 'ielts_r04_approval', 'CREATE')
+  from pg_catalog.pg_roles r where r.rolname = session_user"""
 SESSION_SETTINGS = (
     "set local search_path = pg_catalog",
     "set local statement_timeout = '12s'",
@@ -71,7 +81,7 @@ class RestrictedConnection:
     def __init__(self, role, password, rootcert, *, connect, mode=DIRECT):
         if type(mode) is not str or mode not in (DIRECT, SESSION_POOLER):
             raise Denied("NATIVE_CONNECTION_MODE_DENIED")
-        if role not in GROUPS or not isinstance(password, str) or not password:
+        if role not in (*GROUPS, OPERATOR) or not isinstance(password, str) or not password:
             raise Denied("NATIVE_ROLE_DENIED")
         if not isinstance(rootcert, (str, Path)) or not Path(rootcert).is_file():
             raise Denied("NATIVE_CA_REQUIRED")
@@ -85,7 +95,6 @@ class RestrictedConnection:
         # libpq also reads environment variables; reject ambient configuration.
         if any(key.startswith("PG") for key in os.environ):
             raise Denied("NATIVE_LIBPQ_ENVIRONMENT_DENIED")
-        opposite = GROUPS[SAVE if self._role == INGRESS else INGRESS]
         try:
             # Explicit keyword parameters, never a caller-supplied DSN.
             pooled = self._mode == SESSION_POOLER
@@ -107,8 +116,13 @@ class RestrictedConnection:
                         raise Denied("NATIVE_BACKEND_TLS_OR_DATABASE_MISMATCH")
                     # The suffixed pooler wire username must resolve to the original
                     # unqualified PostgreSQL session_user/current_user, never postgres.
-                    cur.execute(ROLE_CHECK, (GROUPS[self._role], opposite))
-                    expected = (self._role, self._role, True, True, False, True, True, True, True, True)
+                    if self._role == OPERATOR:
+                        cur.execute(OPERATOR_CHECK, ())
+                        expected = (OPERATOR, OPERATOR, True, True, True, True, True, True)
+                    else:
+                        opposite = GROUPS[SAVE if self._role == INGRESS else INGRESS]
+                        cur.execute(ROLE_CHECK, (GROUPS[self._role], opposite))
+                        expected = (self._role, self._role, True, True, False, True, True, True, True, True)
                     if cur.fetchone() != expected:
                         raise Denied("NATIVE_DB_ROLE_MISMATCH")
                     try:

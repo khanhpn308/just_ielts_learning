@@ -62,9 +62,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "This chart shows anyone who wants to visit the West of Ireland what weather they can expect at\ndifferent times of the year. Make a similar chart for your country or home region.\nDec–Mar April–June July–Aug Sept–Nov\ncoldest months; usually generally cool, often warmest months; often mild, becoming\nwet; heavy rain; snow on wet and windy but sunny, with showers; cold; damp, misty and\nhigh ground getting warmer cool sea breezes foggy, often overcast",
@@ -735,5 +733,9 @@
   "unit_number": 6,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p019_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U006_p020_exercise_01.png"
   ]
 }

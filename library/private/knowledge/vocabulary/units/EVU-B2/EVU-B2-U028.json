@@ -73,9 +73,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "Make a list of any of the problems mentioned in this unit that you yourself have had. What were the\nsymptoms? What did you do to solve the problem(s)?",
@@ -733,5 +731,9 @@
   "unit_number": 28,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p063_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U028_p064_exercise_01.png"
   ]
 }

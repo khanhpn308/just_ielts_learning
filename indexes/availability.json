@@ -51,7 +51,8 @@
         "keys_with_content": 434,
         "units_with_exercises": 434,
         "audio_required_missing": 42,
-        "visual_limitations": 39,
+        "visual_limitations": 0,
+        "visual_assets_supplemented": 39,
         "review_tests": 10
       },
       "academic_verification": "PENDING_A09_REVERIFICATION"
@@ -106,7 +107,7 @@
         "records": 99,
         "prompt_files": 99,
         "records_with_model_answer": 94,
-        "partial_records": 6,
+        "partial_records": 5,
         "task-1": 47,
         "task-2": 52
       },
@@ -132,6 +133,16 @@
       "counts": {
         "indexed_atomic_principles": 22,
         "academic_status": "draft"
+      }
+    },
+    {
+      "id": "visual_assets",
+      "index_file": "indexes/visual_assets_index.json",
+      "counts": {
+        "tracked_items": 45,
+        "supplemented_items": 41,
+        "source_missing_visual_items": 4,
+        "supplemented_png_files": 65
       }
     }
   ],

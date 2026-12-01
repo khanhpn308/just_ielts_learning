@@ -51,9 +51,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "What would your answers be to these questions?\n1 Are there any prerequisites for the job you do or would like to do in the future?\n2 Under what circumstances would you move from where you’re living at the moment?\n3 What are the normal entry requirements for university in your country?\n4 On what condition would you lend a friend your house/flat?",
@@ -544,5 +542,8 @@
   "unit_number": 62,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U062_p132_exercise_01.png"
   ]
 }

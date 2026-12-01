@@ -73,9 +73,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "Write down five colours and five animals. What are your own associations for these words?",
@@ -334,5 +332,9 @@
   "unit_number": 96,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p200_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U096_p201_exercise_01.png"
   ]
 }

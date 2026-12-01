@@ -72,3 +72,11 @@
 
 # Private local learner state (never stage or publish).
 /.learner/
+
+# Python virtual environments and caches
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+*.pyo

@@ -76,7 +76,6 @@
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "PARTIAL",
     "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE",
       "PARTIAL"
     ]
   },
@@ -588,5 +587,9 @@
   "unit_number": 52,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p111_theory_01.png",
+    "library/private/staging/normalized/assets/supplemented/EVU-B2/EVU-B2-U052_p112_exercise_01.png"
   ]
 }

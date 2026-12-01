@@ -62,9 +62,7 @@
     "independent_audit_status": "PENDING_A09_REVERIFICATION",
     "integration_status": "INTEGRATED",
     "processing_agent_readiness_claim": "LEARNING_READY",
-    "retrieval_restrictions": [
-      "VISUAL_DEPENDENT_ITEMS_REQUIRE_SOURCE"
-    ]
+    "retrieval_restrictions": []
   },
   "language_functions": [],
   "over_to_you": "38.5 Over to you\n•   How is your language written – in letters, pictograms or ideograms?\n•   Do learners of your language find the syntax difficult? Why?\n•   Does your language have diphthongs?\n•   Does your language have modal verbs? If not, how does it express modality?\n•   Do you know anyone who is very eloquent?\n•   Have you ever been lost for words? When?",
@@ -648,5 +646,8 @@
   "unit_number": 38,
   "visual_dependency_notes": [
     "Contains illustration/sign-dependent items that require original textbook page visuals."
+  ],
+  "practice_assets": [
+    "library/private/staging/normalized/assets/supplemented/EVU-ADV/EVU-ADV-U038_p085_exercise_01.png"
   ]
 }
