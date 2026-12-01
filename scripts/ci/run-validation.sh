@@ -206,6 +206,7 @@ case "$profile" in
       run_test r04-native-bootstrap-unit python3.12 pilot/chatgpt-issuer/test_native_bootstrap.py
     run_test r04-native-readback-unit python3.12 pilot/chatgpt-issuer/test_native_readback.py
     run_test r04-native-readback-probe-unit python3.12 pilot/chatgpt-issuer/test_native_readback_probe.py
+    run_test r04-native-enrollment-probe-unit python3.12 pilot/chatgpt-issuer/test_native_enrollment_probe.py
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale

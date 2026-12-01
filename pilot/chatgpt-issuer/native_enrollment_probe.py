@@ -18,10 +18,22 @@ def require(condition, label):
 
 def denied(call, label):
     try:
-        call()
+        result = call()
     except Denied as exc:
         require(str(exc) == label, "R04_UNEXPECTED_DENIAL")
     else:
+        # Diagnostic only: never accept a returned JSON document as the
+        # expected SQLSTATE denial. Do not print returned learner data.
+        if isinstance(result, dict):
+            status = result.get("status")
+            code = result.get("code")
+            safe_status = status if status in ("OK", "REJECTED", "NOT_SAVED", "PENDING") else "OTHER"
+            safe_code = code if code in ("INVALID_REQUEST", "GRANT_SCOPE_MISMATCH", "AUTH_CONTEXT_REQUIRED",
+                                        "FORBIDDEN", "PERMISSION_DENIED", "INVALID_SCOPE") else (
+                                        "NONE" if code is None else "OTHER")
+            print("DIAGNOSTIC unexpected snapshot response:", safe_status, safe_code, flush=True)
+        else:
+            print("DIAGNOSTIC unexpected non-document response", flush=True)
         raise Denied("R04_EXPECTED_DENIAL_MISSING")
 
 
