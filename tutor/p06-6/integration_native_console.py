@@ -377,7 +377,58 @@ def qualify_first_save():
     source = literal(catalog.source | {"learner_id": owner, "source_ref_id": uid()})
     lab.sql("insert into learner_private.source_refs select "
             f"(jsonb_populate_record(null::learner_private.source_refs,{source})).*;")
+    # Exercise the exact pilot guard in the disposable lab, substituting only
+    # the enrolled fixture UUIDs. No hosted credentials or production mutation.
+    from consent import scope_for
+    hosted_resource = "urn:ielts:r04:hosted-pilot"
+    hosted_client = "r04-native-qualification-v1"
+    gate = Path("pilot/chatgpt-issuer/r04-session-boundary-candidate.sql").read_text()
+    for old, new in (("6855d7d4-12b0-49db-a09c-f3f6b35a2d3d", owner),
+                     ("35a55b55-ab3e-4e32-a375-843ea602bdae", installation),
+                     ("c1ced769-165e-49c4-89fd-3390ef970153", session)):
+        assert gate.count(old) == 1
+        gate = gate.replace(old, new)
+    print("CONTROL_PHASE session_boundary_patch", flush=True)
+    result = subprocess.run(command, input=gate, text=True, capture_output=True, timeout=30, check=False)
+    if result.returncode:
+        raise RuntimeError("R04_SESSION_BOUNDARY_PATCH_FAILED")
+    lab.sql(f"update ielts_p064_private.enrollments set resource='{hosted_resource}',client='{hosted_client}' "
+            f"where learner_id='{owner}' and installation_id='{installation}'")
+    hosted_scope = scope_for(installation, hosted_resource, hosted_client, bearer)
+    snap = {"session_id":session}
+    bad_session = uid()
+    bad_install = hosted_scope | {"installation_id":uid()}
+    lab.check("hosted P064 exact enrolled snapshot allowed",
+              request(hosted_scope,"snapshot",snap)["status"] == "OK")
+    for label, scope, body in (
+        ("session",hosted_scope,{"session_id":bad_session}),
+        ("missing session",hosted_scope,{}),
+        ("installation",bad_install,snap),
+        ("client",hosted_scope | {"client":"wrong"},snap),
+    ):
+        lab.check("hosted P064 denies wrong " + label, request(scope,"snapshot",body) == {"status":"DENIED"})
+    lab.check("hosted P065 correct session denied before durable owner gate",
+              execute(hosted_scope,"snapshot",snap) == {"status":"DENIED"})
     lab.sql(f"insert into ielts_p065_private.lab_owners values ('{owner}','{installation}')")
+    lab.check("hosted P065 exact enrolled snapshot allowed in disposable activated fixture",
+              execute(hosted_scope,"snapshot",snap)["status"] == "OK")
+    for label, scope, body in (
+        ("session",hosted_scope,{"session_id":bad_session}),
+        ("missing session",hosted_scope,{}),
+        ("installation",bad_install,snap),
+        ("client",hosted_scope | {"client":"wrong"},snap),
+    ):
+        lab.check("hosted P065 denies wrong " + label, execute(scope,"snapshot",body) == {"status":"DENIED"})
+    lab.check("hosted direct consent issue remains denied before trusted approval",
+              request(hosted_scope,"issue",snap) == {"status":"DENIED"})
+    for op in ("authorize","register","execute","reconcile","activity","observe"):
+        lab.check("hosted P065 blocks " + op + " pending trusted approval",
+                  execute(hosted_scope,op,snap) == {"status":"DENIED"})
+    lab.check("hosted denied operations create no grant or event",
+              lab.state(owner) == "0:0:0" and lab.sql("select count(*) from ielts_p064_private.grants") == "0")
+    # Existing legacy/local behavior remains under the original local resource.
+    lab.sql(f"update ielts_p064_private.enrollments set resource='{RESOURCE}',client='{CLIENT}' "
+            f"where learner_id='{owner}' and installation_id='{installation}'")
     for _ in range(40):
         try:
             if p05.direct(bearer, p05.document("get_my_profile"))[0] == 200:
