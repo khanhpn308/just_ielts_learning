@@ -512,8 +512,20 @@ def qualify_first_save():
         approval_rows.append(confirmation)
 
     def consent_e2e(scope, operation, body):
+        try:
+            return consent_e2e_checked(scope, operation, body)
+        except Exception:
+            # Fixed source coordinates only; never log request values or exception text.
+            import traceback
+            for frame in traceback.extract_tb(sys.exc_info()[2]):
+                if Path(frame.filename).name == '_ci_p066_native.py':
+                    print(f'CONSENT_TEST_LINE _ci_p066_native.py:{frame.lineno}', flush=True)
+            raise
+
+    def consent_e2e_checked(scope, operation, body):
         if operation != "authorize":
             return execute(scope,operation,body)
+        print("CONTROL_PHASE consent_forged_check", flush=True)
         assert scope == hosted_scope and body["manifest"] == reviewed["manifest"]
         assert manifest_digest(body["manifest"]) == reviewed["proposal_digest"]
         assert lab.state(owner) == "0:0:0"
@@ -521,6 +533,7 @@ def qualify_first_save():
         lab.check("valid but forged confirmation cannot authorize",
                   execute(scope,operation,body)=={"status":"DENIED"}
                   and lab.sql("select count(*) from ielts_p064_private.grants")=="0")
+        print("CONTROL_PHASE consent_operator_review", flush=True)
         operator_out = io.StringIO()
         class OperatorDecision:
             def __init__(self, approve):
@@ -541,6 +554,7 @@ def qualify_first_save():
         lab.check("independent exact full-request review stores one approval",
                   operator_review(scope,body,OperatorDecision(True),operator_out,stored) is True
                   and len(approval_rows)==1)
+        print("CONTROL_PHASE consent_direct_and_tamper", flush=True)
         nested = {k:v for k,v in body.items() if k not in ("expected_activity_revision","expected_activity_digest")}
         lab.check("direct P064 issue cannot consume an independent approval",
                   request(scope,"issue",nested)=={"status":"DENIED"})
@@ -550,8 +564,9 @@ def qualify_first_save():
                   and lab.sql("select count(*) from ielts_p064_private.grants")=="0")
         # Force registration failure AFTER claim/issue; verify transaction
         # rollback on a fully valid approval/manifest (not just helper rollback).
-        lab.sql("""create function ielts_p065_private.r04_registration_fault() returns trigger language plpgsql as $
-          begin raise exception 'synthetic registration fault' using errcode='23514'; end $;
+        print("CONTROL_PHASE consent_registration_fault", flush=True)
+        lab.sql("""create function ielts_p065_private.r04_registration_fault() returns trigger language plpgsql as $fault$
+          begin raise exception 'synthetic registration fault' using errcode='23514'; end; $fault$;
           create trigger r04_registration_fault before insert on ielts_p065_private.manifests
           for each row execute function ielts_p065_private.r04_registration_fault();""")
         try:
@@ -565,6 +580,7 @@ def qualify_first_save():
         finally:
             lab.sql("drop trigger r04_registration_fault on ielts_p065_private.manifests;"
                     "drop function ielts_p065_private.r04_registration_fault();")
+        print("CONTROL_PHASE consent_registration_retry", flush=True)
         result = execute(scope,operation,body)
         lab.check("exact independent approval registers without committing events",
                   result.get("status")=="REGISTERED"
@@ -612,6 +628,7 @@ def qualify_first_save():
             reviewed.update(preview)
             return "APPROVE " + preview["proposal_digest"] + "\n"
 
+    print("CONTROL_PHASE consent_first_save", flush=True)
     result = first_save(native, Reader(read_call), ScriptedFirst(), out,
                         catalog=catalog, owner=owner, installation=installation,
                         resource=hosted_resource, session=session, lifecycle_policy=HOSTED_LIFECYCLE)
