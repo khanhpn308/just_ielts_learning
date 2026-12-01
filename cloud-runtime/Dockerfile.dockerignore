@@ -65,3 +65,9 @@
 !knowledge/vocabulary/exercises/education_and_learning_practice.json
 !knowledge/vocabulary/answer_keys/
 !knowledge/vocabulary/answer_keys/education_and_learning_keys.json
+
+# Private native transport qualification only.
+!cloud-runtime/native-preflight.py
+!cloud-runtime/native-preflight.mjs
+!cloud-runtime/test_native_preflight.py
+!cloud-runtime/test-native-preflight.mjs
