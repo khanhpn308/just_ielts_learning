@@ -757,9 +757,94 @@ def qualify_first_save():
                   and lab.sql(f"select policy_version from learner_private.learning_events where event_id='{event['event_id']}'") == HOSTED_LIFECYCLE)
 
 
+
+def qualify_error_observation():
+    """Real disposable error-only exercise, explicit group, manual save, P05 readback."""
+    import subprocess
+    command = list(lab.psql)
+    command[command.index("-U") + 1] = "supabase_admin"
+    result = subprocess.run(command, input=Path("supabase/p06-5/error-observation.sql").read_text(),
+                            text=True, capture_output=True, timeout=30, check=False)
+    if result.returncode:
+        label = next((s for s in ("DISPOSABLE_LAB_REQUIRED", "ERROR_EVENT_FUNCTION_MISSING",
+                                  "ERROR_EVENT_ANCHOR_MISMATCH", "ERROR_EVENT_METADATA_CHANGED")
+                      if s in result.stderr), "ERROR_EVENT_SQL_FAILED")
+        print("ERROR_EVENT_DIAGNOSTIC " + label, flush=True)
+        raise RuntimeError(label)
+    c = ChallengeContext()
+    group = uid()
+
+    def reader_for(bearer):
+        def read(operation, args):
+            code, data = p05.direct(bearer, contract.request_for(operation, args))
+            if code != 200:
+                raise ValueError("read unavailable")
+            return data
+        return Reader(read)
+
+    reader = reader_for(c.bearer)
+    events = []
+    for session in c.sessions[:2]:
+        native = NativeBridge(c.interaction(session), session)
+        before = p05.history_hash()
+        revision = int(lab.state(c.owner).split(":")[0])
+        captured = capture_recall(native, io.StringIO("cramming\n"), io.StringIO(),
+                                  catalog=c.catalog, introduction=c.intro_event_id, revision=revision,
+                                  synthetic_error_group=group, synthetic_error_category="fixture")
+        lab.check("reviewed synthetic mismatch receives error-specific evidence without write",
+                  captured["status"] == "VALIDATED" and captured["attestation"]["scope"] ==
+                  "OBJECTIVE_ERROR_OBSERVED" and p05.history_hash() == before)
+        event = captured["attestation"]["event_id"]
+        events.append(event)
+        assert native.action(uid(), "leave", exercise_id=captured["exercise_id"])["status"] == "EXERCISE_LEFT"
+        action = uid()
+        native.action(action, "message", text="Lưu kết quả buổi học")
+        out = io.StringIO()
+        refused = register_save(native, session, action, ScriptedLearner(out, False, "manual"), out)
+        lab.check("error observation decline leaves learning history unchanged",
+                  refused["status"] == "REJECTED" and p05.history_hash() == before)
+        out = io.StringIO()
+        grant = register_save(native, session, action, ScriptedLearner(out, True, "manual"), out)
+        assert grant["status"] == "REGISTERED"
+        manifest = grant["reviewed_manifest"]
+        lab.check("error proposal is exact and registration has no learning writes",
+                  manifest["required_event_ids"] == [event]
+                  and manifest["batches"][0]["document"]["events"][0]["event_type"] == "ERROR_OBSERVED"
+                  and p05.history_hash() == before)
+        saved = resume_save(native, reader, grant["reference"], manifest, execute=True)
+        assert saved["status"] == "SAVE_VERIFIED", saved.get("code")
+        after = p05.history_hash()
+        history = reader.first(Query.build("get_error_history", {"group_id": group, "session_id": session})).data
+        receipt = reader.first(Query.build("get_event_receipt", {"event_id": event})).data
+        lab.check("persisted error occurrence and receipt agree on exact identity and revision",
+                  len(history["records"]) == 1 and history["records"][0]["event_id"] == event
+                  and history["records"][0]["error_id"] == event
+                  and history["records"][0]["group_id"] == group
+                  and history["records"][0]["session_id"] == session
+                  and history["records"][0]["verified_cause"] is None
+                  and history["records"][0]["policy_version"] == "p03-synthetic-v1"
+                  and receipt["records"] == saved["receipts"]
+                  and receipt["revision"] == revision + 1 and after != before)
+        lab.check("error save duplicate retains exact receipt and unchanged history",
+                  resume_save(native, reader, grant["reference"], manifest, execute=True) == saved
+                  and p05.history_hash() == after)
+        lab.check("error occurrence accounts for the original activity",
+                  lab.sql(f"select state from ielts_p065_private.session_activities where event_id='{event}'") == "ACCOUNTED")
+    history = reader.first(Query.build("get_error_history", {"group_id": group})).data["records"]
+    lab.check("two independent error observations retain separate occurrences in explicitly selected group",
+              {row["event_id"] for row in history} == set(events) and len(history) == 2)
+    foreign = reader_for(c.foreign)
+    lab.check("foreign learner cannot retrieve error group occurrences or receipts",
+              foreign.first(Query.build("get_error_history", {"group_id": group})).data["records"] == []
+              and all(foreign.first(Query.build("get_event_receipt", {"event_id": event})).data["records"] == []
+                      for event in events))
+
+
 if __name__ == "__main__":
     qualify_first_save()
     main()
     qualify_recall()
     qualify_manual_save()
     qualify_save_readback()
+
+    qualify_error_observation()

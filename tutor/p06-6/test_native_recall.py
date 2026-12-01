@@ -4,7 +4,7 @@ import unittest
 from uuid import uuid4
 
 from native_recall import capture_recall
-from evidence import event_id, Rejected
+from evidence import ERROR_SCOPE, event_id, Rejected
 
 
 class FakeCatalog:
@@ -19,6 +19,8 @@ class FakeCatalog:
         self.calls.append((response, mode))
         if response == "unknown":
             raise Rejected("SEMANTIC_VALIDATION_UNAVAILABLE", "PENDING")
+        if response == "wrong form":
+            return "failed", True
         return ("failed" if response == "no recall" else "assisted" if mode == "assisted" else "recalled"), False
 
 
@@ -53,7 +55,7 @@ class Native:
             return {"status": "REJECTED"}
         action = self.calls[-1][0]
         return {"status": "VALIDATED", "write_authorized": self.bad == "write",
-                "attestation": {"scope": "OBJECTIVE_EXACT_FORM", "observation_id": action,
+                "attestation": {"scope": ERROR_SCOPE if proposal["event"]["event_type"] == "ERROR_OBSERVED" else "OBJECTIVE_EXACT_FORM", "observation_id": action,
                                 "event_id": event_id(action)}}
 
 
@@ -130,6 +132,28 @@ class RecallTests(unittest.TestCase):
         for bad in ("validator", "write"):
             self.native.bad = bad
             self.assertEqual(self.run_capture("response\n")["status"], "PENDING")
+
+    def test_explicit_synthetic_error_does_not_change_ordinary_recall(self):
+        group = str(uuid4())
+        result = self.run_capture("wrong form\n", synthetic_error_group=group, synthetic_error_category="fixture")
+        self.assertEqual(result["status"], "VALIDATED")
+        event = self.native.proposals[-1]["event"]
+        self.assertEqual(event["event_type"], "ERROR_OBSERVED")
+        self.assertEqual(event["policy_version"], "p03-synthetic-v1")
+        self.assertEqual(event["payload"]["group_id"], group)
+        self.assertEqual(event["payload"]["error_id"], event["event_id"])
+        self.assertNotIn("original_answer", event["payload"])
+        ordinary = self.run_capture("wrong form\n")
+        self.assertEqual(ordinary["status"], "VALIDATED")
+        self.assertEqual(self.native.proposals[-1]["event"]["event_type"], "ITEM_ASSESSED")
+
+    def test_error_only_requires_actual_mismatch_and_explicit_group(self):
+        group = str(uuid4())
+        self.assertEqual(self.run_capture("no recall\n", synthetic_error_group=group,
+                                         synthetic_error_category="fixture")["status"], "PENDING")
+        self.assertEqual(self.native.proposals, [])
+        self.assertEqual(self.run_capture("wrong form\n", synthetic_error_category="fixture")["status"], "PENDING")
+        self.assertEqual(self.native.proposals, [])
 
     def test_invalid_revision(self):
         self.assertEqual(capture_recall(self.native, io.StringIO("x\n"), self.writer,

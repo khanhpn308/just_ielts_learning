@@ -7,7 +7,7 @@
       "$ref": "https://schemas.just-ielts-learning.example/v1/event.schema.json",
       "unevaluatedProperties": false
     },
-    "scope": {"enum": ["LEXICAL_INTRODUCTION", "LEXICAL_ENCOUNTER", "OBJECTIVE_EXACT_FORM"]},
+    "scope": {"enum": ["LEXICAL_INTRODUCTION", "LEXICAL_ENCOUNTER", "OBJECTIVE_EXACT_FORM", "OBJECTIVE_ERROR_OBSERVED"]},
     "observation": {
       "type": "object",
       "additionalProperties": false,
@@ -79,7 +79,7 @@
         "event_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
         "evidence_digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
         "scope": {"$ref": "#/$defs/scope"},
-        "policy_version": {"const": "learning-policy-v1"}
+        "policy_version": {"enum": ["learning-policy-v1", "p03-synthetic-v1"]}
       }
     },
     "result": {

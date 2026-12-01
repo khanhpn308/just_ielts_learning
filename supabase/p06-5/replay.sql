@@ -181,6 +181,27 @@ begin
         and not v.verified_new_context
     )
   ) then raise exception 'invalid P06.3 projector evidence'; end if;
+  if exists (
+    select from ielts_p065_private.progress p
+    join ielts_p064_private.grants g on (g.learner_id,g.grant_id) = (p.learner_id,p.manifest_id)
+    join learner_private.learning_events e on (e.learner_id,e.batch_id) = (p.learner_id,p.batch_id)
+    join learner_private.submission_batches b on (b.learner_id,b.batch_id) = (p.learner_id,p.batch_id)
+    cross join lateral (select g.manifest->'evidence'->(e.expected_revision -
+      (g.manifest->>'initial_owner_revision')::bigint)::integer as ref,
+      b.p03_request_events->(e.batch_position-1) as doc) r
+    where e.event_type = 'ERROR_OBSERVED' and not exists (
+      select from ielts_p063_private.attestations a
+      where (a.owner_id,a.event_id,a.session_id) = (e.learner_id,e.event_id,e.session_id)
+        and a.installation_id::text = g.scope->>'installation_id'
+        and a.record->>'scope' = 'OBJECTIVE_ERROR_OBSERVED'
+        and a.observation_id::text = r.ref->>'id'
+        and a.record->>'introduction_event_id' = r.ref->>'depends_on'
+        and a.event_digest = r.ref->>'event_digest' and a.evidence_digest = r.ref->>'evidence_digest'
+        and a.event_digest = encode(sha256(convert_to(r.doc::text,'UTF8')),'hex')
+        and a.evidence_digest = encode(sha256(convert_to(a.record::text,'UTF8')),'hex')
+        and (a.record->'event')::text = r.doc::text
+    )
+  ) then raise exception 'invalid synthetic error evidence'; end if;
 end
 $$;
 
