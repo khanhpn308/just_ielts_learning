@@ -16,7 +16,7 @@ DECLINED = {"status": "REJECTED", "code": "NATIVE_APPROVAL_NOT_RECEIVED"}
 UNAVAILABLE = {"status": "PENDING", "code": "PRIVATE_REVIEW_UNAVAILABLE"}
 
 
-def review_save(native, action_id, reader, writer):
+def review_save(native, action_id, reader, writer, *, check_manifest=None):
     """Display the complete bound manifest; register only on separate approval.
 
     Never execute a registered save here. The private host must serialize
@@ -38,6 +38,8 @@ def review_save(native, action_id, reader, writer):
         canonical = json.dumps(manifest, ensure_ascii=False, allow_nan=False,
                                separators=(",", ":"), sort_keys=True).encode()
         if hashlib.sha256(canonical).hexdigest() != digest:
+            return dict(UNAVAILABLE)
+        if check_manifest is not None and check_manifest(manifest) is not True:
             return dict(UNAVAILABLE)
         confirmation_id = str(uuid4())
         message = rendered + "\nType APPROVE followed by a space and the displayed digest, or DECLINE.\n"

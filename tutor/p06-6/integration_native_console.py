@@ -10,6 +10,7 @@ from bridge import NativeBridge
 from native_console import review_save
 from native_capture import capture_encounter
 from native_recall import capture_recall
+from native_first_save import first_save
 
 import p03_http as lab
 from p06_3_evidence import uid, proposal, event_id
@@ -327,7 +328,70 @@ def qualify_save_readback():
               and p05.history_hash() == committed_hash)
 
 
+def qualify_first_save():
+    # Start before ChallengeContext creates its usual introduction.
+    from p06_4_consent import setup, enroll, RESOURCE, CLIENT, OPENING, literal, request
+    from p06_3_evidence import call
+    from evidence import Catalog, PIN, ROOT
+    from corpus import Corpus
+    from submission import Submission, DurableIngress
+
+    bearer, owner = lab.token_for("A")
+    installation, session = uid(), uid()
+    catalog = Catalog()
+    assert int(lab.state(owner).split(":")[0]) == 0
+    setup(owner, installation, (session,))
+    enroll(owner, installation)
+    source = literal(catalog.source | {"learner_id": owner, "source_ref_id": uid()})
+    lab.sql("insert into learner_private.source_refs select "
+            f"(jsonb_populate_record(null::learner_private.source_refs,{source})).*;")
+    lab.sql(f"insert into ielts_p065_private.lab_owners values ('{owner}','{installation}')")
+    for _ in range(40):
+        try:
+            if p05.direct(bearer, p05.document("get_my_profile"))[0] == 200:
+                break
+        except OSError:
+            pass
+        time.sleep(.25)
+    else:
+        raise RuntimeError("P05 lab unavailable")
+
+    def read_call(operation, args):
+        code, data = p05.direct(bearer, contract.request_for(operation,args))
+        if code != 200:
+            raise ValueError("read unavailable")
+        return data
+
+    sub = Submission(installation, RESOURCE, CLIENT, bearer, execute)
+    native = NativeBridge(DurableIngress(installation, session, bearer, lambda *args: call("A",*args),
+        catalog, Reader(read_call), Corpus(ROOT,PIN,private_projection=True), resource=RESOURCE,
+        client=CLIENT, request=request, opening_checkpoint=OPENING, submission=sub), session)
+    out = io.StringIO()
+
+    class ScriptedFirst:
+        def readline(self, size):
+            if size == 16:
+                assert catalog.expression in out.getvalue()
+                return "SEEN\n"
+            assert size == 80
+            preview = json.loads(out.getvalue().split("\nType SEEN to acknowledge this synthetic introduction, or DECLINE.\n",1)[1].rsplit("\nType ",1)[0])
+            assert preview["manifest"]["initial_owner_revision"] == 0
+            assert int(lab.state(owner).split(":")[0]) == 0
+            return "APPROVE " + preview["proposal_digest"] + "\n"
+
+    result = first_save(native, Reader(read_call), ScriptedFirst(), out,
+                        catalog=catalog, owner=owner, installation=installation,
+                        resource=RESOURCE, session=session)
+    lab.check("fresh synthetic introduction and opening saved only after exact separate review",
+              result["status"] == "FIRST_SAVE_VERIFIED" and result["revision"] == 2
+              and int(lab.state(owner).split(":")[0]) == 2)
+    lab.check("first-save path refuses non-fresh learner before another capture",
+              first_save(native, Reader(read_call), ScriptedFirst(), out, catalog=catalog, owner=owner,
+                         installation=installation, resource=RESOURCE, session=session)["code"] == "NOT_FRESH_LEARNER")
+
+
 if __name__ == "__main__":
+    qualify_first_save()
     main()
     qualify_recall()
     qualify_manual_save()
