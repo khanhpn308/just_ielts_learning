@@ -76,5 +76,113 @@ class NativeConsoleTests(unittest.TestCase):
         self.assertEqual(self.writer.getvalue(), "")
 
 
+
+class IndependentOperatorReviewTests(unittest.TestCase):
+    """Offline negative controls for the operator review primitive only."""
+
+    def setUp(self):
+        from pathlib import Path
+        import sys
+        from uuid import UUID, uuid5
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "pilot/chatgpt-issuer"))
+        import operator_approval
+        self.operator = operator_approval
+        self.scope = {
+            "owner_id": str(UUID(int=1)), "installation_id": str(UUID(int=2)),
+            "auth_session_id": str(UUID(int=3)), "resource": self.operator.RESOURCE,
+            "client": self.operator.CLIENT, "jwt_expiry": 2000000000,
+        }
+        action_id, approval_id, session = (str(UUID(int=i)) for i in (4, 5, 6))
+        manifest = {
+            "owner_id": self.scope["owner_id"], "installation_id": self.scope["installation_id"],
+            "resource": self.scope["resource"], "session_id": session,
+            "action_id": action_id, "initial_owner_revision": 0, "mode": "manual",
+            "consent_basis": "explicit", "operation": "append_observations", "pending": [],
+        }
+        digest = hashlib.sha256(self.operator.canonical(manifest)).hexdigest()
+        self.body = {
+            "session_id": session, "action": {"id": action_id, "kind": "manual"},
+            "confirmation": {"id": approval_id, "decision": "approved", "proposal_digest": digest},
+            "grant_id": str(uuid5(UUID(approval_id), "p06-4-grant-v1:" + digest)),
+            "opening": None, "manifest": manifest,
+            "expected_activity_revision": 0, "expected_activity_digest": "a" * 64,
+        }
+        self.writer = io.StringIO()
+        self.stored = []
+        self.store = lambda *args: self.stored.append(args)
+
+    def request_digest(self):
+        return self.operator.prepare(self.scope, self.body)[1]
+
+    def review(self, text):
+        return self.operator.review(self.scope, self.body, io.StringIO(text), self.writer, self.store)
+
+    def test_exact_envelope_and_confirmation(self):
+        digest = self.request_digest()
+        self.assertTrue(self.review("APPROVE " + digest + "\n"))
+        self.assertEqual(self.stored, [(self.scope, self.body, 0)])
+        rendered = self.writer.getvalue().split("\nRequest digest: ", 1)[0]
+        self.assertEqual(json.loads(rendered), {"scope": self.scope, "body": self.body})
+
+    def test_negative_operator_responses_never_store(self):
+        digest = self.request_digest()
+        for text in ("DECLINE\n", "", "yes\n", "APPROVE " + "0" * 64 + "\n",
+                     "APPROVE " + digest, "APPROVE " + digest + " extra\n"):
+            with self.subTest(response=text):
+                self.assertFalse(self.review(text))
+                self.assertEqual(self.stored, [])
+
+    def test_manifest_digest_is_not_full_request_digest(self):
+        self.assertFalse(self.review("APPROVE " + self.body["confirmation"]["proposal_digest"] + "\n"))
+        self.assertEqual(self.stored, [])
+
+    def test_scope_change_invalidates_previous_request_digest(self):
+        digest = self.request_digest()
+        self.scope["jwt_expiry"] += 1
+        self.assertNotEqual(self.request_digest(), digest)
+        self.assertFalse(self.review("APPROVE " + digest + "\n"))
+        self.assertEqual(self.stored, [])
+
+    def test_activity_change_invalidates_previous_request_digest(self):
+        digest = self.request_digest()
+        self.body["expected_activity_digest"] = "b" * 64
+        self.assertNotEqual(self.request_digest(), digest)
+        self.assertFalse(self.review("APPROVE " + digest + "\n"))
+        self.assertEqual(self.stored, [])
+
+    def test_changed_manifest_rejected_before_display(self):
+        self.body["manifest"]["initial_owner_revision"] = 1
+        with self.assertRaises(ValueError):
+            self.review("DECLINE\n")
+        self.assertEqual(self.writer.getvalue(), "")
+        self.assertEqual(self.stored, [])
+
+    def test_short_display_and_flush_error_do_not_store(self):
+        class Short:
+            def write(self, text):
+                return len(text) - 1
+        class BrokenFlush(io.StringIO):
+            def flush(self):
+                raise OSError("synthetic display failure")
+        reader = io.StringIO("APPROVE " + self.request_digest() + "\n")
+        self.assertFalse(self.operator.review(self.scope, self.body, reader, Short(), self.store))
+        with self.assertRaises(OSError):
+            self.operator.review(self.scope, self.body, reader, BrokenFlush(), self.store)
+        self.assertEqual(self.stored, [])
+        self.assertEqual(reader.tell(), 0)
+
+    def test_review_freezes_displayed_document(self):
+        original, digest, revision = self.operator.prepare(self.scope, self.body)
+        body = self.body
+        scope = self.scope
+        class ChangingReader:
+            def readline(self, size):
+                body["manifest"]["mode"] = "auto"
+                scope["jwt_expiry"] += 1
+                return "APPROVE " + digest + "\n"
+        self.assertTrue(self.operator.review(self.scope, self.body, ChangingReader(), self.writer, self.store))
+        self.assertEqual(self.stored, [(original["scope"], original["body"], revision)])
+
+
 if __name__ == "__main__":
     unittest.main()
