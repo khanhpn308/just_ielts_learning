@@ -95,7 +95,7 @@ def main():
     doc = json.loads(raw)
     dsn = os.environ["IELTS_OIDC_PG_DSN"]
     params = conninfo_to_dict(dsn)
-    if params.get("user") != ROLE or params.get("sslmode") != "verify-full" or not params.get("sslrootcert") or not params.get("host") or params.get("service") or params.get("options"):
+    if params.get("user") not in (ROLE, ROLE + ".lltwknjrtxqmsosmjuwv") or params.get("sslmode") != "verify-full" or not params.get("sslrootcert") or not params.get("host") or params.get("service") or params.get("options"):
         raise ValueError("restricted TLS connection required")
     with psycopg.connect(dsn, connect_timeout=5, application_name="ielts_cloud_oidc") as conn:
         with conn.cursor() as cur:

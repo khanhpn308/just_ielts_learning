@@ -43,3 +43,5 @@
 !cloud-runtime/oidc-adapter.mjs
 !cloud-runtime/oidc-storage.py
 !cloud-runtime/test-oidc-adapter.mjs
+!cloud-runtime/issuer.mjs
+!cloud-runtime/native-read.mjs

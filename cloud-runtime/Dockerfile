@@ -24,13 +24,17 @@ COPY tutor/p06-6/ /app/tutor/p06-6/
 COPY supabase/p06-1/contract.py /app/supabase/p06-1/
 COPY supabase/p04/lexical.py /app/supabase/p04/
 COPY docs/learner-state/ /app/docs/learner-state/
-COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs cloud-runtime/mcp-read.mjs cloud-runtime/test-mcp-read.mjs cloud-runtime/oidc-adapter.mjs cloud-runtime/oidc-storage.py cloud-runtime/test-oidc-adapter.mjs /app/cloud-runtime/
+COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs cloud-runtime/mcp-read.mjs cloud-runtime/test-mcp-read.mjs cloud-runtime/oidc-adapter.mjs cloud-runtime/oidc-storage.py cloud-runtime/test-oidc-adapter.mjs cloud-runtime/issuer.mjs cloud-runtime/native-read.mjs /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
-RUN useradd --create-home --uid 10001 ielts
+RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
+ && python -c "import urllib.request; urllib.request.urlretrieve(\'https://supabase.com/prod-ca-2021.crt\', \'/app/supabase-root.crt\')" \
+ && openssl x509 -in /app/supabase-root.crt -noout -checkend 0 \
+ && useradd --create-home --uid 10001 ielts
 USER 10001:10001
 RUN python /app/cloud-runtime/verify-runtime.py \
  && cd /app/pilot/chatgpt-issuer && npm run check && node --test test_ui_pilot.mjs
 RUN node --test /app/cloud-runtime/test-server.mjs /app/cloud-runtime/test-mcp-read.mjs /app/cloud-runtime/test-oidc-adapter.mjs
+RUN node --check /app/cloud-runtime/issuer.mjs && node --check /app/cloud-runtime/native-read.mjs
 EXPOSE 10000
 CMD ["node", "/app/cloud-runtime/server.mjs"]

@@ -25,9 +25,13 @@ export function createServer() {
   return server;
 }
 if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
+  if(process.env.IELTS_ENABLE_CLOUD_READ==='1'){
+    try{await import('./issuer.mjs');}catch{console.error('CLOUD_OAUTH_STARTUP_DENIED');process.exitCode=1;}
+  }else{
   const port=Number(process.env.PORT ?? '10000');
   if (!Number.isInteger(port)||port<1||port>65535) throw new Error('INVALID_PORT');
   const server=createServer();
   server.listen(port,'0.0.0.0',()=>console.log('CLOUD_HTTP_LISTENER_READY; MCP_DISABLED'));
   for (const signal of ['SIGTERM','SIGINT']) process.once(signal,()=>server.close(()=>process.exit(0)));
+  }
 }
