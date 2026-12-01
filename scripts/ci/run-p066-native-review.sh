@@ -31,7 +31,7 @@ marker = "python3.12 supabase/tests/p06_5_submission.py "
 if source.count(marker) != 1:
     raise SystemExit("P06.5 runner contract changed")
 changes = [
-    ('-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml)', '-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml -f supabase/p05/compose.yaml)'),
+    ('compose=(docker --context default compose -p "$project" --env-file "$lab/lab.env"\n  -f supabase/p02/compose.yaml -f supabase/p03/compose.yaml)', 'compose=(docker --context default compose -p "$project" --env-file "$lab/lab.env"\n  -f supabase/p02/compose.yaml -f supabase/p03/compose.yaml -f supabase/p05/compose.yaml)'),
     ('"${compose[@]}" up -d rest\n', '''echo "CONTROL_PHASE readback_p05_auth_grants"
 psql_lab -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql >/dev/null
 echo "CONTROL_PHASE readback_p05_enable"
@@ -44,8 +44,9 @@ retrieval=$("${compose[@]}" port retrieval 3000)
     ('export P05_REST_URL="http://$rest"', 'export P05_REST_URL="http://$retrieval"'),
 ]
 for before, after in changes:
-    assert source.count(before) == 1
-    source = source.replace(before, after)
+    if source.count(before) != 1:
+        raise AssertionError('P06.5 runner integration marker changed')
+    source = source.replace(before, after, 1)
 start = source.index(marker)
 end = source.index("\n", start)
 while source[end - 1] == "\\":
