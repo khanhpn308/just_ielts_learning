@@ -35,3 +35,6 @@
 !cloud-runtime/
 !cloud-runtime/Dockerfile
 !cloud-runtime/verify-runtime.py
+
+!cloud-runtime/server.mjs
+!cloud-runtime/test-server.mjs

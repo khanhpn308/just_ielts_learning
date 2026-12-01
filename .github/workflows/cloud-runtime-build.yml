@@ -16,15 +16,14 @@ jobs:
           persist-credentials: false
       - name: Build locked runtime and execute bundled dependency tests
         run: docker build --file cloud-runtime/Dockerfile --tag ielts-cloud-runtime:ci .
-      - name: Verify fail-closed default
+      - name: Verify container HTTP startup and disabled learner endpoint
         shell: bash
         run: |
           set -euo pipefail
-          set +e
-          result=$(docker run --rm --network none ielts-cloud-runtime:ci 2>&1)
-          status=$?
-          set -e
-          test "$status" = 1
-          grep -qx CLOUD_MCP_ENTRYPOINT_NOT_QUALIFIED <<< "$result"
+          id=$(docker run -d --rm -e PORT=10000 -p 127.0.0.1:18080:10000 ielts-cloud-runtime:ci)
+          trap 'docker stop "$id" >/dev/null || true' EXIT
+          curl --fail --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:18080/healthz | python -c 'import json,sys; x=json.load(sys.stdin); assert x["status"]=="ok" and not x["mcp_ready"] and not x["learner_write"]'
+          code=$(curl -sS -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:18080/mcp)
+          test "$code" = 503
       - name: Verify non-root container and dependencies
         run: docker run --rm --network none ielts-cloud-runtime:ci python /app/cloud-runtime/verify-runtime.py

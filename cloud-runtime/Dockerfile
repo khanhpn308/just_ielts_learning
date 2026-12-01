@@ -24,13 +24,13 @@ COPY tutor/p06-6/ /app/tutor/p06-6/
 COPY supabase/p06-1/contract.py /app/supabase/p06-1/
 COPY supabase/p04/lexical.py /app/supabase/p04/
 COPY docs/learner-state/ /app/docs/learner-state/
-COPY cloud-runtime/verify-runtime.py /app/cloud-runtime/
+COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN useradd --create-home --uid 10001 ielts
 USER 10001:10001
 RUN python /app/cloud-runtime/verify-runtime.py \
  && cd /app/pilot/chatgpt-issuer && npm run check && node --test test_ui_pilot.mjs
-# Fail closed: the integrated production HTTP entrypoint must replace this.
-# Never launch the temporary issuer or fabricate a healthy MCP endpoint.
-CMD ["python", "/app/cloud-runtime/verify-runtime.py", "--require-service"]
+RUN node --test /app/cloud-runtime/test-server.mjs
+EXPOSE 10000
+CMD ["node", "/app/cloud-runtime/server.mjs"]
