@@ -25,6 +25,7 @@ check('unknown tool denied',p.call('a','save_learning_events',{}).isError===true
 
 import {progressView,previewView,outcomeView,createReviewController,makeMockLearning,learningResource,learningTools,LEARNING_URI,progressLink} from './learning-ui.mjs';
 import vm from 'node:vm';
+{
 const mock=makeMockLearning();
 const show=(scenario='success')=>mock.call('a','show_mock_learning',{scenario});
 const complete=(p,grant='a')=>mock.call(grant,'complete_mock_learning',p._meta);
@@ -61,5 +62,42 @@ await uncertain.confirm();check('B unknown failure no blind retry',uncertain.sta
 const page=learningResource(LEARNING_URI).contents[0];
 check('B resource linkage and app-only mock mutation',progressLink({name:'get_progress_summary'})._meta.ui.resourceUri===LEARNING_URI&&learningTools[1]._meta.ui.visibility[0]==='app'&&page.mimeType===MIME);
 check('B self-contained browser script parses',!!new vm.Script(page.text.split('<script>')[1].split('</script>')[0]));
+const browserCode=page.text.split('<script>')[1].split('</script>')[0];
+function fakeBrowser(){
+ const nodes=new Map(),messages=[],listeners={};
+ const node=()=>({textContent:'',hidden:true,disabled:true,children:[],handlers:{},append(x){this.children.push(x)},addEventListener(k,f){this.handlers[k]=f}});
+ const get=id=>{if(!nodes.has(id))nodes.set(id,node());return nodes.get(id);};
+ const host={postMessage(m){messages.push(m)}};
+ const context={document:{getElementById:get,createElement:node},window:{parent:host,addEventListener(k,f){listeners[k]=f;}},setTimeout(){},Object,Promise};
+ vm.runInNewContext(browserCode,context);
+ const receive=m=>listeners.message({source:host,origin:'https://example.invalid',data:{jsonrpc:'2.0',...m}});
+ receive({id:1,result:{protocolVersion:'2026-01-26'}});
+ return {get,messages,receive,click:(id,trusted=true)=>get(id).handlers.click({isTrusted:trusted})};
+}
+const browser=fakeBrowser(),fixture2=show();
+browser.receive({method:'ui/notifications/tool-result',params:fixture2});
+check('B DOM renders exact synthetic changes',browser.get('events').children.length===5&&browser.get('source').textContent.includes('GIẢ LẬP')&&!browser.get('approve').disabled);
+browser.click('approve',false);
+check('B DOM ignores untrusted click',browser.messages.filter(x=>x.method==='tools/call').length===0);
+browser.click('cancel');browser.click('approve');
+check('B DOM cancel sends no tool call',browser.get('status').textContent.includes('Đã hủy')&&browser.messages.filter(x=>x.method==='tools/call').length===0);
+const liveBrowser=fakeBrowser(),fixture3=show('retry');
+liveBrowser.receive({method:'ui/notifications/tool-result',params:fixture3});
+liveBrowser.click('approve');liveBrowser.click('approve');
+let sent=liveBrowser.messages.filter(x=>x.method==='tools/call');
+check('B DOM duplicate click sends once',sent.length===1&&liveBrowser.get('approve').disabled);
+liveBrowser.receive({id:sent[0].id,result:complete(fixture3)});
+await Promise.resolve();await Promise.resolve();
+check('B DOM failure offers retry',liveBrowser.get('approve').textContent==='Thử lại'&&!liveBrowser.get('approve').disabled);
+liveBrowser.click('approve');sent=liveBrowser.messages.filter(x=>x.method==='tools/call');
+liveBrowser.receive({id:sent[1].id,result:complete(fixture3)});
+await Promise.resolve();await Promise.resolve();
+check('B DOM simulated receipt never says saved',liveBrowser.get('status').textContent.includes('KHÔNG lưu')&&liveBrowser.get('receipt').textContent.includes('0 thay đổi'));
+const hostedBrowser=fakeBrowser();
+hostedBrowser.receive({method:'ui/notifications/tool-result',params:{structuredContent:{...fixture3.structuredContent.progress,source:'supabase_p05',pilot:true}}});
+check('B DOM hosted read has no save controls',hostedBrowser.get('source').textContent.includes('chỉ đọc')&&hostedBrowser.get('review').hidden===true&&hostedBrowser.messages.filter(x=>x.method==='tools/call').length===0);
+
 let now2=0;const expires=makeMockLearning({now:()=>now2});const expired2=expires.call('a','show_mock_learning',{});now2=120000;
 check('B expired mock rejected',expires.call('a','complete_mock_learning',expired2._meta).isError===true);
+
+}
