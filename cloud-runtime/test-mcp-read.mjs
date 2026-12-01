@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import http from 'node:http';
+import {createReadMcp,createGrantVerifier} from './mcp-read.mjs';
+const origin='https://example.invalid',resource=origin+'/mcp',owner='owner',client='client',grantId='grant';
+const bearer='token_0123456789abc';
+test('exact OAuth grant, audience, subject, scope and revocation',async()=>{
+  const token={isExpired:false,accountId:owner,clientId:client,aud:resource,scopes:new Set(['learner:read']),grantId};
+  const grant={isExpired:false,accountId:owner,clientId:client};
+  let revoked=false;
+  const verify=createGrantVerifier({provider:{AccessToken:{find:async x=>x===bearer?token:null},Grant:{find:async()=>revoked?null:grant}},resource,client,owner});
+  assert.deepEqual(await verify(bearer),{owner,client,grantId,resource});
+  for(const [key,bad] of [['aud','https://foreign.invalid/mcp'],['aud',[resource,'foreign']],['accountId','foreign'],['clientId','foreign'],['scopes',new Set()],['isExpired',true]]){
+    const old=token[key];token[key]=bad;assert.equal(await verify(bearer),null);token[key]=old;
+  }
+  revoked=true;assert.equal(await verify(bearer),null);
+});
+test('MCP read rejects unauthenticated calls, writes, injected owner and revoked grant',async()=>{
+  let active=true,reads=0,revokeDuringRead=false;
+  const auth={owner,client,grantId,resource};
+  const route=createReadMcp({origin,issuer:origin,verify:async x=>x===bearer&&active?auth:null,read:async(a,name)=>{assert.equal(a,auth);reads++;if(revokeDuringRead)active=false;return {status:'OK',operation:name,revision:2,records:[]};}});
+  const server=http.createServer(route);
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  try{
+    const base='http://127.0.0.1:'+server.address().port;
+    const call=(method,params,token=bearer,extra={})=>fetch(base+'/mcp',{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...extra},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})});
+    const metadata=await (await fetch(base+'/.well-known/oauth-protected-resource/mcp')).json();
+    assert.equal(metadata.resource,resource);
+    const unauth=await call('tools/list',{},null);
+    assert.equal(unauth.status,401);assert.match(unauth.headers.get('www-authenticate'),/resource_metadata/);
+    assert.equal((await call('tools/list',{},bearer,{Origin:'https://foreign.invalid'})).status,403);
+    const list=(await (await call('tools/list',{})).json()).result.tools.map(x=>x.name);
+    assert.deepEqual(list,['get_my_profile','get_progress_summary']);
+    for(const params of [{name:'save_progress'},{name:'get_my_profile',arguments:{owner:'foreign'}}])assert.equal((await (await call('tools/call',params)).json()).error.code,-32602);
+    assert.equal(reads,0);
+    assert.equal((await (await call('tools/call',{name:'get_my_profile'})).json()).result.structuredContent.revision,2);
+    revokeDuringRead=true;
+    assert.equal((await call('tools/call',{name:'get_progress_summary'})).status,401);
+    assert.equal(reads,2);
+  }finally{await new Promise(resolve=>server.close(resolve));}
+});

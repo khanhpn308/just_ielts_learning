@@ -1,0 +1,87 @@
+// Protected read-only MCP transport. The OAuth issuer and owner-bound P05
+// reader must be supplied by trusted startup code; never by request arguments.
+const versions = ['2025-03-26','2025-06-18','2025-11-25'];
+const scope = 'learner:read';
+const operations = Object.freeze({
+  get_my_profile:'Read the authenticated learner profile.',
+  get_progress_summary:'Read the authenticated learner progress summary.'
+});
+const tools = Object.entries(operations).map(([name,description])=>({
+  name,description,inputSchema:{type:'object',properties:{},additionalProperties:false},
+  annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false},
+  securitySchemes:[{type:'oauth2',scopes:[scope]}],
+  _meta:{securitySchemes:[{type:'oauth2',scopes:[scope]}]}
+}));
+function send(res,status,value,extra={}) {
+  res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...extra});
+  res.end(JSON.stringify(value));
+}
+function originOf(value) {
+  const u = new URL(value);
+  if (u.protocol!=='https:'||u.origin!==value||u.username||u.password) throw new Error('CLOUD_HTTPS_ORIGIN_REQUIRED');
+  return value;
+}
+function exactResource(aud,resource) {return aud===resource||(Array.isArray(aud)&&aud.length===1&&aud[0]===resource);}
+export function createGrantVerifier({provider,resource,client,owner}) {
+  if(!provider?.AccessToken?.find||!provider?.Grant?.find||typeof client!=='string'||!client||typeof owner!=='string'||!owner) throw new Error('CLOUD_GRANT_CONFIG_REQUIRED');
+  return async bearer=>{
+    if(typeof bearer!=='string'||!/^[A-Za-z0-9_-]{16,512}$/.test(bearer))return null;
+    const token=await provider.AccessToken.find(bearer);
+    if(!token||token.isExpired!==false||token.accountId!==owner||token.clientId!==client||!exactResource(token.aud,resource)||!token.scopes?.has(scope)||typeof token.grantId!=='string'||!token.grantId)return null;
+    const grant=await provider.Grant.find(token.grantId);
+    if(!grant||grant.isExpired!==false||grant.accountId!==owner||grant.clientId!==client)return null;
+    return Object.freeze({owner,client,grantId:token.grantId,resource});
+  };
+}
+export function createReadMcp({origin,issuer,verify,read}) {
+  origin=originOf(origin); issuer=originOf(issuer);
+  if(typeof verify!=='function'||typeof read!=='function')throw new Error('CLOUD_AUTHORIZED_READER_REQUIRED');
+  const resource=origin+'/mcp';
+  const metaPath='/.well-known/oauth-protected-resource/mcp';
+  const challenge='Bearer resource_metadata="'+origin+metaPath+'", scope="'+scope+'"';
+  const unauthorized=res=>send(res,401,{error:'invalid_token'},{'WWW-Authenticate':challenge+', error="invalid_token"',Connection:'close'});
+  return async(req,res)=>{
+    if(req.url===metaPath||req.url==='/.well-known/oauth-protected-resource') {
+      if(req.method!=='GET')return send(res,405,{error:'method_not_allowed'},{Allow:'GET'});
+      return send(res,200,{resource,authorization_servers:[issuer],scopes_supported:[scope],bearer_methods_supported:['header']});
+    }
+    if(req.url!=='/mcp')return send(res,404,{error:'not_found'});
+    if(req.headers.origin&&req.headers.origin!==origin)return send(res,403,{error:'origin_denied'},{Connection:'close'});
+    if(req.method!=='POST')return send(res,405,{error:'method_not_allowed'},{Allow:'POST',Connection:'close'});
+    const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
+    if(!match)return unauthorized(res);
+    let auth;
+    try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
+    if(!auth||auth.resource!==resource)return unauthorized(res);
+    if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(res,415,{error:'json_required'},{Connection:'close'});
+    let msg;
+    try {
+      const chunks=[];let size=0;
+      for await(const chunk of req){size+=chunk.length;if(size>16384)return send(res,413,{error:'request_too_large'},{Connection:'close'});chunks.push(chunk);}
+      msg=JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    }catch{return send(res,400,{jsonrpc:'2.0',id:null,error:{code:-32700,message:'Parse error'}});}
+    if(!msg||typeof msg!=='object'||Array.isArray(msg)||msg.jsonrpc!=='2.0'||typeof msg.method!=='string')return send(res,400,{jsonrpc:'2.0',id:null,error:{code:-32600,message:'Invalid request'}});
+    if(!Object.hasOwn(msg,'id')){
+      if(['notifications/initialized','notifications/cancelled'].includes(msg.method)){res.writeHead(202);return res.end();}
+      return send(res,400,{error:'invalid_notification'});
+    }
+    if(typeof msg.id!=='string'&&!Number.isSafeInteger(msg.id))return send(res,400,{error:'invalid_id'});
+    const reply=result=>send(res,200,{jsonrpc:'2.0',id:msg.id,result});
+    const fail=(code,message)=>send(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
+    if(msg.method==='initialize')return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});
+    if(msg.method==='ping')return reply({});
+    if(msg.method==='tools/list')return reply({tools});
+    if(msg.method!=='tools/call')return fail(-32601,'Method not found');
+    const name=msg.params?.name, args=msg.params?.arguments??{};
+    if(!Object.hasOwn(operations,name)||!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).length)return fail(-32602,'Unknown tool or invalid arguments');
+    try {
+      const result=await read(auth,name);
+      const current=await verify(match[1]);
+      if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return unauthorized(res);
+      if(result?.status!=='OK'||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
+      const encoded=JSON.stringify(result);
+      if(Buffer.byteLength(encoded)>131072)throw new Error('CLOUD_P05_RESULT_TOO_LARGE');
+      return reply({content:[{type:'text',text:encoded}],structuredContent:result});
+    }catch{return reply({isError:true,content:[{type:'text',text:'Authorized learner read unavailable. No progress was retrieved.'}]});}
+  };
+}
