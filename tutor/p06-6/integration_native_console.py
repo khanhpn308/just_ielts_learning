@@ -317,6 +317,33 @@ def qualify_save_readback():
     repeated = resume_save(fresh, reader, reference, manifest, execute=True)
     lab.check("orchestrator exact duplicate returns same verified receipts",
               repeated == verified and attempts == [0] and p05.history_hash() == committed_hash)
+
+    tampered = dict(manifest, initial_owner_revision=manifest["initial_owner_revision"] + 1)
+    denied = resume_save(fresh, reader, reference, tampered, execute=True)
+    lab.check("orchestrator changed manifest cannot select or execute",
+              denied["code"] == "EXACT_REFERENCE_REQUIRED" and attempts == [0])
+
+    class MissingReceipt:
+        def first(self, query):
+            page = reader.first(query)
+            return type(page)(page.query, page.calls, dict(page.data, records=[]))
+
+    unread = resume_save(fresh, MissingReceipt(), reference, manifest, execute=True)
+    lab.check("orchestrator missing receipt never claims save and never reexecutes",
+              unread["status"] == "PENDING" and unread["code"] == "RECEIPT_MISMATCH"
+              and attempts == [0] and p05.history_hash() == committed_hash)
+
+    class StaleReference:
+        def select_registered(self, manifest_id, manifest_digest):
+            return {"status": "CONFLICT", "code": "REVISION_CHANGED", "fully_saved": False}
+
+        def resume_registered(self):
+            raise AssertionError("stale selection must not execute")
+
+    stale = resume_save(StaleReference(), reader, reference, manifest, execute=True)
+    lab.check("orchestrator propagates stale revision for reconciliation without execution",
+              stale["status"] == "CONFLICT" and stale["code"] == "REVISION_CHANGED"
+              and p05.history_hash() == committed_hash)
     restarted = NativeBridge(c.interaction(session), session)
     recovered = restarted.select_registered(reference["manifest_id"], reference["manifest_digest"])
     lab.check("fresh native bridge recovers exact saved manual manifest",
