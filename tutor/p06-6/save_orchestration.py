@@ -134,3 +134,56 @@ def resume_save(native, reader, reference, reviewed_manifest, *, execute=False):
     except Exception:
         # No raw exception strings or credentials; unknown does not mean rollback.
         return _pending("VERIFY_BEFORE_RETRY", safe_ref)
+
+
+def save_from_private_review(native, reader, session, action_id, learner_input, private_output):
+    """Execute an explicitly reviewed save through the existing authorized host.
+
+    Only a trusted host supplies the actual private learner streams and scoped
+    bridge/reader. This is not a model-callable MCP action or a write activation.
+    Preserve the exact reference on incomplete/uncertain outcomes for recovery.
+    """
+    registered = register_save(native, session, action_id, learner_input, private_output)
+    if registered.get("status") != "REGISTERED":
+        return registered
+    reference = registered["reference"]
+    manifest = registered["reviewed_manifest"]
+    result = resume_save(native, reader, reference, manifest, execute=True)
+    if result.get("status") != "SAVE_VERIFIED":
+        # Retain immutable reviewed data privately; retry only exact reference.
+        return {**result, "reference": reference, "reviewed_manifest": manifest}
+    return result
+
+
+def hosted_ui_result(result, reference, reviewed_manifest):
+    """Presentation only, called with authoritative private host results.
+
+    A synthetic local fixture cannot be labeled a hosted save. This function
+    neither authorizes nor executes anything. Never expose it as a tool that
+    accepts a model-supplied receipt or manifest.
+    """
+    pending = {"status": "PENDING", "persisted": False, "code": "SAVE_NOT_VERIFIED"}
+    try:
+        if (reviewed_manifest["resource"] != "urn:ielts:r04:hosted-pilot"
+                or result.get("status") != "SAVE_VERIFIED"
+                or result.get("reference") != reference
+                or digest(reviewed_manifest) != reference["manifest_digest"]):
+            return pending
+        events = _events(reviewed_manifest, reference["session_id"])
+        receipts = result["receipts"]
+        revision = result["revision"]
+        if (not isinstance(receipts, list) or len(receipts) != len(events)
+                or type(revision) is not int
+                or revision < events[-1]["expected_revision"] + 1
+                or any(receipt["event_id"] != event["event_id"]
+                       or receipt["committed_revision"] != event["expected_revision"] + 1
+                       or receipt["policy_version"] != event["policy_version"]
+                       or receipt["status"] != "committed"
+                       for receipt, event in zip(receipts, events, strict=True))):
+            return pending
+        return {"status": "VERIFIED_SAVE", "synthetic": False, "persisted": True,
+                "digest": reference["manifest_digest"], "revision": revision,
+                "receipt": {"verified": True, "manifest_digest": reference["manifest_digest"],
+                            "events": [event["event_id"] for event in events]}}
+    except (KeyError, TypeError, ValueError, AttributeError):
+        return pending

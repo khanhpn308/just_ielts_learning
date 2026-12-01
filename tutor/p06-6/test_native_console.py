@@ -184,5 +184,52 @@ class IndependentOperatorReviewTests(unittest.TestCase):
         self.assertEqual(self.stored, [(original["scope"], original["body"], revision)])
 
 
+class PrivateSaveWorkflowTests(unittest.TestCase):
+    def test_declined_review_does_not_execute(self):
+        from unittest.mock import patch
+        from save_orchestration import save_from_private_review
+        refusal = {"status": "REJECTED", "code": "NATIVE_APPROVAL_NOT_RECEIVED"}
+        with patch("save_orchestration.register_save", return_value=refusal), \
+                patch("save_orchestration.resume_save") as resume:
+            self.assertEqual(save_from_private_review(None, None, "session", "action", None, None), refusal)
+            resume.assert_not_called()
+
+    def test_registered_review_executes_exact_reference_only(self):
+        from unittest.mock import patch
+        from save_orchestration import save_from_private_review
+        ref, manifest = {"manifest_id": "fixture"}, {"required_event_ids": ["fixture"]}
+        registered = {"status": "REGISTERED", "reference": ref, "reviewed_manifest": manifest}
+        with patch("save_orchestration.register_save", return_value=registered), \
+                patch("save_orchestration.resume_save", return_value={"status": "PENDING"}) as resume:
+            result = save_from_private_review("native", "reader", "session", "action", None, None)
+            resume.assert_called_once_with("native", "reader", ref, manifest, execute=True)
+            self.assertEqual(result, {"status": "PENDING", "reference": ref, "reviewed_manifest": manifest})
+
+    def test_presentation_requires_verified_hosted_receipts(self):
+        from uuid import UUID
+        from planning import VERSION, digest
+        from save_orchestration import hosted_ui_result
+        session, event, manifest_id = (str(UUID(int=i)) for i in (1, 2, 3))
+        entry = {"event_id": event, "session_id": session, "expected_revision": 0,
+                 "policy_version": "learning-policy-v1"}
+        manifest = {"version": VERSION, "session_id": session, "mode": "manual",
+                    "consent_basis": "explicit", "resource": "urn:ielts:r04:hosted-pilot",
+                    "initial_owner_revision": 0, "required_event_ids": [event],
+                    "batches": [{"document": {"events": [entry]}}]}
+        ref = {"session_id": session, "manifest_id": manifest_id, "manifest_digest": digest(manifest)}
+        receipt = {"event_id": event, "committed_revision": 1,
+                   "policy_version": "learning-policy-v1", "status": "committed"}
+        result = {"status": "SAVE_VERIFIED", "reference": ref, "receipts": [receipt], "revision": 1}
+        shown = hosted_ui_result(result, ref, manifest)
+        self.assertEqual(shown["status"], "VERIFIED_SAVE")
+        self.assertEqual(shown["receipt"]["events"], [event])
+        for wrong in (dict(result, status="REGISTERED"), dict(result, receipts=[]),
+                      dict(result, revision=0), dict(result, receipts=[dict(receipt, event_id=session)])):
+            self.assertFalse(hosted_ui_result(wrong, ref, manifest)["persisted"])
+        local = dict(manifest, resource="urn:ielts:p06-4:local")
+        local_ref = dict(ref, manifest_digest=digest(local))
+        self.assertFalse(hosted_ui_result(dict(result, reference=local_ref), local_ref, local)["persisted"])
+
+
 if __name__ == "__main__":
     unittest.main()
