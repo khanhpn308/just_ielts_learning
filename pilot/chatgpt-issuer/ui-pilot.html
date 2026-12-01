@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS — kiểm thử giao diện</title><style>
+:root{color-scheme:light dark;font:15px system-ui,sans-serif}
+body{margin:0;padding:16px;color:CanvasText;background:Canvas}
+main{border:1px solid GrayText;border-radius:14px;padding:18px;max-width:620px;margin:auto}
+h2{font-size:19px;margin:0 0 8px}p{line-height:1.5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{border:1px solid GrayText;padding:10px;border-radius:8px}
+strong{display:block;font-size:24px}small{display:block}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;padding:10px 16px;border-radius:9px;border:1px solid GrayText;background:Canvas;color:CanvasText}
+button:first-child{background:#245bd0;color:white;border-color:#245bd0}
+button:disabled{opacity:.55}button:focus-visible{outline:3px solid #8aaafa}
+</style></head><body><main>
+<h2>IELTS Learning Session</h2><small>R04.7A · Dữ liệu giả lập · Không lưu database</small>
+<p id="waiting">Đang kết nối giao diện kiểm thử…</p>
+<section class="stats" aria-label="Kết quả giả lập"><div><strong>5</strong>Từ đã học</div><div><strong>3</strong>Đã ôn tập</div><div><strong>2</strong>Lỗi minh họa</div></section>
+<p>Kiểm thử thao tác xác nhận hoặc từ chối. Không ảnh hưởng đến tiến độ học thật.</p>
+<div class="actions"><button id="approve" disabled>Xác nhận thử nghiệm</button><button id="decline" disabled>Từ chối</button></div>
+<p id="status" role="status" aria-live="polite">Chưa gửi quyết định.</p></main>
+<script>
+'use strict';
+const host=window.parent, status=document.getElementById('status'), waiting=document.getElementById('waiting');
+const approve=document.getElementById('approve'),decline=document.getElementById('decline');
+let initialized=false, pending=null, sent=false, hostOrigin='*';
+function post(message){host.postMessage({jsonrpc:'2.0',...message},hostOrigin);}
+function accept(result){
+ if(sent||result?.structuredContent?.status!=='REVIEW_READY'||result.structuredContent.synthetic!==true
+    ||result.structuredContent.persisted!==false||!(/^[a-f0-9]{64}$/).test(result._meta?.nonce||'')
+    ||!(/^[a-f0-9]{64}$/).test(result._meta?.digest||'')) return;
+ pending={nonce:result._meta.nonce,digest:result._meta.digest};
+ waiting.textContent='Sẵn sàng kiểm thử.';approve.disabled=decline.disabled=false;
+}
+window.addEventListener('message',event=>{
+ if(event.source!==host||event.data?.jsonrpc!=='2.0'||(initialized&&hostOrigin!=='*'&&event.origin!==hostOrigin))return;
+ const m=event.data;
+ if(!initialized&&m.id===1&&m.result?.protocolVersion==='2026-01-26'){
+   initialized=true;if(event.origin&&event.origin!=='null')hostOrigin=event.origin;
+   post({method:'ui/notifications/initialized'});return;
+ }
+ if(!initialized)return;
+ if(m.method==='ui/notifications/tool-result')accept(m.params);
+ if(m.id===2&&sent){
+   const r=m.result?.structuredContent;
+   status.textContent=r?.synthetic===true&&r.persisted===false&&['TEST_APPROVED','TEST_DECLINED'].includes(r.status)
+      ?(r.status==='TEST_APPROVED'?'Đã nhận xác nhận thử nghiệm.':'Đã nhận từ chối thử nghiệm.')+' Không lưu dữ liệu.'
+      :'Không xác minh được kết quả thử nghiệm. Mở lại giao diện.';
+ }
+ if(m.method==='ui/resource-teardown'&&Object.hasOwn(m,'id'))post({id:m.id,result:{}});
+});
+function decide(event,decision){
+ if(!event.isTrusted||!initialized||!pending||sent)return;
+ sent=true;approve.disabled=decline.disabled=true;
+ status.textContent='Đang gửi quyết định thử nghiệm…';
+ post({id:2,method:'tools/call',params:{name:'record_synthetic_decision',arguments:{...pending,decision}}});
+ pending=null;
+ setTimeout(()=>{if(status.textContent.startsWith('Đang gửi'))status.textContent='Chưa nhận được phản hồi. Mở lại giao diện.';},12000);
+}
+approve.addEventListener('click',e=>decide(e,'approve'));decline.addEventListener('click',e=>decide(e,'decline'));
+post({id:1,method:'ui/initialize',params:{appInfo:{name:'IELTS synthetic review',version:'0.1.0'},appCapabilities:{},protocolVersion:'2026-01-26'}});
+</script></body></html>

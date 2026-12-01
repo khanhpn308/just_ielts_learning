@@ -37,6 +37,7 @@ on:
           - p066-codex-readback
           - p066-gemini-readback
           - r04-native-auth
+          - r04-ui-pilot
           - scale
 
 permissions:
@@ -100,6 +101,7 @@ jobs:
               ielts-ci/p066-codex-readback/*) profile=p066-codex-readback ;;
               ielts-ci/p066-gemini-readback/*) profile=p066-gemini-readback ;;
               ielts-ci/r04-native-auth/*) profile=r04-native-auth ;;
+              ielts-ci/r04-ui-pilot/*) profile=r04-ui-pilot ;;
               ielts-ci/scale/*) profile=scale ;;
               *) echo 'Unknown CI tag profile' >&2; exit 2 ;;
             esac
@@ -109,14 +111,14 @@ jobs:
             exit 2
           fi
           case "$profile" in
-            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|p066-gemini-readback|r04-native-auth|scale) ;;
+            quick|p065|regression|history|r3-remaining|r3-resume|r3-controls|r3-mutations|r3-m3-fault|r3-upgrade-provenance|r3-u1-fix|r3-u1-scaffold|r3-u1-release|r3-final-integrity|p066-preflight|p066-bridge|p066-codex-read|p066-codex-retrieval|p066-native-review|p066-codex-readback|p066-gemini-readback|r04-native-auth|r04-ui-pilot|scale) ;;
             *) exit 2 ;;
           esac
           printf 'profile=%s\n' "$profile" >> "$GITHUB_OUTPUT"
           python3.12 -m pip install --disable-pip-version-check -r supabase/p06-1/requirements.txt
           python3.12 -c 'import sys, unicodedata; assert sys.version_info[:2] == (3,12); assert unicodedata.unidata_version == "15.0.0"'
           python3.12 -c 'from jsonschema import FormatChecker; assert {"date", "date-time", "uuid"} <= FormatChecker().checkers.keys(), "Missing required JSON Schema format checkers"'
-          if [[ "$profile" != quick && "$profile" != r3-u1-scaffold && "$profile" != r3-final-integrity && "$profile" != p066-preflight && "$profile" != r04-native-auth ]]; then
+          if [[ "$profile" != quick && "$profile" != r3-u1-scaffold && "$profile" != r3-final-integrity && "$profile" != p066-preflight && "$profile" != r04-native-auth && "$profile" != r04-ui-pilot ]]; then
             docker version
             docker compose version
             [[ "$(docker context inspect default --format '{{.Endpoints.docker.Host}}')" == unix:///var/run/docker.sock ]]

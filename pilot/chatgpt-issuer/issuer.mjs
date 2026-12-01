@@ -3,6 +3,7 @@ import http from 'node:http';
 import { createHash, createHmac, generateKeyPairSync, randomBytes, timingSafeEqual } from 'node:crypto';
 import Provider, { errors } from 'oidc-provider';
 import { openHostedSession, OWNER, OPERATIONS } from './hosted.mjs';
+import { makeUiPilot, tools as uiTools, resources as uiResources, resource as uiResource } from './ui-pilot.mjs';
 
 const HOST = '127.0.0.1';
 const publicOrigin = process.env.IELTS_PILOT_HTTPS_ORIGIN;
@@ -23,6 +24,9 @@ const CLIENT = CHATGPT_CALLBACK ? 'ielts-chatgpt-web-pilot' : 'ielts-local-pilot
 const CALLBACK = CHATGPT_CALLBACK ?? 'http://127.0.0.1:8765/callback';
 const HOSTED = process.env.IELTS_HOSTED_READ === '1';
 if (HOSTED && (!HTTPS || !CHATGPT_CALLBACK)) throw new Error('Hosted pilot requires HTTPS and ChatGPT callback.');
+const UI_PILOT = process.env.IELTS_UI_PILOT === '1';
+if (UI_PILOT && (!HTTPS || !CHATGPT_CALLBACK || HOSTED)) throw new Error('UI pilot requires isolated synthetic HTTPS mode; hosted read forbidden.');
+const uiPilot = UI_PILOT ? makeUiPilot() : null;
 const SUBJECT = HOSTED ? OWNER : 'synthetic-learner';
 const password = process.env.IELTS_PILOT_PASSWORD;
 delete process.env.IELTS_PILOT_PASSWORD;
@@ -219,7 +223,7 @@ async function validToken(req) {
   return at && grant && !at.isExpired && !grant.isExpired && grant.accountId === SUBJECT && grant.clientId === CLIENT &&
     at.accountId === SUBJECT && at.clientId === CLIENT && resourceMatches(at.aud) && at.scopes.has('learner:read') ? at : null;
 }
-const availableTools = HOSTED ? OPERATIONS.map(name=>({...tool,name,title:name==='get_my_profile'?'Read learner profile':'Read learning progress (last 30 days)',description:'Read the authorized synthetic Supabase learner via P05. No arguments; no write access.'})) : [tool];
+const availableTools = UI_PILOT ? uiTools : HOSTED ? OPERATIONS.map(name=>({...tool,name,title:name==='get_my_profile'?'Read learner profile':'Read learning progress (last 30 days)',description:'Read the authorized synthetic Supabase learner via P05. No arguments; no write access.'})) : [tool];
 async function syntheticMcp(req,res) {
   if (req.method !== 'POST') return json(res,405,{error:'method_not_allowed'});
   if (req.headers.origin && req.headers.origin !== ISSUER) return json(res,403,{error:'origin_denied'});
@@ -243,16 +247,22 @@ async function syntheticMcp(req,res) {
   const fail = (code,message) => json(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
   if(msg.method==='initialize') {
     const versions=['2025-03-26','2025-06-18','2025-11-25'];
-    return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'ielts-oauth-pilot',version:'0.1.0'}});
+    return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:UI_PILOT?{tools:{},resources:{}}:{tools:{}},serverInfo:{name:'ielts-oauth-pilot',version:'0.1.0'}});
   }
   if(msg.method==='ping') return reply({});
   if(msg.method==='tools/list') return reply({tools:availableTools});
+  if(UI_PILOT && msg.method==='resources/list') return reply({resources:uiResources});
+  if(UI_PILOT && msg.method==='resources/read'){
+    const value=uiResource(msg.params?.uri);
+    return value?reply(value):fail(-32602,'Unknown resource');
+  }
   if(msg.method==='tools/call'){
     if(!availableTools.some(t=>t.name===msg.params?.name)) return fail(-32602,'Unknown tool');
     const args=msg.params?.arguments ?? {};
-    if(!args || typeof args!=='object' || Array.isArray(args) || Object.keys(args).length) return fail(-32602,'No arguments accepted');
+    if(!args || typeof args!=='object' || Array.isArray(args) || (!UI_PILOT && Object.keys(args).length)) return fail(-32602,'No arguments accepted');
     const authorized = await validToken(req);
     if(!authorized) return reply({isError:true,content:[{type:'text',text:'OAuth authorization required for synthetic pilot.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the synthetic pilot"']}});
+    if (UI_PILOT) return reply(uiPilot.call(authorized.grantId,msg.params.name,args));
     if (hosted) {
       try {
         const result=await hosted.read(authorized.grantId,msg.params.name);
