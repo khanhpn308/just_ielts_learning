@@ -91,6 +91,12 @@ class BridgeTests(unittest.TestCase):
         self.assertEqual(self.native.confirm_save("c", "wrong", approved=True)["status"], "REJECTED")
         self.assertNotIn("confirm", self.fake.calls)
 
+    def test_discarded_preview_cannot_confirm(self):
+        self.native.prepare_save("a")
+        self.native.discard_save_review("digest")
+        self.assertEqual(self.native.confirm_save("c", "digest", approved=True)["status"], "REJECTED")
+        self.assertNotIn("confirm", self.fake.calls)
+
     def test_new_native_turn_invalidates_preview(self):
         self.native.prepare_save("a")
         self.native.action("b", "message")

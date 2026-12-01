@@ -17,15 +17,16 @@ from p06_5_challenge import ChallengeContext
 
 class ScriptedLearner:
     """CI-only learner response, not evidence of real human interaction."""
-    def __init__(self, writer, approve):
+    def __init__(self, writer, approve, mode="session_end"):
         self.writer = writer
         self.approve = approve
+        self.mode = mode
 
     def readline(self, size):
         assert size == 80
         raw, _ = self.writer.getvalue().rsplit("\nType ", 1)
         preview = json.loads(raw)
-        assert preview["manifest"]["mode"] == "session_end"
+        assert preview["manifest"]["mode"] == self.mode
         return "APPROVE " + preview["proposal_digest"] + "\n" if self.approve else "DECLINE\n"
 
 
@@ -143,6 +144,63 @@ def qualify_recall():
                   and lab.sql(f"select count(*) from learner_private.learning_events where session_id='{session}'") == before)
 
 
+def qualify_manual_save():
+    c = ChallengeContext()
+    session = c.sessions[0]
+    bridge = NativeBridge(c.interaction(session), session)
+
+    def state():
+        return lab.sql(f"select count(*) from learner_private.learning_events where session_id='{session}';"
+                       f"select count(*) from ielts_p065_private.manifests where session_id='{session}';"
+                       f"select status from learner_private.study_sessions where session_id='{session}'")
+
+    initial = state()
+    presented = bridge.action(uid(), "present")
+    obs = bridge.action(uid(), "encounter", exercise_id=presented["exercise_id"],
+                        introduction=c.intro_event_id)["observation"]
+    revision = int(lab.state(c.owner).split(":")[0])
+    assert bridge.validate_current(proposal(obs, "ITEM_REENCOUNTERED", {
+        "entry_key": c.catalog.key, "evidence_type": "authored-reencounter"}, revision))["status"] == "VALIDATED"
+    learning_id = event_id(obs["observation_id"])
+    action = uid()
+    bridge.action(action, "message", text="Lưu kết quả buổi học")
+    writer = io.StringIO()
+    assert review_save(bridge, action, ScriptedLearner(writer, False, "manual"), writer)["status"] == "REJECTED"
+    preview = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
+    manifest = preview["manifest"]
+    assert manifest["operation"] == "append_observations" and manifest["required_event_ids"] == [learning_id]
+    assert manifest["consent_basis"] == "explicit" and manifest["close_event_id"] is None
+    lab.check("Vietnamese manual save displays exact evidence without closure or write", state() == initial)
+    lab.check("declined preview cannot later authorize", bridge.confirm_save(uid(), preview["proposal_digest"],
+                                                                             approved=True)["status"] == "REJECTED"
+              and state() == initial)
+
+    stale = bridge.prepare_save(action)
+    changed = uid()
+    bridge.action(changed, "message", text="Kết thúc buổi học")
+    replacement = bridge.prepare_save(changed)
+    assert stale["proposal_digest"] != replacement["proposal_digest"]
+    lab.check("replaced manifest rejects old digest without registration",
+              bridge.confirm_save(uid(), stale["proposal_digest"], approved=True)["status"] == "REJECTED"
+              and state() == initial)
+
+    action = uid()
+    bridge.action(action, "message", text="Lưu kết quả buổi học")
+    writer = io.StringIO()
+    granted = review_save(bridge, action, ScriptedLearner(writer, True, "manual"), writer)
+    assert granted["status"] == "REGISTERED"
+    accepted = json.loads(writer.getvalue().rsplit("\nType ", 1)[0])
+    registered = state()
+    lab.check("manual approval registers only, no learning event yet",
+              registered != initial
+              and lab.sql(f"select count(*) from learner_private.learning_events where event_id='{learning_id}'") == "0")
+    lab.check("repeated approval does not register another manifest",
+              bridge.confirm_save(uid(), accepted["proposal_digest"], approved=True)["status"] == "REJECTED"
+              and state() == registered)
+    # Execution deliberately excluded from this manual-save gate.
+
+
 if __name__ == "__main__":
     main()
     qualify_recall()
+    qualify_manual_save()

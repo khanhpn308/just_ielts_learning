@@ -81,6 +81,12 @@ class NativeBridge:
                 self._preview = ("save", result["proposal_digest"])
             return result
 
+    def discard_save_review(self, displayed_digest):
+        """Invalidate a matching local review without issuing authority or execution."""
+        with self._lock:
+            if self._preview == ("save", displayed_digest):
+                self._preview = None
+
     def confirm_save(self, confirmation_id, displayed_digest, *, approved):
         with self._lock:
             expected, self._preview = self._preview, None
