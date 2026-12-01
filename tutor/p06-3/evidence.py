@@ -13,6 +13,10 @@ ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs/learner-state"
 PIN = "6d94fba4447b42eda8d2b9a782525a875258db16"
 POLICY = "learning-policy-v1"
+ERROR_POLICY = "p03-synthetic-v1"
+ERROR_SIGNATURE_VERSION = "p03-synthetic-category-v1"
+ERROR_SCOPE = "OBJECTIVE_ERROR_OBSERVED"
+ERROR_QUESTION_TYPE = "contextual_cloze"
 ITEM = "VOC-AUTH-EDU-001"
 TRACK = "EVU-ADV"
 UNIT = "EVU-ADV-U001"
@@ -161,12 +165,28 @@ class Catalog:
         raise Rejected("SEMANTIC_VALIDATION_UNAVAILABLE", "PENDING")
 
 
+def error_payload(observation_id, group_id, category):
+    """Explicit synthetic group selection; no automatic grouping or cause inference."""
+    if not isinstance(group_id, str) or str(UUID(group_id)) != group_id:
+        raise ValueError("ERROR_GROUP_REQUIRED")
+    if not isinstance(category, str) or not category or ":" in category:
+        raise ValueError("ERROR_CATEGORY_REQUIRED")
+    return {
+        "error_id": event_id(observation_id), "group_id": group_id,
+        "error_signature": ":".join(("vocabulary", category, ERROR_QUESTION_TYPE)),
+        "signature_version": ERROR_SIGNATURE_VERSION, "skill": "vocabulary",
+        "category": category, "question_type": ERROR_QUESTION_TYPE,
+        "observed_evidence": EVIDENCE_NOTE,
+    }
+
+
 def exact_record(catalog, captured, proposal, introduction):
     check_shape("proposal", proposal)
     obs, event = captured["observation"], proposal["event"]
     expected = event_id(obs["observation_id"])
     common = ("session_id", "source", "observed_at", "local_date", "timezone", "utc_offset_seconds")
-    if (event.get("event_id") != expected or event["policy_version"] != POLICY
+    error_only = event["event_type"] == "ERROR_OBSERVED" and event["policy_version"] == ERROR_POLICY
+    if (event.get("event_id") != expected or (event["policy_version"] != POLICY and not error_only)
             or any(event.get(key) != obs[key] for key in common)
             or event.keys() & {"import_id", "correction_of_event_id"}):
         raise Rejected("EVIDENCE_BINDING_MISMATCH")
@@ -187,6 +207,23 @@ def exact_record(catalog, captured, proposal, introduction):
             raise Rejected("EVIDENCE_BINDING_MISMATCH")
         # P01 has no unknown exposure value. Keep the actual attempt outside committed metrics.
         raise Rejected("EXPOSURE_UNRESOLVED", "PENDING")
+    if error_only:
+        if (obs["action"] != "submit" or obs["activity_ref"] != ACTIVITY
+                or obs["source"] != catalog.source or obs["mode"] not in {"independent", "assisted"}
+                or not actual or introduction is None):
+            raise Rejected("EVIDENCE_BINDING_MISMATCH")
+        try:
+            exact = error_payload(obs["observation_id"], payload["group_id"], payload["category"])
+        except (KeyError, TypeError, ValueError):
+            raise Rejected("INVALID_PROPOSAL") from None
+        if payload != exact:
+            raise Rejected("EVIDENCE_BINDING_MISMATCH")
+        if catalog.objective_outcome(actual, obs["mode"]) != ("failed", True):
+            raise Rejected("SEMANTIC_VALIDATION_UNAVAILABLE", "PENDING")
+        record = {"version": "p06-3-evidence-v1", "scope": ERROR_SCOPE, "observation": obs,
+                  "event": event, "introduction_event_id": introduction, "eligible": False}
+        check_shape("validated", record)
+        return record
     if kind == "ERROR_OBSERVED" and actual and obs["mode"] in {"independent", "assisted"}:
         if payload["skill"] != "vocabulary" or payload.get("original_answer", actual) != actual:
             raise Rejected("EVIDENCE_BINDING_MISMATCH")

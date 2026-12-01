@@ -106,7 +106,7 @@ def prepare(scope, session, snapshot, mode, action, opening=None, pending=(), *,
         events.append(event)
         evidence.append({"event_id": event["event_id"], **reference})
         summary = {"event_id": event["event_id"], "event_type": event["event_type"], "observed_at": event["observed_at"]}
-        summary.update({key: event["payload"][key] for key in ("entry_key", "outcome") if key in event["payload"]})
+        summary.update({key: event["payload"][key] for key in ("entry_key", "outcome", "error_id", "group_id", "skill", "category") if key in event["payload"]})
         report["proposed"].append(summary)
 
     if not checkpoint:
@@ -129,7 +129,10 @@ def prepare(scope, session, snapshot, mode, action, opening=None, pending=(), *,
             report["already_committed"].append(event_id)
             continue
         dependency = row["introduction"]
-        if (event["event_type"] not in LEXICAL or event["policy_version"] != POLICY
+        lexical = event["event_type"] in LEXICAL and event["policy_version"] == POLICY
+        synthetic_error = (event["event_type"] == "ERROR_OBSERVED" and event["policy_version"] == SYNTHETIC
+                           and lifecycle_policy == SYNTHETIC and mode in {"manual", "pause_save", "session_end"})
+        if (not (lexical or synthetic_error)
                 or event["session_id"] != session or not event_bound(event)):
             reason = "MANDATORY_EVENT_UNSUPPORTED"
         elif checkpoint and checkpoint["status"] != "active":

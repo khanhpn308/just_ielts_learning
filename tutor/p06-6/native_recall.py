@@ -7,11 +7,12 @@ introduction and owner revision. No hosted enablement or save authorization.
 import json
 from uuid import uuid4
 
-from evidence import EVIDENCE_NOTE, POLICY, event_id, Rejected
+from evidence import EVIDENCE_NOTE, POLICY, ERROR_POLICY, ERROR_SCOPE, error_payload, event_id, Rejected
 from native_capture import PENDING, _uuid
 
 
-def capture_recall(native, reader, writer, *, catalog, introduction, revision, hinted=False):
+def capture_recall(native, reader, writer, *, catalog, introduction, revision, hinted=False,
+                   synthetic_error_group=None, synthetic_error_category=None):
     """Show an engine-qualified cue, obtain one response, validate exact evidence.
 
     The engine enforces same-interaction exposure and validates the answer
@@ -21,6 +22,10 @@ def capture_recall(native, reader, writer, *, catalog, introduction, revision, h
     explicit reconciliation. No silent leave, retry, save or grading fallback.
     """
     if not _uuid(introduction) or type(revision) is not int or revision < 0 or type(hinted) is not bool:
+        return dict(PENDING)
+    error_only = synthetic_error_group is not None or synthetic_error_category is not None
+    if error_only and (not _uuid(synthetic_error_group) or not isinstance(synthetic_error_category, str)
+                       or not synthetic_error_category or ":" in synthetic_error_category):
         return dict(PENDING)
     kind = "hinted_recall" if hinted else "begin_recall"
     mode = "assisted" if hinted else "independent"
@@ -59,7 +64,7 @@ def capture_recall(native, reader, writer, *, catalog, introduction, revision, h
                 or obs.get("mode") != mode or obs.get("source") != catalog.source):
             return dict(PENDING)
         # Only now may the existing private catalog consult its pinned answer.
-        outcome, _ = catalog.objective_outcome(response, mode)
+        outcome, mismatch = catalog.objective_outcome(response, mode)
         if outcome not in ({"assisted", "failed"} if hinted else {"recalled", "failed"}):
             return dict(PENDING)
         event = {
@@ -71,12 +76,19 @@ def capture_recall(native, reader, writer, *, catalog, introduction, revision, h
                         "outcome": outcome, "assistance": "hint" if hinted else "none",
                         "new_context": False, "evidence": EVIDENCE_NOTE},
         }
+        if error_only:
+            # A separate synthetic error-recording exercise; do not replace a
+            # normally configured recall or invent a second observation ID.
+            if outcome != "failed" or mismatch is not True:
+                return dict(PENDING)
+            event.update(event_type="ERROR_OBSERVED", policy_version=ERROR_POLICY,
+                         payload=error_payload(action, synthetic_error_group, synthetic_error_category))
         result = native.validate_current({"version": "p06-3-assessment-proposal-v1", "event": event})
         if not isinstance(result, dict) or result.get("status") not in {"VALIDATED", "ALREADY_VALIDATED"}:
             return dict(PENDING)
         att = result.get("attestation")
         if (result.get("write_authorized") is not False or not isinstance(att, dict)
-                or att.get("scope") != "OBJECTIVE_EXACT_FORM"
+                or att.get("scope") != (ERROR_SCOPE if error_only else "OBJECTIVE_EXACT_FORM")
                 or att.get("observation_id") != action or att.get("event_id") != event["event_id"]):
             return dict(PENDING)
         return {"status": "VALIDATED", "outcome": outcome, "exercise_id": exercise,
