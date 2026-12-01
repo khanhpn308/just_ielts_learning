@@ -484,9 +484,97 @@ def qualify_first_save():
               and lab.state(owner)=="0:0:0")
     # Keep this disposable test fixture out of the legacy replay inventory.
     lab.sql(f"delete from ielts_r04_approval.approvals where approval_id='{approval_id}'")
-    # Existing legacy/local behavior remains under the original local resource.
-    lab.sql(f"update ielts_p064_private.enrollments set resource='{RESOURCE}',client='{CLIENT}' "
-            f"where learner_id='{owner}' and installation_id='{installation}'")
+    # Release the already-tested approval gate ONLY in the disposable lab.
+    # Cloud snapshot-only candidate is not changed.
+    print("CONTROL_PHASE trusted_consent_e2e", flush=True)
+    result = subprocess.run(command, input=Path(
+        "pilot/chatgpt-issuer/r04-trusted-consent-e2e-lab.sql").read_text(),
+        text=True, capture_output=True, timeout=30, check=False)
+    if result.returncode:
+        raise RuntimeError("R04_TRUSTED_CONSENT_E2E_RELEASE_FAILED")
+    sys.path.insert(0, str(Path("pilot/chatgpt-issuer").resolve()))
+    from operator_approval import review as operator_review, prepare as operator_prepare
+    from native_first_save import exact_first_manifest
+    from planning import digest as manifest_digest
+    reviewed = {}
+    approval_rows = []
+
+    def stored(scope, body, revision):
+        # Only this independent disposable operator fixture writes approvals.
+        assert scope == hosted_scope and revision == 0
+        assert body["manifest"] == reviewed["manifest"]
+        assert body["confirmation"]["proposal_digest"] == reviewed["proposal_digest"]
+        confirmation = body["confirmation"]["id"]
+        grant = body["grant_id"]
+        lab.sql("insert into ielts_r04_approval.approvals "
+                "(approval_id,grant_id,scope,request_body,approved_revision,expires_at) values ("
+                + f"'{confirmation}','{grant}',{literal(scope)},{literal(body)},{revision},clock_timestamp()+interval '2 minutes')")
+        approval_rows.append(confirmation)
+
+    def consent_e2e(scope, operation, body):
+        if operation != "authorize":
+            return execute(scope,operation,body)
+        assert scope == hosted_scope and body["manifest"] == reviewed["manifest"]
+        assert manifest_digest(body["manifest"]) == reviewed["proposal_digest"]
+        assert lab.state(owner) == "0:0:0"
+        # Same fully valid request from runtime, no independently approved row.
+        lab.check("valid but forged confirmation cannot authorize",
+                  execute(scope,operation,body)=={"status":"DENIED"}
+                  and lab.sql("select count(*) from ielts_p064_private.grants")=="0")
+        operator_out = io.StringIO()
+        class OperatorDecision:
+            def __init__(self, approve):
+                self.approve = approve
+            def readline(self, size):
+                assert size == 80
+                rendered = operator_out.getvalue()
+                envelope = json.loads(rendered.split("\\nRequest digest: ",1)[0])
+                assert envelope == {"scope":scope,"body":body}
+                _, request_digest, revision = operator_prepare(scope,body)
+                assert revision == 0 and body["manifest"] == reviewed["manifest"]
+                return "APPROVE "+request_digest+"\\n" if self.approve else "DECLINE\\n"
+        # Two separate operator interactions; no approval on decline.
+        lab.check("independent operator decline stores no approval",
+                  operator_review(scope,body,OperatorDecision(False),operator_out,stored) is False
+                  and not approval_rows)
+        operator_out = io.StringIO()
+        lab.check("independent exact full-request review stores one approval",
+                  operator_review(scope,body,OperatorDecision(True),operator_out,stored) is True
+                  and len(approval_rows)==1)
+        nested = {k:v for k,v in body.items() if k not in ("expected_activity_revision","expected_activity_digest")}
+        lab.check("direct P064 issue cannot consume an independent approval",
+                  request(scope,"issue",nested)=={"status":"DENIED"})
+        tampered = body | {"manifest":body["manifest"] | {"mode":"auto"}}
+        lab.check("substituted manifest rejected before grant registration",
+                  execute(scope,operation,tampered)=={"status":"DENIED"}
+                  and lab.sql("select count(*) from ielts_p064_private.grants")=="0")
+        # Force registration failure AFTER claim/issue; verify transaction
+        # rollback on a fully valid approval/manifest (not just helper rollback).
+        lab.sql("""create function ielts_p065_private.r04_registration_fault() returns trigger language plpgsql as $
+          begin raise exception 'synthetic registration fault' using errcode='23514'; end $;
+          create trigger r04_registration_fault before insert on ielts_p065_private.manifests
+          for each row execute function ielts_p065_private.r04_registration_fault();""")
+        try:
+            failed = execute(scope,operation,body)
+            lab.check("registration failure rolls back claim and grant",
+                      failed.get("status") != "REGISTERED"
+                      and lab.sql("select count(*) from ielts_p064_private.grants")=="0"
+                      and lab.sql("select count(*) from ielts_p065_private.manifests")=="0"
+                      and lab.sql(f"select consumed_xid is null from ielts_r04_approval.approvals where approval_id='{approval_rows[0]}'")=="t"
+                      and lab.state(owner)=="0:0:0")
+        finally:
+            lab.sql("drop trigger r04_registration_fault on ielts_p065_private.manifests;"
+                    "drop function ielts_p065_private.r04_registration_fault();")
+        result = execute(scope,operation,body)
+        lab.check("exact independent approval registers without committing events",
+                  result.get("status")=="REGISTERED"
+                  and lab.sql(f"select consumed_xid is not null from ielts_r04_approval.approvals where approval_id='{approval_rows[0]}'")=="t"
+                  and lab.state(owner)=="0:0:0")
+        lab.check("exact authorization retry is idempotent",
+                  execute(scope,operation,body).get("status")=="REGISTERED"
+                  and lab.sql("select count(*) from ielts_p064_private.grants")=="1"
+                  and lab.sql("select count(*) from ielts_p065_private.manifests")=="1")
+        return result
     for _ in range(40):
         try:
             if p05.direct(bearer, p05.document("get_my_profile"))[0] == 200:
@@ -503,11 +591,13 @@ def qualify_first_save():
             raise ValueError("read unavailable")
         return data
 
-    sub = Submission(installation, RESOURCE, CLIENT, bearer, execute)
-    native = NativeBridge(DurableIngress(installation, session, bearer, lambda *args: call("A",*args),
-        catalog, Reader(read_call), Corpus(ROOT,PIN,private_projection=True), resource=RESOURCE,
-        client=CLIENT, request=request, opening_checkpoint=OPENING, submission=sub,
-        lifecycle_policy=HOSTED_LIFECYCLE), session)
+    def build_native(resource, client, transport):
+        sub = Submission(installation, resource, client, bearer, transport)
+        return NativeBridge(DurableIngress(installation, session, bearer, lambda *args: call("A",*args),
+            catalog, Reader(read_call), Corpus(ROOT,PIN,private_projection=True), resource=resource,
+            client=client, request=request, opening_checkpoint=OPENING, submission=sub,
+            lifecycle_policy=HOSTED_LIFECYCLE), session)
+    native = build_native(hosted_resource, hosted_client, consent_e2e)
     out = io.StringIO()
 
     class ScriptedFirst:
@@ -519,20 +609,30 @@ def qualify_first_save():
             preview = json.loads(out.getvalue().split("\nType SEEN to acknowledge this synthetic introduction, or DECLINE.\n",1)[1].rsplit("\nType ",1)[0])
             assert preview["manifest"]["initial_owner_revision"] == 0
             assert int(lab.state(owner).split(":")[0]) == 0
+            reviewed.update(preview)
             return "APPROVE " + preview["proposal_digest"] + "\n"
 
     result = first_save(native, Reader(read_call), ScriptedFirst(), out,
                         catalog=catalog, owner=owner, installation=installation,
-                        resource=RESOURCE, session=session, lifecycle_policy=HOSTED_LIFECYCLE)
+                        resource=hosted_resource, session=session, lifecycle_policy=HOSTED_LIFECYCLE)
     lab.check("fresh synthetic introduction and opening saved only after exact separate review",
               result["status"] == "FIRST_SAVE_VERIFIED" and result["revision"] == 2
               and int(lab.state(owner).split(":")[0]) == 2)
     lab.check("first-save path refuses non-fresh learner before another capture",
               first_save(native, Reader(read_call), ScriptedFirst(), out, catalog=catalog, owner=owner,
-                         installation=installation, resource=RESOURCE, session=session, lifecycle_policy=HOSTED_LIFECYCLE)["code"] == "NOT_FRESH_LEARNER")
+                         installation=installation, resource=hosted_resource, session=session, lifecycle_policy=HOSTED_LIFECYCLE)["code"] == "NOT_FRESH_LEARNER")
     lab.check("opening uses hosted lifecycle policy and introduction retains SRS policy",
               lab.sql(f"select string_agg(policy_version,',' order by commit_sequence) from learner_private.learning_events where learner_id='{owner}'")
               == HOSTED_LIFECYCLE + ",learning-policy-v1")
+    lab.check("trusted consent end-to-end verified both exact P05 receipts",
+              result.get("status")=="FIRST_SAVE_VERIFIED"
+              and lab.sql(f"select count(*) from learner_private.learning_events where learner_id='{owner}'")== "2")
+    # Transition tests are existing local policy tests, not permission to
+    # approve pause/close with the pilot's manual-only authority.
+    lab.sql(f"update ielts_p064_private.enrollments set resource='{RESOURCE}',client='{CLIENT}' "
+            f"where learner_id='{owner}' and installation_id='{installation}'")
+    native = build_native(RESOURCE, CLIENT, execute)
+    assert native.action(uid(),"open").get("status")=="OBSERVED"
     print("CONTROL_PHASE lifecycle_transitions", flush=True)
     for message, mode, state, kind in (("Pause the session and save progress","pause_save","paused","SESSION_PAUSED"),
                                        ("Kết thúc buổi học","session_end","closed","SESSION_CLOSED")):
