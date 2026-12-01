@@ -81,3 +81,20 @@ Reuse existing P06.5 Submission and NativeBridge, and P05/P06.2 Reader and routi
 
 ### R04.6 CI runner correction
 Run 46556240218 on 77b8270fdc516fdd1e63d3391fd9c110e5a44806 failed before lab_start (mount_permissions_ok was the last marker); all 40 unit cases passed. Root cause identified by inspecting the exact runner inputs: the unqualified Compose suffix occurs twice, in compose and upgrade_compose, violating the unique marker assertion. Anchor the replacement to the full main compose declaration; preserve the upgrade Compose declaration. All three integration markers verified unique against the exact P06.5 runner source. No runtime result from the failed run; rerun the complete profile. No Cloud changes.
+
+### R04.6 acceptance (2026-12-01 ICT)
+CI 46556892486, exact commit 1fe6cdd5e8df8833a33721187f45c92012de5283, job 142334124843: all five suites exit 0; 8 capture, 10 recall, 15 bridge, 7 review unit cases and 43 runtime PASS markers (83 checks), profile_result PASS. Local synthetic only. R04.3C.5 remains BLOCKED independently.
+
+## R04.7 — hosted E2E readiness and stop conditions (2026-12-01 ICT)
+
+| Gate | Evidence required | Current status |
+| --- | --- | --- |
+| H1 restricted runtime | Authorized provisioning, effective catalog ACL, actual distinct login and dual TLS, negative access tests | BLOCKED_MISSING_ROLE at last live catalog audit; no new provisioning attempted |
+| H2 enrolled hosted engine | Exact synthetic owner and installation/session context, scoped native JWT, positive/negative authority tests, separately reviewed hosted write activation | BLOCKED; native_bootstrap remains explicitly read-only |
+| H3 actual learner interaction | Actual trusted response capture and exact private manifest approval, no model-only consent, stale/replay denial | NOT QUALIFIED; console reference only |
+| H4 real ChatGPT data plane | Actual authenticated Project plugin discovery and invocations, nonempty synthetic progress, exact receipt and New Chat resume, scoped denial | NOT QUALIFIED; R03 V2 read-only two-tool pilot and expired OAuth |
+| H5 release | Long-lived authorized identity, revocation/refresh, migration history reconciliation, independent acceptance, portable installation | NOT QUALIFIED |
+
+OpenAI's current plugin reference documents MCP Apps UI resources, app-only tool visibility and UI-only result metadata (https://developers.openai.com/plugins/reference). These are candidate presentation and routing capabilities, not a server-verifiable human-presence guarantee. Tool annotations do not replace server-side authorization (https://developers.openai.com/plugins/plan/tools). Before selecting a ChatGPT-native channel, qualify these capabilities with an isolated synthetic UI and verify model access denial and server-side authorization independently. If native channel cannot be qualified, a separately authenticated operator-mediated UI can demonstrate hosted persistence but must not be labeled native ChatGPT capture or approval. No new privilege or write tool based solely on model-provided answers, metadata, or consent flags.
+
+R03 V2 reconnect is not needed for development. Do not reconnect until an actual client gate requires it. Runtime login provisioning requires an authorized database administration process; do not use privileged credentials as a runtime substitute or bypass the missing gate. A prior automated provisioning attempt was blocked by the execution environment, not by a demonstrated Supabase rejection. No change to Cloud, permission, credential, plugin, or main branch in this checkpoint. This is a readiness record, not a live R04.7 PASS.
