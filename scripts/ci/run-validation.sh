@@ -205,6 +205,7 @@ case "$profile" in
     PYTHONPATH=tutor/p06-6:tutor/p06-5:tutor/p06-4:tutor/p06-3:tutor/p06-2:supabase/p04:supabase/p06-1:supabase/p02 \
       run_test r04-native-bootstrap-unit python3.12 pilot/chatgpt-issuer/test_native_bootstrap.py
     run_test r04-native-readback-unit python3.12 pilot/chatgpt-issuer/test_native_readback.py
+    run_test r04-native-readback-probe-unit python3.12 pilot/chatgpt-issuer/test_native_readback_probe.py
     ;;
   scale)
     run_test p05-scale bash supabase/tests/run-p05.sh --scale
