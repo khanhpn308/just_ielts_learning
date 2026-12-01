@@ -26,8 +26,19 @@ test('MCP read rejects unauthenticated calls, writes, injected owner and revoked
     const call=(method,params,token=bearer,extra={})=>fetch(base+'/mcp',{method:'POST',headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{}),...extra},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})});
     const metadata=await (await fetch(base+'/.well-known/oauth-protected-resource/mcp')).json();
     assert.equal(metadata.resource,resource);
+    const initial=await (await call('initialize',{},null)).json();
+    assert.deepEqual(initial.result.capabilities,{tools:{}});
     const unauth=await call('tools/list',{},null);
-    assert.equal(unauth.status,401);assert.match(unauth.headers.get('www-authenticate'),/resource_metadata/);
+    assert.equal(unauth.status,200);
+    const discovered=(await unauth.json()).result.tools;
+    assert.deepEqual(discovered.map(x=>x.name),['get_my_profile','get_progress_summary']);
+    for(const tool of discovered)assert.deepEqual(tool.securitySchemes,[{type:'oauth2',scopes:['learner:read']}]);
+    for(const token of [null,'invalid_token_0123456789']){
+      const denied=(await (await call('tools/call',{name:'get_my_profile'},token)).json()).result;
+      assert.equal(denied.isError,true);
+      assert.match(denied._meta['mcp/www_authenticate'][0],/resource_metadata/);
+      assert.ok(!denied.structuredContent);
+    }
     assert.equal((await call('tools/list',{},bearer,{Origin:'https://foreign.invalid'})).status,403);
     const list=(await (await call('tools/list',{})).json()).result.tools.map(x=>x.name);
     assert.deepEqual(list,['get_my_profile','get_progress_summary']);
@@ -35,7 +46,8 @@ test('MCP read rejects unauthenticated calls, writes, injected owner and revoked
     assert.equal(reads,0);
     assert.equal((await (await call('tools/call',{name:'get_my_profile'})).json()).result.structuredContent.revision,2);
     revokeDuringRead=true;
-    assert.equal((await call('tools/call',{name:'get_progress_summary'})).status,401);
+    const revoked=(await (await call('tools/call',{name:'get_progress_summary'})).json()).result;
+    assert.equal(revoked.isError,true);assert.ok(revoked._meta['mcp/www_authenticate']);assert.ok(!revoked.structuredContent);
     assert.equal(reads,2);
   }finally{await new Promise(resolve=>server.close(resolve));}
 });

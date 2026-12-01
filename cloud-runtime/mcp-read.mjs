@@ -39,7 +39,6 @@ export function createReadMcp({origin,issuer,verify,read}) {
   const resource=origin+'/mcp';
   const metaPath='/.well-known/oauth-protected-resource/mcp';
   const challenge='Bearer resource_metadata="'+origin+metaPath+'", scope="'+scope+'"';
-  const unauthorized=res=>send(res,401,{error:'invalid_token'},{'WWW-Authenticate':challenge+', error="invalid_token"',Connection:'close'});
   return async(req,res)=>{
     if(req.url===metaPath||req.url==='/.well-known/oauth-protected-resource') {
       if(req.method!=='GET')return send(res,405,{error:'method_not_allowed'},{Allow:'GET'});
@@ -48,11 +47,6 @@ export function createReadMcp({origin,issuer,verify,read}) {
     if(req.url!=='/mcp')return send(res,404,{error:'not_found'});
     if(req.headers.origin&&req.headers.origin!==origin)return send(res,403,{error:'origin_denied'},{Connection:'close'});
     if(req.method!=='POST')return send(res,405,{error:'method_not_allowed'},{Allow:'POST',Connection:'close'});
-    const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
-    if(!match)return unauthorized(res);
-    let auth;
-    try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
-    if(!auth||auth.resource!==resource)return unauthorized(res);
     if(!/^application\/json(?:;|$)/i.test(req.headers['content-type']||''))return send(res,415,{error:'json_required'},{Connection:'close'});
     let msg;
     try {
@@ -68,19 +62,27 @@ export function createReadMcp({origin,issuer,verify,read}) {
     if(typeof msg.id!=='string'&&!Number.isSafeInteger(msg.id))return send(res,400,{error:'invalid_id'});
     const reply=result=>send(res,200,{jsonrpc:'2.0',id:msg.id,result});
     const fail=(code,message)=>send(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
-    if(msg.method==='initialize')return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});
+    if(msg.method==='initialize'){console.log('CLOUD_MCP_INITIALIZE');return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});}
     if(msg.method==='ping')return reply({});
-    if(msg.method==='tools/list')return reply({tools});
+    if(msg.method==='tools/list'){console.log('CLOUD_MCP_TOOLS_LIST');return reply({tools});}
     if(msg.method!=='tools/call')return fail(-32601,'Method not found');
     const name=msg.params?.name, args=msg.params?.arguments??{};
     if(!Object.hasOwn(operations,name)||!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).length)return fail(-32602,'Unknown tool or invalid arguments');
+    // Discovery is static and public; tool execution always verifies OAuth.
+    const authError=()=>reply({isError:true,content:[{type:'text',text:'Sign in again to read the pilot learner data.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the IELTS pilot to read progress"']}});
+    const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
+    if(!match){console.log('CLOUD_MCP_CALL_AUTH_REQUIRED');return authError();}
+    let auth;
+    try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
+    if(!auth||auth.resource!==resource){console.log('CLOUD_MCP_CALL_AUTH_DENIED');return authError();}
     try {
       const result=await read(auth,name);
       const current=await verify(match[1]);
-      if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return unauthorized(res);
+      if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return authError();
       if(result?.status!=='OK'||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
       const encoded=JSON.stringify(result);
       if(Buffer.byteLength(encoded)>131072)throw new Error('CLOUD_P05_RESULT_TOO_LARGE');
+      console.log('CLOUD_MCP_READ_OK '+name);
       return reply({content:[{type:'text',text:encoded}],structuredContent:result});
     }catch{return reply({isError:true,content:[{type:'text',text:'Authorized learner read unavailable. No progress was retrieved.'}]});}
   };
