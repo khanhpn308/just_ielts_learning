@@ -426,6 +426,64 @@ def qualify_first_save():
                   execute(hosted_scope,op,snap) == {"status":"DENIED"})
     lab.check("hosted denied operations create no grant or event",
               lab.state(owner) == "0:0:0" and lab.sql("select count(*) from ielts_p064_private.grants") == "0")
+    # Approval authority is qualified while the hosted snapshot-only gate
+    # remains closed. Disposable operator creates fixture records, never runtime.
+    print("CONTROL_PHASE trusted_approval_candidate", flush=True)
+    result = subprocess.run(command, input=Path(
+        "pilot/chatgpt-issuer/r04-trusted-approval-candidate.sql").read_text(),
+        text=True, capture_output=True, timeout=30, check=False)
+    if result.returncode:
+        raise RuntimeError("R04_TRUSTED_APPROVAL_CANDIDATE_FAILED")
+    lab.check("approval table forced RLS and no direct runtime access",
+              lab.sql("select relrowsecurity and relforcerowsecurity from pg_class where oid='ielts_r04_approval.approvals'::regclass") == "t"
+              and lab.sql("select not exists(select from (values ('anon'),('authenticated'),('service_role'),('ielts_p064_save'),('ielts_p065_executor'),('ielts_p064_authority')) r(name) where has_table_privilege(name,'ielts_r04_approval.approvals','SELECT,INSERT,UPDATE,DELETE'))") == "t")
+    lab.check("only designated internal roles can call approval helpers",
+              lab.sql("select has_function_privilege('ielts_p065_executor','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and has_function_privilege('ielts_p064_authority','ielts_r04_approval.claimed_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_authority','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_save','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_save','ielts_r04_approval.claimed_v1(jsonb,jsonb,bigint)','EXECUTE')") == "t")
+    from uuid import UUID, uuid5
+    approval_id, action_id = uid(), uid()
+    proposal_digest = "a"*64
+    grant_id = str(uuid5(UUID(approval_id), "p06-4-grant-v1:"+proposal_digest))
+    approved_body = {"session_id":session,"grant_id":grant_id,
+        "action":{"id":action_id}, "confirmation":{"id":approval_id,"decision":"approved","proposal_digest":proposal_digest},
+        "manifest":{"mode":"manual","consent_basis":"explicit","initial_owner_revision":0,
+            "action_id":action_id,"owner_id":owner,"installation_id":installation,"session_id":session,"resource":hosted_resource},
+        "expected_activity_revision":0,"expected_activity_digest":"b"*64}
+    # These are authority-binding fixtures, not valid P064 learning manifests.
+    # Only test the claim primitives; the actual writer gate stays closed.
+    def claim(scope=hosted_scope, body=approved_body, revision=0):
+        return f"ielts_r04_approval.claim_v1({literal(scope)},{literal(body)},{revision})"
+    nested_body = {k:v for k,v in approved_body.items() if k not in ("expected_activity_revision","expected_activity_digest")}
+    def claimed(scope=hosted_scope, body=nested_body, revision=0):
+        return f"ielts_r04_approval.claimed_v1({literal(scope)},{literal(body)},{revision})"
+    lab.check("missing independent approval cannot be claimed",lab.sql("select "+claim())=="f")
+    prefix = ("insert into ielts_r04_approval.approvals(approval_id,grant_id,scope,request_body,approved_revision,approved_at,expires_at) values ("
+              + f"'{approval_id}','{grant_id}',{literal(hosted_scope)},{literal(approved_body)},0,")
+    lab.sql(prefix+"clock_timestamp()-interval '2 minutes',clock_timestamp()-interval '1 minute')")
+    lab.check("expired approval denied",lab.sql("select "+claim())=="f")
+    lab.sql(f"delete from ielts_r04_approval.approvals where approval_id='{approval_id}'")
+    lab.sql(prefix+"clock_timestamp(),clock_timestamp()+interval '2 minutes')")
+    lab.check("wrong revision denied",lab.sql("select "+claim(revision=1))=="f")
+    for label, changed in (("owner",{"owner_id":uid()}),("installation",{"installation_id":uid()}),
+                           ("Auth session",{"auth_session_id":uid()}),("client",{"client":"wrong"})):
+        lab.check("approval rejects substituted "+label,lab.sql("select "+claim(scope=hosted_scope|changed))=="f")
+    lab.check("approval rejects substituted session",lab.sql("select "+claim(body=approved_body|{"session_id":uid()}))=="f")
+    lab.check("approval rejects substituted digest",lab.sql("select "+claim(body=approved_body|{"confirmation":approved_body["confirmation"]|{"proposal_digest":"c"*64}}))=="f")
+    lab.check("approval rejects substituted manifest",lab.sql("select "+claim(body=approved_body|{"manifest":approved_body["manifest"]|{"mode":"auto"}}))=="f")
+    lab.check("claim not visible before consumption",lab.sql("select "+claimed())=="f")
+    # Separate statements in the SAME transaction, followed by rollback.
+    trial=lab.sql("begin; select "+claim()+"; select "+claimed()+"; select "+claim()+"; rollback;")
+    lab.check("one atomic claim, nested same-transaction proof and rollback",trial.splitlines()==["t","t","f"])
+    lab.check("rollback restores unused approval",lab.sql(f"select consumed_xid is null from ielts_r04_approval.approvals where approval_id='{approval_id}'")=="t")
+    trial=lab.sql("begin; select "+claim()+"; select "+claimed()+"; commit;")
+    lab.check("exact approval claim commits once",trial.splitlines()==["t","t"])
+    lab.check("committed approval cannot be reused or claimed in another transaction",
+              lab.sql("select "+claim()+"; select "+claimed()+";").splitlines()==["f","f"])
+    lab.check("approval does not bypass still-closed writer",
+              execute(hosted_scope,"authorize",approved_body)=={"status":"DENIED"}
+              and request(hosted_scope,"issue",nested_body)=={"status":"DENIED"}
+              and lab.state(owner)=="0:0:0")
+    # Keep this disposable test fixture out of the legacy replay inventory.
+    lab.sql(f"delete from ielts_r04_approval.approvals where approval_id='{approval_id}'")
     # Existing legacy/local behavior remains under the original local resource.
     lab.sql(f"update ielts_p064_private.enrollments set resource='{RESOURCE}',client='{CLIENT}' "
             f"where learner_id='{owner}' and installation_id='{installation}'")

@@ -63,7 +63,7 @@ phases.update({"readback_p05_auth_grants", "readback_p05_enable", "readback_p061
                "readback_approve", "readback_registered", "readback_execute", "readback_after",
                "readback_retry", "readback_foreign", "gemini_cli_list", "gemini_core_read",
                "lifecycle_patch", "lifecycle_resolver", "lifecycle_direct_deny",
-               "lifecycle_first_save", "lifecycle_transitions", "lifecycle_mixed_replay", "session_boundary_patch"})
+               "lifecycle_first_save", "lifecycle_transitions", "lifecycle_mixed_replay", "session_boundary_patch", "trusted_approval_candidate"})
 last_phase = None
 readback_lines = []
 with Path(sys.argv[1]).open(errors="replace") as stream:
