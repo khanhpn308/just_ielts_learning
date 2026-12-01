@@ -40,3 +40,6 @@
 !cloud-runtime/test-server.mjs
 !cloud-runtime/mcp-read.mjs
 !cloud-runtime/test-mcp-read.mjs
+!cloud-runtime/oidc-adapter.mjs
+!cloud-runtime/oidc-storage.py
+!cloud-runtime/test-oidc-adapter.mjs
