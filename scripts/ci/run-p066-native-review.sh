@@ -30,6 +30,22 @@ source = (test_dir / "run-p06-5.sh").read_text()
 marker = "python3.12 supabase/tests/p06_5_submission.py "
 if source.count(marker) != 1:
     raise SystemExit("P06.5 runner contract changed")
+changes = [
+    ('-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml)', '-f supabase/p02/compose.yaml -f supabase/p03/compose.yaml -f supabase/p05/compose.yaml)'),
+    ('"${compose[@]}" up -d rest\n', '''echo "CONTROL_PHASE readback_p05_auth_grants"
+psql_lab -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql >/dev/null
+echo "CONTROL_PHASE readback_p05_enable"
+psql_lab -U postgres --single-transaction < supabase/p05/enable-lab.sql >/dev/null
+echo "CONTROL_PHASE readback_retrieval_start"
+"${compose[@]}" up -d rest retrieval
+retrieval=$("${compose[@]}" port retrieval 3000)
+[[ $retrieval == 127.0.0.1:* ]]
+'''),
+    ('export P05_REST_URL="http://$rest"', 'export P05_REST_URL="http://$retrieval"'),
+]
+for before, after in changes:
+    assert source.count(before) == 1
+    source = source.replace(before, after)
 start = source.index(marker)
 end = source.index("\n", start)
 while source[end - 1] == "\\":

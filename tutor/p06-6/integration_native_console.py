@@ -3,6 +3,7 @@ import io
 import json
 from pathlib import Path
 import sys
+import time
 
 sys.path.insert(0, str(Path("tutor/p06-6").resolve()))
 from bridge import NativeBridge
@@ -13,6 +14,11 @@ from native_recall import capture_recall
 import p03_http as lab
 from p06_3_evidence import uid, proposal, event_id
 from p06_5_challenge import ChallengeContext
+from p06_5_submission import execute
+import p05_http as p05
+from retrieval import Reader, Query, contract, same_snapshot
+from routing import Context, SessionRef, route_turn
+from feedback import AssessmentMode
 
 
 class ScriptedLearner:
@@ -200,7 +206,129 @@ def qualify_manual_save():
     # Execution deliberately excluded from this manual-save gate.
 
 
+def qualify_save_readback():
+    """Real disposable P06.5 transactions and authenticated P05 readback."""
+    c = ChallengeContext()
+    session = c.sessions[0]
+    bridge = NativeBridge(c.interaction(session), session)
+    for _ in range(40):
+        try:
+            if p05.direct(c.bearer, p05.document("get_my_profile"))[0] == 200:
+                break
+        except OSError:
+            pass
+        time.sleep(.25)
+    else:
+        raise RuntimeError("P05 lab unavailable")
+
+    def read_client(bearer):
+        def call(operation, args):
+            code, data = p05.direct(bearer, contract.request_for(operation, args))
+            if code != 200:
+                raise ValueError("read unavailable")
+            return data
+        return Reader(call)
+
+    reader = read_client(c.bearer)
+    def query_set(reader, event):
+        pages = [
+            reader.first(Query.build("get_my_profile")),
+            reader.first(Query.build("get_session_summary", {"session_id": session})),
+            reader.first(Query.build("get_event_receipt", {"event_id": event})),
+            reader.first(Query.build("get_item_state", {"entry_keys": [c.catalog.key]})),
+            reader.first(Query.build("get_review_history", {"entry_keys": [c.catalog.key],
+                                                            "session_id": session}, 10)),
+        ]
+        same_snapshot(pages)
+        return [page.data for page in pages]
+
+    initial_hash = p05.history_hash()
+    captured = capture_recall(bridge, io.StringIO(c.catalog.expression + "\n"), io.StringIO(),
+                              catalog=c.catalog, introduction=c.intro_event_id,
+                              revision=int(lab.state(c.owner).split(":")[0]))
+    assert captured["status"] == "VALIDATED" and captured["outcome"] == "recalled"
+    event = captured["attestation"]["event_id"]
+    assert bridge.action(uid(), "leave", exercise_id=captured["exercise_id"])["status"] == "EXERCISE_LEFT"
+    before = query_set(reader, event)
+    lab.check("qualified recall still absent from committed P05 receipt and history",
+              before[2]["records"] == before[4]["records"] == [] and p05.history_hash() == initial_hash)
+    action = uid()
+    bridge.action(action, "message", text="Lưu kết quả buổi học")
+    writer = io.StringIO()
+    granted = review_save(bridge, action, ScriptedLearner(writer, True, "manual"), writer)
+    assert granted["status"] == "REGISTERED"
+    lab.check("manual registration alone leaves all P05 learning projections unchanged",
+              query_set(reader, event) == before and p05.history_hash() == initial_hash)
+
+    # Inject a lost response AFTER the actual committed lab transaction.
+    # The trusted engine must verify the receipt, not execute blindly again.
+    attempts = []
+    def lost_response(scope, operation, body):
+        result = execute(scope, operation, body)
+        if operation == "execute":
+            attempts.append(body["chunk"])
+            if len(attempts) == 1:
+                assert result["status"] == "COMMITTED"
+                raise TimeoutError("synthetic post-commit response loss")
+        return result
+
+    fresh = NativeBridge(c.interaction(session, transport=lost_response), session)
+    assert fresh.resume_registered()["code"] == "EXACT_REFERENCE_REQUIRED"
+    selected = fresh.select_registered(granted["manifest_id"], granted["manifest_digest"])
+    assert selected["code"] == "NEXT_CHUNK_REQUIRED" and selected["committed_chunks"] == 0
+    assert p05.history_hash() == initial_hash
+    saved = fresh.resume_registered()
+    lab.check("post-commit timeout recovered by authoritative receipt without repeated execution",
+              saved["fully_saved"] is True and saved["checkpoint"]["status"] == "active"
+              and saved["receipts"] and attempts == [0])
+    committed_hash = p05.history_hash()
+    after = query_set(reader, event)
+    assert len(after[2]["records"]) == len(after[4]["records"]) == 1
+    review = after[4]["records"][0]
+    srs = after[3]["records"][0]["srs"]
+    lab.check("committed assessment receipt and SRS projection agree with review history",
+              after[2]["records"] == [lab.get_receipt(event, c.bearer)[1]]
+              and review["event_id"] == event and review["outcome"] == "recalled"
+              and srs["supported_schedule"] is True and srs["last_outcome"] == review["outcome"]
+              and srs["review_stage"] == review["new_stage"] and srs["next_review_date"] == review["new_due"]
+              and after[0]["revision"] == before[0]["revision"] + 1
+              and after[1]["records"][0]["status"] == "active"
+              and committed_hash != initial_hash)
+    lab.check("repeat execution returns exact receipt without new event",
+              fresh.resume_registered()["receipts"] == saved["receipts"]
+              and attempts == [0] and p05.history_hash() == committed_hash)
+
+    restarted = NativeBridge(c.interaction(session), session)
+    recovered = restarted.select_registered(granted["manifest_id"], granted["manifest_digest"])
+    lab.check("fresh native bridge recovers exact saved manual manifest",
+              recovered["fully_saved"] is True and recovered["receipts"] == saved["receipts"]
+              and p05.history_hash() == committed_hash)
+
+    new_bearer, owner = lab.token_for("A")
+    assert owner == c.owner
+    new_reader = read_client(new_bearer)
+    lab.check("new authenticated read client retrieves identical committed progress",
+              query_set(new_reader, event) == after)
+    # Explicitly selected trusted session: the lab intentionally has many
+    # active sessions and must not guess which one the learner meant.
+    checkpoint = after[1]["records"][0]
+    resumed = route_turn("Tiếp tục học", new_reader, None,
+                         context=Context(current=SessionRef(session, checkpoint["skill"]),
+                                         assessment=AssessmentMode.CLEAR))
+    lab.check("Vietnamese resume routes to exact persisted active checkpoint",
+              resumed["status"] == "ACTIVE_CHECKPOINT" and resumed["session_id"] == session
+              and resumed["checkpoint"].data["records"] == [checkpoint]
+              and p05.history_hash() == committed_hash)
+    foreign = read_client(c.foreign)
+    lab.check("foreign learner cannot retrieve manual save receipt or checkpoint",
+              foreign.first(Query.build("get_event_receipt", {"event_id": event})).data["records"] == []
+              and foreign.first(Query.build("get_session_summary", {"session_id": session})).data["records"] == []
+              and foreign.first(Query.build("get_item_state", {"entry_keys": [c.catalog.key]})).data["records"][0]["found"] is False
+              and p05.history_hash() == committed_hash)
+
+
 if __name__ == "__main__":
     main()
     qualify_recall()
     qualify_manual_save()
+    qualify_save_readback()
