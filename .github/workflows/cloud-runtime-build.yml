@@ -1,0 +1,30 @@
+name: Cloud runtime container build
+on:
+  push:
+    branches:
+      - 'ci/cloud-runtime/*'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: Build locked runtime and execute bundled dependency tests
+        run: docker build --file cloud-runtime/Dockerfile --tag ielts-cloud-runtime:ci .
+      - name: Verify fail-closed default
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +e
+          result=$(docker run --rm --network none ielts-cloud-runtime:ci 2>&1)
+          status=$?
+          set -e
+          test "$status" = 1
+          grep -qx CLOUD_MCP_ENTRYPOINT_NOT_QUALIFIED <<< "$result"
+      - name: Verify non-root container and dependencies
+        run: docker run --rm --network none ielts-cloud-runtime:ci python /app/cloud-runtime/verify-runtime.py
