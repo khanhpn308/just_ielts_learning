@@ -152,7 +152,7 @@ def save_from_private_review(native, reader, session, action_id, learner_input, 
     if result.get("status") != "SAVE_VERIFIED":
         # Retain immutable reviewed data privately; retry only exact reference.
         return {**result, "reference": reference, "reviewed_manifest": manifest}
-    return result
+    return {**result, "presentation": hosted_ui_result(result, reference, manifest)}
 
 
 def hosted_ui_result(result, reference, reviewed_manifest):

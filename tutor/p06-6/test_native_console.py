@@ -205,6 +205,20 @@ class PrivateSaveWorkflowTests(unittest.TestCase):
             resume.assert_called_once_with("native", "reader", ref, manifest, execute=True)
             self.assertEqual(result, {"status": "PENDING", "reference": ref, "reviewed_manifest": manifest})
 
+    def test_verified_save_prepares_presentation_from_private_manifest(self):
+        from unittest.mock import patch
+        from save_orchestration import save_from_private_review
+        ref, manifest = {"manifest_id": "fixture"}, {"required_event_ids": ["fixture"]}
+        registered = {"status": "REGISTERED", "reference": ref, "reviewed_manifest": manifest}
+        verified = {"status": "SAVE_VERIFIED", "reference": ref}
+        presentation = {"status": "VERIFIED_SAVE"}
+        with patch("save_orchestration.register_save", return_value=registered), \
+                patch("save_orchestration.resume_save", return_value=verified), \
+                patch("save_orchestration.hosted_ui_result", return_value=presentation) as present:
+            result = save_from_private_review(None, None, "session", "action", None, None)
+            present.assert_called_once_with(verified, ref, manifest)
+            self.assertEqual(result, {**verified, "presentation": presentation})
+
     def test_presentation_requires_verified_hosted_receipts(self):
         from uuid import UUID
         from planning import VERSION, digest
