@@ -8,6 +8,7 @@ import time
 sys.path.insert(0, str(Path("tutor/p06-6").resolve()))
 from bridge import NativeBridge
 from native_console import review_save
+from save_orchestration import register_save, resume_save
 from native_capture import capture_encounter
 from native_recall import capture_recall
 from native_first_save import first_save
@@ -256,8 +257,14 @@ def qualify_save_readback():
     action = uid()
     bridge.action(action, "message", text="Lưu kết quả buổi học")
     writer = io.StringIO()
-    granted = review_save(bridge, action, ScriptedLearner(writer, True, "manual"), writer)
+    declined = register_save(bridge, session, action, ScriptedLearner(writer, False, "manual"), writer)
+    lab.check("orchestrator decline leaves ledger unchanged",
+              declined["status"] == "REJECTED" and p05.history_hash() == initial_hash)
+    writer = io.StringIO()
+    granted = register_save(bridge, session, action, ScriptedLearner(writer, True, "manual"), writer)
     assert granted["status"] == "REGISTERED"
+    reference = granted["reference"]
+    manifest = granted["reviewed_manifest"]
     lab.check("manual registration alone leaves all P05 learning projections unchanged",
               query_set(reader, event) == before and p05.history_hash() == initial_hash)
 
@@ -275,9 +282,17 @@ def qualify_save_readback():
 
     fresh = NativeBridge(c.interaction(session, transport=lost_response), session)
     assert fresh.resume_registered()["code"] == "EXACT_REFERENCE_REQUIRED"
-    selected = fresh.select_registered(granted["manifest_id"], granted["manifest_digest"])
+    selected = fresh.select_registered(reference["manifest_id"], reference["manifest_digest"])
     assert selected["code"] == "NEXT_CHUNK_REQUIRED" and selected["committed_chunks"] == 0
     assert p05.history_hash() == initial_hash
+    pending = resume_save(fresh, reader, reference, manifest)
+    lab.check("orchestrator default read-only leaves registration unexecuted",
+              pending["code"] == "NEXT_CHUNK_REQUIRED" and attempts == []
+              and p05.history_hash() == initial_hash)
+    verified = resume_save(fresh, reader, reference, manifest, execute=True)
+    lab.check("orchestrator verifies actual authenticated ledger receipt after response loss",
+              verified["status"] == "SAVE_VERIFIED" and len(verified["receipts"]) == 1
+              and verified["receipts"][0]["event_id"] == event and attempts == [0])
     saved = fresh.resume_registered()
     lab.check("post-commit timeout recovered by authoritative receipt without repeated execution",
               saved["fully_saved"] is True and saved["checkpoint"]["status"] == "active"
@@ -299,8 +314,38 @@ def qualify_save_readback():
               fresh.resume_registered()["receipts"] == saved["receipts"]
               and attempts == [0] and p05.history_hash() == committed_hash)
 
+    repeated = resume_save(fresh, reader, reference, manifest, execute=True)
+    lab.check("orchestrator exact duplicate returns same verified receipts",
+              repeated == verified and attempts == [0] and p05.history_hash() == committed_hash)
+
+    tampered = dict(manifest, initial_owner_revision=manifest["initial_owner_revision"] + 1)
+    denied = resume_save(fresh, reader, reference, tampered, execute=True)
+    lab.check("orchestrator changed manifest cannot select or execute",
+              denied["code"] == "EXACT_REFERENCE_REQUIRED" and attempts == [0])
+
+    class MissingReceipt:
+        def first(self, query):
+            page = reader.first(query)
+            return type(page)(page.query, page.calls, dict(page.data, records=[]))
+
+    unread = resume_save(fresh, MissingReceipt(), reference, manifest, execute=True)
+    lab.check("orchestrator missing receipt never claims save and never reexecutes",
+              unread["status"] == "PENDING" and unread["code"] == "RECEIPT_MISMATCH"
+              and attempts == [0] and p05.history_hash() == committed_hash)
+
+    class StaleReference:
+        def select_registered(self, manifest_id, manifest_digest):
+            return {"status": "CONFLICT", "code": "REVISION_CHANGED", "fully_saved": False}
+
+        def resume_registered(self):
+            raise AssertionError("stale selection must not execute")
+
+    stale = resume_save(StaleReference(), reader, reference, manifest, execute=True)
+    lab.check("orchestrator propagates stale revision for reconciliation without execution",
+              stale["status"] == "CONFLICT" and stale["code"] == "REVISION_CHANGED"
+              and p05.history_hash() == committed_hash)
     restarted = NativeBridge(c.interaction(session), session)
-    recovered = restarted.select_registered(granted["manifest_id"], granted["manifest_digest"])
+    recovered = restarted.select_registered(reference["manifest_id"], reference["manifest_digest"])
     lab.check("fresh native bridge recovers exact saved manual manifest",
               recovered["fully_saved"] is True and recovered["receipts"] == saved["receipts"]
               and p05.history_hash() == committed_hash)

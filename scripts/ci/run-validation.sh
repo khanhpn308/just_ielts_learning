@@ -204,6 +204,8 @@ case "$profile" in
     run_test r04-ui-pilot-unit node pilot/chatgpt-issuer/test_ui_pilot.mjs
     ;;
   r04-native-auth)
+    run_test session-recovery-unit python3.12 tutor/p06-6/test_session_recovery.py
+    PYTHONPATH=tutor/p06-6:tutor/p06-3:tutor/p06-2:supabase/p04:supabase/p06-1 run_test session-recovery-recall-regression python3.12 tutor/p06-6/test_native_recall.py
     run_test r04-native-auth-unit python3.12 pilot/chatgpt-issuer/test_native_auth.py
     run_test r04-native-transport-unit python3.12 pilot/chatgpt-issuer/test_native_transport.py
     python3.12 -m pip install --disable-pip-version-check -r pilot/chatgpt-issuer/native-requirements.txt

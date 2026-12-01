@@ -123,6 +123,7 @@ class Corpus:
         if (topic and topic not in topics) or (intent.name == "LEARN_TOPIC" and not topic):
             return {"status": "EXACT_TOPIC_REQUIRED"}
         sections = {}
+        record_sources = {}
         expression = normalize(scope.get("expression", ""))
         for bank in banks:
             module = self.load(f"indexes/{bank}_index.json")["library"]
@@ -142,6 +143,7 @@ class Corpus:
             else:
                 selections = [(module["default_record_file"], [])]
             records = []
+            origins = []
             for relative, ids in selections:
                 with self.path(relative).open(encoding="utf-8") as shard:
                     rows = map(json.loads, shard)
@@ -149,11 +151,17 @@ class Corpus:
                     selected_ids = {scope["item_id"]} if scope.get("item_id") else set(ids)
                     if ids and selected_ids - set(ids):
                         continue
-                    records.extend(islice((row for row in rows if not selected_ids or row[field] in selected_ids), 5))
+                    for row in islice((row for row in rows if not selected_ids or row[field] in selected_ids),
+                                      max(0, 5 - len(records))):
+                        records.append(row)
+                        origins.append({"record_id": row[field], "path": relative, "ref": self.ref,
+                                        "source_id": row.get("source_id"), "unit_key": row.get("unit_key")})
             if records:
-                sections[bank] = records[:5]
+                sections[bank] = records
+                record_sources[bank] = origins
         return {"status": "TEACHING_READY" if sections else "EXACT_MATERIAL_UNAVAILABLE",
-                "mode": "teaching", "topic_id": topic, "banks": sections, "stage": Stage.PREPARATION}
+                "mode": "teaching", "topic_id": topic, "banks": sections, "record_sources": record_sources,
+                "item_history_status": "UNKNOWN", "stage": Stage.PREPARATION}
 
     def practice(self, scope):
         skill = scope.get("skill")

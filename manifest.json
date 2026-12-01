@@ -15,7 +15,7 @@
   "checksum_exclusions": [
     "manifest.json"
   ],
-  "total_checksummed_bytes": 175781572,
+  "total_checksummed_bytes": 175788376,
   "exclusions": [
     "raw source files",
     "bulk input banks and obsolete indexes",
@@ -64,8 +64,8 @@
     },
     {
       "path": "TUTOR.md",
-      "sha256": "815e0d51f6bb458b933c34ef7ca07b46d0cffb7718d23b84fa2e9464c2924dba",
-      "size_bytes": 3126
+      "sha256": "f7cfffabae0b35f3af36bcd2a058525ae052f107ce9f5b34e05b742906f53d95",
+      "size_bytes": 9788
     },
     {
       "path": "curriculum/catalog_units.json",
@@ -2044,8 +2044,8 @@
     },
     {
       "path": "indexes/request_router.json",
-      "sha256": "f4681a1e58ed64a2b6712562e21472e4c104f06934541a511e36d1b5d73f3aaa",
-      "size_bytes": 12622
+      "sha256": "318fe75fe1d8a47e214eb2df6171f1a6ee0d428c236ba7ccd602c164c41fb21a",
+      "size_bytes": 12764
     },
     {
       "path": "indexes/skills_index.json",
