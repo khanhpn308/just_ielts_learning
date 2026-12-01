@@ -160,7 +160,7 @@ begin
     cross join lateral (select g.manifest->'evidence'->(e.expected_revision -
       (g.manifest->>'initial_owner_revision')::bigint)::integer as ref,
       b.p03_request_events->(e.batch_position-1) as doc) r
-    where e.policy_version = 'learning-policy-v1' and not exists (
+    where e.policy_version = 'learning-policy-v1' and e.event_type <> 'ERROR_OBSERVED' and not exists (
       select from ielts_p063_private.attestations a
       join ielts_p04_private.p04_observations v on (v.learner_id,v.event_id) = (a.owner_id,a.event_id)
       where (a.owner_id,a.event_id,a.session_id) = (e.learner_id,e.event_id,e.session_id)
@@ -201,7 +201,7 @@ begin
         and a.evidence_digest = encode(sha256(convert_to(a.record::text,'UTF8')),'hex')
         and (a.record->'event')::text = r.doc::text
     )
-  ) then raise exception 'invalid synthetic error evidence'; end if;
+  ) then raise exception 'invalid error observation evidence'; end if;
 end
 $$;
 

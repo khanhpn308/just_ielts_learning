@@ -9,6 +9,8 @@ from evidence import ERROR_SCOPE, event_id, Rejected
 
 class FakeCatalog:
     key = "synthetic|noun|one"
+    introduction = {"pos": "noun", "sense_key": "one"}
+    expression = "correct form"
     source = {"source_id": "synthetic"}
     def __init__(self, native):
         self.native = native
@@ -154,6 +156,20 @@ class RecallTests(unittest.TestCase):
         self.assertEqual(self.native.proposals, [])
         self.assertEqual(self.run_capture("wrong form\n", synthetic_error_category="fixture")["status"], "PENDING")
         self.assertEqual(self.native.proposals, [])
+
+    def test_approved_policy_error_keeps_verified_form_and_explicit_group(self):
+        group = str(uuid4())
+        result = self.run_capture("wrong form\n", error_group=group, error_category="word-form")
+        self.assertEqual(result["status"], "VALIDATED")
+        event = self.native.proposals[-1]["event"]
+        self.assertEqual(event["policy_version"], "learning-policy-v1")
+        self.assertEqual(event["payload"]["signature_version"], "explicit-group-v1")
+        self.assertEqual(event["payload"]["error_signature"], group)
+        self.assertEqual(event["payload"]["original_answer"], "wrong form")
+        self.assertEqual(event["payload"]["verified_correction"], "correct form")
+        self.assertNotIn("verified_cause", event["payload"])
+        self.assertEqual(self.run_capture("wrong form\n", error_group=group, error_category="word-form",
+                                          synthetic_error_group=group, synthetic_error_category="fixture")["status"], "PENDING")
 
     def test_invalid_revision(self):
         self.assertEqual(capture_recall(self.native, io.StringIO("x\n"), self.writer,

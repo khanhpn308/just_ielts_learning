@@ -15,6 +15,7 @@ PIN = "6d94fba4447b42eda8d2b9a782525a875258db16"
 POLICY = "learning-policy-v1"
 ERROR_POLICY = "p03-synthetic-v1"
 ERROR_SIGNATURE_VERSION = "p03-synthetic-category-v1"
+EXPLICIT_ERROR_SIGNATURE_VERSION = "explicit-group-v1"
 ERROR_SCOPE = "OBJECTIVE_ERROR_OBSERVED"
 ERROR_QUESTION_TYPE = "contextual_cloze"
 ITEM = "VOC-AUTH-EDU-001"
@@ -165,19 +166,30 @@ class Catalog:
         raise Rejected("SEMANTIC_VALIDATION_UNAVAILABLE", "PENDING")
 
 
-def error_payload(observation_id, group_id, category):
-    """Explicit synthetic group selection; no automatic grouping or cause inference."""
+def error_payload(observation_id, group_id, category, *, policy=ERROR_POLICY, catalog=None, response=None):
+    """Explicit group selection; no automatic grouping or cause inference."""
     if not isinstance(group_id, str) or str(UUID(group_id)) != group_id:
         raise ValueError("ERROR_GROUP_REQUIRED")
     if not isinstance(category, str) or not category or ":" in category:
         raise ValueError("ERROR_CATEGORY_REQUIRED")
-    return {
+    if policy not in {ERROR_POLICY, POLICY}:
+        raise ValueError("ERROR_POLICY_REQUIRED")
+    payload = {
         "error_id": event_id(observation_id), "group_id": group_id,
         "error_signature": ":".join(("vocabulary", category, ERROR_QUESTION_TYPE)),
         "signature_version": ERROR_SIGNATURE_VERSION, "skill": "vocabulary",
         "category": category, "question_type": ERROR_QUESTION_TYPE,
         "observed_evidence": EVIDENCE_NOTE,
     }
+    if policy == POLICY:
+        # Persist only the reviewed canonical wrong form and pinned correction,
+        # never arbitrary raw answer text or an inferred cause.
+        if catalog is None or catalog.objective_outcome(response, "independent") != ("failed", True):
+            raise ValueError("ERROR_MISMATCH_REQUIRED")
+        form, _ = lexical_identity(response, catalog.introduction["pos"], catalog.introduction["sense_key"])
+        payload.update(error_signature=group_id, signature_version=EXPLICIT_ERROR_SIGNATURE_VERSION,
+                       original_answer=form, verified_correction=catalog.expression)
+    return payload
 
 
 def exact_record(catalog, captured, proposal, introduction):
@@ -185,7 +197,9 @@ def exact_record(catalog, captured, proposal, introduction):
     obs, event = captured["observation"], proposal["event"]
     expected = event_id(obs["observation_id"])
     common = ("session_id", "source", "observed_at", "local_date", "timezone", "utc_offset_seconds")
-    error_only = event["event_type"] == "ERROR_OBSERVED" and event["policy_version"] == ERROR_POLICY
+    error_only = event["event_type"] == "ERROR_OBSERVED" and (
+        event["policy_version"] == ERROR_POLICY or (event["policy_version"] == POLICY
+        and event["payload"].get("signature_version") == EXPLICIT_ERROR_SIGNATURE_VERSION))
     if (event.get("event_id") != expected or (event["policy_version"] != POLICY and not error_only)
             or any(event.get(key) != obs[key] for key in common)
             or event.keys() & {"import_id", "correction_of_event_id"}):
@@ -213,7 +227,8 @@ def exact_record(catalog, captured, proposal, introduction):
                 or not actual or introduction is None):
             raise Rejected("EVIDENCE_BINDING_MISMATCH")
         try:
-            exact = error_payload(obs["observation_id"], payload["group_id"], payload["category"])
+            exact = error_payload(obs["observation_id"], payload["group_id"], payload["category"],
+                                  policy=event["policy_version"], catalog=catalog, response=actual)
         except (KeyError, TypeError, ValueError):
             raise Rejected("INVALID_PROPOSAL") from None
         if payload != exact:

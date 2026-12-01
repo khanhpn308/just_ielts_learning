@@ -42,12 +42,7 @@ def review_save(native, action_id, reader, writer, *, check_manifest=None):
         if check_manifest is not None and check_manifest(manifest) is not True:
             return dict(UNAVAILABLE)
         confirmation_id = str(uuid4())
-        message = rendered + "\nType APPROVE followed by a space and the displayed digest, or DECLINE.\n"
-        if writer.write(message) != len(message):
-            return dict(UNAVAILABLE)
-        writer.flush()
-        answer = reader.readline(80)
-        if answer != "APPROVE " + digest + "\n":
+        if not approve_rendered(rendered, digest, reader, writer):
             return dict(DECLINED)
         return native.confirm_save(confirmation_id, digest, approved=True)
     except Exception:
@@ -56,3 +51,12 @@ def review_save(native, action_id, reader, writer, *, check_manifest=None):
     finally:
         if isinstance(digest, str):
             native.discard_save_review(digest)
+
+
+def approve_rendered(rendered, digest, reader, writer):
+    """Require the learner to type the digest of the complete preview."""
+    message = rendered + "\nType APPROVE followed by a space and the displayed digest, or DECLINE.\n"
+    if writer.write(message) != len(message):
+        raise OSError("PRIVATE_REVIEW_UNAVAILABLE")
+    writer.flush()
+    return reader.readline(80) == "APPROVE " + digest + "\n"
