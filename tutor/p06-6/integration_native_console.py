@@ -439,6 +439,43 @@ def qualify_first_save():
               and lab.sql("select not exists(select from (values ('anon'),('authenticated'),('service_role'),('ielts_p064_save'),('ielts_p065_executor'),('ielts_p064_authority')) r(name) where has_table_privilege(name,'ielts_r04_approval.approvals','SELECT,INSERT,UPDATE,DELETE'))") == "t")
     lab.check("only designated internal roles can call approval helpers",
               lab.sql("select has_function_privilege('ielts_p065_executor','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and has_function_privilege('ielts_p064_authority','ielts_r04_approval.claimed_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_authority','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_save','ielts_r04_approval.claim_v1(jsonb,jsonb,bigint)','EXECUTE') and not has_function_privilege('ielts_p064_save','ielts_r04_approval.claimed_v1(jsonb,jsonb,bigint)','EXECUTE')") == "t")
+    # Read-only catalog assertions in the existing disposable fixture.
+    # These do not qualify the hosted owner-controlled deployment transaction.
+    lab.check("approval schema and table have designated operator ownership",
+              lab.sql("select n.nspowner='postgres'::regrole and c.relowner='postgres'::regrole "
+                      "from pg_namespace n join pg_class c on c.relnamespace=n.oid "
+                      "where n.nspname='ielts_r04_approval' and c.relname='approvals'") == "t")
+    lab.check("approval table has exactly the designated operator policy",
+              lab.sql("select count(*)=1 and coalesce(bool_and(policyname='operator_only' "
+                      "and roles=ARRAY['postgres']::name[] and cmd='ALL' and qual='true' and with_check='true'),false) "
+                      "from pg_policies where schemaname='ielts_r04_approval' and tablename='approvals'") == "t")
+    lab.check("approval schema table and helpers have no PUBLIC ACL entries",
+              lab.sql("select not exists(select from pg_namespace n, "
+                      "lateral aclexplode(coalesce(n.nspacl,acldefault('n',n.nspowner))) a "
+                      "where n.nspname='ielts_r04_approval' and a.grantee=0) "
+                      "and not exists(select from pg_class c, "
+                      "lateral aclexplode(coalesce(c.relacl,acldefault('r',c.relowner))) a "
+                      "where c.oid='ielts_r04_approval.approvals'::regclass and a.grantee=0) "
+                      "and not exists(select from pg_proc p join pg_namespace n on n.oid=p.pronamespace, "
+                      "lateral aclexplode(coalesce(p.proacl,acldefault('f',p.proowner))) a "
+                      "where n.nspname='ielts_r04_approval' and a.grantee=0)") == "t")
+    lab.check("approval helper ownership security mode and fixed search path",
+              lab.sql("select count(*)=2 and coalesce(bool_and(p.proowner='postgres'::regrole "
+                      "and p.prosecdef and p.provolatile='v' and "
+                      "p.proconfig=ARRAY['search_path=pg_catalog, pg_temp']),false) "
+                      "from pg_proc p join pg_namespace n on n.oid=p.pronamespace "
+                      "where n.nspname='ielts_r04_approval'") == "t")
+    lab.check("approval runtime and client roles have no table privileges",
+              lab.sql("select not exists(select from (values ('anon'),('authenticated'),('service_role'),"
+                      "('ielts_p063_ingress'),('ielts_p064_save'),('ielts_p064_settings'),"
+                      "('ielts_p064_authority'),('ielts_p065_executor')) r(name) "
+                      "where has_table_privilege(name,'ielts_r04_approval.approvals',"
+                      "'SELECT,INSERT,UPDATE,DELETE,TRUNCATE,REFERENCES,TRIGGER'))") == "t")
+    lab.check("approval helpers are not executable by client or ingress roles",
+              lab.sql("select not exists(select from (values ('anon'),('authenticated'),('service_role'),"
+                      "('ielts_p063_ingress'),('ielts_p064_save'),('ielts_p064_settings')) r(name) "
+                      "cross join pg_proc p join pg_namespace n on n.oid=p.pronamespace "
+                      "where n.nspname='ielts_r04_approval' and has_function_privilege(name,p.oid,'EXECUTE'))") == "t")
     from uuid import UUID, uuid5
     approval_id, action_id = uid(), uid()
     proposal_digest = "a"*64
@@ -462,6 +499,14 @@ def qualify_first_save():
     lab.check("expired approval denied",lab.sql("select "+claim())=="f")
     lab.sql(f"delete from ielts_r04_approval.approvals where approval_id='{approval_id}'")
     lab.sql(prefix+"clock_timestamp(),clock_timestamp()+interval '2 minutes')")
+    # The unconsumed row is a binding fixture, not a full learning manifest.
+    lab.check("unconsumed approval fixture does not open snapshot-only gate",
+              execute(hosted_scope,"authorize",approved_body)=={"status":"DENIED"}
+              and request(hosted_scope,"issue",nested_body)=={"status":"DENIED"}
+              and lab.sql(f"select consumed_xid is null from ielts_r04_approval.approvals where approval_id='{approval_id}'")=="t"
+              and lab.sql("select count(*) from ielts_p064_private.grants")=="0"
+              and lab.sql("select count(*) from ielts_p065_private.manifests")=="0"
+              and lab.state(owner)=="0:0:0")
     lab.check("wrong revision denied",lab.sql("select "+claim(revision=1))=="f")
     for label, changed in (("owner",{"owner_id":uid()}),("installation",{"installation_id":uid()}),
                            ("Auth session",{"auth_session_id":uid()}),("client",{"client":"wrong"})):
