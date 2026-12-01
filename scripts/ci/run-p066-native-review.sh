@@ -53,7 +53,22 @@ while source[end - 1] == "\\":
     end = source.index("\n", end + 1)
 call = source[start:end].replace("p06_5_submission.py", "_ci_p066_native.py", 1)
 (test_dir / "_ci_p066_native.py").write_bytes(Path(sys.argv[1]).read_bytes())
-(test_dir / "_ci_p066_native.sh").write_text(source[:start] + call + "\n")
+# Reuse the established clone-only replay procedure, now on the actual
+# mixed history created by native review (not an empty or legacy-only DB).
+replay_start = source.index('psql_lab -U postgres -At < supabase/p06-5/operational-manifest.sql')
+replay_end = source.index('\nrun_upgrade_test', replay_start)
+replay = source[replay_start:replay_end]
+mixed_gate = '''echo "CONTROL_PHASE lifecycle_mixed_replay"
+psql_lab -U postgres -Atc "
+ select count(*) filter(where policy_version='session-lifecycle-v1')=3
+  and count(*) filter(where policy_version='p03-synthetic-v1')>0
+  and count(*) filter(where policy_version='learning-policy-v1')>0
+  and count(distinct event_type) filter(where policy_version='session-lifecycle-v1')=3
+ from learner_private.learning_events
+" | grep -qx t
+printf '%s\\n' 'PASS mixed lifecycle, legacy and lexical history is present before replay'
+'''
+(test_dir / "_ci_p066_native.sh").write_text(source[:start] + call + "\n" + mixed_gate + replay + "\n")
 PY
 bash -n supabase/tests/_ci_p066_native.sh
 echo "CONTROL_PHASE lab_start"
