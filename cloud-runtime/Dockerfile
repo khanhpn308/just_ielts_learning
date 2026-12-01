@@ -1,0 +1,36 @@
+# syntax=docker/dockerfile:1
+# Shared build image for the cloud MCP issuer and the existing native save engine.
+# Not an authorization to expose the synthetic issuer.
+FROM node:24-bookworm-slim AS node
+FROM python:3.12-slim-bookworm AS runtime
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/npm
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
+ && apt-get update && apt-get install -y --no-install-recommends ca-certificates git \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY pilot/chatgpt-issuer/package.json pilot/chatgpt-issuer/package-lock.json /app/pilot/chatgpt-issuer/
+RUN cd /app/pilot/chatgpt-issuer && npm ci --ignore-scripts --no-audit --no-fund
+COPY pilot/chatgpt-issuer/native-requirements.txt /app/pilot/chatgpt-issuer/
+COPY supabase/p05/test-requirements.txt /app/supabase/p05/
+COPY supabase/p06-1/requirements.txt /app/supabase/p06-1/
+RUN python -m pip install --no-cache-dir -r pilot/chatgpt-issuer/native-requirements.txt -r supabase/p06-1/requirements.txt
+COPY pilot/chatgpt-issuer/*.mjs pilot/chatgpt-issuer/*.py pilot/chatgpt-issuer/ui-pilot.html /app/pilot/chatgpt-issuer/
+COPY tutor/p06-2/ /app/tutor/p06-2/
+COPY tutor/p06-3/ /app/tutor/p06-3/
+COPY tutor/p06-4/ /app/tutor/p06-4/
+COPY tutor/p06-5/ /app/tutor/p06-5/
+COPY tutor/p06-6/ /app/tutor/p06-6/
+COPY supabase/p06-1/contract.py /app/supabase/p06-1/
+COPY supabase/p04/lexical.py /app/supabase/p04/
+COPY docs/learner-state/ /app/docs/learner-state/
+COPY cloud-runtime/verify-runtime.py /app/cloud-runtime/
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
+RUN useradd --create-home --uid 10001 ielts
+USER 10001:10001
+RUN python /app/cloud-runtime/verify-runtime.py \
+ && cd /app/pilot/chatgpt-issuer && npm run check && node --test test_ui_pilot.mjs
+# Fail closed: the integrated production HTTP entrypoint must replace this.
+# Never launch the temporary issuer or fabricate a healthy MCP endpoint.
+CMD ["python", "/app/cloud-runtime/verify-runtime.py", "--require-service"]
