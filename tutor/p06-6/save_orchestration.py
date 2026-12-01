@@ -98,9 +98,9 @@ def resume_save(native, reader, reference, reviewed_manifest, *, execute=False):
         safe_ref = {key: reference[key] for key in
                     ("session_id", "manifest_id", "manifest_digest")}
         state = native.select_registered(safe_ref["manifest_id"], safe_ref["manifest_digest"])
-        if state.get("session_id") != session or state.get("mode") != reviewed_manifest["mode"]:
-            return _pending("EXACT_REFERENCE_REQUIRED", safe_ref)
         if execute is True and state.get("code") == "NEXT_CHUNK_REQUIRED":
+            if state.get("session_id") != session or state.get("mode") != reviewed_manifest["mode"]:
+                return _pending("EXACT_REFERENCE_REQUIRED", safe_ref)
             state = native.resume_registered()
         if state.get("fully_saved") is not True:
             return {"status": state.get("status", "PENDING"),
