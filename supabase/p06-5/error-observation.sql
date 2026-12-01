@@ -90,4 +90,24 @@ BEGIN
   END LOOP;
 END
 $patch$;
+
+-- The existing P03 projector requires these exact privileges when invoked by
+-- the private durable executor. Use the same enrolled-owner predicate as the
+-- other P065 projections; no public or hosted permissions are introduced.
+GRANT SELECT, INSERT ON learner_private.error_groups TO ielts_p065_executor;
+GRANT INSERT ON learner_private.error_occurrences TO ielts_p065_executor;
+GRANT UPDATE (last_seen, next_action) ON learner_private.error_groups TO ielts_p065_executor;
+CREATE POLICY p065_error_group_read ON learner_private.error_groups
+  FOR SELECT TO ielts_p065_executor
+  USING (ielts_p065_private.save_owner(learner_id));
+CREATE POLICY p065_error_group_insert ON learner_private.error_groups
+  FOR INSERT TO ielts_p065_executor
+  WITH CHECK (ielts_p065_private.save_owner(learner_id));
+CREATE POLICY p065_error_group_update ON learner_private.error_groups
+  FOR UPDATE TO ielts_p065_executor
+  USING (ielts_p065_private.save_owner(learner_id))
+  WITH CHECK (ielts_p065_private.save_owner(learner_id));
+CREATE POLICY p065_error_occurrence_insert ON learner_private.error_occurrences
+  FOR INSERT TO ielts_p065_executor
+  WITH CHECK (ielts_p065_private.save_owner(learner_id));
 COMMIT;

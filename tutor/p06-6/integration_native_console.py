@@ -847,4 +847,12 @@ if __name__ == "__main__":
     qualify_manual_save()
     qualify_save_readback()
 
-    qualify_error_observation()
+    try:
+        qualify_error_observation()
+    except Exception:
+        # Existing bounded CI diagnostic: location only, no payload or credentials.
+        import traceback
+        for frame in traceback.extract_tb(sys.exc_info()[2]):
+            if Path(frame.filename).name == "_ci_p066_native.py":
+                print(f"CONSENT_TEST_LINE _ci_p066_native.py:{frame.lineno}", flush=True)
+        raise
