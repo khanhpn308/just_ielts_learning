@@ -16,6 +16,7 @@ const SUBJECT=OWNER;
 const storageKey=process.env.IELTS_OIDC_STORAGE_KEY;
 const Adapter=createPersistentAdapter({key:storageKey,dsn:process.env.IELTS_OIDC_PG_DSN});
 const keyStore=new Adapter('IssuerKey'), nativeStore=new Adapter('NativeSession');
+console.log('CLOUD_OAUTH_STORAGE_CONNECTING');
 const keyRecord=await keyStore.find('issuer-rsa-v1');
 let signingKey=keyRecord?.jwk;
 if(!signingKey){
@@ -23,6 +24,7 @@ if(!signingKey){
  signingKey={...privateKey.export({format:'jwk'}),alg:'RS256',use:'sig',kid:randomBytes(16).toString('hex')};
  await keyStore.upsert('issuer-rsa-v1',{jwk:signingKey},30*86400);
 }
+console.log('CLOUD_OAUTH_STORAGE_READY');
 const auth=nativeReader(process.env.IELTS_HOSTED_KEY);
 const hash=value=>createHash('sha256').update(value).digest();
 const csrfKey=createHmac('sha256',Buffer.from(storageKey,'hex')).update('cloud-csrf-v1').digest();
@@ -30,6 +32,7 @@ const cookieKey=createHmac('sha256',Buffer.from(storageKey,'hex')).update('cloud
 const csrf=(uid,prompt)=>createHmac('sha256',csrfKey).update(uid+':'+prompt).digest('hex');
 const exact=(a,b)=>typeof a==='string'&&typeof b==='string'&&timingSafeEqual(hash(a),hash(b));
 const resourceMatches=value=>value===RESOURCE||(Array.isArray(value)&&value.length===1&&value[0]===RESOURCE);
+console.log('CLOUD_OAUTH_PROVIDER_INITIALIZING');
 const provider = new Provider(ISSUER, {
   adapter: Adapter,
   clients: [{

@@ -26,7 +26,7 @@ export function createServer() {
 }
 if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
   if(process.env.IELTS_ENABLE_CLOUD_READ==='1'){
-    try{await import('./issuer.mjs');}catch{console.error('CLOUD_OAUTH_STARTUP_DENIED');process.exitCode=1;}
+    try{await import('./issuer.mjs');}catch(err){const known=new Set(['CLOUD_ORIGIN_REQUIRED','EXACT_CALLBACK_REQUIRED','OIDC_STORAGE_KEY_REQUIRED','OIDC_STORAGE_DSN_REQUIRED','OIDC_STORAGE_UNAVAILABLE','CLOUD_PUBLISHABLE_KEY_REQUIRED','OIDC_TTL_INVALID','OIDC_ARTIFACT_INVALID']);console.error('CLOUD_OAUTH_STARTUP_DENIED',known.has(err?.message)?err.message:'UNCLASSIFIED');process.exitCode=1;}
   }else{
   const port=Number(process.env.PORT ?? '10000');
   if (!Number.isInteger(port)||port<1||port>65535) throw new Error('INVALID_PORT');

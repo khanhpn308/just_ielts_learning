@@ -8,6 +8,7 @@ import psycopg
 from psycopg.conninfo import conninfo_to_dict
 
 ROLE = "ielts_cloud_oidc"
+STAGE = "INPUT"
 TABLE = "ielts_cloud_oidc_private.artifact"
 REVOKED = "ielts_cloud_oidc_private.revoked"
 MAX_TTL = 30 * 86400
@@ -89,15 +90,19 @@ def execute(cur, doc):
 
 
 def main():
+    global STAGE
     raw = sys.stdin.buffer.read(MAX_REQUEST+1)
     if len(raw)>MAX_REQUEST:
         raise ValueError("too large")
     doc = json.loads(raw)
+    STAGE = "DSN"
     dsn = os.environ["IELTS_OIDC_PG_DSN"]
     params = conninfo_to_dict(dsn)
     if params.get("user") not in (ROLE, ROLE + ".lltwknjrtxqmsosmjuwv") or params.get("sslmode") != "verify-full" or not params.get("sslrootcert") or not params.get("host") or params.get("service") or params.get("options"):
         raise ValueError("restricted TLS connection required")
+    STAGE = "CONNECT"
     with psycopg.connect(dsn, connect_timeout=5, application_name="ielts_cloud_oidc") as conn:
+        STAGE = "ROLE_CHECK"
         with conn.cursor() as cur:
             cur.execute("SET LOCAL statement_timeout = '5s'")
             cur.execute("""SELECT current_user,session_user,r.rolsuper,r.rolbypassrls,
@@ -105,6 +110,7 @@ def main():
                 FROM pg_roles r JOIN pg_stat_ssl ON pid=pg_backend_pid() WHERE rolname=current_user""")
             if cur.fetchone() != (ROLE,ROLE,False,False,False,False,True):
                 raise ValueError("runtime role denied")
+            STAGE = "QUERY"
             result = execute(cur,doc)
     print(json.dumps(result,separators=(",",":")))
 
@@ -112,7 +118,9 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except Exception:
-        # Never emit DSN, token, decrypted payload, or DB exception details.
-        print("OIDC_STORAGE_OPERATION_DENIED",file=sys.stderr)
+    except Exception as exc:
+        # Fixed stage and SQLSTATE only, never exception messages or connection details.
+        state = getattr(exc, "sqlstate", None)
+        state = state if isinstance(state, str) and re.fullmatch(r"[A-Z0-9]{5}", state) else "NONE"
+        print("OIDC_STORAGE_OPERATION_DENIED_" + STAGE + "_" + state,file=sys.stderr)
         sys.exit(1)

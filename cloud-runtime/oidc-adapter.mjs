@@ -8,14 +8,15 @@ const LIMIT=350000;
 const MAX_TTL=30*86400;
 function bridge(dsn,doc){
   return new Promise((resolve,reject)=>{
-    const child=spawn('python',[worker],{env:{PATH:process.env.PATH,IELTS_OIDC_PG_DSN:dsn,PYTHONDONTWRITEBYTECODE:'1'},stdio:['pipe','pipe','ignore']});
-    let output=[],size=0;
+    const child=spawn('python',[worker],{env:{PATH:process.env.PATH,IELTS_OIDC_PG_DSN:dsn,PYTHONDONTWRITEBYTECODE:'1'},stdio:['pipe','pipe','pipe']});
+    let output=[],size=0,diagnostic='';
+    child.stderr.on('data',c=>{if(diagnostic.length<256)diagnostic+=c.toString('utf8').slice(0,256-diagnostic.length);});
     const fail=()=>reject(new Error('OIDC_STORAGE_UNAVAILABLE'));
     const timer=setTimeout(()=>{child.kill('SIGKILL');fail();},15000);
     child.on('error',()=>{clearTimeout(timer);fail();});
     child.stdin.on('error',fail);
     child.stdout.on('data',c=>{size+=c.length;if(size>LIMIT){child.kill('SIGKILL');fail();}else output.push(c);});
-    child.on('close',code=>{clearTimeout(timer);if(code!==0)return fail();try{resolve(JSON.parse(Buffer.concat(output).toString('utf8')));}catch{fail();}});
+    child.on('close',code=>{clearTimeout(timer);if(code!==0){const m=/^OIDC_STORAGE_OPERATION_DENIED_(INPUT|DSN|CONNECT|ROLE_CHECK|QUERY)_(?:[A-Z0-9]{5}|NONE)\s*$/.exec(diagnostic);if(m)console.error(m[0].trim());return fail();}try{resolve(JSON.parse(Buffer.concat(output).toString('utf8')));}catch{fail();}});
     child.stdin.end(JSON.stringify(doc));
   });
 }
