@@ -132,7 +132,9 @@ def prepare(scope, session, snapshot, mode, action, opening=None, pending=(), *,
         lexical = event["event_type"] in LEXICAL and event["policy_version"] == POLICY
         synthetic_error = (event["event_type"] == "ERROR_OBSERVED" and event["policy_version"] == SYNTHETIC
                            and lifecycle_policy == SYNTHETIC and mode in {"manual", "pause_save", "session_end"})
-        if (not (lexical or synthetic_error)
+        approved_error = (event["event_type"] == "ERROR_OBSERVED" and event["policy_version"] == POLICY
+                          and mode in {"manual", "pause_save", "session_end"})
+        if (not (lexical or synthetic_error or approved_error)
                 or event["session_id"] != session or not event_bound(event)):
             reason = "MANDATORY_EVENT_UNSUPPORTED"
         elif checkpoint and checkpoint["status"] != "active":

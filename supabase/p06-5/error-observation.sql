@@ -1,5 +1,5 @@
--- Synthetic-only extension of the existing private save pipeline.
--- Not a hosted migration. Requires the already provisioned disposable lab.
+-- Error observation implementation for both existing synthetic and approved policies.
+-- Qualified in disposable CI; do not deploy through this lab runner to Cloud.
 BEGIN;
 DO $patch$
 DECLARE
@@ -15,7 +15,7 @@ BEGIN
   ) THEN RAISE EXCEPTION 'DISPOSABLE_LAB_REQUIRED'; END IF;
   FOR change IN SELECT * FROM (VALUES
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$or event_doc->>'policy_version' is distinct from 'learning-policy-v1'$old$, $new$or event_doc->>'policy_version' is distinct from
-      (case when kind = 'ERROR_OBSERVED' then 'p03-synthetic-v1' else 'learning-policy-v1' end)$new$),
+      'learning-policy-v1' and not (kind = 'ERROR_OBSERVED' and event_doc->>'policy_version' = 'p03-synthetic-v1')$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$('ITEM_ASSESSED','OBJECTIVE_EXACT_FORM')), false)$old$, $new$('ITEM_ASSESSED','OBJECTIVE_EXACT_FORM'), ('ERROR_OBSERVED','OBJECTIVE_ERROR_OBSERVED')), false)$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$('ITEM_REENCOUNTERED','encounter'), ('ITEM_ASSESSED','submit')), false)$old$, $new$('ITEM_REENCOUNTERED','encounter'), ('ITEM_ASSESSED','submit'), ('ERROR_OBSERVED','submit')), false)$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$case when kind = 'ITEM_ASSESSED' then 'EX-AUTH-VOC-EDU-01:3'$old$, $new$case when kind in ('ITEM_ASSESSED','ERROR_OBSERVED') then 'EX-AUTH-VOC-EDU-01:3'$new$),
@@ -23,14 +23,21 @@ BEGIN
     or (kind = 'ERROR_OBSERVED' and (
       not coalesce(captured->>'mode' in ('independent','assisted'),false)
       or evidence->'eligible' is distinct from 'false'::jsonb
-      or (event_doc->'payload') - array['error_id','group_id','error_signature','signature_version','skill','category','question_type','observed_evidence'] <> '{}'
+      or (event_doc->'payload') - array['error_id','group_id','error_signature','signature_version','skill','category','question_type','observed_evidence','original_answer','verified_correction'] <> '{}'
       or event_doc #>> '{payload,error_id}' is distinct from event_doc->>'event_id'
       or event_doc #>> '{payload,skill}' is distinct from 'vocabulary'
       or event_doc #>> '{payload,question_type}' is distinct from 'contextual_cloze'
-      or event_doc #>> '{payload,signature_version}' is distinct from 'p03-synthetic-category-v1'
       or event_doc #>> '{payload,observed_evidence}' is distinct from 'p06-3-authored-exact-form-v1'
-      or event_doc #>> '{payload,error_signature}' is distinct from
-          concat_ws(':','vocabulary',event_doc #>> '{payload,category}','contextual_cloze')
+      or (event_doc->>'policy_version' = 'p03-synthetic-v1' and (
+          event_doc #>> '{payload,signature_version}' is distinct from 'p03-synthetic-category-v1'
+          or event_doc #>> '{payload,error_signature}' is distinct from
+            concat_ws(':','vocabulary',event_doc #>> '{payload,category}','contextual_cloze')
+          or (event_doc->'payload') ?| array['original_answer','verified_correction']))
+      or (event_doc->>'policy_version' = 'learning-policy-v1' and (
+          event_doc #>> '{payload,signature_version}' is distinct from 'explicit-group-v1'
+          or event_doc #>> '{payload,error_signature}' is distinct from event_doc #>> '{payload,group_id}'
+          or event_doc #>> '{payload,original_answer}' is distinct from 'cramming'
+          or event_doc #>> '{payload,verified_correction}' is distinct from 'cram'))
       or nullif(event_doc #>> '{payload,category}','') is null
       or (event_doc #>> '{payload,group_id}')::uuid is null))$new$),
     ($sig$ielts_p063_private.attest_v1(uuid,uuid,uuid,uuid,bigint,jsonb)$sig$, $old$and a.record #>> '{event,payload,entry_key}' = event_doc #>> '{payload,entry_key}'$old$, $new$and (kind = 'ERROR_OBSERVED' or a.record #>> '{event,payload,entry_key}' = event_doc #>> '{payload,entry_key}')$new$),
@@ -41,8 +48,10 @@ BEGIN
     ($sig$ielts_p064_private.request_v1(jsonb,text,jsonb)$sig$, $old$elsif event->>'event_type' in ('ITEM_INTRODUCED','ITEM_REENCOUNTERED','ITEM_ASSESSED')
          and event->>'policy_version' = 'learning-policy-v1' and evidence_ref->>'kind' = 'attestation'$old$, $new$elsif ((event->>'event_type' in ('ITEM_INTRODUCED','ITEM_REENCOUNTERED','ITEM_ASSESSED')
          and event->>'policy_version' = 'learning-policy-v1')
-         or (event->>'event_type' = 'ERROR_OBSERVED' and event->>'policy_version' = 'p03-synthetic-v1'
-             and scope->>'resource' = 'urn:ielts:p06-4:local' and mode in ('manual','pause_save','session_end')))
+         or (event->>'event_type' = 'ERROR_OBSERVED'
+             and (event->>'policy_version' = 'learning-policy-v1'
+               or (event->>'policy_version' = 'p03-synthetic-v1' and scope->>'resource' = 'urn:ielts:p06-4:local'))
+             and mode in ('manual','pause_save','session_end')))
          and evidence_ref->>'kind' = 'attestation'$new$),
     ($sig$ielts_p064_private.request_v1(jsonb,text,jsonb)$sig$, $old$or proof.observation_id::text is distinct from evidence_ref->>'id'$old$, $new$or (event->>'event_type' = 'ERROR_OBSERVED' and proof.record->>'scope' is distinct from 'OBJECTIVE_ERROR_OBSERVED')
            or proof.observation_id::text is distinct from evidence_ref->>'id'$new$),
@@ -51,10 +60,13 @@ BEGIN
     ($sig$ielts_p065_private.serialize_capture()$sig$, $old$when coalesce((new.record->>'eligible')::boolean,false) then 'VALIDATED'$old$, $new$when coalesce((new.record->>'eligible')::boolean,false) or new.record->>'scope' = 'OBJECTIVE_ERROR_OBSERVED' then 'VALIDATED'$new$),
     ($sig$ielts_p065_private.request_v1(jsonb,text,jsonb)$sig$, $old$and coalesce((t.record->>'eligible')::boolean,false)$old$, $new$and (coalesce((t.record->>'eligible')::boolean,false) or t.record->>'scope' = 'OBJECTIVE_ERROR_OBSERVED')$new$),
     ($sig$ielts_p065_private.request_v1(jsonb,text,jsonb)$sig$, $old$if event->>'policy_version' = 'learning-policy-v1' and not exists ($old$, $new$if (event->>'policy_version' = 'learning-policy-v1' or event->>'event_type' = 'ERROR_OBSERVED') and not exists ($new$),
+    ($sig$ielts_p065_private.request_v1(jsonb,text,jsonb)$sig$, $old$if event_row.policy_version = 'learning-policy-v1' then$old$, $new$if event_row.policy_version = 'learning-policy-v1' and event_row.event_type <> 'ERROR_OBSERVED' then$new$),
     ($sig$ielts_p065_private.request_v1(jsonb,text,jsonb)$sig$, $old$          manifest->'evidence'->(event_offset+position-1));
         update ielts_p065_private.session_activities a$old$, $new$          manifest->'evidence'->(event_offset+position-1));
-      elsif event_row.event_type = 'ERROR_OBSERVED' then
-        if event_row.policy_version <> 'p03-synthetic-v1' or scope->>'resource' <> 'urn:ielts:p06-4:local'
+      end if;
+      if event_row.event_type = 'ERROR_OBSERVED' then
+        if (event_row.policy_version <> 'learning-policy-v1' and
+              (event_row.policy_version <> 'p03-synthetic-v1' or scope->>'resource' <> 'urn:ielts:p06-4:local'))
            or manifest->>'consent_basis' <> 'explicit'
            or not exists (
              select from ielts_p063_private.attestations a
@@ -72,6 +84,39 @@ BEGIN
       end if;
       if event_row.policy_version = 'learning-policy-v1' or event_row.event_type = 'ERROR_OBSERVED' then
         update ielts_p065_private.session_activities a$new$)
+,
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$e.policy_version = 'session-lifecycle-v1' and e.event_type in ('SESSION_OPENED','SESSION_PAUSED','SESSION_CLOSED')
+    and e.source_ref_id is null and not (p ? 'track_id' or p ? 'unit_key')$old$, $new$(e.policy_version = 'session-lifecycle-v1' and e.event_type in ('SESSION_OPENED','SESSION_PAUSED','SESSION_CLOSED')
+    and e.source_ref_id is null and not (p ? 'track_id' or p ? 'unit_key'))
+    or (e.policy_version = 'learning-policy-v1' and e.event_type = 'ERROR_OBSERVED')$new$),
+    ($sig$ielts_p03_private.project_versioned(learner_private.learning_events,jsonb,boolean)$sig$, $old$    when 'p04-srs-v1' then
+      perform ielts_p03_private.project_p04(e, document, write_ledger);$old$, $new$    when 'p04-srs-v1' then
+      if e.event_type = 'ERROR_OBSERVED' then
+        if write_ledger and current_user <> 'ielts_p065_executor' then
+          raise exception 'POLICY_BLOCKED' using errcode = 'P0301';
+        end if;
+        if write_ledger then perform ielts_p03_private.append_event(e); end if;
+        perform ielts_p03_private.project_v1(e);
+      else
+        perform ielts_p03_private.project_p04(e, document, write_ledger);
+      end if;$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$      if p ?| array['verified_correction','verified_cause','cause_evidence','retest_due']
+         or p->>'signature_version' <> 'p03-synthetic-category-v1'
+         or p->>'error_signature' <> concat_ws(':', p->>'skill', p->>'category', p->>'question_type')$old$, $new$      if p ?| array['verified_cause','cause_evidence','retest_due']
+         or (e.policy_version = 'p03-synthetic-v1' and (
+             p ? 'verified_correction' or p->>'signature_version' <> 'p03-synthetic-category-v1'
+             or p->>'error_signature' <> concat_ws(':', p->>'skill', p->>'category', p->>'question_type')))
+         or (e.policy_version = 'learning-policy-v1' and (
+             e.source_ref_id is null or p->>'signature_version' is distinct from 'explicit-group-v1'
+             or p->>'error_signature' is distinct from p->>'group_id'
+             or p->>'original_answer' is distinct from 'cramming'
+             or p->>'verified_correction' is distinct from 'cram'))$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$is distinct from (p->>'skill', p->>'category', p->>'question_type') or g.status <> 'open') then$old$, $new$is distinct from (p->>'skill', p->>'category', p->>'question_type')
+         or (g.status <> 'open' and (e.policy_version <> 'learning-policy-v1' or g.status not in ('retest_due','resolved')))) then$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$next_action = coalesce(excluded.next_action, error_groups.next_action);$old$, $new$next_action = coalesce(excluded.next_action, error_groups.next_action),
+        status = case when e.policy_version = 'learning-policy-v1' and error_groups.status = 'resolved' then 'open' else error_groups.status end;$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$original_answer, observed_evidence, suspected_cause, principle_ids, correction_procedure)$old$, $new$original_answer, observed_evidence, suspected_cause, principle_ids, correction_procedure, verified_correction)$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$array(select jsonb_array_elements_text(p->'principle_ids')), p->>'correction_procedure');$old$, $new$array(select jsonb_array_elements_text(p->'principle_ids')), p->>'correction_procedure', p->>'verified_correction');$new$)
   ) AS specs(signature, old_body, new_body)
   LOOP
     target := to_regprocedure(change.signature);
@@ -96,7 +141,7 @@ $patch$;
 -- other P065 projections; no public or hosted permissions are introduced.
 GRANT SELECT, INSERT ON learner_private.error_groups TO ielts_p065_executor;
 GRANT INSERT ON learner_private.error_occurrences TO ielts_p065_executor;
-GRANT UPDATE (last_seen, next_action) ON learner_private.error_groups TO ielts_p065_executor;
+GRANT UPDATE (last_seen, next_action, status) ON learner_private.error_groups TO ielts_p065_executor;
 CREATE POLICY p065_error_group_read ON learner_private.error_groups
   FOR SELECT TO ielts_p065_executor
   USING (ielts_p065_private.save_owner(learner_id));

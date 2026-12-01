@@ -784,18 +784,24 @@ def qualify_error_observation():
 
     reader = reader_for(c.bearer)
     events = []
-    for session in c.sessions[:2]:
+    approved_group = uid()
+    approved_events = []
+    for index, session in enumerate(c.sessions[:4]):
+        approved = index >= 2
+        selected_group = approved_group if approved else group
+        selected_policy = 'learning-policy-v1' if approved else 'p03-synthetic-v1'
         native = NativeBridge(c.interaction(session), session)
         before = p05.history_hash()
         revision = int(lab.state(c.owner).split(":")[0])
         captured = capture_recall(native, io.StringIO("cramming\n"), io.StringIO(),
                                   catalog=c.catalog, introduction=c.intro_event_id, revision=revision,
-                                  synthetic_error_group=group, synthetic_error_category="fixture")
-        lab.check("reviewed synthetic mismatch receives error-specific evidence without write",
+                                  **({"error_group": selected_group, "error_category": "word-form"} if approved
+                                     else {"synthetic_error_group": selected_group, "synthetic_error_category": "fixture"}))
+        lab.check("reviewed mismatch receives error-specific evidence without write " + selected_policy,
                   captured["status"] == "VALIDATED" and captured["attestation"]["scope"] ==
                   "OBJECTIVE_ERROR_OBSERVED" and p05.history_hash() == before)
         event = captured["attestation"]["event_id"]
-        events.append(event)
+        (approved_events if approved else events).append(event)
         assert native.action(uid(), "leave", exercise_id=captured["exercise_id"])["status"] == "EXERCISE_LEFT"
         action = uid()
         native.action(action, "message", text="Lưu kết quả buổi học")
@@ -814,15 +820,15 @@ def qualify_error_observation():
         saved = resume_save(native, reader, grant["reference"], manifest, execute=True)
         assert saved["status"] == "SAVE_VERIFIED", saved.get("code")
         after = p05.history_hash()
-        history = reader.first(Query.build("get_error_history", {"group_id": group, "session_id": session})).data
+        history = reader.first(Query.build("get_error_history", {"group_id": selected_group, "session_id": session})).data
         receipt = reader.first(Query.build("get_event_receipt", {"event_id": event})).data
         lab.check("persisted error occurrence and receipt agree on exact identity and revision",
                   len(history["records"]) == 1 and history["records"][0]["event_id"] == event
                   and history["records"][0]["error_id"] == event
-                  and history["records"][0]["group_id"] == group
+                  and history["records"][0]["group_id"] == selected_group
                   and history["records"][0]["session_id"] == session
                   and history["records"][0]["verified_cause"] is None
-                  and history["records"][0]["policy_version"] == "p03-synthetic-v1"
+                  and history["records"][0]["policy_version"] == selected_policy
                   and receipt["records"] == saved["receipts"]
                   and receipt["revision"] == revision + 1 and after != before)
         lab.check("error save duplicate retains exact receipt and unchanged history",
@@ -830,6 +836,12 @@ def qualify_error_observation():
                   and p05.history_hash() == after)
         lab.check("error occurrence accounts for the original activity",
                   lab.sql(f"select state from ielts_p065_private.session_activities where event_id='{event}'") == "ACCOUNTED")
+        if approved:
+            lab.check("approved policy retains canonical mismatch and correction without cause",
+                      lab.sql(f"select original_answer || ':' || verified_correction || ':' || (verified_cause is null)::text from learner_private.error_occurrences where event_id='{event}'") == "cramming:cram:true")
+    approved_history = reader.first(Query.build("get_error_history", {"group_id": approved_group})).data["records"]
+    lab.check("approved policy persists separate recurring observations in the explicitly selected group",
+              len(approved_history) == 2 and {row["event_id"] for row in approved_history} == set(approved_events))
     history = reader.first(Query.build("get_error_history", {"group_id": group})).data["records"]
     lab.check("two independent error observations retain separate occurrences in explicitly selected group",
               {row["event_id"] for row in history} == set(events) and len(history) == 2)
@@ -837,7 +849,8 @@ def qualify_error_observation():
     lab.check("foreign learner cannot retrieve error group occurrences or receipts",
               foreign.first(Query.build("get_error_history", {"group_id": group})).data["records"] == []
               and all(foreign.first(Query.build("get_event_receipt", {"event_id": event})).data["records"] == []
-                      for event in events))
+                      for event in events + approved_events)
+              and foreign.first(Query.build("get_error_history", {"group_id": approved_group})).data["records"] == [])
 
 
 if __name__ == "__main__":

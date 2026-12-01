@@ -12,7 +12,8 @@ from native_capture import PENDING, _uuid
 
 
 def capture_recall(native, reader, writer, *, catalog, introduction, revision, hinted=False,
-                   synthetic_error_group=None, synthetic_error_category=None):
+                   synthetic_error_group=None, synthetic_error_category=None,
+                   error_group=None, error_category=None):
     """Show an engine-qualified cue, obtain one response, validate exact evidence.
 
     The engine enforces same-interaction exposure and validates the answer
@@ -23,9 +24,14 @@ def capture_recall(native, reader, writer, *, catalog, introduction, revision, h
     """
     if not _uuid(introduction) or type(revision) is not int or revision < 0 or type(hinted) is not bool:
         return dict(PENDING)
-    error_only = synthetic_error_group is not None or synthetic_error_category is not None
-    if error_only and (not _uuid(synthetic_error_group) or not isinstance(synthetic_error_category, str)
-                       or not synthetic_error_category or ":" in synthetic_error_category):
+    synthetic = synthetic_error_group is not None or synthetic_error_category is not None
+    approved = error_group is not None or error_category is not None
+    if synthetic and approved:
+        return dict(PENDING)
+    error_only = synthetic or approved
+    group = synthetic_error_group if synthetic else error_group
+    category = synthetic_error_category if synthetic else error_category
+    if error_only and (not _uuid(group) or not isinstance(category, str) or not category or ":" in category):
         return dict(PENDING)
     kind = "hinted_recall" if hinted else "begin_recall"
     mode = "assisted" if hinted else "independent"
@@ -77,12 +83,14 @@ def capture_recall(native, reader, writer, *, catalog, introduction, revision, h
                         "new_context": False, "evidence": EVIDENCE_NOTE},
         }
         if error_only:
-            # A separate synthetic error-recording exercise; do not replace a
+            # A separate explicitly selected error-recording exercise; do not replace a
             # normally configured recall or invent a second observation ID.
             if outcome != "failed" or mismatch is not True:
                 return dict(PENDING)
-            event.update(event_type="ERROR_OBSERVED", policy_version=ERROR_POLICY,
-                         payload=error_payload(action, synthetic_error_group, synthetic_error_category))
+            policy = ERROR_POLICY if synthetic else POLICY
+            event.update(event_type="ERROR_OBSERVED", policy_version=policy,
+                         payload=error_payload(action, group, category, policy=policy,
+                                               catalog=catalog, response=response))
         result = native.validate_current({"version": "p06-3-assessment-proposal-v1", "event": event})
         if not isinstance(result, dict) or result.get("status") not in {"VALIDATED", "ALREADY_VALIDATED"}:
             return dict(PENDING)
