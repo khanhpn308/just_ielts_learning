@@ -771,6 +771,10 @@ def qualify_error_observation():
                       if s in result.stderr), "ERROR_EVENT_SQL_FAILED")
         print("ERROR_EVENT_DIAGNOSTIC " + label, flush=True)
         raise RuntimeError(label)
+    lab.check("legacy projector retains original column privileges",
+              lab.sql("select has_column_privilege('ielts_p03_writer','learner_private.error_groups','last_seen','UPDATE') "
+                      "and has_column_privilege('ielts_p03_writer','learner_private.error_groups','next_action','UPDATE') "
+                      "and not has_column_privilege('ielts_p03_writer','learner_private.error_groups','status','UPDATE')") == "t")
     c = ChallengeContext()
     group = uid()
 

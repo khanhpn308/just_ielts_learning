@@ -117,7 +117,8 @@ def _first_save_request(transport, independent_approval):
                     or document["scope"]["owner_id"] != OWNER
                     or not {"expected_activity_revision", "expected_activity_digest"} <= set(body)):
                 raise Denied("R04_FIRST_SAVE_SCOPE_DENIED")
-            if independent_approval(document["scope"], document["body"]) is not True:
+            from copy import deepcopy
+            if independent_approval(deepcopy(document["scope"]), deepcopy(document["body"])) is not True:
                 return {"status": "REJECTED", "code": "INDEPENDENT_APPROVAL_NOT_RECEIVED"}
             # Forward the frozen request, not a subsequently mutated body.
             scope, body = document["scope"], document["body"]

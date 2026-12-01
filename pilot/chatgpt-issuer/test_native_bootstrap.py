@@ -106,7 +106,22 @@ class Integration(unittest.TestCase):
         request = _first_save_request(Transport(), lambda *_: False)
         self.assertEqual(request(scope, "authorize", body)["code"], "INDEPENDENT_APPROVAL_NOT_RECEIVED")
         self.assertEqual(calls, [])
-        request = _first_save_request(Transport(), lambda *_: True)
+        def review_and_mutate(reviewed_scope, reviewed_body):
+            reviewed_scope["owner_id"] = str(uuid4())
+            reviewed_scope["installation_id"] = str(uuid4())
+            reviewed_body["session_id"] = str(uuid4())
+            reviewed_body["manifest"]["initial_owner_revision"] = 1
+            reviewed_body["manifest"]["required_event_ids"].clear()
+            reviewed_body["confirmation"]["proposal_digest"] = "b"*64
+            reviewed_body["expected_activity_revision"] = 2
+            reviewed_body["expected_activity_digest"] = "c"*64
+            return True
+        def unavailable(*_):
+            raise OSError("fixture unavailable")
+        with self.assertRaises(OSError):
+            _first_save_request(Transport(), unavailable)(scope, "authorize", body)
+        self.assertEqual(calls, [])
+        request = _first_save_request(Transport(), review_and_mutate)
         self.assertEqual(request(scope, "authorize", body), {"status": "DENIED"})
         self.assertEqual(calls, [(scope, "authorize", body)])
         for operation in ("issue", "register", "stop", "reconcile"):

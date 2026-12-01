@@ -113,8 +113,11 @@ BEGIN
              or p->>'verified_correction' is distinct from 'cram'))$new$),
     ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$is distinct from (p->>'skill', p->>'category', p->>'question_type') or g.status <> 'open') then$old$, $new$is distinct from (p->>'skill', p->>'category', p->>'question_type')
          or (g.status <> 'open' and (e.policy_version <> 'learning-policy-v1' or g.status not in ('retest_due','resolved')))) then$new$),
-    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$next_action = coalesce(excluded.next_action, error_groups.next_action);$old$, $new$next_action = coalesce(excluded.next_action, error_groups.next_action),
-        status = case when e.policy_version = 'learning-policy-v1' and error_groups.status = 'resolved' then 'open' else error_groups.status end;$new$),
+    ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$next_action = coalesce(excluded.next_action, error_groups.next_action);$old$, $new$next_action = coalesce(excluded.next_action, error_groups.next_action);
+      if e.policy_version = 'learning-policy-v1' and g.status = 'resolved' then
+        update learner_private.error_groups set status = 'open'
+          where learner_id = owner_id and group_id = (p->>'group_id')::uuid and status = 'resolved';
+      end if;$new$),
     ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$original_answer, observed_evidence, suspected_cause, principle_ids, correction_procedure)$old$, $new$original_answer, observed_evidence, suspected_cause, principle_ids, correction_procedure, verified_correction)$new$),
     ($sig$ielts_p03_private.project_v1(learner_private.learning_events)$sig$, $old$array(select jsonb_array_elements_text(p->'principle_ids')), p->>'correction_procedure');$old$, $new$array(select jsonb_array_elements_text(p->'principle_ids')), p->>'correction_procedure', p->>'verified_correction');$new$)
   ) AS specs(signature, old_body, new_body)
