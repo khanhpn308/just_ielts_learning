@@ -115,6 +115,23 @@ class Contract(unittest.TestCase):
         with self.assertRaisesRegex(OSError, "^NATIVE_DB_UNAVAILABLE_OR_OUTCOME_UNKNOWN$"):
             self.transport.durable(self.scope, "execute", {})
 
+    def test_snapshot_denial_is_not_generic_connection_failure(self):
+        class PermissionFailure(Exception):
+            sqlstate = "42501"
+        original = self.driver.execute
+        def execute(query, params):
+            if "ielts_p064_private.request_v1" in query:
+                raise PermissionFailure()
+            return original(query, params)
+        self.driver.execute = execute
+        with self.assertRaisesRegex(Denied, "^NATIVE_SNAPSHOT_PERMISSION_DENIED$"):
+            self.transport.consent(self.scope, "snapshot", {})
+        with self.assertRaisesRegex(OSError, "^NATIVE_DB_UNAVAILABLE_OR_OUTCOME_UNKNOWN$"):
+            self.transport.consent(self.scope, "issue", {})
+        self.driver.connect_fail = True
+        with self.assertRaisesRegex(OSError, "^NATIVE_DB_UNAVAILABLE_OR_OUTCOME_UNKNOWN$"):
+            self.transport.consent(self.scope, "snapshot", {})
+
     def test_no_admin_or_same_password(self):
         with self.assertRaises(Denied):
             RestrictedConnection("postgres", "fixture", self.cert, connect=self.driver)

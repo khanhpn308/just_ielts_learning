@@ -111,7 +111,17 @@ class RestrictedConnection:
                     expected = (self._role, self._role, True, True, False, True, True, True, True, True)
                     if cur.fetchone() != expected:
                         raise Denied("NATIVE_DB_ROLE_MISMATCH")
-                    cur.execute(statement, params)
+                    try:
+                        cur.execute(statement, params)
+                    except Exception as exc:
+                        # Classify SQLSTATE only for the fixed non-mutating
+                        # P064 snapshot. Writer outcomes stay unknown.
+                        if (self._role == SAVE and statement ==
+                                "select ielts_p064_private.request_v1(%s::jsonb,%s::text,%s::jsonb)"
+                                and len(params) == 3 and params[1] == "snapshot"
+                                and getattr(exc, "sqlstate", None) == "42501"):
+                            raise Denied("NATIVE_SNAPSHOT_PERMISSION_DENIED") from None
+                        raise
                     row = cur.fetchone()
                     if row is None or len(row) != 1:
                         raise Denied("NATIVE_DB_RESULT_INVALID")
