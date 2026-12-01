@@ -1,7 +1,7 @@
 """R04.3 candidate: private native transport, no provisioning or public endpoint.
 
 The trusted operator bootstrap supplies the actual DB driver and credentials.
-Direct pilot endpoint only. No pooler fallback, no admin login, no settings.
+Fixed pilot direct or session pooler endpoint. No automatic fallback, admin login or settings.
 This module is not an MCP tool and must never be exposed to a model.
 """
 import json
@@ -11,7 +11,11 @@ from uuid import UUID
 
 from native_auth import Denied, OWNER
 
-HOST = "db.lltwknjrtxqmsosmjuwv.supabase.co"
+PROJECT_REF = "lltwknjrtxqmsosmjuwv"
+HOST = f"db.{PROJECT_REF}.supabase.co"
+POOLER_HOST = "aws-1-ap-southeast-1.pooler.supabase.com"
+DIRECT = "direct"
+SESSION_POOLER = "session_pooler"
 INGRESS = "ielts_r04_ingress"
 SAVE = "ielts_r04_save"
 GROUPS = {INGRESS: "ielts_p063_ingress", SAVE: "ielts_p064_save"}
@@ -35,6 +39,14 @@ ROLE_CHECK = """select session_user::text, current_user::text,
        not pg_has_role(session_user, 'ielts_p065_executor', 'MEMBER'),
        not pg_has_role(session_user, 'ielts_p064_settings', 'MEMBER')
   from pg_catalog.pg_roles r where r.rolname = session_user"""
+BACKEND_TLS_CHECK = """select coalesce((select ssl and version in ('TLSv1.2', 'TLSv1.3')
+  from pg_catalog.pg_stat_ssl where pid = pg_catalog.pg_backend_pid()), false),
+  current_database() = 'postgres'"""
+SESSION_SETTINGS = (
+    "set local search_path = pg_catalog",
+    "set local statement_timeout = '12s'",
+    "set local lock_timeout = '5s'",
+)
 MAX_JSON = 2_097_152
 
 
@@ -56,12 +68,15 @@ def document(value):
 class RestrictedConnection:
     """Fixed connection configuration. Driver must implement psycopg 3 semantics."""
 
-    def __init__(self, role, password, rootcert, *, connect):
+    def __init__(self, role, password, rootcert, *, connect, mode=DIRECT):
+        if type(mode) is not str or mode not in (DIRECT, SESSION_POOLER):
+            raise Denied("NATIVE_CONNECTION_MODE_DENIED")
         if role not in GROUPS or not isinstance(password, str) or not password:
             raise Denied("NATIVE_ROLE_DENIED")
         if not isinstance(rootcert, (str, Path)) or not Path(rootcert).is_file():
             raise Denied("NATIVE_CA_REQUIRED")
         self._role = role
+        self._mode = mode
         self._password = password
         self._rootcert = str(Path(rootcert).resolve())
         self._connect = connect
@@ -73,13 +88,25 @@ class RestrictedConnection:
         opposite = GROUPS[SAVE if self._role == INGRESS else INGRESS]
         try:
             # Explicit keyword parameters, never a caller-supplied DSN.
-            with self._connect(host=HOST, hostaddr="", port=5432, dbname="postgres",
-                               user=self._role, password=self._password,
-                               sslmode="verify-full", sslrootcert=self._rootcert,
-                               connect_timeout=10, gssencmode="disable",
-                               options="-c statement_timeout=12000 -c lock_timeout=5000 -c search_path=pg_catalog",
-                               autocommit=False) as conn:
+            pooled = self._mode == SESSION_POOLER
+            with self._connect(host=POOLER_HOST if pooled else HOST, hostaddr="", port=5432,
+                               dbname="postgres",
+                               user=f"{self._role}.{PROJECT_REF}" if pooled else self._role,
+                               password=self._password, sslmode="verify-full",
+                               sslrootcert=self._rootcert, ssl_min_protocol_version="TLSv1.2",
+                               connect_timeout=10, gssencmode="disable", autocommit=False) as conn:
+                if conn.pgconn.ssl_in_use is not True:
+                    raise Denied("NATIVE_CLIENT_TLS_REQUIRED")
                 with conn.cursor() as cur:
+                    # Apply transaction-local settings explicitly: the pooler need not
+                    # forward arbitrary startup options to a reused backend.
+                    for setting in SESSION_SETTINGS:
+                        cur.execute(setting, ())
+                    cur.execute(BACKEND_TLS_CHECK, ())
+                    if cur.fetchone() != (True, True):
+                        raise Denied("NATIVE_BACKEND_TLS_OR_DATABASE_MISMATCH")
+                    # The suffixed pooler wire username must resolve to the original
+                    # unqualified PostgreSQL session_user/current_user, never postgres.
                     cur.execute(ROLE_CHECK, (GROUPS[self._role], opposite))
                     expected = (self._role, self._role, True, True, False, True, True, True, True, True)
                     if cur.fetchone() != expected:
@@ -103,7 +130,7 @@ class NativeTransport:
     def __init__(self, *, session, bearer, installation, resource, client, ingress, save, learning_session=None):
         if (type(ingress) is not RestrictedConnection or ingress._role != INGRESS
                 or type(save) is not RestrictedConnection or save._role != SAVE
-                or ingress._password == save._password):
+                or ingress._password == save._password or ingress._mode != save._mode):
             raise Denied("NATIVE_ROLE_SEPARATION_REQUIRED")
         self._session = session
         self._bearer = bearer

@@ -8,7 +8,7 @@ from uuid import uuid4
 
 from native_auth import Denied
 from native_bootstrap import CLIENT, RESOURCE, _compose, pinned_driver, read_transport
-from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE
+from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, SESSION_POOLER, POOLER_HOST
 from test_native_transport import Identity, Driver, INSTALL, SESSION, AUTH, EXP
 from native_auth import OWNER
 
@@ -45,6 +45,8 @@ class Integration(unittest.TestCase):
 
     def test_driver_version(self):
         self.assertTrue(callable(pinned_driver()))
+        from psycopg import pq
+        self.assertTrue(hasattr(pq.PGconn, 'ssl_in_use'))
 
     def test_no_lab_environment_and_bound_verifier(self):
         with patch.dict(os.environ, {}, clear=True):
@@ -53,6 +55,17 @@ class Integration(unittest.TestCase):
             self.assertEqual(ingress._connection, (INSTALL, OWNER, SESSION, AUTH, EXP))
             self.assertEqual(ingress._live().key, "Asia/Ho_Chi_Minh")
             self.assertEqual(ingress.submission.call("read", {"session_id": SESSION}), {"status": "OK"})
+
+    def test_pooler_engine_composition_and_write_guard(self):
+        self.transport._ingress._mode = self.transport._save._mode = SESSION_POOLER
+        bridge = self.bridge()
+        self.assertEqual(bridge._ingress._live().key, "Asia/Ho_Chi_Minh")
+        self.assertEqual(bridge._ingress.submission.call("read", {"session_id": SESSION}), {"status": "OK"})
+        self.assertTrue(all(args["host"] == POOLER_HOST for q, args in self.driver.calls if q == "connect"))
+        before = len(self.driver.calls)
+        with self.assertRaisesRegex(Denied, "R04_QUALIFICATION_WRITE_DISABLED"):
+            bridge._ingress.submission.call("execute", {"session_id": SESSION})
+        self.assertEqual(len(self.driver.calls), before)
 
     def test_readonly_guard_at_all_three_boundaries(self):
         bridge = self.bridge()

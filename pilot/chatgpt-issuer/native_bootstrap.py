@@ -6,7 +6,7 @@ Only read operations cross the qualification boundary, even if approval is attem
 """
 from importlib.metadata import version
 from native_auth import Denied, HostedNativeSession
-from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, canonical_uuid
+from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, DIRECT, canonical_uuid
 
 DRIVER_VERSION = "3.3.9"
 RESOURCE = "urn:ielts:r04:hosted-pilot"
@@ -65,7 +65,7 @@ def _compose(auth, transport, learning_session, *, catalog, corpus, opening_chec
 
 
 def qualification_bridge(auth, *, installation, learning_session, rootcert,
-                         ingress_password, save_password):
+                         ingress_password, save_password, mode=DIRECT):
     """Explicitly read-only hosted candidate; never provision logins or enrollments."""
     from corpus import Corpus
     from evidence import Catalog, ROOT, PIN, ITEM
@@ -77,8 +77,8 @@ def qualification_bridge(auth, *, installation, learning_session, rootcert,
     connect = pinned_driver()
     transport = NativeTransport(session=auth, bearer=auth._token, installation=installation,
                                 resource=RESOURCE, client=CLIENT,
-                                ingress=RestrictedConnection(INGRESS, ingress_password, rootcert, connect=connect),
-                                save=RestrictedConnection(SAVE, save_password, rootcert, connect=connect),
+                                ingress=RestrictedConnection(INGRESS, ingress_password, rootcert, connect=connect, mode=mode),
+                                save=RestrictedConnection(SAVE, save_password, rootcert, connect=connect, mode=mode),
                                 learning_session=learning_session)
     return _compose(auth, transport, learning_session, catalog=Catalog(),
                     corpus=Corpus(ROOT, PIN, private_projection=True),

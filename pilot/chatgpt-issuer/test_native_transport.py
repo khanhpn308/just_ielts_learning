@@ -3,7 +3,9 @@ import tempfile
 import unittest
 from pathlib import Path
 from native_auth import Denied, OWNER
-from native_transport import NativeTransport, RestrictedConnection, HOST, INGRESS, SAVE, ROLE_CHECK
+from native_transport import (NativeTransport, RestrictedConnection, HOST, POOLER_HOST, PROJECT_REF,
+                              DIRECT, SESSION_POOLER, INGRESS, SAVE, ROLE_CHECK,
+                              BACKEND_TLS_CHECK, SESSION_SETTINGS)
 
 INSTALL = "11111111-1111-4111-8111-111111111111"
 AUTH = "22222222-2222-4222-8222-222222222222"
@@ -23,9 +25,17 @@ class Driver:
         self.role = None
         self.wrong = False
         self.fail = False
+        self.ssl_in_use = True
+        self.backend_ssl = True
+        self.correct_db = True
+        self.wire_identity = False
+        self.pgconn = self
+        self.connect_fail = False
     def __call__(self, **kwargs):
         self.calls.append(("connect", kwargs))
-        self.role = kwargs["user"]
+        if self.connect_fail:
+            raise RuntimeError("fixture connection failure")
+        self.role = kwargs["user"] if self.wire_identity else kwargs["user"].split(".")[0]
         return self
     def __enter__(self): return self
     def __exit__(self, *args): return False
@@ -33,9 +43,11 @@ class Driver:
     def execute(self, query, params):
         self.calls.append((query, params))
         self.query = query
-        if self.fail and query != ROLE_CHECK:
+        if self.fail and query not in (ROLE_CHECK, BACKEND_TLS_CHECK, *SESSION_SETTINGS):
             raise RuntimeError("secret diagnostic")
     def fetchone(self):
+        if self.query == BACKEND_TLS_CHECK:
+            return self.backend_ssl, self.correct_db
         if self.query == ROLE_CHECK:
             return (self.role, self.role, not self.wrong, True, False, True, True, True, True, True)
         return ("Asia/Ho_Chi_Minh",) if "context_v1" in self.query else ({"status": "OK"},)
@@ -95,7 +107,8 @@ class Contract(unittest.TestCase):
         self.driver.wrong = True
         with self.assertRaisesRegex(Denied, "NATIVE_DB_ROLE_MISMATCH"):
             self.transport.authority("context_v1", self.params)
-        self.assertEqual(len(self.driver.calls), 2)
+        self.assertEqual(self.driver.calls[-1][0], ROLE_CHECK)
+        self.assertEqual(len(self.driver.calls), 6)
 
     def test_unknown_outcome_sanitized(self):
         self.driver.fail = True
@@ -113,6 +126,61 @@ class Contract(unittest.TestCase):
     def test_missing_ca(self):
         with self.assertRaises(Denied):
             RestrictedConnection(INGRESS, "fixture", self.cert.with_name("missing"), connect=self.driver)
+
+    def pooled(self):
+        ingress = RestrictedConnection(INGRESS, "ingress-fixture", self.cert, connect=self.driver, mode=SESSION_POOLER)
+        save = RestrictedConnection(SAVE, "save-fixture", self.cert, connect=self.driver, mode=SESSION_POOLER)
+        return NativeTransport(session=self.identity, bearer="bound", installation=INSTALL,
+                               resource="urn:pilot", client="native", ingress=ingress, save=save)
+
+    def test_session_pooler_endpoints_both_roles(self):
+        pooled = self.pooled()
+        self.assertEqual(pooled.authority("context_v1", self.params), "Asia/Ho_Chi_Minh")
+        self.assertEqual(pooled.durable(self.scope, "read", {}), {"status": "OK"})
+        opts = [args for query, args in self.driver.calls if query == "connect"]
+        self.assertEqual([o["user"] for o in opts], [f"{INGRESS}.{PROJECT_REF}", f"{SAVE}.{PROJECT_REF}"])
+        for o in opts:
+            self.assertEqual((o["host"], o["port"], o["dbname"], o["sslmode"], o["ssl_min_protocol_version"]),
+                             (POOLER_HOST, 5432, "postgres", "verify-full", "TLSv1.2"))
+            self.assertNotIn("options", o)
+        queries = [q for q, _ in self.driver.calls]
+        self.assertEqual(queries[1:6], [*SESSION_SETTINGS, BACKEND_TLS_CHECK, ROLE_CHECK])
+
+    def test_reject_unknown_mode_and_mixed_mode(self):
+        for mode in ("transaction_pooler", "auto", "arbitrary-host", None, []):
+            with self.assertRaises(Denied):
+                RestrictedConnection(INGRESS, "fixture", self.cert, connect=self.driver, mode=mode)
+        with self.assertRaises(Denied):
+            NativeTransport(session=self.identity, bearer="bound", installation=INSTALL,
+                            resource="urn:pilot", client="native", ingress=self.ingress, save=self.pooled()._save)
+        self.assertEqual(self.driver.calls, [])
+
+    def test_no_client_tls_fails_before_sql(self):
+        self.driver.ssl_in_use = False
+        with self.assertRaisesRegex(Denied, "NATIVE_CLIENT_TLS_REQUIRED"):
+            self.pooled().authority("context_v1", self.params)
+        self.assertEqual(len(self.driver.calls), 1)
+
+    def test_backend_tls_or_database_failure(self):
+        for ssl, db in ((False, True), (True, False), (None, True)):
+            self.driver.calls.clear()
+            self.driver.backend_ssl, self.driver.correct_db = ssl, db
+            with self.assertRaisesRegex(Denied, "NATIVE_BACKEND_TLS_OR_DATABASE_MISMATCH"):
+                self.pooled().authority("context_v1", self.params)
+            self.assertEqual(self.driver.calls[-1][0], BACKEND_TLS_CHECK)
+
+    def test_pooler_wire_username_is_not_backend_identity(self):
+        self.driver.wire_identity = True
+        with self.assertRaisesRegex(Denied, "NATIVE_DB_ROLE_MISMATCH"):
+            self.pooled().authority("context_v1", self.params)
+        self.assertEqual(self.driver.calls[-1][0], ROLE_CHECK)
+
+    def test_failure_does_not_fallback(self):
+        self.driver.connect_fail = True
+        with self.assertRaises(OSError):
+            self.pooled().authority("context_v1", self.params)
+        self.assertEqual(len(self.driver.calls), 1)
+        self.assertEqual(self.driver.calls[0][1]["host"], POOLER_HOST)
 
 if __name__ == "__main__":
     unittest.main()
