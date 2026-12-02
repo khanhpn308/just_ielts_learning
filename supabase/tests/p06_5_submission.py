@@ -188,11 +188,11 @@ def mixed_and_recovery(s):
     # A fault in the second policy chunk must undo the already-executed opening.
     before = s.transaction_state()
     lab.sql("""
-      create function ielts_p065_private.atomic_fixture_fault() returns trigger language plpgsql as $
+      create function ielts_p065_private.atomic_fixture_fault() returns trigger language plpgsql as $atomic_fixture$
       begin
         if new.chunk = 1 then raise exception 'synthetic atomic fault' using errcode = 'P0301'; end if;
         return new;
-      end $;
+      end $atomic_fixture$;
       create trigger atomic_fixture_fault after insert on ielts_p065_private.progress
       for each row execute function ielts_p065_private.atomic_fixture_fault();
     """)

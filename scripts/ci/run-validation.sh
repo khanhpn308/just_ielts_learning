@@ -103,6 +103,10 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
             router_location = re.match(r'^\s*File "[^"]*/tutor/p06-2/(conformance\.py|routing\.py|corpus\.py|challenge\.py|retrieval\.py)", line ([0-9]{1,4}),', line)
             if router_location:
                 readback_lines.append(router_location[1] + ":" + router_location[2])
+        if Path(sys.argv[1]).name == "p065-runtime-replay.log":
+            location = re.match(r'^\s*File "[^"]*/supabase/tests/(p06_5_submission\.py|p06_5_challenge\.py|p03_http\.py|p05_http\.py|p06_4_consent\.py)", line ([0-9]{1,4}),', line)
+            if location:
+                readback_lines.append(location[1] + ":" + location[2])
         if line.startswith("FAIL: "):
             counts["unittest_failure"] += 1
         elif line.startswith("ERROR: "):

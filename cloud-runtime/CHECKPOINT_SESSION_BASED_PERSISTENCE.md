@@ -36,3 +36,6 @@ Target: INTENT_DRIVEN_FULL_LEARNING_E2E_PASS — NOT ACHIEVED.
 ## S05 atomic execution candidate
 - Added private, security-invoker `execute_atomic_v1` over existing registered and explicitly authorized manifest execution, with one SQL invocation, transaction-wide rollback on any failed chunk, exact receipt verification, idempotent retry, and legacy-prefix refusal. Candidate lab only; no hosted migration or runtime activation. P065 test suite now includes second-chunk fault rollback, authorization denial and 96-event atomic closure/retry. Existing learner capture, dynamic session IDs, optional revision and trusted consent wiring remain unfinished.
 - Dockerfile includes new scoped context adapter. Both cloud-runtime build and P065 validation must pass before hosted migration or deployment.
+
+## CI correction
+- Cloud-runtime build 46852555872 SUCCESS on a8cba8b; P065 run 46852565727 FAILED after 13 PASS markers (CalledProcessError). Inspection found malformed single-dollar SQL quoting in the new synthetic fault trigger, corrected with named dollar quoting. Added bounded synthetic source-line diagnostics. Re-run required; no deployment or learner writes.
