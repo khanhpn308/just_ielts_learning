@@ -32,3 +32,7 @@ Target: INTENT_DRIVEN_FULL_LEARNING_E2E_PASS — NOT ACHIEVED.
 
 ## S03 runtime candidate
 - Regression 46850394958 completed SUCCESS on 883cbe0. Added authenticated `get_learning_context` MCP transport, native one-RPC adapter, input and result scope validation, and synthetic HTTP coverage. Feature gate `IELTS_ENABLE_SCOPED_CONTEXT=1` defaults off; no hosted SQL activation or deploy. Existing tools unchanged. S05 remains pending.
+
+## S05 atomic execution candidate
+- Added private, security-invoker `execute_atomic_v1` over existing registered and explicitly authorized manifest execution, with one SQL invocation, transaction-wide rollback on any failed chunk, exact receipt verification, idempotent retry, and legacy-prefix refusal. Candidate lab only; no hosted migration or runtime activation. P065 test suite now includes second-chunk fault rollback, authorization denial and 96-event atomic closure/retry. Existing learner capture, dynamic session IDs, optional revision and trusted consent wiring remain unfinished.
+- Dockerfile includes new scoped context adapter. Both cloud-runtime build and P065 validation must pass before hosted migration or deployment.

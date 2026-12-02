@@ -33,6 +33,8 @@ from submission import DurableIngress, Submission
 
 
 def query(scope, operation, body):
+    if operation == "execute_atomic":
+        return f"select ielts_p065_private.execute_atomic_v1({literal(scope)},{literal(body)});"
     return f"select ielts_p065_private.request_v1({literal(scope)},{lab.sql_value(operation)},{literal(body)});"
 
 
@@ -182,6 +184,29 @@ def mixed_and_recovery(s):
         assert lab.sql(f"select pg_terminate_backend({pid},5000)") == "t"
     lab.check("backend crash before commit rolls back ledger, projections and progress",
               s.transaction_state() == before and s.client.read(ref)["committed_chunks"] == 0)
+
+    # A fault in the second policy chunk must undo the already-executed opening.
+    before = s.transaction_state()
+    lab.sql("""
+      create function ielts_p065_private.atomic_fixture_fault() returns trigger language plpgsql as $
+      begin
+        if new.chunk = 1 then raise exception 'synthetic atomic fault' using errcode = 'P0301'; end if;
+        return new;
+      end $;
+      create trigger atomic_fixture_fault after insert on ielts_p065_private.progress
+      for each row execute function ielts_p065_private.atomic_fixture_fault();
+    """)
+    failed = execute(s.scope, "execute_atomic", ref)
+    lab.check("atomic failure in second chunk rolls back the entire session and receipts",
+              failed.get("code") == "ATOMIC_ROLLED_BACK" and s.transaction_state() == before
+              and s.client.read(ref)["committed_chunks"] == 0)
+    lab.sql("""
+      drop trigger atomic_fixture_fault on ielts_p065_private.progress;
+      drop function ielts_p065_private.atomic_fixture_fault();
+    """)
+    lab.check("atomic caller cannot inject identity or execute another installation",
+              execute(s.scope, "execute_atomic", ref | {"owner_id": uid()})["code"] == "INVALID_ATOMIC_REFERENCE"
+              and execute(s.scope | {"installation_id": uid()}, "execute_atomic", ref)["status"] == "DENIED")
 
     delayed = True
 
@@ -557,9 +582,18 @@ def byte_manifest(s):
     lab.check("real manifest splits under the UTF-8 byte ceiling with fewer than 100 lexical events",
               len(lexical) == 2 and sum(len(p["document"]["events"]) for p in lexical) == 94
               and all(len(canonical(p["document"])) <= 262144 for p in lexical))
-    state = s.client.resume(ref)
-    lab.check("byte-limited chunks retain exact dependency order, receipts and final read-back",
-              state["status"] == "CLOSED_VERIFIED" and sum(map(len, state["receipts"])) == 96)
+    before = s.revision()
+    state = execute(s.scope, "execute_atomic", ref)
+    lab.check("one atomic SQL invocation persists all byte-limited chunks and final closure",
+              state["status"] == "ATOMIC_SAVE_VERIFIED" and state["engine_status"] == "CLOSED_VERIFIED"
+              and state["write_performed"] and sum(map(len, state["receipts"])) == 96
+              and s.revision() == before + 96)
+    stable = s.transaction_state()
+    retry = execute(s.scope, "execute_atomic", ref)
+    lab.check("atomic retry returns identical verified receipts without another write",
+              retry["status"] == "ATOMIC_SAVE_VERIFIED" and retry["already_saved"]
+              and not retry["write_performed"] and retry["receipts"] == state["receipts"]
+              and s.transaction_state() == stable)
 
 
 def activity_fence_recovery(s):

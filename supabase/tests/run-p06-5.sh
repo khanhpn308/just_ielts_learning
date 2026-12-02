@@ -121,6 +121,7 @@ psql_lab -U postgres -Atc 'select version()'
 for migration in supabase/migrations/*_p0[12345]_*.sql supabase/migrations/*_p06_3_evidence.sql supabase/migrations/*_p06_4_save_authorization.sql supabase/migrations/*_p06_5_*.sql; do
   psql_lab -U postgres --single-transaction < "$migration" >/dev/null
 done
+psql_lab -U postgres --single-transaction < cloud-runtime/atomic-save-candidate.sql >/dev/null
 psql_lab -U postgres -Atc "
   select not has_schema_privilege(
     'authenticated',
@@ -136,6 +137,9 @@ psql_lab -U postgres -Atc "
     and not has_function_privilege('authenticated','ielts_p065_private.request_v1(jsonb,text,jsonb)','execute')
     and not has_function_privilege('anon','ielts_p065_private.request_v1(jsonb,text,jsonb)','execute')
     and not has_function_privilege('service_role','ielts_p065_private.request_v1(jsonb,text,jsonb)','execute')
+    and not has_function_privilege('anon','ielts_p065_private.execute_atomic_v1(jsonb,jsonb)','execute')
+    and not has_function_privilege('authenticated','ielts_p065_private.execute_atomic_v1(jsonb,jsonb)','execute')
+    and not has_function_privilege('service_role','ielts_p065_private.execute_atomic_v1(jsonb,jsonb)','execute')
 " | grep -qx t
 printf '%s\n' 'PASS default migration has no enabled durable executor'
 psql_lab -U supabase_admin --single-transaction < supabase/p02/auth-grants.sql >/dev/null

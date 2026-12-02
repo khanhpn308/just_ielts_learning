@@ -24,7 +24,7 @@ COPY tutor/p06-6/ /app/tutor/p06-6/
 COPY supabase/p06-1/contract.py /app/supabase/p06-1/
 COPY supabase/p04/lexical.py /app/supabase/p04/
 COPY docs/learner-state/ /app/docs/learner-state/
-COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs cloud-runtime/mcp-read.mjs cloud-runtime/test-mcp-read.mjs cloud-runtime/oidc-adapter.mjs cloud-runtime/oidc-storage.py cloud-runtime/test-oidc-adapter.mjs cloud-runtime/issuer.mjs cloud-runtime/native-read.mjs /app/cloud-runtime/
+COPY cloud-runtime/verify-runtime.py cloud-runtime/server.mjs cloud-runtime/test-server.mjs cloud-runtime/mcp-read.mjs cloud-runtime/test-mcp-read.mjs cloud-runtime/oidc-adapter.mjs cloud-runtime/oidc-storage.py cloud-runtime/test-oidc-adapter.mjs cloud-runtime/issuer.mjs cloud-runtime/native-read.mjs cloud-runtime/learning-context.mjs /app/cloud-runtime/
 # Exact authored pilot dependencies; no .git, learner state, or whole corpus.
 COPY indexes/vocabulary_index.json indexes/library_units.json /app/cloud-catalog/indexes/
 COPY curriculum/tracks.json curriculum/topics.json /app/cloud-catalog/curriculum/
