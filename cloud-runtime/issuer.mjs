@@ -225,7 +225,7 @@ const mcp=createReadMcp({studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,v
  const state=await recoveryRead(native,name);
  if(name!=='resume_learning'||!studySave||state.status!=='OK'||!state.checkpoint?.session_id)return state;
  try{
-  const result=await runWorker(native,'study_recovery',{});
+  const result=await runWorker({token:native.token,session:native.session,exp:native.exp},'study_recovery',{});
   if(result?.write_performed!==false||result.revision!==state.revision||
       result.session_id!==state.checkpoint.session_id||
       !['SAVE_VERIFIED','PENDING','EXPIRED','FAILED','UNCERTAIN','NO_REGISTERED_SAVE'].includes(result.save_state))
