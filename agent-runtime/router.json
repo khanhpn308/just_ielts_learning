@@ -16,312 +16,47 @@
       "progress/checkpoint.json",
       "progress/analytics/overview.json"
     ],
-    "resume": [
-      "progress/manifest.json",
-      "progress/active-session.json",
-      "progress/checkpoint.json"
-    ],
-    "progress": [
-      "progress/manifest.json",
-      "progress/analytics/overview.json"
-    ],
-    "indexed": [
-      "progress/manifest.json"
-    ]
+    "resume": ["progress/manifest.json", "progress/active-session.json", "progress/checkpoint.json"],
+    "progress": ["progress/manifest.json", "progress/analytics/overview.json"],
+    "indexed": ["progress/manifest.json"]
   },
   "intents": {
-    "START_LEARNING": {
-      "examples": [
-        "Bắt đầu buổi học"
-      ],
-      "contract": "session",
-      "state": "overview",
-      "operation": "start",
-      "optional": "requests",
-      "approval": "tracked_start",
-      "result": "exclusive metadata lock or resume"
-    },
-    "LEARN_VOCABULARY": {
-      "examples": [
-        "Học từ vựng"
-      ],
-      "contract": "study",
-      "material": "vocabulary",
-      "result": "target lesson and exercise"
-    },
-    "LEARN_COLLOCATIONS": {
-      "examples": [
-        "Học collocation"
-      ],
-      "contract": "study",
-      "material": "collocations",
-      "result": "collocation lesson"
-    },
-    "LEARN_PARAPHRASE": {
-      "examples": [
-        "Học paraphrase"
-      ],
-      "contract": "study",
-      "material": "paraphrases",
-      "result": "paraphrase lesson"
-    },
-    "LEARN_GRAMMAR": {
-      "examples": [
-        "Học ngữ pháp"
-      ],
-      "contract": "study",
-      "material": "grammar",
-      "result": "grammar pattern and exercise"
-    },
-    "LEARN_TOPIC": {
-      "examples": [
-        "Học chủ đề"
-      ],
-      "contract": "study",
-      "material": "vocabulary",
-      "result": "selected topic lesson"
-    },
-    "PRACTICE_READING": {
-      "examples": [
-        "Luyện Reading"
-      ],
-      "contract": "study",
-      "material": "reading",
-      "result": "selected passage and questions"
-    },
-    "PRACTICE_LISTENING": {
-      "examples": [
-        "Luyện Listening"
-      ],
-      "contract": "study",
-      "material": "listening",
-      "result": "selected questions and audio availability"
-    },
-    "PRACTICE_WRITING": {
-      "examples": [
-        "Luyện Writing",
-        "Cho tôi đề Writing"
-      ],
-      "contract": "study",
-      "material": "writing",
-      "result": "selected task prompt"
-    },
-    "PRACTICE_SPEAKING": {
-      "examples": [
-        "Luyện Speaking",
-        "Cho tôi một đề Speaking"
-      ],
-      "contract": "study",
-      "material": "speaking",
-      "result": "selected part prompt"
-    },
-    "SUBMIT_ANSWERS": {
-      "examples": [
-        "Nộp bài",
-        "Chấm bài Writing",
-        "Chấm bài Speaking"
-      ],
-      "contract": "assess",
-      "evidence": "actual submission and original scope",
-      "result": "rubric feedback and observations in chat"
-    },
-    "REVIEW_DUE": {
-      "examples": [
-        "Hôm nay ôn gì",
-        "Ôn tập từ vựng"
-      ],
-      "contract": "study",
-      "state": "indexed",
-      "index": "by_due_date",
-      "optional": "requests",
-      "result": "ranked bounded review"
-    },
-    "REVIEW_ERRORS": {
-      "examples": [
-        "Xem lỗi sai",
-        "Sửa lỗi sai"
-      ],
-      "contract": "study",
-      "state": "indexed",
-      "index": "by_error",
-      "result": "observed errors and independent retest"
-    },
-    "REVIEW_TOPIC": {
-      "examples": [
-        "Ôn chủ đề"
-      ],
-      "contract": "study",
-      "state": "indexed",
-      "index": "by_topic",
-      "result": "topic review and coverage"
-    },
-    "GET_PROGRESS": {
-      "examples": [
-        "Xem tiến độ"
-      ],
-      "contract": "session",
-      "state": "progress",
-      "result": "saved overview and requested breakdown"
-    },
-    "GET_STUDY_PLAN": {
-      "examples": [
-        "Hôm nay học gì",
-        "Xem lịch học",
-        "Hôm nay tôi nên học gì"
-      ],
-      "content": [
-        "principles/general/weekly-fluency-schedule.md"
-      ],
-      "result": "standard schedule"
-    },
-    "GET_ROADMAP": {
-      "examples": [
-        "Xem lộ trình"
-      ],
-      "content": [
-        "ROADMAP.md",
-        "curriculum/tracks.json"
-      ],
-      "result": "curriculum roadmap"
-    },
-    "SAVE_SESSION": {
-      "examples": [
-        "Lưu kết quả buổi học",
-        "Kết thúc phiên học",
-        "Hôm nay dừng ở đây"
-      ],
-      "contract": "session",
-      "state": "resume",
-      "operation": "save",
-      "optional": "requests",
-      "schema_contract": "evidence",
-      "evidence": "actual observations and checkpoint",
-      "approval": "explicit_exact_payload",
-      "result": "verified receipt or accurate status"
-    },
-    "RESUME_SESSION": {
-      "examples": [
-        "Tiếp tục học"
-      ],
-      "contract": "session",
-      "state": "resume",
-      "result": "current conversation or verified saved checkpoint"
-    },
-    "END_WITHOUT_SAVE": {
-      "examples": [
-        "Kết thúc không lưu"
-      ],
-      "contract": "session",
-      "result": "learning buffer stays unsaved and tracked lock is preserved"
-    },
-    "SYNC_UPSTREAM": {
-      "examples": [
-        "Cập nhật học liệu"
-      ],
-      "contract": "sync",
-      "operation": "sync",
-      "optional": "requests",
-      "approval": "explicit_sync_and_sensitive_change_review",
-      "result": "verified installed ref or accurate status",
-      "preview": "direct pinned source comparison; worker only when scope requires calculation"
-    },
-    "LEARN_METHOD": {
-      "examples": [
-        "Học phương pháp",
-        "Tôi muốn luyện nói tiếng Anh"
-      ],
-      "content": [
-        "rules/evidence-first-feedback.md"
-      ],
-      "result": "evidence-based strategy"
-    },
-    "DIAGNOSE_WEAKNESS": {
-      "examples": [
-        "Tôi hay bị bí từ khi nói"
-      ],
-      "content": [
-        "rules/evidence-first-feedback.md"
-      ],
-      "result": "bounded diagnosis from actual evidence"
-    }
+    "START_LEARNING": {"examples": ["Bắt đầu buổi học"], "contract": "session", "state": "overview", "operation": "start", "optional": "requests", "approval": "tracked_start", "result": "exclusive metadata lock or resume"},
+    "LEARN_VOCABULARY": {"examples": ["Học từ vựng"], "contract": "study", "material": "vocabulary", "result": "target lesson and exercise"},
+    "LEARN_COLLOCATIONS": {"examples": ["Học collocation"], "contract": "study", "material": "collocations", "result": "collocation lesson"},
+    "LEARN_PARAPHRASE": {"examples": ["Học paraphrase"], "contract": "study", "material": "paraphrases", "result": "paraphrase lesson"},
+    "LEARN_GRAMMAR": {"examples": ["Học ngữ pháp"], "contract": "study", "material": "grammar", "result": "grammar pattern and exercise"},
+    "LEARN_TOPIC": {"examples": ["Học chủ đề"], "contract": "study", "material": "vocabulary", "result": "selected topic lesson"},
+    "PRACTICE_READING": {"examples": ["Luyện Reading"], "contract": "study", "material": "reading", "result": "selected passage and questions"},
+    "PRACTICE_LISTENING": {"examples": ["Luyện Listening"], "contract": "study", "material": "listening", "result": "selected questions and audio availability"},
+    "PRACTICE_WRITING": {"examples": ["Luyện Writing", "Cho tôi đề Writing"], "contract": "study", "material": "writing", "result": "selected task prompt"},
+    "PRACTICE_SPEAKING": {"examples": ["Luyện Speaking", "Cho tôi một đề Speaking"], "contract": "study", "material": "speaking", "result": "selected part prompt"},
+    "SUBMIT_ANSWERS": {"examples": ["Nộp bài", "Chấm bài Writing", "Chấm bài Speaking"], "contract": "assess", "evidence": "actual submission and original scope", "result": "rubric feedback and observations in chat"},
+    "REVIEW_DUE": {"examples": ["Hôm nay ôn gì", "Ôn tập từ vựng"], "contract": "study", "state": "indexed", "index": "by_due_date", "optional": "requests", "result": "ranked bounded review"},
+    "REVIEW_ERRORS": {"examples": ["Xem lỗi sai", "Sửa lỗi sai"], "contract": "study", "state": "indexed", "index": "by_error", "result": "observed errors and independent retest"},
+    "REVIEW_TOPIC": {"examples": ["Ôn chủ đề"], "contract": "study", "state": "indexed", "index": "by_topic", "result": "topic review and coverage"},
+    "GET_PROGRESS": {"examples": ["Xem tiến độ"], "contract": "session", "state": "progress", "result": "saved overview and requested breakdown"},
+    "GET_STUDY_PLAN": {"examples": ["Hôm nay học gì", "Xem lịch học", "Hôm nay tôi nên học gì"], "content": ["principles/general/weekly-fluency-schedule.md"], "result": "standard schedule"},
+    "GET_ROADMAP": {"examples": ["Xem lộ trình"], "content": ["ROADMAP.md", "curriculum/tracks.json"], "result": "curriculum roadmap"},
+    "SAVE_SESSION": {"examples": ["Lưu kết quả buổi học", "Kết thúc phiên học", "Hôm nay dừng ở đây"], "contract": "session", "state": "resume", "operation": "save", "optional": "requests", "schema_contract": "evidence", "evidence": "actual observations and checkpoint", "approval": "explicit_exact_payload", "result": "verified receipt or accurate status"},
+    "RESUME_SESSION": {"examples": ["Tiếp tục học"], "contract": "session", "state": "resume", "result": "current conversation or verified saved checkpoint"},
+    "END_WITHOUT_SAVE": {"examples": ["Kết thúc không lưu"], "contract": "session", "result": "learning buffer stays unsaved and tracked lock is preserved"},
+    "SYNC_UPSTREAM": {"examples": ["Cập nhật học liệu"], "contract": "sync", "operation": "sync", "preview": "direct pinned source comparison; worker only when scope requires calculation", "optional": "requests", "approval": "explicit_sync_and_sensitive_change_review", "result": "verified installed ref or accurate status"},
+    "LEARN_METHOD": {"examples": ["Học phương pháp", "Tôi muốn luyện nói tiếng Anh"], "content": ["rules/evidence-first-feedback.md"], "result": "evidence-based strategy"},
+    "DIAGNOSE_WEAKNESS": {"examples": ["Tôi hay bị bí từ khi nói"], "content": ["rules/evidence-first-feedback.md"], "result": "bounded diagnosis from actual evidence"}
   },
-  "aliases": {
-    "LEARN_COLLOCATION": "LEARN_COLLOCATIONS",
-    "ASSESS_RESPONSE": "SUBMIT_ANSWERS",
-    "REVIEW_DUE_VOCABULARY": "REVIEW_DUE",
-    "VIEW_PROGRESS": "GET_PROGRESS",
-    "VIEW_ROADMAP": "GET_ROADMAP",
-    "FLUENCY_ROUTINE": "GET_STUDY_PLAN",
-    "SAVE_PROGRESS": "SAVE_SESSION",
-    "RESUME": "RESUME_SESSION",
-    "END_SESSION": "SAVE_SESSION"
-  },
-  "tracked": [
-    "LEARN_VOCABULARY",
-    "LEARN_COLLOCATIONS",
-    "LEARN_PARAPHRASE",
-    "LEARN_GRAMMAR",
-    "LEARN_TOPIC",
-    "PRACTICE_READING",
-    "PRACTICE_LISTENING",
-    "PRACTICE_WRITING",
-    "PRACTICE_SPEAKING",
-    "REVIEW_DUE",
-    "REVIEW_TOPIC",
-    "REVIEW_ERRORS"
-  ],
+  "aliases": {"LEARN_COLLOCATION": "LEARN_COLLOCATIONS", "ASSESS_RESPONSE": "SUBMIT_ANSWERS", "REVIEW_DUE_VOCABULARY": "REVIEW_DUE", "VIEW_PROGRESS": "GET_PROGRESS", "VIEW_ROADMAP": "GET_ROADMAP", "FLUENCY_ROUTINE": "GET_STUDY_PLAN", "SAVE_PROGRESS": "SAVE_SESSION", "RESUME": "RESUME_SESSION", "END_SESSION": "SAVE_SESSION"},
+  "tracked": ["LEARN_VOCABULARY", "LEARN_COLLOCATIONS", "LEARN_PARAPHRASE", "LEARN_GRAMMAR", "LEARN_TOPIC", "PRACTICE_READING", "PRACTICE_LISTENING", "PRACTICE_WRITING", "PRACTICE_SPEAKING", "REVIEW_DUE", "REVIEW_TOPIC", "REVIEW_ERRORS"],
   "materials": {
-    "vocabulary": {
-      "default": "education_and_learning",
-      "topics": "knowledge/vocabulary/topics/{topic}.json"
-    },
-    "collocations": {
-      "default": "work_and_careers",
-      "topics": "knowledge/collocations/topics/{topic}.json"
-    },
-    "paraphrases": {
-      "default": "education_and_learning",
-      "topics": "knowledge/paraphrases/topics/{topic}.json"
-    },
-    "grammar": {
-      "default": "academic_language",
-      "topics": "knowledge/grammar/topics/{topic}.json"
-    },
-    "reading": {
-      "prompt": [
-        "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
-        "knowledge/reading/questions/QSET-AUTH-RD01.json"
-      ],
-      "indexed": "indexes/reading/{id}.json"
-    },
-    "listening": {
-      "prompt": [
-        "indexes/listening/VOL01.json"
-      ],
-      "indexed": "indexes/listening/{id}.json"
-    },
-    "writing": {
-      "default": "task-2",
-      "prompt": [
-        "knowledge/writing/tasks/WR-AUTH-T2-001.json"
-      ],
-      "parts": {
-        "task-1": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
-        "task-2": "knowledge/writing/tasks/WR-AUTH-T2-001.json"
-      },
-      "rubric": "knowledge/writing/rubrics/writing-band-checklists.md"
-    },
-    "speaking": {
-      "prompt": [
-        "knowledge/speaking/tasks/SP-AUTH-001.json"
-      ],
-      "rubric": "knowledge/speaking/rubrics/speaking-band-checklists.md"
-    }
+    "vocabulary": {"default": "education_and_learning", "topics": "knowledge/vocabulary/topics/{topic}.json"},
+    "collocations": {"default": "work_and_careers", "topics": "knowledge/collocations/topics/{topic}.json"},
+    "paraphrases": {"default": "education_and_learning", "topics": "knowledge/paraphrases/topics/{topic}.json"},
+    "grammar": {"default": "academic_language", "topics": "knowledge/grammar/topics/{topic}.json"},
+    "reading": {"prompt": ["knowledge/reading/passages/PASSAGE-AUTH-RD01.json", "knowledge/reading/questions/QSET-AUTH-RD01.json"], "indexed": "indexes/reading/{id}.json"},
+    "listening": {"prompt": ["indexes/listening/VOL01.json"], "indexed": "indexes/listening/{id}.json"},
+    "writing": {"default": "task-2", "prompt": ["knowledge/writing/tasks/WR-AUTH-T2-001.json"], "parts": {"task-1": "knowledge/writing/tasks/WR-AUTH-T1-001.json", "task-2": "knowledge/writing/tasks/WR-AUTH-T2-001.json"}, "rubric": "knowledge/writing/rubrics/writing-band-checklists.md"},
+    "speaking": {"prompt": ["knowledge/speaking/tasks/SP-AUTH-001.json"], "rubric": "knowledge/speaking/rubrics/speaking-band-checklists.md"}
   },
   "assessment_catalog": "agent-runtime/assessment.json",
-  "defaults": {
-    "state": "none",
-    "writes": "none",
-    "failure": "report exact limitation and preserve unknown coverage"
-  }
+  "defaults": {"state": "none", "writes": "none", "failure": "report exact limitation and preserve unknown coverage"}
 }

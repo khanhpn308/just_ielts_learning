@@ -55,3 +55,14 @@ class TransportTests(unittest.TestCase):
         self.assertEqual(report["trigger_seconds"], {"n":1,"p50":619,"p95":619})
         self.assertEqual(report["worker_result_seconds"]["p95"], 17)
         self.assertEqual(latency_report([])["end_to_end_seconds"]["p95"], None)
+
+    def test_direct_preview_contract_and_retry_event_filter(self):
+        from file_learning.routing import ROOT, ROUTER
+        contract = (ROOT / "agent-runtime/contracts/sync.md").read_text()
+        self.assertIn("do not create an Issue", contract)
+        self.assertIn("explicit update request", contract)
+        self.assertIn("direct pinned source comparison", ROUTER["intents"]["SYNC_UPSTREAM"]["preview"])
+        template = (ROOT / "file_learning/installation.yml").read_text()
+        self.assertIn("issue_comment:", template)
+        self.assertIn("cancel-in-progress: false", template)
+        self.assertIn("contains(github.event.comment.body", template)

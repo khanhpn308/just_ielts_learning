@@ -250,8 +250,8 @@ def main():
         if name in ("issues", "issue_comment"):
             parser = issue_request if name == "issues" else retry_request
             request = parser(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
-            authorize(request, installation_id)
             issue_number = int(event["issue"]["number"])
+            authorize(request, installation_id)
             cached = prior_terminal(store.issue_comments(issue_number), request)
             if cached is not None:
                 print(canonical({"transport_status": "TERMINAL_REPLAY_SKIPPED",
