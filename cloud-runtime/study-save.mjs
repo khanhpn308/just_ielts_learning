@@ -3,7 +3,7 @@ import {randomUUID,randomBytes,createHash,timingSafeEqual} from 'node:crypto';
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
 const secret=/^[a-f0-9]{64}$/;
-export const studyUri='ui://widget/study-save-v1.html';
+export const studyUri='ui://widget/study-save-v2.html';
 const field={type:'string',pattern:uuid.source};
 const auth=[{type:'oauth2',scopes:['learner:read']}];
 const base={securitySchemes:auth,annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false},_meta:{securitySchemes:auth}};
@@ -42,7 +42,7 @@ export function createStudySave({tickets,decisions,verify,getNative,run,clock=Da
    if(hash(fresh.token)!==hash(n.token))return pending('REOPEN_PREVIEW');
    const expiresAt=Math.min(clock()+180000,n.exp*1000);
    await tickets.upsert(id,{grantId:g.grantId,owner:g.owner,draft:result.draft,secretHash:hash(token),binding:hash(n.token),expiresAt},30*86400);
-   return wrap({status:'CONFIRM_SAVE_REQUIRED',review_id:id,items:result.items,revision:result.revision,expected_final_revision:result.expected_final_revision,expires_at:new Date(expiresAt).toISOString(),message:'Only the learner may confirm in the widget. Nothing has been saved.'},{confirmation_token:token});
+   return wrap({status:'CONFIRM_SAVE_REQUIRED',review_id:id,items:result.items,revision:result.revision,expected_final_revision:result.expected_final_revision,expires_at:new Date(expiresAt).toISOString(),message:'Only the learner may confirm in the widget. Nothing has been saved.'},{confirmation_token:token,'openai/outputTemplate':studyUri});
   }
   const ticket=await tickets.find(a.review_id);
   if(!ticket||ticket.grantId!==g.grantId||ticket.owner!==g.owner)return pending('REVIEW_NOT_FOUND');
