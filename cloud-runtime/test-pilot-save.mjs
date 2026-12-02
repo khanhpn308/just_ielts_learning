@@ -22,7 +22,8 @@ function fixture(){
    if(op==='display')return {expression:'item',meaning_vi:'meaning'};
    if(op==='prepare'){assert.deepEqual(payload,{expression:'item',meaning_vi:'meaning'});return {status:'REVIEW_REQUIRED',document};}
    assert.deepEqual(payload,document);
-   return op==='finish'?{status:'SAVE_VERIFIED',revision:3,receipts:[{committed_revision:3}]}:{status:'PENDING'};
+   const saved=op==='finish'||ops.includes('finish');
+   return saved?{status:'SAVE_VERIFIED',revision:3,receipts:[{committed_revision:3}]}:{status:'PENDING'};
   },
   html:(_,body)=>body,json:(_,status,body)=>({status,body}),form:async req=>new URLSearchParams(req.form),
   escapeHtml:value=>value.replaceAll('<','&lt;'),clock};
@@ -54,6 +55,10 @@ test('private acknowledgement, durable single capture, exact restart execution a
  f.expire();
  await assert.rejects(()=>post(fresh,'finish'),/EXPIRED/);
  assert.equal(f.ops.length,4);
+ const renewedGrant={grantId:'renewed-grant'};
+ const renewed=createPilotSave({...f.deps,getNative:async()=>({...f.native,grantId:renewedGrant.grantId})});
+ assert.equal((await renewed.tool(renewedGrant,'new-bearer','get_pilot_save_status')).status,'SAVE_VERIFIED');
+ assert.equal(f.ops.at(-1),'status');
 });
 
 test('stale baseline and changed native binding fail before capture',async()=>{

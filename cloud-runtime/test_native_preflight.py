@@ -51,6 +51,21 @@ class BorrowedTests(unittest.TestCase):
         auth.detach()
         self.assertNotIn("/auth/v1/logout?scope=local", fake.calls)
 
+    def test_exact_denial_envelopes(self):
+        ingress, save = Mock(), Mock()
+        ingress._run.return_value = None
+        save._run.return_value = {"status": "DENIED"}
+        scope = {"owner_id": OWNER, "auth_session_id": SID, "jwt_expiry": NOW + 300,
+                 "installation_id": module.PILOT_INSTALLATION, "client": module.CLIENT}
+        context = (module.PILOT_INSTALLATION, OWNER, module.PILOT_SESSION, SID, NOW + 300)
+        module.prove_scope_denials(ingress, save, scope, context)
+        self.assertEqual(ingress._run.call_count, 2)
+        self.assertEqual(save._run.call_count, 3)
+        self.assertTrue(all(call.args[1][1] == "snapshot" for call in save._run.call_args_list))
+        save._run.return_value = {"status": "DENIED", "data": []}
+        with self.assertRaises(Denied):
+            module.prove_scope_denials(ingress, save, scope, context)
+
     def test_read_only_preflight(self):
         auth = Mock()
         auth.profile.return_value = 2

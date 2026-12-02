@@ -9,7 +9,8 @@ import sys
 
 from native_auth import Denied, HostedNativeSession, OWNER
 from native_bootstrap import CLIENT, RESOURCE, PILOT_INSTALLATION, PILOT_SESSION, pinned_driver
-from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, SESSION_POOLER, canonical_uuid
+from native_transport import (AUTHORITY, INGRESS, SAVE, SESSION_POOLER, NativeTransport,
+                              RestrictedConnection, canonical_uuid, document)
 from pinned_catalog import create_catalog
 
 MAX_INPUT = 131072
@@ -49,7 +50,7 @@ class BorrowedNativeSession(HostedNativeSession):
         return False
 
 
-def preflight(auth, ingress, save):
+def preflight(auth, ingress, save, *, qualify_boundaries=False):
     """Validate actual P05 revision, ingress context and P064 read snapshot."""
     revision = auth.profile()
     transport = make_transport(auth, ingress, save)
@@ -62,10 +63,29 @@ def preflight(auth, ingress, save):
     if (type(snapshot) is not dict or snapshot.get("status") != "OK"
             or type(snapshot.get("owner_revision")) is not int
             or snapshot["owner_revision"] != revision
-            or snapshot.get("auto_save") is not False
-            or auth.profile() != revision):
+            or snapshot.get("auto_save") is not False):
+        raise Denied("CLOUD_NATIVE_SNAPSHOT_UNVERIFIED")
+    if qualify_boundaries:
+        prove_scope_denials(ingress, save, scope, args)
+    if auth.profile() != revision:
         raise Denied("CLOUD_NATIVE_SNAPSHOT_UNVERIFIED")
     return {"status": "OK", "revision": revision, "write_authorized": False}
+
+
+def prove_scope_denials(ingress, save, scope, context):
+    other = "00000000-0000-0000-0000-000000000000"
+    for params in ((other, *context[1:]), (*context[:2], other, *context[3:])):
+        if ingress._run(AUTHORITY["context_v1"], params) is not None:
+            raise Denied("CLOUD_INGRESS_BOUNDARY_UNVERIFIED")
+    statement = "select ielts_p064_private.request_v1(%s::jsonb,%s::text,%s::jsonb)"
+    for wrong_scope, session in (
+        (scope | {"installation_id": other}, PILOT_SESSION),
+        (scope | {"client": "invalid-client"}, PILOT_SESSION),
+        (scope, other),
+    ):
+        if save._run(statement, (document(wrong_scope), "snapshot",
+                                document({"session_id": session}))) != {"status": "DENIED"}:
+            raise Denied("CLOUD_SAVE_BOUNDARY_UNVERIFIED")
 
 
 def make_transport(auth, ingress, save):
@@ -98,7 +118,7 @@ def main():
         save = RestrictedConnection(SAVE, os.environ["IELTS_DSE_SAVE_PASSWORD"],
                                     ca, connect=connect, mode=SESSION_POOLER)
         if operation == "preflight":
-            result = preflight(auth, ingress, save)
+            result = preflight(auth, ingress, save, qualify_boundaries=True)
         elif operation == "display":
             result = {"expression": catalog.expression, "meaning_vi": catalog.introduction["meaning_vi"]}
         else:

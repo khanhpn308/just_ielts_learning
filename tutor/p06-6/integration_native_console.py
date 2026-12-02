@@ -926,9 +926,25 @@ def qualify_cloud_continuation(lab, build_native, execute, reader, scope, catalo
     lab.check("revision two continuation survives lost execution response with exact P05 receipt and no duplicate",
               repeat == saved and lab.state(owner).split(":")[0] == "3")
     lab.check("continuation preserves existing opening and introduction",
-              lab.sql(f"select string_agg(event_type,',' order by commit_sequence) "
+              lab.sql(f"select string_agg(event_type::text,',' order by commit_sequence) "
                       f"from learner_private.learning_events where learner_id='{owner}'")
               == "SESSION_OPENED,ITEM_INTRODUCED,ITEM_REENCOUNTERED")
+
+    from uuid import UUID, uuid5
+    confirmation = uid()
+    activity = execute(scope, "snapshot", {"session_id": session})
+    stale = body | {
+        "confirmation": body["confirmation"] | {"id": confirmation},
+        "grant_id": str(uuid5(UUID(confirmation), "p06-4-grant-v1:" + body["confirmation"]["proposal_digest"])),
+        "expected_activity_revision": activity["activity_revision"],
+        "expected_activity_digest": activity["activity_digest"],
+    }
+    store(scope, stale, revision)
+    lab.check("revision 3 rejects a separately approved stale revision 2 manifest before consumption",
+              execute(scope, "authorize", stale) == {"status": "DENIED"}
+              and lab.sql(f"select consumed_xid is null from ielts_r04_approval.approvals "
+                          f"where approval_id='{confirmation}'") == "t"
+              and lab.state(owner).split(":")[0] == "3")
 
 
 def qualify_error_observation():

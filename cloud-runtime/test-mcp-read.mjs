@@ -51,3 +51,26 @@ test('MCP read rejects unauthenticated calls, writes, injected owner and revoked
     assert.equal(reads,2);
   }finally{await new Promise(resolve=>server.close(resolve));}
 });
+
+test('candidate exposes review and status with no model confirmation or manifest input',async()=>{
+  const auth={owner,client,grantId,resource};
+  const observed=[];
+  const server=http.createServer(createReadMcp({origin,issuer:origin,
+    verify:async token=>token===bearer?auth:null,read:async()=>assert.fail('read was not requested'),
+    pilotSave:async(...args)=>{observed.push(args);return {status:'PRIVATE_REVIEW_REQUIRED'};}
+  }));
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+  try{
+    const call=async(method,params,token=bearer)=>(await fetch('http://127.0.0.1:'+server.address().port+'/mcp',{
+      method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
+      body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})})).json();
+    assert.deepEqual((await call('tools/list',{})).result.tools.map(x=>x.name),
+      ['get_my_profile','get_progress_summary','open_pilot_save','get_pilot_save_status']);
+    assert.equal((await call('tools/call',{name:'open_pilot_save',arguments:{approved:true}})).error.code,-32602);
+    assert.equal((await call('tools/call',{name:'confirm_save'})).error.code,-32602);
+    assert.equal((await call('tools/call',{name:'open_pilot_save'},'foreign_token_12345678')).result.isError,true);
+    assert.deepEqual((await call('tools/call',{name:'open_pilot_save'})).result.structuredContent,
+      {status:'PRIVATE_REVIEW_REQUIRED'});
+    assert.deepEqual(observed,[[auth,bearer,'open_pilot_save']]);
+  }finally{await new Promise(resolve=>server.close(resolve));}
+});
