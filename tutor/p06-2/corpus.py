@@ -309,6 +309,8 @@ class Corpus:
         if any(key not in sources or sources[key]["skill"] not in {skill, "general"} for key in ids):
             raise ReadFailure("PRINCIPLE_SCOPE_UNAVAILABLE")
         paths = ["rules/evidence-first-feedback.md", *(sources[key]["path"] for key in ids)]
+        if intent_name in {"PLAN_STUDY", "FLUENCY_ROUTINE"} and "GN-WF-001" in ids:
+            paths.append("ROADMAP.md")
         relevant = skills.get(skill, {})
         if intent_name in {"ASSESS_RESPONSE", "SUBMIT_ANSWERS"} and skill in {"writing", "speaking"}:
             paths.append(relevant["rubric_file"])

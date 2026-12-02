@@ -362,6 +362,13 @@ class Deterministic(unittest.TestCase):
         active = Context(active_task=Intent("LEARN_TOPIC", {"topic_id": "environment_and_climate"}))
         self.assertEqual(self.turn("Tiếp tục học", forbidden, context=active)["status"],
                          "CURRENT_ACTIVITY_AVAILABLE")
+        self.assertEqual(self.turn("Sửa lỗi sai", forbidden, context=Context(current_errors_available=True))["status"],
+                         "CURRENT_ERRORS_AVAILABLE")
+        self.assertEqual(self.turn("Từ đã học hôm nay", forbidden,
+                                   context=Context(current_vocabulary_available=True))["status"],
+                         "CURRENT_VOCABULARY_AVAILABLE")
+        saved = self.turn("Tiếp tục phiên học đã lưu", due, context=active)
+        self.assertNotEqual(saved["status"], "CURRENT_ACTIVITY_AVAILABLE")
         before = len(self.calls)
         self.assertEqual(self.turn("Hôm nay ôn gì?", due)["pages"][0].query.operation, "get_due_reviews")
         self.assertEqual(self.calls[before:], [("get_due_reviews", {"limit": 10})])

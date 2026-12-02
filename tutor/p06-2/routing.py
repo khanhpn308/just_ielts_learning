@@ -61,6 +61,8 @@ class Context:
     actual_turn: bool = True  # false for quoted/example material supplied as its own input
     default: Intent = field(default_factory=lambda: Intent("LEARN_VOCABULARY"))
     assessment: Exercise | AssessmentMode | None = None
+    current_errors_available: bool = False  # actual current-chat errors, supplied by the adapter
+    current_vocabulary_available: bool = False  # actual current-chat lexical observations
 
 
 def _assessment_mode(context, turn):
@@ -478,16 +480,27 @@ def _route(reader, corpus, intent, context, turn, submission):
         return {"status": "UNSUPPORTED_ROUTE"}
     validate_scope(intent, route)
     if route == "session":
-        if name == "RESUME" and not scope and context.active_task is not None:
+        saved_resume = name == "RESUME" and any(
+            marker in normalize(turn.message)
+            for marker in ("phiên học đã lưu", "tiến độ đã lưu"))
+        if name == "RESUME" and not scope and not saved_resume and context.active_task is not None:
             # The caller already holds the current activity. Do not rediscover saved sessions.
             return {"status": "CURRENT_ACTIVITY_AVAILABLE"}
-        result = _selection(reader, intent, context, turn)
+        if name == "VIEW_SESSION_SUMMARY" and not scope and context.current and context.current.unsaved:
+            return {"status": "CURRENT_ACTIVITY_AVAILABLE"}
+        selection_context = replace(context, current=None) if saved_resume else context
+        result = _selection(reader, intent, selection_context, turn)
         if "checkpoint" in result and (name == "REVIEW_SESSION_VOCABULARY" or "activity" in scope):
             pages = _vocabulary(reader, scope, mode=mode, session_id=result["session_id"])
             same_snapshot([result["checkpoint"], *pages])
             result["pages"] = pages
         return result
     if route == "read":
+        if name == "REVIEW_ERRORS" and not scope and context.current_errors_available:
+            if not any(marker in normalize(turn.message) for marker in ("trước đây", "đã lưu", "lịch sử", "historical", "previous")):
+                return {"status": "CURRENT_ERRORS_AVAILABLE"}
+        if name == "REVIEW_TODAY_VOCABULARY" and not scope and context.current_vocabulary_available:
+            return {"status": "CURRENT_VOCABULARY_AVAILABLE"}
         if name in VOCAB_DAYS:
             return {"status": "OK", "pages": _vocabulary(reader, scope, mode=mode, period=VOCAB_DAYS[name])}
         profile = None
