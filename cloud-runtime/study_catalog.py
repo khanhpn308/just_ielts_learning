@@ -55,7 +55,7 @@ class StudyCatalog:
             origin = unique(row["sources"])
             track, unit = origin["source_id"], origin["unit_key"]
             unit_row = unique([u for u in load(library[track]["file"], lines=True) if u["unit_key"] == unit])
-            if (unit_row["source_id"] != track or unit_row["title"] != origin["unit_title"]
+            if (unit_row["source_id"] != track or (origin.get("unit_title") is not None and unit_row["title"] != origin["unit_title"])
                     or unit not in tracks[track]["units"]):
                 raise CatalogDenied("STUDY_UNIT_MISMATCH")
             source = {"ref_kind": "corpus", "repository": "khanhpn308/just_ielts_learning",
