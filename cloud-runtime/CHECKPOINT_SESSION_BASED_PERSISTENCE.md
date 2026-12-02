@@ -1,6 +1,6 @@
 # Intent-driven learning checkpoint — 2026-12-02
 
-Status: S01 audit started; S02 code candidate committed; CI and hosted acceptance pending. Do not claim any acceptance marker.
+Status: S01 baseline audit performed; S02 router candidate quick CI passed (23 tests); S03 scoped read RPC candidate committed, regression CI in progress. No hosted activation or atomic session-save implementation. Do not claim full acceptance.
 
 ## Verified baseline
 - Repository: khanhpn308/just_ielts_learning; branch feat/session-based-persistence. Architecture parent 8ee8af9198b97374a5461e0ac337987cf05d70fe; first S02 patch de0aa8275a65b33cd8a6eee3cb7b1c01f5a24f2e. Current checkpoint commit is the branch HEAD containing this file; verify before changes.
@@ -13,14 +13,19 @@ Status: S01 audit started; S02 code candidate committed; CI and hosted acceptanc
 
 ## Implementation
 - Existing Python routing.py had unconditional due reads in daily vocabulary/collocations and DEFAULT. Removed those reads; retained explicit due review behavior and protected answer-release assessment boundaries. Default can select only knowledge-only corpus/evidence/feedback intents. Added context-first continuation, explicit saved continuation distinction, adapter-provided current-error and current-vocabulary availability. Updated existing intent registry, fixtures and conformance tests; static schedule evidence now includes ROADMAP.md.
-- This is a candidate; tests not yet observed passing. Legacy explicit save preview and saved checkpoint routes remain. Do not use the old per-item save as a substitute for atomic session persistence.
+- S02 quick CI: runs 46849551309 and 46849785471 failed on a stale deterministic test expectation (conformance.py:58; KeyError); bounded diagnostic commit 013268e065702d96b64af41945176e38cbfbb6e1 and corrected test commit d6e48d02bd06aba785fab26deb86c148e6ef662b. Run 46849904705 passed all 23 tests on d6e48d0. No hosted acceptance. Legacy explicit save preview and saved checkpoint routes remain. Do not use the old per-item save as a substitute for atomic session persistence.
 - Read adapter cloud-runtime/recovery-read.py currently performs get_my_profile plus selected separate P05 queries, revision checks afterward; not yet a single consolidated transaction. Reuse P05 authenticated access; qualify one bounded snapshot before activation.
 - cloud-runtime/study_save.py currently pins PILOT_SESSION, fetches snapshot and profile and per-item state, runs proof/approval/grant and readback. study_save_plan.py requires append_observations, exact initial owner revision and rejects session close/pause/resume. These are the concrete legacy dependencies to replace, not extend.
 - Database existing tables include learner_private study_sessions, learning_items, vocabulary_state, review_history, practice_attempts, attempt_items, error_groups/occurrences/retests, progress tables, learning_events, submission_batches; reuse after inspecting constraints/functions and projection semantics. No new database schema yet. Preserve owner/install RLS, event identities, transaction atomicity, idempotency, canonical source identity, deterministic SRS and receipts.
 
+## S03 read candidate
+- Code commit 883cbe03356d46aa631cf3f96939ae38e5844d73 replaces the broad startup snapshot candidate with scoped ielts_p05_api.get_learning_context_v1(request json), SECURITY INVOKER STABLE. It delegates to authenticated P05; limits allowed intents/scopes, bounds results, distinguishes unavailable sections, verifies revision consistency, and makes no learner writes.
+- Added candidate integration in supabase/tests/run-p05.sh (disposable lab only) and supabase/tests/p06_1_mcp.py (scope, owner isolation, revision, call counts, read hash parity). No production migration or permission changes. No new MCP tool exposed yet. Live P05 does not grant get_attempt_history; unsupported sections must not be invented.
+- Regression dispatched for exact 883cbe0 through existing single-use CI ref; run 46850394958 in_progress at last check. https://github.com/khanhpn308/just_ielts_learning/actions/runs/46850394958. This checkpoint update is documentation only, not the tested code SHA.
+
 ## Next executable action
-1. Trigger the repository's existing CI using its single-use ci/dispatch/quick/<40-char-sha> ref for the exact checkpoint HEAD (ordinary feature pushes intentionally do not trigger CI). Inspect conclusion and failures; qualify broader regression after quick passes.
-2. Finish S02 audit of remaining legacy router/save proposals and skill workflows; validate current-context vs historical requests, source scheduling and no-save cases. Then implement S03 consolidated retrieval and S05 a new explicitly authorized atomic session save with optional base revision, using existing relational/ledger infrastructure where safe. Verify in isolation before any production migration.
-3. Do not deploy until compatible DB migration and runtime qualified; verify active harness ref and genuine learning E2E. Revision 20 must remain unchanged until real learner-authorized save. No synthetic learner writes.
+1. Inspect run 46850394958 conclusion and logs, fix any S03 isolated integration failures; retain quick regression. Qualify bounded SQL and the hosted MCP read adapter before applying an additive migration. Expose get_learning_context only with qualified auth and scope validation.
+2. Finish S02 audit of remaining legacy router/save proposals and skill workflows, S04 database-free teaching verification. Implement S05 explicitly learner-authorized atomic session save with optional base revision, existing relational/ledger infrastructure, idempotency, conflict handling, receipts and rollback tests. No per-question persistence or synthetic writes to real learner.
+3. Do not deploy until compatible DB migration and runtime qualified; verify active harness ref and genuine learning E2E. Revision 20 must remain unchanged until real learner-authorized save. No synthetic learner writes. No local DB engine available in this execution; use isolated CI lab for SQL tests.
 
 Target: INTENT_DRIVEN_FULL_LEARNING_E2E_PASS — NOT ACHIEVED.
