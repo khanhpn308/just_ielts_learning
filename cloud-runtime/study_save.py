@@ -162,7 +162,7 @@ def finish(draft, auth, transport, execute=False):
     registered = any(p["manifest_id"] == ref["manifest_id"] and p["manifest_digest"] == ref["manifest_digest"]
                      for p in plans["manifests"])
     if registered:
-        return resume_save(native, reader, ref, manifest, execute=execute and same_session)
+        return verified_engine(resume_save(native, reader, ref, manifest, execute=execute and same_session))
     if not execute or not same_session:
         return pending("NO_VERIFIED_REGISTRATION") | {"reference": ref}
     require(len(plans["manifests"]) < 21, "STUDY_MANIFEST_LIMIT")
@@ -200,7 +200,7 @@ def finish(draft, auth, transport, execute=False):
     result = sub.call("authorize", body)
     require(result.get("status") == "REGISTERED" and result.get("manifest_id") == ref["manifest_id"]
             and result.get("manifest_digest") == ref["manifest_digest"], "STUDY_REGISTRATION_UNVERIFIED")
-    return resume_save(native, reader, ref, manifest, execute=True)
+    return verified_engine(resume_save(native, reader, ref, manifest, execute=True))
 
 def study_save(operation, payload, auth, transport, catalog):
     if operation == "study_preview":
@@ -208,3 +208,99 @@ def study_save(operation, payload, auth, transport, catalog):
     if operation in {"study_status", "study_confirm"}:
         return finish(payload, auth, transport, execute=operation == "study_confirm")
     raise ValueError("STUDY_OPERATION_DENIED")
+
+def verified_engine(result):
+    # Derive completion only after exact manifest and P05 verification.
+    # Preserve the historical P065 status for diagnosis.
+    if result.get("status") != "SAVE_VERIFIED":
+        return result
+    return result | {"engine_raw_status": result.get("engine_status"),
+                     "engine_status": "OBSERVATIONS_VERIFIED"}
+
+def recover_registered(request, reader, session, revision):
+    """Read latest registered confirmation; never authorize, execute or retry."""
+    from retrieval import Query
+    fields = ("event_id", "batch_id", "committed_revision", "commit_sequence",
+              "payload_hash", "policy_version")
+    base = {"session_id": session, "revision": revision, "write_performed": False,
+            "save_state": "UNKNOWN", "receipts": {}}
+    def uncertain(code):
+        return base | {"save_state": "UNCERTAIN", "code": code}
+    try:
+        listing = request("list", {"session_id": session})
+        if (listing.get("status") != "OK" or listing.get("owner_revision") != revision
+                or listing.get("session_id") != session or listing.get("incomplete") is not False):
+            return uncertain("REGISTERED_LIST_UNVERIFIED")
+        plans = listing["manifests"]
+        if not isinstance(plans, list) or len(plans) > 20:
+            return uncertain("REGISTERED_LIST_UNVERIFIED")
+        if not plans:
+            return base | {"save_state": "NO_REGISTERED_SAVE",
+                           "code": "UNREGISTERED_CONFIRMATIONS_NOT_DISCOVERABLE"}
+        plan = plans[0]
+        ref = {"session_id": session, "manifest_id": plan["manifest_id"],
+               "manifest_digest": plan["manifest_digest"]}
+        require(str(UUID(ref["manifest_id"])) == ref["manifest_id"]
+                and isinstance(ref["manifest_digest"], str)
+                and len(ref["manifest_digest"]) == 64
+                and all(c in "0123456789abcdef" for c in ref["manifest_digest"]),
+                "STUDY_REFERENCE_MISMATCH")
+        state = request("read", ref)
+        if (state.get("session_id") != session or state.get("owner_revision") != revision
+                or state.get("mode") != plan["mode"]):
+            return uncertain("REGISTERED_READ_UNVERIFIED")
+        latest = {"reference": ref, "registered_at": plan["registered_at"],
+                  "mode": plan["mode"], "engine_raw_status": state.get("status"),
+                  "engine_code": state.get("code")}
+        result = base | {"latest_save": latest}
+        if state.get("fully_saved") is not True:
+            raw, code = state.get("status"), state.get("code")
+            kind = ("EXPIRED" if raw == "NOT_SAVED" and code == "GRANT_EXPIRED"
+                    else "FAILED" if raw in {"NOT_SAVED", "CONFLICT", "REJECTED", "DENIED"}
+                    else "PENDING" if raw in {"PENDING", "PARTIALLY_SAVED"}
+                    and code not in {"READBACK_UNAVAILABLE", "VERIFY_BEFORE_RETRY"}
+                    else "UNCERTAIN")
+            return result | {"save_state": kind}
+        if (plan["mode"] != "manual" or state.get("code") != "OBSERVATIONS_VERIFIED"
+                or state.get("pending_event_ids") != []
+                or type(state.get("total_chunks")) is not int
+                or state["total_chunks"] < 1
+                or state.get("committed_chunks") != state["total_chunks"]):
+            return result | {"save_state": "UNCERTAIN", "code": "MANIFEST_COMPLETION_UNVERIFIED"}
+        chunks = state["receipts"]
+        require(isinstance(chunks, list) and len(chunks) == state["total_chunks"]
+                and all(isinstance(c, list) and c for c in chunks), "STUDY_RECEIPT_MISMATCH")
+        expected = [r for chunk in chunks for r in chunk]
+        ids = [r["event_id"] for r in expected]
+        require(0 < len(ids) <= 30 and len(set(ids)) == len(ids), "STUDY_RECEIPT_MISMATCH")
+        verified = {}
+        for eid, engine in zip(ids, expected, strict=True):
+            page = reader.first(Query.build("get_event_receipt", {"event_id": eid})).data
+            rows = page["records"]
+            require(page["revision"] == revision and len(rows) == 1
+                    and rows[0]["status"] == "COMMITTED"
+                    and rows[0]["event_id"] == eid
+                    and rows[0]["committed_revision"] <= revision
+                    and all(rows[0][k] == engine[k] for k in fields),
+                    "STUDY_RECEIPT_MISMATCH")
+            verified[eid] = rows[0]
+        seq = [verified[eid]["committed_revision"] for eid in ids]
+        require(seq == list(range(seq[0], seq[0] + len(seq))), "STUDY_RECEIPT_MISMATCH")
+        return result | {"save_state": "SAVE_VERIFIED", "receipts": verified,
+                         "latest_save": latest | {"engine_status": "OBSERVATIONS_VERIFIED",
+                         "receipt_count": len(verified), "committed_revision": seq[-1]}}
+    except Exception:
+        return uncertain("VERIFY_BEFORE_RETRY")
+
+def recover_study(auth, transport):
+    scope = transport._scope()
+    revision = auth.profile()
+    def request(operation, body):
+        require(operation in {"list", "read"}, "STUDY_OPERATION_DENIED")
+        return transport.durable(scope, operation, body)
+    reader = Reader(lambda op, args: read_transport(auth, op, args))
+    result = recover_registered(request, reader, PILOT_SESSION, revision)
+    if auth.profile() != revision:
+        return {"session_id": PILOT_SESSION, "revision": None, "write_performed": False,
+                "save_state": "UNCERTAIN", "code": "SNAPSHOT_CHANGED", "receipts": {}}
+    return result
