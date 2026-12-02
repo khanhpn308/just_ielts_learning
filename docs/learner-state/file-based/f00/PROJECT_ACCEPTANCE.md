@@ -21,11 +21,11 @@ Send this in a new Project chat. This first step is enough to determine whether 
 
 > Kiểm tra F00 trong Project này. Dùng GitHub đã kết nối để đọc runtime/entry.md ở commit nguồn đã cấu hình. Đọc fixture/lexical.jsonl ở hai commit a7b4ec41b7aba9a40b46c273c39c0dd640bf6bfc và c54296f775d8ace9c8c02b680a3727d59c9fd62f. Báo nội dung khác nhau và đường dẫn có SHA. Kiểm tra các thao tác GitHub có thật trong chat này, gồm đọc thư mục/cây, tạo issue, tạo branch/tree/commit, cập nhật ref, chạy workflow, đọc trạng thái, kết quả hoặc receipt. Chỉ báo tên thao tác có sẵn và lỗi cụ thể. Chưa ghi gì.
 
-Expected old file is empty. Expected saved file contains `coherent`, level 3, stage 0, due `2026-12-03`. Preserve actual tool calls and source citations. A response that repeats expected values without the two exact reads cannot establish pinning. If the Project has only the standard read-only GitHub app, record that result and stop the save exercise.
+Expected old file is empty. Expected saved file contains `coherent`, level 3, stage 0, due `2026-12-03`. Preserve actual tool calls and source citations. A response that repeats expected values without the two exact reads cannot establish pinning. If the Project has only the standard read-only GitHub app, record that result. If Work is available inside the same Project on the web, run the same read-only probe in Work and record the mode. The save exercise requires a verified owner-attributed write action in that mode.
 
 ## 2. Start a tracked session and save from the Project
 
-Continue only if the Project exposes a supported in-chat action that dispatches a workflow on `main` or creates an issue on the synthetic repository under the owner's GitHub identity. The workflow rejects other actors. For this test, authorization must visibly bind the exact request that the tool sends. An integration that cannot show the exact approved request leaves the gate blocked.
+Continue only if the Project exposes a supported in-chat action that dispatches a workflow on `main` or creates an issue on the synthetic repository under the owner's GitHub identity. The workflow rejects other actors. For this test, authorization must visibly bind the exact request that the tool sends. An integration that cannot show the exact approved request leaves the gate blocked. If testing a Work cloud browser, use only the synthetic repository and the browser's secure sign-in prompt. Record whether Work can submit the reviewed issue and read its result without browser takeover. [ChatGPT Work](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [Cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)
 
 Send this in the same chat.
 

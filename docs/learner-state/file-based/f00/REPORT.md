@@ -22,6 +22,8 @@ The main implementation workspace is `khanhpn308/just_ielts_learning` on `feat/f
 
 The protected branch probes covered updates, non-fast-forward rejection and ref races. A push-triggered workflow can execute the workflow revision from the pushed branch. The pilot uses owner-authored issue-open events and manual dispatch in the private fixture so request text never defines the executed workflow. No Project user should have to dispatch or open an issue manually during ordinary learning. [GitHub workflow events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows) · [GitHub GraphQL commit mutation](https://docs.github.com/en/graphql/reference/commits)
 
+OpenAI also documents ChatGPT Work within Projects on the web and a cloud browser capable of acting on supported signed-in sites. A writable Work plugin or an owner-attributed issue opened through Work's cloud browser could feed the same Actions pilot. This path is NOT_TESTED in the intended Project. It needs exact approval binding, access scoping, independent receipt readback and acceptable interaction cost before it can qualify. [ChatGPT Work](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [Cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)
+
 ## Executed tests and results
 
 | Hosted run | Outcome | Queue to job start | Worker time |
