@@ -1,6 +1,7 @@
 """Derived, bounded, commit-pinned personal index pages."""
 
 from base64 import urlsafe_b64decode, urlsafe_b64encode
+from bisect import bisect_left
 from datetime import date
 from fractions import Fraction
 from hashlib import sha256
@@ -50,6 +51,10 @@ def priority(row, as_of):
     return category, -Fraction(overdue, row["interval"]), -row["count"], -row["importance"], row["due"], row["id"]
 
 
+def state_bucket(domain, knowledge_id):
+    return f"{domain}/{sha256(knowledge_id.encode()).hexdigest()[:2]}"
+
+
 def state_entries(state, locator):
     domain, kid = state["domain"], state["knowledge_id"]
     yield "by_id", [domain, kid], locator
@@ -67,7 +72,7 @@ def state_entries(state, locator):
     yield "by_level", [domain, level, kid], None
     if state["due"]:
         metadata = priority_inputs(state)
-        yield "by_due_date", [state["due"], domain, kid], metadata
+        yield "by_due_date", [state["due"], domain, kid], None
         yield "by_priority", [state["due"], domain, kid], metadata
         yield "by_stage", [domain, "long" if state["phase"] else "ordinary",
                            str(state["phase"] or state["stage"]), kid], None
@@ -110,6 +115,7 @@ class Builder:
         self.records_per_page = records_per_page
         self.bytes_per_page = bytes_per_page
         self.files = {}
+        self.removed = set()
 
     def _store(self, prefix, rows, leaf):
         data = canonical({"rows" if leaf else "children": rows})
@@ -143,7 +149,9 @@ class Builder:
         ordered = sorted(rows, key=lambda row: row[0])
         if any(a[0] == b[0] for a, b in pairwise(ordered)):
             raise ValueError("DUPLICATE_INDEX_KEY")
-        pages = list(self._pack(prefix, ordered, True))
+        return self._root(prefix, list(self._pack(prefix, ordered, True)))
+
+    def _root(self, prefix, pages):
         while len(pages) > 1:
             parents = list(self._pack(prefix, pages, False))
             if len(parents) >= len(pages):
@@ -151,15 +159,46 @@ class Builder:
             pages = parents
         return pages[0] if pages else None
 
+    def update(self, reader, prefix, ref, edits):
+        """Replace a bounded set of keys, reusing untouched pages in the pinned tree."""
+        if not edits:
+            return ref
+        if ref is None:
+            return self.tree(prefix, [(list(key), value) for key, (keep, value) in edits.items() if keep])
+        pages = self._edit(reader, prefix, ref, edits)
+        return self._root(prefix, pages)
+
+    def _edit(self, reader, prefix, ref, edits):
+        self.removed.add(ref["path"])
+        leaf, rows = reader.page(ref)
+        if leaf:
+            merged = {tuple(key): value for key, value in rows}
+            for key, (keep, value) in edits.items():
+                if keep:
+                    merged[key] = value
+                else:
+                    del merged[key]
+            return list(self._pack(prefix, [(list(key), value) for key, value in sorted(merged.items())], True))
+        per_child = [{} for _ in rows]
+        ends = [tuple(child["last"]) for child in rows]
+        for key, edit in edits.items():
+            index = min(bisect_left(ends, key), len(rows) - 1)
+            per_child[index][key] = edit
+        children = []
+        for child, changes in zip(rows, per_child, strict=True):
+            children.extend(self._edit(reader, prefix, child, changes) if changes else [child])
+        return list(self._pack(prefix, children, False))
+
     def build(self, states, history=(), receipts=()):
         memberships = {family: [] for family in FAMILIES}
-        prefixes = lambda key: (key[0], sha256(key[1].encode()).hexdigest()[:2])
-        for (domain, bucket), group in groupby(sorted(states, key=prefixes), key=prefixes):
+        prefixes = lambda key: state_bucket(*key)
+        for bucket, group in groupby(sorted(states, key=prefixes), key=prefixes):
             keys = list(group)
-            tree = self.tree(f"progress/state/{domain}/{bucket}", [
+            tree = self.tree(f"progress/state/{bucket}", [
                 ([kid], {key: value for key, value in states[domain, kid].items() if key != "days"})
-                for _, kid in keys
+                for domain, kid in keys
             ])
+            self.files[f"progress/state-roots/{bucket}.json"] = canonical(tree)
             for key in keys:
                 for family, index_key, value in state_entries(states[key], tree):
                     memberships[family].append((index_key, value))

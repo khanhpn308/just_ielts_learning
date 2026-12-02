@@ -128,7 +128,7 @@ def apply_event(states, event, installation_id, *, imported=None):
                 raise ValueError("UNKNOWN_LINKED_GRAMMAR")
             states[grammar] = assess_grammar(states[grammar], {
                 **event, "payload": {**item, "outcome": "independent_use"},
-            })
+            }, metric=False)
 
 
 def replay(records, installation_id, *, baseline=None, imported=None, observe=None):

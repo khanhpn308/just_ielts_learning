@@ -3,12 +3,17 @@ from datetime import UTC, datetime
 from hashlib import sha1
 from uuid import UUID
 
+from file_learning.analytics import aggregate, current, partition
 from file_learning.github_worker import issue_request, provider_stale
 from file_learning.identity import lexical_id, lexical_key
+from file_learning.indexes import Reader
 from file_learning.records import canonical, digest
 from file_learning.storage import (
     ACTIVE,
     MANIFEST,
+    OVERVIEW,
+    _ledger,
+    _replay,
     init_files,
     maintain,
     process,
@@ -33,6 +38,7 @@ class Memory:
         self.snapshots[self.active_head] = init_files(INSTALLATION, "America/New_York", maintenance=True)
         self.receipts = {}
         self.before_publish = None
+        self.read_log = []
 
     def head(self):
         return self.active_head
@@ -41,19 +47,21 @@ class Memory:
         return sorted(path for path in self.snapshots[head] if path.startswith(prefix))
 
     def read(self, head, path, *, optional=False):
+        self.read_log.append(path)
         return self.snapshots[head].get(path) if optional else self.snapshots[head][path]
 
     def read_at_path(self, path, head):
         return self.read(head, path)
 
-    def publish(self, head, changes, title):
+    def publish(self, head, changes, title, *, rebuild=False, remove=()):
         if self.before_publish is not None:
             callback, self.before_publish = self.before_publish, None
             callback()
         if head != self.head():
             raise ValueError("STALE_HEAD")
         new_head = sha1(canonical([head, sorted(changes)])).hexdigest()
-        self.snapshots[new_head] = self.snapshots[head] | changes
+        self.snapshots[new_head] = {path: raw for path, raw in self.snapshots[head].items()
+                                    if path not in remove} | changes
         for path in changes:
             if path.startswith("progress/receipts/"):
                 self.receipts[path] = new_head
@@ -116,14 +124,45 @@ class PersistenceTests(unittest.TestCase):
         process(self.store, self.start, INSTALLATION, OPENED)
         process(self.store, self.save, INSTALLATION, NOW)
         start = self.start.copy()
-        start = request("start", **(start["payload"] | {"base_revision": 2}))
+        start = request("start", **(start["payload"] | {"base_revision": 2, "session_id": str(UUID(int=993))}))
         lock = process(self.store, start, INSTALLATION, NOW)
         later = datetime(2024, 3, 5, 12, tzinfo=UTC)
+        self.store.read_log.clear()
         result = maintain(self.store, INSTALLATION, later)
+        self.assertFalse(any(path.startswith("progress/observations/") for path in self.store.read_log))
         self.assertEqual((result["status"], result["count"]), ("MAINTAINED", 3))
         self.assertEqual(record(self.store, result["commit"], ACTIVE)["session"], lock["session"])
         self.assertEqual(record(self.store, result["commit"], MANIFEST)["sequence"], 5)
         self.assertEqual(maintain(self.store, INSTALLATION, later)["status"], "NO_CHANGES")
+
+    def test_incremental_save_and_maintenance_match_full_replay(self):
+        process(self.store, self.start, INSTALLATION, OPENED)
+        process(self.store, self.save, INSTALLATION, NOW)
+        next_session = str(UUID(int=552))
+        lock = request("start", session_id=next_session, base_revision=2, purpose="Independent recall")
+        process(self.store, lock, INSTALLATION, NOW)
+        after = datetime(2024, 3, 2, 13, tzinfo=UTC)
+        second = observation(knowledge_id=KNOWLEDGE)
+        second.update(session_id=next_session, observation_id=str(UUID(int=801)),
+                      observed_at="2024-03-02T12:50:00Z", local_date="2024-03-02")
+        saved = request("save", session_id=next_session, base_revision=3, lock_generation=3,
+                        save_id=str(UUID(int=890)), observations=[second], checkpoint="Use in another context")
+        self.store.read_log.clear()
+        self.assertEqual(process(self.store, saved, INSTALLATION, after)["status"], "SAVED")
+        self.assertFalse(any(path.startswith("progress/observations/") for path in self.store.read_log))
+        maintain(self.store, INSTALLATION, datetime(2024, 3, 13, 13, tzinfo=UTC))
+        head = self.store.head()
+        rows, _ = _ledger(self.store, head)
+        states, facts = _replay(rows, INSTALLATION)
+        manifest = record(self.store, head, MANIFEST)
+        overview = record(self.store, head, OVERVIEW)
+        self.assertEqual(overview["history"], aggregate(partition(facts), include_scores=False))
+        self.assertEqual(overview["current"], current(states, as_of=overview["current"]["as_of"],
+                                                       maintenance_coverage=manifest["maintenance_through"]))
+        reader = Reader(self.store.read_at_path, commit=head, directories=manifest["indexes"])
+        actual = reader.exact("lexical", KNOWLEDGE)
+        state = states["lexical", KNOWLEDGE]
+        self.assertEqual(actual, {key: value for key, value in state.items() if key != "days"})
 
     def test_cas_and_stale_revision(self):
         self.store.before_publish = lambda: process(self.store, self.start, INSTALLATION, OPENED)

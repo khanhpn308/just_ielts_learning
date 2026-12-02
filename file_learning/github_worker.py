@@ -137,13 +137,14 @@ class GitHub:
         require(len(commits) == 1, "PUBLICATION_UNCERTAIN")
         return commits[0]["sha"]
 
-    def publish(self, head, changed, title):
+    def publish(self, head, changed, title, *, rebuild=False, remove=()):
         paths = set(self.paths(head, "progress/"))
         generated = {path for path in changed if path.startswith(("progress/indexes/", "progress/state/"))}
         # Immutable old pages remain readable by their historical commit.
-        deletions = (sorted(path for path in paths - generated
-                            if path.startswith(("progress/indexes/", "progress/state/")))
-                     if generated else [])
+        derived_paths = ("progress/indexes/", "progress/state/", "progress/state-roots/", "progress/review-days/")
+        deletions = (sorted(path for path in paths - changed.keys() if path.startswith(derived_paths))
+                     if rebuild else sorted(remove))
+        require(all(path.startswith(derived_paths) for path in deletions), "STATE_DELETE_SCOPE")
         additions = {
             path: body
             for path, body in changed.items()
@@ -153,6 +154,9 @@ class GitHub:
         return self._publish(STATE_BRANCH, head, additions, deletions, title)
 
     def _publish(self, branch, head, additions, deletions, title):
+        current_repo = self.api_json(f"repos/{self.repository}")
+        require(current_repo["id"] == self.metadata["id"] and current_repo["private"] is True
+                and current_repo["fork"] is False, "PRIVATE_INSTALLATION_REQUIRED")
         ref = self.ref(branch)
         require(ref["object"]["sha"] == head, "STALE_HEAD")
         query = "mutation($input:CreateCommitOnBranchInput!){createCommitOnBranch(input:$input){commit{oid}}}"
@@ -220,7 +224,7 @@ def main():
             # A lost comment cannot erase a previously committed receipt.
             print('{"status":"PENDING","code":"ISSUE_RESULT_UNAVAILABLE"}')
             return 1
-    print(canonical({key: value for key, value in result.items() if key in ("status", "commit", "code", "count")}).decode())
+    print(canonical({key: value for key, value in result.items() if key in ("status", "commit", "code", "count", "as_of")}).decode())
     if store is not None:
         print(canonical({"worker_metrics": store.metrics}).decode())
     return int(result["status"] in ("PENDING", "NOT_SAVED"))

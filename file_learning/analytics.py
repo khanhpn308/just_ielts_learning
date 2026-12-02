@@ -54,6 +54,12 @@ def fact(row, before, after):
     result = {
         "date": row["local_date"], "kind": kind, "session_id": row["session_id"],
         "topics": item.get("topics", (after or {}).get("topics", [])),
+        "first_assessment": bool(
+            after and after.get("metric_assessed") and not (before or {}).get("metric_assessed")
+        ),
+        "first_item_day": bool(after and after.get("days", {}).get(row["local_date"], {}).get("metric_assessed")
+                               and not (before or {}).get("days", {}).get(row["local_date"], {}).get("metric_assessed")),
+        "first_learned": bool(after and after.get("ever_learned") and not (before or {}).get("ever_learned")),
     }
     if after:
         result.update(domain=after["domain"], knowledge_id=after["knowledge_id"],
@@ -116,7 +122,7 @@ def partition(facts, *, skill=None, topic=None, knowledge_kind=None):
             outcomes[outcome] = outcomes.get(outcome, 0) + 1
             bucket["assessed"].append(item)
             bucket["reviewed_days"].append([*item, row["date"]])
-            if domain == "lexical" and row.get("knowledge_kind") == "vocabulary" and outcome in LEXICAL_OUTCOMES[:2]:
+            if row.get("first_learned"):
                 bucket["learned_vocabulary"].append(item)
             if outcome == "failed":
                 bucket["assessment_lapses"].append(item)
@@ -204,3 +210,35 @@ def current(states, *, as_of, maintenance_coverage=None, coverage="complete"):
             domain["overdue"] += due < as_of
     return {"as_of": as_of, "maintenance_coverage": maintenance_coverage, "coverage": coverage,
             "domains": {key: dict(value) for key, value in domains.items()}}
+
+
+
+def merge_save(history, facts, states):
+    """Advance the exact all-time overview from one new, previously unseen session."""
+    change = aggregate(partition(facts), include_scores=False)
+    for field in ("counts", "weakness_errors"):
+        combined = Counter(history[field])
+        combined.update(change[field])
+        history[field] = dict(combined)
+    for domain, outcomes in change["outcomes"].items():
+        history["outcomes"][domain] = dict(Counter(history["outcomes"].get(domain, {})) + Counter(outcomes))
+    history["lexical_rates"] = lexical_rates(history["outcomes"].get("lexical", {}))
+    for domain, label, outcome in (
+        ("grammar", "grammar_independent_use", "independent_use"),
+        ("error", "error_independent_success", "independent_correct"),
+    ):
+        results = history["outcomes"].get(domain, {})
+        history[label] = _ratio(results.get(outcome, 0), sum(results.values()))
+    for name in ("introduced_unique", "learned_vocabulary_unique", "assessment_lapses", "lapses",
+                 "sessions", "sessions_with_duration"):
+        history[name] += change[name]
+    history["assessed_unique"] += sum(row["first_assessment"] for row in facts)
+    history["reviewed_item_days"] += sum(row["first_item_day"] for row in facts)
+    history["lapse_items"] += sum(
+        (before or {}).get("lapse_count", 0) == 0 and bool(after["lapse_count"])
+        for before, after in states.values()
+    )
+    minutes = change["study_duration_minutes"]
+    if minutes is not None:
+        history["study_duration_minutes"] = (history["study_duration_minutes"] or 0) + minutes
+    return history

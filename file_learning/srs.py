@@ -61,12 +61,15 @@ def introduce(prior, event):
     return state
 
 
-def review_day(state, day, outcome, event_id, assisted=()):
+def review_day(state, day, outcome, event_id, assisted=(), *, counted=True):
     same_day = state["days"].get(day)
     if same_day is None:
         state["days"][day] = same_day = {"first": outcome, "failed": False, "extended": False}
         state["review_count"] += 1
     same_day["failed"] |= outcome == "failed"
+    if counted:
+        state["metric_assessed"] = True
+        same_day["metric_assessed"] = True
     if state["first_assessed_id"] is None:
         state.update(first_assessed_id=event_id, first_assessed_date=day)
     state.update(last_review_date=day, last_outcome=outcome)
@@ -110,6 +113,8 @@ def assess_lexical(prior, event):
     advance = review_day(state, day, outcome, event_id, ("assisted",))
     strength = rules["assessment_levels"].get(outcome, 0)
     state["last_assessed_level"] = strength
+    if strength >= 2 and state.get("knowledge_kind") == "vocabulary":
+        state["ever_learned"] = True
     if outcome == "failed":
         fail(state, day, 0)
     else:
@@ -138,13 +143,14 @@ def assess_lexical(prior, event):
     return state
 
 
-def assess_grammar(prior, event):
+def assess_grammar(prior, event, *, metric=True):
     state = deepcopy(prior)
     day, event_id = event["local_date"], event["observation_id"]
     outcome = event["payload"]["outcome"]
     old_level, old_due = state["level"], state["due"]
     rules = POLICY["grammar"]
-    advance = review_day(state, day, outcome, event_id, ("assisted", "guided_application"))
+    advance = review_day(state, day, outcome, event_id, ("assisted", "guided_application"),
+                         counted=metric and outcome != "guided_application")
     if outcome == "failed":
         fail(state, day, max(0, old_level - 1))
         state["last_assessed_level"] = state["level"]
