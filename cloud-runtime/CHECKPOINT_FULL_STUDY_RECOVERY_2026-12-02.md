@@ -84,3 +84,34 @@ This section supersedes earlier pending statuses. It is not FULL_STUDY_SAVE_AND_
 4. Production curriculum, bounded pagination, lifecycle and multi-learner portability remain limited. Full-study E2E remains pending.
 
 Checkpoint operation is documentation only: no additional learning events, migrations, configuration changes or deployment. Preserve revision 4 and the existing approved receipt. Next priority is actual multi-event lexical save acceptance, then exercise/error qualification and final full-study recovery.
+
+
+## Phase A — Hosted multi-event lexical save acceptance — 2026-12-02
+
+**Current checkpoint: HOSTED_MULTI_EVENT_LEXICAL_SAVE_VERIFIED**
+
+Learner studied and explicitly acknowledged ten vocabulary items and five collocations in ChatGPT, then confirmed the exact in-chat preview. All 15 were ITEM_INTRODUCED; no exercise or assessment claims. Runtime cf7fcbf84ab8ace532d28a6e321bb292e0cd3a8a; existing CI 46815238517 SUCCESS, Render dep-dc7qh3p5efls739ecckg live; no new migration or deployment for Phase A.
+
+- Review ID: 9bbca0fa-0e84-417d-9131-b437288e73d3. Session c1ced769-165e-49c4-89fd-3390ef970153. Manifest 08fea02c-ffd0-59a5-9096-7de670e28861. Digest 5ee9de62feaa141459543139bc1638af5c82a4031adf6110cbacbc8d2554c364.
+- Revision 4 -> 19; batch abf123ee-cadb-53aa-80e8-ef76560c9b98; committed 2026-12-02T05:42:59.484679Z. Authenticated P05 status SAVE_VERIFIED, 15/15 COMMITTED receipts, sequences 5–19. Repeated status reads return same IDs and revision; no write/retry invoked by agent. Actual duplicate absence confirmed by scoped SQL (19 ledger events, 19 distinct event IDs, 15 batch events, 15 distinct batch entry keys; earlier single-event ID present exactly once). Private confirmation replay remains qualified by existing regression tests, not re-executed on hosted data.
+- get_learning_history revision 19: 10 vocabulary + 5 collocations introduced today, all matching the receipt event IDs; resume_learning: 16 total introductions, 2 encounters, 0 assessments, 0 attempts, 0 errors, active session preserved. SQL joined ledger to lexical projection and SRS: every new row level 0, stage 0, not_assessed, next review 2026-12-03; existing cram due 2026-12-02. P05 reports 16 scheduled, 1 due, 0 overdue.
+
+| Revision | Event ID | Payload hash |
+|---|---|---|
+| 5 | dbd77f2d-ecf8-5d9a-b0e6-b449c4d77a2c | 6a5f993cebbbddf8b720fefb54992905a8aeb6235b1eac71a26f63f3c9327d4d |
+| 6 | 1229d9c7-63d6-59af-a889-59a943a10ac0 | 3b95324fedabb832f8f788643491605846a6022ddf0418d49aaae00db13b2fa4 |
+| 7 | 4b1d3f5e-0ba0-5a58-8cad-1f50b92366ae | f091219e8f1b588aba363eeb53413e71aa5d861157780aae0b25c0b1061eda36 |
+| 8 | b7370407-da49-5b1b-ba50-57ebf23cace3 | 9c28addb6a36304ad3a7f6106a059395058ec005572181b984fe208a6f3421b3 |
+| 9 | bda1f328-ad94-5ae5-be80-86fd58f5c335 | 8b827c7e9afe5c252ca3fe40fa336733ffba65ca156bc8a47f6cf17cb4c4d666 |
+| 10 | b81fda21-04c4-5f44-8097-dd372ddc6899 | 8e7257e70e5add4c6a837753e2fce2d28cb63e46c221c083536d9ed320871d02 |
+| 11 | d2469918-79bb-5673-b731-a0ed445be650 | 73de8a4d566c247bced7acd4c332050f1c697ecd81b8616d287d983991c2fba5 |
+| 12 | bb713e3d-b139-5697-ae7f-b73e3e4fab38 | 6b3b85c84d9dfaf34d98aa2ac5375c351192ba1973646126bdd3b938d8e53034 |
+| 13 | 15584b3f-064d-52f6-aeda-196b0359c63d | 4536af82946af1b9b6f78a472e8ea2d62639e043d1c875aab12b155dea65e64a |
+| 14 | 7010c382-3c0c-5862-993f-b3a0d7884a19 | cfc593efc3708073fb389b8b462143dab2ccad0ddb57d7bc24dd9bdde265f510 |
+| 15 | 09e52fe4-5fe3-5f22-ac09-75a8bfa8b4c3 | 0c1a6eaf789f356d3dde20fa2e2fea69e442342d4650300885a4053975a04cd9 |
+| 16 | 0ef991b0-51f1-5127-bc51-c19fcf9adb91 | 7129043b25de2bfecb1c2ba30af6f2510e4287bd7cb9ba3757717e08eb6fa057 |
+| 17 | 62ea00d8-ffa9-5fc9-88bb-3f84bb1ca74b | 9c1eb41bf5adebb45a52d9bd80ddd8459556bef20c959174c62824a431dddcf4 |
+| 18 | 31420b66-5897-5827-aa43-f19f31c09e09 | db35724b65e877a36c3e794cd5c7762722d1979e059f26b73604a47d182aaa1a |
+| 19 | 21f7252b-a97a-5d1d-9374-2bee33db8412 | b5104d32b8948e340939cdb70360196b7665058e7a6e47ba7b467badf3083739 |
+
+Remaining Phase B: engine_status PENDING despite fully saved and authenticated receipts; resume_learning save_state UNKNOWN and empty receipts because the adapter invokes Recovery.restore with no trusted receipt IDs. The persisted session checkpoint still points to the original pilot item; no lifecycle event was authorized. Investigate durable registered manifest discovery and verified recovery, with no automatic retries or scope widening. Full E2E not accepted.
