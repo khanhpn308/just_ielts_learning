@@ -35,6 +35,7 @@ from file_learning.records import (
     parse_jsonl,
     parse_object,
     validate_observation,
+    validate_save_shape,
 )
 from file_learning.srs import POLICY, decay
 
@@ -276,6 +277,8 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
     require(active is not None and active["session_id"] == payload["session_id"]
             and active["generation"] == payload["lock_generation"], "ACTIVE_SESSION_REQUIRED")
     require(active["generation"] <= payload["base_revision"] <= manifest["revision"], "STALE_REVISION")
+    if not empty:
+        validate_save_shape(payload)
     rows = [] if empty else _order_rows(store, payload, active, profile, now)
     files = {ACTIVE: canonical({"session": None})}
     manifest["revision"] += 1

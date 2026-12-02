@@ -104,6 +104,65 @@ STATE_DOCUMENTS = {
 LEXICAL_ASSESSMENT = OBSERVATION
 
 
+class SaveShapeError(ValueError):
+    """Bounded, non-sensitive diagnostics for a rejected request."""
+
+    def __init__(self, code, diagnostics):
+        super().__init__(code)
+        self.diagnostics = diagnostics
+
+
+def observation_diagnostics(record, index):
+    # Paths are schema-controlled. Never include submitted values, error.message,
+    # exception text or arbitrary property names in an issue comment.
+    fields = {
+        "schema_version", "policy_version", "observation_id", "session_id",
+        "kind", "observed_at", "local_date", "timezone", "utc_offset_seconds",
+        "source_refs", "evidence_status", "payload", "repository", "commit",
+        "path", "source_id", "locator", "domain", "knowledge_id", "knowledge_kind",
+        "canonical_key", "expression", "topics", "eligibility", "skills", "family_id",
+        "exercise_id", "exercise_kind", "rubric_ref", "provenance", "submission",
+        "answer", "outcome", "assistance", "new_context", "rationale", "group_id",
+        "skill", "classification", "target", "correction", "explanation",
+        "attempt_id", "knowledge_ids", "mode", "score", "modality", "task_id",
+        "submitted_scope", "limitations", "evidence", "type", "value", "maximum",
+    }
+    for error in OBSERVATION.iter_errors(record):
+        path = ".".join(str(part) if isinstance(part, int) or part in fields
+                        else "?" for part in error.absolute_path) or "$"
+        detail = {"observation_index": index, "field": path, "rule": error.validator}
+        if error.validator == "enum":
+            detail["allowed"] = error.validator_value
+        elif error.validator in ("type", "const"):
+            detail["expected"] = error.validator_value
+        yield detail
+
+
+def validate_save_shape(payload):
+    """Check all submitted record shapes before source reads or publication."""
+    rows = payload.get("observations")
+    if not isinstance(rows, list) or not 1 <= len(rows) <= 500:
+        raise SaveShapeError("EMPTY_OR_OVERSIZED_SAVE", [
+            {"field": "observations", "rule": "array_1_to_500"}])
+    diagnostics = []
+    invalid_observation = False
+    for index, row in enumerate(rows):
+        for detail in observation_diagnostics(row, index):
+            invalid_observation = True
+            if len(diagnostics) < 15:
+                diagnostics.append(detail)
+            else:
+                break
+        if len(diagnostics) >= 15:
+            break
+    checkpoint = payload.get("checkpoint")
+    if not isinstance(checkpoint, str) or not 1 <= len(checkpoint.strip()) <= 1000:
+        diagnostics.append({"field": "checkpoint", "rule": "string_1_to_1000"})
+    if diagnostics:
+        raise SaveShapeError("INVALID_OBSERVATION" if invalid_observation else
+                             "INVALID_CHECKPOINT", diagnostics)
+
+
 def validate_observation(record):
     """Validate semantic evidence, pinned sources and the frozen civil clock."""
     if not OBSERVATION.is_valid(record):

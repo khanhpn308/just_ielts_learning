@@ -11,7 +11,7 @@ from pathlib import Path
 from time import monotonic
 from urllib.parse import quote
 
-from file_learning.records import canonical, parse_object, validate_path
+from file_learning.records import SaveShapeError, canonical, parse_object, validate_path
 from file_learning.storage import MAX_ISSUE, maintain, process, require
 from file_learning.sync import sync
 
@@ -235,6 +235,8 @@ def main():
             result = run_maintenance(store, installation_id, now)
         else:
             raise ValueError("UNSUPPORTED_EVENT")
+    except SaveShapeError as exc:
+        result = {"status": "NOT_SAVED", "code": str(exc), "diagnostics": exc.diagnostics}
     except (ValueError, TypeError, KeyError, IndexError) as exc:
         code = str(exc)
         if re.fullmatch(r"[A-Z][A-Z_]{2,75}", code) is None:
