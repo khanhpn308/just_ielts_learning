@@ -1,5 +1,7 @@
 # DSE-01 / DSE-02 implementation checkpoint
 
+The dedicated DSE continuation branch records the current implementation, actual hosted rehearsal and outstanding login and acceptance gates in the [2026-12-02 continuation checkpoint](DSE_ACCEPTANCE_2026-12-02.md).
+
 Base: `84c5683f14bf4d276e2c432079163fe8ca101b07` (merged PR #2).
 Tested code: `e43505637c4de64c6595f95d05687e0ff0336bf4`.
 CI: [46702733203](https://github.com/khanhpn308/just_ielts_learning/actions/runs/46702733203), job 142840427607, success. The Docker build executes the original dependency, HTTP and OAuth tests plus the pinned catalog and native preflight tests; all workflow steps succeeded. This qualifies the candidate container, not hosted restricted role logins or save authority.
