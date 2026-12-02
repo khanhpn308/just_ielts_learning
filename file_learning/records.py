@@ -85,20 +85,59 @@ def validate_path(path):
         raise ValueError("INVALID_SOURCE_PATH")
 
 
-_SCHEMA = Path(__file__).parent / "schemas/v1/lexical-assessment.schema.json"
-LEXICAL_ASSESSMENT = Draft202012Validator(
-    parse_object(_SCHEMA.read_bytes(), max_bytes=16_384), format_checker=FormatChecker(),
-)
+SCHEMAS = Path(__file__).parent / "schemas/v1"
+
+
+def schema_validator(name):
+    return Draft202012Validator(
+        parse_object((SCHEMAS / f"{name}.schema.json").read_bytes(), max_bytes=131_072),
+        format_checker=FormatChecker(),
+    )
+
+
+OBSERVATION = schema_validator("observation")
+LEXICAL_ASSESSMENT = OBSERVATION
+
+
+def validate_observation(record):
+    """Validate semantic evidence, pinned sources and the frozen civil clock."""
+    if not OBSERVATION.is_valid(record):
+        raise ValueError("INVALID_OBSERVATION")
+    validate_clock(record)
+    payload = record["payload"]
+    sources = list(record["source_refs"])
+    if source := payload.get("rubric_ref"):
+        sources.append(source)
+    for source in sources:
+        validate_path(source["repository"])
+        validate_path(source["path"])
+    kind = record["kind"]
+    if kind == "practice_attempt":
+        validate_score(payload)
+    if kind == "lexical_assessment" and payload["answer"] is not None and not payload["answer"].strip():
+        raise ValueError("EMPTY_ASSESSMENT_ANSWER")
+    if kind == "session" and ((payload["duration_minutes"] is None)
+                              != (payload["duration_provenance"] is None)):
+        raise ValueError("INCONSISTENT_DURATION")
+    if kind == "introduction" and ((payload["domain"] == "grammar")
+                                   != (payload["knowledge_kind"] == "grammar")):
+        raise ValueError("INCONSISTENT_KNOWLEDGE_DOMAIN")
+
+
+def validate_score(payload):
+    score = payload["score"]
+    modality = payload["modality"]
+    if score is None:
+        return
+    objective = (payload["rubric_ref"] and payload["skill"] in ("reading", "listening")
+                 and (payload["skill"] == "reading" or modality in ("audio", "mixed")))
+    if (score["value"] > score["maximum"]
+            or (score["type"] == "official") != (modality == "official_result")
+            or score["type"] == "objective_practice" and not objective):
+        raise ValueError("INCONSISTENT_SCORE_PROVENANCE")
 
 
 def validate_lexical_assessment(record):
-    """Validate a semantic observation, without regrading it or accepting a schedule."""
-    if not LEXICAL_ASSESSMENT.is_valid(record):
+    if record.get("kind") != "lexical_assessment":
         raise ValueError("INVALID_LEXICAL_ASSESSMENT")
-    validate_clock(record)
-    payload = record["payload"]
-    for source in [*record["source_refs"], payload["rubric_ref"]]:
-        validate_path(source["repository"])
-        validate_path(source["path"])
-    if payload["answer"] is not None and not payload["answer"].strip():
-        raise ValueError("EMPTY_ASSESSMENT_ANSWER")
+    validate_observation(record)

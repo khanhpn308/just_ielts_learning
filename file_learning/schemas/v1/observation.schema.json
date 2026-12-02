@@ -1,0 +1,1216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.just-ielts-learning.example/file-learning/v1/observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "policy_version",
+    "observation_id",
+    "session_id",
+    "kind",
+    "observed_at",
+    "local_date",
+    "timezone",
+    "utc_offset_seconds",
+    "source_refs",
+    "evidence_status",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "file-learning-record-v1"
+    },
+    "policy_version": {
+      "const": "file-learning-policy-v1"
+    },
+    "observation_id": {
+      "$ref": "#/$defs/id"
+    },
+    "session_id": {
+      "$ref": "#/$defs/id"
+    },
+    "kind": {
+      "enum": [
+        "lexical_assessment",
+        "introduction",
+        "encounter",
+        "grammar_assessment",
+        "error_occurrence",
+        "error_assessment",
+        "practice_attempt",
+        "curriculum",
+        "correction",
+        "defer",
+        "session",
+        "verification"
+      ]
+    },
+    "observed_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{1,6})?Z$"
+    },
+    "local_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "timezone": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "utc_offset_seconds": {
+      "type": "integer",
+      "minimum": -86400,
+      "maximum": 86400
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "maxItems": 32
+    },
+    "evidence_status": {
+      "enum": [
+        "observed",
+        "not_assessed"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$",
+      "format": "uuid"
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "repository",
+        "commit",
+        "path",
+        "source_id",
+        "locator"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9_.-]+$"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$",
+          "maxLength": 40
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "source_id": {
+          "$ref": "#/$defs/short"
+        },
+        "locator": {
+          "$ref": "#/$defs/short"
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledge_id",
+        "exercise_id",
+        "exercise_kind",
+        "rubric_ref",
+        "provenance",
+        "submission",
+        "answer",
+        "outcome",
+        "assistance",
+        "new_context",
+        "rationale"
+      ],
+      "properties": {
+        "knowledge_id": {
+          "$ref": "#/$defs/short"
+        },
+        "exercise_id": {
+          "$ref": "#/$defs/id"
+        },
+        "exercise_kind": {
+          "enum": [
+            "recognition",
+            "meaning_recall",
+            "form_recall",
+            "production"
+          ]
+        },
+        "rubric_ref": {
+          "$ref": "#/$defs/source"
+        },
+        "provenance": {
+          "enum": [
+            "tutor_semantic",
+            "verified_objective"
+          ]
+        },
+        "submission": {
+          "enum": [
+            "answered",
+            "unknown_skip"
+          ]
+        },
+        "answer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "maxLength": 16384
+        },
+        "outcome": {
+          "enum": [
+            "failed",
+            "assisted",
+            "recalled",
+            "productive"
+          ]
+        },
+        "assistance": {
+          "enum": [
+            "none",
+            "options",
+            "hint"
+          ]
+        },
+        "new_context": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "submission": {
+                "const": "unknown_skip"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "answer": {
+                "type": "null"
+              },
+              "outcome": {
+                "const": "failed"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "answer": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "productive"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exercise_kind": {
+                "const": "production"
+              },
+              "assistance": {
+                "const": "none"
+              },
+              "new_context": {
+                "const": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "recalled"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exercise_kind": {
+                "enum": [
+                  "meaning_recall",
+                  "form_recall"
+                ]
+              },
+              "assistance": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "assisted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assistance": {
+                "enum": [
+                  "options",
+                  "hint"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 16384
+    },
+    "short": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 1024
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 64,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/short"
+      }
+    },
+    "skill": {
+      "enum": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "general"
+      ]
+    },
+    "ids": {
+      "type": "array",
+      "maxItems": 64,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/id"
+      }
+    },
+    "introduction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledge_id",
+        "domain",
+        "knowledge_kind",
+        "canonical_key",
+        "expression",
+        "topics",
+        "eligibility"
+      ],
+      "properties": {
+        "knowledge_id": {
+          "$ref": "#/$defs/short"
+        },
+        "domain": {
+          "enum": [
+            "lexical",
+            "grammar"
+          ]
+        },
+        "knowledge_kind": {
+          "enum": [
+            "vocabulary",
+            "collocation",
+            "paraphrase",
+            "phrasal_verb",
+            "idiom",
+            "word_family",
+            "grammar"
+          ]
+        },
+        "canonical_key": {
+          "$ref": "#/$defs/short"
+        },
+        "expression": {
+          "$ref": "#/$defs/short"
+        },
+        "topics": {
+          "$ref": "#/$defs/tags"
+        },
+        "eligibility": {
+          "enum": [
+            "targeted",
+            "supplementary",
+            "self_declared_known"
+          ]
+        },
+        "family_id": {
+          "$ref": "#/$defs/short"
+        },
+        "skills": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/skill"
+          }
+        }
+      }
+    },
+    "encounter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledge_id",
+        "domain",
+        "mode"
+      ],
+      "properties": {
+        "knowledge_id": {
+          "$ref": "#/$defs/short"
+        },
+        "domain": {
+          "enum": [
+            "lexical",
+            "grammar"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "encounter",
+            "guided",
+            "interrupted",
+            "unanswered"
+          ]
+        }
+      }
+    },
+    "grammar_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "knowledge_id",
+        "exercise_id",
+        "exercise_kind",
+        "outcome",
+        "assistance",
+        "answer",
+        "rubric_ref",
+        "rationale"
+      ],
+      "properties": {
+        "knowledge_id": {
+          "$ref": "#/$defs/short"
+        },
+        "exercise_id": {
+          "$ref": "#/$defs/id"
+        },
+        "exercise_kind": {
+          "enum": [
+            "recognition",
+            "explanation",
+            "application",
+            "independent_use"
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "failed",
+            "understood",
+            "guided_application",
+            "independent_use",
+            "assisted"
+          ]
+        },
+        "assistance": {
+          "enum": [
+            "none",
+            "options",
+            "hint",
+            "guided"
+          ]
+        },
+        "answer": {
+          "$ref": "#/$defs/text"
+        },
+        "rubric_ref": {
+          "$ref": "#/$defs/source"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "linked_error_group_id": {
+          "$ref": "#/$defs/short"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "independent_use"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exercise_kind": {
+                "const": "independent_use"
+              },
+              "assistance": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "guided_application"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exercise_kind": {
+                "const": "application"
+              },
+              "assistance": {
+                "enum": [
+                  "hint",
+                  "guided"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "understood"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "exercise_kind": {
+                "enum": [
+                  "recognition",
+                  "explanation"
+                ]
+              },
+              "assistance": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "assisted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assistance": {
+                "enum": [
+                  "options",
+                  "hint",
+                  "guided"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "error_occurrence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "group_id",
+        "skill",
+        "classification",
+        "target",
+        "answer",
+        "correction",
+        "explanation",
+        "attempt_id",
+        "knowledge_ids"
+      ],
+      "properties": {
+        "group_id": {
+          "$ref": "#/$defs/short"
+        },
+        "skill": {
+          "$ref": "#/$defs/skill"
+        },
+        "classification": {
+          "$ref": "#/$defs/short"
+        },
+        "target": {
+          "$ref": "#/$defs/short"
+        },
+        "answer": {
+          "$ref": "#/$defs/text"
+        },
+        "correction": {
+          "$ref": "#/$defs/text"
+        },
+        "explanation": {
+          "$ref": "#/$defs/text"
+        },
+        "attempt_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "knowledge_ids": {
+          "$ref": "#/$defs/tags"
+        }
+      }
+    },
+    "error_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "group_id",
+        "exercise_id",
+        "outcome",
+        "new_context",
+        "answer",
+        "rationale",
+        "rubric_ref",
+        "assistance"
+      ],
+      "properties": {
+        "group_id": {
+          "$ref": "#/$defs/short"
+        },
+        "exercise_id": {
+          "$ref": "#/$defs/id"
+        },
+        "outcome": {
+          "enum": [
+            "guided_repair",
+            "assisted",
+            "independent_correct",
+            "failed"
+          ]
+        },
+        "new_context": {
+          "type": "boolean"
+        },
+        "answer": {
+          "$ref": "#/$defs/text"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "rubric_ref": {
+          "$ref": "#/$defs/source"
+        },
+        "assistance": {
+          "enum": [
+            "none",
+            "options",
+            "hint",
+            "guided"
+          ]
+        },
+        "occurrence_id": {
+          "$ref": "#/$defs/id"
+        },
+        "linked_grammar_id": {
+          "$ref": "#/$defs/short"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "independent_correct"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assistance": {
+                "const": "none"
+              },
+              "new_context": {
+                "const": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "assisted"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assistance": {
+                "enum": [
+                  "options",
+                  "hint",
+                  "guided"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "guided_repair"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assistance": {
+                "const": "guided"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "score": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "value",
+        "maximum",
+        "provenance"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "objective_practice",
+            "model_estimated",
+            "official"
+          ]
+        },
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "maximum": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "provenance": {
+          "$ref": "#/$defs/short"
+        }
+      }
+    },
+    "practice_attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skill",
+        "task_id",
+        "evidence",
+        "submitted_scope",
+        "limitations",
+        "modality",
+        "rubric_ref",
+        "score"
+      ],
+      "properties": {
+        "skill": {
+          "enum": [
+            "reading",
+            "listening",
+            "writing",
+            "speaking"
+          ]
+        },
+        "task_id": {
+          "$ref": "#/$defs/short"
+        },
+        "evidence": {
+          "$ref": "#/$defs/text"
+        },
+        "submitted_scope": {
+          "$ref": "#/$defs/tags"
+        },
+        "limitations": {
+          "$ref": "#/$defs/tags"
+        },
+        "modality": {
+          "enum": [
+            "text",
+            "audio",
+            "mixed",
+            "official_result"
+          ]
+        },
+        "rubric_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/source"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/score"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "topics": {
+          "$ref": "#/$defs/tags"
+        }
+      }
+    },
+    "curriculum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "track_id",
+        "unit_id",
+        "status",
+        "next_action",
+        "evidence_ids"
+      ],
+      "properties": {
+        "track_id": {
+          "$ref": "#/$defs/short"
+        },
+        "unit_id": {
+          "$ref": "#/$defs/short"
+        },
+        "status": {
+          "enum": [
+            "started",
+            "in_progress",
+            "completed"
+          ]
+        },
+        "next_action": {
+          "$ref": "#/$defs/short"
+        },
+        "evidence_ids": {
+          "$ref": "#/$defs/ids"
+        },
+        "topics": {
+          "$ref": "#/$defs/tags"
+        }
+      }
+    },
+    "correction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_id",
+        "reason",
+        "replacement"
+      ],
+      "properties": {
+        "target_id": {
+          "$ref": "#/$defs/id"
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "replacement": {
+          "type": "object"
+        }
+      }
+    },
+    "defer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domain",
+        "knowledge_id",
+        "until"
+      ],
+      "properties": {
+        "domain": {
+          "enum": [
+            "lexical",
+            "grammar",
+            "error"
+          ]
+        },
+        "knowledge_id": {
+          "$ref": "#/$defs/short"
+        },
+        "until": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "topics",
+        "skills",
+        "duration_minutes",
+        "duration_provenance",
+        "next_action"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "study"
+          ]
+        },
+        "topics": {
+          "$ref": "#/$defs/tags"
+        },
+        "skills": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/skill"
+          }
+        },
+        "duration_minutes": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "duration_provenance": {
+          "enum": [
+            "measured",
+            "learner_supplied",
+            null
+          ]
+        },
+        "next_action": {
+          "$ref": "#/$defs/short"
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "questions"
+      ],
+      "properties": {
+        "questions": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "knowledge_id",
+              "assessment_id",
+              "correct"
+            ],
+            "properties": {
+              "knowledge_id": {
+                "$ref": "#/$defs/short"
+              },
+              "assessment_id": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/id"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "correct": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "lexical_assessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/assessment"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "introduction"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/introduction"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "encounter"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/encounter"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "grammar_assessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/grammar_assessment"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "error_occurrence"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/error_occurrence"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "error_assessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/error_assessment"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "practice_attempt"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/practice_attempt"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "curriculum"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/curriculum"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "correction"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/correction"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "defer"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/defer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "session"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/session"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "verification"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/verification"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "encounter"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "enum": [
+              "observed",
+              "not_assessed"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "evidence_status": {
+            "const": "observed"
+          }
+        }
+      }
+    }
+  ]
+}

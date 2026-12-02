@@ -1,0 +1,18 @@
+{
+  "QSET-AUTH-RD01": {
+    "path": "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json",
+    "question_ids": [
+      "Q-AUTH-RD01-001",
+      "Q-AUTH-RD01-002",
+      "Q-AUTH-RD01-003",
+      "Q-AUTH-RD01-004",
+      "Q-AUTH-RD01-005",
+      "Q-AUTH-RD01-006",
+      "Q-AUTH-RD01-007",
+      "Q-AUTH-RD01-008"
+    ]
+  },
+  "listening": {
+    "key_pattern": "library/private/staging/normalized/listening_materials/answer_keys/{id}_key.json"
+  }
+}

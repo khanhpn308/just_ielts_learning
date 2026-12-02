@@ -1,4 +1,8 @@
-# AGENTS — local adapter
+# AGENTS
+
+For development of the File-Based Learner State candidate, use [the frozen specification](docs/learner-state/file-based/SPECIFICATION.md) and [traceability](docs/learner-state/file-based/TRACEABILITY.md). Run the candidate tests from the repository root. Keep actual learner data out of the development repository. The candidate Project entry is [PROJECT.md](agent-runtime/PROJECT.md) and its [intent router](agent-runtime/router.json).
+
+## Existing local learning adapter
 
 MUST read [TUTOR.md](TUTOR.md); execute its contract every learning turn. Override transport and state storage only. Do not duplicate or override shared teaching/assessment rules.
 
