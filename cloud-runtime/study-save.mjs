@@ -3,7 +3,7 @@ import {randomUUID,randomBytes,createHash,timingSafeEqual} from 'node:crypto';
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
 const secret=/^[a-f0-9]{64}$/;
-export const studyUri='ui://widget/study-save-v4.html';
+export const studyUri='ui://widget/study-save-v5.html';
 const field={type:'string',pattern:uuid.source};
 const auth=[{type:'oauth2',scopes:['learner:read']}];
 const base={securitySchemes:auth,annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false},_meta:{securitySchemes:auth}};
@@ -42,14 +42,20 @@ export function createStudySave({tickets,decisions,exercises,verify,getNative,ru
   const result=await tickets.recoverAssessment(g.grantId,id,old=>{
    if(old.owner!==g.owner||old.grantId!==g.grantId||old.sessionBinding!==hash(n.session)||old.consumed)return null;
    const d=old.draft,records=d?.records;
-   if(!Array.isArray(records)||records.length!==1)return null;
+   if(!Array.isArray(records)||![1,2].includes(records.length))return null;
    const rec=records[0],e=rec.event,o=rec.observation;
    if(e?.event_type!=='ITEM_ASSESSED'||e.source?.item_id!=='VOC-AUTH-EDU-001'||o?.activity_ref!=='EX-AUTH-VOC-EDU-01:3'||(exerciseId&&o.exercise_id!==exerciseId))return null;
    if(clock()>=old.expiresAt)return {expired:true};
    const revision=d.manifest?.initial_owner_revision,p=e.payload;
    if(!Number.isSafeInteger(revision)||e.expected_revision!==revision||!['recalled','assisted','failed'].includes(p?.outcome))return null;
    const items=[{item_id:e.source.item_id,expression:'cram',kind:'assessment',event_type:'ITEM_ASSESSED',outcome:p.outcome,assistance:p.assistance,submitted_answer:p.outcome==='failed'?'không nhớ':'cram'}];
-   return {ticket:{...old,secretHash:hash(token)},output:{status:'CONFIRM_SAVE_REQUIRED',review_id:id,items,revision,expected_final_revision:revision+1,expires_at:new Date(old.expiresAt).toISOString(),message:'Existing assessment recovered. Confirm exact result; nothing has been saved.'}};
+   if(records.length===2){
+    const er=records[1],ee=er.event,ep=ee?.payload;
+    if(e.payload.outcome!=='failed'||ee?.event_type!=='ERROR_OBSERVED'||ee.expected_revision!==revision+1||ee.source?.item_id!==e.source.item_id||er.introduction_event_id!==rec.introduction_event_id||ep?.original_answer!=='cramming'||ep?.verified_correction!=='cram'||ep?.category!=='word_form')return null;
+    items[0].submitted_answer=ep.original_answer;
+    items.push({item_id:e.source.item_id,expression:'cram',kind:'error',event_type:'ERROR_OBSERVED',category:ep.category,original_answer:ep.original_answer,verified_correction:ep.verified_correction});
+   }
+   return {ticket:{...old,secretHash:hash(token)},output:{status:'CONFIRM_SAVE_REQUIRED',review_id:id,items,revision,expected_final_revision:revision+records.length,expires_at:new Date(old.expiresAt).toISOString(),message:'Existing assessment recovered. Confirm exact result; nothing has been saved.'}};
   });
   if(!result)return null;
   if(result.expired)return pending('EXERCISE_REVIEW_EXPIRED');
@@ -79,7 +85,7 @@ export function createStudySave({tickets,decisions,exercises,verify,getNative,ru
    try{await exercises.consume(a.exercise_id);}catch{return await recoverExercise(g,bearer,n,a.exercise_id)??pending('EXERCISE_ALREADY_SUBMITTED');}
    const id=randomUUID(),token=randomBytes(32).toString('hex');
    const result=await run(n,'exercise_preview',{exercise_id:a.exercise_id,review_id:id,revision:ticket.revision,response:a.response,mode:a.mode});
-   if(result?.status!=='REVIEW_REQUIRED'||!result.draft||!Array.isArray(result.items)||result.items.length!==1){
+   if(result?.status!=='REVIEW_REQUIRED'||!result.draft||!Array.isArray(result.items)||![1,2].includes(result.items.length)){
     return wrap({status:'PENDING',code:result?.code||'EXERCISE_PREVIEW_UNAVAILABLE',feedback:result?.feedback??null,write_performed:false});
    }
    const fresh=await current(g,bearer);

@@ -117,7 +117,7 @@ def freeze_preview(review_id, scope, snap, records, items, now, transport):
     rows = []
     for record, ref in zip(records, refs, strict=True):
         e = record["event"]
-        dep = record["introduction_event_id"] if e["event_type"] in {"ITEM_REENCOUNTERED", "ITEM_ASSESSED"} else None
+        dep = record["introduction_event_id"] if e["event_type"] in {"ITEM_REENCOUNTERED", "ITEM_ASSESSED", "ERROR_OBSERVED"} else None
         rows.append({"event": e, "reference": ref, "capture_order": e["observed_at"],
                      "committed": False, "introduction": dep, "introduction_committed": bool(dep),
                      "last_item_observed_at": None})
@@ -352,15 +352,8 @@ def build_assessment(catalog, response, mode, review_id, exercise_id, scope, sna
     except Rejected:
         return {"status": "PENDING", "code": "STUDY_RESPONSE_NOT_QUALIFIED",
                 "write_performed": False}
-    if mismatch:
-        # Error persistence requires separately qualified projector/authority.
-        # Do not save only the failed assessment while dropping the known error.
-        return {"status": "PENDING", "code": "STUDY_ERROR_PERSISTENCE_NOT_QUALIFIED",
-                "feedback": {"original_answer": "cramming", "verified_correction": catalog.expression,
-                             "category": "word_form", "outcome": outcome},
-                "write_performed": False}
     obsid = str(uuid5(UUID(exercise_id), "study-exercise-observation-v1"))
-    observed = stamp(now)
+    observed = stamp(now - timedelta(microseconds=1) if mismatch else now)
     obs = {"version": "p06-3-observation-v1", "installation_id": scope["installation_id"],
            "owner_id": scope["owner_id"], "auth_session_id": scope["auth_session_id"],
            "session_id": PILOT_SESSION, "client": "p06-7-chat-review-v1",
@@ -382,7 +375,26 @@ def build_assessment(catalog, response, mode, review_id, exercise_id, scope, sna
             "event_type": "ITEM_ASSESSED", "outcome": outcome,
             "assistance": event["payload"]["assistance"],
             "submitted_answer": catalog.expression if outcome != "failed" else "không nhớ"}
-    return {"status": "QUALIFIED", "record": record, "item": item}
+    records, items = [record], [item]
+    if mismatch:
+        from evidence import error_payload, exact_record
+        error_obsid = str(uuid5(UUID(exercise_id), "study-error-observation-v1"))
+        error_exercise = str(uuid5(UUID(exercise_id), "study-error-proof-v1"))
+        group = str(uuid5(UUID(error_obsid), "explicit-error-group-v1"))
+        err_obs = obs | {"observation_id": error_obsid, "exercise_id": error_exercise, **stamp(now)}
+        err_event = event | {"event_id": event_id(error_obsid), "event_type": "ERROR_OBSERVED",
+                             "expected_revision": snap["owner_revision"] + 1,
+                             "payload": error_payload(error_obsid, group, "word_form", policy="learning-policy-v1",
+                                                      catalog=catalog, response=response), **stamp(now)}
+        err_record = exact_record(catalog, {"observation": err_obs, "response": response},
+                                  {"version": "p06-3-assessment-proposal-v1", "event": err_event}, intro["event_id"])
+        item["submitted_answer"] = err_event["payload"]["original_answer"]
+        records.append(err_record)
+        items.append({"item_id": catalog.source["item_id"], "expression": catalog.expression,
+                      "kind": "error", "event_type": "ERROR_OBSERVED",
+                      "category": "word_form", "original_answer": err_event["payload"]["original_answer"],
+                      "verified_correction": err_event["payload"]["verified_correction"]})
+    return {"status": "QUALIFIED", "record": record, "item": item, "records": records, "items": items}
 
 def exercise_preview(payload, auth, transport, catalog):
     now = datetime.now(timezone.utc)
@@ -395,8 +407,8 @@ def exercise_preview(payload, auth, transport, catalog):
     # Fail closed until the exact hosted SQL authority accepts this event.
     # Preview never calls capture=True or creates a grant.
     try:
-        return freeze_preview(payload["review_id"], scope, snap, [result["record"]],
-                              [result["item"]], now, transport)
+        return freeze_preview(payload["review_id"], scope, snap, result["records"],
+                              result["items"], now, transport)
     except Exception:
         return {"status": "PENDING", "code": "STUDY_ASSESSMENT_SAVE_NOT_QUALIFIED",
                 "feedback": result["item"], "write_performed": False}
