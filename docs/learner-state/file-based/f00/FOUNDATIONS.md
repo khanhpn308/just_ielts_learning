@@ -1,0 +1,9 @@
+# Transport-independent record foundation
+
+Development reference. The F00 routing gate is still open. This code is separate from the installed pilot and the active Tutor. It has no GitHub calls and no persistence side effects.
+
+`file_learning/records.py` implements sorted, compact UTF-8 JSON, SHA-256 payload digests and bounded JSONL parsing. The parser rejects duplicate keys, non-finite numbers, invalid UTF-8 and incomplete rows. A JSON Schema checks the lexical assessment envelope, supported outcomes and the evidence required for each outcome. Python checks the frozen civil date and offset against the recorded UTC instant and IANA timezone. It also rejects unsafe source path segments.
+
+The Tutor provides the learner's actual answer, assessment outcome, rationale, assistance and exercise context, with pinned source and rubric references. The same validation works for different answers. The validator checks consistency of the recorded claims. Semantic grading, provenance verification, canonical knowledge identity, source availability and authorization remain separate responsibilities. No Tutor-provided scheduling field is accepted. The schema is for valid actual assessments, including an intentional unknown skip. Unanswered exercises and guided repetition need separate record kinds.
+
+Run `python3 -m unittest discover -s file_learning -v` with the dependencies in `file_learning/requirements.txt`. The five tests cover Unicode and canonical serialization, malformed JSONL, open-answer evidence, contradictions and path traversal, and civil-date cases including leap day and a repeated DST hour. This is partial evidence for F01. The remaining schemas, stable identity mapping, reducers, observation ordering, replay with historical timezone provenance, and runtime routing are still pending.
