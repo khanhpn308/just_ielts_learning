@@ -138,7 +138,7 @@ class GitHub:
         return commits[0]["sha"]
 
     def publish(self, head, changed, title, *, rebuild=False, remove=()):
-        paths = set(self.paths(head, "progress/"))
+        paths = set(self.paths(head, "progress/")) if rebuild else set()
         generated = {path for path in changed if path.startswith(("progress/indexes/", "progress/state/"))}
         # Immutable old pages remain readable by their historical commit.
         derived_paths = ("progress/indexes/", "progress/state/", "progress/state-roots/", "progress/review-days/")
