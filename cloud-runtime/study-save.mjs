@@ -3,7 +3,7 @@ import {randomUUID,randomBytes,createHash,timingSafeEqual} from 'node:crypto';
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
 const secret=/^[a-f0-9]{64}$/;
-export const studyUri='ui://widget/study-save-v2.html';
+export const studyUri='ui://widget/study-save-v3.html';
 const field={type:'string',pattern:uuid.source};
 const auth=[{type:'oauth2',scopes:['learner:read']}];
 const base={securitySchemes:auth,annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false},_meta:{securitySchemes:auth}};
@@ -39,25 +39,27 @@ export function createStudySave({tickets,decisions,verify,getNative,run,clock=Da
    const result=await run(n,'study_preview',{review_id:id,item_ids:a.item_ids});
    if(result?.status!=='REVIEW_REQUIRED'||!result.draft||!Array.isArray(result.items)||result.items.length!==a.item_ids.length)return pending('STUDY_PREVIEW_UNAVAILABLE');
    const fresh=await current(g,bearer);
-   if(hash(fresh.token)!==hash(n.token))return pending('REOPEN_PREVIEW');
-   const expiresAt=Math.min(clock()+180000,n.exp*1000);
-   await tickets.upsert(id,{grantId:g.grantId,owner:g.owner,draft:result.draft,secretHash:hash(token),binding:hash(n.token),expiresAt},30*86400);
+   if(fresh.session!==n.session)return pending('REOPEN_PREVIEW');
+   const expiresAt=clock()+30*60000;
+   await tickets.upsert(id,{grantId:g.grantId,owner:g.owner,draft:result.draft,secretHash:hash(token),sessionBinding:hash(n.session),expiresAt},30*86400);
    return wrap({status:'CONFIRM_SAVE_REQUIRED',review_id:id,items:result.items,revision:result.revision,expected_final_revision:result.expected_final_revision,expires_at:new Date(expiresAt).toISOString(),message:'Only the learner may confirm in the widget. Nothing has been saved.'},{confirmation_token:token,'openai/outputTemplate':studyUri});
   }
   const ticket=await tickets.find(a.review_id);
   if(!ticket||ticket.grantId!==g.grantId||ticket.owner!==g.owner)return pending('REVIEW_NOT_FOUND');
   const decision=await decisions.find(a.review_id);
   const status=async()=>decision?.decision==='decline'?wrap({status:'DECLINED',review_id:a.review_id}):wrap(await run(await current(g,bearer),'study_status',ticket.draft));
-  if(name==='get_study_save_status')return status();
-  if(!timingSafeEqual(Buffer.from(hash(a.confirmation_token),'hex'),Buffer.from(ticket.secretHash,'hex')))return pending('CONFIRMATION_INVALID');
+  if(name==='get_study_save_status'){if(!decision&&!ticket.consumed&&clock()>=ticket.expiresAt)return pending('REVIEW_EXPIRED');return status();}
+  if(!timingSafeEqual(Buffer.from(hash(a.confirmation_token),'hex'),Buffer.from(ticket.secretHash,'hex'))){console.log('CLOUD_STUDY_CONFIRM_INVALID');return pending('CONFIRMATION_INVALID');}
   if(decision)return status();
-  if(clock()>=ticket.expiresAt||hash(n.token)!==ticket.binding)return pending('REOPEN_PREVIEW');
+  if(clock()>=ticket.expiresAt){console.log('CLOUD_STUDY_CONFIRM_EXPIRED');return pending('REVIEW_EXPIRED');}
+  if(ticket.sessionBinding!==hash(n.session)){console.log('CLOUD_STUDY_CONFIRM_SESSION_CHANGED');return pending('REOPEN_PREVIEW');}
   // Consume is atomic; a crash between consumption and decision fails closed.
   try{await tickets.consume(a.review_id);}catch{return pending('DECISION_ALREADY_RECORDED_CHECK_STATUS');}
   await decisions.upsert(a.review_id,{grantId:g.grantId,owner:g.owner,decision:a.decision},30*86400);
   if(a.decision==='decline')return wrap({status:'DECLINED',review_id:a.review_id});
   const fresh=await current(g,bearer);
-  if(hash(fresh.token)!==ticket.binding)return pending('VERIFY_BEFORE_RETRY');
+  if(hash(fresh.session)!==ticket.sessionBinding)return pending('VERIFY_BEFORE_RETRY');
+  console.log('CLOUD_STUDY_CONFIRM_ACCEPTED');
   return wrap(await run(fresh,'study_confirm',ticket.draft));
  }
  return {tool};

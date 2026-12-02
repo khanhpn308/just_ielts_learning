@@ -149,7 +149,8 @@ def finish(draft, auth, transport, execute=False):
     ids = verify_manifest(manifest, scope, PILOT_SESSION, manifest["initial_owner_revision"])
     require(ref["session_id"] == PILOT_SESSION and digest(manifest) == ref["manifest_digest"]
             and len(ids) <= 30 and len(manifest["batches"]) == 1, "STUDY_DRAFT_MISMATCH")
-    allowed = {"read", "list"} | ({"authorize", "execute"} if execute and current == scope else set())
+    same_session = all(scope[k] == current[k] for k in ("owner_id", "installation_id", "resource", "client", "auth_session_id"))
+    allowed = {"read", "list"} | ({"authorize", "execute"} if execute and same_session else set())
     def request(s, op, body):
         require(s == current and op in allowed, "STUDY_OPERATION_DENIED")
         return transport.durable(s, op, body)
@@ -161,8 +162,8 @@ def finish(draft, auth, transport, execute=False):
     registered = any(p["manifest_id"] == ref["manifest_id"] and p["manifest_digest"] == ref["manifest_digest"]
                      for p in plans["manifests"])
     if registered:
-        return resume_save(native, reader, ref, manifest, execute=execute and current == scope)
-    if not execute or current != scope:
+        return resume_save(native, reader, ref, manifest, execute=execute and same_session)
+    if not execute or not same_session:
         return pending("NO_VERIFIED_REGISTRATION") | {"reference": ref}
     require(len(plans["manifests"]) < 21, "STUDY_MANIFEST_LIMIT")
     before = snapshot(transport, current)
@@ -171,16 +172,20 @@ def finish(draft, auth, transport, execute=False):
     require(all(row["committed"] or row["event"]["event_id"] in ids for row in before["observations"]),
             "UNRESOLVED_EVIDENCE")
     require(datetime.now(timezone.utc) - datetime.fromisoformat(draft["action"]["observed_at"])
-            < timedelta(minutes=4), "STUDY_REVIEW_EXPIRED")
+            < timedelta(minutes=30), "STUDY_REVIEW_EXPIRED")
+    # A manual manifest binds the action ID, not the preview-time clock.
+    # Issue the explicit manual action at the actual confirmed execution time;
+    # retain every reviewed event, timestamp, ID and manifest digest unchanged.
+    action = draft["action"] | stamp(datetime.now(timezone.utc))
     records = draft["records"]
     require([r["event"] for r in records] == manifest["batches"][0]["document"]["events"],
             "STUDY_RECORD_MISMATCH")
     proof(transport, current, records, True)
     after = snapshot(transport, current)
-    plan = prepare_review(current, PILOT_SESSION, after, draft["action"])
+    plan = prepare_review(current, PILOT_SESSION, after, action)
     require(plan.get("manifest") == manifest, "STUDY_ATTESTED_MANIFEST_CHANGED")
     body = {"session_id": PILOT_SESSION, "grant_id": ref["manifest_id"],
-            "action": draft["action"], "confirmation": {"id": draft["confirmation_id"], "decision": "approved",
+            "action": action, "confirmation": {"id": draft["confirmation_id"], "decision": "approved",
             "proposal_digest": ref["manifest_digest"]}, "opening": None, "manifest": manifest,
             "expected_activity_revision": after["activity_revision"], "expected_activity_digest": after["activity_digest"]}
     check_approval(current, body)

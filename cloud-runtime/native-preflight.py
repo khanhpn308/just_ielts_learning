@@ -93,7 +93,14 @@ def main():
         elif operation in {"study_preview", "study_confirm", "study_status"}:
             from study_catalog import StudyCatalog
             from study_save import study_save
-            result = study_save(operation, payload, auth, make_transport(auth, ingress, save), StudyCatalog("/app/cloud-catalog"))
+            try:
+                result = study_save(operation, payload, auth, make_transport(auth, ingress, save), StudyCatalog("/app/cloud-catalog"))
+            except ValueError as exc:
+                # Only stable internal codes, never raw exception text or input.
+                code = str(exc)
+                if not (code.startswith("STUDY_") or code == "UNRESOLVED_EVIDENCE") or not code.isascii() or not code.replace("_", "").isalnum() or len(code) > 80:
+                    raise
+                result = {"status": "PENDING", "code": code}
         else:
             from continuation import continuation
             result = continuation(operation, payload, auth, make_transport(auth, ingress, save), catalog)
