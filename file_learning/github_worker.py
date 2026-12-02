@@ -11,8 +11,9 @@ from pathlib import Path
 from time import monotonic
 from urllib.parse import quote
 
-from file_learning.records import SaveShapeError, canonical, parse_object, validate_path
-from file_learning.storage import MAX_ISSUE, maintain, process, require
+from file_learning.records import SaveShapeError, canonical, digest, parse_object, validate_path
+from file_learning.storage import MAX_ISSUE, authorize, maintain, process, require
+from file_learning.transport import prior_terminal, retry_digest, transport_status
 from file_learning.sync import sync
 
 REQUEST_TITLE = "IELTS learning request"
@@ -176,9 +177,26 @@ class GitHub:
     def sync(self, operation, payload, installation_id):
         return sync(self, CONTENT_BRANCH, operation, payload, installation_id)
 
+    def issue_comments(self, issue_number):
+        route = f"repos/{self.repository}/issues/{issue_number}/comments?per_page=100"
+        rows = json.loads(self.api(route))
+        require(isinstance(rows, list) and len(rows) < 100, "ISSUE_HISTORY_LIMIT")
+        return rows
+
     def post_result(self, issue_number, result):
         return self.api_json(f"repos/{self.repository}/issues/{issue_number}/comments", "--input", "-",
                              data={"body": canonical(result).decode()})
+
+
+def retry_request(event, actor, owner):
+    issue, comment = event["issue"], event["comment"]
+    require(event["action"] == "created" and issue["title"] == REQUEST_TITLE
+            and owner["login"] == actor == event["sender"]["login"] == comment["user"]["login"]
+            and owner["id"] == event["sender"]["id"] == comment["user"]["id"]
+            and comment["author_association"] == "OWNER", "OWNER_RETRY_REQUIRED")
+    request = issue_request({"issue": issue, "action": "opened", "sender": owner}, actor, owner)
+    require(retry_digest(comment["body"]) == request.get("approved_digest"), "RETRY_DIGEST_MISMATCH")
+    return request
 
 
 def issue_request(event, actor, owner):
@@ -216,6 +234,8 @@ def main():
     issue_number = None
     result = {}
     store = None
+    request = None
+    started = monotonic()
     try:
         store = GitHub(os.environ["GITHUB_REPOSITORY"], int(os.environ["GITHUB_REPOSITORY_ID"]))
         require(store.metadata["owner"]["type"] == "User", "INDEPENDENT_OWNER_REQUIRED")
@@ -227,9 +247,20 @@ def main():
         installation_id = os.environ["IELTS_FILE_INSTALLATION_ID"]
         now = datetime.now(UTC)
         name = os.environ["GITHUB_EVENT_NAME"]
-        if name == "issues":
-            request = issue_request(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
+        if name in ("issues", "issue_comment"):
+            parser = issue_request if name == "issues" else retry_request
+            request = parser(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
+            authorize(request, installation_id)
             issue_number = int(event["issue"]["number"])
+            cached = prior_terminal(store.issue_comments(issue_number), request)
+            if cached is not None:
+                print(canonical({"transport_status": "TERMINAL_REPLAY_SKIPPED",
+                                 "issue_number": issue_number,
+                                 "status": cached["status"]}).decode())
+                return 0
+            store.post_result(issue_number, {"status": "RUNNING",
+                "request_digest": digest(request), "run_id": os.environ.get("GITHUB_RUN_ID"),
+                "issue_number": issue_number})
             result = retry_conflict(lambda: process(store, request, installation_id, now))
         elif name == "schedule":
             result = run_maintenance(store, installation_id, now)
@@ -244,12 +275,16 @@ def main():
         result = {"status": "PENDING" if code.endswith("UNCERTAIN") else "NOT_SAVED", "code": code}
     if issue_number is not None:
         try:
+            result = {**result, "request_digest": digest(request), "issue_number": issue_number,
+                      "run_id": os.environ.get("GITHUB_RUN_ID"),
+                      "transport_status": transport_status(result),
+                      "worker_elapsed_seconds": round(monotonic() - started, 3)}
             store.post_result(issue_number, result)
         except ValueError:
             # A lost comment cannot erase a previously committed receipt.
             print('{"status":"PENDING","code":"ISSUE_RESULT_UNAVAILABLE"}')
             return 1
-    print(canonical({key: value for key, value in result.items() if key in ("status", "commit", "code", "count", "as_of")}).decode())
+    print(canonical({key: value for key, value in result.items() if key in ("status", "commit", "code", "count", "as_of", "transport_status", "worker_elapsed_seconds", "issue_number", "run_id")}).decode())
     if store is not None:
         print(canonical({"worker_metrics": store.metrics}).decode())
     return int(result["status"] in ("PENDING", "NOT_SAVED"))

@@ -2,18 +2,25 @@ name: IELTS file learner worker
 on:
   issues:
     types: [opened]
+  issue_comment:
+    types: [created]
 __SCHEDULE__
 permissions: {}
 jobs:
   request:
     if: >-
-      github.event_name == 'issues' &&
+      (github.event_name == 'issues' ||
+      (github.event_name == 'issue_comment' && !github.event.issue.pull_request &&
+      startsWith(github.event.comment.body, '{"operation":"retry",'))) &&
       github.repository_id == '__REPOSITORY_ID__' &&
       github.event.repository.private &&
       github.actor == github.event.repository.owner.login &&
       github.event.issue.title == 'IELTS learning request'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    concurrency:
+      group: ielts-request-${{ github.repository_id }}-${{ github.event.issue.number }}
+      cancel-in-progress: false
     permissions:
       contents: write
       issues: write
