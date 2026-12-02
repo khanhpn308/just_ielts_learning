@@ -1,0 +1,30 @@
+name: Synthetic F00
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        type: string
+        required: true
+  issues:
+    types: [opened]
+permissions: {}
+jobs:
+  execute:
+    if: >-
+      github.repository_id == '1480709029' &&
+      github.ref == 'refs/heads/main' &&
+      github.actor == github.event.repository.owner.login &&
+      (github.event_name == 'workflow_dispatch' || github.event.issue.title == 'IELTS synthetic F00 request')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Run trusted fixture code at the event commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/contents/engine.py?ref=$GITHUB_SHA" \
+            -H 'Accept: application/vnd.github.raw+json' > "$RUNNER_TEMP/f00-engine.py"
+          python3 "$RUNNER_TEMP/f00-engine.py"
