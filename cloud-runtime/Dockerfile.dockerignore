@@ -74,3 +74,9 @@
 !cloud-runtime/continuation.py
 !cloud-runtime/pilot-save.mjs
 !cloud-runtime/test-pilot-save.mjs
+
+# Candidate-only read-only recovery adapter.
+!cloud-runtime/borrowed_native.py
+!cloud-runtime/recovery-read.py
+!cloud-runtime/recovery-read.mjs
+!cloud-runtime/test_recovery_read.py
