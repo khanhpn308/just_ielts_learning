@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createPersistentAdapter} from './oidc-adapter.mjs';
+import {renewableNative} from './native-read.mjs';
 const key='01'.repeat(32);
 test('encrypted artifacts survive adapter reconstruction, reject tamper and wrong key',async()=>{
  const rows=new Map();let last;
@@ -24,4 +25,36 @@ test('encrypted artifacts survive adapter reconstruction, reject tamper and wron
  const C=createPersistentAdapter({key:'02'.repeat(32),request});assert.equal(await new C('Session').find('private-id'),undefined);
  await a.destroy('private-id');assert.equal(await b.find('private-id'),undefined);
  await assert.rejects(()=>a.upsert('x',data,0));
+});
+
+test('ten-year pilot artifact retention uses encrypted storage',async()=>{
+ let wire;
+ const A=createPersistentAdapter({key,request:async d=>{wire=d;return null;}});
+ const a=new A('NativeSession');
+ await a.upsert('g',{grantId:'g',refreshToken:'private-rotating-token'},10*365*86400);
+ assert.equal(wire.ttl,315360000);
+ assert.ok(!JSON.stringify(wire).includes('private-rotating-token'));
+ await assert.rejects(()=>a.upsert('g',{},315360001));
+});
+test('expired native JWT renews once for concurrent calls without changing session',async()=>{
+ let now=100,calls=0,writes=0;
+ let record={grantId:'g',token:'old',session:'same',exp:99,refreshToken:'old-refresh',validUntil:10000};
+ const store={find:async()=>record,upsert:async(id,value,ttl)=>{assert.equal(id,'g');assert.equal(ttl,10000-now);record=value;writes++;}};
+ const renew=renewableNative({store,clock:()=>now,refresh:async old=>{calls++;assert.equal(old.refreshToken,'old-refresh');return {token:'new',session:'same',exp:200,refreshToken:'new-refresh'};}});
+ const [a,b]=await Promise.all([renew('g'),renew('g')]);
+ assert.deepEqual(a,b);assert.equal(a.token,'new');assert.equal(a.refreshToken,'new-refresh');assert.equal(a.validUntil,10000);
+ assert.equal(calls,1);assert.equal(writes,1);
+ await renew('g');assert.equal(calls,1);
+ now=201;record={...record,validUntil:200};assert.equal(await renew('g'),null);
+});
+test('renewal denies session substitution, missing legacy credential and storage rejection',async()=>{
+ let record={grantId:'g',token:'old',session:'same',exp:99,refreshToken:'r',validUntil:10000};
+ const store={find:async()=>record,upsert:async()=>{throw Error('revoked');}};
+ const clock=()=>100;
+ const wrong=renewableNative({store,clock,refresh:async()=>({token:'x',session:'other',exp:200,refreshToken:'r2'})});
+ await assert.rejects(()=>wrong('g'),/BINDING_CHANGED/);
+ const correct=renewableNative({store,clock,refresh:async()=>({token:'x',session:'same',exp:200,refreshToken:'r2'})});
+ await assert.rejects(()=>correct('g'),/revoked/);
+ record={grantId:'g',session:'same',exp:99};assert.equal(await correct('g'),null);
+ record=null;assert.equal(await correct('g'),null);
 });
