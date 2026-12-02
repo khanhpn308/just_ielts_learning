@@ -93,7 +93,7 @@ For the Python alternative, the CLI fetched the exact engine and history from pi
 
 The workflow is installed only in the private fixture and uses the owner actor, repository ID and private visibility as ingress checks. It reads code at the event SHA, bounds the request and writes allowlisted paths using the repository-scoped Actions token. Both owner issues remain open. Only issue-open events trigger execution. Editing, commenting on or closing an issue does not retry the save. F00 verified exact replay with no extra publication, changed-payload rejection and receipt recovery after an interrupted readback. Production retry must inspect authoritative receipts before creating a new request using the same IDs and digest.
 
-Issue text is retained separately from the state branch. Closing a request is lifecycle bookkeeping and cannot establish deletion or a successful save. Before real data, qualify data minimization, consent binding beyond owner attribution and a self-computed digest, connector scope, workflow source protection, request cleanup and export/deletion limits. Two small Project-initiated runs measure fixture latency only. Production-scale processing and queue behavior remain unmeasured. The fixed response matcher applies solely to synthetic F00. Generalized processing must consume supported semantic observations and assess independently using the applicable rubric, without fixed model-answer matching. The [acceptance instructions](PROJECT_ACCEPTANCE.md) define the exact repository scope and how to collect the outstanding trace.
+Issue text is retained separately from the state branch. Closing a request is lifecycle bookkeeping and cannot establish deletion or a successful save. Before real data, qualify data minimization, consent binding beyond owner attribution and a self-computed digest, connector scope, workflow source protection, request cleanup and export/deletion limits. Two small Project-initiated runs measure fixture latency only. Production-scale processing and queue behavior remain unmeasured. The fixed response matcher applies solely to synthetic F00. Generalized processing must consume supported semantic observations and assess independently using the applicable rubric, without fixed model-answer matching. The [acceptance instructions](PROJECT_ACCEPTANCE.md) preserve the historical F00 probe. The owner waived that repeat run and moved corrective acceptance to the integrated F07 workflow. F01 owns prompt/answer route separation and F04 owns bounded context retrieval.
 
 ## Mandatory gates
 
@@ -104,9 +104,9 @@ Issue text is retained separately from the state branch. Closing a request is li
 | `PROJECT_ATOMIC_SAVE_PASS` | PASS |
 | `PROJECT_RECEIPT_READBACK_PASS` | PASS |
 | `PROJECT_CROSS_CHAT_RECOVERY_PASS` | PASS |
-| `PROJECT_CONTEXT_ROUTING_PASS` | FAIL. The observed Project trace retrieved answer material before submission. Corrective retest NOT_RUN. |
+| `PROJECT_CONTEXT_ROUTING_PASS` | FAIL. The observed Project trace retrieved answer material before submission. Rerun deferred to F07 by owner directive. |
 | `PROJECT_NO_LOCAL_RUNTIME_DEPENDENCY_PASS` | PASS |
-| `PROJECT_RUNTIME_FEASIBILITY_PASS` | PARTIAL. Six gates passed. Context-routing retest required. |
+| `PROJECT_RUNTIME_FEASIBILITY_PASS` | PARTIAL. The owner selected the issue-triggered engine and accepted the routing defect for development. Final qualification still requires observed Project routing. |
 | `FILE_CONTRACT_QUALIFIED` | NOT_TESTED |
 | `FILE_SRS_PARITY_PASS` | NOT_TESTED |
 | `FILE_ANALYTICS_PARITY_PASS` | NOT_TESTED |

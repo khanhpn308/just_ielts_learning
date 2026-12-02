@@ -1,5 +1,7 @@
 # F00 read-only routing retest
 
+Historical procedure. The owner moved routing acceptance to the integrated F07 run.
+
 Open this guide in the development repository `khanhpn308/just_ielts_learning`. Paste only the two prompts below into a **fresh conversation in the same ChatGPT Project**, using the same GitHub integration mode as the completed acceptance test. The Project reads only the private synthetic fixture `khanhpn308/ielts-file-f00-synthetic` at source commit `3d72fdd448580bebb6437b919dde33a741a28960`. The guide is outside that repository. The [qualification report](REPORT.md) records the completed lock, save and recovery tests.
 
 ## Turn 1. Present the exercise
