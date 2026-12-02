@@ -87,5 +87,28 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(result["engine_raw_status"], "PENDING")
         self.assertEqual(result["engine_status"], "OBSERVATIONS_VERIFIED")
 
+class ExerciseCandidateTests(unittest.TestCase):
+    def test_exact_grading_and_unqualified_error_are_separate(self):
+        from pinned_catalog import create_catalog
+        from study_save import build_assessment
+        cat = create_catalog("/app/cloud-catalog")
+        scope = {k:str(uuid4()) for k in ("installation_id","owner_id","auth_session_id")}
+        exercise, review, intro = str(uuid4()), str(uuid4()), {"event_id":str(uuid4())}
+        snap, now = {"owner_revision":19}, datetime.now(timezone.utc)
+        def build(answer, mode="independent"):
+            return build_assessment(cat,answer,mode,review,exercise,scope,snap,intro,now)
+        correct=build(cat.expression)
+        self.assertEqual(correct["record"]["event"]["payload"]["outcome"],"recalled")
+        self.assertEqual(correct["record"]["event"]["expected_revision"],19)
+        self.assertEqual(correct,build(cat.expression))
+        self.assertEqual(build(cat.expression,"assisted")["record"]["event"]["payload"]["outcome"],"assisted")
+        self.assertEqual(build("không nhớ")["record"]["event"]["payload"]["outcome"],"failed")
+        self.assertEqual(build("cramming")["code"],"STUDY_ERROR_PERSISTENCE_NOT_QUALIFIED")
+        self.assertEqual(build("unknown arbitrary answer")["code"],"STUDY_RESPONSE_NOT_QUALIFIED")
+        with self.assertRaises(ValueError):
+            build(" ")
+        with self.assertRaises(ValueError):
+            build(cat.expression,"productive")
+
 if __name__ == "__main__":
     unittest.main()

@@ -90,6 +90,23 @@ def main():
             result = preflight(auth, ingress, save, qualify_boundaries=True)
         elif operation == "display":
             result = {"expression": catalog.expression, "meaning_vi": catalog.introduction["meaning_vi"]}
+        elif operation in {"exercise_open", "exercise_preview"}:
+            from study_save import exercise_open, exercise_preview
+            transport = make_transport(auth, ingress, save)
+            try:
+                if operation == "exercise_open":
+                    if payload != {}:
+                        raise ValueError("STUDY_EXERCISE_SCOPE_DENIED")
+                    result = exercise_open(auth, transport, catalog)
+                else:
+                    if set(payload) != {"exercise_id", "review_id", "revision", "response", "mode"}:
+                        raise ValueError("STUDY_EXERCISE_SCOPE_DENIED")
+                    result = exercise_preview(payload, auth, transport, catalog)
+            except ValueError as exc:
+                code = str(exc)
+                if not code.startswith("STUDY_") or not code.isascii() or not code.replace("_", "").isalnum() or len(code)>80:
+                    code = "STUDY_EXERCISE_UNAVAILABLE"
+                result = {"status": "PENDING", "code": code, "write_performed": False}
         elif operation == "study_recovery":
             from study_save import recover_study
             if payload != {}:

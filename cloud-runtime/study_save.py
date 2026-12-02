@@ -110,19 +110,22 @@ def preview(payload, auth, transport, catalog):
         require(state["revision"] == snap["owner_revision"] and len(rows) == 1
                 and rows[0]["found"] is (event["event_type"] == "ITEM_REENCOUNTERED"),
                 "STUDY_ITEM_STATE_MISMATCH")
+    return freeze_preview(payload["review_id"], scope, snap, records, items, now, transport)
+
+def freeze_preview(review_id, scope, snap, records, items, now, transport):
     refs = proof(transport, scope, records, False)
     rows = []
     for record, ref in zip(records, refs, strict=True):
         e = record["event"]
-        dep = record["introduction_event_id"] if e["event_type"] == "ITEM_REENCOUNTERED" else None
+        dep = record["introduction_event_id"] if e["event_type"] in {"ITEM_REENCOUNTERED", "ITEM_ASSESSED"} else None
         rows.append({"event": e, "reference": ref, "capture_order": e["observed_at"],
                      "committed": False, "introduction": dep, "introduction_committed": bool(dep),
                      "last_item_observed_at": None})
-    action = {"kind": "manual", "id": str(uuid5(UUID(payload["review_id"]), "study-save-action")), **stamp(now)}
+    action = {"kind": "manual", "id": str(uuid5(UUID(review_id), "study-save-action")), **stamp(now)}
     plan = prepare_review(scope, PILOT_SESSION, snap | {"observations": snap["observations"] + rows}, action)
     require(plan.get("status") == "PREVIEW_ONLY" and len(plan["manifest"]["batches"]) == 1
             and plan["required_event_ids"] == [r["event"]["event_id"] for r in records], "STUDY_PLAN_PENDING")
-    confirmation_id = str(uuid5(UUID(payload["review_id"]), "study-confirm-v1"))
+    confirmation_id = str(uuid5(UUID(review_id), "study-confirm-v1"))
     reference = {"session_id": PILOT_SESSION,
                  "manifest_id": str(uuid5(UUID(confirmation_id), "p06-4-grant-v1:" + plan["manifest_digest"])),
                  "manifest_digest": plan["manifest_digest"]}
@@ -304,3 +307,96 @@ def recover_study(auth, transport):
         return {"session_id": PILOT_SESSION, "revision": None, "write_performed": False,
                 "save_state": "UNCERTAIN", "code": "SNAPSHOT_CHANGED", "receipts": {}}
     return result
+
+# Phase C1: a single pinned, previously introduced cloze slot. Do not infer
+# correctness for unqualified responses or omit a verified error occurrence.
+def exercise_context(auth, transport, catalog, now):
+    scope = transport._scope()
+    snap = snapshot(transport, scope)
+    require(snap["owner_revision"] == auth.profile(), "STUDY_REVISION_CHANGED")
+    require(all(row["committed"] for row in snap["observations"]), "UNRESOLVED_EVIDENCE")
+    introductions = [row["event"] for row in snap["observations"]
+                     if row["event"]["event_type"] == "ITEM_INTRODUCED"
+                     and row["event"]["payload"]["entry_key"] == catalog.key]
+    require(len(introductions) == 1 and introductions[0]["source"] == catalog.source,
+            "STUDY_INTRODUCTION_REQUIRED")
+    intro = introductions[0]
+    today = stamp(now)["local_date"]
+    # This pilot has a single long-lived session. Restrict this assessment to
+    # a previous local day and do not allow same-day replay as a new assessment.
+    require(intro["local_date"] < today, "STUDY_PRIOR_DAY_REQUIRED")
+    require(not any(row["event"]["event_type"] == "ITEM_ASSESSED"
+                    and row["event"]["payload"]["entry_key"] == catalog.key
+                    and row["event"]["local_date"] == today for row in snap["observations"]),
+            "STUDY_ALREADY_ASSESSED_TODAY")
+    state = read_transport(auth, "get_item_state", {"filters": {"entry_keys": [catalog.key]}})
+    require(state["revision"] == snap["owner_revision"] and len(state["records"]) == 1
+            and state["records"][0]["found"] is True, "STUDY_ITEM_STATE_MISMATCH")
+    return scope, snap, intro
+
+def exercise_open(auth, transport, catalog):
+    _, snap, _ = exercise_context(auth, transport, catalog, datetime.now(timezone.utc))
+    return {"status": "EXERCISE_READY", "revision": snap["owner_revision"],
+            "prompt": catalog.prompt, "exercise_ref": "EX-AUTH-VOC-EDU-01:3",
+            "write_performed": False}
+
+def build_assessment(catalog, response, mode, review_id, exercise_id, scope, snap, intro, now):
+    from evidence import EVIDENCE_NOTE, ACTIVITY, Rejected, check_shape
+    require(mode in {"independent", "assisted"} and isinstance(response, str)
+            and 0 < len(response.strip()) <= 120, "STUDY_RESPONSE_REQUIRED")
+    for identity in (review_id, exercise_id):
+        u = UUID(identity)
+        require(str(u) == identity and u.version == 4, "STUDY_REVIEW_ID_INVALID")
+    try:
+        outcome, mismatch = catalog.objective_outcome(response, mode)
+    except Rejected:
+        return {"status": "PENDING", "code": "STUDY_RESPONSE_NOT_QUALIFIED",
+                "write_performed": False}
+    if mismatch:
+        # Error persistence requires separately qualified projector/authority.
+        # Do not save only the failed assessment while dropping the known error.
+        return {"status": "PENDING", "code": "STUDY_ERROR_PERSISTENCE_NOT_QUALIFIED",
+                "feedback": {"original_answer": "cramming", "verified_correction": catalog.expression,
+                             "category": "word_form", "outcome": outcome},
+                "write_performed": False}
+    obsid = str(uuid5(UUID(exercise_id), "study-exercise-observation-v1"))
+    observed = stamp(now)
+    obs = {"version": "p06-3-observation-v1", "installation_id": scope["installation_id"],
+           "owner_id": scope["owner_id"], "auth_session_id": scope["auth_session_id"],
+           "session_id": PILOT_SESSION, "client": "p06-7-chat-review-v1",
+           "observation_id": obsid, "exercise_id": exercise_id, "activity_ref": ACTIVITY,
+           "source": catalog.source, "action": "submit", "mode": mode,
+           "medium": "text", **observed}
+    event = {"event_id": event_id(obsid), "event_type": "ITEM_ASSESSED",
+             "session_id": PILOT_SESSION, "expected_revision": snap["owner_revision"],
+             "contract_version": 1, "policy_version": "learning-policy-v1", "source": catalog.source,
+             "payload": {"entry_key": catalog.key, "outcome": outcome, "new_context": False,
+                         "assessment_kind": "review", "assistance": "hint" if mode == "assisted" else "none",
+                         "evidence": EVIDENCE_NOTE}, **observed}
+    check_shape("proposal", {"version": "p06-3-assessment-proposal-v1", "event": event})
+    record = {"version": "p06-3-evidence-v1", "scope": "OBJECTIVE_EXACT_FORM",
+              "observation": obs, "event": event, "introduction_event_id": intro["event_id"],
+              "eligible": True}
+    item = {"item_id": catalog.source["item_id"], "expression": catalog.expression,
+            "meaning_vi": catalog.introduction["meaning_vi"], "kind": "assessment",
+            "event_type": "ITEM_ASSESSED", "outcome": outcome,
+            "assistance": event["payload"]["assistance"],
+            "submitted_answer": catalog.expression if outcome != "failed" else "không nhớ"}
+    return {"status": "QUALIFIED", "record": record, "item": item}
+
+def exercise_preview(payload, auth, transport, catalog):
+    now = datetime.now(timezone.utc)
+    scope, snap, intro = exercise_context(auth, transport, catalog, now)
+    require(payload["revision"] == snap["owner_revision"], "STUDY_REVISION_CHANGED")
+    result = build_assessment(catalog, payload["response"], payload["mode"], payload["review_id"],
+                              payload["exercise_id"], scope, snap, intro, now)
+    if result["status"] != "QUALIFIED":
+        return result
+    # Fail closed until the exact hosted SQL authority accepts this event.
+    # Preview never calls capture=True or creates a grant.
+    try:
+        return freeze_preview(payload["review_id"], scope, snap, [result["record"]],
+                              [result["item"]], now, transport)
+    except Exception:
+        return {"status": "PENDING", "code": "STUDY_ASSESSMENT_SAVE_NOT_QUALIFIED",
+                "feedback": result["item"], "write_performed": False}

@@ -218,7 +218,7 @@ const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABL
  ?createPilotSave({tickets:new Adapter('DseTicket'),proposals:new Adapter('DseProposal'),
    locks:new Adapter('DseCapture'),verify,preflight,getNative,run:runWorker})
  :null;
-const studySave=pilotSave&&process.env.IELTS_ENABLE_STUDY_SAVE==='1'?createStudySave({tickets:new Adapter('StudyTicket'),decisions:new Adapter('StudyDecision'),verify,getNative,run:runWorker}):null;
+const studySave=pilotSave&&process.env.IELTS_ENABLE_STUDY_SAVE==='1'?createStudySave({tickets:new Adapter('StudyTicket'),decisions:new Adapter('StudyDecision'),exercises:new Adapter('StudyExercise'),verify,getNative,run:runWorker}):null;
 const mcp=createReadMcp({studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
