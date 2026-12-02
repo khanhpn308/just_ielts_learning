@@ -9,6 +9,7 @@ from native_auth import Denied, OWNER
 from native_bootstrap import CLIENT, PILOT_INSTALLATION, PILOT_SESSION, RESOURCE, read_transport
 from native_continuation import checked_request, finish_continuation, prepare_continuation
 from native_readback import PrivateReadback
+from native_transport import document
 from planning import HOSTED_LIFECYCLE
 from retrieval import Reader
 from submission import DurableIngress, Submission
@@ -31,7 +32,7 @@ def continuation(operation, payload, auth, transport, catalog):
     # The proposal can capture and validate durable evidence, but cannot authorize.
     allowed = ({"snapshot", "activity", "present_activity", "reject_activity", "observe", "uncertain"}
                if operation == "prepare" else {"list", "read"} if operation == "status"
-               else {"list", "read", "authorize", "execute"} if operation == "finish" else set())
+               else {"list", "read", "authorize", "execute"} if operation in {"finish", "confirmed_finish"} else set())
     if not allowed:
         raise Denied("CLOUD_DSE_OPERATION_DENIED")
 
@@ -68,7 +69,29 @@ def continuation(operation, payload, auth, transport, catalog):
         if type(result) is not tuple:
             return result
         return {"status": "REVIEW_REQUIRED", "document": checked(*result)}
-    document = checked(payload["scope"], payload["body"])
-    readback.bind_receipts(document["body"]["manifest"]["required_event_ids"])
-    return finish_continuation(native, readback.reader(), submission, document,
-                               current_scope=transport._scope(), execute=operation == "finish")
+    request_doc = checked(payload["scope"], payload["body"])
+    readback.bind_receipts(request_doc["body"]["manifest"]["required_event_ids"])
+    current_scope = transport._scope()
+    if operation == "confirmed_finish":
+        # The authenticated MCP write call follows the learner's in-chat confirmation.
+        # This is a learner confirmation, not a fabricated independent operator decision.
+        if request_doc["scope"] != current_scope:
+            raise Denied("CHAT_SAVE_SCOPE_CHANGED")
+        existing = finish_continuation(native, readback.reader(), submission, request_doc,
+                                       current_scope=current_scope, execute=False)
+        if existing.get("status") == "SAVE_VERIFIED":
+            return existing
+        scope, body = request_doc["scope"], request_doc["body"]
+        # INSERT-only privilege, RLS restricted to this one synthetic continuation.
+        sql = """WITH inserted AS (
+          INSERT INTO ielts_r04_approval.approvals
+          (approval_id, grant_id, scope, request_body, approved_revision, expires_at)
+          VALUES (%s::uuid, %s::uuid, %s::jsonb, %s::jsonb, 2,
+                  statement_timestamp() + interval '4 minutes')
+          ON CONFLICT DO NOTHING
+        ) SELECT true"""
+        if transport._save._run(sql, (body["confirmation"]["id"], body["grant_id"],
+                                      document(scope), document(body))) is not True:
+            raise Denied("CHAT_SAVE_CONFIRMATION_UNAVAILABLE")
+    return finish_continuation(native, readback.reader(), submission, request_doc,
+                               current_scope=current_scope, execute=operation in {"finish", "confirmed_finish"})
