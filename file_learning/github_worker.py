@@ -8,6 +8,7 @@ import subprocess
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
+from time import monotonic
 from urllib.parse import quote
 
 from file_learning.records import canonical, parse_object, validate_path
@@ -189,6 +190,28 @@ def issue_request(event, actor, owner):
     return parse_object(issue["body"].encode(), max_bytes=MAX_ISSUE)
 
 
+def retry_conflict(operation):
+    for _ in range(2):
+        try:
+            return operation()
+        except ValueError as exc:
+            if str(exc) != "STALE_HEAD":
+                raise
+    return operation()
+
+
+def run_maintenance(store, installation_id, now):
+    started = monotonic()
+    count = 0
+    while True:
+        result = retry_conflict(lambda: maintain(store, installation_id, now))
+        count += result.get("count", 0)
+        if not result.get("has_more"):
+            return {**result, "count": count}
+        if monotonic() - started >= 8 * 60:
+            return {**result, "status": "PENDING_MAINTENANCE", "count": count}
+
+
 def main():
     issue_number = None
     result = {}
@@ -207,9 +230,9 @@ def main():
         if name == "issues":
             request = issue_request(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
             issue_number = int(event["issue"]["number"])
-            result = process(store, request, installation_id, now)
+            result = retry_conflict(lambda: process(store, request, installation_id, now))
         elif name == "schedule":
-            result = maintain(store, installation_id, now)
+            result = run_maintenance(store, installation_id, now)
         else:
             raise ValueError("UNSUPPORTED_EVENT")
     except (ValueError, TypeError, KeyError, IndexError) as exc:

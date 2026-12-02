@@ -55,9 +55,13 @@ def state_bucket(domain, knowledge_id):
     return f"{domain}/{sha256(knowledge_id.encode()).hexdigest()[:2]}"
 
 
+def state_index_key(domain, knowledge_id):
+    return [domain, state_bucket(domain, knowledge_id).split("/")[1], knowledge_id]
+
+
 def state_entries(state, locator):
     domain, kid = state["domain"], state["knowledge_id"]
-    yield "by_id", [domain, kid], locator
+    yield "by_id", state_index_key(domain, kid), locator
     if state.get("expression"):
         yield "by_expression", [expression_key(state["expression"]), domain, kid], {
             "canonical_key": state["canonical_key"], "kind": state["knowledge_kind"],
@@ -259,12 +263,18 @@ class Reader:
     def select(self, family, lower=None, upper=None):
         return self.walk(self.directories[family], lower, upper)
 
+    def state_ref(self, domain, kid):
+        for key in (state_index_key(domain, kid), [domain, kid]):
+            match = next(self.select("by_id", key, key), None)
+            if match is not None:
+                return match[1]
+        return None
+
     def exact(self, domain, kid):
-        key = [domain, kid]
-        match = next(self.select("by_id", key, key), None)
-        if match is None:
+        ref = self.state_ref(domain, kid)
+        if ref is None:
             return None
-        item = next(self.walk(match[1], [kid], [kid]), None)
+        item = next(self.walk(ref, [kid], [kid]), None)
         if item is None or item[1]["domain"] != domain or item[1]["knowledge_id"] != kid:
             raise ValueError("INDEX_LOCATOR_INTEGRITY")
         return item[1]

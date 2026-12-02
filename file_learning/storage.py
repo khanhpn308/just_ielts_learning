@@ -22,6 +22,7 @@ from file_learning.indexes import (
     history_entries,
     state_bucket,
     state_entries,
+    state_index_key,
 )
 from file_learning.ledger import apply_event, identity, replay
 from file_learning.records import (
@@ -45,6 +46,7 @@ PROJECTIONS = "progress/projection-format.json"
 MAX_ISSUE = 60_000
 MAX_FILE = 128 * 1024
 MAX_OBSERVATIONS = 500
+DECAY_ITEMS_PER_BATCH = 12
 
 
 def require(condition, code):
@@ -167,7 +169,7 @@ def _derived(files, manifest, states, history, receipts, observations, as_of):
     files[OVERVIEW] = canonical(overview)
     files[PROJECTIONS] = canonical({"version": 0 if any(
         row["kind"] == "verification" for row in observations
-    ) else 1})
+    ) else 2})
     for (domain, kid), state in states.items():
         for day, evidence in state["days"].items():
             files[review_day_path(day, domain, kid)] = canonical(evidence)
@@ -300,7 +302,7 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
             or row["kind"] == "error_assessment" and row["payload"].get("occurrence_id")
             for row in rows
         )
-        rebuild |= record(store, head, PROJECTIONS, optional=True) != {"version": 1}
+        rebuild |= record(store, head, PROJECTIONS, optional=True) != {"version": 2}
         if rebuild:
             prior, history = _ledger(store, head)
             require(len(prior) == manifest["sequence"], "LEDGER_COUNT_INTEGRITY")
@@ -458,10 +460,8 @@ def _edit_indexes(store, indexes, manifest, updates, history, receipts=()):
         domain = bucket.split("/")[0]
         if current_ref is None:
             for (member,) in modifications:
-                key = [domain, member]
-                existing = next(indexes.select("by_id", key, key), None)
-                if existing is not None:
-                    current_ref = existing[1]
+                current_ref = indexes.state_ref(domain, member)
+                if current_ref is not None:
                     break
         else:
             require(current_ref["path"].startswith(f"progress/state/{bucket}/"),
@@ -469,9 +469,9 @@ def _edit_indexes(store, indexes, manifest, updates, history, receipts=()):
         candidate_ref = builder.update(indexes, f"progress/state/{bucket}", current_ref, modifications)
         builder.files[alias_path] = canonical(candidate_ref)
         for (existing,), _ in indexes.walk(current_ref):
-            edits["by_id"][domain, existing] = (True, candidate_ref)
+            edits["by_id"][tuple(state_index_key(domain, existing))] = (True, candidate_ref)
         for (member,) in modifications:
-            edits["by_id"][domain, member] = (True, candidate_ref)
+            edits["by_id"][tuple(state_index_key(domain, member))] = (True, candidate_ref)
     for name, index_key, value in history_entries(history, receipts):
         edits[name][tuple(index_key)] = (True, value)
     for name, changes in edits.items():
@@ -530,21 +530,32 @@ def maintain(store, installation_id, now):
         require(events, "DECAY_INDEX_MISMATCH")
         updates[domain, kid] = (state, updated)
         rows.extend({**event, "recorded_at": now.isoformat(), "schema_version": SCHEMA} for event in events)
-        if len(rows) >= 100:
+        if len(updates) >= DECAY_ITEMS_PER_BATCH:
             break
+    more = next(candidate_refs, None) is not None
     if not rows:
         return {"status": "NO_CHANGES", "commit": head, "as_of": as_of}
     files, history = {}, []
-    _add_history(files, history, [], rows, manifest["sequence"])
-    manifest["sequence"] += len(rows)
+    marker = record(store, head, PROJECTIONS, optional=True)
+    rebuild = marker is None or marker.get("version") == 1
     manifest["revision"] += 1
-    if len(rows) < 100:
+    if not more:
         manifest["maintenance_through"] = as_of
-    generated, removed = _edit_indexes(store, indexes, manifest, updates, history)
-    files.update(generated)
-    overview = _maintenance_overview(record(store, head, OVERVIEW), manifest, updates, len(rows))
-    files[OVERVIEW] = canonical(overview)
+    if rebuild:
+        prior, history = _ledger(store, head)
+        combined = _add_history(files, history, prior, rows, manifest["sequence"])
+        manifest["sequence"] = len(combined)
+        states, facts = _replay(combined, installation_id)
+        _derived(files, manifest, states, history, _receipt_index(store, head), facts, as_of)
+        removed = set()
+    else:
+        _add_history(files, history, [], rows, manifest["sequence"])
+        manifest["sequence"] += len(rows)
+        generated, removed = _edit_indexes(store, indexes, manifest, updates, history)
+        files.update(generated)
+        overview = _maintenance_overview(record(store, head, OVERVIEW), manifest, updates, len(rows))
+        files[OVERVIEW] = canonical(overview)
     files[MANIFEST] = canonical(manifest)
-    published = store.publish(head, files, "Apply IELTS mastery decay", remove=removed)
+    published = store.publish(head, files, "Apply IELTS mastery decay", rebuild=rebuild, remove=removed)
     require(record(store, published, MANIFEST) == manifest, "PUBLICATION_UNCERTAIN")
-    return {"status": "MAINTAINED", "count": len(rows), "commit": published}
+    return {"status": "MAINTAINED", "count": len(rows), "commit": published, "has_more": more, "as_of": as_of}
