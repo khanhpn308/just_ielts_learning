@@ -2,6 +2,10 @@
 
 Status: PROPOSED BASELINE / implementation not authorized by this document. Scope: IELTS Academic learner progress, release v2.0. Source baseline: `khanhpn308/just_ielts_learning@185a986e9e32a0f418fba2cec89d9c809d511f5a` (15 inspected files verified at that commit). Supabase PostgreSQL 17.12, Singapore, Free; connected administrative SQL verified. No production mutation during P00.
 
+## Owner-approved file-based candidate (2026-12-02)
+
+Evaluate a private file-based learner-state store using structured Markdown/JSONL, versioned contracts, stable IDs, bounded hierarchical and secondary indexes, deterministic SRS/analytics and validated atomic Git publication. See [File-based system specification](file-based/SPECIFICATION.md) and linked contracts. This is a candidate branch and qualification direction, not an active backend change. Existing Supabase remains authoritative until explicit cutover after parity and actual ChatGPT Web tests. Preserve intent-driven access independent of storage backend.
+
 ## Current owner decision — intent-driven learner-state access (2026-12-02)
 [Session-based tutor contract](../../rules/session-based-cloud.md) supersedes mandatory initialization and per-answer cloud persistence. GitHub is the knowledge/rules/schedule layer; model teaches and assesses in conversation; Supabase is persistent personal memory. Normal study requires zero state calls; personal-history requests read once if needed; explicit final save writes one atomic session result, with optional base revision and server-side conflict/SRS handling. Preserve historical ledger, receipts, RLS and existing data. Existing P00/P06 design below is historical where it conflicts. Target simplification is a bounded relational transaction service; reuse compatible tables and audit records. No new database schema or deployment is authorized by this documentation alone. Legacy C2–C5 per-event expansion is superseded.
 
