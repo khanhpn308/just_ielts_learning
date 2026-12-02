@@ -55,7 +55,9 @@ class Deterministic(unittest.TestCase):
         active = Context(active_task=proposal)
         self.assertEqual(self.turn("Xem lộ trình", context=active, proposal=proposal)["status"], "STATIC_CURRICULUM")
         self.assertEqual(self.turn("What should I study?", context=active)["status"], "AWAITING_RESPONSE")
-        self.assertEqual(self.turn("What should I study?")["reason"], "CAPABILITY_UNAVAILABLE")
+        def forbidden(*_):
+            self.fail("Default learning must not call learner-state backend")
+        self.assertEqual(self.turn("What should I study?", forbidden)["status"], "TEACHING_READY")
         unsupported = Intent("REVIEW_DUE_VOCABULARY", {"topic_id": "education_and_learning"})
         self.assertEqual(self.turn("What is on my review list?", proposal=unsupported)["reason"], "EXACT_SCOPE_UNAVAILABLE")
 
