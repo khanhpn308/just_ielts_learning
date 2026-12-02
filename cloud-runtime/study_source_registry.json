@@ -1,0 +1,698 @@
+[
+  {
+    "item_id": "COL-AUTH-ACA-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/academic_language.json",
+      "source_id": "COL-AUTH-ACA-001",
+      "item_id": "COL-AUTH-ACA-001",
+      "unit_key": "AVU-U037",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "exacerbate existing inequalities",
+      "pos": "verb phrase",
+      "sense_key": "worsen existing inequalities",
+      "entry_key": "exacerbate existing inequalities|verb phrase|worsen existing inequalities",
+      "normalized_expression": "exacerbate existing inequalities",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "làm trầm trọng thêm những bất bình đẳng sẵn có",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-ACA-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/academic_language.json",
+      "source_id": "COL-AUTH-ACA-002",
+      "item_id": "COL-AUTH-ACA-002",
+      "unit_key": "AVU-U046",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "bridge the disparity between",
+      "pos": "verb phrase",
+      "sense_key": "narrow a disparity between groups",
+      "entry_key": "bridge the disparity between|verb phrase|narrow a disparity between groups",
+      "normalized_expression": "bridge the disparity between",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "thu hẹp khoảng cách chênh lệch giữa hai nhóm/vùng",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-EDU-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/education_and_learning.json",
+      "source_id": "COL-AUTH-EDU-001",
+      "item_id": "COL-AUTH-EDU-001",
+      "unit_key": "IVU-65-U005",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "acquire knowledge of",
+      "pos": "verb phrase",
+      "sense_key": "gain knowledge of a specific field",
+      "entry_key": "acquire knowledge of|verb phrase|gain knowledge of a specific field",
+      "normalized_expression": "acquire knowledge of",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức về một lĩnh vực cụ thể",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-EDU-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/education_and_learning.json",
+      "source_id": "COL-AUTH-EDU-002",
+      "item_id": "COL-AUTH-EDU-002",
+      "unit_key": "ECI-ADV-U017",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "secure a place at university",
+      "pos": "verb phrase",
+      "sense_key": "obtain university admission",
+      "entry_key": "secure a place at university|verb phrase|obtain university admission",
+      "normalized_expression": "secure a place at university",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "giành được một suất trúng tuyển vào đại học",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-EDU-004",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/education_and_learning.json",
+      "source_id": "COL-AUTH-EDU-004",
+      "item_id": "COL-AUTH-EDU-004",
+      "unit_key": "EVU-ADV-U001",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "cram for an exam",
+      "pos": "verb phrase",
+      "sense_key": "study intensively shortly before an examination",
+      "entry_key": "cram for an exam|verb phrase|study intensively shortly before an examination",
+      "normalized_expression": "cram for an exam",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "học nhồi nhét trước kỳ thi",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-ENV-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/environment_and_climate.json",
+      "source_id": "COL-AUTH-ENV-001",
+      "item_id": "COL-AUTH-ENV-001",
+      "unit_key": "IVU-65-U015",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "mitigate the effects of",
+      "pos": "verb phrase",
+      "sense_key": "reduce harmful effects of a phenomenon",
+      "entry_key": "mitigate the effects of|verb phrase|reduce harmful effects of a phenomenon",
+      "normalized_expression": "mitigate the effects of",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "giảm nhẹ tác động của (hiện tượng bất lợi)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-ENV-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/environment_and_climate.json",
+      "source_id": "COL-AUTH-ENV-002",
+      "item_id": "COL-AUTH-ENV-002",
+      "unit_key": "EVU-ADV-U033",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "shrink one's carbon footprint",
+      "pos": "verb phrase",
+      "sense_key": "reduce one's greenhouse gas emissions",
+      "entry_key": "shrink one's carbon footprint|verb phrase|reduce one's greenhouse gas emissions",
+      "normalized_expression": "shrink one's carbon footprint",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "thu hẹp / cắt giảm dấu chân carbon",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-WRK-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/work_and_careers.json",
+      "source_id": "COL-AUTH-WRK-001",
+      "item_id": "COL-AUTH-WRK-001",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "hold a high-powered job",
+      "pos": "verb phrase",
+      "sense_key": "occupy an influential job",
+      "entry_key": "hold a high-powered job|verb phrase|occupy an influential job",
+      "normalized_expression": "hold a high-powered job",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "nắm giữ một công việc vị thế cao / nhiều quyền hạn",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "COL-AUTH-WRK-004",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/collocations/topics/work_and_careers.json",
+      "source_id": "COL-AUTH-WRK-004",
+      "item_id": "COL-AUTH-WRK-004",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "derive job satisfaction from",
+      "pos": "verb phrase",
+      "sense_key": "obtain work fulfilment from a cause",
+      "entry_key": "derive job satisfaction from|verb phrase|obtain work fulfilment from a cause",
+      "normalized_expression": "derive job satisfaction from",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "collocation",
+      "meaning_vi": "tìm thấy sự hài lòng trong công việc từ điều gì đó",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ACA-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/academic_language.json",
+      "source_id": "VOC-AUTH-ACA-001",
+      "item_id": "VOC-AUTH-ACA-001",
+      "unit_key": "AVU-U042",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "empirically",
+      "pos": "adverb",
+      "sense_key": "based on observation or experiment",
+      "entry_key": "empirically|adverb|based on observation or experiment",
+      "normalized_expression": "empirically",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "một cách thực nghiệm / dựa trên quan sát và bằng chứng thực tế",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ACA-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/academic_language.json",
+      "source_id": "VOC-AUTH-ACA-002",
+      "item_id": "VOC-AUTH-ACA-002",
+      "unit_key": "AVU-U046",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "disparity",
+      "pos": "noun",
+      "sense_key": "unfair or significant difference",
+      "entry_key": "disparity|noun|unfair or significant difference",
+      "normalized_expression": "disparity",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "sự chênh lệch, bất bình đẳng rõ rệt",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ACA-003",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/academic_language.json",
+      "source_id": "VOC-AUTH-ACA-003",
+      "item_id": "VOC-AUTH-ACA-003",
+      "unit_key": "AVU-U037",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "exacerbate",
+      "pos": "verb",
+      "sense_key": "worsen an existing problem",
+      "entry_key": "exacerbate|verb|worsen an existing problem",
+      "normalized_expression": "exacerbate",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "làm trầm trọng thêm (một vấn đề vốn đã xấu)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "6d94fba4447b42eda8d2b9a782525a875258db16",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-001",
+      "item_id": "VOC-AUTH-EDU-001",
+      "unit_key": "EVU-ADV-U001",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "cram",
+      "pos": "verb",
+      "sense_key": "study intensively before exam",
+      "entry_key": "cram|verb|study intensively before exam",
+      "normalized_expression": "cram",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "học nhồi nhét (học dồn dập trong thời gian ngắn trước kỳ thi)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-002",
+      "item_id": "VOC-AUTH-EDU-002",
+      "unit_key": "EVU-ADV-U001",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "rote learning",
+      "pos": "noun",
+      "sense_key": "mechanical memorisation",
+      "entry_key": "rote learning|noun|mechanical memorisation",
+      "normalized_expression": "rote learning",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "học vẹt (học thuộc lòng máy móc mà không hiểu bản chất)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-003",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-003",
+      "item_id": "VOC-AUTH-EDU-003",
+      "unit_key": "IVU-65-U005",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "acquire knowledge",
+      "pos": "phrase",
+      "sense_key": "gain knowledge through learning",
+      "entry_key": "acquire knowledge|phrase|gain knowledge through learning",
+      "normalized_expression": "acquire knowledge",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "tiếp thu / tích lũy kiến thức qua học tập và trải nghiệm",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-004",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-004",
+      "item_id": "VOC-AUTH-EDU-004",
+      "unit_key": "IVU-65-U005",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "prior knowledge",
+      "pos": "noun",
+      "sense_key": "knowledge before new learning",
+      "entry_key": "prior knowledge|noun|knowledge before new learning",
+      "normalized_expression": "prior knowledge",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "kiến thức có trước / kiến thức nền tảng đã tích lũy",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-005",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-005",
+      "item_id": "VOC-AUTH-EDU-005",
+      "unit_key": "EVU-B2-U014",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "curriculum",
+      "pos": "noun",
+      "sense_key": "educational course of study",
+      "entry_key": "curriculum|noun|educational course of study",
+      "normalized_expression": "curriculum",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "chương trình giảng dạy / khung chương trình học",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-006",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-006",
+      "item_id": "VOC-AUTH-EDU-006",
+      "unit_key": "EVU-B2-U014",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "compulsory",
+      "pos": "adjective",
+      "sense_key": "mandatory by regulation",
+      "entry_key": "compulsory|adjective|mandatory by regulation",
+      "normalized_expression": "compulsory",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "bắt buộc (theo luật định hoặc quy định)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-007",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-007",
+      "item_id": "VOC-AUTH-EDU-007",
+      "unit_key": "IVU-65-U005",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "vocational",
+      "pos": "adjective",
+      "sense_key": "relating to career practical skills",
+      "entry_key": "vocational|adjective|relating to career practical skills",
+      "normalized_expression": "vocational",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "thuộc về học nghề / đào tạo kỹ năng nghề thực hành",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-008",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-008",
+      "item_id": "VOC-AUTH-EDU-008",
+      "unit_key": "EVU-B2-U014",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "continuous assessment",
+      "pos": "noun",
+      "sense_key": "periodic progressive evaluation",
+      "entry_key": "continuous assessment|noun|periodic progressive evaluation",
+      "normalized_expression": "continuous assessment",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "đánh giá quá trình (chấm điểm liên tục qua bài tập suốt khóa học)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-009",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-009",
+      "item_id": "VOC-AUTH-EDU-009",
+      "unit_key": "ECI-ADV-U017",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "secure a place",
+      "pos": "phrase",
+      "sense_key": "win admission to university",
+      "entry_key": "secure a place|phrase|win admission to university",
+      "normalized_expression": "secure a place",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "giành được một suất trúng tuyển (vào đại học/chương trình học)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-EDU-010",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "source_id": "VOC-AUTH-EDU-010",
+      "item_id": "VOC-AUTH-EDU-010",
+      "unit_key": "NB-PARA-PRAC-EDU",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "higher education",
+      "pos": "noun",
+      "sense_key": "tertiary level education",
+      "entry_key": "higher education|noun|tertiary level education",
+      "normalized_expression": "higher education",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "giáo dục đại học và sau đại học (bậc cao đẳng, đại học)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ENV-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "source_id": "VOC-AUTH-ENV-001",
+      "item_id": "VOC-AUTH-ENV-001",
+      "unit_key": "IVU-65-U015",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "mitigate",
+      "pos": "verb",
+      "sense_key": "make less severe",
+      "entry_key": "mitigate|verb|make less severe",
+      "normalized_expression": "mitigate",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "giảm nhẹ, làm dịu bớt (tác động tiêu cực/thiệt hại)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ENV-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "source_id": "VOC-AUTH-ENV-002",
+      "item_id": "VOC-AUTH-ENV-002",
+      "unit_key": "EVU-ADV-U033",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "carbon footprint",
+      "pos": "noun",
+      "sense_key": "total greenhouse gas emissions",
+      "entry_key": "carbon footprint|noun|total greenhouse gas emissions",
+      "normalized_expression": "carbon footprint",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "dấu chân carbon (tổng lượng khí thải nhà kính phát sinh)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-ENV-003",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "source_id": "VOC-AUTH-ENV-003",
+      "item_id": "VOC-AUTH-ENV-003",
+      "unit_key": "AVU-U033",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "finite resources",
+      "pos": "noun",
+      "sense_key": "limited non-renewable supplies",
+      "entry_key": "finite resources|noun|limited non-renewable supplies",
+      "normalized_expression": "finite resources",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "tài nguyên hữu hạn (có giới hạn và có thể cạn kiệt)",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-WRK-001",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "source_id": "VOC-AUTH-WRK-001",
+      "item_id": "VOC-AUTH-WRK-001",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "high-powered job",
+      "pos": "phrase",
+      "sense_key": "an important and influential job",
+      "entry_key": "high-powered job|phrase|an important and influential job",
+      "normalized_expression": "high-powered job",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "công việc có vị thế cao / vị trí quản lý cấp cao nhiều trách nhiệm",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-WRK-002",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "source_id": "VOC-AUTH-WRK-002",
+      "item_id": "VOC-AUTH-WRK-002",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "embark on a career",
+      "pos": "phrase",
+      "sense_key": "start a new career",
+      "entry_key": "embark on a career|phrase|start a new career",
+      "normalized_expression": "embark on a career",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "bắt đầu dấn thân vào một con đường sự nghiệp",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-WRK-003",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "source_id": "VOC-AUTH-WRK-003",
+      "item_id": "VOC-AUTH-WRK-003",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "climb the career ladder",
+      "pos": "phrase",
+      "sense_key": "advance professionally through promotions",
+      "entry_key": "climb the career ladder|phrase|advance professionally through promotions",
+      "normalized_expression": "climb the career ladder",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "từng bước thăng tiến trên nấc thang sự nghiệp",
+      "schedule_requested": true
+    }
+  },
+  {
+    "item_id": "VOC-AUTH-WRK-004",
+    "source": {
+      "ref_kind": "corpus",
+      "repository": "khanhpn308/just_ielts_learning",
+      "commit_sha": "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae",
+      "source_path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "source_id": "VOC-AUTH-WRK-004",
+      "item_id": "VOC-AUTH-WRK-004",
+      "unit_key": "ECI-INT-U030",
+      "verification": "verified"
+    },
+    "introduction": {
+      "expression": "job satisfaction",
+      "pos": "noun",
+      "sense_key": "fulfilment from work",
+      "entry_key": "job satisfaction|noun|fulfilment from work",
+      "normalized_expression": "job satisfaction",
+      "normalization_version": "lexical-nfkc-casefold-u15-v1",
+      "kind": "vocabulary",
+      "meaning_vi": "sự hài lòng với công việc",
+      "schedule_requested": true
+    }
+  }
+]
