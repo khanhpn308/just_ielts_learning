@@ -13,6 +13,20 @@ GitHub knowledge repository is authoritative for corpus, harness, schedule, lear
 - One logical save may need a bounded read of current state inside the save workflow. Count real GitHub requests separately; do not claim one network call or guaranteed zero storage reads during saving.
 - Preserve evidence gates, source restrictions, distinction between observed and estimated results, no invented answers/errors/bands.
 
+## Capacity and growth model (owner clarification)
+The target of 5,000 newly learned vocabulary items refers to vocabulary alone, not total lexical or stored records. Retain hierarchical ID navigation, secondary indexes, bounded shards, deterministic SRS and analytics, incremental updates, full-rebuild verification, validation and atomic Git publication. These address both growth in knowledge and growth in historical observations. One private progress repository per learner remains the deployment model; no requirement for commercial-scale multi-tenant infrastructure.
+
+| Domain | Design target | Stress-test scenario |
+| --- | ---: | ---: |
+| Unique vocabulary items | 5,000 | 10,000 |
+| Unique collocation items | 25,000 | 50,000 |
+| Combined lexical identities | 30,000 | 60,000 |
+| Review-history rows (all eligible lexical kinds combined) | 100,000 | 500,000 |
+| Error occurrence records | 10,000 | 50,000 |
+| Study sessions | 1,500 | 5,000 |
+
+These are synthetic engineering workloads, not study targets, observed learner counts or hard storage limits. Include actual learner-specific explanations, corrections, attempts, source references, SRS projections, logs and index overhead in byte/file/token measurements. Shared dictionary explanations, examples and collocations should reference the knowledge repository where appropriate; do not duplicate generic corpus text or treat every displayed collocation as a learned item. Keep personal evidence and enrichment as needed. Only eligible assessed items receive SRS state under the approved policy; not every lexical record is scheduled. Historical observations continue accumulating after vocabulary growth slows. Benchmark independently varying lexical count, historical depth and payload size. See [qualification](QUALIFICATION.md) for workloads and acceptance; stress tests are diagnostic, not a requirement for the learner to reach these counts.
+
 ## Storage model
 Structured Markdown for human-readable reports, JSON/JSONL for deterministic processing. Canonical immutable observation records + imported baseline (if necessary) are the authoritative history; current item state, review-history projections, indexes and aggregates are deterministic derived data. Markdown reports link to observation/session IDs, not independent mutable copies of authoritative SRS values. Use stable IDs, pinned snapshot refs, hierarchical navigation, secondary indexes, and bounded sharding. Reuse existing canonical lexical identity and approved policies; no new mastery or scheduling policy.
 
