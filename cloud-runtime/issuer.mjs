@@ -3,7 +3,7 @@ import { createHash, createHmac, generateKeyPairSync, randomBytes, timingSafeEqu
 import Provider, { errors } from 'oidc-provider';
 import {createPersistentAdapter} from './oidc-adapter.mjs';
 import {createReadMcp,createGrantVerifier} from './mcp-read.mjs';
-import {nativeReader,OWNER} from './native-read.mjs';
+import {nativeReader,renewableNative,OWNER} from './native-read.mjs';
 import {createNativePreflight,runWorker} from './native-preflight.mjs';
 import {createPilotSave} from './pilot-save.mjs';
 
@@ -15,6 +15,7 @@ const ISSUER_HOST=new URL(ISSUER).host, RESOURCE=ISSUER+'/mcp';
 const CLIENT='ielts-chatgpt-web-pilot', CALLBACK=process.env.IELTS_CHATGPT_CALLBACK;
 if(!/^https:\/\/chatgpt\.com\/(?:connector\/oauth\/[A-Za-z0-9_-]+|connector_platform_oauth_redirect)$/.test(CALLBACK||''))throw new Error('EXACT_CALLBACK_REQUIRED');
 const SUBJECT=OWNER;
+const PILOT_LOGIN_TTL=10*365*86400; // isolated synthetic candidate only
 const storageKey=process.env.IELTS_OIDC_STORAGE_KEY;
 const Adapter=createPersistentAdapter({key:storageKey,dsn:process.env.IELTS_OIDC_PG_DSN});
 const keyStore=new Adapter('IssuerKey'), nativeStore=new Adapter('NativeSession');
@@ -24,7 +25,7 @@ let signingKey=keyRecord?.jwk;
 if(!signingKey){
  const {privateKey}=generateKeyPairSync('rsa',{modulusLength:2048});
  signingKey={...privateKey.export({format:'jwk'}),alg:'RS256',use:'sig',kid:randomBytes(16).toString('hex')};
- await keyStore.upsert('issuer-rsa-v1',{jwk:signingKey},30*86400);
+ await keyStore.upsert('issuer-rsa-v1',{jwk:signingKey},PILOT_LOGIN_TTL);
 }
 console.log('CLOUD_OAUTH_STORAGE_READY');
 const auth=nativeReader(process.env.IELTS_HOSTED_KEY);
@@ -52,7 +53,7 @@ const provider = new Provider(ISSUER, {
   pkce: { required: () => true },
   scopes: ['openid', 'offline_access'],
   // Synthetic candidate usability: keep consent checks separate from login lifetime.
-  ttl: { AccessToken: 1800, AuthorizationCode: 60, Interaction: 600, RefreshToken: 3600, Session: 3600, Grant: 3600 },
+  ttl: { AccessToken: PILOT_LOGIN_TTL, AuthorizationCode: 60, Interaction: 600, RefreshToken: PILOT_LOGIN_TTL, Session: PILOT_LOGIN_TTL, Grant: PILOT_LOGIN_TTL },
   features: {
     devInteractions: { enabled: false },
     registration: { enabled: false },
@@ -63,7 +64,7 @@ const provider = new Provider(ISSUER, {
       async defaultResource() { throw new errors.InvalidTarget('explicit resource required'); },
       async getResourceServerInfo(_ctx, indicator, client) {
         if (indicator !== RESOURCE || client.clientId !== CLIENT) throw new errors.InvalidTarget();
-        return { scope: 'learner:read', audience: RESOURCE, accessTokenTTL: 1800, accessTokenFormat: 'opaque' };
+        return { scope: 'learner:read', audience: RESOURCE, accessTokenTTL: PILOT_LOGIN_TTL, accessTokenFormat: 'opaque' };
       },
       async useGrantedResource() { return false; },
     },
@@ -187,9 +188,9 @@ async function interaction(req, res, url, match) {
     grant.addResourceScope(indicator, scopes.join(' '));
   }
   const grantId = await grant.save();
-  const ttl=Math.min(3600,native.exp-Math.floor(Date.now()/1000));
-  if(ttl<60)throw new Error('NATIVE_SESSION_TOO_SHORT');
-  await nativeStore.upsert(grantId,{...native,grantId},ttl);
+  const now=Math.floor(Date.now()/1000);
+  if(native.exp-now<60)throw new Error('NATIVE_SESSION_TOO_SHORT');
+  await nativeStore.upsert(grantId,{...native,grantId,validUntil:now+PILOT_LOGIN_TTL},PILOT_LOGIN_TTL);
   await provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
   console.log('PILOT_OAUTH consent_response_generated');
 }
@@ -197,15 +198,18 @@ async function interaction(req, res, url, match) {
 
 const verifyGrant=createGrantVerifier({provider,resource:RESOURCE,client:CLIENT,owner:SUBJECT});
 const getNative=id=>nativeStore.find(id);
+const renewNative=renewableNative({store:nativeStore,refresh:auth.refresh});
 async function verify(token){
  const grant=await verifyGrant(token);if(!grant)return null;
- const native=await getNative(grant.grantId);
+ let native;
+ try{native=await renewNative(grant.grantId);}catch{return null;}
  if(!native||native.grantId!==grant.grantId||native.exp*1000<=Date.now())return null;
  try{
   const binding=await auth.verify(native.token);
   if(binding.session!==native.session||binding.exp!==native.exp)return null;
  }catch{return null;}
- return grant;
+ const latest=await verifyGrant(token);
+ return latest?.grantId===grant.grantId?grant:null;
 }
 const preflight=createNativePreflight({verify,getNative,owner:SUBJECT,client:CLIENT,resource:RESOURCE});
 const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABLE_DSE_PREFLIGHT==='1'
