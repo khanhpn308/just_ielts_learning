@@ -27,7 +27,18 @@ export function nativeReader(key){
   if(typeof password!=='string'||!password||password.length>256)throw new Error('LOGIN_DENIED');
   const result=await call('/auth/v1/token?grant_type=password','POST',{email:EMAIL,password});
   const token=result?.access_token, c=await verify(token);
-  return {token,...c};
+  return {token,...c,refreshToken:refreshValue(result)};
+ }
+ function refreshValue(result){
+  const value=result?.refresh_token;
+  if(typeof value!=='string'||!value||value.length>8192)throw new Error('NATIVE_REFRESH_TOKEN_REQUIRED');
+  return value;
+ }
+ async function refresh(previous){
+  const result=await call('/auth/v1/token?grant_type=refresh_token','POST',{refresh_token:refreshValue({refresh_token:previous.refreshToken})});
+  const token=result?.access_token,c=await verify(token);
+  if(c.session!==previous.session||c.exp<=previous.exp)throw new Error('NATIVE_REFRESH_BINDING_CHANGED');
+  return {token,...c,refreshToken:refreshValue(result)};
  }
  async function logout(token){await call('/auth/v1/logout?scope=local','POST',undefined,token);}
  async function read(session,name){
@@ -44,5 +55,27 @@ export function nativeReader(key){
   if(name==='get_progress_summary'&&(result.filters?.from!==from||result.filters?.to!==to||result.filters?.grain!=='day'||!result.meta?.current_state||result.has_more))throw new Error('NATIVE_SUMMARY_REJECTED');
   return {source:'supabase_p05',pilot:true,...result};
  }
- return {login,logout,read,verify};
+ return {login,logout,read,verify,refresh};
+}
+
+// Refresh only expired native JWTs; never substitute a different session for a pending save.
+export function renewableNative({store,refresh,clock=()=>Math.floor(Date.now()/1000)}){
+ const pending=new Map();
+ return async id=>{
+  const existing=pending.get(id);if(existing)return existing;
+  const task=(async()=>{
+   const n=await store.find(id),now=clock();
+   if(!n||n.grantId!==id)return null;
+   if(n.exp>now)return n;
+   if(!Number.isSafeInteger(n.validUntil)||n.validUntil<=now||!n.refreshToken)return null;
+   const next=await refresh(n);
+   if(next.session!==n.session||next.exp<=clock()||next.exp<=n.exp||!next.refreshToken)throw new Error('NATIVE_REFRESH_BINDING_CHANGED');
+   const ttl=n.validUntil-clock();if(ttl<1)return null;
+   const updated={...n,...next,grantId:id,validUntil:n.validUntil};
+   await store.upsert(id,updated,ttl);
+   return updated;
+  })();
+  pending.set(id,task);
+  try{return await task;}finally{if(pending.get(id)===task)pending.delete(id);}
+ };
 }
