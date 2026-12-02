@@ -2,24 +2,22 @@ name: IELTS file learner worker
 on:
   issues:
     types: [opened]
-  schedule:
-    - cron: '15 0 * * *'
-      timezone: __LEARNER_TIMEZONE__
+__SCHEDULE__
 permissions: {}
 jobs:
-  worker:
+  request:
     if: >-
+      github.event_name == 'issues' &&
       github.repository_id == '__REPOSITORY_ID__' &&
       github.event.repository.private &&
-      (github.event_name == 'schedule' ||
-        (github.actor == github.event.repository.owner.login &&
-         github.event.issue.title == 'IELTS learning request'))
+      github.actor == github.event.repository.owner.login &&
+      github.event.issue.title == 'IELTS learning request'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: write
       issues: write
-    steps:
+    steps: &worker_steps
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
           ref: ${{ github.sha }}
@@ -33,3 +31,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           IELTS_FILE_INSTALLATION_ID: ${{ vars.IELTS_FILE_INSTALLATION_ID }}
+  maintenance:
+    if: >-
+      github.event_name == 'schedule' &&
+      github.repository_id == '__REPOSITORY_ID__' &&
+      github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps: *worker_steps

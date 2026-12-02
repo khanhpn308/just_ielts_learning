@@ -16,6 +16,7 @@ from file_learning.analytics import (
     period_bounds,
 )
 from file_learning.indexes import (
+    FAMILIES,
     Builder,
     Reader,
     history_entries,
@@ -24,6 +25,7 @@ from file_learning.indexes import (
 )
 from file_learning.ledger import apply_event, identity, replay
 from file_learning.records import (
+    STATE_DOCUMENTS,
     canonical,
     digest,
     encode_jsonl,
@@ -90,11 +92,8 @@ def init_files(installation_id, timezone, *, maintenance=False, target=7.5):
 
 def checked_manifest(store, head, installation_id):
     manifest = record(store, head, MANIFEST)
-    fields(manifest, "installation_id schema_version policy_version revision sequence indexes maintenance_through last_save coverage")
-    require(manifest["installation_id"] == installation_id
-            and manifest["schema_version"] == SCHEMA and manifest["policy_version"] == POLICY["version"]
-            and type(manifest["revision"]) is int and manifest["revision"] >= 0
-            and type(manifest["sequence"]) is int and manifest["sequence"] >= 0,
+    require(STATE_DOCUMENTS["manifest"].is_valid(manifest)
+            and manifest["installation_id"] == installation_id and set(manifest["indexes"]) == set(FAMILIES),
             "INVALID_INSTALLATION_STATE")
     return manifest
 
@@ -210,9 +209,14 @@ def _start(store, head, manifest, active, payload, now):
     return {"status": "LOCKED", "commit": published, "session": lock}
 
 
-def _verify_receipt(store, head, path, receipt):
+def _verify_receipt(store, path, receipt, *, expected_commit=None):
+    require(STATE_DOCUMENTS["receipt"].is_valid(receipt)
+            and len(receipt["observations"]) == sum(receipt["counts"].values()), "INVALID_SAVE_RECEIPT")
     revision = receipt["revision"]
-    published = store.receipt_commit(head, path)
+    authoritative = store.head()
+    require(record(store, authoritative, path, optional=True) == receipt, "PUBLICATION_UNCERTAIN")
+    published = store.receipt_commit(authoritative, path)
+    require(expected_commit is None or published == expected_commit, "PUBLICATION_UNCERTAIN")
     require(record(store, published, path) == receipt
             and record(store, published, MANIFEST)["revision"] == revision
             and record(store, published, ACTIVE)["session"] is None, "PUBLICATION_UNCERTAIN")
@@ -263,7 +267,7 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
     if existing := record(store, head, path, optional=True):
         require(existing["approved_digest"] == request["approved_digest"]
                 and existing["kind"] == request["operation"], "RECEIPT_CONFLICT")
-        return _verify_receipt(store, head, path, existing)
+        return _verify_receipt(store, path, existing)
     require(active is not None and active["session_id"] == payload["session_id"]
             and active["generation"] == payload["lock_generation"], "ACTIVE_SESSION_REQUIRED")
     require(active["generation"] <= payload["base_revision"] <= manifest["revision"], "STALE_REVISION")
@@ -274,6 +278,7 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
         "kind": request["operation"], "installation_id": manifest["installation_id"],
         "session_id": payload["session_id"], "save_id": payload["save_id"],
         "approved_digest": request["approved_digest"], "revision": manifest["revision"],
+        "base_revision": manifest["revision"] - 1,
         "sequence": manifest["sequence"] + len(rows),
         "observations": [row["observation_id"] for row in rows],
         "counts": dict(Counter(row["kind"] for row in rows)),
@@ -307,11 +312,12 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
                      now.astimezone(ZoneInfo(profile["timezone"])).date().isoformat())
         else:
             removed = _incremental_save(store, head, manifest, files, rows, candidate_receipt)
+    require(STATE_DOCUMENTS["manifest"].is_valid(manifest)
+            and STATE_DOCUMENTS["receipt"].is_valid(receipt), "INVALID_SAVE_CANDIDATE")
     files[MANIFEST] = canonical(manifest)
     files[path] = canonical(receipt)
-    return _verify_receipt(store, store.publish(
-        head, files, "Publish verified IELTS session", rebuild=rebuild, remove=removed,
-    ), path, receipt)
+    published = store.publish(head, files, "Publish verified IELTS session", rebuild=rebuild, remove=removed)
+    return _verify_receipt(store, path, receipt, expected_commit=published)
 
 
 def process(store, request, installation_id, now):
@@ -337,6 +343,8 @@ def process(store, request, installation_id, now):
     if operation == "start":
         return _start(store, head, manifest, active, payload, now)
     profile = record(store, head, PROFILE)
+    require(STATE_DOCUMENTS["profile"].is_valid(profile) and profile["installation_id"] == installation_id,
+            "INVALID_PROFILE")
     return _save(store, head, manifest, active, profile, payload, request, now, empty=operation == "close_empty")
 
 
@@ -504,6 +512,8 @@ def maintain(store, installation_id, now):
     head = store.head()
     manifest = checked_manifest(store, head, installation_id)
     profile = record(store, head, PROFILE)
+    require(STATE_DOCUMENTS["profile"].is_valid(profile) and profile["installation_id"] == installation_id,
+            "INVALID_PROFILE")
     require(profile["maintenance_authorized"] is True, "MAINTENANCE_NOT_AUTHORIZED")
     local = now.astimezone(ZoneInfo(profile["timezone"]))
     as_of = local.date().isoformat()

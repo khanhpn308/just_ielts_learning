@@ -37,6 +37,13 @@ def write_tree(index_path, files, *, parent=None, remove_workflows=False):
     return git("write-tree", env=env)
 
 
+def workflow_for(repository_id, timezone, maintenance):
+    template = Path(__file__).with_name("installation.yml").read_text()
+    schedule = (f"  schedule:\n    - cron: '15 0 * * *'\n      timezone: {json.dumps(timezone)}"
+                if maintenance else "")
+    return template.replace("__REPOSITORY_ID__", str(repository_id)).replace("__SCHEDULE__", schedule).encode()
+
+
 def bootstrap(repository, source, timezone, *, maintenance=False):
     require(repository.lower() != UPSTREAM.lower(), "UPSTREAM_WRITE_DENIED")
     metadata = json.loads(command(["gh", "api", f"repos/{repository}"]).stdout)
@@ -45,13 +52,10 @@ def bootstrap(repository, source, timezone, *, maintenance=False):
     actor = store.api_json("user")
     require(owner["id"] == actor["id"] and owner["type"] == "User", "INSTALLATION_OWNER_REQUIRED")
     require(not json.loads(store.api(f"repos/{repository}/branches?per_page=1")), "INSTALLATION_NOT_EMPTY")
-    approved = git("rev-parse", "--verify", f"{source}^{{commit}}")
+    approved = git("rev-parse", "--verify", "--end-of-options", f"{source}^{{commit}}")
     installation_id = str(uuid4())
     state = init_files(installation_id, timezone, maintenance=maintenance)
-    template = Path(__file__).with_name("installation.yml").read_text()
-    workflow = template.replace("__REPOSITORY_ID__", str(metadata["id"])).replace(
-        "__LEARNER_TIMEZONE__", json.dumps(timezone)
-    ).encode()
+    workflow = workflow_for(metadata["id"], timezone, maintenance)
     installed_content = {SOURCE: canonical({
         "installation_id": installation_id, "upstream": UPSTREAM, "commit": approved,
     })}

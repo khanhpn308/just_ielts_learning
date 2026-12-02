@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "id": {"type": "string", "format": "uuid", "pattern": "^[a-f0-9-]{36}$"},
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "revision": {"type": "integer", "minimum": 0},
+    "profile": {
+      "type": "object", "additionalProperties": false,
+      "required": ["installation_id", "timezone", "band_target", "maintenance_authorized"],
+      "properties": {
+        "installation_id": {"$ref": "#/$defs/id"},
+        "timezone": {"type": "string", "minLength": 1, "maxLength": 128},
+        "band_target": {"type": "number", "exclusiveMinimum": 0, "maximum": 9},
+        "maintenance_authorized": {"type": "boolean"}
+      }
+    },
+    "manifest": {
+      "type": "object", "additionalProperties": false,
+      "required": ["installation_id", "schema_version", "policy_version", "revision", "sequence", "indexes",
+                   "maintenance_through", "last_save", "coverage"],
+      "properties": {
+        "installation_id": {"$ref": "#/$defs/id"},
+        "schema_version": {"const": "file-learning-record-v1"},
+        "policy_version": {"const": "file-learning-policy-v1"},
+        "revision": {"$ref": "#/$defs/revision"},
+        "sequence": {"$ref": "#/$defs/revision"},
+        "indexes": {"type": "object", "additionalProperties": {"anyOf": [
+          {"type": "null"},
+          {"type": "object", "required": ["path", "sha256", "first", "last", "count"],
+           "additionalProperties": false,
+           "properties": {
+             "path": {"type": "string", "pattern": "^progress/indexes/"},
+             "sha256": {"$ref": "#/$defs/hash"},
+             "first": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+             "last": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+             "count": {"type": "integer", "minimum": 1}
+           }}
+        ]}},
+        "maintenance_through": {"type": ["string", "null"], "format": "date"},
+        "last_save": {"anyOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]},
+        "coverage": {"enum": ["complete", "partial", "unknown"]}
+      }
+    },
+    "receipt": {
+      "type": "object", "additionalProperties": false,
+      "required": ["installation_id", "schema_version", "policy_version", "revision", "sequence", "kind",
+                   "approved_digest", "session_id", "save_id", "observations", "counts"],
+      "properties": {
+        "installation_id": {"$ref": "#/$defs/id"},
+        "schema_version": {"const": "file-learning-record-v1"},
+        "policy_version": {"const": "file-learning-policy-v1"},
+        "revision": {"$ref": "#/$defs/revision"},
+        "base_revision": {"$ref": "#/$defs/revision"},
+        "sequence": {"$ref": "#/$defs/revision"},
+        "kind": {"enum": ["save", "close_empty"]},
+        "approved_digest": {"$ref": "#/$defs/hash"},
+        "checkpoint_digest": {"$ref": "#/$defs/hash"},
+        "session_id": {"$ref": "#/$defs/id"},
+        "save_id": {"$ref": "#/$defs/id"},
+        "observations": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 1}}
+      },
+      "if": {"properties": {"kind": {"const": "save"}}},
+      "then": {"required": ["checkpoint_digest"]},
+      "else": {"properties": {"observations": {"maxItems": 0}, "counts": {"maxProperties": 0}}}
+    }
+  }
+}

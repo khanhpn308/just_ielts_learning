@@ -96,6 +96,11 @@ def schema_validator(name):
 
 
 OBSERVATION = schema_validator("observation")
+METADATA = schema_validator("state-metadata")
+STATE_DOCUMENTS = {
+    kind: METADATA.evolve(schema={**METADATA.schema, "$ref": f"#/$defs/{kind}"})
+    for kind in METADATA.schema["$defs"] if kind in ("manifest", "profile", "receipt")
+}
 LEXICAL_ASSESSMENT = OBSERVATION
 
 
