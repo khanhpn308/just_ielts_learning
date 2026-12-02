@@ -70,3 +70,12 @@ Nearest-rank p50/p95, n=4: trigger 6/619 s; run-to-result 17/22 s; total 26/636 
 - Scope: real provider CAS and receipt idempotency, not a two-trigger GitHub Actions overlap test or full production acceptance. R02 remains CI PASS / hosted pending: comment 7353006877 is owner-attributed via chatgpt-codex-connector; no matching issue_comment run observed. No additional retry of verified Issue 13 was sent. Do not infer provider cause solely from absent workflow.
 - Direct post-test checks: synthetic main 0dc6275e4621e56d798356e7d0d4244967efe875, learning-state 5df304f474bfd787c1e5bd5a3f1e17d665fc40ab (revision 4, sequence 10), learning-content dd063a444871fd3c67b253fbd9f543a77672e76e unchanged. No production access or change.
 - Remaining: actual issue_comment retry/terminal replay log, overlapping trigger qualification (distinct from CAS race), fresh Project recovery route and F07/F08. No production cutover.
+
+
+## 2026-12-03 follow-up: Project recovery and F08 runner scale
+
+See [F07_F08_CONTINUATION.md](F07_F08_CONTINUATION.md) for the evidence ledger, exact benchmark values, trade-offs and conditional rollback/cutover plan. Commit 5420aa98a40ef4cd8060ec0e9e26f9c889dd12ca.
+- Issue 14: actual Project connector recovery branch run 46933121614 SUCCESS; request-bound READ_ONLY/VERIFIED, worker 4.244s. No state mutation. Delayed primary Issue 13 run 46933139441 log confirms TERMINAL_REPLAY_SKIPPED. Actual cross-trigger replay suppression PASS; simultaneous distinct-event overlap remains unverified. R02 owner retry comment 7353255567 delivered, but no matching issue_comment workflow observed. Do not retry already verified requests.
+- Independently verified prior Issue 11 receipt, authoritative publication commit, checkpoint digest, session closed, revision 4 and sequence 10. F07 bounded read-only recovery PASS; full Project E2E remains partial (full Reading path trace, per-answer storage trace, permission loss, scheduled run, write recovery).
+- F08 hosted-runner design and stress benchmark SUCCESS in run 46933173521 (read-only synthetic projections, not hosted target-size Git publication). Documented rollback/cutover plan. F08 final qualification remains partial; no equivalent DB baseline, full target-size hosted persistence, or complete F07/F06/BR evidence.
+- Protected refs unchanged: main 0dc6275e4621e56d798356e7d0d4244967efe875, learning-state 5df304f474bfd787c1e5bd5a3f1e17d665fc40ab, learning-content dd063a444871fd3c67b253fbd9f543a77672e76e. No production cutover.
