@@ -50,7 +50,7 @@ COPY curriculum/units/AVU.jsonl /app/cloud-catalog/curriculum/units/AVU.jsonl
 COPY curriculum/units/ECI-ADV.jsonl /app/cloud-catalog/curriculum/units/ECI-ADV.jsonl
 COPY curriculum/units/NB-PARA.jsonl /app/cloud-catalog/curriculum/units/NB-PARA.jsonl
 COPY curriculum/units/IVU-65.jsonl /app/cloud-catalog/curriculum/units/IVU-65.jsonl
-COPY cloud-runtime/study_catalog.py cloud-runtime/test_study_catalog.py /app/cloud-runtime/
+COPY cloud-runtime/study_catalog.py cloud-runtime/test_study_catalog.py cloud-runtime/study_save_plan.py cloud-runtime/test_study_save_plan.py /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
@@ -63,7 +63,7 @@ RUN node --check /app/cloud-runtime/issuer.mjs && node --check /app/cloud-runtim
 # Fail the candidate build if any source blob or inherited semantic check fails.
 RUN python /app/cloud-runtime/pinned_catalog.py /app/cloud-catalog \
  && python /app/cloud-runtime/test_pinned_catalog.py
-RUN python /app/cloud-runtime/test_study_catalog.py
+RUN python /app/cloud-runtime/test_study_catalog.py && python /app/cloud-runtime/test_study_save_plan.py
 RUN python /app/tutor/p06-6/test_session_recovery.py \
  && python /app/cloud-runtime/test_recovery_read.py \
  && python -c "from pathlib import Path; p=Path('/app/cloud-runtime/recovery-read.py'); compile(p.read_text(), str(p), 'exec')" \
