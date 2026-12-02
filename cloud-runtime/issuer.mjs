@@ -7,6 +7,7 @@ import {nativeReader,renewableNative,OWNER} from './native-read.mjs';
 import {createNativePreflight,runWorker} from './native-preflight.mjs';
 import {recoveryRead} from './recovery-read.mjs';
 import {createPilotSave} from './pilot-save.mjs';
+import {createStudySave} from './study-save.mjs';
 
 const HOST='0.0.0.0',HTTPS=true;
 const PORT=Number(process.env.PORT??'10000');
@@ -217,7 +218,8 @@ const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABL
  ?createPilotSave({tickets:new Adapter('DseTicket'),proposals:new Adapter('DseProposal'),
    locks:new Adapter('DseCapture'),verify,preflight,getNative,run:runWorker})
  :null;
-const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
+const studySave=pilotSave&&process.env.IELTS_ENABLE_STUDY_SAVE==='1'?createStudySave({tickets:new Adapter('StudyTicket'),decisions:new Adapter('StudyDecision'),verify,getNative,run:runWorker}):null;
+const mcp=createReadMcp({studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
  return recoveryRead(native,name);
@@ -230,7 +232,7 @@ const server=http.createServer({maxHeaderSize:16384,requestTimeout:30000,headers
  try{
   if(req.url==='/'||req.url==='/healthz'){
    if(req.method!=='GET')return json(res,405,{error:'method_not_allowed'});
-   return json(res,200,{status:'ok',component:'ielts-cloud-runtime',mcp_ready:true,learner_read:true,learner_write:!!pilotSave,pilot:true});
+   return json(res,200,{status:'ok',component:'ielts-cloud-runtime',mcp_ready:true,learner_read:true,learner_write:!!pilotSave,study_save:!!studySave,pilot:true});
   }
   if(req.headers.host!==ISSUER_HOST||req.headers['x-forwarded-proto']!=='https')return json(res,400,{error:'https_origin_required'});
   for(const name of Object.keys(req.headers))if(name==='forwarded'||name.startsWith('x-forwarded-'))delete req.headers[name];

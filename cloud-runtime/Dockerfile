@@ -52,6 +52,7 @@ COPY curriculum/units/NB-PARA.jsonl /app/cloud-catalog/curriculum/units/NB-PARA.
 COPY curriculum/units/IVU-65.jsonl /app/cloud-catalog/curriculum/units/IVU-65.jsonl
 COPY cloud-runtime/study_catalog.py cloud-runtime/test_study_catalog.py cloud-runtime/study_save_plan.py cloud-runtime/test_study_save_plan.py /app/cloud-runtime/
 COPY cloud-runtime/study_save.py cloud-runtime/test_study_save.py cloud-runtime/study_source_registry.json /app/cloud-runtime/
+COPY cloud-runtime/study-save.mjs cloud-runtime/study-save.html cloud-runtime/test-study-save.mjs /app/cloud-runtime/
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     PYTHONPATH=/app/pilot/chatgpt-issuer:/app/supabase/p06-1:/app/supabase/p04:/app/tutor/p06-2:/app/tutor/p06-3:/app/tutor/p06-4:/app/tutor/p06-5:/app/tutor/p06-6
 RUN ln -s /app/pilot/chatgpt-issuer/node_modules /app/cloud-runtime/node_modules \
@@ -71,6 +72,6 @@ RUN python /app/tutor/p06-6/test_session_recovery.py \
  && node --check /app/cloud-runtime/recovery-read.mjs
 RUN python /app/cloud-runtime/test_native_preflight.py \
  && python -c "import sys; sys.path.insert(0, '/app/cloud-runtime'); import continuation" \
- && node --test /app/cloud-runtime/test-native-preflight.mjs /app/cloud-runtime/test-pilot-save.mjs
+ && node --test /app/cloud-runtime/test-native-preflight.mjs /app/cloud-runtime/test-pilot-save.mjs /app/cloud-runtime/test-study-save.mjs
 EXPOSE 10000
 CMD ["node", "/app/cloud-runtime/server.mjs"]

@@ -1,5 +1,7 @@
 // Protected read-only MCP transport. The OAuth issuer and owner-bound P05
 // reader must be supplied by trusted startup code; never by request arguments.
+import {readFileSync} from 'node:fs';
+import {studyTools,studyUri,validStudyArgs} from './study-save.mjs';
 import {recoveryOperations} from './recovery-read.mjs';
 const versions = ['2025-03-26','2025-06-18','2025-11-25'];
 const scope = 'learner:read';
@@ -39,13 +41,14 @@ const saveOperations = Object.freeze({
   confirm_pilot_save:'Save the exact previewed item only after the learner explicitly confirms in chat.',
   get_pilot_save_status:'Check authoritative receipt status for the synthetic pilot save.'
 });
-export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead}) {
+export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,studySave}) {
   origin=originOf(origin); issuer=originOf(issuer);
   if(typeof verify!=='function'||typeof read!=='function')throw new Error('CLOUD_AUTHORIZED_READER_REQUIRED');
   const base=pilotSave?tools.concat(Object.entries(saveOperations).map(([name,description])=>({
     ...tools[0],name,description,inputSchema:name==='confirm_pilot_save'?{type:'object',properties:{review_id:{type:'string',pattern:'^[a-f0-9]{48}$'}},required:['review_id'],additionalProperties:false}:tools[0].inputSchema,annotations:{...tools[0].annotations,readOnlyHint:name!=='confirm_pilot_save'}
   }))):tools;
-  const available=recoveryRead?base.concat(Object.entries(recoveryOperations).map(([name,description])=>({...tools[0],name,description}))):base;
+  const readTools=recoveryRead?base.concat(Object.entries(recoveryOperations).map(([name,description])=>({...tools[0],name,description}))):base;
+  const available=studySave?readTools.concat(studyTools):readTools;
   const resource=origin+'/mcp';
   const metaPath='/.well-known/oauth-protected-resource/mcp';
   const challenge='Bearer resource_metadata="'+origin+metaPath+'", scope="'+scope+'"';
@@ -72,15 +75,18 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead}
     if(typeof msg.id!=='string'&&!Number.isSafeInteger(msg.id))return send(res,400,{error:'invalid_id'});
     const reply=result=>send(res,200,{jsonrpc:'2.0',id:msg.id,result});
     const fail=(code,message)=>send(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
-    if(msg.method==='initialize'){console.log('CLOUD_MCP_INITIALIZE');return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});}
+    if(msg.method==='initialize'){console.log('CLOUD_MCP_INITIALIZE');return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:studySave?{tools:{},resources:{}}:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});}
     if(msg.method==='ping')return reply({});
     if(msg.method==='tools/list'){console.log('CLOUD_MCP_TOOLS_LIST');return reply({tools:available});}
+    if(studySave&&msg.method==='resources/list')return reply({resources:[{uri:studyUri,name:'Study review',mimeType:'text/html+skybridge'}]});
+    if(studySave&&msg.method==='resources/read'&&msg.params?.uri===studyUri)return reply({contents:[{uri:studyUri,mimeType:'text/html+skybridge',text:readFileSync(new URL('./study-save.html',import.meta.url),'utf8'),_meta:{'openai/widgetCSP':{connect_domains:[],resource_domains:[]}}}]});
     if(msg.method!=='tools/call')return fail(-32601,'Method not found');
     const name=msg.params?.name, args=msg.params?.arguments??{};
+    const isStudy=!!studySave&&studyTools.some(t=>t.name===name);
     const isPilotSave=pilotSave&&Object.hasOwn(saveOperations,name);
     const isRecovery=!!recoveryRead&&Object.hasOwn(recoveryOperations,name);
-    if((!Object.hasOwn(operations,name)&&!isPilotSave&&!isRecovery)||!args||typeof args!=='object'||Array.isArray(args))return fail(-32602,'Unknown tool or invalid arguments');
-    if(name==='confirm_pilot_save'?(Object.keys(args).length!==1||typeof args.review_id!=='string'||! /^[a-f0-9]{48}$/.test(args.review_id)):Object.keys(args).length!==0)return fail(-32602,'Unknown tool or invalid arguments');
+    if((!Object.hasOwn(operations,name)&&!isPilotSave&&!isRecovery&&!isStudy)||!args||typeof args!=='object'||Array.isArray(args))return fail(-32602,'Unknown tool or invalid arguments');
+    if(isStudy?!validStudyArgs(name,args):name==='confirm_pilot_save'?(Object.keys(args).length!==1||typeof args.review_id!=='string'||! /^[a-f0-9]{48}$/.test(args.review_id)):Object.keys(args).length!==0)return fail(-32602,'Unknown tool or invalid arguments');
     // Discovery is static and public; tool execution always verifies OAuth.
     const authError=()=>reply({isError:true,content:[{type:'text',text:'Sign in again to read the pilot learner data.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the IELTS pilot to read progress"']}});
     const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
@@ -89,9 +95,10 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead}
     try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
     if(!auth||auth.resource!==resource){console.log('CLOUD_MCP_CALL_AUTH_DENIED');return authError();}
     try {
-      const result=isPilotSave?await pilotSave(auth,match[1],name,args):isRecovery?await recoveryRead(auth,name):await read(auth,name);
+      const result=isStudy?await studySave(auth,match[1],name,args):isPilotSave?await pilotSave(auth,match[1],name,args):isRecovery?await recoveryRead(auth,name):await read(auth,name);
       const current=await verify(match[1]);
       if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return authError();
+      if(isStudy)return reply(result);
       if(isRecovery){
         if(result?.operation!==name||result?.source!=='supabase_p05'||result.write_performed!==false||!['OK','PARTIAL','UNAVAILABLE'].includes(result.status)||Buffer.byteLength(JSON.stringify(result))>131072)throw Error('CLOUD_RECOVERY_RESULT_REJECTED');
         return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
