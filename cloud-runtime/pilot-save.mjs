@@ -38,7 +38,8 @@ export function createPilotSave({origin,key,tickets,proposals,locks,verify,prefl
   // A renewed MCP bearer can open the same review while its exact native binding is live.
   if(prior&&(prior.session!==ticket.session||prior.exp!==ticket.exp||prior.binding!==ticket.binding))
    throw new Error('PILOT_LINK_CHANGED');
-  const item=await run(await current(ticket),'display');
+  // The worker requires an explicit payload key; JSON omits undefined values.
+  const item=await run(await current(ticket),'display',null);
   if(typeof item?.expression!=='string'||typeof item?.meaning_vi!=='string')throw new Error('PILOT_DISPLAY_DENIED');
   await tickets.upsert(id,{...ticket,item},ttl(ticket));
   return {status:'PRIVATE_REVIEW_REQUIRED',url:origin+'/pilot-save/'+id,revision:qualification.revision};
