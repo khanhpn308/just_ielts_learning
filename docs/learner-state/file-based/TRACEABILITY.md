@@ -127,10 +127,10 @@ Development reference. The [frozen BR register](srs/SRS_POLICY.md) defines the r
 | BR-121 | F05 | NOT_TESTED |
 | BR-122 | F01 | Read and wrote synthetic JSON and JSONL |
 | BR-123 | F05 / F07 | Read five bounded startup files from one pinned snapshot |
-| BR-124 | F05 / F07 | Published one atomic synthetic save with matching digest |
+| BR-124 | F05 / F07 | Owner's Project triggered an eight-file atomic synthetic save with matching digest |
 | BR-125 | F05 / F07 | NOT_TESTED |
 | BR-126 | F05 / F07 | Verified exact retry and changed-payload rejection |
-| BR-127 | F05 / F07 | Verified checkpoint and receipt via independent GitHub read |
+| BR-127 | F05 / F07 | Owner recovered checkpoint and receipt in fresh Project chat. CLI independently verified both |
 | BR-128 | F05 / F07 | Validated lock exclusion locally and metadata lock in Actions |
 | BR-129 | F05 | NOT_TESTED |
 | BR-130 | F05 | NOT_TESTED |
@@ -142,7 +142,7 @@ Development reference. The [frozen BR register](srs/SRS_POLICY.md) defines the r
 | BR-136 | F05 / F07 | NOT_TESTED |
 | BR-137 | F05 / F07 | NOT_TESTED |
 | BR-138 | F05 / F07 | Observed pinned overview read and separate detailed save reads |
-| BR-139 | F05 / F07 | Verified a two-file lock commit without learning observations |
+| BR-139 | F05 / F07 | Owner's Project triggered a two-file lock commit without learning observations |
 | BR-140 | F05 / F07 | Rejected a different active session in local tests |
 | BR-141 | F02 / F05 | NOT_TESTED |
 | BR-142 | F02 / F05 | NOT_TESTED |

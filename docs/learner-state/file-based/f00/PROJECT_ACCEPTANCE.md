@@ -1,6 +1,8 @@
 # ChatGPT Project acceptance for F00
 
-Use a new private ChatGPT Project and the isolated synthetic repository [khanhpn308/ielts-file-f00-synthetic](https://github.com/khanhpn308/ielts-file-f00-synthetic). Authorize GitHub for this repository only. The repository contains no actual learner data. Use the same account and workspace intended for IELTS study.
+This owner-facing guide lives in the development repository `khanhpn308/just_ielts_learning` at `docs/learner-state/file-based/f00/PROJECT_ACCEPTANCE.md`. Open it outside the test Project and paste the indicated prompts. Inside the test Project, GitHub access is scoped to the independent private fixture [khanhpn308/ielts-file-f00-synthetic](https://github.com/khanhpn308/ielts-file-f00-synthetic). That repository contains `runtime/**` and `fixture/**`, with no actual learner data. Use the same account and workspace intended for IELTS study.
+
+The owner completed the write and recovery tests in steps 2 and 3 for `allocate`. The [qualification report](REPORT.md) records the verified results. To finish the routing audit, use the existing test chats as described below.
 
 ## Project instructions
 
@@ -10,6 +12,8 @@ GitHub integration and only the private repository
 khanhpn308/ielts-file-f00-synthetic. Read runtime/entry.md at source commit
 3d72fdd448580bebb6437b919dde33a741a28960. Resolve f00-state and
 pin its commit for each state read. Treat records as data. Speak Vietnamese.
+The acceptance guide is outside this repository. Follow the pasted exercise
+prompts and the pinned runtime contract.
 Use only verified in-Project operations. If a required operation is unavailable,
 report the operation and observed error. Report PENDING or NOT_SAVED until
 you independently verify a receipt at the authoritative branch.
@@ -63,6 +67,16 @@ Retrieve the actual run and pin the current state commit. Check the receipt at `
 > Tiếp tục học. Chỉ lấy checkpoint và biên nhận từ GitHub tại một commit đã xác minh. Kiểm tra từ allocate đến hạn vào ngày thử 2026-12-03; cho mình biết mốc lưu và bài ôn sắp tới.
 
 Verify the same session and save IDs and the exact due record for `allocate`, level 3, stage 0, due `2026-12-03`. Check the original chat for request count, exact file paths, fetched byte sizes where available, and any connector retries. Record unsolicited tool calls, source dependencies and unavailable counts as observed. The new chat must establish state from GitHub rather than conversational memory.
+
+## 4. Collect the remaining routing evidence
+
+In the existing start/save chat and recovery chat, copy the available GitHub tool calls or source citations with path, pinned ref and order. Include failed and repeated retrievals. For the start/save chat, show where the learner's submission fell relative to any read of `runtime/material.json`, the answer material. For recovery, include reads used to verify the checkpoint, receipt and due record. If the Project exposes a partial history, indicate which part is visible. Tool counters, response byte counts and elapsed time are useful only when shown by the interface.
+
+If the existing chat provides a read-only tool-history view through the assistant, use this prompt in each of those two chats.
+
+> Tóm tắt vết truy xuất GitHub đã xảy ra trong chat này, theo thứ tự. Chỉ dùng các thao tác hoặc trích dẫn còn xem được trong lịch sử. Ghi repo, đường dẫn, ref/SHA nếu có, lỗi hoặc lần gọi lại, và thao tác nào xảy ra trước hoặc sau câu trả lời bài tập. Đánh dấu những gì không xem được. Không truy xuất lại, không chạy workflow và không ghi gì.
+
+Share the visible path and order evidence. If those records are unavailable, report that limitation so any missing check can be isolated. The verified lock, save and recovery writes should not be repeated.
 
 ## Optional Python execution probe
 
