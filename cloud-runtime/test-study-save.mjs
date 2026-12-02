@@ -39,3 +39,15 @@ test('recover exact unconsumed assessment without rerunning grading or save',asy
  const q=await tool(grant,'bearer','open_study_exercise',{});assert.equal(q.structuredContent.status,'CONFIRM_SAVE_REQUIRED');assert.equal(q.structuredContent.revision,19);assert.equal(q.structuredContent.items[0].outcome,'recalled');assert.deepEqual(calls,[]);
  assert.equal((await tool(grant,'bearer','confirm_study_save',{review_id:q.structuredContent.review_id,confirmation_token:q._meta.confirmation_token,decision:'approve'})).structuredContent.status,'SAVE_VERIFIED');assert.deepEqual(calls,['study_confirm']);
 });
+
+test('recover paired assessment and error with one unchanged draft',async()=>{
+ const grant={owner:'owner',grantId:'grant',resource:'resource',client:'client'};
+ const {createHash}=await import('node:crypto');const digest=s=>createHash('sha256').update(s).digest('hex');
+ const source={item_id:'VOC-AUTH-EDU-001'},intro='intro';
+ const old={grantId:'grant',owner:'owner',sessionBinding:digest('session'),expiresAt:Date.now()+600000,secretHash:'old',
+ draft:{manifest:{initial_owner_revision:20},records:[{event:{event_type:'ITEM_ASSESSED',source,expected_revision:20,payload:{outcome:'failed',assistance:'none'}},observation:{activity_ref:'EX-AUTH-VOC-EDU-01:3',exercise_id:'old'},introduction_event_id:intro},{event:{event_type:'ERROR_OBSERVED',source,expected_revision:21,payload:{original_answer:'cramming',verified_correction:'cram',category:'word_form'}},introduction_event_id:intro}]}};
+ const tickets=new Store(),calls=[];tickets.recoverAssessment=async(g,id,fn)=>{const v=fn(old);await tickets.upsert(id,v.ticket);return {output:v.output};};
+ const {tool}=createStudySave({tickets,decisions:new Store(),exercises:new Store(),verify:async()=>grant,getNative:async()=>({grantId:'grant',session:'session',token:'native',exp:Date.now()/1000+600}),run:async(n,op,p)=>{calls.push(op);assert.equal(op,'study_confirm');assert.deepEqual(p,old.draft);return {status:'SAVE_VERIFIED',revision:22,receipts:[{},{}]};}});
+ const q=await tool(grant,'bearer','open_study_exercise',{});assert.equal(q.structuredContent.status,'CONFIRM_SAVE_REQUIRED');assert.equal(q.structuredContent.expected_final_revision,22);assert.equal(q.structuredContent.items[0].submitted_answer,'cramming');assert.equal(q.structuredContent.items[1].event_type,'ERROR_OBSERVED');assert.deepEqual(calls,[]);
+ const saved=await tool(grant,'bearer','confirm_study_save',{review_id:q.structuredContent.review_id,confirmation_token:q._meta.confirmation_token,decision:'approve'});assert.equal(saved.structuredContent.receipts.length,2);assert.deepEqual(calls,['study_confirm']);
+});

@@ -118,5 +118,41 @@ class ExerciseCandidateTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build(cat.expression,"productive")
 
+
+    def test_verified_error_freezes_single_atomic_batch(self):
+        from unittest.mock import patch
+        from pinned_catalog import create_catalog
+        from study_save import build_assessment, freeze_preview
+        from study_save_plan import verify_manifest
+        from planning import digest
+        cat = create_catalog("/app/cloud-catalog")
+        scope = {k:str(uuid4()) for k in ("installation_id","owner_id","auth_session_id")}
+        scope["resource"] = "urn:test"
+        exercise, review, intro = str(uuid4()), str(uuid4()), {"event_id":str(uuid4())}
+        now = datetime(2026, 1, 3, 12, tzinfo=timezone.utc)
+        snap = {"owner_revision":20,"observations":[],"checkpoint":{"status":"active","revision":1},
+                "last_observed_at":None,"incomplete":False,"consent_version":1}
+        candidate = build_assessment(cat,"cramming","independent",review,exercise,scope,snap,intro,now)
+        records = candidate["records"]
+        refs = [{"id":r["observation"]["observation_id"],"event_digest":digest(r["event"]),
+                 "evidence_digest":digest(r)} for r in records]
+        # No hosted credentials, writes or real learner observations in this test.
+        with patch("study_save.proof", return_value=refs) as proof:
+            preview = freeze_preview(review,scope,snap,records,candidate["items"],now,object())
+            proof.assert_called_once()
+            self.assertIs(proof.call_args.args[-1],False)
+        manifest = preview["draft"]["manifest"]
+        self.assertEqual(preview["expected_final_revision"],22)
+        self.assertEqual(len(manifest["batches"]),1)
+        self.assertEqual(manifest["batches"][0]["document"]["events"],[r["event"] for r in records])
+        self.assertEqual(manifest["required_event_ids"],verify_manifest(manifest,scope,manifest["session_id"],20))
+        self.assertEqual([x["depends_on"] for x in manifest["evidence"]],[intro["event_id"]]*2)
+        self.assertEqual(manifest["consent_basis"],"explicit")
+        # A stale second event must invalidate the complete preview.
+        records[1]["event"]["expected_revision"]=23
+        with patch("study_save.proof", return_value=refs):
+            with self.assertRaises(ValueError):
+                freeze_preview(review,scope,snap,records,candidate["items"],now,object())
+
 if __name__ == "__main__":
     unittest.main()
