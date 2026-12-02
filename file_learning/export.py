@@ -3,9 +3,12 @@
 import argparse
 import json
 import os
+from io import BytesIO
 from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile
 
 from file_learning.github_worker import GitHub, command
+from file_learning.records import validate_path
 from file_learning.storage import require
 
 SCOPES = {
@@ -20,12 +23,32 @@ def export_private(repository, scope, output):
     store = GitHub(repository, metadata["id"])
     require(store.api_json("user")["id"] == metadata["owner"]["id"], "INSTALLATION_OWNER_REQUIRED")
     commit = store.head()
-    store._fetch(commit)
-    result = command(["git", "archive", "--format=zip", commit, "--", SCOPES[scope]])
-    require(not result.returncode, "EXPORT_SCOPE_UNAVAILABLE")
+    selected = SCOPES[scope]
+    result = BytesIO()
+    with ZipFile(result, "w", compression=ZIP_DEFLATED) as target:
+        if scope == "overview":
+            raw = store.api(f"repos/{repository}/contents/{selected}?ref={commit}",
+                            "-H", "Accept: application/vnd.github.raw+json")
+            target.writestr(selected, raw)
+        else:
+            with ZipFile(BytesIO(store.api(f"repos/{repository}/zipball/{commit}"))) as source:
+                paths = set()
+                for entry in source.infolist():
+                    if entry.is_dir():
+                        continue
+                    _, separator, path = entry.filename.partition("/")
+                    require(separator, "UNEXPECTED_BACKUP_PATH")
+                    validate_path(path)
+                    require(path.startswith("progress/") and path not in paths
+                            and (entry.external_attr >> 16) & 0o170000 != 0o120000,
+                            "UNEXPECTED_BACKUP_PATH")
+                    paths.add(path)
+                    if path.startswith(selected):
+                        target.writestr(path, source.read(entry))
+    archive = result.getbuffer()
     with open(output, "xb", opener=lambda name, flags: os.open(name, flags, 0o600)) as stream:
-        stream.write(result.stdout)
-    return {"commit": commit, "scope": scope, "bytes": len(result.stdout)}
+        stream.write(archive)
+    return {"commit": commit, "scope": scope, "bytes": len(archive)}
 
 
 if __name__ == "__main__":
