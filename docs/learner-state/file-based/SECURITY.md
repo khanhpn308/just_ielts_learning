@@ -10,6 +10,6 @@ Synchronization runs on an explicit request. It pins upstream, validates blob in
 
 - Local tests rejected non-owner and edited-issue events, wrong digest, changed save retry, stale revision, duplicate session ID, corrupted index, upstream traversal and symlink. Candidate sync excluded protected paths and unreviewed executable files.
 - The private fixture published a validated save, verified the result, and returned its original receipt on exact retry. An explicit content-branch metadata sync preserved the state ref.
-- The owner-scoped archive was checked for the expected progress overview file and restrictive permissions.
+- Owner-scoped overview and receipt archives were checked for the expected files and archive integrity. The overview archive had mode 0600.
 
 Branch protection and collaborator settings have not been qualified as a deployment baseline. No hosted corpus delta has exercised the content sync. Per-record deletion and erasure from Git history, clones, Issues and backups remain open. Keep genuine learner data out of this fixture.

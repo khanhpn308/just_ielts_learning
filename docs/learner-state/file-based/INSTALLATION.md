@@ -5,7 +5,7 @@ Use a new independently owned private repository for synthetic qualification. Ke
 ## One-time installation
 
 1. Create an empty private GitHub repository under the learner's account. Use an approved commit from the learning repository.
-2. From the development checkout, authenticate GitHub CLI as the owner and run the bootstrap. Omit `--authorize-maintenance` unless the owner approved daily decay.
+2. From the development checkout, use CPython 3.12 and authenticate GitHub CLI as the owner before bootstrapping. Omit `--authorize-maintenance` unless the owner approved daily decay.
 
    ```bash
    python3 -m file_learning.install OWNER/PRIVATE_REPOSITORY \
