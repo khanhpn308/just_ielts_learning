@@ -22,13 +22,14 @@ export function createPilotSave({origin,key,tickets,proposals,locks,verify,prefl
   const id=ticketId(grant);
   const prior=await tickets.find(id);
   if(name==='get_pilot_save_status'){
-   const proposal=await proposals.find(id);
-   if(!proposal||proposal.grantId!==grant.grantId)return {status:'PENDING',code:'NO_REVIEW_REQUEST'};
+   const proposal=await proposals.find(slot);
+   if(!proposal)return {status:'PENDING',code:'NO_REVIEW_REQUEST'};
    const auth=await getNative(grant.grantId);
    if(!auth||auth.grantId!==grant.grantId)return unavailable;
    return result(await run({token:auth.token,session:auth.session,exp:auth.exp},'status',proposal.document));
   }
   const qualification=await preflight(bearer);
+  console.log('CLOUD_DSE_NATIVE_PREFLIGHT_OK');
   if(qualification.revision!==2)return {status:'PENDING',code:'PILOT_BASELINE_CHANGED',revision:qualification.revision};
   const native=await getNative(grant.grantId);
   if(!native||native.grantId!==grant.grantId)throw new Error('PILOT_LINK_DENIED');
@@ -61,7 +62,8 @@ export function createPilotSave({origin,key,tickets,proposals,locks,verify,prefl
    '<form method="post" action="'+path+'"><input type="hidden" name="csrf" value="'+csrf+'">'+extra+
    '<label>Synthetic pilot password <input type="password" name="password" required></label> '+
    '<button name="action" value="'+op+'">'+label+'</button></form>';
-  const proposal=await proposals.find(id);
+  const stored=await proposals.find(slot);
+  const proposal=stored?.link===id?stored:null;
   function show(doc){
    return '<h2>Independent approval request</h2><p>Copy this entire JSON document to the independent operator through your private channel.</p>'+
     '<pre>'+escapeHtml(JSON.stringify(doc,null,2))+'</pre>'+
@@ -81,7 +83,7 @@ export function createPilotSave({origin,key,tickets,proposals,locks,verify,prefl
   if(data.get('csrf')!==csrf||!['prepare','review','finish'].includes(action))
    return json(res,403,{error:'invalid_interaction'});
   if(action==='prepare'&&(proposal||data.get('seen')!=='yes'))return json(res,409,unavailable);
-  if(action!=='prepare'&&(!proposal||proposal.grantId!==ticket.grantId))return json(res,409,unavailable);
+  if(action!=='prepare'&&!proposal)return json(res,409,unavailable);
   if(!await authenticate(data.get('password')))return json(res,403,{error:'pilot_authentication_required'});
   await current(ticket);
   if(action==='review')return html(res,show(proposal.document));
@@ -92,7 +94,8 @@ export function createPilotSave({origin,key,tickets,proposals,locks,verify,prefl
    const prepared=await run(native,'prepare',ticket.item);
    if(prepared?.status!=='REVIEW_REQUIRED')return json(res,409,unavailable);
    await current(ticket);
-   await proposals.upsert(id,{grantId:ticket.grantId,document:prepared.document},ttl(ticket));
+   // Keep the exact request for read-only reconciliation after OAuth expiry or revocation.
+   await proposals.upsert(slot,{link:id,document:prepared.document},30*86400);
    return html(res,show(prepared.document));
   }
   const outcome=result(await run(native,'finish',proposal.document));

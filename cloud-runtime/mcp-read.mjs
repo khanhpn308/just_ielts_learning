@@ -88,11 +88,13 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave}) {
       const current=await verify(match[1]);
       if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return authError();
       if(isPilotSave)return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
-      if(result?.status!=='OK' ||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
+      if(result?.status!=='OK'||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
       const encoded=JSON.stringify(result);
       if(Buffer.byteLength(encoded)>131072)throw new Error('CLOUD_P05_RESULT_TOO_LARGE');
       console.log('CLOUD_MCP_READ_OK '+name);
       return reply({content:[{type:'text',text:encoded}],structuredContent:result});
-    }catch{return reply({isError:true,content:[{type:'text',text:'Authorized learner read unavailable. No progress was retrieved.'}]});}
+    }catch{return reply({isError:true,content:[{type:'text',text:isPilotSave
+      ?'Pilot save status is unavailable. Check the exact private request before retrying.'
+      :'Authorized learner read unavailable. No progress was retrieved.'}]});}
   };
 }

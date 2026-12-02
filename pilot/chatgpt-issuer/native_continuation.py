@@ -78,17 +78,23 @@ def finish_continuation(native, reader, submission, document, *, current_scope, 
     manifest = body["manifest"]
     reference = {"session_id": body["session_id"], "manifest_id": body["grant_id"],
                  "manifest_digest": body["confirmation"]["proposal_digest"]}
-    state = resume_save(native, reader, reference, manifest)
-    if not execute or scope != current_scope or state.get("status") == "SAVE_VERIFIED":
-        return state
+    plans = native.list_registered()
+    if plans.get("status") != "OK":
+        return PENDING
+    same = any(plan["manifest_id"] == reference["manifest_id"]
+               and plan["manifest_digest"] == reference["manifest_digest"]
+               for plan in plans["manifests"])
+    may_execute = execute and scope == current_scope
+    if same:
+        return resume_save(native, reader, reference, manifest, execute=may_execute)
+    if not may_execute or len(plans["manifests"]) >= 21:
+        return PENDING
 
-    # A lost authorize response can leave registration committed. The same
-    # grant ID and digest identify both authorization retries and recovery.
-    if state.get("code") == "NEXT_CHUNK_REQUIRED":
-        return resume_save(native, reader, reference, manifest, execute=True)
+    # A lost authorize response may leave registration committed. A new invocation
+    # first looks up this exact identity and never replaces its event or grant ID.
     registered = submission.call("authorize", body)
     if (registered.get("status") != "REGISTERED"
             or registered.get("manifest_id") != reference["manifest_id"]
             or registered.get("manifest_digest") != reference["manifest_digest"]):
-        return state
+        return PENDING
     return resume_save(native, reader, reference, manifest, execute=True)
