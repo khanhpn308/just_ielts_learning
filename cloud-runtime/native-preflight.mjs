@@ -23,7 +23,7 @@ export function runWorker(native, operation, payload){
   child.on('error',()=>{clearTimeout(timer);reject(denied());});
   child.stdin.on('error',()=>{child.kill('SIGKILL');reject(denied());});
   child.stdout.on('data',c=>{size+=c.length;if(size>(operation?131072:1024)){child.kill('SIGKILL');reject(denied());}else chunks.push(c);});
-  child.on('close',code=>{clearTimeout(timer);if(code!==0)return reject(denied());try{resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));}catch{reject(denied());}});
+  child.on('close',code=>{clearTimeout(timer);if(code!==0){console.warn('DSE_WORKER_DENIED_'+(['display','prepare','status','confirmed_finish'].includes(operation)?operation.toUpperCase():'PREFLIGHT'));return reject(denied());}try{resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));}catch{reject(denied());}});
   child.stdin.end(JSON.stringify(operation?{native,payload}:native));
  });
 }
