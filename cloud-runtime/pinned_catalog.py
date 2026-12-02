@@ -33,10 +33,10 @@ def git_blob_id(raw):
 
 
 class PinnedBlobs:
-    def __init__(self, root):
+    def __init__(self, root, *, allowlist=BLOBS):
         root = Path(root).resolve(strict=True)
         loaded = {}
-        for relative, expected in BLOBS.items():
+        for relative, expected in allowlist.items():
             path = root / relative
             if path.resolve(strict=True) != path or not path.is_file():
                 raise CatalogDenied("CLOUD_CATALOG_PATH_DENIED")

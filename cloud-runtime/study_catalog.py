@@ -1,0 +1,103 @@
+"""Pinned authored catalog for study-save qualification; not a write authority."""
+from types import MappingProxyType
+from copy import deepcopy
+from pinned_catalog import PinnedBlobs, PIN as PILOT_PIN, CatalogDenied
+from lexical import lexical_identity, NORMALIZER
+
+PIN = "7b45b9194c8d1a7412e7a5c9bd7a109bd2ea3dae"
+BLOBS = MappingProxyType({
+    "indexes/vocabulary_index.json": "d2d816c4a0a07a6cdd6aff7c489ba5a8e673736c",
+    "indexes/collocations_index.json": "9c9166a47ce58d556340b5e0131c9904b3764f68",
+    "indexes/library_units.json": "0ffc166a2cbde799a8ae688f8ebb5e10d20dc043",
+    "curriculum/tracks.json": "bbd5e88668fea6dbbf9d80b662910059250ab84a",
+    "curriculum/topics.json": "2e9bd5571826c5f88d673faab2d10ea272849555",
+    "knowledge/vocabulary/topics/education_and_learning.json": "5baf10dc9cec27d77dd0ffc8333576fe48308893",
+    "knowledge/vocabulary/topics/work_and_careers.json": "45e3dc52617c1495b2059815d6d4366f181369f1",
+    "knowledge/vocabulary/topics/environment_and_climate.json": "09acc02c8dbbd70bc2d3faf366e17fb4110315e1",
+    "knowledge/vocabulary/topics/academic_language.json": "51eb64034b0de42fd57b0ff9b18e801684135022",
+    "knowledge/collocations/topics/academic_language.json": "0e35e62d5347b7a50ee7d8baea8a0d7f6ffa0fe8",
+    "knowledge/collocations/topics/education_and_learning.json": "adf735faefa07acf239161c922fa692b4634c2a5",
+    "knowledge/collocations/topics/environment_and_climate.json": "416f783976e185fb54daf911004b1a702d45f6fb",
+    "knowledge/collocations/topics/work_and_careers.json": "843f8165753821125cfabc07f947ef64bc8a8be7",
+    "curriculum/units/EVU-ADV.jsonl": "b3434c1ffbe920d79342bc48c080d35daa4b6383",
+    "curriculum/units/EVU-B2.jsonl": "b7d2d8ac1d7ff685d023496d7366fc78127deee7",
+    "curriculum/units/ECI-INT.jsonl": "73bff91e2a712798ccb285b6d1d88087bc4b8cdb",
+    "curriculum/units/AVU.jsonl": "b41be7ca0a657795bdd3157854fad6f06b4d71b7",
+    "curriculum/units/ECI-ADV.jsonl": "425f36bf8c1552c0e08ff76d8e4b24dffe99a474",
+    "curriculum/units/NB-PARA.jsonl": "cdff63d0c4833ace6700b5c234101b36d5a00a00",
+    "curriculum/units/IVU-65.jsonl": "3a0154572f52f3426d59f03564aae8d40607ba25"
+})
+
+def unique(rows):
+    if len(rows) != 1:
+        raise CatalogDenied("STUDY_SOURCE_NOT_UNIQUE")
+    return rows[0]
+
+class StudyCatalog:
+    def __init__(self, root):
+        load = PinnedBlobs(root, allowlist=BLOBS).load
+        vocabulary = load("indexes/vocabulary_index.json")
+        collocations = load("indexes/collocations_index.json")
+        library = load("indexes/library_units.json")["sources"]
+        tracks = load("curriculum/tracks.json")["tracks"]
+        topics = load("curriculum/topics.json")
+        if any(x["authorization"] != "authorized_original" for x in (vocabulary, collocations)):
+            raise CatalogDenied("STUDY_AUTHORIZATION_DENIED")
+        self._records = {}
+        identities = {}
+        def add(item_id, path, topic, row, kind, indexed=None):
+            doc = load(path)
+            if (doc["authorization"] != "authorized_original" or doc["topic_id"] != topic
+                    or topic not in topics or topic not in row["topics"]
+                    or doc["module"] != ("vocabulary" if kind == "vocabulary" else "collocations")
+                    or item_id in self._records or not row.get("expression") or not row.get("meaning_vi")):
+                raise CatalogDenied("STUDY_SOURCE_MISMATCH")
+            origin = unique(row["sources"])
+            track, unit = origin["source_id"], origin["unit_key"]
+            unit_row = unique([u for u in load(library[track]["file"], lines=True) if u["unit_key"] == unit])
+            if (unit_row["source_id"] != track or unit_row["title"] != origin["unit_title"]
+                    or unit not in tracks[track]["units"]):
+                raise CatalogDenied("STUDY_UNIT_MISMATCH")
+            source = {"ref_kind": "corpus", "repository": "khanhpn308/just_ielts_learning",
+                      "commit_sha": PILOT_PIN if item_id == "VOC-AUTH-EDU-001" else PIN,
+                      "source_path": path, "source_id": item_id, "item_id": item_id,
+                      "unit_key": unit, "verification": "verified"}
+            reason, intro = None, None
+            if row["verification_status"] != "tutor_verified":
+                reason = "SOURCE_VERIFICATION_PENDING"
+            elif kind == "collocation" and not all(row.get(k) for k in ("pos", "sense_key")):
+                reason = "COLLOCATION_IDENTITY_MAPPING_REQUIRED"
+            else:
+                fields = ("expression", "pos", "sense_key")
+                identity = tuple(row[k] for k in fields)
+                if indexed is not None and identity != tuple(indexed[k] for k in fields):
+                    raise CatalogDenied("STUDY_INDEX_MISMATCH")
+                normalized, key = lexical_identity(*identity)
+                if key in identities:
+                    raise CatalogDenied("STUDY_LEXICAL_COLLISION")
+                identities[key] = item_id
+                intro = {**dict(zip(fields, identity, strict=True)), "entry_key": key,
+                         "normalized_expression": normalized, "normalization_version": NORMALIZER,
+                         "kind": kind, "meaning_vi": row["meaning_vi"], "schedule_requested": True}
+            self._records[item_id] = {"item_id": item_id, "kind": kind, "expression": row["expression"],
+                "meaning_vi": row["meaning_vi"], "topic": topic, "source_status": row["verification_status"],
+                "source": source if reason is None else None, "introduction": intro, "pending_reason": reason}
+        for item_id, entry in vocabulary["entries"].items():
+            path, topic = entry["material_file"], entry["topic"]
+            row = unique([x for x in load(path)["items"] if x["item_id"] == item_id])
+            add(item_id, path, topic, row, "vocabulary", entry)
+        for topic, entry in collocations["topics"].items():
+            path = entry["material_file"]
+            rows = load(path)["collocations"]
+            if set(entry["item_ids"]) != {x["collocation_id"] for x in rows}:
+                raise CatalogDenied("STUDY_INDEX_MISMATCH")
+            for row in rows:
+                add(row["collocation_id"], path, topic, row, "collocation")
+
+    def resolve(self, item_id):
+        if item_id not in self._records:
+            raise CatalogDenied("STUDY_ITEM_UNLISTED")
+        return deepcopy(self._records[item_id])
+
+    def inventory(self):
+        return [self.resolve(key) for key in sorted(self._records)]
