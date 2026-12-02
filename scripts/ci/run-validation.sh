@@ -98,6 +98,11 @@ with Path(sys.argv[1]).open(errors="replace") as stream:
             kind = match[1].rsplit(".", 1)[-1]
             if kind in allowed:
                 counts[kind] += 1
+        # Only source filenames and numeric lines for the deterministic synthetic router tests.
+        if Path(sys.argv[1]).name == "p062-deterministic.log":
+            router_location = re.match(r'^\s*File "[^"]*/tutor/p06-2/(conformance\.py|routing\.py|corpus\.py|challenge\.py|retrieval\.py)", line ([0-9]{1,4}),', line)
+            if router_location:
+                readback_lines.append(router_location[1] + ":" + router_location[2])
         if line.startswith("FAIL: "):
             counts["unittest_failure"] += 1
         elif line.startswith("ERROR: "):
