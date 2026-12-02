@@ -386,8 +386,13 @@ def build_assessment(catalog, response, mode, review_id, exercise_id, scope, sna
                              "expected_revision": snap["owner_revision"] + 1,
                              "payload": error_payload(error_obsid, group, "word_form", policy="learning-policy-v1",
                                                       catalog=catalog, response=response), **stamp(now)}
-        err_record = exact_record(catalog, {"observation": err_obs, "response": response},
-                                  {"version": "p06-3-assessment-proposal-v1", "event": err_event}, intro["event_id"])
+        # Reuse the local-fixture semantic validator in memory only. The
+        # returned hosted proof retains the real client and must pass SQL
+        # hosted authority checks; never persist a local-fixture identity.
+        checked = exact_record(catalog, {"observation": err_obs | {"client": "p06-3-local-fixture"},
+                                         "response": response},
+                               {"version": "p06-3-assessment-proposal-v1", "event": err_event}, intro["event_id"])
+        err_record = checked | {"observation": err_obs}
         item["submitted_answer"] = err_event["payload"]["original_answer"]
         records.append(err_record)
         items.append({"item_id": catalog.source["item_id"], "expression": catalog.expression,
