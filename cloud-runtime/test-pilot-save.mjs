@@ -19,7 +19,13 @@ function fixture(){
   preflight:async()=>({revision:preflightRevision}),getNative:async()=>native,authenticate:async p=>auth&&p==='password',
   run:async(_native,op,payload)=>{
    ops.push(op);
-   if(op==='display')return {expression:'item',meaning_vi:'meaning'};
+   if(op==='display'){
+    // Match the actual Node -> Python worker's required JSON envelope.
+    const wire=JSON.parse(JSON.stringify({native:_native,payload}));
+    assert.ok(Object.hasOwn(wire,'payload'));
+    assert.equal(wire.payload,null);
+    return {expression:'item',meaning_vi:'meaning'};
+   }
    if(op==='prepare'){assert.deepEqual(payload,{expression:'item',meaning_vi:'meaning'});return {status:'REVIEW_REQUIRED',document};}
    assert.deepEqual(payload,document);
    const saved=op==='finish'||ops.includes('finish');
