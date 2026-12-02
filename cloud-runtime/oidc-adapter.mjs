@@ -5,7 +5,7 @@ import {spawn} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 const worker=fileURLToPath(new URL('./oidc-storage.py',import.meta.url));
 const LIMIT=350000;
-const MAX_TTL=30*86400;
+const MAX_TTL=10*365*86400;
 function bridge(dsn,doc){
   return new Promise((resolve,reject)=>{
     const child=spawn('python',[worker],{env:{PATH:process.env.PATH,IELTS_OIDC_PG_DSN:dsn,PYTHONDONTWRITEBYTECODE:'1'},stdio:['pipe','pipe','pipe']});
