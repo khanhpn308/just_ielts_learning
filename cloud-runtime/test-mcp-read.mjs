@@ -81,3 +81,25 @@ test('candidate exposes preview and confirmed write with only review identifier 
     assert.deepEqual(observed[1],[auth,bearer,'confirm_pilot_save',{review_id:id}]);
   }finally{await new Promise(resolve=>server.close(resolve));}
 });
+
+test('recovery tools are candidate-only and owner-bound; reject injected identity',async()=>{
+ const auth={owner,client,grantId,resource};let calls=0;
+ const route=createReadMcp({origin,issuer:origin,verify:async t=>t===bearer?auth:null,
+  read:async()=>assert.fail('unexpected read'),
+  recoveryRead:async(a,name)=>{assert.equal(a,auth);calls++;return {status:'OK',source:'supabase_p05',operation:name,write_performed:false};}});
+ const server=http.createServer(route);
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ try{
+  const call=async(method,params,token=bearer)=>(await fetch('http://127.0.0.1:'+server.address().port+'/mcp',{
+   method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
+   body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})})).json();
+  const names=(await call('tools/list',{})).result.tools;
+  for(const name of ['resume_learning','get_due_reviews','get_learning_history','get_error_log','get_study_plan']){
+   assert.equal(names.find(x=>x.name===name).annotations.readOnlyHint,true);
+   assert.equal((await call('tools/call',{name,arguments:{owner:'other'}})).error.code,-32602);
+   assert.equal((await call('tools/call',{name},'foreign_token_12345678')).result.isError,true);
+   assert.equal((await call('tools/call',{name})).result.structuredContent.operation,name);
+  }
+  assert.equal(calls,5);
+ }finally{await new Promise(resolve=>server.close(resolve));}
+});

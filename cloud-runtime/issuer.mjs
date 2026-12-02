@@ -5,6 +5,7 @@ import {createPersistentAdapter} from './oidc-adapter.mjs';
 import {createReadMcp,createGrantVerifier} from './mcp-read.mjs';
 import {nativeReader,renewableNative,OWNER} from './native-read.mjs';
 import {createNativePreflight,runWorker} from './native-preflight.mjs';
+import {recoveryRead} from './recovery-read.mjs';
 import {createPilotSave} from './pilot-save.mjs';
 
 const HOST='0.0.0.0',HTTPS=true;
@@ -216,7 +217,11 @@ const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABL
  ?createPilotSave({tickets:new Adapter('DseTicket'),proposals:new Adapter('DseProposal'),
    locks:new Adapter('DseCapture'),verify,preflight,getNative,run:runWorker})
  :null;
-const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,read:async(grant,name)=>{
+const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
+ const native=await getNative(grant.grantId);
+ if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
+ return recoveryRead(native,name);
+}:undefined,read:async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw new Error('NATIVE_GRANT_DENIED');
  return auth.read(native,name);
