@@ -456,6 +456,42 @@ def upstream_faults(client):
         mcp.REST = actual
 
 
+def check_learning_context(a, b, session):
+    """S03 candidate uses one bounded owner-scoped RPC, with no learning writes."""
+    before = p05.history_hash()
+
+    def context(token, intent, scope=None):
+        status, result = p05.rpc("get_learning_context_v1",
+                                 {"request": {"intent": intent, "scope": scope or {}}}, token)
+        assert status == 200
+        assert result["operation"] == "get_learning_context"
+        assert result["logical_learner_reads"] == 1 and result["write_performed"] is False
+        assert all(v["revision"] == result["revision"] for v in result["sections"].values())
+        return result
+
+    for intent, expected in (
+        ("profile", {"profile"}), ("progress", {"progress"}), ("review_due", {"due_reviews"}),
+        ("errors", {"errors"}), ("history", {"sessions"}), ("vocabulary_history", {"lexical_history"}),
+        ("assessment_history", {"assessments"}),
+    ):
+        result = context(a, intent)
+        lab.check("S03 scoped context " + intent,
+                  set(result["sections"]) == expected and result["internal_p05_calls"] == (1 if intent=="profile" else 2))
+    due = context(a, "review_due", {"include_errors": True})
+    lab.check("S03 combined due and error context uses one RPC",
+              set(due["sections"]) == {"due_reviews", "errors"} and due["internal_p05_calls"] == 3)
+    own = context(a, "resume", {"session_id": session})
+    foreign = context(b, "resume", {"session_id": session})
+    lab.check("S03 exact checkpoint preserves owner isolation",
+              len(own["sections"]["checkpoint"]["records"]) == 1
+              and foreign["sections"]["checkpoint"]["records"] == [])
+    for request in ({"intent": "learn"}, {"intent": "review_due", "scope": {"owner_id": session}},
+                    {"intent": "profile", "scope": {"session_id": session}}):
+        status, _ = p05.rpc("get_learning_context_v1", {"request": request}, a)
+        lab.check("S03 rejects unsupported intent or scope", status >= 400)
+    lab.check("S03 read preserves all learner relation hashes", p05.history_hash() == before)
+
+
 def main():
     a, owner_a = lab.token_for("A")
     b, owner_b = lab.token_for("B")
@@ -467,6 +503,7 @@ def main():
             pass
         time.sleep(.25)
     fixture = p05.canonical_fixture(a, owner_a)
+    check_learning_context(a, b, fixture[0])
     before = p05.history_hash()
     revisions_before = srs.revision(owner_a), srs.revision(owner_b)
     with serve(mcp.Server(0)) as port:

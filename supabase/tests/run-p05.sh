@@ -62,6 +62,8 @@ provision_retrieval() {
   "${psql[@]}" -U supabase_admin --single-transaction < supabase/p05/auth-grants.sql
   "${psql[@]}" -U postgres --single-transaction < supabase/tests/p03_fixtures.sql
   "${psql[@]}" -U postgres --single-transaction < supabase/p05/enable-lab.sql
+  # Candidate wrapper is tested only in disposable installations.
+  "${psql[@]}" -U postgres < cloud-runtime/session-snapshot-candidate.sql
   if [[ ${2:-} == --mcp ]]; then
     "${psql[@]}" -U postgres --single-transaction < supabase/p06-1/auth-lab.sql
   fi
