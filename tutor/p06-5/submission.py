@@ -354,6 +354,26 @@ class DurableIngress(SaveIngress):
                 self._snapshot_binding = None
             return state
 
+    def independent_review_request(self, confirmation_id, displayed_digest):
+        """Export the exact candidate for an independent approval authority.
+
+        The confirmation fields describe the requested approval. This method
+        issues no consent, invokes no write transport and consumes the local preview.
+        """
+        with self._lock:
+            preview, self._preview = self._preview, None
+            binding, self._snapshot_binding = self._snapshot_binding, None
+            if self._stopped or preview is None or binding is None:
+                raise ValueError("REVIEW_PROPOSAL_REQUIRED")
+            self._live()
+            scope, action, manifest = preview
+            if (scope_for(*self._context, session_verifier=self._session_verifier) != scope
+                    or digest(manifest) != displayed_digest):
+                raise ValueError("REVIEW_PROPOSAL_MISMATCH")
+            body = self._authorization_body(confirmation_id, displayed_digest, action, manifest)
+            body.update(expected_activity_revision=binding[0], expected_activity_digest=binding[1])
+            return scope, body
+
     def prepare_manifest_reconciliation(self, reference, action_id, *, expires_seconds=300):
         with self._lock:
             if self._stopped:

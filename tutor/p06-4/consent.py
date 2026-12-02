@@ -238,6 +238,14 @@ class SaveIngress(Ingress):
             # Only the native confirmation UI sees the preview. Copy it away from the retained manifest.
             return json.loads(json.dumps(report))
 
+    def _authorization_body(self, confirmation_id, displayed_digest, action_context, manifest):
+        confirmation_id = canonical_uuid(confirmation_id)
+        grant_id = str(uuid5(UUID(confirmation_id), "p06-4-grant-v1:" + displayed_digest))
+        return {"session_id": self._session, "grant_id": grant_id, "action": action_context,
+                "manifest": manifest, "opening": self._opening,
+                "confirmation": {"id": confirmation_id, "decision": "approved",
+                                 "proposal_digest": displayed_digest}}
+
     def confirm(self, confirmation_id, displayed_digest, *, approved):
         with self._lock:
             if self._stopped or approved is not True or not self._preview:
@@ -248,10 +256,5 @@ class SaveIngress(Ingress):
             self._preview = None
             if scope_for(*self._context, session_verifier=self._session_verifier) != scope or digest(manifest) != displayed_digest:
                 return {"status": "REJECTED", "code": "CONFIRMATION_MISMATCH"}
-            confirmation_id = canonical_uuid(confirmation_id)
-            grant_id = str(uuid5(UUID(confirmation_id), "p06-4-grant-v1:" + displayed_digest))
-            return self._request(scope, "issue", {
-                "session_id": self._session, "grant_id": grant_id, "action": native, "manifest": manifest,
-                "opening": self._opening, "confirmation": {"id": confirmation_id, "decision": "approved",
-                                                           "proposal_digest": displayed_digest},
-            })
+            body = self._authorization_body(confirmation_id, displayed_digest, native, manifest)
+            return self._request(scope, "issue", body)

@@ -58,7 +58,7 @@ def load_request(path):
     return document["scope"], document["body"], revision
 
 
-def operator(path, rootcert, mode):
+def operator(path, rootcert, mode, *, continuation=False):
     from evidence import Catalog
     from native_first_save import exact_first_manifest
     from planning import HOSTED_LIFECYCLE
@@ -67,14 +67,21 @@ def operator(path, rootcert, mode):
     manifest = body["manifest"]
     events = manifest.get("required_event_ids")
     catalog = Catalog()
-    if (revision != 0 or scope["jwt_expiry"] <= time.time() or type(events) is not list
-            or len(events) != 2 or uuid_text(events[0]) == uuid_text(events[1])
-            or not {"expected_activity_revision", "expected_activity_digest"} <= body.keys()
-            or not exact_first_manifest(manifest, owner=OWNER, installation=PILOT_INSTALLATION,
-                resource=scope["resource"], session=PILOT_SESSION, opening_id=events[0],
-                introduction_id=events[1], introduction=catalog.introduction,
-                lifecycle_policy=HOSTED_LIFECYCLE)):
-        raise Denied("R04_FIRST_SAVE_SCOPE_DENIED")
+    if scope["jwt_expiry"] <= time.time():
+        raise Denied("R04_REQUEST_EXPIRED")
+    if continuation:
+        from native_continuation import checked_request
+        checked_request(scope, body, catalog=catalog, owner=OWNER,
+                        installation=PILOT_INSTALLATION, session=PILOT_SESSION)
+    else:
+        if (revision != 0 or type(events) is not list
+                or len(events) != 2 or uuid_text(events[0]) == uuid_text(events[1])
+                or not {"expected_activity_revision", "expected_activity_digest"} <= body.keys()
+                or not exact_first_manifest(manifest, owner=OWNER, installation=PILOT_INSTALLATION,
+                    resource=scope["resource"], session=PILOT_SESSION, opening_id=events[0],
+                    introduction_id=events[1], introduction=catalog.introduction,
+                    lifecycle_policy=HOSTED_LIFECYCLE)):
+            raise Denied("R04_FIRST_SAVE_SCOPE_DENIED")
     connection = RestrictedConnection(OPERATOR, getpass.getpass("Independent operator DB password: "),
                                       rootcert, connect=pinned_driver(), mode=mode)
     if not review(scope, body, sys.stdin, sys.stdout,
@@ -114,6 +121,7 @@ def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("terminal", choices=("learner", "operator"))
     args.add_argument("request", type=Path)
+    args.add_argument("--continuation", action="store_true", help="Review the revision-2 Cloud pilot continuation")
     args.add_argument("--recover-from", type=Path, help="Original private A07 request file (learner only)")
     args.add_argument("--mode", choices=(DIRECT, SESSION_POOLER), default=SESSION_POOLER)
     args.add_argument("--rootcert", type=Path, default=Path.home() / ".config/just-ielts/certs/supabase-root.crt")
@@ -126,7 +134,9 @@ def main():
     if options.terminal == "operator":
         if options.recover_from is not None:
             raise Denied("R04_RECOVERY_LEARNER_ONLY")
-        return operator(options.request, options.rootcert, options.mode)
+        return operator(options.request, options.rootcert, options.mode, continuation=options.continuation)
+    if options.continuation:
+        raise Denied("R04_CONTINUATION_OPERATOR_ONLY")
     recovery = load_request(options.recover_from) if options.recover_from is not None else None
     return learner(options.request, options.rootcert, options.mode, recovery)
 

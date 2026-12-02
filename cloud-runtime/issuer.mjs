@@ -4,6 +4,8 @@ import Provider, { errors } from 'oidc-provider';
 import {createPersistentAdapter} from './oidc-adapter.mjs';
 import {createReadMcp,createGrantVerifier} from './mcp-read.mjs';
 import {nativeReader,OWNER} from './native-read.mjs';
+import {createNativePreflight,runWorker} from './native-preflight.mjs';
+import {createPilotSave} from './pilot-save.mjs';
 
 const HOST='0.0.0.0',HTTPS=true;
 const PORT=Number(process.env.PORT??'10000');
@@ -193,15 +195,36 @@ async function interaction(req, res, url, match) {
 
 
 const verifyGrant=createGrantVerifier({provider,resource:RESOURCE,client:CLIENT,owner:SUBJECT});
+const getNative=id=>nativeStore.find(id);
 async function verify(token){
  const grant=await verifyGrant(token);if(!grant)return null;
- const native=await nativeStore.find(grant.grantId);
+ const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId||native.exp*1000<=Date.now())return null;
- try{await auth.verify(native.token);}catch{return null;}
+ try{
+  const binding=await auth.verify(native.token);
+  if(binding.session!==native.session||binding.exp!==native.exp)return null;
+ }catch{return null;}
  return grant;
 }
-const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,read:async(grant,name)=>{
- const native=await nativeStore.find(grant.grantId);
+const preflight=createNativePreflight({verify,getNative,owner:SUBJECT,client:CLIENT,resource:RESOURCE});
+const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABLE_DSE_PREFLIGHT==='1'
+ ?createPilotSave({origin:ISSUER,key:storageKey,tickets:new Adapter('DseTicket'),
+   proposals:new Adapter('DseProposal'),locks:new Adapter('DseCapture'),verify,preflight,getNative,
+   run:runWorker,html,json,form,escapeHtml,authenticate:async password=>{
+    if(Date.now()<blockedUntil)return false;
+    try{
+     const session=await auth.login(password);
+     await auth.logout(session.token);
+     failures=0;
+     return true;
+    }catch{
+     if(++failures>=5){blockedUntil=Date.now()+60000;failures=0;}
+     return false;
+    }
+   }})
+ :null;
+const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,read:async(grant,name)=>{
+ const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw new Error('NATIVE_GRANT_DENIED');
  return auth.read(native,name);
 }});
@@ -219,6 +242,8 @@ const server=http.createServer({maxHeaderSize:16384,requestTimeout:30000,headers
   headers(res);res.setHeader('Strict-Transport-Security','max-age=300');
   const url=new URL(req.url,ISSUER);if(url.origin!==ISSUER)return json(res,400,{error:'origin_denied'});
   if(url.pathname==='/mcp'||url.pathname.startsWith('/.well-known/oauth-protected-resource'))return await mcp(req,res);
+  const save=/^\/pilot-save\/([a-f0-9]{64})$/.exec(url.pathname);
+  if(save&&pilotSave&&!url.search)return await pilotSave.page(req,res,save[1]);
   const match=/^\/interaction\/([A-Za-z0-9_-]+)(?:\/(login|consent))?$/.exec(url.pathname);
   if(match)return await interaction(req,res,url,match);
   if(url.pathname==='/auth'){
@@ -229,5 +254,5 @@ const server=http.createServer({maxHeaderSize:16384,requestTimeout:30000,headers
   return callback(req,res);
  }catch{if(!res.headersSent)json(res,400,{error:'cloud_request_rejected'});else if(!res.writableEnded)res.end();}
 });
-server.listen(PORT,HOST,()=>console.log('CLOUD_AUTHENTICATED_READ_PILOT_READY; WRITE_DISABLED'));
+server.listen(PORT,HOST,()=>console.log(pilotSave?'CLOUD_DSE_SYNTHETIC_CANDIDATE_READY':'CLOUD_AUTHENTICATED_READ_PILOT_READY; WRITE_DISABLED'));
 for(const signal of ['SIGTERM','SIGINT'])process.once(signal,()=>server.close(()=>process.exit(0)));

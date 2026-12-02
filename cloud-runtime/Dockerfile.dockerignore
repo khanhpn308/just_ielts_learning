@@ -71,3 +71,6 @@
 !cloud-runtime/native-preflight.mjs
 !cloud-runtime/test_native_preflight.py
 !cloud-runtime/test-native-preflight.mjs
+!cloud-runtime/continuation.py
+!cloud-runtime/pilot-save.mjs
+!cloud-runtime/test-pilot-save.mjs

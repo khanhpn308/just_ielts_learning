@@ -33,9 +33,16 @@ export function createGrantVerifier({provider,resource,client,owner}) {
     return Object.freeze({owner,client,grantId:token.grantId,resource});
   };
 }
-export function createReadMcp({origin,issuer,verify,read}) {
+const saveOperations = Object.freeze({
+  open_pilot_save:'Open a private synthetic pilot save review. The learner and independent operator act outside chat.',
+  get_pilot_save_status:'Check authoritative receipt status for the synthetic pilot save.'
+});
+export function createReadMcp({origin,issuer,verify,read,pilotSave}) {
   origin=originOf(origin); issuer=originOf(issuer);
   if(typeof verify!=='function'||typeof read!=='function')throw new Error('CLOUD_AUTHORIZED_READER_REQUIRED');
+  const available=pilotSave?tools.concat(Object.entries(saveOperations).map(([name,description])=>({
+    ...tools[0],name,description,annotations:{...tools[0].annotations,readOnlyHint:name==='get_pilot_save_status'}
+  }))):tools;
   const resource=origin+'/mcp';
   const metaPath='/.well-known/oauth-protected-resource/mcp';
   const challenge='Bearer resource_metadata="'+origin+metaPath+'", scope="'+scope+'"';
@@ -64,10 +71,11 @@ export function createReadMcp({origin,issuer,verify,read}) {
     const fail=(code,message)=>send(res,200,{jsonrpc:'2.0',id:msg.id,error:{code,message}});
     if(msg.method==='initialize'){console.log('CLOUD_MCP_INITIALIZE');return reply({protocolVersion:versions.includes(msg.params?.protocolVersion)?msg.params.protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'just-ielts-cloud-read',version:'0.1.0'}});}
     if(msg.method==='ping')return reply({});
-    if(msg.method==='tools/list'){console.log('CLOUD_MCP_TOOLS_LIST');return reply({tools});}
+    if(msg.method==='tools/list'){console.log('CLOUD_MCP_TOOLS_LIST');return reply({tools:available});}
     if(msg.method!=='tools/call')return fail(-32601,'Method not found');
     const name=msg.params?.name, args=msg.params?.arguments??{};
-    if(!Object.hasOwn(operations,name)||!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).length)return fail(-32602,'Unknown tool or invalid arguments');
+    const isPilotSave=pilotSave&&Object.hasOwn(saveOperations,name);
+    if((!Object.hasOwn(operations,name)&&!isPilotSave)||!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).length)return fail(-32602,'Unknown tool or invalid arguments');
     // Discovery is static and public; tool execution always verifies OAuth.
     const authError=()=>reply({isError:true,content:[{type:'text',text:'Sign in again to read the pilot learner data.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the IELTS pilot to read progress"']}});
     const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
@@ -76,10 +84,11 @@ export function createReadMcp({origin,issuer,verify,read}) {
     try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
     if(!auth||auth.resource!==resource){console.log('CLOUD_MCP_CALL_AUTH_DENIED');return authError();}
     try {
-      const result=await read(auth,name);
+      const result=isPilotSave?await pilotSave(auth,match[1],name):await read(auth,name);
       const current=await verify(match[1]);
       if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return authError();
-      if(result?.status!=='OK'||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
+      if(isPilotSave)return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
+      if(result?.status!=='OK' ||result.operation!==name||!Number.isSafeInteger(result.revision)||result.revision<0||!Array.isArray(result.records)||result.records.length>50)throw new Error('CLOUD_P05_RESULT_REJECTED');
       const encoded=JSON.stringify(result);
       if(Buffer.byteLength(encoded)>131072)throw new Error('CLOUD_P05_RESULT_TOO_LARGE');
       console.log('CLOUD_MCP_READ_OK '+name);

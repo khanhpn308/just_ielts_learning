@@ -830,6 +830,8 @@ def qualify_first_save():
     lab.check("trusted consent end-to-end verified both exact P05 receipts",
               result.get("status")=="FIRST_SAVE_VERIFIED"
               and lab.sql(f"select count(*) from learner_private.learning_events where learner_id='{owner}'")== "2")
+    qualify_cloud_continuation(lab, build_native, execute, Reader(read_call), current, catalog,
+                               owner, installation, session, result["event_ids"][1], bearer, command)
     # Transition tests are existing local policy tests, not permission to
     # approve pause/close with the pilot's manual-only authority.
     lab.sql(f"update ielts_p064_private.enrollments set resource='{RESOURCE}',client='{CLIENT}' "
@@ -852,6 +854,74 @@ def qualify_first_save():
                   and result["checkpoint"]["status"] == state
                   and lab.sql(f"select policy_version from learner_private.learning_events where event_id='{event['event_id']}'") == HOSTED_LIFECYCLE)
 
+
+
+def qualify_cloud_continuation(lab, build_native, execute, reader, scope, catalog,
+                               owner, installation, session, introduction, bearer, command):
+    from bridge import NativeBridge
+    from native_continuation import checked_request, finish_continuation, prepare_continuation
+    from operator_approval import prepare as operator_prepare, review as operator_review
+    from submission import Submission
+
+    native = build_native(scope["resource"], scope["client"], execute)
+    request = prepare_continuation(native, reader, io.StringIO("SEEN\n"), io.StringIO(),
+                                   catalog=catalog, session=session, introduction=introduction,
+                                   export_request=native._ingress.independent_review_request)
+    assert isinstance(request, tuple), request
+    document = checked_request(*request, catalog=catalog, owner=owner,
+                               installation=installation, session=session)
+    body = document["body"]
+    _, request_digest, revision = operator_prepare(scope, body)
+    assert revision == 2
+    event = body["manifest"]["required_event_ids"][0]
+    assert event != introduction
+    assert execute(scope, "authorize", body) == {"status": "DENIED"}
+    assert lab.state(owner).split(":")[0] == "2"
+    policy = Path("pilot/chatgpt-issuer/r04-hosted-continuation-policy.sql").read_text()
+    policy = policy[policy.index("CREATE POLICY"):policy.index("SELECT 'DSE_CONTINUATION")]
+    policy = policy.replace("6855d7d4-12b0-49db-a09c-f3f6b35a2d3d",owner).replace(
+        "35a55b55-ab3e-4e32-a375-843ea602bdae",installation).replace(
+        "c1ced769-165e-49c4-89fd-3390ef970153",session).replace(
+        "a6f0035e-70f0-5d62-82aa-ed92d1e02e83",introduction)
+    lab.sql(policy)
+    lab.sql("grant usage on schema ielts_r04_approval to ielts_r04_operator; "
+            "grant insert (approval_id,grant_id,scope,request_body,approved_revision,expires_at) "
+            "on ielts_r04_approval.approvals to ielts_r04_operator")
+    from p06_4_consent import literal
+    def store(s, b, rev):
+        sql = ("SET SESSION AUTHORIZATION ielts_r04_operator; "
+               "insert into ielts_r04_approval.approvals "
+               "(approval_id,grant_id,scope,request_body,approved_revision,expires_at) values ("
+               f"'{b['confirmation']['id']}','{b['grant_id']}',{literal(s)},{literal(b)},{rev},"
+               "clock_timestamp()+interval '2 minutes') returning true;")
+        return subprocess.run(command, input=sql, capture_output=True, text=True, timeout=30, check=True)
+    assert not operator_review(scope, body, io.StringIO("DECLINE\n"), io.StringIO(), store)
+    assert execute(scope, "authorize", body) == {"status": "DENIED"}
+    assert lab.state(owner).split(":")[0] == "2"
+    assert operator_review(scope, body, io.StringIO("APPROVE "+request_digest+"\n"), io.StringIO(), store)
+    tampered = body | {"expected_activity_digest": "0"*64}
+    assert execute(scope, "authorize", tampered).get("status") != "REGISTERED"
+    assert lab.state(owner).split(":")[0] == "2"
+    def interrupted(s, op, payload):
+        result = execute(s, op, payload)
+        if op == "execute" and result.get("status") == "COMMITTED":
+            raise OSError("simulated lost response")
+        return result
+    native = build_native(scope["resource"], scope["client"], interrupted)
+    sub = Submission(installation, scope["resource"], scope["client"], bearer, interrupted)
+    saved = finish_continuation(native, reader, sub, document, current_scope=scope, execute=True)
+    assert saved["status"] == "SAVE_VERIFIED", saved
+    assert saved["revision"] == 3 and saved["receipts"][0]["event_id"] == event
+    assert saved["receipts"][0]["committed_revision"] == 3
+    fresh = build_native(scope["resource"], scope["client"], execute)
+    assert isinstance(fresh, NativeBridge)
+    repeat = finish_continuation(fresh, reader, sub, document, current_scope=scope, execute=True)
+    lab.check("revision two continuation survives lost execution response with exact P05 receipt and no duplicate",
+              repeat == saved and lab.state(owner).split(":")[0] == "3")
+    lab.check("continuation preserves existing opening and introduction",
+              lab.sql(f"select string_agg(event_type,',' order by commit_sequence) "
+                      f"from learner_private.learning_events where learner_id='{owner}'")
+              == "SESSION_OPENED,ITEM_INTRODUCED,ITEM_REENCOUNTERED")
 
 
 def qualify_error_observation():

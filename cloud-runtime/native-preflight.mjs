@@ -7,19 +7,24 @@ const uuid=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const tokenPattern=/^[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/;
 const envNames=['IELTS_HOSTED_KEY','IELTS_DSE_CA_FILE','IELTS_DSE_INGRESS_PASSWORD','IELTS_DSE_SAVE_PASSWORD'];
 function denied(){return new Error('CLOUD_DSE_PREFLIGHT_DENIED');}
-function runWorker(native){
+export function runWorker(native, operation, payload){
  return new Promise((resolve,reject)=>{
   if(process.env.IELTS_ENABLE_DSE_PREFLIGHT!=='1'||envNames.some(k=>!process.env[k]))return reject(denied());
   const env={PATH:process.env.PATH,PYTHONPATH:process.env.PYTHONPATH,PYTHONDONTWRITEBYTECODE:'1',IELTS_ENABLE_DSE_PREFLIGHT:'1'};
   for(const name of envNames)env[name]=process.env[name];
-  const child=spawn('python',[worker],{env,stdio:['pipe','pipe','ignore']});
+  if(operation){
+   if(process.env.IELTS_ENABLE_DSE_SAVE!=='1')return reject(denied());
+   env.IELTS_ENABLE_DSE_SAVE='1';
+  }
+  const args=operation?[worker,operation]:[worker];
+  const child=spawn('python',args,{env,stdio:['pipe','pipe','ignore']});
   let chunks=[],size=0;
   const timer=setTimeout(()=>{child.kill('SIGKILL');reject(denied());},90000);
   child.on('error',()=>{clearTimeout(timer);reject(denied());});
   child.stdin.on('error',()=>{child.kill('SIGKILL');reject(denied());});
-  child.stdout.on('data',c=>{size+=c.length;if(size>1024){child.kill('SIGKILL');reject(denied());}else chunks.push(c);});
+  child.stdout.on('data',c=>{size+=c.length;if(size>(operation?131072:1024)){child.kill('SIGKILL');reject(denied());}else chunks.push(c);});
   child.on('close',code=>{clearTimeout(timer);if(code!==0)return reject(denied());try{resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));}catch{reject(denied());}});
-  child.stdin.end(JSON.stringify(native));
+  child.stdin.end(JSON.stringify(operation?{native,payload}:native));
  });
 }
 export function createNativePreflight({verify,getNative,owner,client,resource,run=runWorker,clock=Date.now}){

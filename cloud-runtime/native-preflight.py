@@ -1,8 +1,7 @@
 """DSE-02 private, read-only Cloud -> existing native transport preflight.
 
-This module is not an MCP tool. Input is accepted only from the trusted
-issuer's child-process pipe; never model arguments, HTTP bodies or env tokens.
-No P065 snapshot (which may create metadata), activity, consent or write calls.
+The default worker only qualifies read transport. Continuation subcommands
+accept server-owned input over the issuer's private pipe.
 """
 import json
 import os
@@ -13,7 +12,7 @@ from native_bootstrap import CLIENT, RESOURCE, PILOT_INSTALLATION, PILOT_SESSION
 from native_transport import NativeTransport, RestrictedConnection, INGRESS, SAVE, SESSION_POOLER, canonical_uuid
 from pinned_catalog import create_catalog
 
-MAX_INPUT = 16384
+MAX_INPUT = 131072
 
 
 class BorrowedNativeSession(HostedNativeSession):
@@ -53,10 +52,7 @@ class BorrowedNativeSession(HostedNativeSession):
 def preflight(auth, ingress, save):
     """Validate actual P05 revision, ingress context and P064 read snapshot."""
     revision = auth.profile()
-    transport = NativeTransport(session=auth, bearer=auth._token,
-                                installation=PILOT_INSTALLATION, resource=RESOURCE,
-                                client=CLIENT, ingress=ingress, save=save,
-                                learning_session=PILOT_SESSION)
+    transport = make_transport(auth, ingress, save)
     scope = transport._scope()
     args = (PILOT_INSTALLATION, scope["owner_id"], PILOT_SESSION,
             scope["auth_session_id"], scope["jwt_expiry"])
@@ -72,6 +68,13 @@ def preflight(auth, ingress, save):
     return {"status": "OK", "revision": revision, "write_authorized": False}
 
 
+def make_transport(auth, ingress, save):
+    return NativeTransport(session=auth, bearer=auth._token,
+                                installation=PILOT_INSTALLATION, resource=RESOURCE,
+                                client=CLIENT, ingress=ingress, save=save,
+                                learning_session=PILOT_SESSION)
+
+
 def main():
     if os.environ.get("IELTS_ENABLE_DSE_PREFLIGHT") != "1":
         raise Denied("CLOUD_DSE_PREFLIGHT_DISABLED")
@@ -79,7 +82,13 @@ def main():
     if len(raw) > MAX_INPUT:
         raise Denied("CLOUD_NATIVE_INPUT_LIMIT")
     native = json.loads(raw)
-    create_catalog("/app/cloud-catalog")
+    catalog = create_catalog("/app/cloud-catalog")
+    operation = sys.argv[1] if len(sys.argv) == 2 else "preflight"
+    payload = None
+    if operation != "preflight":
+        if os.environ.get("IELTS_ENABLE_DSE_SAVE") != "1":
+            raise Denied("CLOUD_DSE_SAVE_DISABLED")
+        native, payload = native["native"], native["payload"]
     auth = BorrowedNativeSession(os.environ["IELTS_HOSTED_KEY"], native)
     try:
         connect = pinned_driver()
@@ -88,7 +97,14 @@ def main():
                                        ca, connect=connect, mode=SESSION_POOLER)
         save = RestrictedConnection(SAVE, os.environ["IELTS_DSE_SAVE_PASSWORD"],
                                     ca, connect=connect, mode=SESSION_POOLER)
-        print(json.dumps(preflight(auth, ingress, save), separators=(",", ":")))
+        if operation == "preflight":
+            result = preflight(auth, ingress, save)
+        elif operation == "display":
+            result = {"expression": catalog.expression, "meaning_vi": catalog.introduction["meaning_vi"]}
+        else:
+            from continuation import continuation
+            result = continuation(operation, payload, auth, make_transport(auth, ingress, save), catalog)
+        print(json.dumps(result, separators=(",", ":")))
     finally:
         auth.detach()
 
