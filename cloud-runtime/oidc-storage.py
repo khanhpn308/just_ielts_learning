@@ -11,7 +11,7 @@ ROLE = "ielts_cloud_oidc"
 STAGE = "INPUT"
 TABLE = "ielts_cloud_oidc_private.artifact"
 REVOKED = "ielts_cloud_oidc_private.revoked"
-MAX_TTL = 30 * 86400
+MAX_TTL = 10 * 365 * 86400
 MAX_REQUEST = 350000
 HEX = re.compile(r"^[0-9a-f]{64}$")
 MODEL = re.compile(r"^[A-Za-z][A-Za-z0-9]{0,63}$")
@@ -33,7 +33,7 @@ def execute(cur, doc):
         grant = digest(doc["id"])
         cur.execute("SELECT pg_advisory_xact_lock(hashtextextended(%s,0))", (grant,))
         cur.execute(f"""INSERT INTO {REVOKED} (grant_hash,expires_at)
-          VALUES (%s, clock_timestamp() + interval '30 days')
+          VALUES (%s, clock_timestamp() + interval '3650 days')
           ON CONFLICT(grant_hash) DO UPDATE SET expires_at=excluded.expires_at""", (grant,))
         cur.execute(f"DELETE FROM {TABLE} WHERE grant_hash=%s", (grant,))
         return None
