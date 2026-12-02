@@ -93,7 +93,7 @@ Development reference. The [frozen BR register](srs/SRS_POLICY.md) defines the r
 | BR-087 | F04 / F07 | NOT_TESTED |
 | BR-088 | F04 / F07 | NOT_TESTED |
 | BR-089 | F04 / F07 | NOT_TESTED |
-| BR-090 | F04 / F07 | NOT_TESTED |
+| BR-090 | F04 / F07 | Project routing failed. Answer material was read before submission. Read-only retest pending. |
 | BR-091 | F04 / F07 | NOT_TESTED |
 | BR-092 | F04 / F07 | NOT_TESTED |
 | BR-093 | F04 / F07 | NOT_TESTED |

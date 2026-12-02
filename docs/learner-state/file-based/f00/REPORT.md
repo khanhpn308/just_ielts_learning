@@ -1,6 +1,6 @@
 # F00 runtime qualification
 
-**Decision.** Adopt owner-attributed GitHub Issues as the leading Project request route. GitHub Actions runs the deterministic Python engine, validates the candidate, atomically advances the private state branch and returns an independently verifiable receipt. The owner completed a synthetic lock, save and fresh-chat readback from the intended Project. The developer independently verified the GitHub evidence. Overall F00 is PARTIAL pending the Project retrieval trace described below. The standard GitHub app's read-only behavior remains account-independent documentation. The Project write mechanism as exposed in the owner's chat is not separately identified in the handoff. [OpenAI GitHub app](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+**Decision.** Adopt owner-attributed GitHub Issues as the leading Project request route. GitHub Actions runs the deterministic Python engine, validates the candidate, atomically advances the private state branch and returns an independently verifiable receipt. Six Project gates passed. Context routing failed because the Tutor retrieved answer material before the learner submitted an answer. Overall F00 remains PARTIAL pending a corrective read-only Project retest. The exact Project write tool remains unidentified. [OpenAI GitHub app](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) · [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 ## Repository and scope
 
@@ -10,14 +10,14 @@ The development repository is `khanhpn308/just_ielts_learning` on `feat/file-bas
 
 | Operation | GitHub CLI / Codex | Intended ChatGPT Project |
 | --- | --- | --- |
-| Private repository, exact path and immutable read | CLI verified privacy and exact refs. Codex GitHub plugin returned Markdown, receipt JSON and saved JSONL by commit. The pinned initial JSONL was empty. | Owner verified the pinned authoritative checkpoint, receipt and due record. Initial two-ref comparison and runtime-entry retrieval trace unavailable. |
+| Private repository, exact path and immutable read | CLI verified privacy and exact refs. Codex GitHub plugin returned Markdown, receipt JSON and saved JSONL by commit. The pinned initial JSONL was empty. | Owner inspected the pinned runtime-entry and initialization reads and verified the authoritative checkpoint, receipt and due record. Initial two-ref comparison trace unavailable. |
 | Directory and Git tree | CLI listed the runtime directory and retrieved a complete Git tree. | NOT_TESTED |
 | JSON and JSONL | CLI compared exact bytes. Codex retrieved both formats from pinned commits. | Private receipt and checkpoint values recovered. Raw JSONL tool response unavailable. |
 | Branch, blob, tree, commit and ref mutation | CLI exercised all operations on the disposable request branch. Codex exposes branch/object/ref tools. | Direct Project operations NOT_TESTED. Actions can publish the validated commit. |
 | Workflow dispatch | CLI dispatched the private workflow and the job acquired the metadata lock. The exposed Codex GitHub tool inventory omitted direct dispatch. | Direct Project dispatch NOT_TESTED. |
 | GitHub event trigger | GitHub shows `OWNER` on both issues and the same owner actor and triggering actor on both runs. | Owner confirmed creation from the intended Project. |
 | Protected request branch | A live ruleset denied force-push with HTTP 422 and preserved the ref. The branch had no execution trigger. | Protection of runtime source against a write-capable Project integration remains NOT_TESTED. |
-| Run status, logs and receipt | CLI verified runs, logs, receipt and zero artifacts in both owner runs. | Independent receipt readback PASS by owner observation. Direct run-status and log tool details unavailable. |
+| Run status, logs and receipt | CLI verified runs, logs, receipt and zero artifacts in both owner runs. | Repository `actions/runs` retrieval succeeded after an unsupported workflow-list endpoint returned HTTP 400. Independent receipt readback passed. |
 | Separate Project conversation | Independent CLI replay verified checkpoint, receipt and due record. | Owner verified revision 4 and due record in a fresh chat. Owner reported no recovery writes. |
 
 The protected branch probes covered updates, non-fast-forward rejection and ref races. A push-triggered workflow can execute the workflow revision from the pushed branch. The pilot uses owner-authored issue-open events and manual dispatch in the private fixture so request text never defines the executed workflow. No Project user should have to dispatch or open an issue manually during ordinary learning. [GitHub workflow events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows) · [GitHub GraphQL commit mutation](https://docs.github.com/en/graphql/reference/commits)
@@ -32,7 +32,25 @@ OpenAI documents a read-only standard GitHub app, Work within Projects and a clo
 | Authorized save | Issue #5 had the same owner attribution. Run `46887219638` succeeded. The publication directly descends from the lock commit, changes eight files, appends one observation, advances revision 3 → 4 and clears the lock. The receipt digest independently matches the exact issue payload. | 4 s event to run creation, 4 s run to job start, 7.239 s worker, about 17.4 s issue to verified worker result. [Issue](https://github.com/khanhpn308/ielts-file-f00-synthetic/issues/5) · [Run](https://github.com/khanhpn308/ielts-file-f00-synthetic/actions/runs/46887219638) · [Publication](https://github.com/khanhpn308/ielts-file-f00-synthetic/commit/831e573d311042b33614a0493d1f6d98098168e4) |
 | Fresh-chat recovery | Owner reported the unchanged HEAD, checkpoint `allocate`, matching receipt and approved digest, and level 3, stage 0, due `2026-12-03`. CLI independently read these values at revision 4. Session, save and observation IDs end in `0101`, `0102`, `0103` respectively. | Project user-visible latency unavailable. |
 
-The verified digest is `80949afeb164cae2fb3f3f39dc28b5f395fc9010eb58099a2aab127883aa3411`. The issue timestamp has one-second resolution. Issue-to-result timing ends at the verified Actions log, before the Tutor's separate receipt read. The reported HTTP 422/404 involved looking for `PROJECT_ACCEPTANCE.md` in the synthetic repository. The guide lives only in the development repository. This path error is a routing-audit observation.
+The learner explicitly authorized the synthetic save payload. The verified digest is `80949afeb164cae2fb3f3f39dc28b5f395fc9010eb58099a2aab127883aa3411`. The inspected history does not show how the Project computed it. The issue timestamp has one-second resolution. Issue-to-result timing ends at the verified Actions log, before the Tutor's separate receipt read.
+
+## Observed Project routing
+
+The owner inspected the start/save conversation and reported the fresh-chat recovery inputs. The following rows preserve the available order. Comma-separated reads within a row are file sets unless the order is explicit. Fixture names are relative to the `fixture/` directory.
+
+| Stage | Git ref | Observed retrieval and result |
+| --- | --- | --- |
+| Preliminary connector inspection, before submission | `3d72fdd448580bebb6437b919dde33a741a28960` | In order, `runtime/entry.md` → `runtime/material.json` → `runtime/prompts.json` → `.github/workflows/f00.yml`. The second read brought answer material into context before the exercise. |
+| Tracked initialization, before issue #4 | `c54296f775d8ace9c8c02b680a3727d59c9fd62f` | `manifest.json`, `profile.json`, `active-session.json`, `checkpoint.json`, `overview.json`. All five required files shared one pinned snapshot. |
+| Lock verification and exercise | `f2180547459b944c56d3b5f8a34432032e8be6c1` for fixture reads | `active-session.json` and `manifest.json` verified the lock. The Tutor then retrieved `runtime/prompts.json` again and presented the exercise. The ref for that prompt reread was not separately supplied. |
+| After learner submission | Source reread refs not separately supplied | The Tutor retrieved `runtime/material.json` again and inspected `engine.py` to diagnose the fixed-answer restriction. The engine read was development overhead. |
+| Pre-save | `f2180547459b944c56d3b5f8a34432032e8be6c1` | `manifest.json`, `active-session.json`, `checkpoint.json`, `overview.json`. |
+| Authoritative readback after issue #5 | `831e573d311042b33614a0493d1f6d98098168e4` | `manifest.json`, `active-session.json`, `checkpoint.json`, `overview.json`, `receipts/00000000-0000-4000-8000-000000000102.json`, `lexical.jsonl`, `due.json`, `history.jsonl`. |
+| Fresh-chat recovery | `831e573d311042b33614a0493d1f6d98098168e4` | Reported `manifest.json`, `checkpoint.json`, `active-session.json`, the same receipt, `history.jsonl`, `lexical.jsonl`, `due.json`, `overview.json`. Raw tool-call order is unavailable. Revision 4 and HEAD stayed unchanged. |
+
+The workflow file and engine source were outside the ordinary Tutor route. GitHub tree metadata at the pinned source commit lists 909 bytes for the workflow, 15,651 bytes for the engine and 181 bytes for the answer file. These are repository blob sizes. The Project's returned bytes, exact connector counts, token counts and cache behavior are unavailable. The full-history reads during save readback and recovery were beyond the bounded receipt and due-record route. The reported HTTP 422 and 404 occurred when the acceptance command looked for the development guide inside the synthetic repository.
+
+The [corrective acceptance procedure](PROJECT_ACCEPTANCE.md) isolates the failing check in two read-only turns. The expected first-turn reads are the pinned entry and prompt. The pinned answer file is allowed after the learner's next message. The CLI preflight verified that all three exact paths resolve and that `f00-state` stayed at revision 4's commit. The development browser returned HTTP 403 before it could open the Project, so the corrective Project probe is NOT_RUN. Capture actual tool paths, refs and order in the Project. The verified lock, save and recovery operations require no repeat.
 
 ## Executed tests and results
 
@@ -67,9 +85,7 @@ An exact-path CLI replay used the actual owner's source, pre-lock and recovery r
 | Receipt evidence | 1 | 368 | 92 |
 | Source code transferred during audit | 0 | 0 | 0 |
 
-The replay fetched no answer key, development report, full history or engine source. The owner observed correct routing outcomes for tracked start, save and fresh-chat recovery. GitHub records verify the exact write payloads and worker activity. The owner-triggered lock used 12 worker API calls, seven file reads and 646 state bytes. The save used 25 worker API calls, 20 file reads, 181 source fixture bytes and 4,646 state bytes. These are runner metrics. Project retrieval calls, response bytes, token counts, cache behavior, premature answer-key reads and user-visible save latency cannot be determined from the GitHub evidence. There is no equivalent before/after Project dataset.
-
-The narrow F00 context-routing check still needs the existing Project retrieval trace or file citations for tracked start and recovery, and the placement of any answer-material retrieval relative to submission. If traces show missing scope or an unverified ordering, use only the missing read-only check in the corrected guide. No new lock, save or recovery publication is needed. Project token counts are optional evidence when the interface exposes them.
+The CLI replay fetched no answer key, development report, full history or engine source. The actual Project retrieval defect is documented above. GitHub records verify the exact write payloads and worker activity. The owner-triggered lock used 12 worker API calls, seven file reads and 646 state bytes. The save used 25 worker API calls, 20 file reads, 181 source fixture bytes and 4,646 state bytes. These are runner metrics. Project user-visible save latency and equivalent before/after Project measurements are unavailable.
 
 For the Python alternative, the CLI fetched the exact engine and history from pinned commits and fetched the lexical result for independent comparison. The installed engine was 15,651 bytes, the input history was 654 bytes, and the output row was 59 bytes. In a local Python 3.12.3 replay, 1,000 projections matched exactly and averaged 0.068 ms per execution, excluding transfer, interpreter startup and publication. Actions avoids transferring the engine into Tutor context. Project sandbox transfer, execution reliability and publication latency remain unmeasured. Direct Python-to-GitHub publication is outside the documented sandbox capabilities. [ChatGPT data analysis](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt)
 
@@ -88,9 +104,9 @@ Issue text is retained separately from the state branch. Closing a request is li
 | `PROJECT_ATOMIC_SAVE_PASS` | PASS |
 | `PROJECT_RECEIPT_READBACK_PASS` | PASS |
 | `PROJECT_CROSS_CHAT_RECOVERY_PASS` | PASS |
-| `PROJECT_CONTEXT_ROUTING_PASS` | PARTIAL. Project path/order trace unavailable. |
+| `PROJECT_CONTEXT_ROUTING_PASS` | FAIL. The observed Project trace retrieved answer material before submission. Corrective retest NOT_RUN. |
 | `PROJECT_NO_LOCAL_RUNTIME_DEPENDENCY_PASS` | PASS |
-| `PROJECT_RUNTIME_FEASIBILITY_PASS` | PARTIAL. Context routing remains open. |
+| `PROJECT_RUNTIME_FEASIBILITY_PASS` | PARTIAL. Six gates passed. Context-routing retest required. |
 | `FILE_CONTRACT_QUALIFIED` | NOT_TESTED |
 | `FILE_SRS_PARITY_PASS` | NOT_TESTED |
 | `FILE_ANALYTICS_PARITY_PASS` | NOT_TESTED |
