@@ -408,7 +408,6 @@ def qualify_first_save():
     # postgres is the restricted fixture operator, not the owner of every
     # function. Apply candidate DDL using the existing disposable lab admin,
     # never the runtime or hosted database. Publish fixed diagnostic labels only.
-    import subprocess
     print("CONTROL_PHASE lifecycle_patch", flush=True)
     command = list(lab.psql)
     command[command.index("-U") + 1] = "supabase_admin"
@@ -889,13 +888,20 @@ def qualify_cloud_continuation(lab, build_native, execute, reader, scope, catalo
             "grant insert (approval_id,grant_id,scope,request_body,approved_revision,expires_at) "
             "on ielts_r04_approval.approvals to ielts_r04_operator")
     from p06_4_consent import literal
+
     def store(s, b, rev):
         sql = ("SET SESSION AUTHORIZATION ielts_r04_operator; "
                "insert into ielts_r04_approval.approvals "
                "(approval_id,grant_id,scope,request_body,approved_revision,expires_at) values ("
                f"'{b['confirmation']['id']}','{b['grant_id']}',{literal(s)},{literal(b)},{rev},"
                "clock_timestamp()+interval '2 minutes') returning true;")
-        return subprocess.run(command, input=sql, capture_output=True, text=True, timeout=30, check=True)
+        result = subprocess.run(command, input=sql, capture_output=True, text=True, timeout=30)
+        if result.returncode:
+            error = result.stderr.lower()
+            label = ("RLS" if "row-level security" in error else "PRIVILEGE" if "permission denied" in error
+                     else "CONSTRAINT" if "constraint" in error else "OTHER")
+            print("CONTROL_PHASE continuation_operator_" + label, flush=True)
+            raise RuntimeError("CONTINUATION_OPERATOR_INSERT_REJECTED")
     assert not operator_review(scope, body, io.StringIO("DECLINE\n"), io.StringIO(), store)
     assert execute(scope, "authorize", body) == {"status": "DENIED"}
     assert lab.state(owner).split(":")[0] == "2"
