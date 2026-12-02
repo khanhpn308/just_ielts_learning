@@ -59,10 +59,11 @@ def material_paths(material, topic=None, item=None, part=None):
 
 
 def plan(intents, *, active_session=False, in_chat_resume=False, topic=None, item=None,
-         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=()):
+         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True):
     """Return ordered paths. File refs are assigned by the caller to the pinned snapshots."""
-    intents = [ROUTER["aliases"].get(intent, intent) for intent in intents]
-    if not active_session and any(intent in ROUTER["tracked"] for intent in intents):
+    intents = [f"PRACTICE_{skill.upper()}" if intent == "START_PRACTICE" and skill
+               else ROUTER["aliases"].get(intent, intent) for intent in intents]
+    if tracked and not active_session and any(intent in ROUTER["tracked"] for intent in intents):
         intents.insert(0, "START_LEARNING")
     if active_session:
         intents = [intent for intent in intents if intent != "START_LEARNING"]

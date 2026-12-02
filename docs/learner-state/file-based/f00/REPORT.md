@@ -97,6 +97,8 @@ Issue text is retained separately from the state branch. Closing a request is li
 
 ## Mandatory gates
 
+The file-candidate statuses in this table reflect F00. See the [integrated qualification table](../IMPLEMENTATION.md#inventory-and-qualification) for F01–F08.
+
 | Marker | Status |
 | --- | --- |
 | `PROJECT_PRIVATE_RETRIEVAL_PASS` | PASS |

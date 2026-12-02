@@ -1,0 +1,408 @@
+[
+  {
+    "workload": "design",
+    "vocabulary": 5000,
+    "collocations": 25000,
+    "review_history": 100000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 100,
+    "byte_cap": 131072,
+    "file_count": 8080,
+    "derived_bytes": 96598860,
+    "largest_page_bytes": 104545,
+    "historical_ledger_bytes": 124073290,
+    "estimated_history_files": 1100,
+    "receipt_bytes": 2908500,
+    "index_rebuild_ms": 11475.505,
+    "exact_lookup": {
+      "p50_ms": 4.245,
+      "p95_ms": 5.024
+    },
+    "expression_lookup": {
+      "p50_ms": 1.347,
+      "p95_ms": 1.869
+    },
+    "compound_filter": {
+      "p50_ms": 163.431,
+      "p95_ms": 219.839
+    },
+    "due_cold": {
+      "p50_ms": 541.622,
+      "p95_ms": 633.826
+    },
+    "due_warm": {
+      "p50_ms": 116.883,
+      "p95_ms": 192.066
+    },
+    "exact_transfer": {
+      "calls": 5,
+      "bytes": 160163
+    },
+    "due_transfer": {
+      "calls": 265,
+      "bytes": 6215194
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 62.454,
+        "files_changed": 86,
+        "added_or_replaced_bytes": 650886
+      },
+      "maintenance": {
+        "ms": 160.26,
+        "transitions": 12,
+        "files_changed": 151,
+        "added_or_replaced_bytes": 2216700
+      }
+    }
+  },
+  {
+    "workload": "design",
+    "vocabulary": 5000,
+    "collocations": 25000,
+    "review_history": 100000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 250,
+    "byte_cap": 131072,
+    "file_count": 3751,
+    "derived_bytes": 95316225,
+    "largest_page_bytes": 131063,
+    "historical_ledger_bytes": 124073290,
+    "estimated_history_files": 1100,
+    "receipt_bytes": 2908500,
+    "index_rebuild_ms": 9977.203,
+    "exact_lookup": {
+      "p50_ms": 4.94,
+      "p95_ms": 6.122
+    },
+    "expression_lookup": {
+      "p50_ms": 1.693,
+      "p95_ms": 1.781
+    },
+    "compound_filter": {
+      "p50_ms": 60.428,
+      "p95_ms": 147.449
+    },
+    "due_cold": {
+      "p50_ms": 471.355,
+      "p95_ms": 487.016
+    },
+    "due_warm": {
+      "p50_ms": 162.17,
+      "p95_ms": 193.412
+    },
+    "exact_transfer": {
+      "calls": 4,
+      "bytes": 232801
+    },
+    "due_transfer": {
+      "calls": 106,
+      "bytes": 6195987
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 77.44,
+        "files_changed": 68,
+        "added_or_replaced_bytes": 1007533
+      },
+      "maintenance": {
+        "ms": 284.974,
+        "transitions": 12,
+        "files_changed": 103,
+        "added_or_replaced_bytes": 2874179
+      }
+    }
+  },
+  {
+    "workload": "design",
+    "vocabulary": 5000,
+    "collocations": 25000,
+    "review_history": 100000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 500,
+    "byte_cap": 131072,
+    "file_count": 2450,
+    "derived_bytes": 94925532,
+    "largest_page_bytes": 131063,
+    "historical_ledger_bytes": 124073290,
+    "estimated_history_files": 1100,
+    "receipt_bytes": 2908500,
+    "index_rebuild_ms": 9828.13,
+    "exact_lookup": {
+      "p50_ms": 6.171,
+      "p95_ms": 7.021
+    },
+    "expression_lookup": {
+      "p50_ms": 2.132,
+      "p95_ms": 2.291
+    },
+    "compound_filter": {
+      "p50_ms": 46.255,
+      "p95_ms": 129.237
+    },
+    "due_cold": {
+      "p50_ms": 475.073,
+      "p95_ms": 488.423
+    },
+    "due_warm": {
+      "p50_ms": 101.613,
+      "p95_ms": 174.406
+    },
+    "exact_transfer": {
+      "calls": 4,
+      "bytes": 279354
+    },
+    "due_transfer": {
+      "calls": 54,
+      "bytes": 6235964
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 94.664,
+        "files_changed": 62,
+        "added_or_replaced_bytes": 1090518
+      },
+      "maintenance": {
+        "ms": 318.282,
+        "transitions": 12,
+        "files_changed": 92,
+        "added_or_replaced_bytes": 3526601
+      }
+    }
+  },
+  {
+    "workload": "design",
+    "vocabulary": 5000,
+    "collocations": 25000,
+    "review_history": 100000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 1000,
+    "byte_cap": 131072,
+    "file_count": 1863,
+    "derived_bytes": 94749396,
+    "largest_page_bytes": 131064,
+    "historical_ledger_bytes": 124073290,
+    "estimated_history_files": 1100,
+    "receipt_bytes": 2908500,
+    "index_rebuild_ms": 10227.252,
+    "exact_lookup": {
+      "p50_ms": 7.471,
+      "p95_ms": 8.317
+    },
+    "expression_lookup": {
+      "p50_ms": 3.245,
+      "p95_ms": 3.749
+    },
+    "compound_filter": {
+      "p50_ms": 50.203,
+      "p95_ms": 145.543
+    },
+    "due_cold": {
+      "p50_ms": 466.094,
+      "p95_ms": 494.649
+    },
+    "due_warm": {
+      "p50_ms": 104.133,
+      "p95_ms": 177.761
+    },
+    "exact_transfer": {
+      "calls": 4,
+      "bytes": 279354
+    },
+    "due_transfer": {
+      "calls": 48,
+      "bytes": 6171617
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 144.818,
+        "files_changed": 75,
+        "added_or_replaced_bytes": 1386633
+      },
+      "maintenance": {
+        "ms": 331.858,
+        "transitions": 12,
+        "files_changed": 92,
+        "added_or_replaced_bytes": 3478342
+      }
+    }
+  },
+  {
+    "workload": "stress",
+    "vocabulary": 10000,
+    "collocations": 50000,
+    "review_history": 500000,
+    "errors": 50000,
+    "sessions": 5000,
+    "rows_per_page": 500,
+    "byte_cap": 131072,
+    "file_count": 6285,
+    "derived_bytes": 289687086,
+    "largest_page_bytes": 131045,
+    "historical_ledger_bytes": 620810890,
+    "estimated_history_files": 5500,
+    "receipt_bytes": 14095000,
+    "index_rebuild_ms": 41098.724,
+    "exact_lookup": {
+      "p50_ms": 7.042,
+      "p95_ms": 9.612
+    },
+    "expression_lookup": {
+      "p50_ms": 2.448,
+      "p95_ms": 2.952
+    },
+    "compound_filter": {
+      "p50_ms": 248.404,
+      "p95_ms": 288.967
+    },
+    "due_cold": {
+      "p50_ms": 1054.103,
+      "p95_ms": 1088.789
+    },
+    "due_warm": {
+      "p50_ms": 396.324,
+      "p95_ms": 407.423
+    },
+    "exact_transfer": {
+      "calls": 4,
+      "bytes": 298406
+    },
+    "due_transfer": {
+      "calls": 110,
+      "bytes": 12793903
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 119.86,
+        "files_changed": 74,
+        "added_or_replaced_bytes": 1374580
+      },
+      "maintenance": {
+        "ms": 550.485,
+        "transitions": 12,
+        "files_changed": 125,
+        "added_or_replaced_bytes": 4392604
+      }
+    }
+  },
+  {
+    "workload": "design",
+    "vocabulary": 5000,
+    "collocations": 25000,
+    "review_history": 10000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 500,
+    "byte_cap": 131072,
+    "file_count": 1910,
+    "derived_bytes": 69941172,
+    "largest_page_bytes": 131063,
+    "historical_ledger_bytes": 21954340,
+    "estimated_history_files": 200,
+    "receipt_bytes": 748500,
+    "index_rebuild_ms": 6750.158,
+    "exact_lookup": {
+      "p50_ms": 6.081,
+      "p95_ms": 6.423
+    },
+    "expression_lookup": {
+      "p50_ms": 2.1,
+      "p95_ms": 2.615
+    },
+    "compound_filter": {
+      "p50_ms": 51.668,
+      "p95_ms": 135.412
+    },
+    "due_cold": {
+      "p50_ms": 486.774,
+      "p95_ms": 555.223
+    },
+    "due_warm": {
+      "p50_ms": 205.797,
+      "p95_ms": 231.499
+    },
+    "exact_transfer": {
+      "calls": 4,
+      "bytes": 279354
+    },
+    "due_transfer": {
+      "calls": 54,
+      "bytes": 6235964
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 102.467,
+        "files_changed": 62,
+        "added_or_replaced_bytes": 933912
+      },
+      "maintenance": {
+        "ms": 260.319,
+        "transitions": 12,
+        "files_changed": 92,
+        "added_or_replaced_bytes": 3474899
+      }
+    }
+  },
+  {
+    "workload": "design",
+    "vocabulary": 1000,
+    "collocations": 5000,
+    "review_history": 100000,
+    "errors": 10000,
+    "sessions": 1500,
+    "rows_per_page": 500,
+    "byte_cap": 131072,
+    "file_count": 1857,
+    "derived_bytes": 45729245,
+    "largest_page_bytes": 131034,
+    "historical_ledger_bytes": 124073290,
+    "estimated_history_files": 1100,
+    "receipt_bytes": 2908500,
+    "index_rebuild_ms": 7516.196,
+    "exact_lookup": {
+      "p50_ms": 3.564,
+      "p95_ms": 4.145
+    },
+    "expression_lookup": {
+      "p50_ms": 2.09,
+      "p95_ms": 2.275
+    },
+    "compound_filter": {
+      "p50_ms": 8.592,
+      "p95_ms": 19.552
+    },
+    "due_cold": {
+      "p50_ms": 81.77,
+      "p95_ms": 94.402
+    },
+    "due_warm": {
+      "p50_ms": 23.334,
+      "p95_ms": 47.721
+    },
+    "exact_transfer": {
+      "calls": 3,
+      "bytes": 156815
+    },
+    "due_transfer": {
+      "calls": 13,
+      "bytes": 1402061
+    },
+    "mutations": {
+      "incremental_save": {
+        "ms": 91.426,
+        "files_changed": 60,
+        "added_or_replaced_bytes": 895237
+      },
+      "maintenance": {
+        "ms": 129.825,
+        "transitions": 12,
+        "files_changed": 76,
+        "added_or_replaced_bytes": 1700992
+      }
+    }
+  }
+]

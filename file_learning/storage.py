@@ -19,7 +19,9 @@ from file_learning.indexes import (
     FAMILIES,
     Builder,
     Reader,
+    encode_cursor,
     history_entries,
+    read_cursor,
     state_bucket,
     state_entries,
     state_index_key,
@@ -110,7 +112,8 @@ def authorize(request, installation_id):
         "save": f"{common} base_revision lock_generation save_id observations checkpoint",
         "close_empty": f"{common} base_revision lock_generation save_id",
         "due": "installation_id as_of topic include_early override_defer limit cursor commit",
-        "errors": "installation_id group_id limit commit",
+        "errors": "installation_id group_id limit commit cursor" if "cursor" in payload
+                  else "installation_id group_id limit commit",
         "report": "installation_id as_of period start end skill topic knowledge_kind commit",
         "sync": "installation_id upstream_commit content_head",
         "sync_preview": "installation_id",
@@ -339,6 +342,8 @@ def process(store, request, installation_id, now):
     if operation == "due":
         result = indexes.ranked(payload["as_of"], topic=payload["topic"], include_early=payload["include_early"],
                                 override_defer=payload["override_defer"], limit=payload["limit"], cursor=payload["cursor"])
+        result["items"] = [{key: value for key, value in item.items() if key != "topics"}
+                           for item in result["items"]]
         return {"status": "READ_ONLY", "results": result,
                 "maintenance_through": manifest["maintenance_through"]}
     active = record(store, head, ACTIVE)["session"]
@@ -362,28 +367,43 @@ def _report(store, head, manifest, payload):
 
 def _error_history(store, indexes, payload):
     prefix = ["occurrence", payload["group_id"]] if payload["group_id"] else ["group"]
+    query = digest([indexes.commit, prefix])
+    offset = read_cursor(payload.get("cursor"), query)
     candidates = indexes.select("by_error", prefix, [*prefix, chr(0x10FFFF)])
-    records, pages = [], {}
-    for key, locator in candidates:
+    records, pages, size = [], {}, 0
+    for position, (key, locator) in enumerate(candidates):
+        if position < offset:
+            continue
         if len(records) == payload["limit"]:
-            return {"status": "READ_ONLY", "commit": indexes.commit, "items": records, "has_more": True}
+            break
         if locator is None:
             row = indexes.exact("error", key[-1])
             require(row is not None, "ERROR_INDEX_INTEGRITY")
             keep = ("knowledge_id", "skill", "classification", "status", "due", "verification",
                     "target", "occurrence_count", "recurrence_count", "last_occurrence_id")
-            records.append({name: row[name] for name in keep})
-            continue
-        path = locator["path"]
-        require(re.fullmatch(r"progress/observations/[0-9]{12}\.jsonl", path), "HISTORY_PATH_SCOPE")
-        if path not in pages:
-            pages[path] = parse_jsonl(store.read(indexes.commit, path), max_bytes=MAX_FILE,
-                                      max_records=MAX_OBSERVATIONS)
-        event = pages[path][locator["line"]]
-        require(event["observation_id"] == key[-1] and event["kind"] == "error_occurrence"
-                and event["payload"]["group_id"] == payload["group_id"], "ERROR_INDEX_INTEGRITY")
-        records.append(event)
-    return {"status": "READ_ONLY", "commit": indexes.commit, "items": records, "has_more": False}
+            evidence = {name: row[name] for name in keep}
+        else:
+            path = locator["path"]
+            require(re.fullmatch(r"progress/observations/[0-9]{12}\.jsonl", path), "HISTORY_PATH_SCOPE")
+            if path not in pages:
+                pages[path] = parse_jsonl(store.read(indexes.commit, path), max_bytes=MAX_FILE,
+                                          max_records=MAX_OBSERVATIONS)
+            event = pages[path][locator["line"]]
+            require(event["observation_id"] == key[-1] and event["kind"] == "error_occurrence"
+                    and event["payload"]["group_id"] == payload["group_id"], "ERROR_INDEX_INTEGRITY")
+            evidence = event
+            if len(canonical(event)) > 48_000:
+                evidence = {"observation_id": key[-1], "local_date": key[-2], "exact_locator": locator}
+        item_size = len(canonical(evidence)) + 1
+        if size + item_size > 48_000:
+            break
+        records.append(evidence)
+        size += item_size
+    else:
+        return {"status": "READ_ONLY", "commit": indexes.commit, "items": records,
+                "has_more": False, "cursor": None}
+    return {"status": "READ_ONLY", "commit": indexes.commit, "items": records,
+            "has_more": True, "cursor": encode_cursor(query, offset + len(records))}
 
 
 def _incremental_save(store, head, manifest, files, rows, receipt):

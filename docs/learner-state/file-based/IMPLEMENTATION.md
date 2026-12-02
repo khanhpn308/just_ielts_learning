@@ -34,4 +34,52 @@ The 21-test local suite passed. Index tests cover bounded splits, exact ID retri
 
 The candidate GitHub worker accepts owner-attributed issue-open events in an independently owned private repository. It checks installation and payload binding, uses expected-HEAD publication, and reads back the receipt and checkpoint. A separate content branch keeps synchronized data away from the executable default branch. The installation tool renders a GitHub Actions schedule at 00:15 in the configured IANA timezone. Worker logs contain status and counts. Private issue bodies and result comments have separate GitHub retention.
 
-The first integrated save replays the full committed ledger on the runner. Content-addressed pages limit published changes, but working-set and compute bounds for large histories remain open. Maintenance uses the decay index to find the next eligible items and avoids replay on no-op runs. It still replays the ledger when publishing a decay batch.
+Normal saves and maintenance update touched state and index pages using copy-on-write ranges and bounded review-day lookups. Verification, corrections and curriculum changes use the reference replay path. Tests compare a bounded save plus maintenance against a full replay. The overview carries the date used for due counts.
+
+See [installation and recovery](INSTALLATION.md), [security and privacy](SECURITY.md), and the [hosted worker evidence](PROJECT_E2E.md).
+
+## F06
+
+The migration executable verifies identity mapping, event sequence, receipts and coverage. The synthetic fixture preserves an unknown observation date and incomplete receipt range. It compares the historical stage and schedule separately from an intentional new-policy early advancement.
+
+## F07
+
+The private hosted worker acquired a lock, persisted two original assessments and an error, verified the receipt, returned the original result on retry, served a ranked query and processed explicit sync. [Project acceptance](PROJECT_E2E.md) remains BLOCKED in this workspace because ChatGPT returned HTTP 403.
+
+## F08
+
+See [scale and timing measurements](SCALE.md) and the [context audit](CONTEXT_AUDIT.md). The local workloads do not establish Project connector limits or production save latency.
+
+## Inventory and qualification
+
+| Role | Location |
+| --- | --- |
+| Human specifications and decisions | This directory, the frozen SRS register, installation, security, context, scale and Project E2E reports |
+| Development entry | Root `AGENTS.md`, `TRACEABILITY.md`, Python unit tests and F00 evidence |
+| Project Tutor | `agent-runtime/PROJECT.md`, `core.md`, `router.json`, prompt and assessment routes, selected study/session/assessment/sync/request/evidence contracts |
+| Machine policy and schemas | `file_learning/policies/`, `file_learning/schemas/v1/` |
+| Deterministic engine | `file_learning/` identity, evidence validation, lexical/grammar/error SRS, decay, ledger, analytics, index, storage, GitHub worker, bootstrap, export, migration and sync modules |
+| Learning materials | Existing `knowledge/`, `library/`, `curriculum/`, `principles/` and scoped catalog paths |
+| Private records | Independent synthetic repository, authoritative `learning-state` ref |
+
+The 32-test candidate suite executed all 29 frozen design vectors. The [BR matrix](TRACEABILITY.md) lists each frozen requirement and the scope of recorded evidence. Test commands are `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s file_learning -v`, `ruff check file_learning` and `git diff --check`.
+
+| Marker | Status | Evidence or limitation |
+| --- | --- | --- |
+| `PROJECT_CONTEXT_ROUTING_PASS` | FAIL | Historical pre-submission key read. Owner moved corrective acceptance to F07. |
+| `PROJECT_RUNTIME_FEASIBILITY_PASS` | PARTIAL | Six F00 gates passed. The owner selected the runtime and accepted the development-stage exception. |
+| `FILE_CONTRACT_QUALIFIED` | PARTIAL | Local schema, date, identity and metadata tests. Some record family and live failure coverage remain open. |
+| `FILE_SRS_PARITY_PASS` | PARTIAL | Frozen local vectors and synthetic replay. Full requirement and integrated Tutor assessment coverage remain open. |
+| `FILE_ANALYTICS_PARITY_PASS` | PARTIAL | Local period and incremental parity plus hosted all-time report. Complete score and historical scenario coverage remain open. |
+| `FILE_INDEX_RETRIEVAL_PASS` | PARTIAL | Local exact ranking, corruption and compound retrieval. Hosted fixture due and errors confirmed. Production-scale transport remains unverified. |
+| `FILE_ATOMIC_SAVE_PASS` | PASS | Hosted synthetic receipt, atomic commit and exact retry verified. Local incremental and conflict cases passed. |
+| `FILE_CHATGPT_WEB_E2E_PASS` | BLOCKED | Browser HTTP 403. Owner's integrated Project run required. |
+| `FILE_STORAGE_SCALE_BENCHMARK_COMPLETE` | PARTIAL | Design and stress workloads measured locally. Hosted production-scale latency and complete validation costs unavailable. |
+| `FILE_CONTEXT_ROUTING_PASS` | PARTIAL | Structural prompt/key isolation and local tests. Actual integrated Project routing unverified. |
+| `FILE_CONTEXT_BUDGET_QUALIFIED` | PARTIAL | Local measured source bytes and estimates only. |
+| `FILE_DAILY_MAINTENANCE_PASS` | PARTIAL | Local catch-up, no-op, bounded updates and replay. Actual scheduled invocation remains unverified. |
+| `FILE_PRIVATE_INSTALLATION_PASS` | PARTIAL | Hosted independent private install and scoped archive verified. Deployment protection settings and connector permissions remain open. |
+| `FILE_REQUEST_ONLY_SYNC_PASS` | PARTIAL | Hosted explicit installation-metadata sync, unchanged personal state, local path protection. Hosted material-changing sync and Project acceptance remain open. |
+| `FILE_BASED_LEARNER_STATE_QUALIFIED` | BLOCKED | Mandatory gates above remain open. |
+
+The public upstream's `main` ref remains `185a986e9e32a0f418fba2cec89d9c809d511f5a`. Production learner data was outside this work. The integrated fixture uses synthetic learner evidence only.

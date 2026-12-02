@@ -22,6 +22,15 @@ def lexical_key(expression, pos, sense):
     return key
 
 
+def validate_lexical_key(expression, key):
+    parts = key.split("|")
+    if len(parts) != 3:
+        raise ValueError("INVALID_LEXICAL_KEY")
+    pos, sense = (part.replace("%7C", "|").replace("%25", "%") for part in parts[1:])
+    if lexical_key(expression, pos, sense) != key:
+        raise ValueError("INVALID_LEXICAL_KEY")
+
+
 def lexical_id(kind, key, imported=None):
     """An imported key-to-ID mapping always wins over a new allocation."""
     if kind not in LEXICAL_KINDS:

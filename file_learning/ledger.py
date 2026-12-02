@@ -3,7 +3,7 @@
 from collections import defaultdict
 from uuid import uuid5
 
-from file_learning.identity import NAMESPACE, lexical_id
+from file_learning.identity import NAMESPACE, lexical_id, validate_lexical_key
 from file_learning.records import canonical, validate_observation
 from file_learning.srs import (
     assess_error,
@@ -100,6 +100,7 @@ def apply_event(states, event, installation_id, *, imported=None):
     prior = states.get(key)
     if kind == "introduction":
         if item["domain"] == "lexical":
+            validate_lexical_key(item["expression"], item["canonical_key"])
             expected = lexical_id(item["knowledge_kind"], item["canonical_key"], imported)
             if key[1] != expected:
                 raise ValueError("LEXICAL_ID_MISMATCH")

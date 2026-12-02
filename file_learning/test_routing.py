@@ -1,6 +1,6 @@
 import unittest
 
-from file_learning.identity import lexical_id, lexical_key
+from file_learning.identity import lexical_id, lexical_key, validate_lexical_key
 from file_learning.routing import ROOT, ROUTER, plan, recognize
 
 
@@ -38,6 +38,9 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(plan(["GET_STUDY_PLAN", "GET_ROADMAP"])["state"], ())
         self.assertEqual(len(plan(["PRACTICE_READING", "LEARN_VOCABULARY"])["state"]), 5)
         self.assertEqual(plan(["LEARN_VOCABULARY"], active_session=True)["state"], ())
+        reading = plan(["START_PRACTICE"], skill="reading", tracked=False)
+        self.assertEqual((reading["state"], reading["answers"]), ((), ()))
+        self.assertIn("knowledge/reading/passages/PASSAGE-AUTH-RD01.json", reading["learning"])
         self.assertEqual(plan(["RESUME_SESSION"], in_chat_resume=True)["state"], ())
         self.assertEqual(plan(["LEARN_TOPIC"], topic="environment_and_climate")["learning"],
                          ("knowledge/vocabulary/topics/environment_and_climate.json",))
@@ -61,6 +64,10 @@ class RoutingTests(unittest.TestCase):
         a = lexical_key("  Ｒｅｃｏｒｄ ", "verb", "store|audio")
         self.assertEqual(a, "record|verb|store%7Caudio")
         self.assertEqual(a, lexical_key("record", "verb", "store|audio"))
+        validate_lexical_key("record", a)
+        for invalid in ("record|verb|store%7caudio", "forage|verb|store%7Caudio"):
+            with self.assertRaisesRegex(ValueError, "INVALID_LEXICAL_KEY"):
+                validate_lexical_key("record", invalid)
         self.assertNotEqual(a, lexical_key("record", "noun", "store|audio"))
         self.assertNotEqual(a, lexical_key("record", "verb", "store%7Caudio"))
         self.assertNotEqual(lexical_id("vocabulary", a), lexical_id("collocation", a))

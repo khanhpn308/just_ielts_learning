@@ -1,3 +1,4 @@
+import json
 import unittest
 from datetime import UTC, datetime
 from hashlib import sha1
@@ -21,6 +22,7 @@ from file_learning.storage import (
 )
 from file_learning.sync import plan_changes
 from file_learning.test_records import observation
+from file_learning.test_srs import VECTORS
 
 INSTALLATION = "00000000-0000-4000-8000-000000000011"
 SESSION = observation()["session_id"]
@@ -97,6 +99,40 @@ class PersistenceTests(unittest.TestCase):
         self.save = request("save", session_id=SESSION, base_revision=1, lock_generation=1, save_id=SAVE,
                             observations=learning_rows(), checkpoint="Review allocate tomorrow")
 
+    def test_frozen_persistence_vectors(self):
+        cases = json.loads(VECTORS.read_bytes())["cases"]
+        executed = set()
+        for case in cases:
+            key = case["id"]
+            if not key.startswith("S"):
+                continue
+            with self.subTest(vector=key):
+                before = self.store.head()
+                if key == "S01":
+                    lock = process(self.store, self.start, INSTALLATION, OPENED)
+                    second = request("start", session_id=str(UUID(int=502)), base_revision=1, purpose="Other task")
+                    result = process(self.store, second, INSTALLATION, NOW)
+                    self.assertEqual(self.store.head(), lock["commit"])
+                    actual = {"allow_new": result["status"] == "LOCKED"}
+                elif key == "S02":
+                    with self.assertRaisesRegex(ValueError, "APPROVAL_MISMATCH"):
+                        process(self.store, self.save | {"approved_digest": ""}, INSTALLATION, NOW)
+                    actual = {"learning_commit": self.store.head() != before}
+                elif key == "S03":
+                    outcome = maintain(self.store, INSTALLATION, NOW)
+                    self.assertEqual(outcome["status"], "NO_CHANGES")
+                    actual = {"upstream_check": False, "upstream_sync": False}
+                    self.assertFalse(hasattr(self.store, "sync"))
+                    self.assertEqual(self.store.head(), before)
+                elif key == "S04":
+                    paths = {path: {"mode": "100644"} for path in case["input"]["upstream_paths"]}
+                    changes, _ = plan_changes({}, paths)
+                    rejected = "progress/state/x.jsonl" not in changes
+                    actual = {"reject_protected_path": rejected, "preserve_progress": rejected}
+                self.assertEqual(actual, case["expected"])
+                executed.add(key)
+        self.assertEqual(executed, {"S01", "S02", "S03", "S04"})
+
     def test_atomic_save_verified_retry_and_cross_chat_checkpoint(self):
         lock = process(self.store, self.start, INSTALLATION, OPENED)
         self.assertEqual(lock["status"], "LOCKED")
@@ -163,6 +199,28 @@ class PersistenceTests(unittest.TestCase):
         actual = reader.exact("lexical", KNOWLEDGE)
         state = states["lexical", KNOWLEDGE]
         self.assertEqual(actual, {key: value for key, value in state.items() if key != "days"})
+
+    def test_explicit_correction_keeps_original_evidence_in_ledger(self):
+        process(self.store, self.start, INSTALLATION, OPENED)
+        saved = process(self.store, self.save, INSTALLATION, NOW)
+        next_session = str(UUID(int=200))
+        lock = request("start", session_id=next_session, base_revision=2, purpose="Correct assessment")
+        process(self.store, lock, INSTALLATION, NOW)
+        original = learning_rows()[1]
+        revised = original["payload"] | {"outcome": "failed", "rationale": "Learner corrected the assessment."}
+        correction = {**original, "kind": "correction", "session_id": next_session,
+                      "observed_at": "2024-03-01T03:10:00Z", "observation_id": str(UUID(int=201)),
+                      "payload": {"target_id": original["observation_id"], "replacement": revised,
+                                  "reason": "The expression was used in the wrong sense."}}
+        amended = request("save", session_id=next_session, base_revision=3, lock_generation=3,
+                          save_id=str(UUID(int=202)), observations=[correction], checkpoint="Retest meaning")
+        process(self.store, amended, INSTALLATION, datetime(2024, 3, 1, 4, tzinfo=UTC))
+        rows, _ = _ledger(self.store, self.store.head())
+        self.assertEqual(rows[1]["payload"]["outcome"], "productive")
+        self.assertEqual(rows[-1]["kind"], "correction")
+        facts = record(self.store, self.store.head(), OVERVIEW)["history"]
+        self.assertEqual((facts["assessment_lapses"], facts["learned_vocabulary_unique"]), (1, 0))
+        self.assertEqual(record(self.store, saved["commit"], OVERVIEW)["history"]["assessment_lapses"], 0)
 
     def test_cas_and_stale_revision(self):
         self.store.before_publish = lambda: process(self.store, self.start, INSTALLATION, OPENED)
