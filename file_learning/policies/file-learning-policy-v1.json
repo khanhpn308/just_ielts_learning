@@ -1,0 +1,26 @@
+{
+  "version": "file-learning-policy-v1",
+  "lexical": {
+    "levels": ["unassessed_or_failed", "assisted", "recalled", "productive"],
+    "ordinary": [1, 2, 3, 7, 16, 30],
+    "long_term": [60, 90, 180],
+    "entry_checks": 2,
+    "assessment_levels": {"assisted": 1, "recalled": 2, "productive": 3}
+  },
+  "grammar": {
+    "levels": ["unassessed", "understanding", "application", "independent_use", "stable_use"],
+    "ordinary": [1, 3, 7, 14, 30, 60],
+    "long_term": [90, 180],
+    "distinct_sessions": 3,
+    "assessment_levels": {"assisted": 0, "understood": 1, "guided_application": 2, "independent_use": 3}
+  },
+  "error": {
+    "states": ["detected", "corrected", "practising", "resolved", "reopened"],
+    "ordinary": [1, 3, 7, 14, 30],
+    "long_term": [30, 60, 90, 180],
+    "resolution_days": 2
+  },
+  "verification": {"questions": 5, "minimum_correct": 4},
+  "priority": ["unresolved_error", "unresolved_lapse", "verification", "overdue", "due", "long_term_due", "requested_early"],
+  "maintenance_local_time": "00:15"
+}
