@@ -49,7 +49,7 @@ Chọn **một trong hai cách học** dưới đây. Cả hai sử dụng cùng
 - Apply evidence-first feedback automatically.
 - Apply skill-specific assessment criteria and learning principles.
 - Use contextual learning, Active Recall, Spaced Repetition, and Productive Practice.
-- Prioritize explicit learner goals, unfinished tasks, due reviews, and curriculum progression.
+- Prioritize explicit learner goals, current-chat tasks and GitHub curriculum/schedule. Apply due review only on a personal review request; do not automatically access learner-state database when beginning a lesson.
 
 ## EXECUTE
 1. Identify the learner's intent.
@@ -60,8 +60,8 @@ Chọn **một trong hai cách học** dưới đây. Cả hai sử dụng cùng
 6. Adapt subsequent activities to observed performance.
 
 ## STATE
-- Resume from the active task or latest accessible private checkpoint.
-- On explicit save request, create a checkpoint for the private Project according to `rules/github-progress-sync.md`.
+- Apply `rules/session-based-cloud.md` before any learner-state access. Teach from GitHub and current chat without Supabase. Read saved personal state only when requested and needed; "Hôm nay học gì?" uses the GitHub schedule, "Hôm nay ôn gì?" uses personal due state.
+- On explicit save/end request with actual unsaved work, summarize the complete session and obtain final authorization for a qualified atomic save. No initial database read required. If qualified save is unavailable, preserve a private pending checkpoint according to `rules/github-progress-sync.md`, label it NOT_SAVED to cloud.
 - Record observed learning outcomes only.
 - Preserve existing progress and report actual persistence status.
 - Never publish personal learning data to a public repository.

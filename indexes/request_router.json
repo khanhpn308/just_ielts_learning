@@ -6,44 +6,48 @@
       "writing": "indexes/skills_index.json",
       "speaking": "indexes/skills_index.json",
       "listening": "indexes/skills_index.json",
-      "principles_index": "principles/INDEX.md"
+      "principles_index": "principles/INDEX.md",
+      "learner_state_access": "NONE"
     },
     "LEARN_VOCABULARY": {
       "vocabulary_index": "indexes/vocabulary_index.json",
       "topics": "curriculum/topics.json",
-      "progress_journal": "progress/vocabulary.jsonl",
-      "progress_curriculum": "progress/curriculum.json",
-      "resume_protocol": "rules/github-progress-sync.md",
       "catalog": "curriculum/catalog_units.json",
-      "default_topic": "education_and_learning"
+      "default_topic": "education_and_learning",
+      "learner_state_access": "NONE"
     },
     "LEARN_COLLOCATION": {
       "collocations_index": "indexes/collocations_index.json",
       "topics": "curriculum/topics.json",
-      "default_topic": "work_and_careers"
+      "default_topic": "work_and_careers",
+      "learner_state_access": "NONE"
     },
     "LEARN_PARAPHRASE": {
       "paraphrases_index": "indexes/paraphrases_index.json",
       "topics": "curriculum/topics.json",
-      "default_topic": "education_and_learning"
+      "default_topic": "education_and_learning",
+      "learner_state_access": "NONE"
     },
     "VIEW_PROGRESS": {
       "curriculum_state": "progress/curriculum.json",
       "vocabulary_journal": "progress/vocabulary.jsonl",
       "sessions_dir": "progress/sessions/README.md",
       "errors_dir": "progress/errors/README.md",
-      "resume_protocol": "rules/github-progress-sync.md"
+      "resume_protocol": "rules/github-progress-sync.md",
+      "learner_state_access": "READ_IF_NEEDED"
     },
     "VIEW_ROADMAP": {
       "roadmap": "ROADMAP.md",
       "tracks": "curriculum/tracks.json",
-      "availability": "indexes/availability.json"
+      "availability": "indexes/availability.json",
+      "learner_state_access": "NONE"
     },
     "REVIEW_ERRORS": {
       "principles_index": "principles/INDEX.md",
       "rules": "rules/pedagogy-and-srs.md",
       "structured_principles_index": "indexes/principles_index.json",
-      "feedback_policy": "rules/evidence-first-feedback.md"
+      "feedback_policy": "rules/evidence-first-feedback.md",
+      "learner_state_access": "CONTEXT_FIRST_READ_IF_NEEDED"
     },
     "SAVE_PROGRESS": {
       "protocol": "rules/github-progress-sync.md",
@@ -52,8 +56,10 @@
         "error": "progress/templates/error.md",
         "weekly_review": "progress/templates/weekly-review.md"
       },
-      "destination": "private_chatgpt_project",
-      "github_write": false
+      "destination": "qualified_private_learner_state_adapter",
+      "github_write": false,
+      "learner_state_access": "WRITE_ON_AUTHORIZATION",
+      "fallback": "private_pending_checkpoint_not_cloud_saved"
     },
     "LEARN_TOPIC": {
       "topics": "curriculum/topics.json",
@@ -66,63 +72,75 @@
       "topic_aliases": {
         "Environment": "environment_and_climate"
       },
-      "unit_topics": "indexes/unit_topics.json"
+      "unit_topics": "indexes/unit_topics.json",
+      "learner_state_access": "NONE"
     },
     "LEARN_TEXTBOOK_UNIT": {
       "catalog": "curriculum/catalog_units.json",
       "topics": "curriculum/topics.json",
-      "unit_lookup": "indexes/library_units.json"
+      "unit_lookup": "indexes/library_units.json",
+      "learner_state_access": "NONE"
     },
     "LEARN_GRAMMAR": {
       "grammar_index": "indexes/grammar_index.json",
-      "default_topic": "academic_language"
+      "default_topic": "academic_language",
+      "learner_state_access": "NONE"
     },
     "RESUME": {
       "protocol": "rules/github-progress-sync.md",
       "curriculum_state": "progress/curriculum.json",
       "vocabulary_journal": "progress/vocabulary.jsonl",
       "fallback": "ROADMAP.md",
-      "unit_lookup": "indexes/library_units.json"
+      "unit_lookup": "indexes/library_units.json",
+      "learner_state_access": "CONTEXT_FIRST_READ_IF_NEEDED"
     },
     "SUBMIT_ANSWERS": {
       "skills": "indexes/skills_index.json",
       "principles_index": "principles/INDEX.md",
       "read_key": "only_after_submission_or_solution_request",
       "structured_principles_index": "indexes/principles_index.json",
-      "feedback_policy": "rules/evidence-first-feedback.md"
+      "feedback_policy": "rules/evidence-first-feedback.md",
+      "learner_state_access": "NONE"
     },
     "REVIEW_DUE_VOCABULARY": {
       "legacy_journal": "progress/vocabulary.jsonl",
       "rules": "rules/pedagogy-and-srs.md",
       "protocol": "rules/github-progress-sync.md",
-      "vocabulary_index": "indexes/vocabulary_index.json"
+      "vocabulary_index": "indexes/vocabulary_index.json",
+      "learner_state_access": "READ_IF_NEEDED"
     },
     "FLUENCY_ROUTINE": {
       "principles_index": "principles/INDEX.md",
       "skills": "indexes/skills_index.json",
       "structured_principles_index": "indexes/principles_index.json",
-      "feedback_policy": "rules/evidence-first-feedback.md"
+      "feedback_policy": "rules/evidence-first-feedback.md",
+      "learner_state_access": "NONE",
+      "weekly_schedule": "principles/general/weekly-fluency-schedule.md",
+      "roadmap": "ROADMAP.md"
     },
     "LEARN_METHOD": {
       "principles_index": "indexes/principles_index.json",
       "human_index": "principles/INDEX.md",
       "skills_index": "indexes/skills_index.json",
       "policy": "rules/evidence-first-feedback.md",
-      "read_full_sources": true
+      "read_full_sources": true,
+      "learner_state_access": "NONE"
     },
     "VIEW_PRINCIPLES": {
       "principles_index": "indexes/principles_index.json",
       "human_index": "principles/INDEX.md",
       "skills_index": "indexes/skills_index.json",
       "policy": "rules/evidence-first-feedback.md",
-      "read_full_sources": true
+      "read_full_sources": true,
+      "learner_state_access": "NONE"
     },
     "LEARN_STRATEGY": {
       "principles_index": "indexes/principles_index.json",
       "human_index": "principles/INDEX.md",
       "skills_index": "indexes/skills_index.json",
       "policy": "rules/evidence-first-feedback.md",
-      "read_full_sources": true
+      "read_full_sources": true,
+      "learner_state_access": "NONE"
     },
     "PLAN_STUDY": {
       "principles_index": "indexes/principles_index.json",
@@ -131,14 +149,16 @@
       "policy": "rules/evidence-first-feedback.md",
       "read_full_sources": true,
       "roadmap": "ROADMAP.md",
-      "default_principle": "GN-WF-001"
+      "default_principle": "GN-WF-001",
+      "learner_state_access": "NONE"
     },
     "DIAGNOSE_WEAKNESS": {
       "principles_index": "indexes/principles_index.json",
       "human_index": "principles/INDEX.md",
       "skills_index": "indexes/skills_index.json",
       "policy": "rules/evidence-first-feedback.md",
-      "read_full_sources": true
+      "read_full_sources": true,
+      "learner_state_access": "NONE"
     },
     "ASSESS_RESPONSE": {
       "principles_index": "indexes/principles_index.json",
@@ -153,7 +173,16 @@
       "evidence_required": true,
       "read_key": "only_after_relevant_submission_or_explicit_solution_request",
       "activation": "Automatically when the learner asks to grade, review, correct, improve, estimate band or provides a productive response for feedback in context, including pasted or attached Writing/Speaking. No explicit repository reference required.",
-      "missing_evidence": "Infer skill/part from active context or supplied prompt where supported. Assess available language; ask only for missing essay/prompt/figure/audio when needed. Never silently assign a default source prompt to user-supplied work."
+      "missing_evidence": "Infer skill/part from active context or supplied prompt where supported. Assess available language; ask only for missing essay/prompt/figure/audio when needed. Never silently assign a default source prompt to user-supplied work.",
+      "learner_state_access": "NONE"
+    },
+    "END_SESSION": {
+      "protocol": "rules/session-based-cloud.md",
+      "learner_state_access": "WRITE_ON_AUTHORIZATION",
+      "only_if_unsaved_work": true
+    },
+    "END_WITHOUT_SAVE": {
+      "learner_state_access": "NONE"
     }
   },
   "release_version": "1.2.0",
@@ -306,6 +335,27 @@
     },
     "Sửa lỗi sai": {
       "intent": "REVIEW_ERRORS"
+    },
+    "Hôm nay học gì?": {
+      "intent": "FLUENCY_ROUTINE"
+    },
+    "Xem lịch học trong tuần": {
+      "intent": "FLUENCY_ROUTINE"
+    },
+    "Hôm nay ôn gì?": {
+      "intent": "REVIEW_DUE_VOCABULARY"
+    },
+    "Lưu tiến độ hôm nay": {
+      "intent": "SAVE_PROGRESS"
+    },
+    "Hôm nay dừng ở đây": {
+      "intent": "END_SESSION"
+    },
+    "Kết thúc phiên học": {
+      "intent": "END_SESSION"
+    },
+    "Kết thúc không lưu": {
+      "intent": "END_WITHOUT_SAVE"
     }
   },
   "library_retrieval": {
@@ -317,7 +367,7 @@
     "feedback_read": "after_relevant_submission_or_explicit_solution_request",
     "transport": "GitHub exact path at fixed ref, then https://raw.githubusercontent.com/<owner>/<repo>/<ref>/<path>"
   },
-  "intent_selection": "Semantic routing on every learning turn, not exact command matching. Commands are non-exhaustive examples, never required syntax. Resolve context, attached submissions, pasted text and follow-up answers automatically; method/strategy -> LEARN_METHOD/LEARN_STRATEGY; assessment/correction or productive submission for feedback -> ASSESS_RESPONSE; explicit practice -> START_PRACTICE. Run evidence-first retrieval without any learner request to use repository sources. Never require internal terms, IDs or paths.",
+  "intent_selection": "Semantic routing on every learning turn, not exact command matching. Commands are non-exhaustive examples, never required syntax. Resolve context, attached submissions, pasted text and follow-up answers automatically; method/strategy -> LEARN_METHOD/LEARN_STRATEGY; assessment/correction or productive submission for feedback -> ASSESS_RESPONSE; explicit practice -> START_PRACTICE. Run evidence-first retrieval without any learner request to use repository sources. Never require internal terms, IDs or paths. Classify learner-state access before any state tool call: ordinary study/feedback and static schedules use GitHub only; personal saved-state requests read if needed; explicit authorized saves write atomically. No mandatory session start read.",
   "learner_interface": {
     "requires_special_prompt": false,
     "requires_internal_knowledge": false,
@@ -362,13 +412,35 @@
     },
     {
       "utterance": "Hôm nay tôi nên học gì?",
-      "intent": "RESUME"
+      "intent": "FLUENCY_ROUTINE"
     },
     {
       "utterance": "Cho tôi một đề Speaking Part 2",
       "intent": "START_PRACTICE",
       "skill": "speaking",
       "part": "part-2"
+    },
+    {
+      "utterance": "Hôm nay ôn gì?",
+      "intent": "REVIEW_DUE_VOCABULARY"
+    },
+    {
+      "utterance": "Tiếp tục học",
+      "context": "active unsaved task in this conversation",
+      "intent": "RESUME",
+      "learner_state_access": "NONE"
+    },
+    {
+      "utterance": "Hôm nay dừng ở đây",
+      "intent": "END_SESSION"
     }
-  ]
+  ],
+  "learner_state_policy": {
+    "authority": "rules/session-based-cloud.md",
+    "default": "NONE",
+    "initial_read_required": false,
+    "per_answer_access": false,
+    "write_requires_explicit_authorization": true,
+    "base_revision_optional": true
+  }
 }

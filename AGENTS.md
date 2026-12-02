@@ -19,9 +19,9 @@ Single learner; storage = ignored `.learner/`. Never write tracked progress or p
 | `.learner/errors/` | Errors, retests |
 | `.learner/reviews/` | Review records |
 
-- Read active session → latest local checkpoint + curriculum/journal → default track. No remote learner history import; tracked [progress/](progress/) = schema/examples/legacy only.
+- Follow the shared intent-driven access gate. Ordinary learning and static schedules read no personal state; use current conversation and repo material. Read local checkpoint/journal only on a personal-state request when needed; save only on authorization. No remote learner history import; tracked [progress/](progress/) = schema/examples/legacy only.
 - Initialize on first authorized save: use schema of [progress/curriculum.json](progress/curriculum.json), empty personal history, valid initial track, empty journal. Never replace existing state with defaults.
-- Save only on consent. Use [pedagogy-and-srs.md](rules/pedagogy-and-srs.md), checkpoint fields in [github-progress-sync.md](rules/github-progress-sync.md), [templates](progress/templates/); local storage replaces Project output.
+- Save only on consent. Use [pedagogy-and-srs.md](rules/pedagogy-and-srs.md), checkpoint fields in [github-progress-sync.md](rules/github-progress-sync.md), [templates](progress/templates/); local storage replaces hosted/Project output.
 - Record date, commit/ref, source path/ID, attempted items, observed outcomes, errors, unfinished work, next step, due dates.
 - Validate JSON/JSONL; upsert by entry_key; unique session/error IDs; preserve unrelated records; atomic replacement where feasible; keep conflicting records until resolved.
 - Reopen saved files; report actual paths. Failure/read-only → checkpoint in chat + not saved.
