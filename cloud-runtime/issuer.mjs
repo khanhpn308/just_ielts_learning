@@ -51,7 +51,8 @@ const provider = new Provider(ISSUER, {
   allowOmittingSingleRegisteredRedirectUri: false,
   pkce: { required: () => true },
   scopes: ['openid', 'offline_access'],
-  ttl: { AccessToken: 300, AuthorizationCode: 60, Interaction: 300, RefreshToken: 900, Session: 900, Grant: 900 },
+  // Synthetic candidate usability: keep consent checks separate from login lifetime.
+  ttl: { AccessToken: 1800, AuthorizationCode: 60, Interaction: 600, RefreshToken: 3600, Session: 3600, Grant: 3600 },
   features: {
     devInteractions: { enabled: false },
     registration: { enabled: false },
@@ -62,7 +63,7 @@ const provider = new Provider(ISSUER, {
       async defaultResource() { throw new errors.InvalidTarget('explicit resource required'); },
       async getResourceServerInfo(_ctx, indicator, client) {
         if (indicator !== RESOURCE || client.clientId !== CLIENT) throw new errors.InvalidTarget();
-        return { scope: 'learner:read', audience: RESOURCE, accessTokenTTL: 300, accessTokenFormat: 'opaque' };
+        return { scope: 'learner:read', audience: RESOURCE, accessTokenTTL: 1800, accessTokenFormat: 'opaque' };
       },
       async useGrantedResource() { return false; },
     },
@@ -186,7 +187,7 @@ async function interaction(req, res, url, match) {
     grant.addResourceScope(indicator, scopes.join(' '));
   }
   const grantId = await grant.save();
-  const ttl=Math.min(900,native.exp-Math.floor(Date.now()/1000));
+  const ttl=Math.min(3600,native.exp-Math.floor(Date.now()/1000));
   if(ttl<60)throw new Error('NATIVE_SESSION_TOO_SHORT');
   await nativeStore.upsert(grantId,{...native,grantId},ttl);
   await provider.interactionFinished(req, res, {consent:{grantId}}, {mergeWithLastSubmission:true});
