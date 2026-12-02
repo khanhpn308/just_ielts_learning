@@ -213,20 +213,8 @@ async function verify(token){
 }
 const preflight=createNativePreflight({verify,getNative,owner:SUBJECT,client:CLIENT,resource:RESOURCE});
 const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABLE_DSE_PREFLIGHT==='1'
- ?createPilotSave({origin:ISSUER,key:storageKey,tickets:new Adapter('DseTicket'),
-   proposals:new Adapter('DseProposal'),locks:new Adapter('DseCapture'),verify,preflight,getNative,
-   run:runWorker,html,json,form,escapeHtml,authenticate:async password=>{
-    if(Date.now()<blockedUntil)return false;
-    try{
-     const session=await auth.login(password);
-     await auth.logout(session.token);
-     failures=0;
-     return true;
-    }catch{
-     if(++failures>=5){blockedUntil=Date.now()+60000;failures=0;}
-     return false;
-    }
-   }})
+ ?createPilotSave({tickets:new Adapter('DseTicket'),proposals:new Adapter('DseProposal'),
+   locks:new Adapter('DseCapture'),verify,preflight,getNative,run:runWorker})
  :null;
 const mcp=createReadMcp({origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,read:async(grant,name)=>{
  const native=await getNative(grant.grantId);
@@ -237,7 +225,7 @@ const server=http.createServer({maxHeaderSize:16384,requestTimeout:30000,headers
  try{
   if(req.url==='/'||req.url==='/healthz'){
    if(req.method!=='GET')return json(res,405,{error:'method_not_allowed'});
-   return json(res,200,{status:'ok',component:'ielts-cloud-runtime',mcp_ready:true,learner_read:true,learner_write:false,pilot:true});
+   return json(res,200,{status:'ok',component:'ielts-cloud-runtime',mcp_ready:true,learner_read:true,learner_write:!!pilotSave,pilot:true});
   }
   if(req.headers.host!==ISSUER_HOST||req.headers['x-forwarded-proto']!=='https')return json(res,400,{error:'https_origin_required'});
   for(const name of Object.keys(req.headers))if(name==='forwarded'||name.startsWith('x-forwarded-'))delete req.headers[name];
@@ -247,8 +235,6 @@ const server=http.createServer({maxHeaderSize:16384,requestTimeout:30000,headers
   headers(res);res.setHeader('Strict-Transport-Security','max-age=300');
   const url=new URL(req.url,ISSUER);if(url.origin!==ISSUER)return json(res,400,{error:'origin_denied'});
   if(url.pathname==='/mcp'||url.pathname.startsWith('/.well-known/oauth-protected-resource'))return await mcp(req,res);
-  const save=/^\/pilot-save\/([a-f0-9]{64})$/.exec(url.pathname);
-  if(save&&pilotSave&&!url.search)return await pilotSave.page(req,res,save[1]);
   const match=/^\/interaction\/([A-Za-z0-9_-]+)(?:\/(login|consent))?$/.exec(url.pathname);
   if(match)return await interaction(req,res,url,match);
   if(url.pathname==='/auth'){
