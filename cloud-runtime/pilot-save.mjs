@@ -43,7 +43,7 @@ export function createPilotSave({tickets,proposals,locks,verify,preflight,getNat
   if(name!=='confirm_pilot_save'||! /^[a-f0-9]{48}$/.test(args.review_id||''))throw Error('PILOT_CONFIRMATION_INVALID');
   // A completed retry returns the original receipt without capturing another event.
   if(stored){
-   if(stored.reviewId!==args.review_id||stored.grantId!==grant.grantId)return result(await run(n,'status',stored.document));
+   if(stored.reviewId!==args.review_id||stored.ownerGrant!==grant.grantId)return result(await run(n,'status',stored.document));
    const status=result(await run(n,'status',stored.document));
    if(status.status==='SAVE_VERIFIED')return status;
    if(!matches(stored,n))return pending;
@@ -62,7 +62,7 @@ export function createPilotSave({tickets,proposals,locks,verify,preflight,getNat
    stage='archive';
    const fresh=await current(grant,bearer);
    if(!matches(ticket,fresh))return pending;
-   await proposals.upsert(slot,{reviewId:args.review_id,grantId:grant.grantId,session:n.session,exp:n.exp,binding:binding(n),document:prepared.document},30*86400);
+   await proposals.upsert(slot,{reviewId:args.review_id,ownerGrant:grant.grantId,session:n.session,exp:n.exp,binding:binding(n),document:prepared.document},30*86400);
    stage='execute';
    return result(await run(fresh,'confirmed_finish',prepared.document));
   }catch{console.warn('DSE_CHAT_SAVE_FAILED_'+stage.toUpperCase());return pending;}
