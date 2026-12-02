@@ -52,12 +52,12 @@ test('MCP read rejects unauthenticated calls, writes, injected owner and revoked
   }finally{await new Promise(resolve=>server.close(resolve));}
 });
 
-test('candidate exposes review and status with no model confirmation or manifest input',async()=>{
+test('candidate exposes preview and confirmed write with only review identifier input',async()=>{
   const auth={owner,client,grantId,resource};
   const observed=[];
   const server=http.createServer(createReadMcp({origin,issuer:origin,
     verify:async token=>token===bearer?auth:null,read:async()=>assert.fail('read was not requested'),
-    pilotSave:async(...args)=>{observed.push(args);return {status:'PRIVATE_REVIEW_REQUIRED'};}
+    pilotSave:async(...args)=>{observed.push(args);return {status:'CONFIRM_SAVE_REQUIRED'};}
   }));
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   try{
@@ -65,12 +65,19 @@ test('candidate exposes review and status with no model confirmation or manifest
       method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},
       body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})})).json();
     assert.deepEqual((await call('tools/list',{})).result.tools.map(x=>x.name),
-      ['get_my_profile','get_progress_summary','open_pilot_save','get_pilot_save_status']);
+      ['get_my_profile','get_progress_summary','open_pilot_save','confirm_pilot_save','get_pilot_save_status']);
     assert.equal((await call('tools/call',{name:'open_pilot_save',arguments:{approved:true}})).error.code,-32602);
     assert.equal((await call('tools/call',{name:'confirm_save'})).error.code,-32602);
     assert.equal((await call('tools/call',{name:'open_pilot_save'},'foreign_token_12345678')).result.isError,true);
     assert.deepEqual((await call('tools/call',{name:'open_pilot_save'})).result.structuredContent,
-      {status:'PRIVATE_REVIEW_REQUIRED'});
-    assert.deepEqual(observed,[[auth,bearer,'open_pilot_save']]);
+      {status:'CONFIRM_SAVE_REQUIRED'});
+    assert.deepEqual(observed,[[auth,bearer,'open_pilot_save',{}]]);
+    const listing=(await call('tools/list',{})).result.tools;
+    assert.equal(listing.find(x=>x.name==='open_pilot_save').annotations.readOnlyHint,true);
+    assert.equal(listing.find(x=>x.name==='confirm_pilot_save').annotations.readOnlyHint,false);
+    assert.equal((await call('tools/call',{name:'confirm_pilot_save',arguments:{approved:true}})).error.code,-32602);
+    const id='a'.repeat(48);
+    assert.equal((await call('tools/call',{name:'confirm_pilot_save',arguments:{review_id:id}})).result.structuredContent.status,'CONFIRM_SAVE_REQUIRED');
+    assert.deepEqual(observed[1],[auth,bearer,'confirm_pilot_save',{review_id:id}]);
   }finally{await new Promise(resolve=>server.close(resolve));}
 });
