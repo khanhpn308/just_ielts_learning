@@ -1,0 +1,18 @@
+# GitHub request contract
+
+Create an issue titled `IELTS learning request` in the verified private installation, as the owner. Use one JSON object as the issue body. Omit Markdown fences. Use keys `operation`, `payload`, `approved_digest`. All payloads include `installation_id` from the pinned manifest or the protected installation setting. Generate stable UUIDs once. Never include credentials, full chat logs or unnecessary answers.
+
+| Operation | Additional payload fields |
+| --- | --- |
+| `start` | session_id, base_revision, purpose |
+| `save` | session_id, base_revision, lock_generation, save_id, observations, checkpoint |
+| `close_empty` | session_id, base_revision, lock_generation, save_id |
+| `due` | as_of, topic, include_early, override_defer, limit, cursor, commit |
+| `sync_preview` | None |
+| `sync` | upstream_commit, content_head |
+
+Use null for an unspecified topic, commit or cursor in a due request. Use the returned commit and cursor when continuing. A due query leaves the state branch unchanged.
+
+Compute SHA-256 of the exact payload encoded as UTF-8 with recursively sorted object keys, no spaces between JSON separators and Unicode preserved. Use a deterministic tool. If unavailable, keep the save pending in chat. For a save or empty close obtain explicit learner acceptance of the frozen payload before opening the issue. A payload edit requires fresh acceptance. Use an empty close only when the learner confirms that the session contains zero work.
+
+Read back the worker's issue comment and use its publication commit to verify the receipt and checkpoint on `learning-state`. The receipt path is `progress/receipts/<first two characters of save_id>/<save_id>.json`. Verify through an owner-scoped repo read even when issue publication or comments return an uncertain result. On a repeat request preserve the save and observation IDs and exactly approved payload. Diagnose stale revisions before requesting a new authorization.

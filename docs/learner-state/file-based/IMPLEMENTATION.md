@@ -29,3 +29,9 @@ The 17-test local suite passed, including A01 and A02, exact distinct counts acr
 The 21-test local suite passed. Index tests cover bounded splits, exact ID retrieval, compound filters, later-page priority, pinned continuation, corrupted pages and deterministic rebuild output. The current by-priority reader scans all eligible compact pages. Its latency at the proposed design workload remains to be measured.
 
 `python3 -m file_learning.context_audit` measured local file reads for all 11 representative requests. Estimated control context ranged from 2,079 to 2,650 tokens, excluding Project installation instructions and privately scoped reads. The Reading route used an estimated 1,714 learning-content tokens. The default vocabulary topic used 5,372. These estimates divide file character counts by four and round each file up. Project connector counts, bytes and tokens are unavailable. The historical F00 route is not a comparable baseline.
+
+## F05
+
+The candidate GitHub worker accepts owner-attributed issue-open events in an independently owned private repository. It checks installation and payload binding, uses expected-HEAD publication, and reads back the receipt and checkpoint. A separate content branch keeps synchronized data away from the executable default branch. The installation tool renders a GitHub Actions schedule at 00:15 in the configured IANA timezone. Worker logs contain status and counts. Private issue bodies and result comments have separate GitHub retention.
+
+The first integrated save replays the full committed ledger on the runner. Content-addressed pages limit published changes, but working-set and compute bounds for large histories remain open. Maintenance uses the decay index to find the next eligible items and avoids replay on no-op runs. It still replays the ledger when publishing a decay batch.
