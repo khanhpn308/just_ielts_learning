@@ -318,10 +318,10 @@ class Deterministic(unittest.TestCase):
 
         for message in ("Học từ vựng", "Học collocation"):
             result = self.turn(message, due)
-            self.assertEqual(result["status"], "RECAP_ONLY_TRACE_MAY_REVEAL_TARGETS")
-            self.assertEqual(result["next_action"], "PRIVATE_RECALL_REQUIRED")
-            self.assertNotIn("banks", result)
-        self.assertEqual(self.calls, [("get_due_reviews", {"limit": 10})] * 2)
+            self.assertEqual(result["status"], "TEACHING_READY")
+            self.assertEqual(result["daily_review_status"], "NOT_REQUESTED")
+            self.assertTrue(result["banks"])
+        self.assertEqual(self.calls, [])
 
         def empty(operation, args):
             data = backend_document(operation, args)
@@ -333,7 +333,7 @@ class Deterministic(unittest.TestCase):
         for message, bank in (("Học từ vựng", "vocabulary"), ("Học collocation", "collocations")):
             result = self.turn(message, empty)
             self.assertEqual(result["status"], "TEACHING_READY")
-            self.assertEqual(result["daily_review_status"], "EMPTY")
+            self.assertEqual(result["daily_review_status"], "NOT_REQUESTED")
             self.assertEqual(result["item_history_status"], "UNKNOWN")
             self.assertTrue(result["banks"][bank])
             field = self.corpus.load(f"indexes/{bank}_index.json")["library"]["record_id_field"]
@@ -345,7 +345,7 @@ class Deterministic(unittest.TestCase):
                                         encoding="utf-8").splitlines()))
 
         offline = self.turn("Học từ vựng")
-        self.assertEqual(offline["daily_review_status"], "UNAVAILABLE")
+        self.assertEqual(offline["daily_review_status"], "NOT_REQUESTED")
         self.assertEqual(offline["item_history_status"], "UNKNOWN")
         self.assertEqual(offline["status"], "TEACHING_READY")
 
@@ -354,6 +354,17 @@ class Deterministic(unittest.TestCase):
 
         self.assertEqual(self.turn("Học chủ đề Environment", forbidden)["topic_id"],
                          "environment_and_climate")
+        self.assertEqual(self.turn("Hôm nay học gì?", forbidden)["status"], "EVIDENCE_READY")
+        self.assertEqual(self.turn("Hôm nay nên học gì?", forbidden)["status"], "EVIDENCE_READY")
+        self.assertEqual(self.turn("What next?", forbidden)["status"], "TEACHING_READY")
+        self.assertEqual(self.turn("", forbidden, context=Context(default=Intent("VIEW_PROGRESS")))["status"],
+                         "TEACHING_READY")
+        active = Context(active_task=Intent("LEARN_TOPIC", {"topic_id": "environment_and_climate"}))
+        self.assertEqual(self.turn("Tiếp tục học", forbidden, context=active)["status"],
+                         "CURRENT_ACTIVITY_AVAILABLE")
+        before = len(self.calls)
+        self.assertEqual(self.turn("Hôm nay ôn gì?", due)["pages"][0].query.operation, "get_due_reviews")
+        self.assertEqual(self.calls[before:], [("get_due_reviews", {"limit": 10})])
         due_only = self.turn("Ôn tập từ vựng", empty)
         self.assertNotIn("banks", due_only)
         self.assertEqual(due_only["pages"][0].data["records"], [])

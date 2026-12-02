@@ -253,7 +253,9 @@
         "làm tiếp",
         "resume",
         "pick up where",
-        "continue my"
+        "continue my",
+        "tiếp tục phiên học đã lưu",
+        "khôi phục tiến độ đã lưu"
       ],
       "operations": [
         "get_my_sessions",
@@ -381,7 +383,8 @@
         "hôm nay học gì",
         "hôm nay tôi nên học gì",
         "xem lịch học trong tuần",
-        "what should i study today"
+        "what should i study today",
+        "hôm nay nên học gì"
       ],
       "learner_state_access": "NONE"
     },
