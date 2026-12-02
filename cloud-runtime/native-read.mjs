@@ -1,4 +1,5 @@
 // Native synthetic owner authentication and narrow P05 retrieval.
+import {validContextArgs,validContextResult} from './learning-context.mjs';
 const ORIGIN='https://lltwknjrtxqmsosmjuwv.supabase.co';
 export const OWNER='6855d7d4-12b0-49db-a09c-f3f6b35a2d3d';
 const EMAIL='pilot-learner@example.com', VERSION='selective-retrieval-v1';
@@ -55,7 +56,16 @@ export function nativeReader(key){
   if(name==='get_progress_summary'&&(result.filters?.from!==from||result.filters?.to!==to||result.filters?.grain!=='day'||!result.meta?.current_state||result.has_more))throw new Error('NATIVE_SUMMARY_REJECTED');
   return {source:'supabase_p05',pilot:true,...result};
  }
- return {login,logout,read,verify,refresh};
+ async function readContext(session,args){
+  if(!validContextArgs(args))throw new Error('NATIVE_CONTEXT_SCOPE_DENIED');
+  const before=await verify(session.token);
+  if(before.session!==session.session||before.exp!==session.exp)throw new Error('NATIVE_SESSION_CHANGED');
+  const result=await call('/rest/v1/rpc/get_learning_context_v1','POST',{request:args},session.token,'ielts_p05_api');
+  const after=await verify(session.token);
+  if(after.session!==session.session||after.exp!==session.exp||!validContextResult(result,args))throw new Error('NATIVE_CONTEXT_RESULT_REJECTED');
+  return result;
+ }
+ return {login,logout,read,readContext,verify,refresh};
 }
 
 // Refresh only expired native JWTs; never substitute a different session for a pending save.

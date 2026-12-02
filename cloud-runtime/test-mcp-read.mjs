@@ -103,3 +103,28 @@ test('recovery tools are candidate-only and owner-bound; reject injected identit
   assert.equal(calls,5);
  }finally{await new Promise(resolve=>server.close(resolve));}
 });
+
+test('scoped context is opt-in, authorized, validated, one read and revocation-safe',async()=>{
+ const auth={owner,client,grantId,resource};let calls=0,active=true,revoke=false;
+ const result={version:'learning-context-v1',operation:'get_learning_context',source:'supabase_p05',
+ intent:'review_due',status:'OK',revision:20,timezone:'Asia/Ho_Chi_Minh',write_performed:false,
+ logical_learner_reads:1,internal_p05_calls:2,sections:{due_reviews:{status:'OK',revision:20,records:[]}},limitations:[],unavailable_sections:[]};
+ const server=http.createServer(createReadMcp({origin,issuer:origin,verify:async t=>active&&t===bearer?auth:null,
+ read:async()=>assert.fail('legacy read'),contextRead:async(a,args)=>{assert.equal(a,auth);calls++;
+ assert.deepEqual(args,{intent:'review_due',scope:{include_errors:false}});if(revoke)active=false;return result;}}));
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ try{
+ const rpc=async(method,params,token=bearer)=>(await fetch('http://127.0.0.1:'+server.address().port+'/mcp',{method:'POST',
+ headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({jsonrpc:'2.0',id:1,method,params})})).json();
+ const call=(args,token=bearer)=>rpc('tools/call',{name:'get_learning_context',arguments:args},token);
+ assert.ok((await rpc('tools/list',{})).result.tools.some(t=>t.name==='get_learning_context'&&t.annotations.readOnlyHint));
+ for(const args of [{},{intent:'learn'},{intent:'profile',scope:{owner:'x'}},{intent:'review_due',scope:null},{intent:'review_due',scope:{include_errors:'false'}},{intent:'profile',owner:'x'}])
+ assert.equal((await call(args)).error.code,-32602);
+ const args={intent:'review_due',scope:{include_errors:false}};
+ assert.equal((await call(args,'foreign_token_12345678')).result.isError,true);assert.equal(calls,0);
+ assert.deepEqual((await call(args)).result.structuredContent,result);assert.equal(calls,1);
+ result.sections.due_reviews.revision=19;assert.equal((await call(args)).result.isError,true);
+ result.sections.due_reviews.revision=20;revoke=true;assert.equal((await call(args)).result.isError,true);
+ assert.equal(calls,3);
+ }finally{await new Promise(resolve=>server.close(resolve));}
+});

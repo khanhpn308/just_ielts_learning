@@ -3,6 +3,7 @@
 import {readFileSync} from 'node:fs';
 import {studyTools,studyUri,validStudyArgs} from './study-save.mjs';
 import {recoveryOperations} from './recovery-read.mjs';
+import {contextSchema,validContextArgs,validContextResult} from './learning-context.mjs';
 const versions = ['2025-03-26','2025-06-18','2025-11-25'];
 const scope = 'learner:read';
 const operations = Object.freeze({
@@ -41,14 +42,15 @@ const saveOperations = Object.freeze({
   confirm_pilot_save:'Save the exact previewed item only after the learner explicitly confirms in chat.',
   get_pilot_save_status:'Check authoritative receipt status for the synthetic pilot save.'
 });
-export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,studySave}) {
+export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,studySave,contextRead}) {
   origin=originOf(origin); issuer=originOf(issuer);
   if(typeof verify!=='function'||typeof read!=='function')throw new Error('CLOUD_AUTHORIZED_READER_REQUIRED');
   const base=pilotSave?tools.concat(Object.entries(saveOperations).map(([name,description])=>({
     ...tools[0],name,description,inputSchema:name==='confirm_pilot_save'?{type:'object',properties:{review_id:{type:'string',pattern:'^[a-f0-9]{48}$'}},required:['review_id'],additionalProperties:false}:tools[0].inputSchema,annotations:{...tools[0].annotations,readOnlyHint:name!=='confirm_pilot_save'}
   }))):tools;
   const readTools=recoveryRead?base.concat(Object.entries(recoveryOperations).map(([name,description])=>({...tools[0],name,description}))):base;
-  const available=studySave?readTools.concat(studyTools):readTools;
+  const withContext=contextRead?readTools.concat({...tools[0],name:'get_learning_context',description:'Read one scoped personal learning snapshot only for an explicitly requested progress, due review, history, error or saved resume intent. Do not call for ordinary lessons or static schedule.',inputSchema:contextSchema}):readTools;
+  const available=studySave?withContext.concat(studyTools):withContext;
   const resource=origin+'/mcp';
   const metaPath='/.well-known/oauth-protected-resource/mcp';
   const challenge='Bearer resource_metadata="'+origin+metaPath+'", scope="'+scope+'"';
@@ -85,8 +87,9 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,
     const isStudy=!!studySave&&studyTools.some(t=>t.name===name);
     const isPilotSave=pilotSave&&Object.hasOwn(saveOperations,name);
     const isRecovery=!!recoveryRead&&Object.hasOwn(recoveryOperations,name);
-    if((!Object.hasOwn(operations,name)&&!isPilotSave&&!isRecovery&&!isStudy)||!args||typeof args!=='object'||Array.isArray(args))return fail(-32602,'Unknown tool or invalid arguments');
-    if(isStudy?!validStudyArgs(name,args):name==='confirm_pilot_save'?(Object.keys(args).length!==1||typeof args.review_id!=='string'||! /^[a-f0-9]{48}$/.test(args.review_id)):Object.keys(args).length!==0)return fail(-32602,'Unknown tool or invalid arguments');
+    const isContext=!!contextRead&&name==='get_learning_context';
+    if((!Object.hasOwn(operations,name)&&!isPilotSave&&!isRecovery&&!isStudy&&!isContext)||!args||typeof args!=='object'||Array.isArray(args))return fail(-32602,'Unknown tool or invalid arguments');
+    if(isContext?!validContextArgs(args):isStudy?!validStudyArgs(name,args):name==='confirm_pilot_save'?(Object.keys(args).length!==1||typeof args.review_id!=='string'||! /^[a-f0-9]{48}$/.test(args.review_id)):Object.keys(args).length!==0)return fail(-32602,'Unknown tool or invalid arguments');
     // Discovery is static and public; tool execution always verifies OAuth.
     const authError=()=>reply({isError:true,content:[{type:'text',text:'Sign in again to read the pilot learner data.'}],_meta:{'mcp/www_authenticate':[challenge+', error="invalid_token", error_description="Authorize the IELTS pilot to read progress"']}});
     const match=/^Bearer ([A-Za-z0-9_-]{16,512})$/.exec(req.headers.authorization||'');
@@ -95,9 +98,13 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,
     try {auth=await verify(match[1]);}catch{return send(res,503,{error:'authorization_unavailable'},{Connection:'close'});}
     if(!auth||auth.resource!==resource){console.log('CLOUD_MCP_CALL_AUTH_DENIED');return authError();}
     try {
-      const result=isStudy?await studySave(auth,match[1],name,args):isPilotSave?await pilotSave(auth,match[1],name,args):isRecovery?await recoveryRead(auth,name):await read(auth,name);
+      const result=isContext?await contextRead(auth,args):isStudy?await studySave(auth,match[1],name,args):isPilotSave?await pilotSave(auth,match[1],name,args):isRecovery?await recoveryRead(auth,name):await read(auth,name);
       const current=await verify(match[1]);
       if(!current||['owner','client','grantId','resource'].some(k=>current[k]!==auth[k]))return authError();
+      if(isContext){
+        if(!validContextResult(result,args))throw Error('CLOUD_CONTEXT_RESULT_REJECTED');
+        return reply({content:[{type:'text',text:JSON.stringify(result)}],structuredContent:result});
+      }
       if(isStudy)return reply(result);
       if(isRecovery){
         if(result?.operation!==name||result?.source!=='supabase_p05'||result.write_performed!==false||!['OK','PARTIAL','UNAVAILABLE'].includes(result.status)||Buffer.byteLength(JSON.stringify(result))>131072)throw Error('CLOUD_RECOVERY_RESULT_REJECTED');

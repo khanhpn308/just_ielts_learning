@@ -219,7 +219,12 @@ const pilotSave=process.env.IELTS_ENABLE_DSE_SAVE==='1'&&process.env.IELTS_ENABL
    locks:new Adapter('DseCapture'),verify,preflight,getNative,run:runWorker})
  :null;
 const studySave=pilotSave&&process.env.IELTS_ENABLE_STUDY_SAVE==='1'?createStudySave({tickets:new Adapter('StudyTicket'),decisions:new Adapter('StudyDecision'),exercises:new Adapter('StudyExercise'),verify,getNative,run:runWorker}):null;
-const mcp=createReadMcp({studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
+const contextRead=process.env.IELTS_ENABLE_SCOPED_CONTEXT==='1'?async(grant,args)=>{
+ const native=await getNative(grant.grantId);
+ if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
+ return auth.readContext(native,args);
+}:undefined;
+const mcp=createReadMcp({contextRead,studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
  const state=await recoveryRead(native,name);

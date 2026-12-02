@@ -29,3 +29,6 @@ Status: S01 baseline audit performed; S02 router candidate quick CI passed (23 t
 3. Do not deploy until compatible DB migration and runtime qualified; verify active harness ref and genuine learning E2E. Revision 20 must remain unchanged until real learner-authorized save. No synthetic learner writes. No local DB engine available in this execution; use isolated CI lab for SQL tests.
 
 Target: INTENT_DRIVEN_FULL_LEARNING_E2E_PASS — NOT ACHIEVED.
+
+## S03 runtime candidate
+- Regression 46850394958 completed SUCCESS on 883cbe0. Added authenticated `get_learning_context` MCP transport, native one-RPC adapter, input and result scope validation, and synthetic HTTP coverage. Feature gate `IELTS_ENABLE_SCOPED_CONTEXT=1` defaults off; no hosted SQL activation or deploy. Existing tools unchanged. S05 remains pending.
