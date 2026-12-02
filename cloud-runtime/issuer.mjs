@@ -222,7 +222,21 @@ const studySave=pilotSave&&process.env.IELTS_ENABLE_STUDY_SAVE==='1'?createStudy
 const mcp=createReadMcp({studySave:studySave?.tool,origin:ISSUER,issuer:ISSUER,verify,pilotSave:pilotSave?.tool,recoveryRead:pilotSave?async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw Error('NATIVE_GRANT_DENIED');
- return recoveryRead(native,name);
+ const state=await recoveryRead(native,name);
+ if(name!=='resume_learning'||!studySave||state.status!=='OK'||!state.checkpoint?.session_id)return state;
+ try{
+  const result=await runWorker(native,'study_recovery',{});
+  if(result?.write_performed!==false||result.revision!==state.revision||
+      result.session_id!==state.checkpoint.session_id||
+      !['SAVE_VERIFIED','PENDING','EXPIRED','FAILED','UNCERTAIN','NO_REGISTERED_SAVE'].includes(result.save_state))
+   throw Error('CLOUD_RECOVERY_SNAPSHOT_MISMATCH');
+  return {...state,save_state:result.save_state,receipts:result.receipts,
+    latest_save:result.latest_save??null,recovery_code:result.code??null,
+    recovery_limitations:['REGISTERED_MANIFESTS_ONLY','UNREGISTERED_CONFIRMATIONS_NOT_DISCOVERABLE']};
+ }catch{
+  return {...state,status:'PARTIAL',save_state:'UNCERTAIN',
+    limitations:{...state.limitations,save_recovery:'VERIFY_BEFORE_RETRY'}};
+ }
 }:undefined,read:async(grant,name)=>{
  const native=await getNative(grant.grantId);
  if(!native||native.grantId!==grant.grantId)throw new Error('NATIVE_GRANT_DENIED');
