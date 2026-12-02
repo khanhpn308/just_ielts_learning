@@ -115,3 +115,13 @@ Learner studied and explicitly acknowledged ten vocabulary items and five colloc
 | 19 | 21f7252b-a97a-5d1d-9374-2bee33db8412 | b5104d32b8948e340939cdb70360196b7665058e7a6e47ba7b467badf3083739 |
 
 Remaining Phase B: engine_status PENDING despite fully saved and authenticated receipts; resume_learning save_state UNKNOWN and empty receipts because the adapter invokes Recovery.restore with no trusted receipt IDs. The persisted session checkpoint still points to the original pilot item; no lifecycle event was authorized. Investigate durable registered manifest discovery and verified recovery, with no automatic retries or scope widening. Full E2E not accepted.
+
+
+## Phase B — Registered receipt recovery candidate — 2026-12-02
+
+Status: REGISTERED_RECEIPT_RECOVERY_CI_PASS_HOSTED_ACCEPTANCE_PENDING. Phase A remains verified.
+
+- Root cause: P065 report() uses raw PENDING for fully committed manual observations; code OBSERVATIONS_VERIFIED and fully_saved true are independent of the raw status. Recovery.restore was called with no receipt IDs. The new hosted bridge discovers the most recent registered manifest from owner/installation/session-scoped P065 list, reads exact reference/digest, verifies completion and each matching P05 receipt at the same owner revision; raw engine status retained alongside derived completion. No authorize/execute/retry operation in recovery. P065 list/read may initialize existing coordination metadata (ON CONFLICT DO NOTHING); no learning event writes.
+- Files modified: cloud-runtime/study_save.py, native-preflight.py, issuer.mjs, test_study_save.py. Runtime candidate 84808a04b8998c0d196801841e831dd89d71f836. Regression covers verified read, hash mismatch, revision drift, pending without retry, raw status preservation. CI 46820619571 SUCCESS, exact SHA; deployment branch fast-forwarded without force. Candidate Render deployment dep-dc7r60lg1s2s73ft4m90 triggered; observed status update_in_progress. No SQL migration; separate live-read service untouched.
+- Scope: most recent registered manual manifest (bounded 20 manifests, 30 receipts). Unregistered preview/decline/interrupted confirmation discovery, full session lifecycle checkpoint and separate-conversation acceptance remain pending. Existing per-review status handles decline/expiry; no automatic retries. Do not label full receipt-aware recovery E2E PASS until these are qualified.
+- Next: verify exact deployment live, call get_study_save_status for existing review 9bbca0fa-0e84-417d-9131-b437288e73d3 and resume_learning; verify 15 matching receipts, revision 19, SAVE_VERIFIED; then independently repeat in fresh conversation. No new events needed.
