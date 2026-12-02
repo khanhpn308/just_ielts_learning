@@ -79,7 +79,7 @@ export function createReadMcp({origin,issuer,verify,read,pilotSave,recoveryRead,
     if(msg.method==='ping')return reply({});
     if(msg.method==='tools/list'){console.log('CLOUD_MCP_TOOLS_LIST');return reply({tools:available});}
     if(studySave&&msg.method==='resources/list')return reply({resources:[{uri:studyUri,name:'Study review',mimeType:'text/html+skybridge'}]});
-    if(studySave&&msg.method==='resources/read'&&[studyUri,'ui://widget/study-save-v1.html','ui://widget/study-save-v2.html'].includes(msg.params?.uri)){console.log('CLOUD_STUDY_WIDGET_RESOURCE '+(msg.params.uri===studyUri?'V3':'LEGACY'));return reply({contents:[{uri:msg.params.uri,mimeType:'text/html+skybridge',text:readFileSync(new URL('./study-save.html',import.meta.url),'utf8'),_meta:{'openai/widgetCSP':{connect_domains:[],resource_domains:[]}}}]});}
+    if(studySave&&msg.method==='resources/read'&&[studyUri,'ui://widget/study-save-v1.html','ui://widget/study-save-v2.html','ui://widget/study-save-v3.html'].includes(msg.params?.uri)){console.log('CLOUD_STUDY_WIDGET_RESOURCE '+(msg.params.uri===studyUri?'V4':'LEGACY'));return reply({contents:[{uri:msg.params.uri,mimeType:'text/html+skybridge',text:readFileSync(new URL('./study-save.html',import.meta.url),'utf8'),_meta:{'openai/widgetCSP':{connect_domains:[],resource_domains:[]}}}]});}
     if(msg.method!=='tools/call')return fail(-32601,'Method not found');
     const name=msg.params?.name, args=msg.params?.arguments??{};
     const isStudy=!!studySave&&studyTools.some(t=>t.name===name);

@@ -3,7 +3,7 @@ import {randomUUID,randomBytes,createHash,timingSafeEqual} from 'node:crypto';
 const hash=s=>createHash('sha256').update(s).digest('hex');
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
 const secret=/^[a-f0-9]{64}$/;
-export const studyUri='ui://widget/study-save-v3.html';
+export const studyUri='ui://widget/study-save-v4.html';
 const field={type:'string',pattern:uuid.source};
 const auth=[{type:'oauth2',scopes:['learner:read']}];
 const base={securitySchemes:auth,annotations:{readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:false},_meta:{securitySchemes:auth}};
@@ -34,11 +34,35 @@ export function createStudySave({tickets,decisions,exercises,verify,getNative,ru
   if(!n||n.grantId!==g.grantId||n.exp*1000<=clock())throw Error('STUDY_NATIVE_EXPIRED');
   return {token:n.token,session:n.session,exp:n.exp};
  }
+ // Recover the exact stored assessment draft after a widget remount.
+ // The old locator is atomically rotated; no new observation or approval.
+ async function recoverExercise(g,bearer,n,exerciseId=null){
+  if(typeof tickets.recoverAssessment!=='function')return null;
+  const id=randomUUID(),token=randomBytes(32).toString('hex');
+  const result=await tickets.recoverAssessment(g.grantId,id,old=>{
+   if(old.owner!==g.owner||old.grantId!==g.grantId||old.sessionBinding!==hash(n.session)||old.consumed)return null;
+   const d=old.draft,records=d?.records;
+   if(!Array.isArray(records)||records.length!==1)return null;
+   const rec=records[0],e=rec.event,o=rec.observation;
+   if(e?.event_type!=='ITEM_ASSESSED'||e.source?.item_id!=='VOC-AUTH-EDU-001'||o?.activity_ref!=='EX-AUTH-VOC-EDU-01:3'||(exerciseId&&o.exercise_id!==exerciseId))return null;
+   if(clock()>=old.expiresAt)return {expired:true};
+   const revision=d.manifest?.initial_owner_revision,p=e.payload;
+   if(!Number.isSafeInteger(revision)||e.expected_revision!==revision||!['recalled','assisted','failed'].includes(p?.outcome))return null;
+   const items=[{item_id:e.source.item_id,expression:'cram',kind:'assessment',event_type:'ITEM_ASSESSED',outcome:p.outcome,assistance:p.assistance,submitted_answer:p.outcome==='failed'?'không nhớ':'cram'}];
+   return {ticket:{...old,secretHash:hash(token)},output:{status:'CONFIRM_SAVE_REQUIRED',review_id:id,items,revision,expected_final_revision:revision+1,expires_at:new Date(old.expiresAt).toISOString(),message:'Existing assessment recovered. Confirm exact result; nothing has been saved.'}};
+  });
+  if(!result)return null;
+  if(result.expired)return pending('EXERCISE_REVIEW_EXPIRED');
+  const fresh=await current(g,bearer);
+  if(fresh.session!==n.session)return pending('REOPEN_PREVIEW');
+  return wrap(result.output,{confirmation_token:token,'openai/outputTemplate':studyUri});
+ }
  async function tool(g,bearer,name,a){
   if(!validStudyArgs(name,a))return pending('STUDY_ARGUMENTS_INVALID');
   const n=await current(g,bearer);
   if(name==='open_study_exercise'){
    if(!exercises)return pending('EXERCISE_UNAVAILABLE');
+   const recovered=await recoverExercise(g,bearer,n);if(recovered)return recovered;
    const result=await run(n,'exercise_open',{});
    if(result?.status!=='EXERCISE_READY'||typeof result.prompt!=='string'||!Number.isSafeInteger(result.revision))return pending(result?.code||'EXERCISE_UNAVAILABLE');
    const fresh=await current(g,bearer);
@@ -52,7 +76,7 @@ export function createStudySave({tickets,decisions,exercises,verify,getNative,ru
    const ticket=await exercises.find(a.exercise_id);
    if(!ticket||ticket.grantId!==g.grantId||ticket.owner!==g.owner||ticket.sessionBinding!==hash(n.session)||clock()>=ticket.expiresAt)return pending('EXERCISE_EXPIRED_OR_SCOPE_CHANGED');
    if(!timingSafeEqual(Buffer.from(hash(a.exercise_token),'hex'),Buffer.from(ticket.secretHash,'hex')))return pending('EXERCISE_TOKEN_INVALID');
-   try{await exercises.consume(a.exercise_id);}catch{return pending('EXERCISE_ALREADY_SUBMITTED');}
+   try{await exercises.consume(a.exercise_id);}catch{return await recoverExercise(g,bearer,n,a.exercise_id)??pending('EXERCISE_ALREADY_SUBMITTED');}
    const id=randomUUID(),token=randomBytes(32).toString('hex');
    const result=await run(n,'exercise_preview',{exercise_id:a.exercise_id,review_id:id,revision:ticket.revision,response:a.response,mode:a.mode});
    if(result?.status!=='REVIEW_REQUIRED'||!result.draft||!Array.isArray(result.items)||result.items.length!==1){

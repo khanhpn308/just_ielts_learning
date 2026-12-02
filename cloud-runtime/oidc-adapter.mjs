@@ -71,6 +71,20 @@ export function createPersistentAdapter({key,dsn,request}){
     async find(id){return this.lookup('find','id',id);}
     async findByUid(uid){return this.lookup('find_uid','uid',uid);}
     async findByUserCode(code){return this.lookup('find_code','code',code);}
+    // Private scope-limited recovery; raw locator and plaintext never leave the adapter.
+    async recoverAssessment(grantId,newId,transform){
+      if(this.name!=='StudyTicket')throw Error('OIDC_MODEL_INVALID');
+      const grant=hash('grant',grantId);
+      const row=await run({op:'find_study_review',model:this.name,id:grant});
+      if(!row)return null;
+      const old=open(this.name,row);
+      if(old.grantId!==grantId||old.consumed)return null;
+      const next=transform(old);
+      if(!next||next.expired)return next;
+      const id=hash('id:'+this.name,newId),sealed=seal(this.name,id,next.ticket);
+      await run({op:'rotate_study_review',model:this.name,id:row.id,grant,new_id:id,old_sealed:row.sealed,sealed});
+      return {output:next.output};
+    }
     async consume(id){await run({op:'consume',model:this.name,id:hash('id:'+this.name,id)});}
     async destroy(id){await run({op:'destroy',model:this.name,id:hash('id:'+this.name,id)});}
     async revokeByGrantId(id){await run({op:'revoke',model:this.name,id:hash('grant',id)});}

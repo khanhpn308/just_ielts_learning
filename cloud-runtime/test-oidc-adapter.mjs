@@ -58,3 +58,11 @@ test('renewal denies session substitution, missing legacy credential and storage
  record={grantId:'g',session:'same',exp:99};assert.equal(await correct('g'),null);
  record=null;assert.equal(await correct('g'),null);
 });
+
+test('assessment recovery rotates locator with exact ciphertext CAS, retains draft',async()=>{
+ const rows=new Map(),calls=[];
+ const A=createPersistentAdapter({key,request:async d=>{calls.push(d.op);if(d.op==='upsert'){rows.set(d.id,{id:d.id,sealed:d.sealed,grant:d.grant,consumed:null});return null;}if(d.op==='find_study_review')return [...rows.values()].find(r=>r.grant===d.id)??null;if(d.op==='rotate_study_review'){const r=rows.get(d.id);assert.equal(r.grant,d.grant);assert.equal(r.sealed,d.old_sealed);rows.delete(d.id);rows.set(d.new_id,{...r,id:d.new_id,sealed:d.sealed});return null;}if(d.op==='find')return rows.get(d.id)??null;throw Error('unexpected');}});
+ const a=new A('StudyTicket');await a.upsert('old',{grantId:'g',draft:{exact:true},secretHash:'old'},600);
+ const res=await a.recoverAssessment('g','new',old=>({ticket:{...old,secretHash:'new'},output:{status:'CONFIRM_SAVE_REQUIRED'}}));
+ assert.equal(res.output.status,'CONFIRM_SAVE_REQUIRED');assert.equal(await a.find('old'),undefined);assert.deepEqual((await a.find('new')).draft,{exact:true});assert.equal((await a.find('new')).secretHash,'new');assert.deepEqual(calls.slice(0,3),['upsert','find_study_review','rotate_study_review']);
+});

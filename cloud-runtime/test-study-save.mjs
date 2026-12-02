@@ -28,3 +28,14 @@ test('private exercise is single-use and never exposes capability or accepts mod
  assert.deepEqual(calls,['exercise_open','exercise_preview']);
  assert.deepEqual(studyTools.find(t=>t.name==='submit_study_exercise')._meta.ui.visibility,['app']);
 });
+
+test('recover exact unconsumed assessment without rerunning grading or save',async()=>{
+ const grant={owner:'owner',grantId:'grant',resource:'resource',client:'client'};
+ const {createHash}=await import('node:crypto');const digest=s=>createHash('sha256').update(s).digest('hex');
+ const old={grantId:'grant',owner:'owner',sessionBinding:digest('session'),expiresAt:Date.now()+600000,secretHash:'old',
+ draft:{manifest:{initial_owner_revision:19},records:[{event:{event_type:'ITEM_ASSESSED',source:{item_id:'VOC-AUTH-EDU-001'},expected_revision:19,payload:{outcome:'recalled',assistance:'none'}},observation:{activity_ref:'EX-AUTH-VOC-EDU-01:3',exercise_id:'old'}}]}};
+ const tickets=new Store(),calls=[];tickets.recoverAssessment=async(g,id,fn)=>{assert.equal(g,'grant');const v=fn(old);await tickets.upsert(id,v.ticket);return {output:v.output};};
+ const {tool}=createStudySave({tickets,decisions:new Store(),exercises:new Store(),verify:async()=>grant,getNative:async()=>({grantId:'grant',session:'session',token:'native',exp:Date.now()/1000+600}),run:async(n,op,p)=>{calls.push(op);assert.equal(op,'study_confirm');assert.deepEqual(p,old.draft);return {status:'SAVE_VERIFIED',revision:20,receipts:[{}]};}});
+ const q=await tool(grant,'bearer','open_study_exercise',{});assert.equal(q.structuredContent.status,'CONFIRM_SAVE_REQUIRED');assert.equal(q.structuredContent.revision,19);assert.equal(q.structuredContent.items[0].outcome,'recalled');assert.deepEqual(calls,[]);
+ assert.equal((await tool(grant,'bearer','confirm_study_save',{review_id:q.structuredContent.review_id,confirmation_token:q._meta.confirmation_token,decision:'approve'})).structuredContent.status,'SAVE_VERIFIED');assert.deepEqual(calls,['study_confirm']);
+});

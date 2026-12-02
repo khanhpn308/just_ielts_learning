@@ -38,6 +38,31 @@ def execute(cur, doc):
         cur.execute(f"DELETE FROM {TABLE} WHERE grant_hash=%s", (grant,))
         return None
     ident = digest(doc["id"])
+    if op == "find_study_review":
+        if model != "StudyTicket":
+            raise ValueError("invalid recovery model")
+        cur.execute(f"""SELECT id_hash,sealed,consumed_at FROM {TABLE} a
+            WHERE model=%s AND grant_hash=%s AND consumed_at IS NULL
+              AND expires_at>clock_timestamp()
+              AND NOT EXISTS (SELECT 1 FROM {REVOKED} r WHERE r.grant_hash=a.grant_hash AND r.expires_at>clock_timestamp())
+            ORDER BY expires_at DESC,id_hash LIMIT 1""", (model,ident))
+        row=cur.fetchone()
+        return dict(zip(("id","sealed","consumed"),row)) if row else None
+    if op == "rotate_study_review":
+        if model != "StudyTicket":
+            raise ValueError("invalid recovery model")
+        grant,new_id=digest(doc["grant"]),digest(doc["new_id"])
+        old_sealed,sealed=doc["old_sealed"],doc["sealed"]
+        if not all(isinstance(v,str) and 1<=len(v)<=262144 for v in (old_sealed,sealed)):
+            raise ValueError("invalid ciphertext")
+        cur.execute(f"""UPDATE {TABLE} a SET id_hash=%s,sealed=%s
+            WHERE model=%s AND id_hash=%s AND grant_hash=%s AND sealed=%s
+              AND consumed_at IS NULL AND expires_at>clock_timestamp()
+              AND NOT EXISTS (SELECT 1 FROM {REVOKED} r WHERE r.grant_hash=a.grant_hash AND r.expires_at>clock_timestamp())
+            RETURNING id_hash""",(new_id,sealed,model,ident,grant,old_sealed))
+        if not cur.fetchone():
+            raise ValueError("review already changed")
+        return None
     if op == "upsert":
         ttl, sealed = doc["ttl"], doc["sealed"]
         if type(ttl) is not int or not 1 <= ttl <= MAX_TTL:
