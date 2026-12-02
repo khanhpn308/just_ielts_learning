@@ -1,7 +1,7 @@
 import unittest
 from copy import deepcopy
 
-from file_learning.github_worker import retry_request
+from file_learning.github_worker import branch_request, retry_conflict, retry_request
 from file_learning.records import canonical, digest
 from file_learning.test_storage import request
 from file_learning.transport import latency_report, prior_terminal, transport_status
@@ -66,3 +66,57 @@ class TransportTests(unittest.TestCase):
         self.assertIn("issue_comment:", template)
         self.assertIn("cancel-in-progress: false", template)
         self.assertIn("contains(github.event.comment.body", template)
+
+    def test_branch_gate_full_envelope_and_owner(self):
+        from types import SimpleNamespace
+        request = self.request
+        sha = "f" * 40
+        ref = f"refs/heads/ielts-request/12/{digest(request)}/1"
+        issue = self.event["issue"] | {"number": 12}
+        store = SimpleNamespace(metadata={"owner": self.owner, "default_branch": "main"},
+                                repository="owner/private",
+                                ref=lambda _: {"object": {"sha": sha}},
+                                api_json=lambda _: issue)
+        event = {"created": True, "deleted": False, "sender": self.owner, "ref": ref, "after": sha}
+        self.assertEqual(branch_request(store, event, "owner", ref, sha), (12, request))
+        for edited in (event | {"created": False}, event | {"deleted": True},
+                       event | {"sender": self.owner | {"id": 999}}):
+            with self.assertRaisesRegex(ValueError, "OWNER_BRANCH_REQUIRED"):
+                branch_request(store, edited, "owner", ref, sha)
+        bad = f"refs/heads/ielts-request/12/{'a'*64}/1"
+        with self.assertRaisesRegex(ValueError, "REQUEST_BINDING_CONFLICT"):
+            branch_request(store, event | {"ref": bad}, "owner", bad, sha)
+        store.ref = lambda _: {"object": {"sha": "e"*40}}
+        with self.assertRaisesRegex(ValueError, "TRUSTED_WORKFLOW_REF_REQUIRED"):
+            branch_request(store, event, "owner", ref, sha)
+
+    def test_same_save_concurrent_cas_and_lost_response(self):
+        from file_learning.test_storage import INSTALLATION, OPENED, NOW, PersistenceTests
+        case = PersistenceTests()
+        case.setUp()
+        store = case.store
+        from file_learning.storage import process, record, ACTIVE, MANIFEST
+        process(store, case.start, INSTALLATION, OPENED)
+        outcomes = []
+        store.before_publish = lambda: outcomes.append(process(store, case.save, INSTALLATION, NOW))
+        result = retry_conflict(lambda: process(store, case.save, INSTALLATION, NOW))
+        self.assertEqual(outcomes, [result])
+        self.assertEqual(process(store, case.save, INSTALLATION, NOW), result)
+        self.assertEqual(len(store.snapshots), 3)
+        self.assertEqual(record(store, store.head(), MANIFEST)["sequence"], 2)
+        self.assertEqual(record(store, store.head(), ACTIVE), {"session": None})
+
+    def test_changed_binding_in_running_marker_fails_closed(self):
+        bot = {"user": {"id": 41898282, "login": "github-actions[bot]", "type": "Bot"},
+               "performed_via_github_app": {"slug": "github-actions"}}
+        marker = bot | {"body": canonical({"status": "RUNNING", "request_digest": "a"*64}).decode()}
+        with self.assertRaisesRegex(ValueError, "REQUEST_BINDING_CONFLICT"):
+            prior_terminal([marker], self.request)
+
+    def test_branch_and_issue_share_concurrency(self):
+        from file_learning.routing import ROOT
+        template = (ROOT / "file_learning/installation.yml").read_text()
+        self.assertIn("branches: ['ielts-request/**']", template)
+        self.assertIn("needs.branch_gate.outputs.issue_number", template)
+        self.assertEqual(template.count("group: ielts-request-"), 2)
+        self.assertIn("branch_gate.result == 'success'", template)

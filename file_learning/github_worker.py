@@ -13,7 +13,7 @@ from urllib.parse import quote
 
 from file_learning.records import SaveShapeError, canonical, digest, parse_object, validate_path
 from file_learning.storage import MAX_ISSUE, authorize, maintain, process, require
-from file_learning.transport import prior_terminal, retry_digest, transport_status
+from file_learning.transport import BRANCH_REQUEST, RECOVERABLE, prior_terminal, retry_digest, transport_status
 from file_learning.sync import sync
 
 REQUEST_TITLE = "IELTS learning request"
@@ -188,6 +188,24 @@ class GitHub:
                              data={"body": canonical(result).decode()})
 
 
+def branch_request(store, event, actor, ref, sha):
+    """Only a freshly created owner request branch at the current trusted runtime."""
+    owner = store.metadata["owner"]
+    match = BRANCH_REQUEST.fullmatch(ref)
+    require(match is not None and event.get("created") is True and event.get("deleted") is False
+            and event.get("ref") == ref and SHA.fullmatch(sha)
+            and event.get("after") == sha and owner["login"] == actor == event["sender"]["login"]
+            and owner["id"] == event["sender"]["id"], "OWNER_BRANCH_REQUIRED")
+    require(store.ref(store.metadata["default_branch"])["object"]["sha"] == sha,
+            "TRUSTED_WORKFLOW_REF_REQUIRED")
+    number = int(match[1])
+    issue = store.api_json(f"repos/{store.repository}/issues/{number}")
+    require(issue["number"] == number and "pull_request" not in issue, "OWNER_ISSUE_REQUIRED")
+    request = issue_request({"issue": issue, "action": "opened", "sender": owner}, actor, owner)
+    require(digest(request) == match[2], "REQUEST_BINDING_CONFLICT")
+    return number, request
+
+
 def retry_request(event, actor, owner):
     issue, comment = event["issue"], event["comment"]
     require(event["action"] == "created" and issue["title"] == REQUEST_TITLE
@@ -239,25 +257,34 @@ def main():
     try:
         store = GitHub(os.environ["GITHUB_REPOSITORY"], int(os.environ["GITHUB_REPOSITORY_ID"]))
         require(store.metadata["owner"]["type"] == "User", "INDEPENDENT_OWNER_REQUIRED")
-        require(os.environ["GITHUB_REF"] == f'refs/heads/{store.metadata["default_branch"]}',
-                "TRUSTED_WORKFLOW_REF_REQUIRED")
+        name = os.environ["GITHUB_EVENT_NAME"]
+        if name != "push":
+            require(os.environ["GITHUB_REF"] == f'refs/heads/{store.metadata["default_branch"]}',
+                    "TRUSTED_WORKFLOW_REF_REQUIRED")
         event = parse_object(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes(), max_bytes=512 * 1024)
         require(event["repository"]["id"] == store.metadata["id"] and event["repository"]["private"] is True,
                 "PRIVATE_INSTALLATION_REQUIRED")
         installation_id = os.environ["IELTS_FILE_INSTALLATION_ID"]
         now = datetime.now(UTC)
-        name = os.environ["GITHUB_EVENT_NAME"]
-        if name in ("issues", "issue_comment"):
-            parser = issue_request if name == "issues" else retry_request
-            request = parser(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
-            issue_number = int(event["issue"]["number"])
-            authorize(request, installation_id)
-            cached = prior_terminal(store.issue_comments(issue_number), request)
+        if name in ("issues", "issue_comment", "push"):
+            if name == "push":
+                number, request = branch_request(store, event, os.environ["GITHUB_ACTOR"],
+                                                 os.environ["GITHUB_REF"], os.environ["GITHUB_SHA"])
+            else:
+                parser = issue_request if name == "issues" else retry_request
+                request = parser(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
+                number = int(event["issue"]["number"])
+            operation, _ = authorize(request, installation_id)
+            cached = prior_terminal(store.issue_comments(number), request)
             if cached is not None:
                 print(canonical({"transport_status": "TERMINAL_REPLAY_SKIPPED",
-                                 "issue_number": issue_number,
+                                 "issue_number": number,
                                  "status": cached["status"]}).decode())
                 return 0
+            # No retry of a synchronization write with uncertain publication.
+            # A save uses its original immutable receipt identity instead.
+            require(name == "issues" or operation in RECOVERABLE, "RECOVERY_OPERATION_DENIED")
+            issue_number = number
             store.post_result(issue_number, {"status": "RUNNING",
                 "request_digest": digest(request), "run_id": os.environ.get("GITHUB_RUN_ID"),
                 "issue_number": issue_number})

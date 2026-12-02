@@ -8,6 +8,8 @@ from file_learning.records import digest, parse_object
 
 RETRY = re.compile(r"[a-f0-9]{64}")
 BOT_ID = 41898282
+BRANCH_REQUEST = re.compile(r"refs/heads/ielts-request/([1-9][0-9]{0,9})/([a-f0-9]{64})/([1-9][0-9]{0,5})")
+RECOVERABLE = frozenset({"start", "save", "close_empty", "errors", "due", "report", "sync_preview"})
 SUCCESS = frozenset({"SAVED", "CLOSED_EMPTY", "LOCKED", "RESUME_ACTIVE",
                      "READ_ONLY", "UP_TO_DATE", "PREVIEW", "SYNCED"})
 
@@ -22,6 +24,7 @@ def is_worker(comment):
 def prior_terminal(comments, request):
     """Return terminal result only for the same request; legacy results block replay."""
     binding = digest(request)
+    terminal = None
     for comment in reversed(comments):
         if not is_worker(comment):
             continue
@@ -29,14 +32,12 @@ def prior_terminal(comments, request):
             result = parse_object(comment["body"].encode(), max_bytes=1_000_000)
         except (ValueError, TypeError, KeyError):
             continue
-        if result.get("status") not in SUCCESS | {"NOT_SAVED"}:
-            continue
-        if result.get("request_digest") == binding:
-            return result
-        if "request_digest" not in result:
-            return {"status": "LEGACY_TERMINAL", "code": "EXISTING_TERMINAL_RESULT"}
-        raise ValueError("REQUEST_BINDING_CONFLICT")
-    return None
+        if "request_digest" in result and result["request_digest"] != binding:
+            raise ValueError("REQUEST_BINDING_CONFLICT")
+        if result.get("status") in SUCCESS | {"NOT_SAVED"} and terminal is None:
+            terminal = (result if "request_digest" in result else
+                        {"status": "LEGACY_TERMINAL", "code": "EXISTING_TERMINAL_RESULT"})
+    return terminal
 
 
 def retry_digest(body):

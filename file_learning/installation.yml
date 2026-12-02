@@ -4,6 +4,8 @@ on:
     types: [opened]
   issue_comment:
     types: [created]
+  push:
+    branches: ['ielts-request/**']
 __SCHEDULE__
 permissions: {}
 jobs:
@@ -38,6 +40,44 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           IELTS_FILE_INSTALLATION_ID: ${{ vars.IELTS_FILE_INSTALLATION_ID }}
+  branch_gate:
+    if: >-
+      github.event_name == 'push' &&
+      github.repository_id == '__REPOSITORY_ID__' &&
+      github.event.repository.private &&
+      github.actor == github.event.repository.owner.login &&
+      github.event.created && !github.event.deleted
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      issue_number: ${{ steps.verify.outputs.issue_number }}
+    steps:
+      - id: verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^ielts-request/([1-9][0-9]{0,9})/([a-f0-9]{64})/([1-9][0-9]{0,5})$ ]]
+          issue="${BASH_REMATCH[1]}"
+          default="$(gh api "repos/$GITHUB_REPOSITORY" --jq .default_branch)"
+          head="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$default" --jq .object.sha)"
+          [[ "$head" == "$GITHUB_SHA" ]]
+          printf 'issue_number=%s\n' "$issue" >> "$GITHUB_OUTPUT"
+  branch_request:
+    needs: branch_gate
+    if: needs.branch_gate.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    concurrency:
+      group: ielts-request-${{ github.repository_id }}-${{ needs.branch_gate.outputs.issue_number }}
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: write
+    steps: *worker_steps
   maintenance:
     if: >-
       github.event_name == 'schedule' &&
