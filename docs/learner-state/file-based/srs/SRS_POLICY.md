@@ -1,0 +1,154 @@
+# SRS File-Based — owner-frozen business requirements
+Policy ID: file-learning-policy-v1. Freeze date: 2026-12-02. Authority: owner answers to BR-001–147 in requirements elicitation, including final BR-147 approval. Scope: candidate private repository persistence only; does not change active database policy or authorize production cutover.
+This register is normative. Later clarifications override earlier ambiguous choices (BR-012,023,123,137,141,147). Implementation interpretations are labeled in companion documents; no invented learner evidence. Any change to these decisions requires a versioned owner-approved amendment.
+
+- **BR-001** — Schedule eight knowledge categories: vocabulary, collocations, paraphrases, phrasal verbs, idioms, grammar patterns, word families and personal errors.
+- **BR-002** — Separate lexical state by meaning and part of speech.
+- **BR-003** — Collocation has independent ID; activate only on targeted learning or assessment.
+- **BR-004** — Word-family members have independent IDs and a common family ID.
+- **BR-005** — Same knowledge identity across sources/topics; separate distinct senses.
+- **BR-006** — Targeted new vocabulary introduction activates SRS at L0 even without exercise.
+- **BR-007** — Supplementary collocations/paraphrases are linked but unscheduled until targeted or assessed.
+- **BR-008** — Reading/Listening incidental words activate only when actually learned with explanation.
+- **BR-009** — Reencounter without assessment records exposure, never changes SRS.
+- **BR-010** — Previously known self-declared item excluded from SRS unless learner wants review.
+- **BR-011** — Valid grammar/collocation error automatically activates error review.
+- **BR-012** — End-of-session short summary form; save only after learner accepts. Overrides automatic-save answer.
+- **BR-013** — Correct multiple choice is assisted (L1 evidence).
+- **BR-014** — Independent meaning recall is L2 evidence.
+- **BR-015** — Independent Vietnamese-to-English recall is L2 evidence.
+- **BR-016** — Independent accurate novel-context production is L3 evidence.
+- **BR-017** — Immediate corrected-answer repetition is guided practice; no Level/Stage increase.
+- **BR-018** — Spelling errors judged against task objective; meaning recall may pass with separate spelling error.
+- **BR-019** — Independent correct use in Writing/Speaking may be productive.
+- **BR-020** — Skipping because answer is unknown is failed; BR-023 narrows unanswered case.
+- **BR-021** — Self-claimed recall requires short approximately five-question verification test; no self-certification.
+- **BR-022** — Assess target separately from unrelated grammar error; no productive credit if target use invalid.
+- **BR-023** — Interrupted/unanswered is not_assessed; intentional skip because unknown is failed.
+- **BR-024** — Self-verification test threshold at least 4/5 correct.
+- **BR-025** — Flexible test scope; evidence per item.
+- **BR-026** — Direct L0 to L3 allowed with valid productive evidence.
+- **BR-027** — Valid failure resets lexical Level to 0.
+- **BR-028** — Lower-demand assisted evidence does not lower previously demonstrated L3; require deeper verification.
+- **BR-029** — Separate grammar and error evaluation systems, not lexical L0–3.
+- **BR-030** — Stable L3 may become Mastered with longer periodic checks.
+- **BR-031** — Ordinary lexical intervals 1,2,3,7,16,30 days.
+- **BR-032** — Introduction or first successful assessment stage 0, tomorrow.
+- **BR-033** — Independent valid on-time/late success advances one stage.
+- **BR-034** — Independent early success also advances one stage and reschedules.
+- **BR-035** — Assisted: keep stage, due no later than tomorrow.
+- **BR-036** — Valid failure resets stage 0, tomorrow.
+- **BR-037** — At most one stage increase per local day; failure can still reset.
+- **BR-038** — Enter Mastered after L3 at stage 5 plus two additional independent productive checks on different due dates.
+- **BR-039** — Mastered intervals 60,90,180; cap at 180 days.
+- **BR-040** — Mastered valid failure exits, L0/stage0/tomorrow.
+- **BR-041** — Overdue knowledge automatically loses Level under decay policy.
+- **BR-042** — L3 multiple choice preserves Level and Stage; no extension; independent verification required.
+- **BR-043** — Decay one Level per overdue interval.
+- **BR-044** — Decay reduces Level and Stage.
+- **BR-045** — Every actual decay Level decrement counts as a policy lapse.
+- **BR-046** — Independent productive after decay restores L3; normal stage rules.
+- **BR-047** — Assisted first assessment of day bars stage advance that day, but valid independent evidence may raise Level.
+- **BR-048** — Two additional Mastered-entry productive checks consecutive on distinct due dates; assisted or failed interrupts.
+- **BR-049** — Mastered recalled only: retain Mastered, no interval extension, require productive check.
+- **BR-050** — Mastered decay uses current 60/90/180 interval; original due retained, verification flagged.
+- **BR-051** — Freeze decay interval at due-cycle start, not recomputed after stage loss.
+- **BR-052** — When Level reaches zero, reset stage zero.
+- **BR-053** — Daily scheduled program updates repository state automatically.
+- **BR-054** — Separate assessment_lapse and decay_lapse; total includes both.
+- **BR-055** — First Mastered decay exits Mastered, returns ordinary stage5 and decrements Level.
+- **BR-056** — Decay preserves original due date until actual assessment.
+- **BR-057** — L2/L3 multiple-choice success preserves Level/Stage, due no later than tomorrow, verify independently.
+- **BR-058** — Mastered recalled does not extend; recalled breaks Mastered-entry productive streak.
+- **BR-059** — Grammar G0–G4: unassessed, understanding, application, independent use, stable use.
+- **BR-060** — New taught grammar activates G0 and review.
+- **BR-061** — Guided successful rule application with evidence yields G2, not independent.
+- **BR-062** — Independent grammar use in Writing/Speaking yields G3.
+- **BR-063** — G4 needs three independent correct uses across three different sessions.
+- **BR-064** — New valid error: original, correction, explanation, review tomorrow.
+- **BR-065** — Immediate correct repair -> Corrected, not Resolved.
+- **BR-066** — Resolved requires two independent correct novel-context uses on different days.
+- **BR-067** — Recurrence after resolution reopens existing group, increments recurrence_count and schedules review.
+- **BR-068** — Group same underlying errors; preserve each occurrence.
+- **BR-069** — Grammar intervals 1,3,7,14,30,60 days.
+- **BR-070** — Error intervals 1,3,7,14,30 days; periodic checks after Resolved.
+- **BR-071** — Grammar decays; overdue errors only gain priority/verification, never invented recurrence.
+- **BR-072** — G1 requires correct independent explanation or recognition.
+- **BR-073** — Actual failure of G3/G4 reduces one G-level, stage0, tomorrow.
+- **BR-074** — Grammar decay loses one G-level and stage per frozen cycle interval; G0 resets stage0.
+- **BR-075** — Simple multiple choice at G4 preserves G4, no extension, require application.
+- **BR-076** — G4 three independent successful distinct sessions consecutive without intervening failure.
+- **BR-077** — Grammar long-term intervals 90,180; cap 180.
+- **BR-078** — Corrected first independent success -> Practising.
+- **BR-079** — Resolved two correct independent days consecutive; recurrence resets streak.
+- **BR-080** — Resolved periodic intervals 30,60,90,180; cap 180.
+- **BR-081** — Overdue Resolved stays Resolved, verify and prioritize.
+- **BR-082** — One evidence may link Error Group and Grammar ID; update both if qualified, no duplicate evidence.
+- **BR-083** — Priority P1 recurrent/unresolved error, P2 forgotten, P3 verification, P4 overdue, P5 due today, P6 long-term Mastered/Resolved, P7 early.
+- **BR-084** — Within priority rank by overdue-days / current interval.
+- **BR-085** — Use evidence-backed IELTS relevance/frequency/usefulness.
+- **BR-086** — Repeated lapse/recurrence increases priority and changes exercise method.
+- **BR-087** — Requested topic takes precedence; report overdue count outside topic.
+- **BR-088** — Mix lexical, grammar and error review flexibly.
+- **BR-089** — Combine word and related collocation exercises only with independent per-item evidence.
+- **BR-090** — Avoid answer leakage by reordering or different context.
+- **BR-091** — Split backlog into sessions; no automatic due postponement.
+- **BR-092** — Explicit defer_until separate from original due; no fabricated failed.
+- **BR-093** — Deterministic tie-break by due date then ID.
+- **BR-094** — Requested early review allowed with normal early-review policy.
+- **BR-095** — Daily new vocabulary quantity adaptive, no fixed quota.
+- **BR-096** — New collocation quantity adaptive, no fixed quota.
+- **BR-097** — No pedagogical cap on number of review items per round/session; technical pagination allowed.
+- **BR-098** — Recommend reduced new learning when backlog high; learner decides.
+- **BR-099** — Follow curriculum; retrieve detailed SRS only for review/personalization; mandatory initial overview BR-123 supersedes earlier no-initial-read wording.
+- **BR-100** — Low recent independent recall: recommend reducing new learning and focusing weaknesses.
+- **BR-101** — After due work, learner chooses new study or early review.
+- **BR-102** — Short 10–15 min sessions prioritize high-value work.
+- **BR-103** — Repeated forgetting: change exercise form/context, contrast and diagnose.
+- **BR-104** — Record unmet goal without carrying new-item quota forward.
+- **BR-105** — Session workload adjustable; do not alter default without request.
+- **BR-106** — Theory-only permitted; authorized introductions saved without fabricated assessment.
+- **BR-107** — Retain full learning/assessment/error/transition/decay history; no automatic deletion.
+- **BR-108** — Save actual original answer, correction, explanation and evidence, not whole chat.
+- **BR-109** — Count unique knowledge IDs; distinguish introduced, assessed, mastered.
+- **BR-110** — Retain all valid assessments; distinguish raw attempts from unique reviewed IDs/day.
+- **BR-111** — Independent recall rate=(recalled+productive)/valid SRS assessments including assisted/failed; exclude guided/not_assessed.
+- **BR-112** — Separate assessment lapse, decay lapse, combined total and unique affected IDs.
+- **BR-113** — Day/week/month/year/all-time/custom analytics.
+- **BR-114** — Weakness analysis by skill, topic, type, error, lapse and recurrence.
+- **BR-115** — Only reliably measured or learner-supplied study duration.
+- **BR-116** — Separate four-skill practice scores, estimates and actual official exam scores with provenance.
+- **BR-117** — IELTS 7.5 progress by skill evidence; no vocabulary-count band inference.
+- **BR-118** — Trends in learning rate, recall, recurrence, backlog and skill practice.
+- **BR-119** — Concise overview; drill down by skill/topic/time.
+- **BR-120** — Correction event with evidence/reason; retain original, replay affected projections.
+- **BR-121** — Each learner independently owns repository; BR-137 specifies private independent copy instead of public fork.
+- **BR-122** — JSON/JSONL machine records, Markdown human reports; no dual authoritative representation.
+- **BR-123** — Mandatory one logical personal overview read at actual session start.
+- **BR-124** — One summary form and confirmed atomic session commit.
+- **BR-125** — Learner may remove items or request corrections before approval.
+- **BR-126** — Failed save remains pending/NOT_SAVED; retry without duplicates.
+- **BR-127** — Cross-chat resume only from verified saved checkpoint; no claim of unsaved recovery.
+- **BR-128** — One active learning session per installation.
+- **BR-129** — Daily maintenance at 00:15 learner local time; catch up missed runs.
+- **BR-130** — One-time approval of maintenance policy, no daily user confirmation.
+- **BR-131** — Index corruption blocks affected operation; rebuild from canonical history.
+- **BR-132** — Stable Knowledge ID if semantic identity unchanged, preserve source versions.
+- **BR-133** — Version policy; retain old history; explicit approval before migration.
+- **BR-134** — Export, backup and portable transfer.
+- **BR-135** — Explicit scoped deletion including current records/indexes/analytics/Git history where feasible.
+- **BR-136** — On GitHub outage continue nonpersistent study with available material, report unavailable state/unsaved.
+- **BR-137** — Independent private copy contains both learning materials and progress, with upstream synchronization.
+- **BR-138** — Initial read manifest/profile/active session/checkpoint/overview only; detail on demand.
+- **BR-139** — Automatic metadata-only session lock at start; no learning outcome write before approval.
+- **BR-140** — Do not open new tracked session until old session saved.
+- **BR-141** — If maintenance has not applied decay, fresh valid assessment takes precedence; do not retroactively add skipped decay for superseded cycle.
+- **BR-142** — Stop decay when Level 0 reached; no further decay lapse until assessment.
+- **BR-143** — Grammar G1/G2 failure also drops one G-level, minimum G0, stage0/tomorrow.
+- **BR-144** — Grammar/error use common schedule mechanics with own intervals: initial tomorrow, at most one advance/day, independent evidence, assisted no advance, failure reset.
+- **BR-145** — 4/5 verification gate does not credit wrong or untested item; per-item evidence required.
+- **BR-146** — Ranking P1–P7, normalized overdue, lapse/recurrence, IELTS importance, due, ID; only unresolved error/forgetting priority boosts.
+- **BR-147** — Check and synchronize upstream ONLY upon learner request; no scheduled upstream check or sync.
+
+## Reading order
+[SRS_ALGORITHM](SRS_ALGORITHM.md), [SRS_DATA_CONTRACT](SRS_DATA_CONTRACT.md), [SRS_INDEX_SPEC](SRS_INDEX_SPEC.md), [SRS_RETRIEVAL_RULES](SRS_RETRIEVAL_RULES.md), [SRS_UPDATE_RULES](SRS_UPDATE_RULES.md), [SRS_VALIDATION](SRS_VALIDATION.md), [SRS_TEST_CASES](SRS_TEST_CASES.json), [analytics](../SRS_ANALYTICS.md), [upstream sync](../UPSTREAM_SYNC.md).

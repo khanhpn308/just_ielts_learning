@@ -1,0 +1,424 @@
+{
+  "policy_version": "file-learning-policy-v1",
+  "status": "design_vectors_not_executed",
+  "cases": [
+    {
+      "id": "L01",
+      "br": "BR-006,032",
+      "input": {
+        "event": "targeted_introduction",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "level": 0,
+        "stage": 0,
+        "due": "2026-12-03"
+      }
+    },
+    {
+      "id": "L02",
+      "br": "BR-007",
+      "input": {
+        "event": "supplemental_collocation"
+      },
+      "expected": {
+        "scheduled": false
+      }
+    },
+    {
+      "id": "L03",
+      "br": "BR-026,032",
+      "input": {
+        "event": "first_productive",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "level": 3,
+        "stage": 0,
+        "due": "2026-12-03"
+      }
+    },
+    {
+      "id": "L04",
+      "br": "BR-034",
+      "input": {
+        "level": 2,
+        "stage": 3,
+        "due": "2026-12-09",
+        "date": "2026-12-04",
+        "event": "recalled",
+        "first": false
+      },
+      "expected": {
+        "level": 2,
+        "stage": 4,
+        "due": "2026-12-20"
+      }
+    },
+    {
+      "id": "L05",
+      "br": "BR-027,036",
+      "input": {
+        "level": 3,
+        "stage": 5,
+        "event": "failed",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "level": 0,
+        "stage": 0,
+        "due": "2026-12-03",
+        "assessment_lapse_delta": 1
+      }
+    },
+    {
+      "id": "L06",
+      "br": "BR-042,057",
+      "input": {
+        "level": 3,
+        "stage": 4,
+        "due": "2026-12-18",
+        "event": "assisted",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "level": 3,
+        "stage": 4,
+        "due": "2026-12-03",
+        "verification": true
+      }
+    },
+    {
+      "id": "L07",
+      "br": "BR-047",
+      "input": {
+        "first_outcome_today": "assisted",
+        "level": 1,
+        "stage": 2,
+        "event": "productive"
+      },
+      "expected": {
+        "level": 3,
+        "stage": 2,
+        "advance": false
+      }
+    },
+    {
+      "id": "L08",
+      "br": "BR-038,048",
+      "input": {
+        "level": 3,
+        "stage": 5,
+        "entry_streak": 1,
+        "event": "productive",
+        "timing": "due",
+        "different_day": true,
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "mastered_phase": 1,
+        "due": "2027-01-31"
+      }
+    },
+    {
+      "id": "L09",
+      "br": "BR-049",
+      "input": {
+        "level": 3,
+        "mastered_phase": 2,
+        "event": "recalled"
+      },
+      "expected": {
+        "mastered_phase": 2,
+        "extend": false,
+        "verification": true
+      }
+    },
+    {
+      "id": "L10",
+      "br": "BR-040",
+      "input": {
+        "level": 3,
+        "mastered_phase": 3,
+        "event": "failed",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "level": 0,
+        "stage": 0,
+        "mastered_phase": null,
+        "due": "2026-12-03"
+      }
+    },
+    {
+      "id": "D01",
+      "br": "BR-043,044,051",
+      "input": {
+        "level": 3,
+        "stage": 5,
+        "anchor": "2026-01-01",
+        "interval": 30,
+        "as_of": "2026-03-02",
+        "applied": 0
+      },
+      "expected": {
+        "level": 1,
+        "stage": 3,
+        "decay_lapse_delta": 2,
+        "due": "2026-01-01"
+      }
+    },
+    {
+      "id": "D02",
+      "br": "BR-052,142",
+      "input": {
+        "level": 3,
+        "stage": 5,
+        "anchor": "2026-01-01",
+        "interval": 30,
+        "as_of": "2026-12-02",
+        "applied": 0
+      },
+      "expected": {
+        "level": 0,
+        "stage": 0,
+        "decay_lapse_delta": 3
+      }
+    },
+    {
+      "id": "D03",
+      "br": "BR-054,055",
+      "input": {
+        "level": 3,
+        "mastered_phase": 1,
+        "interval": 60,
+        "overdue_days": 60,
+        "applied": 0
+      },
+      "expected": {
+        "level": 2,
+        "stage": 5,
+        "mastered_phase": null,
+        "decay_lapse_delta": 1,
+        "assessment_lapse_delta": 0
+      }
+    },
+    {
+      "id": "D04",
+      "br": "BR-141",
+      "input": {
+        "pending_decay": 2,
+        "committed_decay": 0,
+        "event": "productive",
+        "level": 3,
+        "stage": 4
+      },
+      "expected": {
+        "decay_lapse_delta": 0,
+        "level": 3,
+        "stage": 5
+      }
+    },
+    {
+      "id": "D05",
+      "br": "BR-126,142",
+      "input": {
+        "cycle_id": "synthetic",
+        "ordinal": 1,
+        "already_committed": true
+      },
+      "expected": {
+        "new_decay_events": 0
+      }
+    },
+    {
+      "id": "G01",
+      "br": "BR-063,076",
+      "input": {
+        "g_level": 3,
+        "successful_sessions": [
+          "s1",
+          "s2"
+        ],
+        "event": "independent_correct",
+        "session": "s3"
+      },
+      "expected": {
+        "g_level": 4
+      }
+    },
+    {
+      "id": "G02",
+      "br": "BR-143",
+      "input": {
+        "g_level": 2,
+        "stage": 3,
+        "event": "failed",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "g_level": 1,
+        "stage": 0,
+        "due": "2026-12-03"
+      }
+    },
+    {
+      "id": "E01",
+      "br": "BR-065",
+      "input": {
+        "status": "detected",
+        "event": "guided_repair"
+      },
+      "expected": {
+        "status": "corrected"
+      }
+    },
+    {
+      "id": "E02",
+      "br": "BR-066,078,079",
+      "input": {
+        "status": "practising",
+        "success_days": [
+          "2026-12-01"
+        ],
+        "event": "independent_correct",
+        "date": "2026-12-02"
+      },
+      "expected": {
+        "status": "resolved",
+        "resolved_phase": 1,
+        "due": "2027-01-01"
+      }
+    },
+    {
+      "id": "E03",
+      "br": "BR-067",
+      "input": {
+        "status": "resolved",
+        "event": "actual_recurrence"
+      },
+      "expected": {
+        "status": "reopened",
+        "recurrence_delta": 1,
+        "stage": 0
+      }
+    },
+    {
+      "id": "E04",
+      "br": "BR-081",
+      "input": {
+        "status": "resolved",
+        "overdue_days": 90
+      },
+      "expected": {
+        "status": "resolved",
+        "recurrence_delta": 0,
+        "verification": true
+      }
+    },
+    {
+      "id": "V01",
+      "br": "BR-023",
+      "input": {
+        "event": "interrupted_unanswered"
+      },
+      "expected": {
+        "assessment": false,
+        "lapse_delta": 0
+      }
+    },
+    {
+      "id": "V02",
+      "br": "BR-024,145",
+      "input": {
+        "correct": 4,
+        "total": 5,
+        "target_results": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "test_gate": true,
+        "credit_wrong": false
+      }
+    },
+    {
+      "id": "A01",
+      "br": "BR-111",
+      "input": {
+        "recalled": 2,
+        "productive": 2,
+        "assisted": 1,
+        "failed": 1,
+        "guided": 2,
+        "not_assessed": 3
+      },
+      "expected": {
+        "numerator": 4,
+        "denominator": 6
+      }
+    },
+    {
+      "id": "A02",
+      "br": "BR-111",
+      "input": {
+        "valid_assessments": 0
+      },
+      "expected": {
+        "independent_recall_rate": null
+      }
+    },
+    {
+      "id": "S01",
+      "br": "BR-128,140",
+      "input": {
+        "active_session": "s1",
+        "requested_session": "s2"
+      },
+      "expected": {
+        "allow_new": false
+      }
+    },
+    {
+      "id": "S02",
+      "br": "BR-124,126",
+      "input": {
+        "approved": false,
+        "event": "save"
+      },
+      "expected": {
+        "learning_commit": false
+      }
+    },
+    {
+      "id": "S03",
+      "br": "BR-147",
+      "input": {
+        "event": "scheduled_daily_maintenance"
+      },
+      "expected": {
+        "upstream_check": false,
+        "upstream_sync": false
+      }
+    },
+    {
+      "id": "S04",
+      "br": "BR-137,147",
+      "input": {
+        "event": "explicit_sync",
+        "upstream_paths": [
+          "learning-materials/new.md",
+          "progress/state/x.jsonl"
+        ]
+      },
+      "expected": {
+        "reject_protected_path": true,
+        "preserve_progress": true
+      }
+    }
+  ]
+}
