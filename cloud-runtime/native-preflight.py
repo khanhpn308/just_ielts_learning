@@ -90,6 +90,11 @@ def main():
             result = preflight(auth, ingress, save, qualify_boundaries=True)
         elif operation == "display":
             result = {"expression": catalog.expression, "meaning_vi": catalog.introduction["meaning_vi"]}
+        elif operation == "study_recovery":
+            from study_save import recover_study
+            if payload != {}:
+                raise Denied("CLOUD_STUDY_RECOVERY_SCOPE_DENIED")
+            result = recover_study(auth, make_transport(auth, ingress, save))
         elif operation in {"study_preview", "study_confirm", "study_status"}:
             from study_catalog import StudyCatalog
             from study_save import study_save
