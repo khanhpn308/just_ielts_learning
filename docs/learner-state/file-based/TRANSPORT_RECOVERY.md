@@ -49,3 +49,15 @@ Nearest-rank p50/p95, n=4: trigger 6/619 s; run-to-result 17/22 s; total 26/636 
 - R04: runtime rules and status functions implemented; actual Project handling of markers needs verification. Unknown is not a failed save.
 - R06: baseline measured; post-change Project performance and production-scale distribution remain unmeasured.
 - F07/F08 and final qualification remain open. No production cutover or migration authorized.
+
+
+## Follow-up: owner-bound recovery branch and Project acceptance
+
+- R01: the actual Project command "Cập nhật học liệu" used SY-03 and returned UP_TO_DATE at runtime f9b6eb0 with no Issue creation. The user accepted the result.
+- Code commit 62b14ca8b0cf13ea8183adc19fcaf99b8103bff0; synthetic runtime 0dc6275e4621e56d798356e7d0d4244967efe875. Development CI 46931844804 and synthetic CI 46931972223: 42/42 tests.
+- Recovery branch is now executable in the synthetic candidate: fresh owner-created branch at current trusted default-branch commit, exact Issue number and full canonical request digest. Gate reads only; worker checks identity, payload/installation authorization and binding. Issue, comment and branch jobs share the same per-Issue concurrency group. Terminal results suppress replay; earlier mismatched bound markers fail closed. Existing CAS and save receipt verification prevent duplicate save effects. Sync writes are excluded from automatic recovery.
+- Concurrent-save regression deliberately interleaves two identical save attempts before CAS publication in a synthetic in-memory store; both receive the same receipt, sequence remains 2, and only one save commit is created. This is not proof of concurrent hosted writes.
+- Actual hosted read-only recovery: Issue 13 (errors query pinned to existing synthetic state), created 2026-12-02T17:09:50Z; branch run 46932073886 created 17:09:57Z and completed successfully. RUNNING comment 17:10:20Z; READ_ONLY/VERIFIED result 17:10:22Z, worker_elapsed_seconds 3.85. Branch gate and branch_request jobs succeeded; issue request job skipped within that push workflow. The branch recovered the request before any primary issues run was visible. This is an execution-path test, not merely a trigger probe.
+- Owner retry comment 7353006877 deliberately posted to Issue 13 at 17:10:34Z to exercise terminal replay suppression; no new learning request. At initial observation the retry/primary Issue workflow had not yet appeared. Treat these hosted replay tests as pending until their job logs confirm TERMINAL_REPLAY_SKIPPED.
+- The synthetic learning-state HEAD remains 5df304f474bfd787c1e5bd5a3f1e17d665fc40ab; learning-content remains dd063a444871fd3c67b253fbd9f543a77672e76e. No learner events, no production cutover. The actual branch trigger can still be delayed or canceled by the provider. One bounded same-envelope recovery is supported; never assume an absent comment means no publication.
+- Remaining: hosted retry/replay readback, isolated hosted write-race qualification, fresh Project recovery route qualification and remaining F07/F08 tests. No claim of fully qualified production persistence.
