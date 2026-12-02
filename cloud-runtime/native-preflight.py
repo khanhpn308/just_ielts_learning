@@ -90,6 +90,10 @@ def main():
             result = preflight(auth, ingress, save, qualify_boundaries=True)
         elif operation == "display":
             result = {"expression": catalog.expression, "meaning_vi": catalog.introduction["meaning_vi"]}
+        elif operation in {"study_preview", "study_confirm", "study_status"}:
+            from study_catalog import StudyCatalog
+            from study_save import study_save
+            result = study_save(operation, payload, auth, make_transport(auth, ingress, save), StudyCatalog("/app/cloud-catalog"))
         else:
             from continuation import continuation
             result = continuation(operation, payload, auth, make_transport(auth, ingress, save), catalog)

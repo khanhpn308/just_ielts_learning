@@ -821,7 +821,7 @@ BEGIN
      'evidence_digest',encode(sha256(convert_to(record_doc::text,'UTF8')),'hex'));
    IF capture THEN
      result:=ielts_p063_private.attest_v1(installation,owner_id,learning_session,auth_session,jwt_expiry,record_doc);
-     IF result->>'status' NOT IN ('VALIDATED','ALREADY_VALIDATED')
+     IF NOT coalesce(result->>'status' IN ('VALIDATED','ALREADY_VALIDATED'),false)
        OR result #>> '{attestation,observation_id}' IS DISTINCT FROM expected->>'id'
        OR result #>> '{attestation,event_id}' IS DISTINCT FROM e->>'event_id'
        OR result #>> '{attestation,event_digest}' IS DISTINCT FROM expected->>'event_digest'
@@ -901,9 +901,9 @@ CREATE FUNCTION ielts_r04_study.valid_approval(s jsonb,b jsonb,r bigint) RETURNS
    AND jsonb_array_length(b #> '{manifest,evidence}')=jsonb_array_length(b #> '{manifest,required_event_ids}')
    AND NOT EXISTS(SELECT FROM jsonb_array_elements(b #> '{manifest,batches,0,document,events}') WITH ORDINALITY a(e,i)
      WHERE NOT ielts_r04_study.valid_event(e)
-       OR e->>'event_id' IS DISTINCT FROM b #> '{manifest,required_event_ids}'->>(i::integer-1)
-       OR e->>'event_id' IS DISTINCT FROM b #> '{manifest,evidence}'->(i::integer-1)->>'event_id'
-       OR b #> '{manifest,evidence}'->(i::integer-1)->>'kind' IS DISTINCT FROM 'attestation'
+       OR e->>'event_id' IS DISTINCT FROM (b #> '{manifest,required_event_ids}')->>(i::integer-1)
+       OR e->>'event_id' IS DISTINCT FROM (b #> '{manifest,evidence}')->(i::integer-1)->>'event_id'
+       OR (b #> '{manifest,evidence}')->(i::integer-1)->>'kind' IS DISTINCT FROM 'attestation'
        OR e->>'session_id' IS DISTINCT FROM b->>'session_id'
        OR (e->>'expected_revision')::bigint IS DISTINCT FROM r+i-1),
    false)
