@@ -131,7 +131,7 @@ def apply_event(states, event, installation_id, *, imported=None):
             })
 
 
-def replay(records, installation_id, *, baseline=None, imported=None):
+def replay(records, installation_id, *, baseline=None, imported=None, observe=None):
     """Use committed ordering. Dates may repeat after civil timezone changes."""
     effective = effective_records(records)
     restricted = verified_targets(effective)
@@ -145,9 +145,13 @@ def replay(records, installation_id, *, baseline=None, imported=None):
             if (linked is None or linked["kind"] != "error_occurrence"
                     or identity(linked) != identity(row)):
                 raise ValueError("INVALID_OCCURRENCE_LINK")
+        target = ((row["domain"], row["knowledge_id"]) if row["kind"] == "decay" else identity(row))
+        before = states.get(target)
         if identifier not in restricted:
             apply_event(states, row, installation_id, imported=imported)
-        if target := identity(row):
+        if observe is not None:
+            observe(row, before, states.get(target))
+        if target:
             timelines[target].append(identifier)
         observations[identifier] = row
     return states, effective, dict(timelines)

@@ -15,3 +15,9 @@ The owner selected the GitHub issue-triggered Actions runtime. The [F00 report](
 `file_learning/policies/file-learning-policy-v1.json` derives intervals, levels and thresholds from the frozen register. `srs.py` implements separate reducers and cycle-based decay. `ledger.py` replays committed observations, checks evidence links and applies explicit amendments. The reducers use civil dates captured with the observation and do not use wall-clock time.
 
 The local suite passed 14 tests, including the 23 frozen L, D, G, E and V vectors. Tests also cover a repeated civil date after a timezone change, same-day recovery after failure, a grammar stability streak and a failed error retest without an actual recurrence. The A and S vectors belong to the analytics and persistence phases. Integrated same-policy replay and Project acceptance remain open.
+
+## F03
+
+`analytics.py` projects evidence into local civil-date partitions and computes exact unions across periods. The overview counts current states separately. Rates expose both operands, and absent duration or a zero rate denominator yields null. Past backlog still requires a replay at the requested historical snapshot. Score drill-down retains provenance and modality.
+
+The 17-test local suite passed, including A01 and A02, exact distinct counts across day partitions, leap-day boundaries, and due versus deferred state. Date-partition parity is local evidence. Persistence integration and scale tests remain open.
