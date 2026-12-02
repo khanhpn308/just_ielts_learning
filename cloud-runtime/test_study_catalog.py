@@ -15,9 +15,18 @@ class StudyCatalogTests(unittest.TestCase):
     def test_inventory(self):
         records = self.catalog.inventory()
         self.assertEqual(len(records), 38)
-        self.assertEqual(sum(r["introduction"] is not None for r in records), 20)
+        self.assertEqual(sum(r["introduction"] is not None for r in records), 29)
         self.assertEqual(sum(r["pending_reason"] == "SOURCE_VERIFICATION_PENDING" for r in records), 6)
-        self.assertEqual(sum(r["pending_reason"] == "COLLOCATION_IDENTITY_MAPPING_REQUIRED" for r in records), 12)
+        self.assertEqual(sum(r["pending_reason"] == "CROSS_KIND_IDENTITY_CONFLICT" for r in records), 3)
+
+    def test_collocations_have_distinct_reviewed_keys(self):
+        records = self.catalog.inventory()
+        eligible = [r for r in records if r["introduction"]]
+        self.assertEqual(len({r["introduction"]["entry_key"] for r in eligible}), 29)
+        self.assertEqual(sum(r["introduction"]["kind"] == "collocation" for r in eligible), 9)
+        conflict = self.catalog.resolve("COL-AUTH-EDU-003")
+        self.assertIsNone(conflict["introduction"])
+        self.assertEqual(conflict["identity_conflict_with"], "VOC-AUTH-EDU-008")
 
     def test_existing_pilot_identity_unchanged(self):
         pilot = create_catalog(ROOT)

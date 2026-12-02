@@ -28,6 +28,73 @@ BLOBS = MappingProxyType({
     "curriculum/units/IVU-65.jsonl": "3a0154572f52f3426d59f03564aae8d40607ba25"
 })
 
+
+# Explicit mapping reviewed against pinned components, grammatical type, contextual
+# example, meaning and usage warning in each authored source record. Do not infer
+# new identities at runtime. Three same-expression/same-sense cross-kind aliases
+# are withheld rather than silently merging or assigning artificial senses.
+COLLOCATION_MAPPING = MappingProxyType({
+    "COL-AUTH-ACA-001": [
+        "exacerbate existing inequalities",
+        "verb + adjective + noun",
+        "verb phrase",
+        "worsen existing inequalities"
+    ],
+    "COL-AUTH-ACA-002": [
+        "bridge the disparity between",
+        "verb + noun + preposition",
+        "verb phrase",
+        "narrow a disparity between groups"
+    ],
+    "COL-AUTH-EDU-001": [
+        "acquire knowledge of",
+        "verb + noun + preposition",
+        "verb phrase",
+        "gain knowledge of a specific field"
+    ],
+    "COL-AUTH-EDU-002": [
+        "secure a place at university",
+        "verb + noun + preposition",
+        "verb phrase",
+        "obtain university admission"
+    ],
+    "COL-AUTH-EDU-004": [
+        "cram for an exam",
+        "verb + preposition + noun",
+        "verb phrase",
+        "study intensively shortly before an examination"
+    ],
+    "COL-AUTH-WRK-001": [
+        "hold a high-powered job",
+        "verb + adjective + noun",
+        "verb phrase",
+        "occupy an influential job"
+    ],
+    "COL-AUTH-WRK-004": [
+        "derive job satisfaction from",
+        "verb + noun + preposition",
+        "verb phrase",
+        "obtain work fulfilment from a cause"
+    ],
+    "COL-AUTH-ENV-001": [
+        "mitigate the effects of",
+        "verb + noun + preposition",
+        "verb phrase",
+        "reduce harmful effects of a phenomenon"
+    ],
+    "COL-AUTH-ENV-002": [
+        "shrink one's carbon footprint",
+        "verb + noun phrase",
+        "verb phrase",
+        "reduce one's greenhouse gas emissions"
+    ]
+})
+KIND_CONFLICTS = MappingProxyType({
+    "COL-AUTH-EDU-003": "VOC-AUTH-EDU-008",
+    "COL-AUTH-WRK-002": "VOC-AUTH-WRK-002",
+    "COL-AUTH-WRK-003": "VOC-AUTH-WRK-003"
+})
+
 def unique(rows):
     if len(rows) != 1:
         raise CatalogDenied("STUDY_SOURCE_NOT_UNIQUE")
@@ -65,11 +132,22 @@ class StudyCatalog:
             reason, intro = None, None
             if row["verification_status"] != "tutor_verified":
                 reason = "SOURCE_VERIFICATION_PENDING"
-            elif kind == "collocation" and not all(row.get(k) for k in ("pos", "sense_key")):
+            elif kind == "collocation" and item_id in KIND_CONFLICTS:
+                alias = self._records[KIND_CONFLICTS[item_id]]
+                if alias["expression"] != row["expression"]:
+                    raise CatalogDenied("STUDY_ALIAS_MISMATCH")
+                reason = "CROSS_KIND_IDENTITY_CONFLICT"
+            elif kind == "collocation" and item_id not in COLLOCATION_MAPPING:
                 reason = "COLLOCATION_IDENTITY_MAPPING_REQUIRED"
             else:
                 fields = ("expression", "pos", "sense_key")
-                identity = tuple(row[k] for k in fields)
+                if kind == "collocation":
+                    expression, form, pos, sense = COLLOCATION_MAPPING[item_id]
+                    if (row["expression"], row["collocation_type"]) != (expression, form) or not row.get("components") or not row.get("context_sentence"):
+                        raise CatalogDenied("STUDY_MAPPING_SOURCE_MISMATCH")
+                    identity = (expression, pos, sense)
+                else:
+                    identity = tuple(row[k] for k in fields)
                 if indexed is not None and identity != tuple(indexed[k] for k in fields):
                     raise CatalogDenied("STUDY_INDEX_MISMATCH")
                 normalized, key = lexical_identity(*identity)
@@ -81,7 +159,8 @@ class StudyCatalog:
                          "kind": kind, "meaning_vi": row["meaning_vi"], "schedule_requested": True}
             self._records[item_id] = {"item_id": item_id, "kind": kind, "expression": row["expression"],
                 "meaning_vi": row["meaning_vi"], "topic": topic, "source_status": row["verification_status"],
-                "source": source if reason is None else None, "introduction": intro, "pending_reason": reason}
+                "source": source if reason is None else None, "introduction": intro, "pending_reason": reason,
+                "identity_conflict_with": KIND_CONFLICTS.get(item_id)}
         for item_id, entry in vocabulary["entries"].items():
             path, topic = entry["material_file"], entry["topic"]
             row = unique([x for x in load(path)["items"] if x["item_id"] == item_id])
