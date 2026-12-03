@@ -7,6 +7,7 @@ from hashlib import sha256
 from uuid import UUID
 from zoneinfo import ZoneInfo
 
+from file_learning.assessment import validate_new_practice
 from file_learning.analytics import (
     aggregate,
     current,
@@ -115,7 +116,9 @@ def authorize(request, installation_id):
         "due": "installation_id as_of topic include_early override_defer limit cursor commit",
         "errors": "installation_id group_id limit commit cursor" if "cursor" in payload
                   else "installation_id group_id limit commit",
-        "report": "installation_id as_of period start end skill topic knowledge_kind commit",
+        "report": ("installation_id as_of period start end skill topic knowledge_kind commit score_limit score_cursor"
+                   if "score_limit" in payload or "score_cursor" in payload
+                   else "installation_id as_of period start end skill topic knowledge_kind commit"),
         "sync": "installation_id upstream_commit content_head",
         "sync_preview": "installation_id",
     }
@@ -137,6 +140,10 @@ def authorize(request, installation_id):
         require(payload["topic"] is None or (
             isinstance(payload["topic"], str) and re.fullmatch(r"[a-z0-9_]+", payload["topic"])
         ), "INVALID_TOPIC")
+    if operation == "report" and "score_limit" in payload:
+        require(type(payload["score_limit"]) is int and 1 <= payload["score_limit"] <= 20,
+                "INVALID_PAGE_SIZE")
+        require(payload["score_cursor"] is None or payload["commit"] is not None, "SCORE_CURSOR_REQUIRES_COMMIT")
     if operation == "errors":
         require(payload["group_id"] is None or uuid_string(payload["group_id"]), "INVALID_ERROR_GROUP")
     return operation, payload
@@ -215,28 +222,75 @@ def _start(store, head, manifest, active, payload, now):
     return {"status": "LOCKED", "commit": published, "session": lock}
 
 
-def _verify_receipt(store, path, receipt, *, expected_commit=None):
-    require(STATE_DOCUMENTS["receipt"].is_valid(receipt)
-            and len(receipt["observations"]) == sum(receipt["counts"].values()), "INVALID_SAVE_RECEIPT")
-    revision = receipt["revision"]
+def _verify_receipt(store, path, receipt, request, *, expected_commit=None):
+    """Bind exact approved evidence to the single original publication.
+
+    Ledger pages are addressed by the parent's sequence, not a global scan
+    or an untrusted receipt/index locator. At most five pages for one save.
+    """
+    payload = request["payload"]
+    require(STATE_DOCUMENTS["receipt"].is_valid(receipt), "INVALID_SAVE_RECEIPT")
+    require(path == receipt_path(payload["save_id"])
+            and receipt["kind"] == request["operation"]
+            and receipt["approved_digest"] == request["approved_digest"]
+            and all(receipt[k] == payload[k] for k in ("installation_id", "session_id", "save_id")),
+            "RECEIPT_CONFLICT")
+    empty = request["operation"] == "close_empty"
+    if not empty:
+        validate_save_shape(payload)
+    rows = [] if empty else sorted(payload["observations"],
+                                    key=lambda row: datetime.fromisoformat(row["observed_at"]))
+    ids = [row["observation_id"] for row in rows]
+    require(len(ids) == len(set(ids)) and receipt["observations"] == ids
+            and receipt["counts"] == dict(Counter(row["kind"] for row in rows)),
+            "RECEIPT_EVIDENCE_MISMATCH")
+    if not empty:
+        require(receipt["checkpoint_digest"] == digest(payload["checkpoint"]),
+                "RECEIPT_EVIDENCE_MISMATCH")
     authoritative = store.head()
     require(record(store, authoritative, path, optional=True) == receipt, "PUBLICATION_UNCERTAIN")
     published = store.receipt_commit(authoritative, path)
     require(expected_commit is None or published == expected_commit, "PUBLICATION_UNCERTAIN")
-    require(record(store, published, path) == receipt
-            and record(store, published, MANIFEST)["revision"] == revision
-            and record(store, published, ACTIVE)["session"] is None, "PUBLICATION_UNCERTAIN")
-    if receipt["kind"] == "save":
-        checkpoint = record(store, published, CHECKPOINT)["checkpoint"]
-        require(checkpoint["save_id"] == receipt["save_id"]
-                and checkpoint["session_id"] == receipt["session_id"]
-                and digest(checkpoint["next_action"]) == receipt["checkpoint_digest"],
-                "PUBLICATION_UNCERTAIN")
-    return {"status": "SAVED" if receipt["kind"] == "save" else "CLOSED_EMPTY",
+    parent = store.publication_parent(published)
+    require(record(store, parent, path, optional=True) is None
+            and record(store, published, path) == receipt, "PUBLICATION_UNCERTAIN")
+    before = checked_manifest(store, parent, payload["installation_id"])
+    after = checked_manifest(store, published, payload["installation_id"])
+    latest = checked_manifest(store, authoritative, payload["installation_id"])
+    lock = record(store, parent, ACTIVE)["session"]
+    require(lock is not None and lock["installation_id"] == payload["installation_id"]
+            and lock["session_id"] == payload["session_id"]
+            and lock["generation"] == payload["lock_generation"]
+            and lock["generation"] <= payload["base_revision"] <= before["revision"]
+            and receipt["base_revision"] == before["revision"]
+            and receipt["revision"] == before["revision"] + 1 == after["revision"]
+            and receipt["sequence"] == before["sequence"] + len(rows) == after["sequence"]
+            and latest["revision"] >= after["revision"] and latest["sequence"] >= after["sequence"]
+            and record(store, published, ACTIVE)["session"] is None,
+            "PUBLICATION_UNCERTAIN")
+    if not empty:
+        checkpoint = {"checkpoint": {"save_id": payload["save_id"], "session_id": payload["session_id"],
+                                     "next_action": payload["checkpoint"]}}
+        require(record(store, published, CHECKPOINT) == checkpoint
+                and after["last_save"] == payload["save_id"], "PUBLICATION_UNCERTAIN")
+    else:
+        require(record(store, published, CHECKPOINT) == record(store, parent, CHECKPOINT)
+                and after["last_save"] == before["last_save"], "PUBLICATION_UNCERTAIN")
+    for offset in range(0, len(rows), 100):
+        start = before["sequence"] + offset + 1
+        page = f"progress/observations/{start:012d}.jsonl"
+        expected = encode_jsonl([{**row, "sequence": seq}
+                                for seq, row in enumerate(rows[offset:offset + 100], start=start)])
+        require(store.read(parent, page, optional=True) is None, "PUBLICATION_UNCERTAIN")
+        actual = store.read(published, page)
+        require(actual == expected, "RECEIPT_LEDGER_MISMATCH")
+        if authoritative != published:
+            require(store.read(authoritative, page) == actual, "RECEIPT_LEDGER_MISMATCH")
+    return {"status": "CLOSED_EMPTY" if empty else "SAVED",
             "commit": published, "receipt": receipt}
 
 
-def _order_rows(store, payload, active, profile, now):
+def _order_rows(store, head, payload, active, profile, now):
     rows = payload["observations"]
     require(isinstance(rows, list) and 1 <= len(rows) <= MAX_OBSERVATIONS, "EMPTY_OR_OVERSIZED_SAVE")
     require(any(row["kind"] not in ("session", "encounter", "verification")
@@ -253,7 +307,27 @@ def _order_rows(store, payload, active, profile, now):
         for source in row["source_refs"] + ([row["payload"]["rubric_ref"]]
                                            if row["payload"].get("rubric_ref") else []):
             store.verify_source(source)
-    return sorted(rows, key=lambda row: datetime.fromisoformat(row["observed_at"]))
+    ordered = sorted(rows, key=lambda row: datetime.fromisoformat(row["observed_at"]))
+    originals = {}
+    if any(row["kind"] == "correction" for row in ordered):
+        prior, _ = _ledger(store, head)
+        originals = {r["observation_id"]: r for r in prior}
+    def read_source(src):
+        return store.read_assessment_source(src)
+    for row in ordered:
+        if row["kind"] == "practice_attempt":
+            validate_new_practice(row, read_source)
+        elif row["kind"] == "correction":
+            old = originals.get(row["payload"]["target_id"])
+            if old and old["kind"] == "practice_attempt":
+                replacement = {**old, "payload": row["payload"]["replacement"]}
+                replacement.pop("sequence", None)
+                validate_observation(replacement)
+                if rubric := replacement["payload"].get("rubric_ref"):
+                    store.verify_source(rubric)
+                validate_new_practice(replacement, read_source)
+        originals[row["observation_id"]] = row
+    return ordered
 
 
 def _add_history(files, history, prior, rows, sequence):
@@ -273,13 +347,13 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
     if existing := record(store, head, path, optional=True):
         require(existing["approved_digest"] == request["approved_digest"]
                 and existing["kind"] == request["operation"], "RECEIPT_CONFLICT")
-        return _verify_receipt(store, path, existing)
+        return _verify_receipt(store, path, existing, request)
     require(active is not None and active["session_id"] == payload["session_id"]
             and active["generation"] == payload["lock_generation"], "ACTIVE_SESSION_REQUIRED")
     require(active["generation"] <= payload["base_revision"] <= manifest["revision"], "STALE_REVISION")
     if not empty:
         validate_save_shape(payload)
-    rows = [] if empty else _order_rows(store, payload, active, profile, now)
+    rows = [] if empty else _order_rows(store, head, payload, active, profile, now)
     files = {ACTIVE: canonical({"session": None})}
     manifest["revision"] += 1
     receipt = {
@@ -319,13 +393,14 @@ def _save(store, head, manifest, active, profile, payload, request, now, *, empt
             _derived(files, manifest, states, history, receipts, facts,
                      now.astimezone(ZoneInfo(profile["timezone"])).date().isoformat())
         else:
-            removed = _incremental_save(store, head, manifest, files, rows, candidate_receipt)
+            removed = _incremental_save(store, head, manifest, files, rows, candidate_receipt,
+                                        now.astimezone(ZoneInfo(profile["timezone"])).date().isoformat())
     require(STATE_DOCUMENTS["manifest"].is_valid(manifest)
             and STATE_DOCUMENTS["receipt"].is_valid(receipt), "INVALID_SAVE_CANDIDATE")
     files[MANIFEST] = canonical(manifest)
     files[path] = canonical(receipt)
     published = store.publish(head, files, "Publish verified IELTS session", rebuild=rebuild, remove=removed)
-    return _verify_receipt(store, path, receipt, expected_commit=published)
+    return _verify_receipt(store, path, receipt, request, expected_commit=published)
 
 
 def process(store, request, installation_id, now):
@@ -337,7 +412,7 @@ def process(store, request, installation_id, now):
         head = store.pinned_state(payload["commit"])
     manifest = checked_manifest(store, head, installation_id)
     if operation in ("due", "errors"):
-        indexes = Reader(store.read_at_path, commit=head, directories=manifest["indexes"])
+        indexes = Reader(store.read_at_path, commit=head, directories=dict(manifest["indexes"]))
     if operation == "errors":
         return _error_history(store, indexes, payload)
     if operation == "report":
@@ -359,13 +434,44 @@ def process(store, request, installation_id, now):
 
 
 def _report(store, head, manifest, payload):
-    rows, _ = _ledger(store, head)
-    _, facts = _replay(rows, manifest["installation_id"])
+    rows, history = _ledger(store, head)
+    states, facts = _replay(rows, manifest["installation_id"])
     bounds = period_bounds(payload["as_of"], payload["period"], start=payload["start"], end=payload["end"])
     days = partition(facts, skill=payload["skill"], topic=payload["topic"],
                      knowledge_kind=payload["knowledge_kind"])
     result = aggregate(days, bounds=bounds, coverage=manifest["coverage"], include_scores=False)
-    return {"status": "READ_ONLY", "commit": head, "report": result}
+    response = {"status": "READ_ONLY", "commit": head, "report": result,
+                "current": current(states, as_of=payload["as_of"],
+                                   maintenance_coverage=manifest["maintenance_through"],
+                                   coverage=manifest["coverage"])}
+    # Preserve bounded ordinary overview. Skill reports default to a first page;
+    # explicit score_limit/score_cursor also work across skills.
+    limit = payload.get("score_limit", 10 if payload["skill"] in
+                        ("reading", "listening", "writing", "speaking") else 0)
+    if limit:
+        query = digest([head, {k: payload[k] for k in
+                       ("as_of", "period", "start", "end", "skill", "topic", "knowledge_kind")}])
+        offset = read_cursor(payload.get("score_cursor"), query)
+        locators = {row["observation_id"]: loc for row, loc in history}
+        # Dates sorted ascending, then committed order within each date.
+        scores = aggregate(days, bounds=bounds, coverage=manifest["coverage"])["scores"]
+        page, size = [], 0
+        for item in scores[offset:offset + limit]:
+            item = {**item, "exact_locator": locators[item["observation_id"]]}
+            if len(canonical(item)) > 12000:
+                item = {k: v for k, v in item.items()
+                        if k not in ("sources", "rubric_ref", "limitations")}
+                item["details_at_locator"] = True
+            n = len(canonical(item)) + 1
+            if size + n > 24000:
+                break
+            page.append(item)
+            size += n
+        end = offset + len(page)
+        response["report"]["scores"] = page
+        response["score_page"] = {"total": len(scores), "has_more": end < len(scores),
+                                  "cursor": encode_cursor(query, end) if end < len(scores) else None}
+    return response
 
 
 def _error_history(store, indexes, payload):
@@ -409,8 +515,8 @@ def _error_history(store, indexes, payload):
             "has_more": True, "cursor": encode_cursor(query, offset + len(records))}
 
 
-def _incremental_save(store, head, manifest, files, rows, receipt):
-    indexes = Reader(store.read_at_path, commit=head, directories=manifest["indexes"])
+def _incremental_save(store, head, manifest, files, rows, receipt, as_of):
+    indexes = Reader(store.read_at_path, commit=head, directories=dict(manifest["indexes"]))
     keys = defaultdict(set)
     seen = set()
     for row in rows:
@@ -456,7 +562,7 @@ def _incremental_save(store, head, manifest, files, rows, receipt):
     files.update(generated)
     overview = record(store, head, OVERVIEW)
     merge_save(overview["history"], facts, updates)
-    _overview_deltas(overview, manifest, updates)
+    _overview_deltas(overview, manifest, updates, indexes=indexes, as_of=as_of)
     files[OVERVIEW] = canonical(overview)
     return removed
 
@@ -504,10 +610,25 @@ def _edit_indexes(store, indexes, manifest, updates, history, receipts=()):
     return builder.files, builder.removed - builder.files.keys()
 
 
-def _overview_deltas(overview, manifest, updates):
+def _overview_deltas(overview, manifest, updates, *, indexes, as_of):
     current_view = overview["current"]
+    if current_view["as_of"] != as_of:
+        # The Reader is pinned to the pre-publication snapshot. Overlay changed
+        # states, including new items, before recomputing date-dependent counts.
+        states = {}
+        for key, _ in indexes.select("by_id"):
+            domain, kid = key[0], key[-1]
+            state = indexes.exact(domain, kid)
+            require(state is not None, "OVERVIEW_INDEX_INTEGRITY")
+            states[domain, kid] = state
+        states.update({key: after for key, (_, after) in updates.items()})
+        overview["current"] = current(states, as_of=as_of,
+                                      maintenance_coverage=manifest["maintenance_through"],
+                                      coverage=manifest["coverage"])
+        overview["revision"] = manifest["revision"]
+        return
     current_view["maintenance_coverage"] = manifest["maintenance_through"]
-    as_of = current_view["as_of"]
+    current_view["coverage"] = manifest["coverage"]
     for key, (before, after) in updates.items():
         domain = after["domain"]
         old = current({key: before}, as_of=as_of)["domains"][domain] if before else {}
@@ -518,16 +639,19 @@ def _overview_deltas(overview, manifest, updates):
             if group[field] == 0 and (field.startswith(("level_", "stage_"))
                                       or field in ("unscheduled", "due", "overdue", "deferred")):
                 del group[field]
+        # current() emits overdue=0 when due items exist but none are overdue.
+        if group.get("due", 0):
+            group.setdefault("overdue", 0)
     overview["revision"] = manifest["revision"]
 
 
-def _maintenance_overview(overview, manifest, updates, count):
+def _maintenance_overview(overview, manifest, updates, count, *, indexes, as_of):
     history = overview["history"]
     history["counts"]["decay"] = history["counts"].get("decay", 0) + count
     history["decay_lapses"] += count
     history["lapses"] += count
     history["lapse_items"] += sum(before["lapse_count"] == 0 for before, _ in updates.values())
-    _overview_deltas(overview, manifest, updates)
+    _overview_deltas(overview, manifest, updates, indexes=indexes, as_of=as_of)
     return overview
 
 
@@ -542,7 +666,7 @@ def maintain(store, installation_id, now):
     as_of = local.date().isoformat()
     if local.strftime("%H:%M") < POLICY["maintenance_local_time"]:
         return {"status": "BEFORE_SCHEDULE", "commit": head}
-    indexes = Reader(store.read_at_path, commit=head, directories=manifest["indexes"])
+    indexes = Reader(store.read_at_path, commit=head, directories=dict(manifest["indexes"]))
     candidate_refs = indexes.select("by_decay_date", upper=[as_of, chr(0x10FFFF)])
     rows, updates = [], {}
     for (_, domain, kid), candidate in candidate_refs:
@@ -576,7 +700,8 @@ def maintain(store, installation_id, now):
         manifest["sequence"] += len(rows)
         generated, removed = _edit_indexes(store, indexes, manifest, updates, history)
         files.update(generated)
-        overview = _maintenance_overview(record(store, head, OVERVIEW), manifest, updates, len(rows))
+        overview = _maintenance_overview(record(store, head, OVERVIEW), manifest, updates, len(rows),
+                                         indexes=indexes, as_of=as_of)
         files[OVERVIEW] = canonical(overview)
     files[MANIFEST] = canonical(manifest)
     published = store.publish(head, files, "Apply IELTS mastery decay", rebuild=rebuild, remove=removed)

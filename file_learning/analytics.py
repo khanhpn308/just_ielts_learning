@@ -74,7 +74,8 @@ def fact(row, before, after):
                       recurrence=after["recurrence_count"] - (before or {}).get("recurrence_count", 0))
     elif kind == "practice_attempt":
         result.update(skill=item["skill"], score=item["score"], task_id=item["task_id"],
-                      modality=item["modality"], limitations=item["limitations"], sources=row["source_refs"])
+                      modality=item["modality"], limitations=item["limitations"], sources=row["source_refs"],
+                      observation_id=row["observation_id"], rubric_ref=item["rubric_ref"])
     elif kind == "session":
         result.update(duration_minutes=item["duration_minutes"],
                       duration_provenance=item["duration_provenance"], skills=item["skills"])
@@ -140,6 +141,7 @@ def partition(facts, *, skill=None, topic=None, knowledge_kind=None):
         elif kind == "practice_attempt" and row["score"] is not None:
             bucket["scores"].append({key: row[key] for key in (
                 "skill", "task_id", "score", "date", "modality", "limitations", "sources",
+                "observation_id", "rubric_ref",
             )})
         elif kind == "curriculum":
             bucket["curriculum"][f'{row["track_id"]}/{row["unit_id"]}'] = row["status"]

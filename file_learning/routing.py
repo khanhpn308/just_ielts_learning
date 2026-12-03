@@ -5,6 +5,7 @@ import unicodedata
 from pathlib import Path
 
 from file_learning.records import parse_object
+from file_learning.assessment import key_route
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = ("agent-runtime/core.md", "agent-runtime/router.json")
@@ -59,7 +60,7 @@ def material_paths(material, topic=None, item=None, part=None):
 
 
 def plan(intents, *, active_session=False, in_chat_resume=False, topic=None, item=None,
-         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True):
+         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True, prompt_ref=None, read_prompt=None):
     """Return ordered paths. File refs are assigned by the caller to the pinned snapshots."""
     intents = [f"PRACTICE_{skill.upper()}" if intent == "START_PRACTICE" and skill
                else ROUTER["aliases"].get(intent, intent) for intent in intents]
@@ -80,16 +81,11 @@ def plan(intents, *, active_session=False, in_chat_resume=False, topic=None, ite
         if intent == "SUBMIT_ANSWERS" and submitted_ids:
             if rubric := MATERIALS.get(skill, {}).get("rubric"):
                 instructions.append(rubric)
-            if exercise_id:
-                catalog = ROUTER["assessment_catalog"]
-                answers.append(catalog)
-                keys = document(catalog)
-                if key := keys.get(exercise_id):
-                    if set(submitted_ids) == set(key["question_ids"]):
-                        answers.append(key["path"])
-                elif (skill == "listening" and eligible_ids and set(submitted_ids) == set(eligible_ids)
-                      and re.fullmatch(r"TEST-IELTS-VOL[0-9]{2}-[0-9]{2}-LIS", exercise_id)):
-                    answers.append(keys["listening"]["key_pattern"].format(id=exercise_id))
+            if exercise_id and skill in ("reading", "listening"):
+                # eligible_ids is retained for call compatibility, never used as authority.
+                answers.append(ROUTER["assessment_catalog"])
+                if key := key_route(skill, exercise_id, prompt_ref, submitted_ids, read_prompt):
+                    answers.append(key)
     return {kind: tuple(dict.fromkeys(paths)) for kind, paths in (
         ("instructions", instructions), ("learning", learning), ("state", state), ("answers", answers),
     )}

@@ -39,6 +39,8 @@ class Memory:
         self.active_head = "0" * 40
         self.snapshots[self.active_head] = init_files(INSTALLATION, "America/New_York", maintenance=True)
         self.receipts = {}
+        self.parents = {}
+        self.receipt_edits = set()
         self.before_publish = None
         self.read_log = []
 
@@ -62,16 +64,24 @@ class Memory:
         if head != self.head():
             raise ValueError("STALE_HEAD")
         new_head = sha1(canonical([head, sorted(changes)])).hexdigest()
+        self.parents[new_head] = head
         self.snapshots[new_head] = {path: raw for path, raw in self.snapshots[head].items()
                                     if path not in remove} | changes
         for path in changes:
             if path.startswith("progress/receipts/"):
+                if path in self.receipts:
+                    self.receipt_edits.add(path)
                 self.receipts[path] = new_head
         self.active_head = new_head
         return new_head
 
     def receipt_commit(self, head, path):
+        if path in self.receipt_edits:
+            raise ValueError("PUBLICATION_UNCERTAIN")
         return self.receipts[path]
+
+    def publication_parent(self, commit):
+        return self.parents[commit]
 
     def verify_source(self, source):
         if not source["path"].startswith(("knowledge/", "rules/")):
@@ -185,7 +195,8 @@ class PersistenceTests(unittest.TestCase):
                         save_id=str(UUID(int=890)), observations=[second], checkpoint="Use in another context")
         self.store.read_log.clear()
         self.assertEqual(process(self.store, saved, INSTALLATION, after)["status"], "SAVED")
-        self.assertFalse(any(path.startswith("progress/observations/") for path in self.store.read_log))
+        self.assertEqual({p for p in self.store.read_log if p.startswith("progress/observations/")},
+                         {"progress/observations/000000000003.jsonl"})
         maintain(self.store, INSTALLATION, datetime(2024, 3, 13, 13, tzinfo=UTC))
         head = self.store.head()
         rows, _ = _ledger(self.store, head)

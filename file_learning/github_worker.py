@@ -12,7 +12,7 @@ from time import monotonic
 from urllib.parse import quote
 
 from file_learning.records import SaveShapeError, canonical, digest, parse_object, validate_path
-from file_learning.storage import MAX_ISSUE, authorize, maintain, process, require
+from file_learning.storage import MAX_FILE, MAX_ISSUE, authorize, maintain, process, require
 from file_learning.transport import BRANCH_REQUEST, RECOVERABLE, prior_terminal, retry_digest, transport_status
 from file_learning.sync import sync
 
@@ -124,6 +124,18 @@ class GitHub:
             require(metadata["type"] == "file", "SOURCE_PATH_SCOPE")
             self.sources.add(binding)
 
+    def read_assessment_source(self, source):
+        """Use only an installed content ancestor, never an arbitrary test ref."""
+        self.verify_source(source)
+        if not hasattr(self, "_assessment_content_head"):
+            self._assessment_content_head = self.ref(CONTENT_BRANCH)["object"]["sha"]
+        head = self._assessment_content_head
+        commit = source["commit"]
+        if commit != head:
+            comparison = self.api_json(f"repos/{self.repository}/compare/{commit}...{head}")
+            require(comparison["status"] in ("ahead", "identical"), "ASSESSMENT_CONTENT_SCOPE")
+        return parse_object(self.read(commit, source["path"]), max_bytes=MAX_FILE)
+
     def pinned_state(self, commit):
         require(isinstance(commit, str) and SHA.fullmatch(commit), "INVALID_COMMIT")
         head = self.head()
@@ -134,10 +146,17 @@ class GitHub:
 
     def receipt_commit(self, head, path):
         commits = json.loads(self.api(
-            f"repos/{self.repository}/commits?sha={head}&path={quote(path, safe='/')}&per_page=1"
+            f"repos/{self.repository}/commits?sha={head}&path={quote(path, safe='/')}&per_page=2"
         ))
         require(len(commits) == 1, "PUBLICATION_UNCERTAIN")
         return commits[0]["sha"]
+
+    def publication_parent(self, commit):
+        metadata = self.api_json(f"repos/{self.repository}/git/commits/{commit}")
+        parents = metadata["parents"]
+        require(metadata["sha"] == commit and len(parents) == 1
+                and SHA.fullmatch(parents[0]["sha"]), "PUBLICATION_UNCERTAIN")
+        return parents[0]["sha"]
 
     def publish(self, head, changed, title, *, rebuild=False, remove=()):
         paths = set(self.paths(head, "progress/")) if rebuild else set()

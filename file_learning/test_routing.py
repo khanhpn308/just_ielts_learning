@@ -51,9 +51,16 @@ class RoutingTests(unittest.TestCase):
         exercise = "QSET-AUTH-RD01"
         key = document(ROUTER["assessment_catalog"])[exercise]
         self.assertEqual(plan(["PRACTICE_READING"], exercise_id=exercise)["answers"], ())
-        self.assertNotIn(key["path"], plan(["SUBMIT_ANSWERS"], exercise_id=exercise,
+        from file_learning.assessment import binding
+        path = binding("reading", exercise)[0]
+        ref = dict(repository="example/fixture", commit="a"*40, path=path, source_id=exercise)
+        prompt = {"skill":"reading","question_set_id":exercise,
+                  "groups":[{"questions":[{"question_id":x} for x in key["question_ids"]]}]}
+        args = dict(skill="reading", exercise_id=exercise, prompt_ref=ref,
+                    read_prompt=lambda _: prompt)
+        self.assertNotIn(key["path"], plan(["SUBMIT_ANSWERS"], **args,
                                            submitted_ids=key["question_ids"][:1])["answers"])
-        self.assertEqual(plan(["SUBMIT_ANSWERS"], exercise_id=exercise,
+        self.assertEqual(plan(["SUBMIT_ANSWERS"], **args,
                               submitted_ids=key["question_ids"])["answers"][-1], key["path"])
         route = plan(["SUBMIT_ANSWERS"], skill="writing", submitted_ids=["essay"])
         self.assertEqual(route["state"], ())
