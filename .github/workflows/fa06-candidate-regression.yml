@@ -1,0 +1,37 @@
+name: FA06 development release candidate regression
+on:
+  push:
+    branches: ['qualification/fa06-regression-20261203']
+permissions:
+  contents: read
+jobs:
+  qualify:
+    if: github.repository == 'khanhpn308/just_ielts_learning' && github.actor == github.event.repository.owner.login
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          ref: 3f8ce13c0fc8ff12dba1317f31ddb15058d54ef7
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes -r file_learning/requirements-lock.txt
+      - run: python -m unittest discover -s file_learning -v
+      - name: Verify generated workflow and isolated installation template
+        run: |
+          python - <<'PY'
+          from file_learning.install import workflow_for
+          from file_learning.storage import init_files
+          import json
+          for enabled in (False,True):
+              w=workflow_for(1480846594,"Asia/Bangkok",enabled).decode()
+              assert ("timezone: \"Asia/Bangkok\"" in w)==enabled
+              assert ("cron: '15 0 * * *'" in w)==enabled
+              assert "1480846594" in w and "__REPOSITORY_ID__" not in w and "__SCHEDULE__" not in w
+              assert "ielts-request/**" in w and "issue_comment:" in w and "permissions: {}" in w
+          print("FA06_INSTALLATION_TEMPLATE_PASS")
+          print("FA06_DEV_CANDIDATE_PASS 3f8ce13c0fc8ff12dba1317f31ddb15058d54ef7")
+          PY
