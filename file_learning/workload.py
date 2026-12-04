@@ -1,6 +1,5 @@
 """Read-only advisory workload reference; no learner records or policy changes."""
 from math import isfinite
-import re
 
 
 def minutes(value):
@@ -50,7 +49,7 @@ def workload(*, available_minutes, review_minutes=None, due_remaining=None,
     reasons = [name for flag, name in ((high,"HIGH_BACKLOG"), (low,"LOW_INDEPENDENT_RECALL"),
                                       (short,"SHORT_SESSION")) if flag]
     due_done = complete and due_remaining == 0
-    recommendation = ("FOCUS_DUE_AND_WEAKNESSES" if high or low or (short and not due_done)
+    recommendation = ("FOCUS_DUE_AND_WEAKNESSES" if high or low or (short and due_remaining is not None and due_remaining > 0)
                       else "CHOOSE_NEW_OR_EARLY" if due_done else "FOLLOW_CURRICULUM")
     result = {"recommendation":recommendation,"reasons":reasons,"high_backlog":high,
               "low_recall":low,"independent_recall":recall,"due_complete":due_done,

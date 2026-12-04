@@ -60,7 +60,7 @@ def material_paths(material, topic=None, item=None, part=None):
 
 
 
-def resolve_prompt(material, *, part=None, task_id=None, source_ref=None):
+def resolve_prompt(material, *, part=None, task_id=None, source_ref=None, read_prompt=None):
     """Resolve one exact Writing Task or Speaking Part against a pinned source ref."""
     if material not in {"writing", "speaking"}:
         raise ValueError("EXACT_PROMPT_UNAVAILABLE")
@@ -83,7 +83,12 @@ def resolve_prompt(material, *, part=None, task_id=None, source_ref=None):
             or not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", source_ref["repository"])
             or not isinstance(source_ref.get("locator"), str) or not source_ref["locator"]):
         raise ValueError("PROMPT_REF_MISMATCH")
-    prompt = document(path)
+    if read_prompt is None:
+        raise ValueError("PINNED_PROMPT_READER_REQUIRED")
+    # The adapter reads the exact repository, commit and path; do not substitute local HEAD.
+    prompt = read_prompt(dict(source_ref))
+    if not isinstance(prompt, dict) or prompt.get("skill") != material:
+        raise ValueError("EXACT_PROMPT_MISMATCH")
     if material == "writing":
         if prompt.get("task_id") != expected_id or prompt.get("part") != selected_part:
             raise ValueError("EXACT_PROMPT_MISMATCH")

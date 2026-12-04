@@ -7,7 +7,7 @@ from file_learning.indexes import Builder, Reader
 from file_learning.identity import lexical_id, lexical_key
 from file_learning.ledger import apply_event, error_group_id
 from file_learning.records import validate_lexical_assessment
-from file_learning.routing import ROOT, plan, resolve_prompt
+from file_learning.routing import ROOT, plan, document, resolve_prompt as resolve_pinned_prompt
 from file_learning.srs import blank, assess_lexical
 from file_learning.test_records import observation
 from file_learning.test_srs import event, prior
@@ -41,7 +41,40 @@ def encounter(kid, source_path, source_id, identifier):
     }
 
 
+def resolve_prompt(material, **kwargs):
+    # Explicit local fixture adapter; no claim of a live GitHub read.
+    def read(ref):
+        if ref["repository"] != REPO or ref["commit"] != PIN:
+            raise ValueError("FIXTURE_REF_MISMATCH")
+        return document(ref["path"])
+    return resolve_pinned_prompt(material, read_prompt=read, **kwargs)
+
+
 class Q02QualificationTests(unittest.TestCase):
+    def test_pinned_prompt_reader_and_exact_request_scope(self):
+        path = "knowledge/writing/tasks/WR-AUTH-T2-001.json"
+        ref = source(path, "WR-AUTH-T2-001")
+        reads = []
+        def read(request):
+            reads.append(request)
+            return document(request["path"])
+        result = resolve_pinned_prompt("writing",part="task-2",task_id=ref["source_id"],
+                                      source_ref=ref,read_prompt=read)
+        self.assertEqual(reads,[ref])
+        self.assertEqual(result["prompt_content"],document(path)["prompt"])
+        with self.assertRaisesRegex(ValueError,"PINNED_PROMPT_READER_REQUIRED"):
+            resolve_pinned_prompt("writing",part="task-2",source_ref=ref)
+        with self.assertRaisesRegex(ValueError,"EXACT_PROMPT_MISMATCH"):
+            resolve_pinned_prompt("writing",part="task-1",task_id=ref["source_id"],
+                                 source_ref=ref,read_prompt=read)
+        self.assertEqual(reads,[ref])
+        sp=source("knowledge/speaking/tasks/SP-AUTH-001.json","SP-AUTH-001")
+        result=resolve_pinned_prompt("speaking",part="part-1",source_ref=sp,read_prompt=read)
+        self.assertEqual(reads,[ref,sp])
+        self.assertEqual(result["prompt_content"],document(sp["path"])["part_1"])
+        self.assertNotIn("part_2",result["prompt_content"])
+        self.assertNotIn("part_3",result["prompt_content"])
+
     def test_exact_writing_task_and_speaking_part_routing(self):
         writing = {
             "task-1": ("WR-AUTH-T1-001", "knowledge/writing/tasks/WR-AUTH-T1-001.json"),
