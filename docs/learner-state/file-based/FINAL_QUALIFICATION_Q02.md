@@ -151,3 +151,17 @@ Decisions: compare estimated due time with available time and observed independe
 - Listening audio remains CONTENT_BLOCKED; BR-085 source-backed importance, BR-117 complete skill-evidence reporting and BR-118 longitudinal analytics are not closed by this work.
 - BR-104/105 persisted behavior and independent live Tutor behavior remain unverified. Do not declare Q02 full PASS.
 - Learning-content and learning-state branch heads verified unchanged at the commits above. No learner sessions, saves, observations, default configuration changes or production writes. No F10/F11 modifications, no Supabase/legacy MCP, no F12 cutover. Frozen FA06 trace preserved.
+
+## 10. Owner scope decision — Listening audio deferred — 2026-12-04
+
+Owner decision: **skip Listening audio for the current Q02 qualification scope**.
+
+- Listening audio remains `DEFERRED_OUT_OF_SCOPE`, not PASS and not an implementation-complete feature.
+- Remove the lack of Listening audio assets as a blocker for the current Q02 gate. Do not spend further implementation or test effort on acquiring, generating, or substituting audio for this qualification.
+- Do not synthesize audio, replace it with text and call it audio acceptance, or infer listening performance from reading/text responses.
+- Any audio-dependent Listening acceptance remains explicitly deferred for a future scope/release decision. Reopening it requires an explicit owner instruction.
+- This decision supersedes only the Listening-audio blocker in section 7 and the CONTENT_BLOCKED wording for Listening in section 9.
+- This is not a waiver or PASS for BR-085, BR-117, BR-118, or any other independent requirement. Those remain open until separately evidenced.
+- No learning-content or learning-state changes; no learner session, event, receipt, or production data written. F10/F11, FA06 and F12 boundaries remain unchanged.
+
+Qualification remains **PARTIAL / NOT QUALIFIED** pending the other open requirements and the stated Tutor integration limits.
