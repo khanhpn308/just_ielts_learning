@@ -50,10 +50,16 @@ class ProgressQualificationTests(unittest.TestCase):
             relevance(ref(BANK,"VOC-AUTH-EDU-007"),{**task,"commit":"b"*40},repository=REPO,commit=PIN,read=read)
         rows=[{**priority_inputs(item(k,due="2026-12-04")), "canonical_key":e["canonical_key"]}
               for k,e in (("z",direct),("a",topic))]
-        ranked=rank_with_relevance(rows,{e["canonical_key"]:e for e in (direct,topic)},"2026-12-04")
+        sources={e["canonical_key"]:(e["item_ref"],e["task_ref"]) for e in (direct,topic)}
+        options=dict(repository=REPO,commit=PIN,read=read,complete=True)
+        ranked=rank_with_relevance(rows,sources,"2026-12-04",**options)
         self.assertEqual([r["id"] for r in ranked],["z","a"])
         rows[1]["lapse"]=True
-        self.assertEqual(rank_with_relevance(rows,{direct["canonical_key"]:direct},"2026-12-04")[0]["id"],"a")
+        self.assertEqual(rank_with_relevance(rows,sources,"2026-12-04",**options)[0]["id"],"a")
+        with self.assertRaises(ValueError):
+            rank_with_relevance(rows,sources,"2026-12-04",**{**options,"complete":False})
+        with self.assertRaises(ValueError):
+            rank_with_relevance(rows,{direct["canonical_key"]:sources[topic["canonical_key"]]},"2026-12-04",**options)
 
     def test_BR117_skill_evidence_separate_from_vocabulary_and_band(self):
         facts=[practice("writing","2026-12-01","w"),practice("speaking","2026-12-01","s"),
@@ -85,6 +91,7 @@ class ProgressQualificationTests(unittest.TestCase):
         response=process(store,request("report",as_of="2024-02-29",period="daily",start=None,end=None,
                                       skill="writing",topic=None,knowledge_kind=None,commit=None),INSTALLATION,NOW)
         self.assertEqual(response["report"]["scores"],[])
+        self.assertEqual(response["skill_progress"]["skills"]["reading"]["status"],"NOT_REQUESTED")
         self.assertEqual(response["skill_progress"]["skills"]["writing"]["attempts"],1)
         self.assertEqual(response["skill_progress"]["skills"]["writing"]["latest_by_type"]["qualitative"]["observation_id"],row["observation_id"])
         self.assertIsNone(response["skill_progress"]["estimated_overall_band"])
@@ -115,3 +122,4 @@ class ProgressQualificationTests(unittest.TestCase):
         partial=deepcopy(b);partial["report"]["coverage"]="partial"
         self.assertIsNone(trends(a,partial)["delta"])
         with self.assertRaises(ValueError): trends(a,a)
+        with self.assertRaises(ValueError): trends(a,{**b,"filters":{"skill":"writing"}})

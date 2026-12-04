@@ -452,7 +452,13 @@ def _report(store, head, manifest, payload):
                       and (not payload["knowledge_kind"] or f.get("knowledge_kind")==payload["knowledge_kind"])]
     response["skill_progress"] = skill_progress(selected_facts, bounds=bounds,
                          target=record(store,head,PROFILE)["band_target"], coverage=manifest["coverage"])
+    response["filters"] = {k: payload[k] for k in ("skill", "topic", "knowledge_kind")}
+    response["installation_id"] = manifest["installation_id"]
     response["skill_progress"]["skill_filter"] = payload["skill"]
+    if payload["skill"]:
+        for name, summary in response["skill_progress"]["skills"].items():
+            if name != payload["skill"]:
+                summary["status"] = "NOT_REQUESTED"
     # Preserve bounded ordinary overview. Skill reports default to a first page;
     # explicit score_limit/score_cursor also work across skills.
     limit = payload.get("score_limit", 10 if payload["skill"] in

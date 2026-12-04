@@ -2,7 +2,6 @@
 import re
 from datetime import date
 from collections import Counter
-from file_learning.analytics import aggregate, partition
 from file_learning.identity import lexical_key
 from file_learning.indexes import priority
 
@@ -49,8 +48,10 @@ def trends(before, after):
     """Compare equal-length explicit report windows and dated backlog snapshots.
     Never backdate the current state; each backlog must have its own pinned report.
     """
-    if before["commit"]=="" or after["commit"]=="":
+    if any(not re.fullmatch("[0-9a-f]{40}", r["commit"]) for r in (before,after)):
         raise ValueError("PIN_REQUIRED")
+    if before.get("filters")!=after.get("filters") or before.get("installation_id")!=after.get("installation_id"):
+        raise ValueError("INCOMPARABLE_REPORT_SCOPE")
     def point(response):
         r=response["report"]; c=response["current"]; s=response["skill_progress"]
         start,end=map(date.fromisoformat,(r["start"],r["end_exclusive"]))
@@ -64,7 +65,8 @@ def trends(before, after):
              "recurrence":r["counts"].get("recurrence",0),
              "skill_practice":{k:s["skills"][k]["attempts"] for k in SKILLS},
              "backlog":None}
-        if c and c["coverage"]=="complete" and c["as_of"]==(end-date.resolution).isoformat():
+        if (c and c["coverage"]=="complete" and c["as_of"]==(end-date.resolution).isoformat()
+                and response.get("snapshot_date")==c["as_of"]):
             out["backlog"]={"as_of":c["as_of"],"commit":response["commit"],
                             "due":sum(v.get("due",0) for v in c["domains"].values()),
                             "overdue":sum(v.get("overdue",0) for v in c["domains"].values())}
@@ -101,7 +103,10 @@ def relevance(item_ref, task_ref, *, repository, commit, read):
         raise ValueError("IMPORTANCE_ITEM_MISMATCH")
     item=matches[0]
     task=read(task_ref)
-    if task.get("task_id")!=task_ref["source_id"] or task.get("skill")!="writing":
+    if (task.get("task_id")!=task_ref["source_id"] or task.get("skill")!="writing"
+            or task_ref["path"].rsplit("/",1)[-1]!=task_ref["source_id"]+".json"
+            or task.get("publication_permission")!="authorized_original"
+            or bank.get("authorization")!="authorized_original"):
         raise ValueError("IMPORTANCE_TASK_MISMATCH")
     expr=item["expression"]
     key=lexical_key(expr,item["pos"],item["sense_key"])
@@ -116,11 +121,19 @@ def relevance(item_ref, task_ref, *, repository, commit, read):
             "item_ref":dict(item_ref),"task_ref":dict(task_ref)}
 
 
-def rank_with_relevance(rows, evidence, as_of):
-    """Apply only checked evidence to an already complete candidate set; preserve P1–P7."""
+def rank_with_relevance(rows, sources, as_of, *, repository, commit, read, complete):
+    """Recompute from source refs, never trust a caller-supplied ordinal."""
+    if complete is not True:
+        raise ValueError("INCOMPLETE_RANKING_SCOPE")
     output=[]
     for row in rows:
-        e=evidence.get(row.get("canonical_key"))
-        ordinal=e["ordinal"] if e and e["canonical_key"]==row.get("canonical_key") and e["basis"]=="authorized_authored_task_relevance" else 0
+        key=row.get("canonical_key")
+        refs=sources.get(key)
+        ordinal=0
+        if refs:
+            evidence=relevance(*refs,repository=repository,commit=commit,read=read)
+            if evidence["canonical_key"]!=key:
+                raise ValueError("IMPORTANCE_ITEM_MISMATCH")
+            ordinal=evidence["ordinal"]
         output.append({**row,"importance":ordinal})
     return sorted(output,key=lambda r:priority(r,as_of))
