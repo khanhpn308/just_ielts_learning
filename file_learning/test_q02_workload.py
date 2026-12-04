@@ -1,10 +1,19 @@
 """Executable Q02 workload acceptance using synthetic state and existing index reader."""
 import unittest
+from uuid import UUID
+from file_learning.test_records import observation
 from file_learning.workload import workload, ReviewRound, retest, session_workload, unmet_goal, tutor_read_plan
 from file_learning.indexes import Builder, Reader
 from file_learning.test_indexes import item
 
 PIN="a"*40
+SESSION=observation()["session_id"]
+
+def review_attempt(key, number):
+    row=observation(knowledge_id=key[1])
+    return {**row,"observation_id":str(UUID(int=10000+number)),
+            "observed_at":"2026-12-04T12:00:00Z","local_date":"2026-12-04"}
+
 CANDIDATES=[(f"v{i}","vocabulary",2) for i in range(12)]+[(f"c{i}","collocation",3) for i in range(12)]
 class WorkloadTests(unittest.TestCase):
     def test_BR095_BR096_adaptive_quantity(self):
@@ -19,18 +28,22 @@ class WorkloadTests(unittest.TestCase):
         builder=Builder()
         roots=builder.build({(r["domain"],r["knowledge_id"]):r for r in rows})
         reader=Reader(lambda path,ref:builder.files[path],commit=PIN,directories=roots)
-        round=ReviewRound(reader,"2026-12-04",page_size=17)
+        round=ReviewRound(reader,"2026-12-04",session_id=SESSION,page_size=17)
         first=round.next_page()
         self.assertEqual(round.remaining(),123)
-        with self.assertRaises(ValueError): round.observed_completion(("lexical","not-seen"))
-        for key in first: round.observed_completion(key)
+        with self.assertRaises(ValueError): round.observed_completion(("lexical","not-seen"),review_attempt(first[0],0))
+        with self.assertRaises(ValueError): round.observed_completion(first[0],review_attempt(first[1],0))
+        with self.assertRaises(ValueError): round.observed_completion(first[0],{**review_attempt(first[0],0),"session_id":str(UUID(int=99))})
+        for i,key in enumerate(first): round.observed_completion(key,review_attempt(key,i))
+        with self.assertRaises(ValueError): round.observed_completion(first[0],review_attempt(first[0],0))
         self.assertEqual(round.remaining(),106)
         while not round.exhausted:
-            for key in round.next_page(): round.observed_completion(key)
+            for key in round.next_page(): round.observed_completion(key,review_attempt(key,len(round.completed)))
         self.assertEqual(len(round.seen),123)
         self.assertEqual(round.remaining(),0)
         self.assertEqual(round.next_page(),())
-        incomplete=ReviewRound(reader,"2026-12-04",coverage="partial")
+        self.assertEqual(workload(available_minutes=12,due_remaining=round.remaining(),complete=round.complete)["choices"],("new","early_review"))
+        incomplete=ReviewRound(reader,"2026-12-04",session_id=SESSION,coverage="partial")
         incomplete.next_page()
         self.assertIsNone(incomplete.remaining())
 

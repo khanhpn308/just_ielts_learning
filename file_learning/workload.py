@@ -89,9 +89,11 @@ def workload(*, available_minutes, review_minutes=None, due_remaining=None,
 
 class ReviewRound:
     """Technical pagination only; one pinned global due stream, no pedagogical cap."""
-    def __init__(self, reader, as_of, *, page_size=20, coverage="complete"):
+    def __init__(self, reader, as_of, *, session_id, page_size=20, coverage="complete"):
         self.reader, self.as_of, self.page_size = reader, as_of, page_size
         self.coverage = coverage
+        self.session_id = session_id
+        self.observation_ids = set()
         self.cursor, self.total = None, None
         self.seen, self.completed = set(), set()
         self.exhausted = False
@@ -115,10 +117,23 @@ class ReviewRound:
             raise ValueError("REVIEW_COVERAGE_MISMATCH")
         return tuple(ids)  # no recall targets or corrections
 
-    def observed_completion(self, key):
-        # Caller must supply actual completed attempt evidence, not merely displayed prompts.
+    def observed_completion(self, key, observation):
+        # The ingress adapter attests actual learner evidence; check its record and binding.
+        from file_learning.records import validate_observation
+        from file_learning.ledger import identity
         if key not in self.seen:
             raise ValueError("UNSEEN_REVIEW_ITEM")
+        validate_observation(observation)
+        if (observation["kind"] not in ("lexical_assessment","grammar_assessment","error_assessment")
+                or observation["evidence_status"] != "observed"
+                or observation["session_id"] != self.session_id
+                or observation["local_date"] != self.as_of
+                or identity(observation) != key):
+            raise ValueError("REVIEW_EVIDENCE_MISMATCH")
+        oid = observation["observation_id"]
+        if oid in self.observation_ids:
+            raise ValueError("DUPLICATE_REVIEW_OBSERVATION")
+        self.observation_ids.add(oid)
         self.completed.add(key)
 
     def remaining(self):
