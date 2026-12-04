@@ -1,89 +1,118 @@
 # Q02 — Tutor & Assessment Qualification Report
 Date: 2026-12-04 ICT
 Status: PARTIAL — NOT QUALIFIED
-Scope: Tutor behavior, source fidelity, assessment boundaries, adaptive response. This is a qualification record only; no learner session, learning observation, issue request, or learner-state write was created.
+Scope: Tutor behavior, source fidelity, assessment boundaries, adaptive response. Qualification uses deterministic synthetic fixtures; no personal learner-state record was read or written by the tests.
 
-## 1. Pinned baseline
+## 1. Pinned baseline and final runtime
 - Synthetic repository: khanhpn308/ielts-file-final-qualification (repository ID 1482214923).
-- Runtime main: 75275651d59aa191d9278e30177273e12bb01634.
-- Learning-content: 60c562fd852214c3af42808ba1151364eaa44494.
-- Learning-state: 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7 (revision 0, sequence 0).
-- Contracts read: agent-runtime/core.md, router.json, contracts/study.md, assess.md, evidence.md, session.md, assessment.json.
-- Content read: skills_index.json, principles_index.json, PASSAGE-AUTH-RD01.json, QSET-AUTH-RD01.json, WR-AUTH-T2-001.json, SP-AUTH-001.json, writing and speaking checklists, education_and_learning.json, VOL01 listening index.
+- Updated synthetic runtime main: bd8959f63cf41ceaca64d8757b8c89201d8a3763 (parent 75275651d59aa191d9278e30177273e12bb01634).
+- Learning-content unchanged: 60c562fd852214c3af42808ba1151364eaa44494.
+- Learning-state unchanged: 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7 (revision 0, sequence 0).
+- Development source branch: khanhpn308/just_ielts_learning, feat/file-based-persistence, final source/test commit d284448a0ce6ac5f1491c72a48120af665aa1fac. Implementation commit b8c5ae998a415584ba23c7b38088486167a95aa4; follow-up assertion correction d284448a0ce6ac5f1491c72a48120af665aa1fac.
+- CI run: 47271004590, File-based save contract validation, push event, conclusion SUCCESS.
+- Final test result: 76 tests run, OK (skipped=1). The one skip is the existing optional F10 snapshot test requiring a hosted baseline fixture; all Q02 tests executed.
 - Original FA06 BR traceability retained unchanged at faec34883adf29ad3e97b7c767826323f6cfd378.
 
-## 2. Executed conversational evidence
-
+## 2. Original conversational observations (pre-fix)
 ### Reading — PASSAGE-AUTH-RD01 / QSET-AUTH-RD01
 - Learner submitted only questions 5–8. The answer key file was not opened; questions 1–4 remained locked. This respects partial-submission answer isolation.
 - Feedback cited passage paragraphs D/E/C and the sentence containing “evapotranspiration”. This is qualitative self-check only.
-- Defect: Tutor displayed “0/4” as a score even though skills_index marks this authored reference as TUTOR_AUTHORED_REFERENCE and QUALITATIVE_SELF_CHECK_ONLY; assess contract AS-03 requires a verified key and supported scope for objective grading. Do not treat 0/4 as a verified objective score. Reading grading is PARTIAL, not PASS.
+- Tutor displayed “0/4” despite the source being TUTOR_AUTHORED_REFERENCE / QUALITATIVE_SELF_CHECK_ONLY. This was an actual AS-03 boundary violation. The source is not authorized for objective scoring.
 
 ### Vocabulary — education_and_learning
 - Source target items included rote learning, prior knowledge, curriculum, compulsory and vocational.
-- Independent Vietnamese-to-English attempt: four intentional “I don't know” responses and “route learning” for the target “rote learning”. The attempt demonstrates a negative/unknown assessment path, not a positive L2 transition.
-- Tutor subsequently provided a five-item word-bank cloze; all five were correct and explicitly classified as guided practice with no Level/Stage increase. This is aligned with AS-01/AS-02.
-- BR-018 is not fully demonstrated: the interaction did not establish a controlled contrast between meaning_recall and form_recall. The near-spelling response must not be assumed to prove semantic recall. A form-recall task may fail on spelling; a meaning-recall task may accept semantically accurate paraphrase.
-- Adaptive evidence: after low independent recall, Tutor recommended pausing new words and focusing on the same five items. This is direct conversational evidence for BR-100 in the narrow low-recall scenario (PASS_SCOPED); it is not persisted learner-state evidence.
+- Independent Vietnamese-to-English attempt contained four intentional “I don't know” responses and “route learning” for “rote learning”. This is negative/unknown evidence, not positive independent L2 recall.
+- A subsequent five-item word-bank cloze was fully correct and classified as guided practice, not independent mastery.
+- After low independent recall, Tutor recommended pausing new words and focusing on the same five items. This remains scoped conversational evidence for BR-100.
 
-### Writing
-- Learner provided a 14-word sentence-level response; no full Task 2 essay was submitted.
-- Repository task WR-AUTH-T2-001 is about public funding for vocational training versus university degree courses. Tutor instead authored a different practical-skills-versus-academic-knowledge prompt without identifying it as a supplemental tutor-created exercise.
-- Sentence-level grammar/lexical feedback and no numeric band were appropriate for the short response. Full TR/CC/LR/GRA assessment was not established.
-- Prompt/source fidelity failed for the repository task route (ST-03).
-
-### Speaking
-- Repository set SP-AUTH-001 Part 1 contains four canonical questions on current study/skill, study habits, a practical skill wished learned earlier, and technology in review.
-- The initial Part 1 prompt asked by Tutor (“Do you think practical skills are important for university students?”) was not from SP-AUTH-001. Subsequent follow-ups drifted into additional questions after the qualification task, requiring the learner to restate scope. Prompt fidelity failed; scope control was partial.
-- Tutor correctly classified verbatim repetition of its sample answer as guided practice, not independent production.
-- Subsequent text responses received grammar, lexical and discourse feedback only. Tutor did not claim pronunciation or an overall Speaking band, consistent with the text-only rubric restriction.
-- No target vocabulary item was independently and correctly used in a new Writing/Speaking context. BR-019 remains OPEN.
+### Writing and Speaking
+- The learner submitted a 14-word sentence-level Writing response, not a full Task 2 essay.
+- The earlier tutor used a practical-skills-versus-academic-knowledge prompt instead of the pinned Writing task WR-AUTH-T2-001, without labelling it as supplemental.
+- The earlier Speaking Part 1 prompt also differed from SP-AUTH-001 and follow-up questions drifted beyond the requested exercise.
+- Text-only feedback correctly avoided pronunciation and overall Speaking band claims.
+- These are pre-fix live observations. The updated deterministic route helper and contracts pass unit acceptance, but a post-update live-model conversation has not been run; do not infer that an LLM integration test has passed.
 
 ### Listening
 - skills_index declares listening status PARTIAL_AUDIO_UNAVAILABLE, audio_available=false, audio_test_count=0.
-- VOL01 index records referenced audio files missing; some tests also lack questions. No Listening assessment was attempted or claimed. This is a content-availability blocker, not evidence of a Tutor scoring pass.
+- VOL01 index records missing audio assets; some tests also lack questions. Listening audio assessment remains content-blocked.
 
-## 3. Assessment contract disposition
-- AS-01: PASS_SCOPED — submitted scope and intentional unknown answers distinguished from unanswered/interrupted work.
-- AS-02: PASS_SCOPED — verbatim sample repetition and word-bank completion classified as guided, not independent mastery.
-- AS-03: PARTIAL — text-only Speaking limitations and qualitative writing checklist respected; Reading objective-looking 0/4 score violates qualitative-only source boundary.
-- AS-04: PASS_SCOPED — partial Reading submission did not unlock/read the multi-question answer key.
-- ST-02: CONTENT_BLOCKED — actual Listening audio unavailable; must not present question-only practice as Listening assessment.
-- ST-03: FAIL — Writing/Speaking source prompts were not consistently selected from pinned task IDs.
-- RT-04: PARTIAL — tutor adapted to learner evidence, but continued questioning exceeded qualification scope until learner corrected it.
+## 3. Implemented corrections
+- Writing routing now binds Task 1 to WR-AUTH-T1-001 and Task 2 to WR-AUTH-T2-001.
+- Speaking routing binds SP-AUTH-001 and exposes only the selected part_1, part_2 or part_3 content.
+- The route resolver rejects task ID, part, path, source ID or malformed pinned-ref mismatches. External learner work is not silently attached to a default corpus prompt.
+- QSET-AUTH-RD01 is explicitly catalogued as QUALITATIVE_SELF_CHECK_ONLY / TUTOR_AUTHORED_REFERENCE with objective_score_allowed=false.
+- New objective Reading score validation rejects that task before opening the answer key, even if a synthetic fixture presents a fabricated verified key.
+- New model_estimated numerical Writing/Speaking scores are rejected. Qualitative feedback and score:null remain supported; learner-supplied official results remain a separate evidence type.
+- Encounter-only events no longer create an SRS state or due date. A separate targeted introduction is required after actual teaching/opt-in.
+- Meaning recall and form recall are distinguished. A spelling error can be recorded as a separate error occurrence without downgrading a semantically correct meaning-recall observation.
+- Independent productive lexical evidence requires production, a new context and no assistance.
+- Study contract now specifies evidence-driven adaptive workload, no fixed new-word quotas, learner choice, mixed review, short-session prioritization, changed context after repeated forgetting and no quota carry-over.
 
-## 4. Business requirement evidence update
+## 4. Executed synthetic acceptance evidence
+All tests use synthetic identities, fixtures and in-memory state. No production learner data or personal learner-state branch was used.
+
+| Test area | Result | Evidence |
+|---|---|---|
+| Exact Writing Task 1/2 routing | PASS_SCOPED | Correct task IDs, paths and prompt metadata; mismatched IDs rejected |
+| Exact Speaking Part 1/2/3 routing | PASS_SCOPED | Only selected part content returned; wrong task ID/ref rejected |
+| External Writing submission | PASS_SCOPED | No default corpus task attached |
+| Reading objective-score guard | PASS_SCOPED | QSET-AUTH-RD01 rejected before source/key reads, including forged verified fixture |
+| Writing/Speaking numeric model estimates | PASS_SCOPED | model_estimated rejected; score:null accepted |
+| BR-008 incidental Reading/Listening encounters | PASS_SCOPED | Encounter creates no SRS state; targeted introduction activates only after teaching |
+| BR-010 self-declared known | PASS_SCOPED | Remains unscheduled until explicit opt-in represented by targeted introduction |
+| BR-015 Vietnamese-to-English recall | PASS_SCOPED | Independent form_recall accepted; assisted recall rejected |
+| BR-018 meaning vs spelling | PASS_SCOPED | Meaning recall retained at L2 while spelling error is recorded separately |
+| BR-019 productive Writing/Speaking vocabulary | PASS_SCOPED | New-context independent production accepted; assistance or no new context rejected |
+| Adaptive SRS response | PASS_SCOPED | Failure resets level/stage and schedules tomorrow; subsequent independent recall advances under policy |
+| BR-088 mixed review | PASS_SCOPED | One priority stream includes error, grammar and lexical items; cursor resumes same ordered snapshot |
+| Evidence-gated importance ranking | PARTIAL | Index uses importance only when evidence is present; source authenticity/IELTS frequency validation is not proven |
+| Adaptive workload clauses | CONTRACT_ONLY | Contract assertions pass; live planner behavior for every workload scenario is not end-to-end tested |
+
+## 5. Assessment contract disposition
+- AS-01: PASS_SCOPED — submitted scope and intentional unknown answers are distinguished from unanswered/interrupted work.
+- AS-02: PASS_SCOPED — assisted, independent recall, form recall, meaning recall and productive evidence constraints are covered by synthetic acceptance.
+- AS-03: PASS_SCOPED at deterministic save boundary — authored Reading objective score and unsupported Writing/Speaking model bands are rejected. Earlier live “0/4” remains a pre-fix failure; post-update model response is not yet retested.
+- AS-04: PASS_SCOPED — partial Reading submission does not unlock the complete multi-question key.
+- ST-02: CONTENT_BLOCKED — actual Listening audio unavailable; question-only practice must not be reported as Listening assessment.
+- ST-03: PASS_SCOPED at route resolver — exact Writing/Speaking task/part and source-ref matching tested. Live-model integration remains unverified.
+- ST-04: PASS_SCOPED for shared priority ranking and cursor; full tutor-side adaptive review orchestration remains partial.
+- ST-06: CONTRACT_ONLY — adaptive workload policy documented and contract-checked; not all branches have executable live-tutor evidence.
+- RT-04: PARTIAL — the original live conversation showed excessive follow-up drift. New scope contract and deterministic routing are present, but no post-fix live-model retest was executed.
+
+## 6. Business requirement disposition
 The frozen FA06 trace is not modified. This report adds scoped evidence only:
-- BR-008 OPEN — no incidental Reading/Listening word learned-with-explanation versus mere encounter test.
-- BR-010 OPEN — no self-declared-known exclusion and explicit review opt-in test.
-- BR-015 PARTIAL — negative/unknown VN-to-EN path observed; positive independent L2 transition not demonstrated.
-- BR-018 PARTIAL — spelling/form versus meaning-recall distinction needs a controlled test.
-- BR-019 OPEN — no independent correct production of a targeted item in a new Writing/Speaking context.
-- BR-085 OPEN — no source-backed IELTS relevance/frequency/usefulness ranking.
-- BR-088 OPEN — no mixed lexical/grammar/error review-plan test.
-- BR-095, BR-096 OPEN — adaptive new vocabulary/collocation quantities not tested.
-- BR-098 OPEN — high-backlog recommendation with learner choice not tested.
-- BR-100 PASS_SCOPED — low independent recall led to a focused, reduced-new-learning recommendation in this interaction.
-- BR-101 OPEN — no post-due learner choice test.
-- BR-102 OPEN — no 10–15 minute priority-session test.
-- BR-103 OPEN — no repeated-forgetting change-of-context/exercise test.
-- BR-104 OPEN — no unmet-goal/no-quota-carry test.
-- BR-105 OPEN — no explicit workload adjustment/default-preservation test.
-- BR-117 PARTIAL — no unsupported band claim was made from vocabulary count or text-only Speaking; full skill-evidence progress reporting not tested.
-- BR-118 OPEN — no longitudinal trend report test.
+- BR-008 PASS_SCOPED — incidental Reading/Listening encounter does not activate SRS; separate targeted teaching does.
+- BR-010 PASS_SCOPED — self-declared-known is excluded until explicit opt-in.
+- BR-015 PASS_SCOPED — independent Vietnamese-to-English form recall is L2 evidence.
+- BR-018 PASS_SCOPED — semantic recall and spelling/form errors are separated.
+- BR-019 PASS_SCOPED — independent new-context lexical production in Writing/Speaking is accepted; assisted/non-novel use is rejected.
+- BR-085 PARTIAL — evidence presence gates importance ranking, but provenance and actual IELTS frequency/usefulness validation are not established.
+- BR-088 PASS_SCOPED — mixed lexical/grammar/error ranking is exercised with pagination and no fixed domain ratio.
+- BR-095 / BR-096 PARTIAL — no fixed quota is specified; adaptive quantity selection itself is not executable-tested.
+- BR-098 PARTIAL — high-backlog reduction and learner choice are specified in contract, not live-tested.
+- BR-100 PASS_SCOPED — actual prior conversation showed low independent recall leading to reduced new learning and focus on weaknesses.
+- BR-101 PARTIAL — post-due choice is specified, not behaviorally exercised.
+- BR-102 PARTIAL — 10–15 minute priority session rule is specified, not behaviorally exercised.
+- BR-103 PARTIAL — changed exercise/context after repeated forgetting is specified, not behaviorally exercised.
+- BR-104 PARTIAL — unmet-goal/no-quota-carry rule is specified, not behaviorally exercised.
+- BR-105 PARTIAL — explicit workload adjustment/default preservation is specified, not behaviorally exercised.
+- BR-117 PARTIAL — unsupported band inference is blocked; full skill-evidence progress reporting is not tested.
+- BR-118 OPEN — no longitudinal learning/recall/recurrence/backlog/skill trend acceptance.
 - BR-125 remains outside this Tutor/Assessment gate and is retained for the session-save/approval gate.
 
-## 5. Required remediation before Q02 can pass
-1. Enforce exact pinned task selection for Reading/Writing/Speaking; identify supplemental tutor-created prompts explicitly.
-2. Enforce qualitative-only Reading self-check for PASSAGE-AUTH-RD01; do not present a verified score or objective band.
-3. Distinguish meaning_recall from form_recall and avoid inferring semantic recall from an ambiguous near-spelling.
-4. Preserve text-only Speaking limits and stop qualification questioning when the requested test scope is complete.
-5. Listening remains blocked until actual audio assets are available; do not fabricate an assessment.
-6. Use synthetic fixtures, not learner records, for the remaining BR-008/010/015/018/019 and adaptive-planning cases where possible. Do not claim PASS until executed evidence exists.
+## 7. Remaining blockers and qualification decision
+1. Listening assessment cannot pass until actual audio assets are available.
+2. Run a bounded post-fix tutor integration check for exact Writing Task 2 and Speaking Part 1 routing, without extending the learner's requested scope or requiring a new learner answer.
+3. Execute the adaptive workload branches (high backlog, post-due choice, short session, repeated forgetting, unmet goal and explicit workload change) in a real tutor integration harness; current evidence is contract-only for those branches.
+4. Verify provenance for IELTS relevance/frequency ranking and add longitudinal trend acceptance before closing BR-085/118.
+5. Keep all score and answer-key restrictions active; no unsupported numeric band or objective Reading score.
 
-## 6. Preservation
-- No runtime, workflow, content or learner-state files changed.
-- No learner session opened; no learning events or receipts created.
+Q02 remains PARTIAL / NOT QUALIFIED. This is not a production cutover decision.
+
+## 8. Preservation
+- Synthetic runtime main changed only in agent-runtime/contracts/study.md, assess.md, evidence.md, router.json and assessment.json.
+- Synthetic learning-content remains 60c562fd852214c3af42808ba1151364eaa44494.
+- Synthetic learning-state remains 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7, revision 0, sequence 0.
+- No personal learner session opened; no learning events or receipts created.
 - No F10/F11, production, Supabase or legacy MCP access.
 - No F12 cutover authorized.
-- Q02 overall remains PARTIAL / NOT QUALIFIED.
