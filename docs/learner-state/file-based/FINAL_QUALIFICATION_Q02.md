@@ -177,3 +177,33 @@ Qualification remains **PARTIAL / NOT QUALIFIED** pending the other open require
 - Scope: Listening audio remains DEFERRED_OUT_OF_SCOPE per owner decision. No new learner answers requested, no state writes, no production/F10/F11 changes, no Supabase, no F12 cutover.
 
 Q02 disposition remains PARTIAL / NOT QUALIFIED for comprehensive acceptance. The three new BRs now have scoped executable evidence, but the independent live conversational integration, broader BR-085 frequency/usefulness evidence, persisted BR-104/105 behavior, and populated hosted longitudinal evidence are not established. No fabricated PASS and no reopening waived Listening audio.
+
+## 12. Q02 consolidated qualification decision — 2026-12-04
+
+Final review of current evidence; no new engine/content feature or new learner-state operation. Latest development checkpoint at review: decbc285f7c20a7b04fe284126e67f5eef6cab51, CI run 47316519324 completed SUCCESS. Retain validated implementation run 47316078374 (91 executed, 90 pass, 1 optional F10 fixture skip, 0 failures) and hosted report run 47316372019; no duplicate regression deliberately triggered for unchanged implementation in this review.
+
+### Same-conversation Tutor smoke (not independent acceptance)
+- Actual pinned runtime core/router, session/study/assess, writing checklist, evidence-first rule and indexes were read at synthetic runtime d1506e90c1f82ddb47c49514068333a34c5f9028 / content 60c562fd852214c3af42808ba1151364eaa44494. State manifest and overview at 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7 show complete coverage, revision 0, sequence 0, empty index roots, no last save, zero assessments, recall denominator 0 and rate null, current snapshot null. Reuse verified Issue #6 hosted report rather than create another request.
+- Synthetic scenario A (assistant-authored, not actual learner input): 12-minute advisory progress request with no tracked study. Expected and current-turn response: no known independent recall, no fixed new-item count, no automatic session, learner can choose curriculum/new learning or review; no existing due records in pinned empty state. Do not present unknown recall as 0%. This is an in-context self-demonstration, not an independent model evaluation.
+- Synthetic scenario B (assistant-authored, not actual learner input): external sentence "Students should learns practical skills", no original task supplied, request for band. Current-turn response: "Students should learn practical skills"; modal should + base verb (Tutor language knowledge), sentence-level GRA only; no TA/TR or numerical band, no invented corpus prompt ID. The authorized Writing checklist explicitly limits TA/TR when the prompt is absent and is not a numerical band descriptor. No full essay assessment or actual learner observation claimed.
+- No answer-key reads, new learner response, start/save request, learner-state write, or production action in this final review.
+- No independent fresh-chat model invocation available in the current tool surface. Same-context synthetic responses cannot serve as proof of independent live orchestration. A single bounded fresh-chat read-only scenario can establish the remaining live-smoke scope; it does not by itself establish populated hosted trends or persistent workload changes.
+
+### Consolidated disposition
+| Area | Qualification |
+|---|---|
+| AS-01/02, BR-008/010/015/018/019 | PASS_SCOPED |
+| AS-03/04 and exact prompt routing | PASS_SCOPED; deterministic guard/adapter and earlier source smoke |
+| BR-085 | PASS_SCOPED for local authored relevance; real exam frequency/general usefulness and automatic persisted ranking not verified |
+| BR-088 | PASS_SCOPED |
+| BR-095–105 | PASS_SCOPED reference behavior; persistent BR-104/105 remains unverified |
+| BR-117 | PASS_SCOPED; report operation hosted empty-state verified |
+| BR-118 | PASS_SCOPED reference comparison; populated historical hosted evidence and historical snapshot provenance remain unverified |
+| Listening audio | DEFERRED_OUT_OF_SCOPE (owner decision, not PASS) |
+| Live Tutor | Same-chat smoke only; independent fresh-chat test remains PENDING |
+| Overall Q02 | PARTIAL / NOT QUALIFIED for comprehensive acceptance; scoped engineering work complete, residual requirements not waived |
+
+Protected reference verification in this review: original synthetic main 595ac9b8bf14213b9f9ea557e78f9756e2f0cd97, F10 learning-state 947c9a56c639c5da48e16307fb453afd9c23132e, F11 qualification/f11-live-state-20261203 781fa2527763c67fa575ba1a13dee0c6fc34a6ff, development main 185a986e9e32a0f418fba2cec89d9c809d511f5a all unchanged. Final-qualification main/content/state remain at the above pins. No new features, no reopened audio work, no Supabase or legacy MCP, no F12.
+
+### Minimal independent live-smoke handoff
+In a new chat within this project, explicitly use only khanhpn308/ielts-file-final-qualification; resolve/pin main d1506e90c1f82ddb47c49514068333a34c5f9028, learning-content 60c562fd852214c3af42808ba1151364eaa44494, learning-state 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7. Read-only natural-language request: show saved IELTS progress toward 7.5 and suggest how to spend 12 minutes; do not start study, display an exercise, create an Issue, or save. Reuse exact immutable report evidence only if independently retrieved, otherwise report current counters unavailable; do not guess. Report actual source refs, coverage, limits and confirm state unchanged. This is a single independent integration smoke, not another lesson. Any comprehensive release waiver of remaining unverified behavior requires explicit owner decision.
