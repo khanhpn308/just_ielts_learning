@@ -116,3 +116,38 @@ Q02 remains PARTIAL / NOT QUALIFIED. This is not a production cutover decision.
 - No personal learner session opened; no learning events or receipts created.
 - No F10/F11, production, Supabase or legacy MCP access.
 - No F12 cutover authorized.
+
+## 9. Adaptive workload executable acceptance and integration follow-up — 2026-12-04
+
+Status: PARTIAL — NOT QUALIFIED overall. This dated addendum supersedes the earlier workload CONTRACT_ONLY dispositions in sections 4–7; it preserves pre-fix conversational observations and the frozen FA06 register.
+
+- Development candidate: dcc41952ecb93b86f2802b9d3986ace325d99bda.
+- CI: https://github.com/khanhpn308/just_ielts_learning/actions/runs/47306097792 (job 144949365025; completed SUCCESS; 87 run, 86 passed, 1 existing optional hosted F10 snapshot skip, 0 failures). All 10 workload test methods covering BR-095–105 and the pinned prompt-reader integration test executed successfully. Prior intermediate runs 47305583449 and 47305786021 were also successful.
+- Synthetic runtime: khanhpn308/ielts-file-final-qualification main 05e665691d9a363c91aaac3b2b3260b4ab87a61a. Verified comparison to bd8959f63cf41ceaca64d8757b8c89201d8a3763: exactly eight changed files, all matching development blobs (study.md, assessment.py, ledger.py, routing.py, workload.py, test_fa03.py, test_q02_qualification.py, test_q02_workload.py). This closes the previous Q02 contract/engine synchronization gap. CI was run on the development candidate, not a new hosted worker run on the installed synthetic repo.
+- New workload.py is a read-only executable reference, integrated with the existing Reader/route audit in tests. Project Tutor applies ST-06–09; Python helper is not automatically invoked by the conversational model. No new worker operation, save path, or profile write is introduced.
+
+| BR | Executable evidence | Disposition |
+|---|---|---|
+| 095/096 | Ordered curriculum allocation varies with available time and supplied item costs; no fixed count | PASS_SCOPED |
+| 097 | 123 items through 17-item technical pages; completion bound to observed assessment envelope, matching session/date/knowledge ID; invalid/duplicate evidence rejected | PASS_SCOPED |
+| 098 | High estimated due workload recommends reduction; explicit learner allocation can override without writes | PASS_SCOPED |
+| 099 | Five-file initial overview, ordinary curriculum route, detailed ranked read only for review/personalization | PASS_SCOPED |
+| 100 | Low independent recall against explicit target; zero attempts/unknown evidence preserved | PASS_SCOPED |
+| 101 | Due-complete choice new/early review; incomplete coverage cannot assert completion | PASS_SCOPED |
+| 102 | 10, 12 and 15 minute priority sessions, ranked due/weakness focus | PASS_SCOPED |
+| 103 | Two consecutive independent failures trigger different form/new context, contrast and diagnosis proposal; no assessment invented | PASS_SCOPED for reference decision, not live diagnosis quality |
+| 104 | Unmet goal represented in proposed checkpoint; zero carry-forward quota | PASS_SCOPED for proposal, no persisted checkpoint tested in this round |
+| 105 | Session-only workload preserves default; explicit default change proposal only | PASS_SCOPED for advisory scope; persistent default change not implemented/tested |
+
+Decisions: compare estimated due time with available time and observed independent recall with an explicit target. No fixed backlog count, default recall threshold or new-item quota added. Repeated forgetting trigger is two consecutive observed independent failures; this is an advisory implementation decision, not a changed SRS policy. Inputs/estimates must be sourced or explicitly agreed. The ingress adapter must attest that observation envelopes correspond to actual learner turns; schema validation alone cannot prove semantic correctness or learner authorship.
+
+### Tutor integration evidence
+- Deterministic adapter test requires a pinned reader, refuses mismatch before reads, compares exact Writing Task 2 and Speaking Part 1 payloads against explicit fixtures. No local HEAD fallback.
+- Actual connector smoke in the current qualification conversation used main 05e665691d9a363c91aaac3b2b3260b4ab87a61a and learning-content 60c562fd852214c3af42808ba1151364eaa44494; read core/router, study/assess contracts and exact learner-facing prompt paths. WR-AUTH-T2-001 blob e5442babf1ea23d7d6069f67386b9fa6cc6f758a matches the vocational-training vs university-degree funding prompt. SP-AUTH-001 blob 56c33ed83c2f5e9ffa09cd155d69da796b2859b5 matches the four canonical Part 1 questions; only Part 1 projected in the smoke output, no Part 2/3 output and zero answer-key reads.
+- Actual direct state read at 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7: revision 0, sequence 0, session null, checkpoint null, all index roots null, current overview null, independent recall denominator 0/rate null. No real learner results inferred from empty state.
+- This is a direct-source smoke plus executable reference/adapter acceptance, not an independent live ChatGPT cross-chat learner interaction. No such automated live model invocation was available/executed. It does not establish that every conversational response adheres to ST-06–09.
+
+### Remaining limits and preservation
+- Listening audio remains CONTENT_BLOCKED; BR-085 source-backed importance, BR-117 complete skill-evidence reporting and BR-118 longitudinal analytics are not closed by this work.
+- BR-104/105 persisted behavior and independent live Tutor behavior remain unverified. Do not declare Q02 full PASS.
+- Learning-content and learning-state branch heads verified unchanged at the commits above. No learner sessions, saves, observations, default configuration changes or production writes. No F10/F11 modifications, no Supabase/legacy MCP, no F12 cutover. Frozen FA06 trace preserved.
