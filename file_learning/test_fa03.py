@@ -1,10 +1,11 @@
 """FA03 regression: fabricated inputs only; no actual answer material."""
 import unittest
 import json
+from unittest.mock import patch
 from copy import deepcopy
 from uuid import UUID
 
-from file_learning.assessment import binding, validate_new_practice
+from file_learning.assessment import ASSESSMENT_CATALOG, binding, validate_new_practice
 from file_learning.routing import plan
 from file_learning.records import validate_observation
 from file_learning.storage import ACTIVE, MANIFEST, OVERVIEW, process, record, _ledger, _replay
@@ -13,15 +14,21 @@ from file_learning.test_storage import Memory, INSTALLATION, OPENED, NOW, SESSIO
 from file_learning.test_records import observation
 
 RID="QSET-AUTH-RD01"
+SYNTH_RID="QSET-SYNTHETIC-01"
 LID="TEST-IELTS-VOL01-01-LIS"
 REPO="example/fixture"
 COMMIT="a"*40
+SYNTH_CATALOG={**ASSESSMENT_CATALOG,SYNTH_RID:{
+    "prompt_path":"knowledge/reading/questions/QSET-SYNTHETIC-01.json",
+    "path":"knowledge/reading/answer_keys/ANS-QSET-SYNTHETIC-01.json",
+    "grading_scope":"OBJECTIVE_PRACTICE_ALLOWED","objective_score_allowed":True,
+}}
 
 def src(path, task, commit=COMMIT):
     return dict(repository=REPO, commit=commit, path=path, source_id=task, locator=task)
 
-def fixture(skill="reading"):
-    task=RID if skill=="reading" else LID
+def fixture(skill="reading", task=None):
+    task=task or (RID if skill=="reading" else LID)
     pp,kp=binding(skill,task)
     ids=[f"fictional-{n}" for n in range(1,9 if skill=="reading" else 41)]
     questions=[{"question_id":q} for q in ids]
@@ -89,38 +96,48 @@ class FA03Tests(unittest.TestCase):
 
     def test_D03_D04_atomic_reject_and_positive_verified_fixture(self):
         for skill in ("reading","listening"):
-            row,docs=fixture(skill)
-            for mode in ("wrong_path","unverified","partial","wrong_score","mismatched_commit","unsupported_estimate"):
-                with self.subTest(skill=skill,mode=mode):
-                    bad=deepcopy(row); material=deepcopy(docs); p=bad["payload"]
-                    if mode=="wrong_path": p["rubric_ref"]=bad["source_refs"][0]
-                    if mode=="unverified":
-                        k=material[p["rubric_ref"]["path"]]
-                        if skill=="reading":
-                            k.update(verification_status="tutor_authored_reference",official_answer_authority=False)
-                        else: k["items"][0]["answer_provenance_status"]="unverified"
-                    if mode=="partial": p["submitted_scope"]=p["submitted_scope"][:4]
-                    if mode=="wrong_score": p["score"]["value"]-=1
-                    if mode=="mismatched_commit": p["rubric_ref"]["commit"]="b"*40
-                    if mode=="unsupported_estimate": p["score"]["type"]="model_estimated"
-                    store=SourceMemory(material)
-                    process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
-                    h=store.head()
-                    with self.assertRaises(ValueError):
-                        process(store,request("save",session_id=SESSION,base_revision=1,lock_generation=1,
-                            save_id=SAVE,observations=[bad],checkpoint="fixture"),INSTALLATION,NOW)
-                    self.assertEqual(store.head(),h)
-                    if mode in ("wrong_path","partial","mismatched_commit","unsupported_estimate"):
-                        self.assertNotIn(row["payload"]["rubric_ref"]["path"],store.source_reads)
-            store=SourceMemory(docs)
-            process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
-            req=request("save",session_id=SESSION,base_revision=1,lock_generation=1,save_id=SAVE,
-                        observations=[row],checkpoint="fixture")
-            result=process(store,req,INSTALLATION,NOW)
-            self.assertEqual(result["status"],"SAVED")
-            self.assertEqual(process(store,req,INSTALLATION,NOW),result)
-            self.assertEqual(record(store,store.head(),ACTIVE),{"session":None})
-            self.assertEqual(record(store,store.head(),MANIFEST)["sequence"],1)
+            task=SYNTH_RID if skill=="reading" else LID
+            catalog=SYNTH_CATALOG if skill=="reading" else ASSESSMENT_CATALOG
+            with patch("file_learning.assessment.ASSESSMENT_CATALOG",catalog):
+                row,docs=fixture(skill,task=task)
+                for mode in ("wrong_path","unverified","partial","wrong_score","mismatched_commit","unsupported_estimate"):
+                    with self.subTest(skill=skill,mode=mode):
+                        bad=deepcopy(row); material=deepcopy(docs); p=bad["payload"]
+                        if mode=="wrong_path": p["rubric_ref"]=bad["source_refs"][0]
+                        if mode=="unverified":
+                            k=material[p["rubric_ref"]["path"]]
+                            if skill=="reading":
+                                k.update(verification_status="tutor_authored_reference",official_answer_authority=False)
+                            else: k["items"][0]["answer_provenance_status"]="unverified"
+                        if mode=="partial": p["submitted_scope"]=p["submitted_scope"][:4]
+                        if mode=="wrong_score": p["score"]["value"]-=1
+                        if mode=="mismatched_commit": p["rubric_ref"]["commit"]="b"*40
+                        if mode=="unsupported_estimate": p["score"]["type"]="model_estimated"
+                        store=SourceMemory(material)
+                        process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
+                        h=store.head()
+                        with self.assertRaises(ValueError):
+                            process(store,request("save",session_id=SESSION,base_revision=1,lock_generation=1,
+                                save_id=SAVE,observations=[bad],checkpoint="fixture"),INSTALLATION,NOW)
+                        self.assertEqual(store.head(),h)
+                        if mode in ("wrong_path","partial","mismatched_commit","unsupported_estimate"):
+                            self.assertNotIn(row["payload"]["rubric_ref"]["path"],store.source_reads)
+                store=SourceMemory(docs)
+                process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
+                req=request("save",session_id=SESSION,base_revision=1,lock_generation=1,save_id=SAVE,
+                            observations=[row],checkpoint="fixture")
+                result=process(store,req,INSTALLATION,NOW)
+                self.assertEqual(result["status"],"SAVED")
+                self.assertEqual(process(store,req,INSTALLATION,NOW),result)
+                self.assertEqual(record(store,store.head(),ACTIVE),{"session":None})
+                self.assertEqual(record(store,store.head(),MANIFEST)["sequence"],1)
+
+    def test_authored_reading_reference_cannot_be_scored_even_with_a_forged_verified_fixture(self):
+        row,docs=fixture("reading")
+        calls=[]
+        with self.assertRaisesRegex(ValueError,"UNVERIFIED_SCORE_EVIDENCE"):
+            validate_new_practice(row,lambda ref: calls.append(ref["path"]) or docs[ref["path"]])
+        self.assertEqual(calls,[])
 
     def test_modality_and_checklist_boundaries(self):
         row,docs=fixture("listening")
@@ -140,7 +157,8 @@ class FA03Tests(unittest.TestCase):
             validate_new_practice(row,lambda _:None)
 
     def test_D05_bounded_pinned_scores_and_replay(self):
-        row,docs=fixture()
+        with patch("file_learning.assessment.ASSESSMENT_CATALOG",SYNTH_CATALOG):
+            row,docs=fixture("reading",task=SYNTH_RID)
         rows=[]
         for i in range(23):
             a=deepcopy(row)
@@ -150,10 +168,11 @@ class FA03Tests(unittest.TestCase):
                     provenance="synthetic_supplied_result"),rubric_ref=None)
             rows.append(a)
         store=SourceMemory(docs)
-        process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
-        req=request("save",session_id=SESSION,base_revision=1,lock_generation=1,save_id=SAVE,
-                    observations=rows,checkpoint="fixture")
-        result=process(store,req,INSTALLATION,NOW)
+        with patch("file_learning.assessment.ASSESSMENT_CATALOG",SYNTH_CATALOG):
+            process(store,request("start",session_id=SESSION,base_revision=0,purpose="fixture"),INSTALLATION,OPENED)
+            req=request("save",session_id=SESSION,base_revision=1,lock_generation=1,save_id=SAVE,
+                        observations=rows,checkpoint="fixture")
+            result=process(store,req,INSTALLATION,NOW)
         h=store.head()
         common=dict(as_of="2024-02-29",period="daily",start=None,end=None,skill="reading",
                     topic="fa03",knowledge_kind=None,commit=None)

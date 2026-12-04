@@ -59,6 +59,47 @@ def material_paths(material, topic=None, item=None, part=None):
     return route["prompt"]
 
 
+
+def resolve_prompt(material, *, part=None, task_id=None, source_ref=None):
+    """Resolve one exact Writing Task or Speaking Part against a pinned source ref."""
+    if material not in {"writing", "speaking"}:
+        raise ValueError("EXACT_PROMPT_UNAVAILABLE")
+    route = MATERIALS[material]
+    selected_part = part or route.get("default_part")
+    if material == "writing":
+        path = route.get("parts", {}).get(selected_part)
+        expected_id = route.get("task_ids", {}).get(selected_part)
+    else:
+        path = route.get("prompt", [None])[0]
+        expected_id = route.get("task_id")
+        part_key = route.get("part_keys", {}).get(selected_part)
+    if not path or not expected_id or (task_id is not None and task_id != expected_id):
+        raise ValueError("EXACT_PROMPT_MISMATCH")
+    if (not isinstance(source_ref, dict) or source_ref.get("path") != path
+            or source_ref.get("source_id") != expected_id
+            or not isinstance(source_ref.get("commit"), str)
+            or not re.fullmatch(r"[0-9a-f]{40}", source_ref["commit"])
+            or not isinstance(source_ref.get("repository"), str)
+            or not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", source_ref["repository"])
+            or not isinstance(source_ref.get("locator"), str) or not source_ref["locator"]):
+        raise ValueError("PROMPT_REF_MISMATCH")
+    prompt = document(path)
+    if material == "writing":
+        if prompt.get("task_id") != expected_id or prompt.get("part") != selected_part:
+            raise ValueError("EXACT_PROMPT_MISMATCH")
+        content = prompt.get("prompt")
+        if not isinstance(content, str) or not content.strip():
+            raise ValueError("EXACT_PROMPT_UNAVAILABLE")
+    else:
+        if prompt.get("speaking_set_id") != expected_id or not part_key or part_key not in prompt:
+            raise ValueError("EXACT_PROMPT_MISMATCH")
+        content = prompt[part_key]
+        if not isinstance(content, dict):
+            raise ValueError("EXACT_PROMPT_UNAVAILABLE")
+    return {"skill": material, "task_id": expected_id, "part": selected_part,
+            "path": path, "source_ref": dict(source_ref), "prompt_content": content}
+
+
 def plan(intents, *, active_session=False, in_chat_resume=False, topic=None, item=None,
          part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True, prompt_ref=None, read_prompt=None):
     """Return ordered paths. File refs are assigned by the caller to the pinned snapshots."""

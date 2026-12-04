@@ -1,5 +1,6 @@
 {
   "QSET-AUTH-RD01": {
+    "prompt_path": "knowledge/reading/questions/QSET-AUTH-RD01.json",
     "path": "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json",
     "question_ids": [
       "Q-AUTH-RD01-001",
@@ -10,7 +11,10 @@
       "Q-AUTH-RD01-006",
       "Q-AUTH-RD01-007",
       "Q-AUTH-RD01-008"
-    ]
+    ],
+    "grading_scope": "QUALITATIVE_SELF_CHECK_ONLY",
+    "key_status": "TUTOR_AUTHORED_REFERENCE",
+    "objective_score_allowed": false
   },
   "listening": {
     "key_pattern": "library/private/staging/normalized/listening_materials/answer_keys/{id}_key.json"

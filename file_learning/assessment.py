@@ -1,16 +1,23 @@
 """Assessment scope and new-score provenance checks (no state migration)."""
 import re
+from pathlib import Path
 
 from file_learning.records import parse_object
 
+ROOT = Path(__file__).resolve().parents[1]
+ASSESSMENT_CATALOG = parse_object((ROOT / "agent-runtime/assessment.json").read_bytes(), max_bytes=128 * 1024)
 LISTENING = "library/private/staging/normalized/listening_materials/"
-READING_TASK = "QSET-AUTH-RD01"
 
 
 def binding(skill, task):
-    if skill == "reading" and task == READING_TASK:
-        return ("knowledge/reading/questions/QSET-AUTH-RD01.json",
-                "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json")
+    if skill == "reading":
+        entry = ASSESSMENT_CATALOG.get(task)
+        if not isinstance(entry, dict):
+            return None
+        prompt_path, key_path = entry.get("prompt_path"), entry.get("path")
+        if isinstance(prompt_path, str) and isinstance(key_path, str):
+            return prompt_path, key_path
+        return None
     if skill == "listening" and isinstance(task, str) and re.fullmatch(r"TEST-IELTS-VOL[0-9]{2}-[0-9]{2}-LIS", task):
         return (f"{LISTENING}learner_tests/{task}.json",
                 f"{LISTENING}answer_keys/{task}_key.json")
@@ -63,17 +70,21 @@ def validate_new_practice(row, read_source):
     if score is None:
         return
     skill, task, rubric = p["skill"], p["task_id"], p["rubric_ref"]
+
     def need(ok):
         if not ok:
             raise ValueError("UNVERIFIED_SCORE_EVIDENCE")
+
     if score["type"] == "official":
-        # Preserve the existing official_result channel; this is supplied evidence,
-        # not an assertion of external issuer authentication.
+        # Supplied official_result is separate evidence, not authenticated by the worker.
         return
     if score["type"] == "model_estimated":
-        # Current installed Writing/Speaking rubrics are qualitative checklists.
-        # Do not infer a numeric band from them or from an arbitrary source path.
+        # Installed Writing/Speaking rubrics are qualitative checklists, not band descriptors.
         raise ValueError("UNVERIFIED_SCORE_EVIDENCE")
+    if skill == "reading":
+        entry = ASSESSMENT_CATALOG.get(task)
+        need(entry is not None and entry.get("grading_scope") == "OBJECTIVE_PRACTICE_ALLOWED"
+             and entry.get("objective_score_allowed") is True)
     paths = binding(skill, task)
     need(paths and rubric and rubric["path"] == paths[1] and rubric["source_id"] == task)
     prompts = [s for s in row["source_refs"] if prompt_bound(skill, task, s)
@@ -100,12 +111,15 @@ def validate_new_practice(row, read_source):
         items = {x.get("question_id"): x for x in entries}
         need(set(items) == set(scope) and all(x.get("answer_provenance_status") == "verified"
              and x.get("source_key_ref") and x.get("validation_flags") == [] for x in entries))
-    # A complete submitted answer map and per-item accepted values are needed to
-    # reproduce a raw score. No inferred bands; no claiming audio was inspected by code.
+    # Reproduce the raw score from the complete submitted map; never infer a band.
     try:
+        from file_learning.records import parse_object
         submission = parse_object(p["evidence"].encode(), max_bytes=16384)
         need(set(submission) == set(scope) and all(isinstance(v, str) and v.strip() for v in submission.values()))
-        def norm(v): return " ".join(v.casefold().split())
+
+        def norm(v):
+            return " ".join(v.casefold().split())
+
         count = 0
         for q in scope:
             item = items[q]

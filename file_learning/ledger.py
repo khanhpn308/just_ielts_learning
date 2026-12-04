@@ -96,6 +96,9 @@ def apply_event(states, event, installation_id, *, imported=None):
         states[key] = state
         return
     key = identity(event)
+    if kind == "encounter":
+        # Exposure is history only. It must not create or activate an SRS projection.
+        return
     item = event["payload"]
     prior = states.get(key)
     if kind == "introduction":
