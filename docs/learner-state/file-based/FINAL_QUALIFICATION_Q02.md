@@ -207,3 +207,66 @@ Protected reference verification in this review: original synthetic main 595ac9b
 
 ### Minimal independent live-smoke handoff
 In a new chat within this project, explicitly use only khanhpn308/ielts-file-final-qualification; resolve/pin main d1506e90c1f82ddb47c49514068333a34c5f9028, learning-content 60c562fd852214c3af42808ba1151364eaa44494, learning-state 6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7. Read-only natural-language request: show saved IELTS progress toward 7.5 and suggest how to spend 12 minutes; do not start study, display an exercise, create an Issue, or save. Reuse exact immutable report evidence only if independently retrieved, otherwise report current counters unavailable; do not guess. Report actual source refs, coverage, limits and confirm state unchanged. This is a single independent integration smoke, not another lesson. Any comprehensive release waiver of remaining unverified behavior requires explicit owner decision.
+
+
+## 13. Independent Live Tutor Integration smoke — recorded 2026-12-05 (ICT)
+
+Status: **PASS_SCOPED for the bounded independent, read-only Tutor smoke. Overall Q02 remains PARTIAL / NOT QUALIFIED.** This addendum records the independent-chat report supplied on 2026-12-04 and the subsequent direct source verification. It does not claim full adaptive-workload or release qualification.
+
+### Checkpoint location correction
+
+- The Q02 checkpoint is stored in the development repository `khanhpn308/just_ielts_learning`, branch `feat/file-based-persistence`, at commit `21244030977ec311c6aff304c91a5cf88e0bbf0b`, path `docs/learner-state/file-based/FINAL_QUALIFICATION_Q02.md`.
+- The earlier HTTP 404/422 occurred because that development checkpoint SHA was queried in the separate synthetic qualification repository `khanhpn308/ielts-file-final-qualification`. The commit exists at the development repository ref above. This is a repository-reference correction, not a missing-checkpoint blocker.
+- No checkpoint or runtime file was read from an alternative learner-state repository.
+
+### Independently pinned sources re-read
+
+Repository: `khanhpn308/ielts-file-final-qualification`
+
+| Source | Immutable ref | Exact path | Blob SHA |
+|---|---|---|---|
+| Runtime | `d1506e90c1f82ddb47c49514068333a34c5f9028` | `agent-runtime/core.md` | `68e8dc08230877b2ac21b6a0f56353f20e5f275e` |
+| Runtime | `d1506e90c1f82ddb47c49514068333a34c5f9028` | `agent-runtime/router.json` | `ac298485513de3d4a34f458a1e203b3061e0863a` |
+| Runtime | `d1506e90c1f82ddb47c49514068333a34c5f9028` | `agent-runtime/contracts/session.md` | `0f7b5734473ff2459223fb917090dc181bad81fa` |
+| Learning content | `60c562fd852214c3af42808ba1151364eaa44494` | `principles/general/weekly-fluency-schedule.md` (GN-WF-001) | `acd6b43e4fed62284222f882bf8c9fb6001c4e32` |
+| Learner state | `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7` | `progress/manifest.json` | `39f6bf5c1dfc5fdb0163a6e0de1b035ac4a671ee` |
+| Learner state | `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7` | `progress/profile.json` | `01c3b8220a014c24caa7aa8b76de6c7cc31f0458` |
+| Learner state | `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7` | `progress/active-session.json` | `435d108a8d6d051463427e2ef5d861dcd6a533e8` |
+| Learner state | `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7` | `progress/checkpoint.json` | `922d7251bda31188487b334b5878e53bfaf30133` |
+| Learner state | `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7` | `progress/analytics/overview.json` | `fc35aad7921ee8466d8de0adfc97939ce33cf01c` |
+
+### Read-only Tutor smoke result
+
+The independent chat request was limited to: report saved progress toward IELTS 7.5 and recommend how to use 12 minutes. It explicitly excluded starting a study session, presenting an exercise, creating an Issue, saving, or changing learner data.
+
+Direct pinned-state evidence:
+- Target band: 7.5; timezone: Asia/Bangkok.
+- Learner revision: 0; sequence: 0; coverage: complete; all index roots null; last_save null.
+- Active session: null; checkpoint: null.
+- Saved sessions: 0; assessments: 0; study duration unavailable.
+- Independent lexical recall denominator: 0 and rate: null. No skill band or overall band can be established from this state; all four skills remain without score evidence.
+
+Observed Tutor response, as recorded in the independent-chat report:
+- It reported the empty saved state accurately and did not infer an IELTS band or recall percentage.
+- It proposed a 12-minute Speaking Fluency block: 1 minute preparation, 4/3/2-minute speaking rounds, and 2 minutes self-check/correction.
+- GN-WF-001 supports Friday 4/3/2 practice and explicitly says it is Speaking-oriented. The 12-minute allocation is a tutor-derived adjustment, not a duration prescribed by GN-WF-001; the response identified it as an adjustment.
+- No tracked session, exercise, learning observation, save request, Issue, or learner-state write was made.
+
+This satisfies the single bounded independent-chat smoke specified in section 12: correct pinned-source use, honest reporting of empty progress, a source-grounded short study recommendation, and read-only behavior. It is **PASS_SCOPED**, not proof of every conversational route, every adaptive-workload branch, or a populated learner-history report.
+
+### Preserved limits and final disposition
+
+| Area | Disposition |
+|---|---|
+| Independent Live Tutor read-only smoke | PASS_SCOPED |
+| Runtime/content/state source pinning | PASS |
+| Progress report on empty synthetic state | PASS_SCOPED |
+| 12-minute study recommendation | PASS_SCOPED |
+| Learner-state read-only integrity | PASS |
+| BR-085 general IELTS exam-frequency/usefulness evidence | NOT VERIFIED beyond local authored relevance |
+| BR-104/105 persisted behavior | NOT VERIFIED |
+| BR-118 populated hosted longitudinal history and historical snapshot provenance | NOT VERIFIED |
+| Listening audio | DEFERRED_OUT_OF_SCOPE by owner decision |
+| Comprehensive Q02 | PARTIAL / NOT QUALIFIED |
+
+The three qualification branch heads were verified before this checkpoint update and remain the required immutable pins: main `d1506e90c1f82ddb47c49514068333a34c5f9028`, learning-content `60c562fd852214c3af42808ba1151364eaa44494`, and learning-state `6a5556ef198a0a4111d4c7792d14ce5c6cd58fc7`. This addendum changes only this Q02 report in the development repository. No qualification branch, learner-state record, production data, F10/F11, Supabase, or F12 cutover was modified. No new regression suite was run because no implementation or runtime code changed.
