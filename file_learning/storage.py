@@ -444,6 +444,15 @@ def _report(store, head, manifest, payload):
                 "current": current(states, as_of=payload["as_of"],
                                    maintenance_coverage=manifest["maintenance_through"],
                                    coverage=manifest["coverage"])}
+    # Derived read-only skill evidence includes unscored attempts; no persisted schema change.
+    from file_learning.q02_progress import skill_progress
+    selected_facts = [f for f in facts if
+                      (not payload["skill"] or f.get("skill")==payload["skill"] or payload["skill"] in f.get("skills",[]))
+                      and (not payload["topic"] or payload["topic"] in f.get("topics",[]))
+                      and (not payload["knowledge_kind"] or f.get("knowledge_kind")==payload["knowledge_kind"])]
+    response["skill_progress"] = skill_progress(selected_facts, bounds=bounds,
+                         target=record(store,head,PROFILE)["band_target"], coverage=manifest["coverage"])
+    response["skill_progress"]["skill_filter"] = payload["skill"]
     # Preserve bounded ordinary overview. Skill reports default to a first page;
     # explicit score_limit/score_cursor also work across skills.
     limit = payload.get("score_limit", 10 if payload["skill"] in
