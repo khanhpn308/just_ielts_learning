@@ -243,7 +243,7 @@ class Q02QualificationTests(unittest.TestCase):
         self.assertTrue(first["complete"] and second["complete"])
 
     def test_adaptive_workload_contract_has_no_fixed_quota_or_forced_choice(self):
-        contract = (ROOT / "agent-runtime/contracts/study.md").read_text()
+        contract = (ROOT / "agent-runtime/contracts/study.md").read_text().lower()
         for phrase in ("high backlog", "low recent independent recall", "learner decides",
                        "fixed daily vocabulary or collocation quotas", "10–15 minute session",
                        "changed exercise form or context", "without carrying any new-item quota",
