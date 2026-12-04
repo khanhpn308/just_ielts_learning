@@ -27,7 +27,7 @@ Scope: Tutor behavior, source fidelity, assessment boundaries, adaptive response
 - Adaptive evidence: after low independent recall, Tutor recommended pausing new words and focusing on the same five items. This is direct conversational evidence for BR-100 in the narrow low-recall scenario (PASS_SCOPED); it is not persisted learner-state evidence.
 
 ### Writing
-- Learner provided a 15-word sentence-level response; no full Task 2 essay was submitted.
+- Learner provided a 14-word sentence-level response; no full Task 2 essay was submitted.
 - Repository task WR-AUTH-T2-001 is about public funding for vocational training versus university degree courses. Tutor instead authored a different practical-skills-versus-academic-knowledge prompt without identifying it as a supplemental tutor-created exercise.
 - Sentence-level grammar/lexical feedback and no numeric band were appropriate for the short response. Full TR/CC/LR/GRA assessment was not established.
 - Prompt/source fidelity failed for the repository task route (ST-03).
