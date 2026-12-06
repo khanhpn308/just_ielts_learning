@@ -21,7 +21,7 @@ The canonical template is shared by all new users. Every learner operates agains
 
 ## 2. Canonical template contents and hard exclusions
 
-The template's only required branch is `main`. Its default branch contains:
+At release, the template exposes exactly one branch, `main`. Its default branch contains:
 
 - `agent-runtime/`: tutor runtime, router, contracts and Project instructions;
 - `file_learning/`: persistence worker, schemas, installer/bootstrap and tests;
@@ -38,7 +38,7 @@ The template must not contain any learner-specific state or installation artifac
 - no learner save Issues, retry comments, worker results, Actions artifacts or logs;
 - no automatic action that writes to the template repository.
 
-The template workflow must be inert on the canonical template itself. All privileged jobs must require a verified fork event, and the worker must independently reject the template repository. Disable Actions on the template where possible; do not use the template as a test installation.
+The template workflow must be inert on the canonical template itself. All privileged jobs must require a verified fork event, and the worker must independently reject the template repository. Disable Actions on the template where possible; do not use the template as a test installation. Do not use template Issues for learner requests. Pull-request checks must reject any contribution containing learner-state, `progress/**`, receipts, checkpoints or personal configuration; never merge such a change. Because a public pull request can expose its diff even without merging, the onboarding guide must explicitly prohibit submitting learner progress to the template.
 
 CI may run deterministic tests against synthetic fixtures. Synthetic test fixtures are not production learner records and must not be populated from real users.
 
