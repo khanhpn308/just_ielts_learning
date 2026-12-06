@@ -21,7 +21,7 @@ JUST IELTS (GitHub File-Based Persistence architecture) has progressed from `PAR
 All release-critical engineering defects (`DEF-01` BR-038 Mastered-entry L3 guard, `DEF-02` `assess_error` strict outcome validation, `DEF-03` `benchmark.py` `MutationStore`) and remaining implementation gaps (`BR-105` minimal authorized `set_workload_default` persistence, `BR-085` multi-skill authored relevance + 5-category provenance, `BR-118` grammar trend deltas + snapshot provenance) have been resolved. All **106/106** automated unit, integration, negative, property/invariant, and historical F10 snapshot tests pass (`0` failures). Native hosted end-to-end execution across **17 GitHub Issues** (#7–#23) on private `khanhpn308/ielts-file-final-qualification` — including full natural-learning save, BR-125 pre-approval summary edit, BR-104 persisted unmet goal, BR-105 native comment-retry write, D06 native request-branch write fallback, write terminal replay suppression, SE-07 receipt verification on all 3 writes, populated BR-117 multi-skill report, fresh-process cross-chat recovery, owner-authenticated 3-scope export, and multi-week BR-118 longitudinal trends across distinct real commits — passed with **0% error rate** and **0 duplicate publications**. Seven evidence-driven performance optimizations delivered **8.15×** faster design-scale date-rollover saves, **7.52×** faster maintenance batches, **8.27×** faster Git object reads, and **20–45%** faster hosted GitHub Actions read workers without compromising integrity or security.
 
 Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` because:
-1. Owner must visually verify **Installed GitHub Apps** on the target repository (`user/installations` is HTTP 403 via OAuth CLI).
+1. Owner must visually verify **Installed GitHub Apps** and connector access for each learner fork (`user/installations` is HTTP 403 via OAuth CLI).
 2. The owner has selected one public template with no learner progress; each learner's direct public fork becomes their isolated production store. The frozen candidate requires private independent repositories and rejects forks; fork-aware implementation and a dedicated public synthetic template/fork qualification are required before F12.
 3. Live multi-turn ChatGPT Web conversational write/adaptive sessions (beyond the previously qualified read-only smoke) must be observed during initial personal pilot usage.
 4. Proposed latency budgets require owner sign-off, and target-size (30k items / 100k rows) performance was measured locally rather than on a live 30k-item hosted repository (`_report` full-ledger scan is fast for personal pilot volumes, monitor as history grows).
@@ -61,15 +61,17 @@ Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` be
 
 ---
 
-## 4. Required Owner Actions Before F12 Personal Pilot Cutover
+## 4. Required Owner Actions Before F12 Template Publication
 
-1. **Verify Installed GitHub Apps (Q03):** Before production use, visually verify GitHub Settings → Applications → Installed GitHub Apps and grant the owner-authorized GitHub Connector access to the new public production repository as required. This is a functional integration/access check, not a confidentiality control.
-2. **Public visibility accepted:** On 2026-12-06 the owner accepted public read access to all learner-state data, Issues/comments, receipts and repository history. Public disclosure is intentional; external copies may persist.
-3. **Accept Proposed Pilot Conditions & Latency Budgets:** Review `PERFORMANCE_BENCHMARK_REPORT.md` (proposed budgets: ~17–31s hosted Issue E2E) and scope boundaries (Listening audio deferred, no off-provider backup, BR-085 local relevance only, BR-135 GitHub provider retention limits).
-4. **Complete public-mode qualification before F12:** Update the installer, worker, workflow gates and runtime request contracts; pass the dedicated public synthetic owner-only-write qualification; verify no other human has write/admin access or unauthorized write-enabled app/key.
-5. **Authorize F12 & Provision Empty Public Repo:** Only after public-mode qualification passes, issue explicit **F12 GO**, create an empty public repo `khanhpn308/<PROD_REPO>`, and run the approved bootstrap + ChatGPT Project smoke documented in `F12_PRODUCTION_CUTOVER_PLAN.md`.
+1. **Finalize the canonical template identity:** Confirm the proposed public repository name `khanhpn308/just-ielts-template`. It must be a single clean template, not a learner production instance.
+2. **Implement fork-aware runtime:** Update the worker, bootstrap, workflow, sync upstream and runtime/router/request/Project contracts. Remove private-only and independent-repository assumptions.
+3. **Pass public synthetic qualification:** Use a disposable public synthetic template/fork pair. Prove template immutability, zero learner-state in the template, first-use initialization inside the fork, owner-only write, cross-fork isolation, save/receipt/recovery and content-sync isolation.
+4. **Verify integration and write access:** Confirm the GitHub Connector can access each fork. Each fork must have no additional human write/admin collaborators or unapproved write-enabled app/key.
+5. **Accept public disclosure:** A public fork exposes progress, answers, mistakes, Issues/comments, receipts and commit history. Owner-only write is not confidentiality.
+6. **Confirm onboarding:** Each learner forks the one template, enables GitHub Actions once (GitHub does not run workflows in new forks by default), ensures Issues are enabled, connects GitHub to ChatGPT and starts learning. First-use branches are initialized automatically.
+7. **Explicit F12 GO:** Only after the above evidence passes may the owner authorize template publication and any owner-specific real production initialization.
 
-The existing `CONDITIONAL_GO` does not authorize public production use. The current candidate remains qualified only for the private deployment profile.
+The proposed template has not been created. The existing `CONDITIONAL_GO` applies only to the historical private candidate and does not qualify or authorize the public template/fork model.
 
 ---
 
