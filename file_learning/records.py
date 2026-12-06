@@ -40,7 +40,8 @@ def parse_object(raw, *, max_bytes):
     try:
         value = json.loads(raw.decode("utf-8"), object_pairs_hook=unique_keys,
                            parse_constant=finite_number, parse_float=finite_number)
-        canonical(value)  # Reject unpaired Unicode surrogates, including escaped ones.
+        if b"\\ud" in raw or b"\\uD" in raw:
+            canonical(value)  # Reject unpaired Unicode surrogates, including escaped ones.
     except (ValueError, RecursionError):
         raise ValueError("INVALID_JSON") from None
     if not isinstance(value, dict):

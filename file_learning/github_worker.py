@@ -51,6 +51,7 @@ class GitHub:
         self.metrics = {"github_calls": 0, "git_fetches": 0}
         self.known = set()
         self.sources = set()
+        self._batch = None
         self.metadata = self.api_json(f"repos/{repository}")
         require(self.metadata["id"] == repository_id and self.metadata["private"] is True
                 and self.metadata["fork"] is False, "PRIVATE_INSTALLATION_REQUIRED")
@@ -75,23 +76,60 @@ class GitHub:
     def head(self):
         return self.ref(STATE_BRANCH)["object"]["sha"]
 
+    def _close_batch(self):
+        proc, self._batch = self._batch, None
+        if proc is not None:
+            try:
+                proc.stdin.close()
+                proc.wait(timeout=5)
+            except (OSError, subprocess.SubprocessError):
+                proc.kill()
+
+    def __del__(self):
+        try:
+            self._close_batch()
+        except Exception:
+            pass
+
     def _fetch(self, commit):
         require(isinstance(commit, str) and SHA.fullmatch(commit), "INVALID_COMMIT")
         if commit not in self.known:
             args = ["git", "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential",
                     "fetch", "--no-tags", "--depth=1", f"https://github.com/{self.repository}.git", commit]
             require(not command(args).returncode, "GITHUB_UNCERTAIN")
+            self._close_batch()
             self.metrics["git_fetches"] += 1
             self.known.add(commit)
 
     def read(self, head, path, *, optional=False):
         validate_path(path)
         self._fetch(head)
-        result = command(["git", "show", f"{head}:{path}"])
-        if optional and result.returncode and b"does not exist" in result.stderr:
-            return None
-        require(not result.returncode, "PINNED_FILE_UNAVAILABLE")
-        return result.stdout
+        if self._batch is None or self._batch.poll() is not None:
+            self._batch = subprocess.Popen(["git", "cat-file", "--batch"],
+                                           stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        try:
+            self._batch.stdin.write(f"{head}:{path}\n".encode("utf-8"))
+            self._batch.stdin.flush()
+            header = self._batch.stdout.readline()
+        except OSError:
+            self._close_batch()
+            raise ValueError("PINNED_FILE_UNAVAILABLE") from None
+        if not header:
+            self._close_batch()
+            raise ValueError("PINNED_FILE_UNAVAILABLE")
+        parts = header.decode("utf-8", errors="replace").rstrip("\n").split()
+        if len(parts) >= 2 and parts[-1] == "missing":
+            if optional:
+                return None
+            raise ValueError("PINNED_FILE_UNAVAILABLE")
+        if len(parts) != 3 or parts[1] != "blob":
+            self._close_batch()
+            raise ValueError("PINNED_FILE_UNAVAILABLE")
+        size = int(parts[2])
+        body = self._batch.stdout.read(size)
+        newline = self._batch.stdout.read(1)
+        require(len(body) == size and newline == b"\n", "PINNED_FILE_UNAVAILABLE")
+        return body
 
     def read_at_path(self, path, commit):
         return self.read(commit, path)

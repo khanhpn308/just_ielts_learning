@@ -460,7 +460,11 @@ def _report(store, head, manifest, payload):
     bounds = period_bounds(payload["as_of"], payload["period"], start=payload["start"], end=payload["end"])
     days = partition(facts, skill=payload["skill"], topic=payload["topic"],
                      knowledge_kind=payload["knowledge_kind"])
-    result = aggregate(days, bounds=bounds, coverage=manifest["coverage"], include_scores=False)
+    limit = payload.get("score_limit", 10 if payload["skill"] in
+                        ("reading", "listening", "writing", "speaking") else 0)
+    result = aggregate(days, bounds=bounds, coverage=manifest["coverage"], include_scores=bool(limit))
+    scores = result.pop("scores") if limit else []
+    result["scores"] = []
     response = {"status": "READ_ONLY", "commit": head, "report": result,
                 "current": current(states, as_of=payload["as_of"],
                                    maintenance_coverage=manifest["maintenance_through"],
@@ -482,15 +486,12 @@ def _report(store, head, manifest, payload):
                 summary["status"] = "NOT_REQUESTED"
     # Preserve bounded ordinary overview. Skill reports default to a first page;
     # explicit score_limit/score_cursor also work across skills.
-    limit = payload.get("score_limit", 10 if payload["skill"] in
-                        ("reading", "listening", "writing", "speaking") else 0)
     if limit:
         query = digest([head, {k: payload[k] for k in
                        ("as_of", "period", "start", "end", "skill", "topic", "knowledge_kind")}])
         offset = read_cursor(payload.get("score_cursor"), query)
         locators = {row["observation_id"]: loc for row, loc in history}
         # Dates sorted ascending, then committed order within each date.
-        scores = aggregate(days, bounds=bounds, coverage=manifest["coverage"])["scores"]
         page, size = [], 0
         for item in scores[offset:offset + limit]:
             item = {**item, "exact_locator": locators[item["observation_id"]]}
@@ -649,12 +650,22 @@ def _edit_indexes(store, indexes, manifest, updates, history, receipts=()):
 def _overview_deltas(overview, manifest, updates, *, indexes, as_of):
     current_view = overview["current"]
     if current_view["as_of"] != as_of:
-        # The Reader is pinned to the pre-publication snapshot. Overlay changed
-        # states, including new items, before recomputing date-dependent counts.
-        states = {}
-        for key, _ in indexes.select("by_id"):
+        # The Reader is pinned to the pre-publication snapshot. Walk each unique
+        # state bucket once rather than repeating O(N log N) exact lookups.
+        states, buckets = {}, {}
+        for key, ref in indexes.select("by_id"):
             domain, kid = key[0], key[-1]
-            state = indexes.exact(domain, kid)
+            require(ref is not None, "OVERVIEW_INDEX_INTEGRITY")
+            bucket_key = (ref["path"], ref["sha256"])
+            members = buckets.get(bucket_key)
+            if members is None:
+                members = {}
+                for (member,), state in indexes.walk(ref):
+                    require(state["domain"] == domain and state["knowledge_id"] == member,
+                            "INDEX_LOCATOR_INTEGRITY")
+                    members[member] = state
+                buckets[bucket_key] = members
+            state = members.get(kid)
             require(state is not None, "OVERVIEW_INDEX_INTEGRITY")
             states[domain, kid] = state
         states.update({key: after for key, (_, after) in updates.items()})

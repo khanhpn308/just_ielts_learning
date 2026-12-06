@@ -4,6 +4,7 @@ from base64 import urlsafe_b64decode, urlsafe_b64encode
 from bisect import bisect_left
 from datetime import date
 from fractions import Fraction
+from functools import lru_cache
 from hashlib import sha256
 from itertools import groupby, pairwise
 from unicodedata import normalize
@@ -38,8 +39,18 @@ def priority_inputs(state):
     }
 
 
+@lru_cache(maxsize=4096)
+def _day_ord(iso):
+    return date.fromisoformat(iso).toordinal()
+
+
+@lru_cache(maxsize=8192)
+def _neg_overdue_ratio(overdue, current_interval):
+    return 0 if overdue == 0 else Fraction(-overdue, current_interval)
+
+
 def priority(row, as_of):
-    overdue = max(0, (date.fromisoformat(as_of) - date.fromisoformat(row["due"])).days)
+    overdue = max(0, _day_ord(as_of) - _day_ord(row["due"]))
     category = (
         7 if row["due"] > as_of else
         1 if row["error"] else
@@ -48,7 +59,7 @@ def priority(row, as_of):
         6 if row["phase"] else
         4 if overdue else 5
     )
-    return category, -Fraction(overdue, row["interval"]), -row["count"], -row["importance"], row["due"], row["id"]
+    return category, _neg_overdue_ratio(overdue, row["interval"]), -row["count"], -row["importance"], row["due"], row["id"]
 
 
 def state_bucket(domain, knowledge_id):
@@ -222,28 +233,41 @@ class Reader:
         self.byte_cap = byte_cap
         self.cached = {}
 
-    def page(self, ref):
+    def _entry(self, ref):
         path = ref["path"]
+        cached = self.cached.get(path)
+        if cached is not None:
+            leaf, rows, keys, sha, first, last, count = cached
+            if (ref["sha256"] != sha or ref["first"] != first
+                    or ref["last"] != last or ref["count"] != count):
+                raise ValueError("INDEX_RANGE_INTEGRITY")
+            return leaf, rows, keys
         validate_path(path)
         if not path.startswith(("progress/indexes/", "progress/state/")):
             raise ValueError("INDEX_PATH_INTEGRITY")
-        if not path.endswith(f'/{ref["sha256"]}.json'):
+        sha = ref["sha256"]
+        if not path.endswith(f"/{sha}.json"):
             raise ValueError("INDEX_PATH_INTEGRITY")
-        if path not in self.cached:
-            raw = self.fetch(path, self.commit)
-            if raw is None or sha256(raw).hexdigest() != ref["sha256"]:
-                raise ValueError("INDEX_DIGEST_INTEGRITY")
-            self.cached[path] = parse_object(raw, max_bytes=self.byte_cap)
-        page = self.cached[path]
+        raw = self.fetch(path, self.commit)
+        if raw is None or sha256(raw).hexdigest() != sha:
+            raise ValueError("INDEX_DIGEST_INTEGRITY")
+        page = parse_object(raw, max_bytes=self.byte_cap)
         leaf = "rows" in page
         rows = page["rows" if leaf else "children"]
         intervals = [(row[0], row[0]) if leaf else (row["first"], row["last"]) for row in rows]
+        count = len(rows) if leaf else sum(row["count"] for row in rows)
         if (not rows or any(first > last for first, last in intervals)
                 or any(a[1] >= b[0] for a, b in pairwise(intervals))
                 or ref["first"] != intervals[0][0] or ref["last"] != intervals[-1][1]
-                or ref["count"] != (len(rows) if leaf else sum(row["count"] for row in rows))
+                or ref["count"] != count
                 or (not leaf and any(row["count"] <= 0 for row in rows))):
             raise ValueError("INDEX_RANGE_INTEGRITY")
+        keys = [row[0] for row in rows] if leaf else [row["last"] for row in rows]
+        self.cached[path] = (leaf, rows, keys, sha, intervals[0][0], intervals[-1][1], count)
+        return leaf, rows, keys
+
+    def page(self, ref):
+        leaf, rows, _ = self._entry(ref)
         return leaf, rows
 
     def walk(self, ref, lower=None, upper=None):
@@ -251,13 +275,19 @@ class Reader:
             upper is not None and ref["first"] > upper
         ):
             return
-        leaf, rows = self.page(ref)
+        leaf, rows, keys = self._entry(ref)
+        start = bisect_left(keys, lower) if lower is not None else 0
         if leaf:
-            yield from ((key, value) for key, value in rows if (
-                lower is None or key >= lower) and (upper is None or key <= upper
-            ))
+            for idx in range(start, len(rows)):
+                key, value = rows[idx]
+                if upper is not None and key > upper:
+                    break
+                yield key, value
         else:
-            for child in rows:
+            for idx in range(start, len(rows)):
+                child = rows[idx]
+                if upper is not None and child["first"] > upper:
+                    break
                 yield from self.walk(child, lower, upper)
 
     def select(self, family, lower=None, upper=None):

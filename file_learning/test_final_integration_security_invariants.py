@@ -374,6 +374,26 @@ class FinalIntegrationNegativeAndInvariantTests(unittest.TestCase):
         self.assertEqual(ov["current"], current(states, as_of=ov["current"]["as_of"],
                                                 maintenance_coverage=record(store, store.head(), MANIFEST)["maintenance_through"]))
 
+    def test_F07_optimization_integrity_surrogates_and_cached_ref_tamper(self):
+        # 1. Unpaired surrogates still rejected; valid surrogate pairs still accepted
+        for bad in (b'{"a":"\\ud800"}', b'{"a":"\\uDFFF"}', b'{"a":"\\udc00"}'):
+            with self.assertRaisesRegex(ValueError, "INVALID_JSON"):
+                parse_object(bad, max_bytes=1024)
+        self.assertEqual(parse_object(b'{"a":"\\ud83d\\ude00"}', max_bytes=1024), {"a": "\U0001f600"})
+        # 2. Cached page in Reader still fails closed on tampered sha256/first/last/count
+        store = Memory()
+        process(store, request("start", session_id=SESSION, base_revision=0, purpose="Cache integrity"), INSTALLATION, OPENED)
+        saved = process(store, request("save", session_id=SESSION, base_revision=1, lock_generation=1,
+                                       save_id=str(UUID(int=8991)), observations=learning_rows(), checkpoint="ok"),
+                        INSTALLATION, NOW)
+        m = record(store, saved["commit"], MANIFEST)
+        rdr = Reader(store.read_at_path, commit=saved["commit"], directories=m["indexes"])
+        self.assertIsNotNone(rdr.exact("lexical", KNOWLEDGE))  # populates cache
+        ref = m["indexes"]["by_id"]
+        for tamper in ({"sha256": "f" * 64}, {"count": 999}, {"first": ["zzz"]}, {"last": ["aaa"]}):
+            with self.assertRaisesRegex(ValueError, "INDEX_RANGE_INTEGRITY"):
+                rdr.page(ref | tamper)
+
 
 if __name__ == "__main__":
     unittest.main()
