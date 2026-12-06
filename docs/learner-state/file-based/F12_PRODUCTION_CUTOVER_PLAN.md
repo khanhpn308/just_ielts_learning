@@ -1,104 +1,331 @@
-# F12_PRODUCTION_CUTOVER_PLAN — JUST IELTS (Prepared, NOT Executed)
+# F12_PRODUCTION_CUTOVER_PLAN — JUST IELTS
+## Public Repository + Owner-Only Write
 
-- **Generated:** 2026-12-06T17:21+07:00
-- **Status:** **PREPARED — BLOCKED PENDING EXPLICIT OWNER GO AUTHORIZATION**
-- **Candidate Development Commit:** `khanhpn308/just_ielts_learning` @ `feat/file-based-persistence` (`89307c8dfef88e3dce23ae503a6a754212ca3a6a` runtime / final doc commit recorded in `FINAL_PRODUCT_QUALIFICATION.md`)
-- **Authorization Boundary:** No production repository created or mutated; no merge to `main`; no ChatGPT Project instruction switch; no legacy Supabase/Render/MCP deletion, suspension, or database migration performed.
+- **Updated:** 2026-12-06 ICT
+- **Status:** **PREPARED — PUBLIC OWNER-ONLY WRITE VARIANT NOT YET QUALIFIED; F12 NOT AUTHORIZED**
+- **Owner visibility decision:** Public learner-state visibility accepted on 2026-12-06. Owner-only write remains mandatory.
+- **Development repository:** `khanhpn308/just_ielts_learning`
+- **Development branch:** `feat/file-based-persistence`
+- **Frozen candidate runtime:** `89307c8dfef88e3dce23ae503a6a754212ca3a6a`
+- **Documentation baseline:** `a1aa6fa1cb62aee8839c2966ebf6c88247c92bc4`
+- **Existing private synthetic qualification installation:** `khanhpn308/ielts-file-final-qualification`, installation `0ffbe7f4-31d3-43f2-949d-864ee072c5d4`.
+- **Authorization boundary:** No production repository has been created or mutated. No F12 cutover, production learner-state write, merge to development `main`, Project instruction switch, or legacy service deletion/suspension/migration is authorized by this plan update.
 
 ---
 
-## 1. Cutover Scope & Architecture Decisions (Owner-Approved)
+## 1. Owner-Approved Target Decision
 
-- **Selected Canonical Store:** Independent **private** GitHub repository using File-Based Persistence (`main` = reviewed runtime + workflow, `learning-content` = pinned learning materials, `learning-state` = canonical append-only ledger, receipts, indexes, overview, profile).
-- **Clean-Start Policy:** Per `FINAL_QUALIFICATION_SCOPE.md`, Supabase and legacy IELTS MCP runtime are dropped from the learning architecture. **Zero legacy database migration** will be executed. Existing legacy services/data remain untouched and isolated until the owner separately decides their lifecycle.
-- **Visibility Requirement:** The production learner-state repository **MUST remain `private`**. If public sharing of learning content/source is desired, keep `khanhpn308/just_ielts_learning` (or a separate public content repo) distinct from the private learner-state installation.
-- **Backup & Maintenance Scope:** Daily scheduled maintenance (`00:15 Asia/Bangkok`, `--authorize-maintenance`) enabled per owner consent. Independent off-provider backup waived per owner decision; on-demand `python3 -m file_learning.export` remains available.
+### 1.1 Canonical repository visibility
+
+The future personal production installation will use a new, independent **public** GitHub repository owned by `khanhpn308`.
+
+The repository will contain:
+
+- `main`: reviewed runtime and GitHub Actions workflow.
+- `learning-content`: pinned learning materials.
+- `learning-state`: canonical append-only learner ledger, receipts, indexes, overview, profile, checkpoints and session state.
+- GitHub Issues and comments: native request transport and worker results.
+- Git commit history: publication and recovery evidence.
+
+**Public disclosure is intentional and accepted by the owner.** Anyone may read, clone, index or copy the repository, all branches, learner progress, answers, mistakes, mastery/SRS state, checkpoints, request Issues, comments, receipts and commit history. Making the repository private later cannot guarantee removal of copies, forks, caches or external archives. This installation provides no confidentiality for learner-state.
+
+### 1.2 Owner-only write definition
+
+The required guarantee is **owner-only human authorization to change canonical learner-state**, not confidentiality.
+
+- `khanhpn308` is the only human account allowed to have repository write/admin permission.
+- No other human collaborator, team, pending invitation or write-enabled deploy key may be present.
+- Only owner-authorized GitHub integration access may create/read the native request Issues required by the Tutor.
+- The repository's GitHub Actions worker is the authorized automated publisher. It may write to `learning-state` only after validating the owner-authored request and all existing installation, payload, digest, session-lock, CAS, idempotency and receipt rules.
+- A valid write request must bind the repository ID, installation ID, owner login and numeric owner ID, issue/comment author, operation, approved digest and exact payload.
+- Non-owner Issues, comments, branches and other event actors must be skipped or rejected before any learner-state mutation.
+- Public read access does not grant push, merge, branch-write or learner-state publication permission.
+
+The Actions workflow is an authorized execution identity acting on an owner-approved request. It is not an additional human collaborator.
+
+### 1.3 Minimal security scope
+
+Retain the existing integrity controls:
+
+- Exact repository and installation binding.
+- Owner identity validation by login and numeric ID.
+- Owner-authored Issue validation (`author_association=OWNER`).
+- Owner-authored retry-comment validation.
+- Owner-created request-branch validation if branch fallback is enabled.
+- Exact payload SHA-256 and request-envelope binding.
+- Session lock and expected-HEAD CAS.
+- Atomic publication.
+- Idempotent replay suppression.
+- Authoritative SE-07 receipt verification.
+- Least-privilege workflow permissions and secret redaction.
+
+Do not add elaborate confidentiality infrastructure, mandatory paid rulesets or unrelated security features. Do not weaken owner authorization, data integrity, CAS, receipt verification or replay protection.
+
+### 1.4 Existing qualification boundary
+
+The frozen candidate at `89307c8dfef88e3dce23ae503a6a754212ca3a6a` is **qualified only for the private synthetic installation**. It is not ready for a public learner-state repository.
+
+Direct source inspection at that commit found private-only guards in:
+
+- `file_learning/github_worker.py`: repository metadata validation, publication-time repository revalidation and event repository validation require `private is True`.
+- `file_learning/install.py`: installer documentation and post-bootstrap read-back require a private repository.
+- `file_learning/installation.yml`: request, branch-gate and maintenance jobs require `github.event.repository.private`.
+- `agent-runtime/core.md` RT-06: describes authorized private requests.
+- `agent-runtime/contracts/requests.md`: describes a verified private installation.
+
+The public deployment model therefore requires implementation changes and a separate public synthetic qualification before production provisioning. Existing private synthetic evidence remains valid for the private candidate only; it does not prove public-mode readiness.
 
 ---
 
 ## 2. Target Production Installation Specification
 
-| Parameter | Value / Requirement |
+| Parameter | Target |
 |---|---|
-| **Canonical Production Repository** | New empty **private** GitHub repository owned independently by `khanhpn308` (e.g., `khanhpn308/ielts-learning-personal`, `private=true`, `fork=false`, `owner.type=User`). Never reuse `ielts-file-final-qualification` or `ielts-file-integration-synthetic`. |
-| **Production Installation ID** | Fresh lowercase UUIDv4 generated once by `file_learning.install` and stored in Actions repository variable `IELTS_FILE_INSTALLATION_ID` and `progress/manifest.json` + `progress/profile.json`. |
-| **Runtime Version** | Exact reviewed & frozen commit SHA from `khanhpn308/just_ielts_learning` (`feat/file-based-persistence` merged to `main` only after owner PR review/approval, or bootstrapped directly from the owner-approved candidate SHA). |
-| **Learning-Content Version** | Pinned immutable commit from `khanhpn308/just_ielts_learning` (note: local uncommitted exports in `just_ielts` are NOT included unless separately reviewed, committed, and imported into `just_ielts_learning`). |
-| **Initial Learner-State** | Clean empty baseline via `init_files`: `revision=0`, `sequence=0`, `active=null`, `checkpoint=null`, `coverage=complete`, `band_target=7.5`, `timezone=Asia/Bangkok`, `maintenance_authorized=true`, optional `default_session_minutes` unset (`null`) until learner chooses. |
-| **Single-Writer Binding** | Only the new private production repo's `.github/workflows/ielts-file-learning.yml` writes `learning-state`; legacy MCP/Supabase connectors must be disconnected from the active ChatGPT Project so zero dual writes can occur. |
+| Canonical repository | New empty public repository owned by `khanhpn308`, e.g. `khanhpn308/<PROD_REPO>` |
+| Visibility | Public; GitHub API must report `private=false` |
+| Repository identity | `fork=false`, `owner.login=khanhpn308`, `owner.type=User` |
+| Issues | Enabled; required for native request transport |
+| Branches | `main`, `learning-content`, `learning-state` |
+| Installation ID | Fresh lowercase UUIDv4 generated once by `file_learning.install`, stored in Actions variable `IELTS_FILE_INSTALLATION_ID` and the installed manifest/profile |
+| Runtime | Exact reviewed and frozen development commit, approved by owner after public-mode qualification |
+| Learning content | Exact immutable, reviewed content commit; local uncommitted exports in `just_ielts` are excluded unless separately reviewed, committed and imported |
+| Initial learner-state | `revision=0`, `sequence=0`, `active=null`, `checkpoint=null`, `coverage=complete`, `band_target=7.5`, `timezone=Asia/Bangkok` |
+| Maintenance | Preserve the existing 00:15 Asia/Bangkok schedule, consent, catch-up, CAS and idempotency semantics |
+| Human write access | Owner only |
+| Automated write access | The installed GitHub Actions worker, using narrowly scoped job permissions and owner-validated requests |
+| Data confidentiality | None; all repository content and history are public |
+
+### Single-writer rule
+
+Only the installed workflow may publish learner-state as an automated executor, and only after a request initiated and approved by the owner. Direct human write/admin access remains limited to the owner. No legacy MCP, Supabase or Render service may write to the canonical state.
 
 ---
 
-## 3. Step-by-Step Cutover Execution Procedure (Owner-Authorized Only)
+## 3. Required Implementation Before Public Cutover
 
-### Step 1 — Pre-Cutover Owner Decisions & Repository Provisioning
-1. Owner reviews `FINAL_PRODUCT_QUALIFICATION.md` and issues explicit written **F12 GO** authorization.
-2. Owner optionally merges reviewed `feat/file-based-persistence` PR into `khanhpn308/just_ielts_learning:main` (preserving `185a986e...` in history). Record the exact approved source commit SHA `<APPROVED_SHA>`.
-3. Owner creates a brand-new **empty private** GitHub repository `khanhpn308/<PROD_REPO>` (no README, no license, no `.gitignore`).
+Do not run the current installer against a public repository. It will reject public visibility. Complete and qualify the following changes first.
 
-### Step 2 — Atomic Bootstrap (Owner-Authenticated CLI)
-Run from clean `just_ielts_learning` checkout at `<APPROVED_SHA>` with CPython 3.12 (`Unicode 15.0.0`) and `gh auth status` verified as `khanhpn308`:
+### 3.1 Worker and repository validation
+
+Update `file_learning/github_worker.py`:
+
+1. Replace private-only visibility checks with an explicit public-installation check: repository ID matches the installation, `private is False`, `fork is False`, and owner type is `User`.
+2. Apply the same checks at worker startup, event-payload validation and immediately before publication.
+3. Preserve owner login and numeric-ID checks.
+4. Preserve `issue_request` checks requiring owner login/ID to match the event actor, sender and Issue author, plus `author_association=OWNER`.
+5. Preserve `retry_request` checks requiring the retry commenter, sender and actor to be the owner.
+6. Preserve request-branch checks requiring an owner-created branch at the trusted runtime commit and exact request-envelope digest.
+7. Reject non-owner events before setting a writable request context, posting worker results or calling the publication path.
+
+Do not treat public visibility as authorization.
+
+### 3.2 Installer
+
+Update `file_learning/install.py`:
+
+- Change the installer contract from private-only to public owner-only.
+- Require an empty, non-fork public repository owned by the authenticated owner.
+- Require the authenticated CLI actor to match the repository owner by numeric ID and owner type.
+- Preserve atomic creation of `main`, `learning-content` and `learning-state`.
+- Verify after push that the repository remains public, non-fork and owner-controlled.
+- Verify all three branch heads by read-back.
+- Return explicit visibility and owner metadata in the installer result.
+- Keep the current bootstrap command shape unless the implementation introduces a documented, tested argument. The repository must be created as Public before bootstrap.
+
+### 3.3 GitHub Actions workflow
+
+Update `file_learning/installation.yml`:
+
+- Change the request, branch-gate and maintenance visibility predicates from private to public (`private == false`).
+- Retain repository ID and owner-actor gates.
+- Retain the Issue title gate and exclude pull-request comments from retry handling.
+- Retain the request-branch naming, created/not-deleted and owner-sender gates.
+- Keep top-level workflow permissions empty and grant only the existing job-level permissions required by the worker.
+- Do not add `pull_request` or `pull_request_target` privileged execution paths.
+- Ensure public Issues, comments or branches created by non-owners cannot start a privileged write job.
+- Ensure no untrusted fork code is checked out or executed with write permissions.
+
+### 3.4 Runtime contracts and Project instructions
+
+Update the runtime contract language:
+
+- `agent-runtime/core.md` RT-06: replace private-request wording with owner-authorized request wording.
+- `agent-runtime/contracts/requests.md`: describe a verified public owner-only installation and require owner-authored Issues/retry comments.
+- Update `agent-runtime/PROJECT.md` and any installation instructions that state private visibility is mandatory.
+- State explicitly that public visibility is not write authorization.
+- Preserve explicit payload approval, exact digest, receipt verification, pending-request handling and truthful NOT_SAVED/PENDING reporting.
+
+### 3.5 Required tests
+
+Add or update tests for:
+
+| Scenario | Expected result |
+|---|---|
+| Correct public, non-fork repository owned by authenticated owner | Accepted |
+| Private repository in public-only installation mode | Rejected |
+| Forked repository | Rejected |
+| Wrong repository ID or installation ID | Rejected |
+| Non-owner Issue | Rejected before write; state SHA unchanged |
+| Non-owner retry comment | Rejected before write; state SHA unchanged |
+| Non-owner request branch/push event | Rejected before write; state SHA unchanged |
+| Owner Issue with mismatched sender or Issue author | Rejected |
+| Owner Issue with incorrect digest or payload | Rejected |
+| Owner-approved valid save | One atomic publication and one authoritative receipt |
+| Duplicate/concurrent owner trigger | No duplicate publication |
+| Public read-only progress request | Read succeeds; state SHA unchanged |
+| Pull request or fork event | No privileged worker execution |
+
+The tests must cover both worker-level validation and workflow-level event gates. Do not claim that a unit test alone proves GitHub permissions.
+
+### 3.6 Dedicated public synthetic qualification
+
+Before production:
+
+1. Use a separate disposable **public synthetic repository** containing synthetic data only.
+2. Do not reuse or change the existing private qualification installation.
+3. Do not use real learner answers, personal progress or private records in the public test repository.
+4. Run the complete relevant unit, integration, workflow-contract, negative, concurrency, hosted save, receipt and recovery tests.
+5. Verify the public worker accepts owner requests and rejects non-owner event fixtures with no state mutation.
+6. Verify the repository is public, non-fork and owner-owned.
+7. Verify no human other than the owner has write/admin access; inspect invitations and deploy keys.
+8. Verify installed GitHub Apps and their effective repository permissions. If OAuth cannot enumerate installations, retain the owner visual check.
+9. Verify the public synthetic workflow uses least-privilege permissions and does not execute untrusted pull-request code.
+10. Record actual commits, workflow runs, state SHA before/after, receipts and test evidence.
+
+Only after this gate passes may the public candidate be considered for F12.
+
+---
+
+## 4. Step-by-Step Production Cutover (Explicit F12 GO Required)
+
+### Step 1 — Review and approve the public candidate
+
+1. Review the updated `FINAL_PRODUCT_QUALIFICATION.md`, public synthetic acceptance report and this plan.
+2. Review the exact public-qualified source commit and CI result.
+3. Resolve any remaining public-mode security or data-integrity blocker.
+4. Issue explicit written **F12 GO**. Approval of public visibility alone is not F12 GO.
+
+### Step 2 — Provision an empty public production repository
+
+Create a new empty repository `khanhpn308/<PROD_REPO>` with:
+
+- Public visibility.
+- `fork=false`.
+- Owner `khanhpn308`.
+- Issues enabled.
+- No README, license or `.gitignore` that would make bootstrap non-empty.
+
+Never reuse `ielts-file-final-qualification` or `ielts-file-integration-synthetic`.
+
+### Step 3 — Atomic bootstrap
+
+Run from a clean `just_ielts_learning` checkout at the exact owner-approved public-qualified commit, using CPython 3.12 and authenticated `gh` CLI:
+
 ```bash
 python3 -m file_learning.install khanhpn308/<PROD_REPO> \
   --source <APPROVED_SHA> \
   --timezone Asia/Bangkok \
   --authorize-maintenance
 ```
-Verify installer JSON output:
-- `repository`: `khanhpn308/<PROD_REPO>`
-- `installation_id`: `<PROD_INSTALLATION_ID>`
-- Atomic push succeeded for `main`, `learning-content`, and `learning-state` with post-push readback match and `private=true`.
 
-### Step 3 — Owner-Controlled Security Verification (Q03 Checklist)
-Before connecting ChatGPT or entering any personal data:
-1. Verify `gh api repos/khanhpn308/<PROD_REPO>` shows `private=true`, `fork=false`, `owner.login=khanhpn308`.
-2. Verify `gh api repos/khanhpn308/<PROD_REPO>/collaborators` returns ONLY `khanhpn308`; `invitations` = `[]`; `keys` = `[]`.
-3. Verify `gh api repos/khanhpn308/<PROD_REPO>/actions/permissions/workflow` shows `default_workflow_permissions=read`, `can_approve_pull_request_reviews=false`.
-4. In **GitHub Settings → Applications → Installed GitHub Apps**, grant the GitHub Connector app access ONLY to `khanhpn308/<PROD_REPO>` (removing synthetic qualification repos if desired) and verify no unauthorized third-party apps have write access.
-5. *(Optional, if paid plan supports private rulesets)* Apply narrow rulesets blocking force-push and branch deletion on `main`, `learning-content`, and `learning-state` while preserving expected-HEAD fast-forward CAS commits.
+The command must only be run after the installer has been changed and qualified for Public mode.
 
-### Step 4 — ChatGPT Project Configuration & Legacy Isolation
-1. Copy `agent-runtime/PROJECT.md` (at `<APPROVED_SHA>`) into the ChatGPT Project instructions, explicitly configuring:
-   - Repository: `khanhpn308/<PROD_REPO>`
-   - Installation ID: `<PROD_INSTALLATION_ID>`
-   - Branches: `main` (runtime), `learning-content` (materials), `learning-state` (progress)
-2. Ensure **legacy IELTS MCP / Supabase tools are disabled/removed** from the active Project so all reads and writes route exclusively through GitHub Connector + native GitHub Issues. Do **NOT** delete or shut down legacy Supabase/Render resources during cutover.
-3. Note on branch fallback: per `agent-runtime/contracts/requests.md`, keep native `issue_comment` retry as the primary recovery path on production; do not enable ad-hoc request-branch fallback in production instructions without an isolated smoke test on `<PROD_REPO>`.
+Verify:
 
-### Step 5 — Production Smoke Test Checklist (Read-Only First)
-1. **Read-Only Startup & Progress Smoke (Fresh ChatGPT Chat):**
-   - Request: `"Xem tiến độ hiện tại hướng tới IELTS 7.5 và gợi ý học 12 phút (chỉ đọc, không tạo session hay Issue)."`
-   - Verify Tutor pins exact `main`, `learning-content`, and `learning-state` SHAs; reads only the 5 overview files; reports empty state honestly (`revision=0, sequence=0, recall=null, band=null`); creates zero Issues; `learning-state` SHA unchanged.
-2. **Read-Only Worker Smoke:**
-   - Open one authorized `due` or `report` Issue on `khanhpn308/<PROD_REPO>`; verify worker responds `READ_ONLY` / `VERIFIED` and `learning-state` HEAD remains at initial commit.
-3. **First Real Tracked Session Smoke:**
-   - Start tracked session (`start` -> `LOCKED`, `revision=1, sequence=0`), study a short vocabulary batch, review editable summary, approve finalized payload, verify `SAVED` + **SE-07 receipt verification** (`revision=2`, active session closed, checkpoint saved), and confirm cross-chat resume (`"Tiếp tục học"`) in a new ChatGPT chat.
+- Repository ID and owner.
+- `private=false`, `fork=false`.
+- Fresh installation UUID.
+- Atomic publication of `main`, `learning-content` and `learning-state`.
+- Exact post-push branch read-back.
+- Actions variable `IELTS_FILE_INSTALLATION_ID`.
+- No personal learner data was copied from synthetic installations.
 
----
+### Step 4 — Owner-only write verification
 
-## 4. Safe-Stop & Rollback Procedure
+Before connecting the Tutor:
 
-### Safe-Stop Triggers (Halt Cutover Immediately If Any Occur)
-- Repository visibility is not `private=true` or unexpected collaborator/app access is detected.
-- Installed workflow SHA/content does not match `workflow_for(<PROD_REPO_ID>, "Asia/Bangkok", True)`.
-- Worker returns `INVALID_INSTALLATION_STATE`, `PRIVATE_INSTALLATION_REQUIRED`, `PUBLICATION_UNCERTAIN`, or `RECEIPT_LEDGER_MISMATCH`.
-- Any duplicate publication, stale HEAD loop, or unintended state write occurs during read-only smoke.
+1. Verify repository collaborators contain only `khanhpn308`.
+2. Verify pending invitations are empty.
+3. Verify no write-enabled deploy keys exist.
+4. Inspect GitHub Settings → Applications → Installed GitHub Apps. Grant the authorized GitHub Connector access to this repository as required for the native Issue/read workflow; do not grant unrelated apps write access.
+5. Verify Actions default workflow permissions remain read-only and only the required worker jobs receive write permissions.
+6. Verify the installed workflow has no privileged pull-request or fork execution path.
+7. Verify public non-owner event fixtures are skipped/rejected and leave `learning-state` unchanged.
 
-### Safe Rollback Procedure (Zero Data Loss, Non-Destructive)
-1. **Pause Writes:** Disconnect GitHub Connector from `khanhpn308/<PROD_REPO>` in ChatGPT Project settings and/or disable Actions workflow on `khanhpn308/<PROD_REPO>`.
-2. **Preserve Evidence:** Export current `learning-state` locally with owner credentials:
-   ```bash
-   python3 -m file_learning.export khanhpn308/<PROD_REPO> learning ./prod-rollback-snapshot.zip
-   ```
-   Do **NOT** force-push, delete `learning-state`, or delete Issues/receipts.
-3. **Revert Project Instructions:** If reverting to non-persistent study or prior setup, restore prior Project instructions without touching legacy databases.
-4. **Post-Incident Audit:** Inspect worker run logs, Issue comments, and pinned commits on `learning-state` before authorizing any re-cutover.
+The Installed GitHub Apps visual check is required because the current OAuth CLI route returned HTTP 403 when attempting to enumerate installations. This check confirms the intended integration is connected; it does not make repository data private.
+
+### Step 5 — ChatGPT Project configuration
+
+Only after the public-qualified runtime is installed:
+
+1. Copy the matching `agent-runtime/PROJECT.md` from `<APPROVED_SHA>` into the active ChatGPT Project instructions.
+2. Set the exact production repository, installation ID and three branch bindings.
+3. Ensure all reads and writes use GitHub File-Based Persistence.
+4. Remove legacy IELTS MCP/Supabase tools from the active learning path, without deleting or shutting down those external services.
+5. Keep native `issue_comment` retry as the primary production recovery path. Do not enable request-branch fallback in production unless it has passed the dedicated public synthetic test.
+
+### Step 6 — Production smoke tests
+
+Run in this order:
+
+1. **Read-only startup:** in a fresh ChatGPT chat, request current progress and a short study recommendation. Verify exact pinned SHAs, bounded overview reads, honest empty-state reporting, zero Issues and unchanged `learning-state` SHA.
+2. **Owner read-only worker:** submit an owner-authored `due` or `report` Issue. Verify `READ_ONLY`/`VERIFIED` and unchanged state SHA.
+3. **First real tracked session:** start a session, study a small batch, show an editable summary, obtain explicit approval of the exact payload, save through the native request path, verify SE-07 receipt and closed session, then resume in a fresh chat.
+4. **Post-save verification:** verify revision, sequence, checkpoint, receipt, ledger and active-session state by read-back.
+5. **No synthetic-to-production contamination:** confirm only real owner-approved learning observations were written.
 
 ---
 
-## 5. Verification Checklist Before Signing GO
+## 5. Safe-Stop and Non-Destructive Rollback
 
-- [ ] Owner reviewed `FINAL_PRODUCT_QUALIFICATION.md` and accepts residual limitations (Listening audio deferred, BR-085 empirical IELTS frequency unverified beyond local authored relevance, no off-provider backup, single-owner private visibility required, live ChatGPT Web multi-turn E2E beyond read-only smoke remains to be observed during pilot).
-- [ ] Owner verified Installed GitHub Apps in GitHub Settings.
-- [ ] Owner confirmed clean-start private repo name `khanhpn308/<PROD_REPO>` and approved `<APPROVED_SHA>`.
-- [ ] Explicit owner F12 GO recorded.
+### Safe-stop triggers
+
+Stop cutover immediately if:
+
+- The repository is not public (`private != false`), is a fork, or has the wrong owner/repository ID.
+- A human other than the owner has write/admin access.
+- An unauthorized app or deploy key has an unapproved write path.
+- A non-owner event starts a privileged worker or changes `learning-state`.
+- An owner-authored request is rejected unexpectedly.
+- Workflow permissions exceed the approved job-level scope.
+- Workflow code or runtime SHA differs from the approved candidate.
+- Worker returns `INVALID_INSTALLATION_STATE`, `PUBLIC_INSTALLATION_REQUIRED`, `OWNER_ISSUE_REQUIRED`, `OWNER_RETRY_REQUIRED`, `OWNER_BRANCH_REQUIRED`, `PUBLICATION_UNCERTAIN` or `RECEIPT_LEDGER_MISMATCH`.
+- Any duplicate publication, stale-head loop or unintended state write occurs.
+
+### Safe rollback
+
+1. Pause writes by disabling the production Actions workflow and/or disconnecting the GitHub Connector from the production repository.
+2. Preserve current evidence and export learner-state using owner credentials.
+3. Do not force-push, reset, delete the learner-state branch, or delete Issues/receipts as a rollback shortcut.
+4. Restore prior Project instructions if needed; do not touch legacy databases or services.
+5. Audit workflow runs, Issues/comments, publication commits and receipts before any re-cutover.
+
+---
+
+## 6. Residual Risks Accepted by the Owner
+
+- All learner-state, progress, mistakes, answers, receipts, Issues/comments and repository history are publicly readable.
+- Anyone may clone or copy the data. Later changing repository visibility or deleting files cannot guarantee removal of external copies.
+- Public users may create unrelated Issues or comments. Workflow gates must ensure these events do not start privileged jobs or mutate learner-state.
+- GitHub account compromise or compromise of an owner-authorized integration/Actions execution path remains a residual write risk.
+- Public visibility does not protect against disclosure; the required control is integrity of the canonical progress branch.
+- GitHub provider retention and physical deletion limits remain as documented in Q04/BR-135.
+
+No additional confidentiality or backup system is required by this owner decision. Existing data-integrity, owner authorization, CAS, receipt, idempotency and erasure semantics remain in force.
+
+---
+
+## 7. Final Owner Checklist
+
+- [x] Owner accepted Public visibility for learner-state on 2026-12-06.
+- [x] Owner confirmed that public read access is acceptable and owner-only write is the required control.
+- [ ] Public-mode installer, worker, workflow and runtime contracts implemented.
+- [ ] Dedicated public synthetic qualification passed with synthetic data only.
+- [ ] Owner verified effective collaborator, deploy-key and installed-app access.
+- [ ] Owner reviewed proposed latency budgets and remaining product limitations.
+- [ ] Exact public-qualified source commit approved.
+- [ ] Explicit **F12 GO** issued.
+- [ ] Empty public production repository provisioned.
+- [ ] Atomic bootstrap and production smoke tests passed.
+
+**Current disposition:** Public visibility decision is resolved. Public owner-only-write implementation and qualification remain pending. F12 has not been authorized or executed.
