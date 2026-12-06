@@ -18,3 +18,16 @@
 
 ## Owner preference — public visibility
 2026-12-03 ICT. Owner requests public repository visibility while retaining owner-controlled editing. Public read access is distinct from write access; public visibility would expose learner state, request issues and repository history. Current qualified installer, operational workflow and private-request contract require private installation. Public learner-state operation is incompatible with the accepted baseline and is not qualified. Record the preference as a pending scope conflict, not a completed security waiver or visibility change. Preserve existing private installations and data; public source/content without personal records may be separated from private learner state. No removal of runtime guards or production changes authorized or performed.
+
+
+## Owner decision — public learner-state with owner-only write (2026-12-06 ICT)
+
+The owner explicitly approves a **Public** GitHub repository for the future personal production learner-state and accepts public read access to all repository contents and history, including `learning-state`, progress, answers, mistakes, mastery/SRS data, checkpoints, request Issues/comments, receipts and commit history. Public copies, forks, caches and external archives may persist even if visibility is changed later.
+
+The required control is **owner-only human write/authorization**. `khanhpn308` must be the only human with repository write/admin permission. The GitHub Actions worker is the authorized automated publisher and may change `learning-state` only after validating an owner-authored request, owner login and numeric ID, repository/installation identity, exact approved digest, session lock, CAS, idempotency and authoritative receipt. Non-owner Issues, comments and request-branch events must be rejected before any state mutation. Public visibility is not write authorization.
+
+This decision supersedes the 2026-12-03 private-only visibility requirement and pending public-visibility conflict **for the future production target only**. It does not change the existing private synthetic qualification installation or its historical evidence.
+
+The frozen candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` remains private-only: `file_learning/github_worker.py`, `file_learning/install.py`, `file_learning/installation.yml`, `agent-runtime/core.md` and `agent-runtime/contracts/requests.md` contain private-installation assumptions. Public production is not qualified until those paths are updated and a dedicated public synthetic installation passes owner-only-write, workflow-gate, hosted save, receipt and recovery acceptance using synthetic data only.
+
+This is an owner scope decision and authorization to update the plan. It is **not** explicit F12 GO authorization. No production repository creation, production data write, Project instruction switch, F10/F11 modification, or legacy service deletion/suspension/migration is authorized.
