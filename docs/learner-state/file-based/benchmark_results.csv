@@ -1,0 +1,75 @@
+phase,environment,dataset,operation,unit,samples,min,mean,p50,p90,p95,p99,max,stdev,error_rate,read_calls,read_bytes,write_bytes
+before,local_python312_in_memory,small (100v/500c/2000h),exact_lookup_cold,ms,30,1.225,3.905,3.802,5.277,6.682,13.355,13.355,2.257,0.0,3,41894,
+before,local_python312_in_memory,small (100v/500c/2000h),exact_lookup_warm,ms,30,0.095,0.285,0.283,0.391,0.424,0.471,0.471,0.085,0.0,0,0,
+before,local_python312_in_memory,small (100v/500c/2000h),expression_lookup,ms,30,0.447,1.65,1.762,1.82,1.877,2.39,2.39,0.419,0.0,,,
+before,local_python312_in_memory,small (100v/500c/2000h),compound_filter,ms,20,1.176,2.299,1.936,2.413,2.605,9.142,9.142,1.638,0.0,,,
+before,local_python312_in_memory,small (100v/500c/2000h),due_ranked_cold,ms,15,7.028,7.837,7.848,8.326,8.491,,8.491,0.39,0.0,3,146075,
+before,local_python312_in_memory,small (100v/500c/2000h),due_ranked_warm,ms,15,2.871,3.362,3.375,3.51,3.542,,3.542,0.149,0.0,0,0,
+before,local_python312_in_memory,small (100v/500c/2000h),due_topic_cold,ms,15,4.3,5.09,4.68,6.092,10.304,,10.304,1.499,0.0,3,146075,
+before,local_python312_in_memory,small (100v/500c/2000h),error_groups_list,ms,20,0.65,0.691,0.676,0.717,0.796,0.811,0.811,0.043,0.0,1,27556,
+before,local_python312_in_memory,small (100v/500c/2000h),incremental_save_same_day,ms,5,49.786,64.435,62.269,81.743,81.743,,81.743,11.767,0.0,,,411469
+before,local_python312_in_memory,small (100v/500c/2000h),incremental_save_date_rollover,ms,5,181.099,196.722,182.33,253.258,253.258,,253.258,31.63,0.0,,,277322
+before,local_python312_in_memory,small (100v/500c/2000h),maintenance_batch_12,ms,5,181.262,192.192,187.407,218.347,218.347,,218.347,14.994,0.0,,,443318
+before,local_python312_in_memory,medium (1000v/5000c/25000h),exact_lookup_cold,ms,30,3.454,4.714,4.047,4.499,4.763,25.841,25.841,4.003,0.0,3,156553,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),exact_lookup_warm,ms,30,0.236,1.782,0.937,3.875,4.223,4.25,4.25,1.406,0.0,0,0,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),expression_lookup,ms,30,1.425,2.672,1.699,1.883,2.1,30.861,30.861,5.326,0.0,,,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),compound_filter,ms,20,7.445,10.842,9.554,9.954,10.168,41.173,41.173,7.179,0.0,,,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),due_ranked_cold,ms,15,61.124,75.461,66.64,104.466,109.572,,109.572,16.721,0.0,12,1293423,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),due_ranked_warm,ms,15,19.512,24.526,23.136,25.119,55.613,,55.613,8.836,0.0,0,0,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),due_topic_cold,ms,15,45.575,55.303,47.913,79.908,80.33,,80.33,14.107,0.0,12,1293423,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),error_groups_list,ms,20,1.334,1.496,1.43,1.581,1.595,2.503,2.503,0.249,0.0,2,54114,
+before,local_python312_in_memory,medium (1000v/5000c/25000h),incremental_save_same_day,ms,5,84.179,94.725,88.448,120.342,120.342,,120.342,14.674,0.0,,,737781
+before,local_python312_in_memory,medium (1000v/5000c/25000h),incremental_save_date_rollover,ms,5,1529.019,1606.85,1638.119,1643.493,1643.493,,1643.493,50.494,0.0,,,604155
+before,local_python312_in_memory,medium (1000v/5000c/25000h),maintenance_batch_12,ms,5,1641.075,1675.993,1659.278,1754.241,1754.241,,1754.241,44.784,0.0,,,1542565
+before,local_python312_in_memory,design (5000v/25000c/100000h),exact_lookup_cold,ms,30,5.356,6.413,6.26,7.018,7.385,8.688,8.688,0.637,0.0,4,279354,
+before,local_python312_in_memory,design (5000v/25000c/100000h),exact_lookup_warm,ms,30,0.242,4.516,5.66,6.241,6.313,6.69,6.69,2.072,0.0,0,0,
+before,local_python312_in_memory,design (5000v/25000c/100000h),expression_lookup,ms,30,1.669,1.898,1.847,2.068,2.563,2.628,2.628,0.231,0.0,,,
+before,local_python312_in_memory,design (5000v/25000c/100000h),compound_filter,ms,20,38.988,77.116,42.696,160.168,163.967,166.519,166.519,54.231,0.0,,,
+before,local_python312_in_memory,design (5000v/25000c/100000h),due_ranked_cold,ms,8,380.732,432.355,405.57,531.726,531.726,,531.726,56.12,0.0,54,6235964,
+before,local_python312_in_memory,design (5000v/25000c/100000h),due_ranked_warm,ms,8,92.574,154.038,127.581,221.41,221.41,,221.41,56.604,0.0,0,0,
+before,local_python312_in_memory,design (5000v/25000c/100000h),due_topic_cold,ms,8,201.937,311.612,311.46,469.258,469.258,,469.258,104.841,0.0,54,6235964,
+before,local_python312_in_memory,design (5000v/25000c/100000h),error_groups_list,ms,20,0.847,6.762,1.011,1.18,1.323,116.076,116.076,25.73,0.0,2,47070,
+before,local_python312_in_memory,design (5000v/25000c/100000h),incremental_save_same_day,ms,3,97.996,134.097,102.312,201.985,201.985,,201.985,58.832,0.0,,,1090438
+before,local_python312_in_memory,design (5000v/25000c/100000h),incremental_save_date_rollover,ms,3,9039.299,13238.584,9713.533,20962.921,20962.921,,20962.921,6697.961,0.0,,,1085479
+before,local_python312_in_memory,design (5000v/25000c/100000h),maintenance_batch_12,ms,3,9212.628,9284.214,9257.093,9382.922,9382.922,,9382.922,88.327,0.0,,,3527181
+before,local_python312_in_memory,ledger_40_sessions (440 rows),report_all_with_scores,ms,10,372.96,397.126,401.021,408.498,412.35,,412.35,13.28,0.0,,,
+after,local_python312_in_memory,small (100v/500c/2000h),exact_lookup_cold,ms,30,0.485,1.451,1.48,1.596,1.746,6.511,6.511,1.043,0.0,3,41894,
+after,local_python312_in_memory,small (100v/500c/2000h),exact_lookup_warm,ms,30,0.009,0.064,0.063,0.093,0.097,0.132,0.132,0.029,0.0,0,0,
+after,local_python312_in_memory,small (100v/500c/2000h),expression_lookup,ms,30,0.228,0.808,0.854,0.887,0.944,0.962,0.962,0.182,0.0,,,
+after,local_python312_in_memory,small (100v/500c/2000h),compound_filter,ms,20,0.643,1.146,0.882,0.941,0.962,6.328,6.328,1.221,0.0,,,
+after,local_python312_in_memory,small (100v/500c/2000h),due_ranked_cold,ms,15,3.871,4.221,4.232,4.51,4.556,,4.556,0.224,0.0,3,146075,
+after,local_python312_in_memory,small (100v/500c/2000h),due_ranked_warm,ms,15,2.067,2.131,2.126,2.188,2.263,,2.263,0.049,0.0,0,0,
+after,local_python312_in_memory,small (100v/500c/2000h),due_topic_cold,ms,15,2.57,2.68,2.659,2.819,2.907,,2.907,0.088,0.0,3,146075,
+after,local_python312_in_memory,small (100v/500c/2000h),error_groups_list,ms,20,0.344,0.367,0.365,0.382,0.385,0.391,0.391,0.013,0.0,1,27556,
+after,local_python312_in_memory,small (100v/500c/2000h),incremental_save_same_day,ms,5,38.858,42.451,41.033,51.43,51.43,,51.43,5.111,0.0,,,411469
+after,local_python312_in_memory,small (100v/500c/2000h),incremental_save_date_rollover,ms,5,48.93,51.398,52.038,53.867,53.867,,53.867,2.208,0.0,,,277322
+after,local_python312_in_memory,small (100v/500c/2000h),maintenance_batch_12,ms,5,44.326,45.802,46.301,47.379,47.379,,47.379,1.314,0.0,,,443318
+after,local_python312_in_memory,medium (1000v/5000c/25000h),exact_lookup_cold,ms,30,1.595,1.751,1.727,1.853,1.913,2.137,2.137,0.104,0.0,3,156553,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),exact_lookup_warm,ms,30,0.01,1.427,0.388,1.89,2.189,21.649,21.649,3.878,0.0,0,0,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),expression_lookup,ms,30,0.784,0.858,0.837,0.938,0.964,1.07,1.07,0.065,0.0,,,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),compound_filter,ms,20,4.885,9.258,5.745,13.458,30.42,30.995,30.995,7.753,0.0,,,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),due_ranked_cold,ms,15,30.817,41.956,32.801,64.258,69.902,,69.902,14.448,0.0,12,1293423,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),due_ranked_warm,ms,15,8.713,14.342,11.327,17.509,56.981,,56.981,12.081,0.0,0,0,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),due_topic_cold,ms,15,22.426,32.617,26.145,52.013,58.852,,58.852,13.159,0.0,12,1293423,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),error_groups_list,ms,20,0.601,0.658,0.659,0.699,0.704,0.734,0.734,0.037,0.0,2,54114,
+after,local_python312_in_memory,medium (1000v/5000c/25000h),incremental_save_same_day,ms,5,62.755,65.876,65.931,68.753,68.753,,68.753,2.171,0.0,,,737781
+after,local_python312_in_memory,medium (1000v/5000c/25000h),incremental_save_date_rollover,ms,5,209.581,235.028,232.536,261.255,261.255,,261.255,18.934,0.0,,,604155
+after,local_python312_in_memory,medium (1000v/5000c/25000h),maintenance_batch_12,ms,5,232.898,250.499,243.883,283.9,283.9,,283.9,19.519,0.0,,,1542565
+after,local_python312_in_memory,design (5000v/25000c/100000h),exact_lookup_cold,ms,30,3.167,3.371,3.349,3.491,3.557,3.652,3.652,0.116,0.0,4,279354,
+after,local_python312_in_memory,design (5000v/25000c/100000h),exact_lookup_warm,ms,30,0.012,5.458,2.661,3.175,3.594,100.153,100.153,17.917,0.0,0,0,
+after,local_python312_in_memory,design (5000v/25000c/100000h),expression_lookup,ms,30,1.051,1.141,1.131,1.192,1.199,1.33,1.33,0.052,0.0,,,
+after,local_python312_in_memory,design (5000v/25000c/100000h),compound_filter,ms,20,24.761,60.938,29.706,136.986,138.574,140.593,140.593,50.322,0.0,,,
+after,local_python312_in_memory,design (5000v/25000c/100000h),due_ranked_cold,ms,8,266.612,304.849,273.138,393.396,393.396,,393.396,52.334,0.0,54,6235964,
+after,local_python312_in_memory,design (5000v/25000c/100000h),due_ranked_warm,ms,8,40.826,56.645,44.065,145.006,145.006,,145.006,35.749,0.0,0,0,
+after,local_python312_in_memory,design (5000v/25000c/100000h),due_topic_cold,ms,8,124.741,254.098,235.687,364.029,364.029,,364.029,98.342,0.0,54,6235964,
+after,local_python312_in_memory,design (5000v/25000c/100000h),error_groups_list,ms,20,0.496,0.535,0.523,0.565,0.571,0.626,0.626,0.032,0.0,2,47070,
+after,local_python312_in_memory,design (5000v/25000c/100000h),incremental_save_same_day,ms,3,88.419,88.75,88.793,89.039,89.039,,89.039,0.312,0.0,,,1090438
+after,local_python312_in_memory,design (5000v/25000c/100000h),incremental_save_date_rollover,ms,3,1043.426,1222.857,1192.528,1432.617,1432.617,,1432.617,196.36,0.0,,,1085479
+after,local_python312_in_memory,design (5000v/25000c/100000h),maintenance_batch_12,ms,3,1219.76,1267.832,1231.15,1352.585,1352.585,,1352.585,73.619,0.0,,,3527181
+after,local_python312_in_memory,ledger_40_sessions (440 rows),report_all_with_scores,ms,10,362.01,375.441,371.549,387.572,388.575,,388.575,9.095,0.0,,,
+before,hosted_github_actions_ubuntu2404,"synthetic_live (rev 0->7, seq 0->24)",hosted_writes_worker_elapsed,s,8,2.109,6.567,5.649,12.272,12.272,,12.272,3.213,0.0,,,
+before,hosted_github_actions_ubuntu2404,"synthetic_live (rev 0->7, seq 0->24)",hosted_writes_end_to_end,s,8,19.0,23.406,22.0,31.247,31.247,,31.247,4.304,0.0,,,
+before,hosted_github_actions_ubuntu2404,"synthetic_live (rev 7, seq 24)",hosted_reads_worker_elapsed,s,5,2.845,3.419,3.302,3.945,3.945,,3.945,0.484,0.0,,,
+before,hosted_github_actions_ubuntu2404,"synthetic_live (rev 7, seq 24)",hosted_reads_end_to_end,s,5,18.0,23.8,26.0,27.0,27.0,,27.0,3.768,0.0,,,
+after,hosted_github_actions_ubuntu2404,"synthetic_live (rev 7, seq 24)",hosted_reads_worker_elapsed,s,3,2.166,2.352,2.413,2.477,2.477,,2.477,0.164,0.0,,,
+after,hosted_github_actions_ubuntu2404,"synthetic_live (rev 7, seq 24)",hosted_reads_end_to_end,s,3,17.0,18.333,18.0,20.0,20.0,,20.0,1.528,0.0,,,
