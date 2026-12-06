@@ -1,4 +1,4 @@
-"""Private GitHub Issue worker. The event commit supplies all executable code."""
+"""Fork-aware GitHub Issue worker. The trusted default branch supplies all executable code."""
 
 import base64
 import json
@@ -8,19 +8,54 @@ import subprocess
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from time import monotonic
 from urllib.parse import quote
 
-from file_learning.records import SaveShapeError, canonical, digest, parse_object, validate_path
-from file_learning.storage import MAX_FILE, MAX_ISSUE, authorize, maintain, process, require
+from file_learning.install import authorize_initialize, commit_env, git, initialize_fork, write_tree
+from file_learning.records import STATE_DOCUMENTS, SaveShapeError, canonical, digest, parse_object, validate_path
+from file_learning.storage import (
+    MANIFEST,
+    MAX_FILE,
+    MAX_ISSUE,
+    authorize,
+    fields,
+    maintain,
+    process,
+    record,
+    require,
+)
+from file_learning.sync import LEGACY_UPSTREAM, sync
 from file_learning.transport import BRANCH_REQUEST, RECOVERABLE, prior_terminal, retry_digest, transport_status
-from file_learning.sync import sync
 
 REQUEST_TITLE = "IELTS learning request"
 STATE_BRANCH = "learning-state"
 CONTENT_BRANCH = "learning-content"
+READ_ONLY_OPERATIONS = frozenset({"due", "errors", "report", "sync_preview"})
 SHA = re.compile(r"[a-f0-9]{40}")
 REPO = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+")
+TEMPLATE_CONFIG_PATH = Path(__file__).with_name("template.json")
+
+
+def load_template_config(path=None):
+    target = Path(path) if path is not None else TEMPLATE_CONFIG_PATH
+    cfg = parse_object(target.read_bytes(), max_bytes=16 * 1024)
+    mode = cfg.get("mode", "public_fork")
+    require(mode in ("public_fork", "private"), "INVALID_TEMPLATE_CONFIG")
+    template_repo = cfg.get("template_repository")
+    require(isinstance(template_repo, str) and REPO.fullmatch(template_repo) is not None,
+            "INVALID_TEMPLATE_CONFIG")
+    template_id = cfg.get("template_repository_id")
+    require(template_id is None or (type(template_id) is int and template_id > 0),
+            "INVALID_TEMPLATE_CONFIG")
+    return {
+        "mode": mode,
+        "template_repository": template_repo,
+        "template_repository_id": template_id,
+        "default_timezone": cfg.get("default_timezone", "UTC"),
+        "default_band_target": cfg.get("default_band_target", 7.5),
+        "default_maintenance_authorized": cfg.get("default_maintenance_authorized", True),
+    }
 
 
 def provider_stale(output):
@@ -44,17 +79,67 @@ def command(args, input_data=None, *, timeout=60):
         raise ValueError("GITHUB_UNCERTAIN") from None
 
 
+def validate_repository_metadata(repo_meta, expected_repository, expected_repository_id,
+                                 *, mode="public_fork", template_config=None):
+    """Verify repository identity, visibility, fork parent, and template write prohibition."""
+    require(isinstance(repo_meta, dict), "INVALID_REPOSITORY")
+    require(repo_meta.get("id") == expected_repository_id, "REPOSITORY_ID_MISMATCH")
+    require(repo_meta.get("full_name", "").lower() == expected_repository.lower(), "INVALID_REPOSITORY")
+    owner = repo_meta.get("owner")
+    require(
+        isinstance(owner, dict)
+        and owner.get("type") == "User"
+        and isinstance(owner.get("login"), str)
+        and type(owner.get("id")) is int,
+        "INDEPENDENT_OWNER_REQUIRED",
+    )
+    if mode == "private":
+        require(repo_meta.get("private") is True and repo_meta.get("fork") is False,
+                "PRIVATE_INSTALLATION_REQUIRED")
+        return repo_meta
+    require(mode == "public_fork", "INVALID_TEMPLATE_CONFIG")
+    cfg = template_config or load_template_config()
+    template_id = cfg["template_repository_id"]
+    template_repo = cfg["template_repository"]
+    require(type(template_id) is int and template_id > 0, "TEMPLATE_IDENTITY_UNCONFIGURED")
+    require(
+        repo_meta.get("id") != template_id
+        and repo_meta.get("full_name", "").lower() != template_repo.lower(),
+        "TEMPLATE_WRITE_DENIED",
+    )
+    require(repo_meta.get("private") is False and repo_meta.get("fork") is True, "PUBLIC_FORK_REQUIRED")
+    parent = repo_meta.get("parent")
+    require(
+        isinstance(parent, dict)
+        and parent.get("id") == template_id
+        and parent.get("full_name", "").lower() == template_repo.lower()
+        and parent.get("private") is False,
+        "APPROVED_TEMPLATE_PARENT_REQUIRED",
+    )
+    return repo_meta
+
+
 class GitHub:
-    def __init__(self, repository, repository_id):
+    def __init__(self, repository, repository_id, *, mode=None, template_config=None):
         require(REPO.fullmatch(repository), "INVALID_REPOSITORY")
         self.repository = repository
+        self.repository_id = repository_id
+        self.template_config = template_config if template_config is not None else load_template_config()
+        self.mode = mode if mode is not None else self.template_config["mode"]
         self.metrics = {"github_calls": 0, "git_fetches": 0}
         self.known = set()
         self.sources = set()
         self._batch = None
-        self.metadata = self.api_json(f"repos/{repository}")
-        require(self.metadata["id"] == repository_id and self.metadata["private"] is True
-                and self.metadata["fork"] is False, "PRIVATE_INSTALLATION_REQUIRED")
+        self.metadata = self._verify_repository(self.api_json(f"repos/{repository}"))
+
+    def _verify_repository(self, repo_meta):
+        return validate_repository_metadata(
+            repo_meta,
+            self.repository,
+            self.repository_id,
+            mode=self.mode,
+            template_config=self.template_config,
+        )
 
     def api(self, path, *args, data=None, optional=False):
         self.metrics["github_calls"] += 1
@@ -67,11 +152,14 @@ class GitHub:
             raise ValueError("GITHUB_UNCERTAIN")
         return result.stdout
 
-    def api_json(self, path, *args, data=None):
-        return parse_object(self.api(path, *args, data=data), max_bytes=16 * 1024 * 1024)
+    def api_json(self, path, *args, data=None, optional=False):
+        raw = self.api(path, *args, data=data, optional=optional)
+        if raw is None:
+            return None
+        return parse_object(raw, max_bytes=16 * 1024 * 1024)
 
-    def ref(self, branch):
-        return self.api_json(f"repos/{self.repository}/git/ref/heads/{branch}")
+    def ref(self, branch, *, optional=False):
+        return self.api_json(f"repos/{self.repository}/git/ref/heads/{branch}", optional=optional)
 
     def head(self):
         return self.ref(STATE_BRANCH)["object"]["sha"]
@@ -148,6 +236,65 @@ class GitHub:
             paths.append(path)
         return sorted(paths)
 
+    def verify_template_commit(self, commit):
+        require(isinstance(commit, str) and SHA.fullmatch(commit), "INVALID_SOURCE_COMMIT")
+        template_repo = self.template_config["template_repository"]
+        template_id = self.template_config["template_repository_id"]
+        template_meta = self.api_json(f"repos/{template_repo}")
+        require(
+            template_meta.get("id") == template_id
+            and template_meta.get("full_name", "").lower() == template_repo.lower()
+            and template_meta.get("private") is False,
+            "APPROVED_TEMPLATE_PARENT_REQUIRED",
+        )
+        found = self.api_json(f"repos/{template_repo}/commits/{commit}", optional=True)
+        require(found is not None and found.get("sha") == commit, "TEMPLATE_SOURCE_COMMIT_INVALID")
+
+    def create_initial_branches(self, source_commit, content_extra, state_files,
+                                *, create_content=True, create_state=True):
+        """Atomically push new learning-content and/or learning-state branches into this fork only."""
+        self._verify_repository(self.api_json(f"repos/{self.repository}"))
+        if create_content:
+            self._fetch(source_commit)
+        cenv = commit_env()
+        created = {}
+        refspecs = []
+        leases = []
+        with TemporaryDirectory(prefix="ielts-fork-init-") as temp:
+            root = Path(temp)
+            if create_content:
+                tree = write_tree(root / "content", content_extra, parent=source_commit, remove_workflows=True)
+                content_sha = git(
+                    "commit-tree", tree, "-p", source_commit,
+                    "-m", "Initialize fork learning materials", env=cenv,
+                )
+                created[CONTENT_BRANCH] = content_sha
+                refspecs.append(f"{content_sha}:refs/heads/{CONTENT_BRANCH}")
+                leases.append(f"--force-with-lease=refs/heads/{CONTENT_BRANCH}:")
+            if create_state:
+                tree = write_tree(root / "state", state_files)
+                state_sha = git(
+                    "commit-tree", tree,
+                    "-m", "Initialize empty fork learner-state", env=cenv,
+                )
+                created[STATE_BRANCH] = state_sha
+                refspecs.append(f"{state_sha}:refs/heads/{STATE_BRANCH}")
+                leases.append(f"--force-with-lease=refs/heads/{STATE_BRANCH}:")
+        push_args = [
+            "git", "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential",
+            "push", "--atomic", *leases, f"https://github.com/{self.repository}.git", *refspecs,
+        ]
+        result = command(push_args)
+        if result.returncode:
+            stderr = result.stderr.decode("utf-8", errors="replace").lower()
+            if any(token in stderr for token in ("stale info", "already exists", "rejected", "fetch first")):
+                raise ValueError("BRANCH_EXISTS_RACE")
+            raise ValueError("GITHUB_UNCERTAIN")
+        for sha in created.values():
+            self.known.add(sha)
+        self._close_batch()
+        return created
+
     def verify_source(self, source):
         repository, commit, path = (source[key] for key in ("repository", "commit", "path"))
         require(repository == self.repository and SHA.fullmatch(commit), "SOURCE_REPO_SCOPE")
@@ -156,7 +303,7 @@ class GitHub:
                                  "agent-runtime/", "rules/")), "SOURCE_PATH_SCOPE")
         binding = (path, commit)
         if binding not in self.sources:
-            # Use the private copy of the immutable source. Saves perform no upstream check.
+            # Use the fork's own copy of the immutable source. Saves perform no upstream check.
             route = f"repos/{self.repository}/contents/{quote(path, safe='/')}?ref={commit}"
             metadata = self.api_json(route)
             require(metadata["type"] == "file", "SOURCE_PATH_SCOPE")
@@ -213,9 +360,7 @@ class GitHub:
         return self._publish(STATE_BRANCH, head, additions, deletions, title)
 
     def _publish(self, branch, head, additions, deletions, title):
-        current_repo = self.api_json(f"repos/{self.repository}")
-        require(current_repo["id"] == self.metadata["id"] and current_repo["private"] is True
-                and current_repo["fork"] is False, "PRIVATE_INSTALLATION_REQUIRED")
+        self._verify_repository(self.api_json(f"repos/{self.repository}"))
         ref = self.ref(branch)
         require(ref["object"]["sha"] == head, "STALE_HEAD")
         query = "mutation($input:CreateCommitOnBranchInput!){createCommitOnBranch(input:$input){commit{oid}}}"
@@ -232,7 +377,13 @@ class GitHub:
         return commit
 
     def sync(self, operation, payload, installation_id):
-        return sync(self, CONTENT_BRANCH, operation, payload, installation_id)
+        if self.mode == "public_fork":
+            return sync(
+                self, CONTENT_BRANCH, operation, payload, installation_id,
+                upstream=self.template_config["template_repository"],
+                template_repository_id=self.template_config["template_repository_id"],
+            )
+        return sync(self, CONTENT_BRANCH, operation, payload, installation_id, upstream=LEGACY_UPSTREAM)
 
     def issue_comments(self, issue_number):
         route = f"repos/{self.repository}/issues/{issue_number}/comments?per_page=100"
@@ -266,6 +417,7 @@ def branch_request(store, event, actor, ref, sha):
 def retry_request(event, actor, owner):
     issue, comment = event["issue"], event["comment"]
     require(event["action"] == "created" and issue["title"] == REQUEST_TITLE
+            and "pull_request" not in issue
             and owner["login"] == actor == event["sender"]["login"] == comment["user"]["login"]
             and owner["id"] == event["sender"]["id"] == comment["user"]["id"]
             and comment["author_association"] == "OWNER", "OWNER_RETRY_REQUIRED")
@@ -277,6 +429,7 @@ def retry_request(event, actor, owner):
 def issue_request(event, actor, owner):
     issue = event["issue"]
     require(event["action"] == "opened" and issue["title"] == REQUEST_TITLE
+            and "pull_request" not in issue
             and owner["login"] == actor == event["sender"]["login"] == issue["user"]["login"]
             and owner["id"] == event["sender"]["id"] == issue["user"]["id"]
             and issue["author_association"] == "OWNER", "OWNER_ISSUE_REQUIRED")
@@ -305,49 +458,103 @@ def run_maintenance(store, installation_id, now):
             return {**result, "status": "PENDING_MAINTENANCE", "count": count}
 
 
-def main():
+def resolve_installation_id(store):
+    """Resolve the authoritative installation_id dynamically for public forks or from env in private mode."""
+    if store.mode == "private":
+        installation_id = os.environ.get("IELTS_FILE_INSTALLATION_ID")
+        require(bool(installation_id), "INSTALLATION_ID_MISSING")
+        return installation_id
+    state_ref = store.ref(STATE_BRANCH, optional=True)
+    if state_ref is None:
+        return None
+    manifest = record(store, state_ref["object"]["sha"], MANIFEST)
+    require(STATE_DOCUMENTS["manifest"].is_valid(manifest), "INVALID_INSTALLATION_STATE")
+    return manifest["installation_id"]
+
+
+def verify_event_repository(event, store):
+    event_repo = event.get("repository")
+    require(isinstance(event_repo, dict) and event_repo.get("id") == store.metadata["id"],
+            "REPOSITORY_ID_MISMATCH")
+    if store.mode == "private":
+        require(event_repo.get("private") is True and event_repo.get("fork") is False,
+                "PRIVATE_INSTALLATION_REQUIRED")
+    else:
+        template_id = store.template_config["template_repository_id"]
+        require(event_repo.get("id") != template_id, "TEMPLATE_WRITE_DENIED")
+        require(event_repo.get("private") is False and event_repo.get("fork") is True,
+                "PUBLIC_FORK_REQUIRED")
+
+
+def execute_worker_event(store, event, *, event_name, actor, ref, sha, run_id=None, now=None):
+    """Execute one GitHub Actions event against a verified store. Used by main() and tests."""
+    now = now or datetime.now(UTC)
     issue_number = None
-    result = {}
-    store = None
     request = None
+    result = {}
     started = monotonic()
     try:
-        store = GitHub(os.environ["GITHUB_REPOSITORY"], int(os.environ["GITHUB_REPOSITORY_ID"]))
         require(store.metadata["owner"]["type"] == "User", "INDEPENDENT_OWNER_REQUIRED")
-        name = os.environ["GITHUB_EVENT_NAME"]
-        if name != "push":
-            require(os.environ["GITHUB_REF"] == f'refs/heads/{store.metadata["default_branch"]}',
+        if event_name != "push":
+            require(ref == f'refs/heads/{store.metadata["default_branch"]}',
                     "TRUSTED_WORKFLOW_REF_REQUIRED")
-        event = parse_object(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes(), max_bytes=512 * 1024)
-        require(event["repository"]["id"] == store.metadata["id"] and event["repository"]["private"] is True,
-                "PRIVATE_INSTALLATION_REQUIRED")
-        installation_id = os.environ["IELTS_FILE_INSTALLATION_ID"]
-        now = datetime.now(UTC)
-        if name in ("issues", "issue_comment", "push"):
-            if name == "push":
-                number, request = branch_request(store, event, os.environ["GITHUB_ACTOR"],
-                                                 os.environ["GITHUB_REF"], os.environ["GITHUB_SHA"])
+        verify_event_repository(event, store)
+        if event_name in ("issues", "issue_comment", "push"):
+            if event_name == "push":
+                number, request = branch_request(store, event, actor, ref, sha)
             else:
-                parser = issue_request if name == "issues" else retry_request
-                request = parser(event, os.environ["GITHUB_ACTOR"], store.metadata["owner"])
+                parser = issue_request if event_name == "issues" else retry_request
+                request = parser(event, actor, store.metadata["owner"])
                 number = int(event["issue"]["number"])
-            operation, _ = authorize(request, installation_id)
-            cached = prior_terminal(store.issue_comments(number), request)
-            if cached is not None:
-                print(canonical({"transport_status": "TERMINAL_REPLAY_SKIPPED",
-                                 "issue_number": number,
-                                 "status": cached["status"]}).decode())
-                return 0
-            # No retry of a synchronization write with uncertain publication.
-            # A save uses its original immutable receipt identity instead.
-            require(name == "issues" or operation in RECOVERABLE, "RECOVERY_OPERATION_DENIED")
-            issue_number = number
-            store.post_result(issue_number, {"status": "RUNNING",
-                "request_digest": digest(request), "run_id": os.environ.get("GITHUB_RUN_ID"),
-                "issue_number": issue_number})
-            result = retry_conflict(lambda: process(store, request, installation_id, now))
-        elif name == "schedule":
-            result = run_maintenance(store, installation_id, now)
+            if request.get("operation") == "initialize":
+                operation, payload = authorize_initialize(request, store)
+                cached = prior_terminal(store.issue_comments(number), request)
+                if cached is not None:
+                    return 0, {"transport_status": "TERMINAL_REPLAY_SKIPPED",
+                               "issue_number": number, "status": cached["status"]}
+                require(event_name == "issues" or operation in RECOVERABLE, "RECOVERY_OPERATION_DENIED")
+                issue_number = number
+                store.post_result(issue_number, {
+                    "status": "RUNNING", "request_digest": digest(request),
+                    "run_id": run_id, "issue_number": issue_number,
+                })
+                result = initialize_fork(store, payload)
+            else:
+                installation_id = resolve_installation_id(store)
+                if installation_id is None:
+                    fields(request, "operation payload approved_digest")
+                    require(request["approved_digest"] == digest(request["payload"]), "APPROVAL_MISMATCH")
+                    operation = request["operation"]
+                    if operation in READ_ONLY_OPERATIONS:
+                        cached = prior_terminal(store.issue_comments(number), request)
+                        if cached is not None:
+                            return 0, {"transport_status": "TERMINAL_REPLAY_SKIPPED",
+                                       "issue_number": number, "status": cached["status"]}
+                        issue_number = number
+                        result = {"status": "NOT_INITIALIZED", "code": "FORK_NOT_INITIALIZED"}
+                    else:
+                        raise ValueError("FORK_NOT_INITIALIZED")
+                else:
+                    operation, _ = authorize(request, installation_id)
+                    cached = prior_terminal(store.issue_comments(number), request)
+                    if cached is not None:
+                        return 0, {"transport_status": "TERMINAL_REPLAY_SKIPPED",
+                                   "issue_number": number, "status": cached["status"]}
+                    # No retry of a synchronization write with uncertain publication.
+                    # A save uses its original immutable receipt identity instead.
+                    require(event_name == "issues" or operation in RECOVERABLE, "RECOVERY_OPERATION_DENIED")
+                    issue_number = number
+                    store.post_result(issue_number, {
+                        "status": "RUNNING", "request_digest": digest(request),
+                        "run_id": run_id, "issue_number": issue_number,
+                    })
+                    result = retry_conflict(lambda: process(store, request, installation_id, now))
+        elif event_name == "schedule":
+            installation_id = resolve_installation_id(store)
+            if installation_id is None:
+                result = {"status": "NOT_INITIALIZED", "code": "FORK_NOT_INITIALIZED"}
+            else:
+                result = run_maintenance(store, installation_id, now)
         else:
             raise ValueError("UNSUPPORTED_EVENT")
     except SaveShapeError as exc:
@@ -359,19 +566,50 @@ def main():
         result = {"status": "PENDING" if code.endswith("UNCERTAIN") else "NOT_SAVED", "code": code}
     if issue_number is not None:
         try:
-            result = {**result, "request_digest": digest(request), "issue_number": issue_number,
-                      "run_id": os.environ.get("GITHUB_RUN_ID"),
-                      "transport_status": transport_status(result),
-                      "worker_elapsed_seconds": round(monotonic() - started, 3)}
+            result = {
+                **result,
+                "request_digest": digest(request),
+                "issue_number": issue_number,
+                "run_id": run_id,
+                "transport_status": transport_status(result),
+                "worker_elapsed_seconds": round(monotonic() - started, 3),
+            }
             store.post_result(issue_number, result)
         except ValueError:
-            # A lost comment cannot erase a previously committed receipt.
-            print('{"status":"PENDING","code":"ISSUE_RESULT_UNAVAILABLE"}')
-            return 1
-    print(canonical({key: value for key, value in result.items() if key in ("status", "commit", "code", "count", "as_of", "transport_status", "worker_elapsed_seconds", "issue_number", "run_id")}).decode())
+            return 1, {"status": "PENDING", "code": "ISSUE_RESULT_UNAVAILABLE"}
+    return int(result["status"] in ("PENDING", "NOT_SAVED")), result
+
+
+def main():
+    store = None
+    try:
+        mode = os.environ.get("IELTS_FILE_EXECUTION_MODE") or None
+        store = GitHub(os.environ["GITHUB_REPOSITORY"], int(os.environ["GITHUB_REPOSITORY_ID"]), mode=mode)
+        event = parse_object(Path(os.environ["GITHUB_EVENT_PATH"]).read_bytes(), max_bytes=512 * 1024)
+        exit_code, result = execute_worker_event(
+            store,
+            event,
+            event_name=os.environ["GITHUB_EVENT_NAME"],
+            actor=os.environ.get("GITHUB_ACTOR", ""),
+            ref=os.environ.get("GITHUB_REF", ""),
+            sha=os.environ.get("GITHUB_SHA", ""),
+            run_id=os.environ.get("GITHUB_RUN_ID"),
+        )
+    except (ValueError, TypeError, KeyError, IndexError) as exc:
+        code = str(exc)
+        if re.fullmatch(r"[A-Z][A-Z_]{2,75}", code) is None:
+            code = "INVALID_REQUEST_OR_STATE"
+        result = {"status": "PENDING" if code.endswith("UNCERTAIN") else "NOT_SAVED", "code": code}
+        exit_code = 1
+    summary_keys = (
+        "status", "commit", "code", "count", "as_of", "transport_status",
+        "worker_elapsed_seconds", "issue_number", "run_id",
+        "installation_id", "content_commit", "state_commit", "revision", "sequence",
+    )
+    print(canonical({key: value for key, value in result.items() if key in summary_keys}).decode())
     if store is not None:
         print(canonical({"worker_metrics": store.metrics}).decode())
-    return int(result["status"] in ("PENDING", "NOT_SAVED"))
+    return exit_code
 
 
 if __name__ == "__main__":

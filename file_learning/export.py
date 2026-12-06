@@ -18,9 +18,10 @@ SCOPES = {
 }
 
 
-def export_private(repository, scope, output):
+def export_private(repository, scope, output, *, mode=None):
     metadata = json.loads(command(["gh", "api", f"repos/{repository}"]).stdout)
-    store = GitHub(repository, metadata["id"])
+    resolved_mode = mode if mode is not None else ("private" if metadata.get("private") else "public_fork")
+    store = GitHub(repository, metadata["id"], mode=resolved_mode)
     require(store.api_json("user")["id"] == metadata["owner"]["id"], "INSTALLATION_OWNER_REQUIRED")
     commit = store.head()
     selected = SCOPES[scope]

@@ -30,6 +30,14 @@
     ]
   },
   "intents": {
+    "INITIALIZE_FORK": {
+      "examples": [],
+      "contract": "session",
+      "operation": "initialize",
+      "optional": "requests",
+      "approval": "owner_first_use_initialization",
+      "result": "fork-only learning-content and empty learning-state initialized with unique installation_id"
+    },
     "START_LEARNING": {
       "examples": [
         "Bắt đầu buổi học"
@@ -296,7 +304,8 @@
     },
     "listening": {
       "prompt": [
-        "indexes/listening/VOL01.json"
+        "knowledge/listening/README.md",
+        "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md"
       ],
       "indexed": "indexes/listening/{id}.json"
     },

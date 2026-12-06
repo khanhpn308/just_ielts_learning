@@ -8,7 +8,8 @@ from file_learning.records import canonical, parse_object, validate_path
 from file_learning.sync_identity import kind_for, review
 
 SOURCE = "learner-config/source.json"
-UPSTREAM = "khanhpn308/just_ielts_learning"
+UPSTREAM = "khanhpn308/just-ielts-template"
+LEGACY_UPSTREAM = "khanhpn308/just_ielts_learning"
 DATA_PATH = re.compile(
     r"(?:knowledge/|curriculum/|indexes/(?!request_router\.json$)|principles/|"
     r"library/private/knowledge/|library/private/staging/(?:normalized|reading_reconstruction)/)"
@@ -47,14 +48,27 @@ def _remote_tree(store, repository, commit):
             for entry in raw["tree"] if entry["type"] != "tree"}
 
 
-def sync(store, branch, operation, payload, installation_id):
+def sync(store, branch, operation, payload, installation_id, *, upstream=None, template_repository_id=None):
+    if branch != "learning-content":
+        raise ValueError("CONTENT_BRANCH_REQUIRED")
+    expected_upstream = upstream or UPSTREAM
+    if getattr(store, "repository", "").lower() == expected_upstream.lower():
+        raise ValueError("TEMPLATE_WRITE_DENIED")
+    if template_repository_id is not None:
+        upstream_meta = store.api_json(f"repos/{expected_upstream}")
+        if (upstream_meta.get("id") != template_repository_id
+                or upstream_meta.get("full_name", "").lower() != expected_upstream.lower()):
+            raise ValueError("UPSTREAM_IDENTITY_MISMATCH")
     head = store.ref(branch)["object"]["sha"]
     config = parse_object(store.read(head, SOURCE), max_bytes=4096)
-    if config["installation_id"] != installation_id or config["upstream"] != UPSTREAM:
+    if config["installation_id"] != installation_id or config["upstream"].lower() != expected_upstream.lower():
+        raise ValueError("UPSTREAM_INSTALLATION_SCOPE")
+    if (template_repository_id is not None and "template_repository_id" in config
+            and config["template_repository_id"] != template_repository_id):
         raise ValueError("UPSTREAM_INSTALLATION_SCOPE")
     old = config["commit"]
     if operation == "sync_preview":
-        candidate = store.api_json(f"repos/{UPSTREAM}/commits/main")["sha"]
+        candidate = store.api_json(f"repos/{expected_upstream}/commits/main")["sha"]
     else:
         candidate = payload["upstream_commit"]
         if payload["content_head"] != head:
@@ -63,8 +77,8 @@ def sync(store, branch, operation, payload, installation_id):
         raise ValueError("INVALID_UPSTREAM_REF")
     if old == candidate:
         return {"status": "UP_TO_DATE", "commit": head, "installed_upstream": old}
-    previous = _remote_tree(store, UPSTREAM, old)
-    proposed = _remote_tree(store, UPSTREAM, candidate)
+    previous = _remote_tree(store, expected_upstream, old)
+    proposed = _remote_tree(store, expected_upstream, candidate)
     changed, excluded = plan_changes(previous, proposed)
     report = {"content_head": head, "upstream_commit": candidate,
               "changed": len(changed), "excluded": excluded, "sample_paths": list(changed)[:20]}
@@ -74,7 +88,7 @@ def sync(store, branch, operation, payload, installation_id):
     def read_new(path):
         if path not in cache:
             blob = changed[path]
-            route = f"repos/{UPSTREAM}/contents/{quote(path, safe='/')}?ref={candidate}"
+            route = f"repos/{expected_upstream}/contents/{quote(path, safe='/')}?ref={candidate}"
             actual = store.api(route, "-H", "Accept: application/vnd.github.raw+json")
             if sha1(f"blob {len(actual)}\0".encode() + actual).hexdigest() != blob["sha"]:
                 raise ValueError("UPSTREAM_BLOB_INTEGRITY")

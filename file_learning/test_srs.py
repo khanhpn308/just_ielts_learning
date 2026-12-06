@@ -15,7 +15,8 @@ from file_learning.srs import (
     verification_gate,
 )
 
-VECTORS = Path(__file__).resolve().parents[1] / "docs/learner-state/file-based/srs/SRS_TEST_CASES.json"
+_DOCS_VECTORS = Path(__file__).resolve().parents[1] / "docs/learner-state/file-based/srs/SRS_TEST_CASES.json"
+VECTORS = _DOCS_VECTORS if _DOCS_VECTORS.is_file() else Path(__file__).resolve().parent / "policies/SRS_TEST_CASES.json"
 DAY = "2026-12-02"
 
 

@@ -6,17 +6,20 @@ on:
     types: [created]
   push:
     branches: ['ielts-request/**']
-__SCHEDULE__
+  schedule:
+    - cron: '15 17 * * *'
 permissions: {}
 jobs:
   request:
     if: >-
       (github.event_name == 'issues' ||
       (github.event_name == 'issue_comment' && !github.event.issue.pull_request &&
-      contains(github.event.comment.body, '"retry"'))) &&
-      github.repository_id == '__REPOSITORY_ID__' &&
-      github.event.repository.private &&
+      contains(github.event.comment.body, '"retry"') &&
+      github.event.comment.user.login == github.event.repository.owner.login)) &&
+      github.event.repository.fork == true &&
+      !github.event.repository.private &&
       github.actor == github.event.repository.owner.login &&
+      github.event.issue.user.login == github.event.repository.owner.login &&
       github.event.issue.title == 'IELTS learning request'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -39,12 +42,11 @@ jobs:
       - run: python -m file_learning.github_worker
         env:
           GH_TOKEN: ${{ github.token }}
-          IELTS_FILE_INSTALLATION_ID: ${{ vars.IELTS_FILE_INSTALLATION_ID }}
   branch_gate:
     if: >-
       github.event_name == 'push' &&
-      github.repository_id == '__REPOSITORY_ID__' &&
-      github.event.repository.private &&
+      github.event.repository.fork == true &&
+      !github.event.repository.private &&
       github.actor == github.event.repository.owner.login &&
       github.event.created && !github.event.deleted
     runs-on: ubuntu-24.04
@@ -81,10 +83,13 @@ jobs:
   maintenance:
     if: >-
       github.event_name == 'schedule' &&
-      github.repository_id == '__REPOSITORY_ID__' &&
-      github.event.repository.private
+      github.event.repository.fork == true &&
+      !github.event.repository.private
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    concurrency:
+      group: ielts-maintenance-${{ github.repository_id }}
+      cancel-in-progress: false
     permissions:
       contents: write
     steps: *worker_steps

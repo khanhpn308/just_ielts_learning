@@ -106,14 +106,17 @@ def resolve_prompt(material, *, part=None, task_id=None, source_ref=None, read_p
 
 
 def plan(intents, *, active_session=False, in_chat_resume=False, topic=None, item=None,
-         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True, prompt_ref=None, read_prompt=None):
+         part=None, skill=None, submitted_ids=(), exercise_id=None, eligible_ids=(), tracked=True,
+         prompt_ref=None, read_prompt=None, initialized=True):
     """Return ordered paths. File refs are assigned by the caller to the pinned snapshots."""
     intents = [f"PRACTICE_{skill.upper()}" if intent == "START_PRACTICE" and skill
                else ROUTER["aliases"].get(intent, intent) for intent in intents]
     if tracked and not active_session and any(intent in ROUTER["tracked"] for intent in intents):
         intents.insert(0, "START_LEARNING")
+        if not initialized:
+            intents.insert(0, "INITIALIZE_FORK")
     if active_session:
-        intents = [intent for intent in intents if intent != "START_LEARNING"]
+        intents = [intent for intent in intents if intent not in ("START_LEARNING", "INITIALIZE_FORK")]
     instructions, learning, state, answers = list(ENTRY), [], [], []
     for intent in intents:
         route = ROUTER["intents"][intent]
