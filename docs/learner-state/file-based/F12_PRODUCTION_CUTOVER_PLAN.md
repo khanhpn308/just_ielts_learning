@@ -223,3 +223,14 @@ gh api repos/khanhpn308/just-ielts-template/branches --jq '.[].name'
 ```
 
 *(Note: Because GitHub prohibits a User account from forking its own repository into its own User account, external learners click **Fork** while the template owner `khanhpn308` clicks **Use this template → Public** — or hosts the template under a dedicated GitHub Organization if self-forking is desired. Both direct public forks and public template-generated copies are verified by immutable `template_repository_id`.)*
+
+### 6.2 Production Template Publication Executed (`v1.0.0` — 2026-12-07 ICT)
+
+Under explicit owner **F12 GO**, the canonical public production template was published on 2026-12-07 ICT:
+
+- **Repository:** [`khanhpn308/just-ielts-template`](https://github.com/khanhpn308/just-ielts-template) (Repository ID `1486112672`, Public, `is_template=true`, `allow_forking=true`, `has_issues=true`)
+- **Published `main` SHA:** `a243eba58c30b56acf155eaef958466922446159` (single clean root commit, 156 files, `799,738 B`, `tree_digest=2f51a375664d3f89a6311bcc1ceaf516198869ba0f9ecf7ee1f80d1f4f879f02`)
+- **Release Tag & URL:** [`v1.0.0`](https://github.com/khanhpn308/just-ielts-template/releases/tag/v1.0.0) (tag object `14ad3205026ccb268641898469619802493fc95e`)
+- **Source Provenance:** Frozen runtime candidate `fad5b658c53a165c3af3b8326d0d6c3b77490729`, qualification checkpoint `177c5d542358fa63c4dc2c6c575059da7e467518`
+- **Live Verification:** Branches `["main"]` only, `issues=0`, `FORBIDDEN_COUNT=0`, `Template cleanliness and contract verification` CI run [`47687717191`](https://github.com/khanhpn308/just-ielts-template/actions/runs/47687717191) **`SUCCESS`**, `IELTS file learner worker` runs = `0`, owner-only admin collaborator (`khanhpn308`), `default_workflow_permissions="read"`.
+- **Boundary Preserved:** No personal learning installation was created, no real learner data was written, no historical repository was modified, and no synthetic repository was deleted. All previously disclosed `CONDITIONAL_GO` acceptance limitations remain unchanged.

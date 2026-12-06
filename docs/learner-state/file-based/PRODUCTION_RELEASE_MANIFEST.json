@@ -240,9 +240,9 @@
       "sha256": "b398aca50bfab46187ad72dc8a97be897c9affcc6c3793b507a00ccc11ef1008"
     },
     {
-      "bytes": 222,
+      "bytes": 228,
       "path": "file_learning/template.json",
-      "sha256": "096899105654e1e68e5375986d1725c65c75c1168bf3b9ab02bfcf44c8094608"
+      "sha256": "8be38ecd0b47a7e4f316117e7c668c9c2061a5521632669763e35964b69be127"
     },
     {
       "bytes": 2334,
@@ -800,13 +800,13 @@
       "sha256": "541aab4e3689b7ef4d10d8c9543afdde384c8557f8fd95a544bf1140a4ef13cc"
     }
   ],
-  "generated_at": "2026-12-06T18:30:58Z",
-  "release_tag": "v1.0.0-public-fork-rc1",
+  "generated_at": "2026-12-06T18:50:22Z",
+  "release_tag": "v1.0.0",
   "schema": "just-ielts-production-release-manifest-v1",
   "source_development_commit": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
   "source_development_repository": "khanhpn308/just_ielts_learning",
   "template_repository": "khanhpn308/just-ielts-template",
-  "template_repository_id": null,
-  "total_bytes": 799732,
-  "tree_digest": "9efacce1faf0034d41ede2505cd30f5f8c1d7b9aebf5d22f6fc8302c86f32ee4"
+  "template_repository_id": 1486112672,
+  "total_bytes": 799738,
+  "tree_digest": "2f51a375664d3f89a6311bcc1ceaf516198869ba0f9ecf7ee1f80d1f4f879f02"
 }

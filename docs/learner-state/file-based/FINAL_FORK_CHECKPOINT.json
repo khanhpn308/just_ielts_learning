@@ -1,23 +1,56 @@
 {
   "schema": "just-ielts-final-fork-checkpoint-v1",
-  "recorded_at": "2026-12-07T01:34:00+07:00",
-  "current_phase": "PHASE_H_COMPLETE_AWAITING_OWNER_PUBLICATION_GO",
+  "recorded_at": "2026-12-07T01:52:00+07:00",
+  "current_phase": "F12_PRODUCTION_TEMPLATE_V1_0_0_PUBLISHED",
+  "owner_authorization": "Explicit F12 GO for khanhpn308/just-ielts-template v1.0.0 (2026-12-07 ICT); no personal learner installation initialized",
   "repository": "khanhpn308/just_ielts_learning",
   "branch": "feat/file-based-persistence",
+  "prior_qualification_checkpoint_sha": "177c5d542358fa63c4dc2c6c575059da7e467518",
   "frozen_runtime_candidate_sha": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
   "runtime_candidate_ci_run_id": 47683941455,
   "protected_development_main": "185a986e9e32a0f418fba2cec89d9c809d511f5a",
-  "production_template_target": {
-    "planned_repository": "khanhpn308/just-ielts-template",
-    "availability": "AVAILABLE_HTTP_404",
-    "published": false,
-    "release_tag_candidate": "v1.0.0-public-fork-rc1",
+  "production_template_release": {
+    "published": true,
+    "repository": "khanhpn308/just-ielts-template",
+    "html_url": "https://github.com/khanhpn308/just-ielts-template",
+    "release_url": "https://github.com/khanhpn308/just-ielts-template/releases/tag/v1.0.0",
+    "repository_id": 1486112672,
+    "visibility": "public",
+    "is_template": true,
+    "allow_forking": true,
+    "has_issues": true,
+    "branches": [
+      "main"
+    ],
+    "main_commit_sha": "a243eba58c30b56acf155eaef958466922446159",
+    "release_tag": "v1.0.0",
+    "release_tag_sha": "14ad3205026ccb268641898469619802493fc95e",
+    "cleanliness_ci_run_id": 47687717191,
+    "cleanliness_ci_conclusion": "success",
+    "worker_runs_on_template": 0,
+    "issues_on_template": 0,
     "manifest_path": "docs/learner-state/file-based/PRODUCTION_RELEASE_MANIFEST.json",
     "file_count": 156,
-    "total_bytes": 799732,
-    "tree_digest": "9efacce1faf0034d41ede2505cd30f5f8c1d7b9aebf5d22f6fc8302c86f32ee4",
-    "audit_clean": true
+    "total_bytes": 799738,
+    "tree_digest": "2f51a375664d3f89a6311bcc1ceaf516198869ba0f9ecf7ee1f80d1f4f879f02",
+    "audit_clean": true,
+    "zero_learner_state_verified": true,
+    "permissions_audit": {
+      "collaborators": [
+        {
+          "login": "khanhpn308",
+          "role_name": "admin"
+        }
+      ],
+      "invitations": 0,
+      "deploy_keys": 0,
+      "default_workflow_permissions": "read",
+      "can_approve_pull_request_reviews": false
+    }
   },
+  "personal_learner_installation_created": false,
+  "real_learner_data_written": false,
+  "synthetic_repos_deleted": false,
   "synthetic_qualification": {
     "template_repository": "khanhpn308/ielts-public-template-synthetic",
     "template_repository_id": 1486075027,
@@ -51,5 +84,11 @@
     "expected_skip_standalone": 1
   },
   "final_verdict": "CONDITIONAL_GO",
-  "next_action": "Obtain single explicit owner GO to publish khanhpn308/just-ielts-template from frozen candidate fad5b658c53a165c3af3b8326d0d6c3b77490729 using F12_PRODUCTION_CUTOVER_PLAN.md §6.1."
+  "preserved_acceptance_limitations": [
+    "Live third-party-account fork=true workflow run NOT_TESTED (single-account environment)",
+    "Live external non-owner Issue/comment NOT_TESTED (single-account environment)",
+    "Installed GitHub Apps enumeration HTTP 403 via OAuth CLI (owner visual check in GitHub Settings)",
+    "Live ChatGPT Web multi-turn write/adaptive session external to terminal tooling",
+    "Previously scoped/waived boundaries unchanged: Listening audio DEFERRED_OUT_OF_SCOPE, independent backup WAIVED_BY_OWNER, native schedule delivery WAIVED_BY_OWNER, BR-135 provider history/Issue retention PARTIAL, numeric latency budgets PROPOSED_NOT_APPROVED"
+  ]
 }
