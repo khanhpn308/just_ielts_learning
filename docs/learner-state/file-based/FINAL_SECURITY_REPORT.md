@@ -24,7 +24,7 @@
 | **Secret & credential redaction** | Zero tokens/keys in code, fixtures, logs, or reports | Regex scan across `file_learning/`, `agent-runtime/`, `docs/learner-state/file-based/` returned `NO_SECRETS_FOUND=TRUE`. `SaveShapeError` diagnostics emit schema paths/rules only, never raw submitted text. | `PASS` |
 | **Untrusted source & answer-key isolation** | Reject path traversal, symlinks, partial-submission key reads, unverified keys | Verified in `test_fa03.py`, `test_fa04_identity.py`, `test_q02_qualification.py`, `test_final_integration_security_invariants.py` (partial Reading submission returns `None` for key route; `QSET-AUTH-RD01` rejects objective scoring before reading key). | `PASS` |
 | **Expanded ruleset / revocation tests** | Waived per minimal Q03 scope | `rulesets=[]`, `protected=false` on branches; residual risk of absent branch protection explicitly acknowledged in `FINAL_QUALIFICATION_SCOPE.md`. | `WAIVED_BY_OWNER` |
-| **Public visibility preference** | Unresolved scope conflict | `ielts-file-final-qualification` remains strictly private (`private=true`); no private-installation guards removed. Public learner-state remains **NOT QUALIFIED / INCOMPATIBLE** with current security baseline. | **UNRESOLVED_CONFLICT** |
+| **Public learner-state visibility** | Owner-approved Public visibility (2026-12-06); owner-only write remains mandatory | Existing private synthetic evidence remains valid only for the private candidate. Current worker, installer and workflow still enforce private visibility; public mode requires implementation and dedicated public synthetic requalification. | **NOT_QUALIFIED_PENDING_REQUALIFICATION** |
 
 ---
 
@@ -70,5 +70,29 @@ Tested on an isolated offline copy of actual hosted state `3f7b9556d2e03ea8e7226
   - `ielts-file-integration-synthetic` F10 pin: `947c9a56c639c5da48e16307fb453afd9c23132e` (verified ancestor of `9320cd0c157e2c0a3eaea0317ebdd70d4627e65a`)
   - `ielts-file-integration-synthetic` F11 pin: `781fa2527763c67fa575ba1a13dee0c6fc34a6ff`
 - **Owner Action Required Before Production Cutover (Q03):**
-  1. Visually inspect **GitHub Settings → Applications → Installed GitHub Apps** (and repository access for the selected production repo) to confirm ONLY the owner-authorized GitHub Connector app has repository access (cannot be audited via OAuth `gh` token due to GitHub REST API HTTP 403 restriction).
-  2. Explicitly resolve whether learner-state remains **private** (qualified baseline) — keeping public visibility separated from personal learner records.
+  1. Visually inspect **GitHub Settings → Applications → Installed GitHub Apps** and verify the owner-authorized GitHub Connector has the required access to the selected public production repository (cannot be fully enumerated via the current OAuth `gh` token because the GitHub REST API returned HTTP 403).
+  2. Verify only `khanhpn308` has human write/admin access; no other collaborators, pending invitations or write-enabled deploy keys exist.
+  3. Complete public-mode worker, installer, workflow and contract changes, then pass dedicated public synthetic owner-only-write tests before F12.
+  4. Confirm that public visibility is intentional and that all learner-state, Issues/comments, receipts and commit history are publicly readable.
+
+
+---
+
+## 4. Public Owner-Only Write — Scope Amendment (2026-12-06 ICT)
+
+The owner has approved public visibility for the future personal production learner-state repository and accepts public disclosure of all repository content and history. The required security objective is integrity of learner progress, not confidentiality.
+
+The existing Q03 evidence in this report was collected against the **private** synthetic installation. It proves the private candidate's owner, collaborator, deploy-key, worker identity, digest, CAS and receipt controls only. It does not qualify public operation.
+
+Source inspection at candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` confirms that public mode is currently blocked by private-only checks in `file_learning/github_worker.py`, `file_learning/install.py` and `file_learning/installation.yml`. Runtime request language also requires a private installation.
+
+Before public production, the public variant must prove:
+- public non-fork repository and exact owner/repository/installation binding;
+- owner-only human write/admin access;
+- owner actor, Issue author and retry commenter identity checks;
+- non-owner issue/comment/branch events skipped or rejected before any state mutation;
+- no privileged pull-request/fork workflow path;
+- authorized Actions-only publication after exact digest, CAS and receipt validation;
+- successful hosted save, read-only report and recovery on a separate public synthetic repository containing synthetic data only.
+
+The owner decision does not waive owner authorization, data integrity, CAS, idempotency, receipt verification or applicable erasure semantics. No production repository has been created and F12 has not been executed.
