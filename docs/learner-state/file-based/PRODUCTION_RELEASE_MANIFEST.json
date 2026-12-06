@@ -1,0 +1,812 @@
+{
+  "allowed_directories": [
+    "agent-runtime",
+    "file_learning",
+    "knowledge",
+    "principles",
+    "rules"
+  ],
+  "allowed_exact_files": [
+    "ROADMAP.md",
+    "curriculum/language_functions.json",
+    "curriculum/topics.json",
+    "curriculum/tracks.json"
+  ],
+  "content_source_commit": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
+  "excluded_categories": [
+    "learning-state branch",
+    "learning-content branch",
+    "progress/** and learner-config/**",
+    "private third-party textbook and exam extractions (unapproved for public redistribution)",
+    "private processing manifests (deployment-paths.txt, manifest.json)",
+    "development-only directories (supabase, cloud-runtime, pilot, docs, sources, tutor)",
+    "credentials, personal installation IDs, synthetic qualification histories"
+  ],
+  "file_count": 155,
+  "files": [
+    {
+      "bytes": 3405,
+      "path": ".github/workflows/ielts-file-learning.yml",
+      "sha256": "0b13d2bf80b63f115d8656f905925f881e85c0ddd7f622204fe1b290d07f0825"
+    },
+    {
+      "bytes": 860,
+      "path": ".github/workflows/template-cleanliness.yml",
+      "sha256": "2425ae6505b0213644be8c6e53d11cd30a22e79eea03124c000db50f1623bcc6"
+    },
+    {
+      "bytes": 15186,
+      "path": "README.md",
+      "sha256": "b0604569f15c777c25f15b2d4136fdd13c5f928464e5f49b9653533751a9846e"
+    },
+    {
+      "bytes": 1448,
+      "path": "ROADMAP.md",
+      "sha256": "7b3440a26e2e3e2ec02f29e6740d7d6334ce315782a3160dbe7ffc47ffdab78e"
+    },
+    {
+      "bytes": 2317,
+      "path": "agent-runtime/PROJECT.md",
+      "sha256": "41be26aa8bdb588c79f2cc03767eba81beddb9848b140be8839e3fc33bb6aee7"
+    },
+    {
+      "bytes": 659,
+      "path": "agent-runtime/assessment.json",
+      "sha256": "20e61d8ab3a48c032b672d7896f12411c8f2f563952bde80e24dd3129d3a77dc"
+    },
+    {
+      "bytes": 2524,
+      "path": "agent-runtime/contracts/assess.md",
+      "sha256": "f27f02bd890ddacecbf66c8b61f4aca74f7d58bf44919a48e919845fe35ed779"
+    },
+    {
+      "bytes": 6742,
+      "path": "agent-runtime/contracts/evidence.md",
+      "sha256": "7e9d9ef668dbf6008e8a6dd8b7d35b7cf0f7fb4501a94a4887262ad2257284a9"
+    },
+    {
+      "bytes": 8592,
+      "path": "agent-runtime/contracts/requests.md",
+      "sha256": "1391286cbd4250de285c816f803a2d35b724c6942ff15f3a7c634603c923c9a7"
+    },
+    {
+      "bytes": 5334,
+      "path": "agent-runtime/contracts/session.md",
+      "sha256": "bffa8fbb9875abe13b9b2f83492f192aed15422d1548ad7e4713cdc312870d33"
+    },
+    {
+      "bytes": 6523,
+      "path": "agent-runtime/contracts/study.md",
+      "sha256": "371cb929eac1a5cd95e194cd00e3c670aab301194b4c5a6eea58ef272492b183"
+    },
+    {
+      "bytes": 2799,
+      "path": "agent-runtime/contracts/sync.md",
+      "sha256": "4ebd12a4906f13ff2f99d2b0431f316b4a9abf5df4b4fcaf970fa075a09cae13"
+    },
+    {
+      "bytes": 2445,
+      "path": "agent-runtime/core.md",
+      "sha256": "722e71b707e9d8aa284874bbd57b228c774b9ca8ab3efee52a913eec4d3fadc7"
+    },
+    {
+      "bytes": 9375,
+      "path": "agent-runtime/router.json",
+      "sha256": "e0b18946daabd701772673d4df321f76b29f4b9f303f68912d3e7ac474fb8131"
+    },
+    {
+      "bytes": 2674,
+      "path": "curriculum/language_functions.json",
+      "sha256": "344d25569e2b6268150f76b6e6924200f28d9f72d18ea3403cdddc9050659a93"
+    },
+    {
+      "bytes": 27261,
+      "path": "curriculum/topics.json",
+      "sha256": "5789a838f10fbdfb63e5fdced79491261029f2a625b3774f43788219d0b07543"
+    },
+    {
+      "bytes": 13545,
+      "path": "curriculum/tracks.json",
+      "sha256": "93f3d33570b30b85784481ffdb43570636dc04555680395def87952e3a551fe8"
+    },
+    {
+      "bytes": 12367,
+      "path": "file_learning/analytics.py",
+      "sha256": "2372189e2d8ef9a5c97dd7b906a4f485012dcb320b4f12256fd32a1da33534be"
+    },
+    {
+      "bytes": 6227,
+      "path": "file_learning/assessment.py",
+      "sha256": "e9ba9deb885d68fb9a99ee5d9e205ebb00854000935b89609d27e498ad295537"
+    },
+    {
+      "bytes": 13846,
+      "path": "file_learning/benchmark.py",
+      "sha256": "9612e6f6fa1ecabb285a4e6990de03e44222761b24247aed15b7dd51a67e25bf"
+    },
+    {
+      "bytes": 1352,
+      "path": "file_learning/context_audit.py",
+      "sha256": "90c0e5fac1032b690082ed3a1a3c25846a49908a16d8929852883814d774ab48"
+    },
+    {
+      "bytes": 2647,
+      "path": "file_learning/export.py",
+      "sha256": "b9a9fed7b7c4b52e8d26beeadd80889f331316cf76cd4c048ddbd77a3d25d75e"
+    },
+    {
+      "bytes": 30233,
+      "path": "file_learning/github_worker.py",
+      "sha256": "8b1fc0bca572589fcba87e659824dbc87e9a9c29467e72a741d73ffa7998e02d"
+    },
+    {
+      "bytes": 1628,
+      "path": "file_learning/identity.py",
+      "sha256": "d385e0bd6bbddeae61f3f8d278ab0e3fafa18d4294bee2a40293c65ceaeb6029"
+    },
+    {
+      "bytes": 16126,
+      "path": "file_learning/indexes.py",
+      "sha256": "d20157fbfed804408eb2dddbdeb3877e4f161f9b33a8152beca6994db94cc01d"
+    },
+    {
+      "bytes": 18782,
+      "path": "file_learning/install.py",
+      "sha256": "4245bc7b2f39d312f25843927669537af9c6352fa77334576e8f4e96e058ffb7"
+    },
+    {
+      "bytes": 3405,
+      "path": "file_learning/installation.yml",
+      "sha256": "0b13d2bf80b63f115d8656f905925f881e85c0ddd7f622204fe1b290d07f0825"
+    },
+    {
+      "bytes": 6770,
+      "path": "file_learning/ledger.py",
+      "sha256": "a9f59a85c9337b1682d384e2e21345c0361788a1c9d62664576a7802a4414ad5"
+    },
+    {
+      "bytes": 4072,
+      "path": "file_learning/migration.py",
+      "sha256": "d34eb4af7c785ba19b4d41e09fdd493aa173af0c7623019243553354e7499f66"
+    },
+    {
+      "bytes": 8193,
+      "path": "file_learning/policies/SRS_TEST_CASES.json",
+      "sha256": "e8a2c54ef6891c77bce68d686f4d68146fe884f0c313f40f257bd17076f6beae"
+    },
+    {
+      "bytes": 1036,
+      "path": "file_learning/policies/file-learning-policy-v1.json",
+      "sha256": "3604e8e96ff7530dfb803a03aa76cc7a116d9f66f650f6762f310e37f9468655"
+    },
+    {
+      "bytes": 11759,
+      "path": "file_learning/q02_progress.py",
+      "sha256": "e438714dac509a6e8757ddacb7688fcce04bd3b8f08328a0cda65328ba5dfd61"
+    },
+    {
+      "bytes": 8217,
+      "path": "file_learning/records.py",
+      "sha256": "6bedd9b0687e3f748356c1c24c10ca4dc611fe8c1d7d7aba0f96e10e11b91888"
+    },
+    {
+      "bytes": 12933,
+      "path": "file_learning/release_template.py",
+      "sha256": "f64daee9328dbf503cd0f9f40ff1224021c3905d50a0cdb57e8447478f0d6adc"
+    },
+    {
+      "bytes": 607,
+      "path": "file_learning/requirements-lock.txt",
+      "sha256": "b449893c0945836e71e8d9cbd48cf708497bbcbc9936fd2fa710c3010fee0784"
+    },
+    {
+      "bytes": 19,
+      "path": "file_learning/requirements.txt",
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6"
+    },
+    {
+      "bytes": 6686,
+      "path": "file_learning/routing.py",
+      "sha256": "98ae182d7fc7505d483975c2a52a308adaeb6f581be698c7ea5fd1badf6cbc45"
+    },
+    {
+      "bytes": 24631,
+      "path": "file_learning/schemas/v1/observation.schema.json",
+      "sha256": "bd2b50818e5eb6024b92270d8b2399cec716c592aff37d8d5f4aaca1ec0871f8"
+    },
+    {
+      "bytes": 3531,
+      "path": "file_learning/schemas/v1/state-metadata.schema.json",
+      "sha256": "8deb3c7f4ef4da96506f7de14c3de105604813c961b9721f99d056d59bfe7344"
+    },
+    {
+      "bytes": 12798,
+      "path": "file_learning/srs.py",
+      "sha256": "722d6a94665e0ee74eb4ed957d4ed2089361054fea476ea4895864c9b52fc37c"
+    },
+    {
+      "bytes": 39424,
+      "path": "file_learning/storage.py",
+      "sha256": "8cbeebd7f3b3c8dfedb9c0dea70c0f279582d658e3ae6a5337e14f09b1151c9f"
+    },
+    {
+      "bytes": 5481,
+      "path": "file_learning/sync.py",
+      "sha256": "49ea1034ba35c7fb12a585735b0df2732336c5ae65d145fe9f2a41591d3591ef"
+    },
+    {
+      "bytes": 7598,
+      "path": "file_learning/sync_identity.py",
+      "sha256": "b398aca50bfab46187ad72dc8a97be897c9affcc6c3793b507a00ccc11ef1008"
+    },
+    {
+      "bytes": 222,
+      "path": "file_learning/template.json",
+      "sha256": "096899105654e1e68e5375986d1725c65c75c1168bf3b9ab02bfcf44c8094608"
+    },
+    {
+      "bytes": 2334,
+      "path": "file_learning/test_analytics.py",
+      "sha256": "b8f0a33016ef1debb6515ce1841dbabb7cf3d6199719d7c34d7662483a5c7a42"
+    },
+    {
+      "bytes": 13565,
+      "path": "file_learning/test_f11_adaptive.py",
+      "sha256": "8c0ec282dfcdbc1b207687b22d7ad8a6389acef656b12a8c61e9482601433eae"
+    },
+    {
+      "bytes": 12810,
+      "path": "file_learning/test_fa03.py",
+      "sha256": "5b92faaf09af650ee578dd4f219333d45d39f05f9f6c9b35294f3b8d89b0d4f1"
+    },
+    {
+      "bytes": 4808,
+      "path": "file_learning/test_fa04_identity.py",
+      "sha256": "c43ea9ebc943bde8a6e5dfdbfef35e8d6ea1f0f0b5d31e819ff635e7b8627d06"
+    },
+    {
+      "bytes": 5886,
+      "path": "file_learning/test_fa05_receipt.py",
+      "sha256": "dcd91f6c16a17248a024c0200b5c7f393e20c9e5f314b4a757500975677c1ba2"
+    },
+    {
+      "bytes": 26715,
+      "path": "file_learning/test_final_integration_security_invariants.py",
+      "sha256": "f8e002f4393a0cd3b7b0ebe84b1dca3783c6d5f9e5e98121547036f12a1c91f3"
+    },
+    {
+      "bytes": 37392,
+      "path": "file_learning/test_final_srs_and_analytics.py",
+      "sha256": "907d99d53cc4b9ad65f352cac5bae5914e11b28418b9359105ea201f7bc6dfa9"
+    },
+    {
+      "bytes": 3216,
+      "path": "file_learning/test_indexes.py",
+      "sha256": "34926b6f4d4b02649e4e7e2dc5b6fd1c7beed914870ab38a11b9634bc9f23c13"
+    },
+    {
+      "bytes": 2509,
+      "path": "file_learning/test_migration.py",
+      "sha256": "93319faef3a3b700c1c0c3917dfc6fb42ac26421c4e65dab5e5a4c7808c2ee32"
+    },
+    {
+      "bytes": 3922,
+      "path": "file_learning/test_project_save_contract.py",
+      "sha256": "fb925e25b344ab82a778c83be1de92e0ce33f230be4cc34cbd639f08105c4b61"
+    },
+    {
+      "bytes": 43016,
+      "path": "file_learning/test_public_fork.py",
+      "sha256": "18be0eae8f1a72dcce37dcc5797c44ee30408b85e528d040073f0f94d4019d08"
+    },
+    {
+      "bytes": 8158,
+      "path": "file_learning/test_q02_progress.py",
+      "sha256": "f32e1cbfd7ae3682e5989948bd112c0a12b6b52baa0638fa18a609f4908915b3"
+    },
+    {
+      "bytes": 18014,
+      "path": "file_learning/test_q02_qualification.py",
+      "sha256": "7be169331b5d45391a7b0d7f014f28ed29dd5678a5c5fa37813acffc73bce677"
+    },
+    {
+      "bytes": 7156,
+      "path": "file_learning/test_q02_workload.py",
+      "sha256": "f30ee9d0c36a97acb3df8e8f349e59bf8b5458d4a843e313002dc3a479748b86"
+    },
+    {
+      "bytes": 5141,
+      "path": "file_learning/test_records.py",
+      "sha256": "d8a8be9f5fc0e650bfeaec3f7e7e9943f303f62e679558f626f7892d61e99725"
+    },
+    {
+      "bytes": 4909,
+      "path": "file_learning/test_routing.py",
+      "sha256": "476e78f5ba33c38091abbbd388a6971f61bfdeb7ec218cb344ea6bfd13fb681d"
+    },
+    {
+      "bytes": 8964,
+      "path": "file_learning/test_srs.py",
+      "sha256": "909a60553156eb8a207fb63bc58c18c6f29b09841cc7df3c039e19e07fd67e61"
+    },
+    {
+      "bytes": 14365,
+      "path": "file_learning/test_storage.py",
+      "sha256": "d98fa37413efe63e801b455893b54592999504c5b510bd4d0fbd9cf0f6d95ec0"
+    },
+    {
+      "bytes": 7453,
+      "path": "file_learning/test_transport.py",
+      "sha256": "f556aab1d60f1913b7a9c482883fb7ea293fa7dbdec9a3a68a18ff0c957dafbd"
+    },
+    {
+      "bytes": 4074,
+      "path": "file_learning/transport.py",
+      "sha256": "855b545a2eae66227f9bd7d5472d508144e2214389b86600c50b7e9122942971"
+    },
+    {
+      "bytes": 10054,
+      "path": "file_learning/workload.py",
+      "sha256": "b88afe5d020d2de1bb8f09600a84cd50eef2c6c6c0456e0fa763ecb8961b0009"
+    },
+    {
+      "bytes": 769,
+      "path": "knowledge/collocations/answer_keys/education_and_learning_keys.json",
+      "sha256": "83472e010b8eba37ff7a80538dde9bc7974ba7c317f0ae970f3adb32b601c67b"
+    },
+    {
+      "bytes": 659,
+      "path": "knowledge/collocations/answer_keys/work_and_careers_keys.json",
+      "sha256": "facafbd519e72265e39728140172dff31676bf6ec6907dffb676fd0ecd737b8d"
+    },
+    {
+      "bytes": 1272,
+      "path": "knowledge/collocations/exercises/education_and_learning_practice.json",
+      "sha256": "ffe6df21e10521405c03cc2fd74ba861b5f9c7c90407e4bf68ce95acba5c0031"
+    },
+    {
+      "bytes": 1206,
+      "path": "knowledge/collocations/exercises/work_and_careers_practice.json",
+      "sha256": "3c25f58c53e3ef7024c8705217c2205b3abda2bdbd9929e69953154c6a4fcd70"
+    },
+    {
+      "bytes": 2106,
+      "path": "knowledge/collocations/topics/academic_language.json",
+      "sha256": "beacd2d02517656035963467b964e495af25ece6b447b9af1eac838e7a5ba381"
+    },
+    {
+      "bytes": 3680,
+      "path": "knowledge/collocations/topics/education_and_learning.json",
+      "sha256": "c3acb7bcf1864d28c56a56fb499963c4ad7a1cdc8f42d1b2fd65eeb91ca7c3ea"
+    },
+    {
+      "bytes": 1987,
+      "path": "knowledge/collocations/topics/environment_and_climate.json",
+      "sha256": "c178dfd839ac9e98fe5f8e27dd13718e4a877503598fb354f73ce73408d380a5"
+    },
+    {
+      "bytes": 3613,
+      "path": "knowledge/collocations/topics/work_and_careers.json",
+      "sha256": "2f928f9198da1a86fe7bebcfcaff15cc35b0d3e90288f9c3e55e752acbc5f12d"
+    },
+    {
+      "bytes": 2586,
+      "path": "knowledge/grammar/topics/academic_language.json",
+      "sha256": "c5340f4d33b899abbfb896e856b411ff1303e266c12db44898f758238821019b"
+    },
+    {
+      "bytes": 4899,
+      "path": "knowledge/grammar/topics/education_and_learning.json",
+      "sha256": "3b6476b2868897a8f09d1a144f360cf19fadb12a2b5e83551f053a3c44d63eae"
+    },
+    {
+      "bytes": 1514,
+      "path": "knowledge/grammar/topics/environment_and_climate.json",
+      "sha256": "45d405c454b0f9fed5ecff31cfc5fc5c504c4be591e5fa2e254c3693c6b956ad"
+    },
+    {
+      "bytes": 1946,
+      "path": "knowledge/grammar/topics/work_and_careers.json",
+      "sha256": "c65b2984b590b646343c7e9e4fb19d5a5e229bb50917864aab03889014119729"
+    },
+    {
+      "bytes": 555,
+      "path": "knowledge/listening/README.md",
+      "sha256": "e765fe99217f05f8fe46a81af621257ace2b33d504c4cfe98d256fbee9fe9a08"
+    },
+    {
+      "bytes": 819,
+      "path": "knowledge/listening/strategies/LS-AUTH-001-active-listening-guide.md",
+      "sha256": "05a016c0e8e03ec8f3b531d438369d81fb5d7af7084e7867a520c241f34d91f3"
+    },
+    {
+      "bytes": 572,
+      "path": "knowledge/paraphrases/answer_keys/crime_and_law_keys.json",
+      "sha256": "46025077cd7971b19914788130a78cf8769602428794ec9a26a810898bb9cc42"
+    },
+    {
+      "bytes": 852,
+      "path": "knowledge/paraphrases/answer_keys/education_and_learning_keys.json",
+      "sha256": "86f8cf37bafb206cb234af53d91239d011a1db8db12ee34649bbad7c99035e6c"
+    },
+    {
+      "bytes": 558,
+      "path": "knowledge/paraphrases/answer_keys/environment_and_climate_keys.json",
+      "sha256": "12cb5d716a18ff531947a72a92613ccc6970271c5af3f1adc6f0b189ece37777"
+    },
+    {
+      "bytes": 736,
+      "path": "knowledge/paraphrases/exercises/crime_and_law_practice.json",
+      "sha256": "483f4a8f1926e49f7f9637fda2429267ce85811dfdec7a8286df42cab7721e85"
+    },
+    {
+      "bytes": 1257,
+      "path": "knowledge/paraphrases/exercises/education_and_learning_practice.json",
+      "sha256": "bcc33a609eca2145c74e49f3b55a48414694a778e30a13a164beea9db7be115d"
+    },
+    {
+      "bytes": 723,
+      "path": "knowledge/paraphrases/exercises/environment_and_climate_practice.json",
+      "sha256": "83a8e41c2e5af7c62fd4f97799347da87ee07aee36c7519229cada80fa272bd3"
+    },
+    {
+      "bytes": 1754,
+      "path": "knowledge/paraphrases/topics/crime_and_law.json",
+      "sha256": "dda21b93a5fad26c5b02ffba4622ea39a0230e5e05529b62aec559d9e0e3cdef"
+    },
+    {
+      "bytes": 2589,
+      "path": "knowledge/paraphrases/topics/education_and_learning.json",
+      "sha256": "f6fcf8a7a44c40be597b0d7f00c94ae2585c73e198563849373f5ab13dacde03"
+    },
+    {
+      "bytes": 998,
+      "path": "knowledge/paraphrases/topics/environment_and_climate.json",
+      "sha256": "d6e53d6db16b271ff2d567d6a41f88d96841b36acc357380b24f7ea62249a0f9"
+    },
+    {
+      "bytes": 1726,
+      "path": "knowledge/paraphrases/topics/work_and_careers.json",
+      "sha256": "3ab40c383e68bff1f666074210a7bf0a0cc60a4b725d8d67e212b7e812ebcb32"
+    },
+    {
+      "bytes": 991,
+      "path": "knowledge/paraphrases/topics/writing_task1_trends.json",
+      "sha256": "48fb1cb989ef870ae493ad31cfe4227837f1db809ebcbd737e85af392349a24c"
+    },
+    {
+      "bytes": 1049,
+      "path": "knowledge/paraphrases/topics/writing_task2_arguments.json",
+      "sha256": "8c3ca4367fc114ae5c585c625f9b53d6f79f424eb2c15f9ef0bdc25d80377cdd"
+    },
+    {
+      "bytes": 5913,
+      "path": "knowledge/reading/answer_keys/ANS-PASSAGE-AUTH-RD01.json",
+      "sha256": "7a1c1a51950e77e3135398e51b2442265f9a2576c04b3d33573ebf7af80c1472"
+    },
+    {
+      "bytes": 3606,
+      "path": "knowledge/reading/passages/PASSAGE-AUTH-RD01.json",
+      "sha256": "d7a9e3bb3638600bf8c56108ae9e1ffff093c02438b26660c580a32e2440c1d4"
+    },
+    {
+      "bytes": 3255,
+      "path": "knowledge/reading/questions/QSET-AUTH-RD01.json",
+      "sha256": "6125c4307bc9b358f8e8e67df1ccf48b3e87eecf098947991c93fe8f7d866d30"
+    },
+    {
+      "bytes": 571,
+      "path": "knowledge/reading/unavailable_catalog.md",
+      "sha256": "8e8da6806ebe7ea4340f93dee3a03807cfecf95c22c980aaf44f757d26b9b55a"
+    },
+    {
+      "bytes": 460,
+      "path": "knowledge/speaking/rubrics/speaking-band-checklists.md",
+      "sha256": "2187e5ebf6c73097f9ad17142963191c97cf0f958c72a30f31af22f86e868a84"
+    },
+    {
+      "bytes": 1849,
+      "path": "knowledge/speaking/tasks/SP-AUTH-001.json",
+      "sha256": "4047bb57fe9f4414d8f42350a4137a08c8c57940c9f432f772c00647259c9a09"
+    },
+    {
+      "bytes": 908,
+      "path": "knowledge/vocabulary/answer_keys/academic_language_keys.json",
+      "sha256": "1122afa7cc5e35509a8bcc78a631822feedab3aefc2e1cbf6105f2bd1605bb8b"
+    },
+    {
+      "bytes": 889,
+      "path": "knowledge/vocabulary/answer_keys/education_and_learning_keys.json",
+      "sha256": "96fe95ffacf6cd7c3c597a3ae3949ea92f95055531b8b9b69a89f986da412d0a"
+    },
+    {
+      "bytes": 589,
+      "path": "knowledge/vocabulary/answer_keys/environment_and_climate_keys.json",
+      "sha256": "226d94e65e17d8ab4877512f1efa5aa424d3ef28d97747556e0e112ffe400591"
+    },
+    {
+      "bytes": 712,
+      "path": "knowledge/vocabulary/answer_keys/work_and_careers_keys.json",
+      "sha256": "4ed0adcd02a37a5cc75f63836a7dfd62c4014e253a671505195197fd863a571e"
+    },
+    {
+      "bytes": 2372,
+      "path": "knowledge/vocabulary/exercises/academic_language_practice.json",
+      "sha256": "8ba432bee1704e08da51ee964af296e9da20dff0e49775760f41de2c4a2dc495"
+    },
+    {
+      "bytes": 1632,
+      "path": "knowledge/vocabulary/exercises/education_and_learning_practice.json",
+      "sha256": "1e9eae075958621e6206328b8924d3e58be9baa5b5d3307b7f027261bfe3af42"
+    },
+    {
+      "bytes": 1049,
+      "path": "knowledge/vocabulary/exercises/environment_and_climate_practice.json",
+      "sha256": "2fa82d98ce7c2eb42476a2ff4b6f55f1249f26c4aaaa4ec795f9d9fab5a122ba"
+    },
+    {
+      "bytes": 1187,
+      "path": "knowledge/vocabulary/exercises/work_and_careers_practice.json",
+      "sha256": "e8bf0278c12967a1af7534f7f6db045ae074f9f30666a6debc8905120f8086ef"
+    },
+    {
+      "bytes": 11097,
+      "path": "knowledge/vocabulary/topics/academic_language.json",
+      "sha256": "c426f0836b9d74f1e2433c24d9106757a29eb4e46c68849bc2d553a8e5cf154c"
+    },
+    {
+      "bytes": 22171,
+      "path": "knowledge/vocabulary/topics/education_and_learning.json",
+      "sha256": "afd73daec0360945627e0d126f5fde984e1c6a7d695ecb85b18d3bd164016844"
+    },
+    {
+      "bytes": 6964,
+      "path": "knowledge/vocabulary/topics/environment_and_climate.json",
+      "sha256": "b47c0f0bfe7092ccf7f4af747f6b0d0cefff7926204b0bac752a01b2b1d73423"
+    },
+    {
+      "bytes": 8883,
+      "path": "knowledge/vocabulary/topics/work_and_careers.json",
+      "sha256": "72b7b5683a8ade694dc43a467a1fffe8922fda7db1a09a636cbed0b67ddadde1"
+    },
+    {
+      "bytes": 698,
+      "path": "knowledge/writing/rubrics/writing-band-checklists.md",
+      "sha256": "7e5afb2dd90fde96090081e5b95bc463d0d2ab0b24ded6231c8edfe614be6a9b"
+    },
+    {
+      "bytes": 1869,
+      "path": "knowledge/writing/tasks/WR-AUTH-T1-001.json",
+      "sha256": "7369cf90e3503a09ddcc9f3ee6a65e1c08bdcb003c8585bbe31f2fc4b1f40b32"
+    },
+    {
+      "bytes": 1459,
+      "path": "knowledge/writing/tasks/WR-AUTH-T2-001.json",
+      "sha256": "66cd1efe5f455df7fbf5034733bdb687c8b684b0ccd1911199625aa9afa89d52"
+    },
+    {
+      "bytes": 4797,
+      "path": "principles/INDEX.md",
+      "sha256": "0b51d4dad6c94de65d53c57304df22866c9d0bf1eff08ddb4dcd66afb66bb24c"
+    },
+    {
+      "bytes": 794,
+      "path": "principles/README.md",
+      "sha256": "3bae22d2579416fbdc5bfe4679ccbb8dc24097e2e225d31758fb27b0b659a07a"
+    },
+    {
+      "bytes": 10688,
+      "path": "principles/general/8_golden_principles",
+      "sha256": "bdb016ff1a63433adeb61da5699c3657b2e1e03be17f95833bb1b864ea2ccc77"
+    },
+    {
+      "bytes": 283,
+      "path": "principles/general/README.md",
+      "sha256": "ba1ce5b621f254ac6f2269fd019e5063a0b9b22d9fc76cbc17c446cc79133271"
+    },
+    {
+      "bytes": 997,
+      "path": "principles/general/direct-conceptual-association.md",
+      "sha256": "879c6c089ae8e1ab347428bd498b82aefde92caa0c9ca84952ab9f369fe78369"
+    },
+    {
+      "bytes": 922,
+      "path": "principles/general/first-language-support.md",
+      "sha256": "572310e42d8fc6c5cd9ef8df92fd2ce5ab1a2ef4f75fe5b81e0820b644077001"
+    },
+    {
+      "bytes": 962,
+      "path": "principles/general/input-output-integration.md",
+      "sha256": "32c9290994e686226ce315353c9e4ae166f949fddc09e3947144182555016dd4"
+    },
+    {
+      "bytes": 864,
+      "path": "principles/general/knowledge-to-automatic-skill.md",
+      "sha256": "3251683e07472a059f9944b17c83a6695a04e12cbd6c10a5d40027f0ec46666c"
+    },
+    {
+      "bytes": 949,
+      "path": "principles/general/need-driven-vocabulary.md",
+      "sha256": "1c5bc6575f3026dec2a45095d9e3ae0b08096ec749ba7cf9437755564a71e864"
+    },
+    {
+      "bytes": 1046,
+      "path": "principles/general/personalized-vocabulary-production.md",
+      "sha256": "bd8c3686ef759b2d2f0ee3955d7cdd868f795fb1651e3ef405c6dc4022d63346"
+    },
+    {
+      "bytes": 901,
+      "path": "principles/general/reusable-language-chunks.md",
+      "sha256": "7e49d531f981b3a37223727fa8a9831b75e2f117577ff03b991fc98d494997ff"
+    },
+    {
+      "bytes": 2393,
+      "path": "principles/general/weekly-fluency-schedule.md",
+      "sha256": "e70672f21588309ace846169c942b9d1b5be43c045f0f5e9d45ba9192f058b16"
+    },
+    {
+      "bytes": 351,
+      "path": "principles/listening/README.md",
+      "sha256": "8e9684f1e07dbfd3ab22d3391c866ffee9e0057b97d0a6a0cf9b1e748f41f631"
+    },
+    {
+      "bytes": 1036,
+      "path": "principles/listening/core/accessible-listening.md",
+      "sha256": "e4714b3fddd7adc853291db023c66b87ecc282a21ffa07f86a577e43f6c22a9b"
+    },
+    {
+      "bytes": 259,
+      "path": "principles/listening/parts/README.md",
+      "sha256": "5dadaaeb91ae6e0c067c573c41fb13fcb7de276312e9207342e0f50cfed0d972"
+    },
+    {
+      "bytes": 247,
+      "path": "principles/reading/README.md",
+      "sha256": "5d7d148177bd4802d632eb1aa3d9da1bcfb55bc1c9f609987a2afbd1bc794718"
+    },
+    {
+      "bytes": 1042,
+      "path": "principles/reading/core/accessible-reading.md",
+      "sha256": "c7a33b3de0db6e2977ea28c953d36088c60f89dfeae163bad6440347bf36aa48"
+    },
+    {
+      "bytes": 712,
+      "path": "principles/reading/core/evidence-based-answering.md",
+      "sha256": "06e216c50e3d343c1b8dc0b468379621548e9cd86aa3777153f6c9f59304b4da"
+    },
+    {
+      "bytes": 276,
+      "path": "principles/reading/question-types/matching-headings/README.md",
+      "sha256": "810fde2dd1ed70d905fd57dbd4ac777e3a80daa53018383db2856b03626aa32e"
+    },
+    {
+      "bytes": 1352,
+      "path": "principles/reading/question-types/matching-information/distractor-elimination.md",
+      "sha256": "c0355bede00a5bf5140cef143f1528a2323583349f5cba7bf7b3b7dd2616b736"
+    },
+    {
+      "bytes": 1406,
+      "path": "principles/reading/question-types/matching-information/evidence-verification.md",
+      "sha256": "392c844ba14cce670a6b69b895559c09b4877a24568b33a7e525548a0ee7f94f"
+    },
+    {
+      "bytes": 1155,
+      "path": "principles/reading/question-types/matching-information/paragraph-reuse-and-instructions.md",
+      "sha256": "9fcd85777f858bc24d9452e39ec22148388e5dae3c10f37d8c8b3c0b3fa28f93"
+    },
+    {
+      "bytes": 1288,
+      "path": "principles/reading/question-types/matching-information/question-decomposition.md",
+      "sha256": "80b0e86ebc1801704be76684da7ba6b2aa7568706d76765434189d2892971d1d"
+    },
+    {
+      "bytes": 1223,
+      "path": "principles/reading/question-types/matching-information/semantic-anchor-identification.md",
+      "sha256": "ac3ae1dfc5ca11c69d8bd5459034e06f5e7c35ed04a98847bca6d68704996495"
+    },
+    {
+      "bytes": 834,
+      "path": "principles/reading/question-types/true-false-not-given/false-vs-not-given.md",
+      "sha256": "6e2638ecb3d76922097da9b4846c6103a60ffb918d0b0b0c2e151a2dfae8131e"
+    },
+    {
+      "bytes": 332,
+      "path": "principles/speaking/README.md",
+      "sha256": "c4776b8ba32524d6b8a8f86bf8d0c4d9f7dbefbf25262197b1c966f654aa0dfc"
+    },
+    {
+      "bytes": 1081,
+      "path": "principles/speaking/core/4-3-2-fluency-practice.md",
+      "sha256": "96856ea5eda6fc0f8f7a51ae2ef5eeaa0b599174be2e55ca334a8d5ea72a679a"
+    },
+    {
+      "bytes": 1043,
+      "path": "principles/speaking/core/correct-before-repetition.md",
+      "sha256": "6c77e41ec25349e253bfef764b961871d21e2396766b46db9c9aca1dedf5359a"
+    },
+    {
+      "bytes": 964,
+      "path": "principles/speaking/core/daily-self-talk.md",
+      "sha256": "753a4e72cf14a191a023513f54bf65df1aed3573f24604df7f64ecb928c3749a"
+    },
+    {
+      "bytes": 965,
+      "path": "principles/speaking/core/fluency-stability.md",
+      "sha256": "7e350f974662445f9fb66a3b467405c19dabff92a58f93ca7836ce41941aba05"
+    },
+    {
+      "bytes": 986,
+      "path": "principles/speaking/core/monthly-speaking-progress.md",
+      "sha256": "fa4cf174493c5a42f4d52859acb2eacb7c2e438096f2ce7bce148774f3193979"
+    },
+    {
+      "bytes": 186,
+      "path": "principles/speaking/part-1/README.md",
+      "sha256": "1f672ce418010bf0e416cf3de702fe204ca09bb8c8abaa57237b02708d481b56"
+    },
+    {
+      "bytes": 235,
+      "path": "principles/speaking/part-2/README.md",
+      "sha256": "b363e756fae582aff3019f03ecd6d77e0e9b0a8b518183d52fe3d6115a718c11"
+    },
+    {
+      "bytes": 185,
+      "path": "principles/speaking/part-3/README.md",
+      "sha256": "5bdb6bac3021c37a7fcfe75cddaa27877cab8d486057a358d6614878324c1f3b"
+    },
+    {
+      "bytes": 322,
+      "path": "principles/writing/README.md",
+      "sha256": "7871558ac1c789dd80dd56b139422c03f97d5fb590b3a34a1946531936e467c4"
+    },
+    {
+      "bytes": 298,
+      "path": "principles/writing/task-1/README.md",
+      "sha256": "cd2b5a6bf81aa6448eee0d9ce9cf1e1218ac8ecfe6228ec00414031d17565907"
+    },
+    {
+      "bytes": 284,
+      "path": "principles/writing/task-2/README.md",
+      "sha256": "4c7011796cee87c52d0bd2afe8df7a8561a410143e0e8b9c47f26018ab4065d3"
+    },
+    {
+      "bytes": 3302,
+      "path": "rules/evidence-first-feedback.md",
+      "sha256": "d448ff002f21a5bfd1cbf23f58c34dd3ebcab8f5209d6487bacf3e34cc5e8620"
+    },
+    {
+      "bytes": 2005,
+      "path": "rules/github-progress-sync.md",
+      "sha256": "fa1cdc4c1e612f5226b47c79d15bcf72e26b3a128743c90fd672116046164421"
+    },
+    {
+      "bytes": 4373,
+      "path": "rules/intent-routing.md",
+      "sha256": "c6e64d16a49c00074c710f6c965e7a1d93f86004ef3379894d96817c8c07b3f7"
+    },
+    {
+      "bytes": 2450,
+      "path": "rules/material-retrieval.md",
+      "sha256": "e5090080a64af29023a7767ead74d830d02d43574223d40c2a1ed0a84256c164"
+    },
+    {
+      "bytes": 2301,
+      "path": "rules/pedagogy-and-srs.md",
+      "sha256": "2e4687185f79b33e3ccc754288a61b5e442bf5098cdfe04e62394818ac74329b"
+    },
+    {
+      "bytes": 5354,
+      "path": "rules/session-based-cloud.md",
+      "sha256": "541aab4e3689b7ef4d10d8c9543afdde384c8557f8fd95a544bf1140a4ef13cc"
+    }
+  ],
+  "generated_at": "2026-12-06T18:30:58Z",
+  "release_tag": "v1.0.0-public-fork-rc1",
+  "schema": "just-ielts-production-release-manifest-v1",
+  "source_development_commit": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
+  "source_development_repository": "khanhpn308/just_ielts_learning",
+  "template_repository": "khanhpn308/just-ielts-template",
+  "template_repository_id": null,
+  "total_bytes": 799732,
+  "tree_digest": "9efacce1faf0034d41ede2505cd30f5f8c1d7b9aebf5d22f6fc8302c86f32ee4"
+}

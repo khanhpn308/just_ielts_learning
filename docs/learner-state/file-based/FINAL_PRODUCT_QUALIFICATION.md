@@ -131,3 +131,24 @@ GitHub Actions is disabled by default in new forks, so the learner must enable i
 The frozen candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` currently requires private independent repositories, rejects forks, hardcodes repository identity in workflow configuration and reads a pre-created installation variable. It is not qualified for this model. A dedicated public synthetic template/fork pair must pass template cleanliness, no-write-to-template, first-use initialization, owner-only write, cross-fork isolation, receipt/recovery and sync isolation tests.
 
 The proposed template `khanhpn308/just-ielts-template` has not been created. This amendment does not authorize F12, create a learner fork or initialize real learner-state. Existing private synthetic evidence and F10/F11 remain unchanged.
+
+---
+
+## 7. Public Template + Per-Learner Fork Qualification Results (2026-12-07 ICT)
+
+- **Updated Verdict:** **`CONDITIONAL_GO` — Public Template + Per-User Fork Candidate Ready for Owner Publication GO (`v1.0.0-public-fork-rc1`)**
+- **Frozen Public-Fork Runtime Candidate:** `fad5b658c53a165c3af3b8326d0d6c3b77490729` (Dev CI [`47683941455`](https://github.com/khanhpn308/just_ielts_learning/actions/runs/47683941455) `SUCCESS`)
+- **Automated Regression:** **113/113 PASS** (with F10 archive; **112 PASS + 1 expected skip** standalone in both dev and isolated assembled production template).
+- **Hosted Public Synthetic Qualification:** Executed across disposable public synthetic template `khanhpn308/ielts-public-template-synthetic` (`id=1486075027`) and two independent public synthetic installations `khanhpn308/ielts-public-syn-a` (`1486078499`) and `khanhpn308/ielts-public-syn-b` (`1486078605`):
+  - Template write prohibition verified live (`47684325108`, all 4 jobs `skipped`, branches `["main"]` only, `main` SHA unchanged).
+  - Pre-init read-only `NOT_INITIALIZED`, first-use automatic initialization (`INITIALIZED` without CLI or Actions variables), and repeated init idempotency (`ALREADY_INITIALIZED`) verified live.
+  - Full learning save, SE-07 receipt verification (re-verified post-sync), invalid save rejection, comment retry replay suppression, native `ielts-request/**` branch fallback, cross-installation rejection (`47685174638`), independent Installation B save + SE-07, and controlled D08 content sync (`sync_preview` -> `sync` leaving `learning-state` unchanged) all **PASS**.
+  - Hosted reads 28–39% faster, hosted writes 23–25% faster, and `sync_preview` 3.4× faster than prior private baseline.
+- **Production Template Publication Status:** `khanhpn308/just-ielts-template` confirmed available (HTTP 404); clean 156-file (`799,732 B`) artifact audited (`clean=true`, `violations=[]`, 100% of unapproved `library/private/**` excluded) and frozen in [PRODUCTION_RELEASE_MANIFEST.json](PRODUCTION_RELEASE_MANIFEST.json). **Not yet published** pending explicit owner publication GO & F12 authorization.
+- **New Public-Fork Qualification Reports:**
+  - [FINAL_FORK_IMPLEMENTATION_REPORT.md](FINAL_FORK_IMPLEMENTATION_REPORT.md)
+  - [FINAL_PUBLIC_FORK_ACCEPTANCE_REPORT.md](FINAL_PUBLIC_FORK_ACCEPTANCE_REPORT.md)
+  - [PRODUCTION_TEMPLATE_CLEANLINESS_REPORT.md](PRODUCTION_TEMPLATE_CLEANLINESS_REPORT.md)
+  - [FINAL_FORK_PERFORMANCE_REPORT.md](FINAL_FORK_PERFORMANCE_REPORT.md)
+  - [FINAL_FORK_RELEASE_GATE_MATRIX.md](FINAL_FORK_RELEASE_GATE_MATRIX.md)
+  - [PRODUCTION_RELEASE_MANIFEST.json](PRODUCTION_RELEASE_MANIFEST.json)

@@ -171,3 +171,21 @@
 | BR-145 | 4/5 verification gate does not credit wrong or untested item; per-item evidence required. | `srs.py:verification_gate, ledger.py` | `PASS` | V02 + test_final_srs_and_analytics.py (no credit for wrong/untested item) | None within deterministic file-based persistence scope. |
 | BR-146 | Ranking P1–P7, normalized overdue, lapse/recurrence, IELTS importance, due, ID; only unresolved error/forgetting priority boosts. | `indexes.py:priority, q02_progress.py` | `PASS` | test_indexes.py + test_q02_progress.py + test_final_srs_and_analytics.py (all 6 ranking dimensions + hosted Issue #15/#21) | None within deterministic file-based persistence scope. |
 | BR-147 | Check and synchronize upstream ONLY upon learner request; no scheduled upstream check or sync. | `sync.py, installation.yml, sync.md` | `PASS` | S03 + S04 + SY-03 + FA02 + FA04 + hosted Issue #20 (no scheduled upstream check/sync) | None within deterministic file-based persistence scope. |
+
+
+---
+
+## Public Template + Per-User Fork Architecture Addendum (2026-12-07 ICT)
+
+Preserving the original frozen 147-BR register and historical private-candidate statuses above without silent upgrades, the following BRs were re-verified against frozen public-fork runtime candidate `fad5b658c53a165c3af3b8326d0d6c3b77490729` (113/113 tests PASS; hosted public synthetic template `1486075027` + independent installations `1486078499` / `1486078605`):
+
+| BR | Architecture Amendment / Re-Verification Evidence | Status (Preserved Discipline) |
+|---|---|---|
+| BR-124, BR-125 | Hosted public saves on Inst A `#7` (`47684809229`, edited checkpoint) and Inst B `#4` (`47685279156`) with full SE-07 receipt/ledger verification | `PASS_SCOPED` |
+| BR-126 | Hosted invalid save rejection (`#6`, `47684577796`), comment retry replay suppression (`47684881554`), native `ielts-request/**` branch fallback (`47685041672`) | `PASS_SCOPED` |
+| BR-127 | 3 live fresh-process cross-chat recoveries on Inst A (`p50=3.062s`, exact edited checkpoint) | `PASS_SCOPED` |
+| BR-128, BR-139, BR-140 | Independent active session locks verified across Inst A & Inst B | `PASS` |
+| BR-129, BR-134 | Existing owner waivers preserved; pre-init `NOT_INITIALIZED` schedule no-op and public-fork `export.py` verified | `WAIVED_BY_OWNER` |
+| BR-135 | Unchanged; public visibility and provider Git/Issue retention limits disclosed in `file_learning/TEMPLATE_README.md` §15 | `PARTIAL` |
+| BR-137 | Amended by owner (2026-12-06) from private independent repo to clean public template + per-user public fork/template-generated installation; automatic first-use init (`47684402505`, `47685102146`), cross-installation rejection (`47685174638`), template immutability (`47684325108`), and **live cross-repo content-write sync** (`47685350930` -> `47685387679`, `learning-state` unchanged) verified | `PASS_SCOPED` |
+| BR-147 | Explicit-only template-upstream sync verified natively on Inst A `#11`/`#12` | `PASS` |

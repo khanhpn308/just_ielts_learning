@@ -162,4 +162,10 @@ A successful private synthetic run does not qualify this public fork model. A su
 
 The template repository is not a production learner instance. The learner's fork is. The template is never the destination of a save.
 
-**Current disposition:** Architecture approved by owner. Implementation, public synthetic qualification and template publication remain pending. F12 has not been authorized or executed.
+**Current disposition (Updated 2026-12-07 ICT):** Implementation (`fad5b658c53a165c3af3b8326d0d6c3b77490729`), 113/113 regression, clean template audit (`PRODUCTION_TEMPLATE_CLEANLINESS_REPORT.md`), and hosted public synthetic qualification (`FINAL_PUBLIC_FORK_ACCEPTANCE_REPORT.md`) are **COMPLETE** (`CONDITIONAL_GO`).
+
+**Provider Compatibility Amendment (2026-12-07 ICT):** Live GitHub API evidence on `khanhpn308/ielts-public-template-synthetic` (`id=1486075027`) established that GitHub prohibits a User account from forking its own repository into the same User account (`POST .../forks` returned the template itself with `forks_count=0`). Accordingly, the worker and workflow enforce template write prohibition (`TEMPLATE_WRITE_DENIED` whenever `id == template_id`, `full_name == template_repo`, or `is_template == true`) and accept independent public User-owned installations bound to the exact immutable `template_repository_id` via EITHER:
+- Direct public fork (`private=false`, `fork=true`, `parent.id == template_id`), OR
+- Public template-generated installation (`private=false`, `fork=false`, `template_repository.id == template_id`, verified identical Git tree SHA at initialization).
+
+`khanhpn308/just-ielts-template` is confirmed available and ready for publication upon a single explicit owner GO. F12 real-learner initialization remains unauthorized until explicit owner GO.

@@ -192,4 +192,34 @@ A private synthetic pass does not substitute for public fork qualification. Unit
 8. Obtain explicit F12 GO before initializing any owner-specific real production state.
 9. New users fork the template, enable Actions once, connect ChatGPT and start learning. Their fork is their production store; the template never receives their progress.
 
-**Current disposition:** Final template/fork architecture recorded. Implementation and public synthetic qualification are pending. The proposed template repository has not been created. No real learner progress has been written. F12 remains not authorized.
+**Current disposition (Updated 2026-12-07 ICT):** Implementation (`fad5b658c53a165c3af3b8326d0d6c3b77490729`, CI `47683941455`), 113/113 regression, clean template assembly/audit (`PRODUCTION_RELEASE_MANIFEST.json`, 156 files, `799,732 B`, `clean=true`, zero `library/private/**`), and hosted public synthetic qualification (`FINAL_PUBLIC_FORK_ACCEPTANCE_REPORT.md`) are **COMPLETE** with verdict **`CONDITIONAL_GO`**. `khanhpn308/just-ielts-template` is confirmed available (HTTP 404) and **has not yet been created** pending a single explicit owner GO decision. No real learner progress has been written. F12 personal installation remains unexecuted until owner authorization.
+
+### 6.1 Single-Command Production Template Publication Procedure (Upon Owner GO)
+
+Once owner issues explicit GO to publish `khanhpn308/just-ielts-template`:
+
+```bash
+# 1. Create empty public GitHub Template Repository and capture immutable numeric ID
+TPL_ID=$(gh api -X POST user/repos \
+  -f name=just-ielts-template \
+  -f description="JUST IELTS — Academic Tutor (GitHub File-Based Persistence Template)" \
+  -F private=false -F is_template=true -F auto_init=false --jq .id)
+
+# 2. Assemble audited single-commit main artifact bound to exact TPL_ID
+TMP=$(mktemp -d)
+python -m file_learning.release_template \
+  --assemble-to "$TMP/just-ielts-template" \
+  --template-repo khanhpn308/just-ielts-template \
+  --template-repo-id "$TPL_ID" \
+  --source-commit fad5b658c53a165c3af3b8326d0d6c3b77490729 \
+  --release-tag v1.0.0
+
+# 3. Publish clean main branch + signed/annotated release tag (zero learner-state)
+git -C "$TMP/just-ielts-template" tag -a v1.0.0 -m "JUST IELTS v1.0.0 public production template"
+git -C "$TMP/just-ielts-template" push "https://github.com/khanhpn308/just-ielts-template.git" main:refs/heads/main refs/tags/v1.0.0
+
+# 4. Post-publish verification: branches==["main"], cleanliness CI SUCCESS, zero progress/**
+gh api repos/khanhpn308/just-ielts-template/branches --jq '.[].name'
+```
+
+*(Note: Because GitHub prohibits a User account from forking its own repository into its own User account, external learners click **Fork** while the template owner `khanhpn308` clicks **Use this template → Public** — or hosts the template under a dedicated GitHub Organization if self-forking is desired. Both direct public forks and public template-generated copies are verified by immutable `template_repository_id`.)*

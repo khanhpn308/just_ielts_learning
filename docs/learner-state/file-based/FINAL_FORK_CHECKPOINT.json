@@ -1,0 +1,55 @@
+{
+  "schema": "just-ielts-final-fork-checkpoint-v1",
+  "recorded_at": "2026-12-07T01:34:00+07:00",
+  "current_phase": "PHASE_H_COMPLETE_AWAITING_OWNER_PUBLICATION_GO",
+  "repository": "khanhpn308/just_ielts_learning",
+  "branch": "feat/file-based-persistence",
+  "frozen_runtime_candidate_sha": "fad5b658c53a165c3af3b8326d0d6c3b77490729",
+  "runtime_candidate_ci_run_id": 47683941455,
+  "protected_development_main": "185a986e9e32a0f418fba2cec89d9c809d511f5a",
+  "production_template_target": {
+    "planned_repository": "khanhpn308/just-ielts-template",
+    "availability": "AVAILABLE_HTTP_404",
+    "published": false,
+    "release_tag_candidate": "v1.0.0-public-fork-rc1",
+    "manifest_path": "docs/learner-state/file-based/PRODUCTION_RELEASE_MANIFEST.json",
+    "file_count": 156,
+    "total_bytes": 799732,
+    "tree_digest": "9efacce1faf0034d41ede2505cd30f5f8c1d7b9aebf5d22f6fc8302c86f32ee4",
+    "audit_clean": true
+  },
+  "synthetic_qualification": {
+    "template_repository": "khanhpn308/ielts-public-template-synthetic",
+    "template_repository_id": 1486075027,
+    "template_main_v1": "d77e364171335e19adee14101f6109de92625090",
+    "template_main_v2": "fba3d714bbd2fd648fba8a5cf344cdce75d507d5",
+    "template_write_prohibition_run_id": 47684325108,
+    "inst_a": {
+      "repository": "khanhpn308/ielts-public-syn-a",
+      "repository_id": 1486078499,
+      "installation_id": "9c501404-1be2-4f8d-b818-10563c158cfd",
+      "learning_content": "23113c9ed5e8fa6f6f325ceaeca19a6b36759aac",
+      "learning_state": "b5657c184e9a4390651ba2b9025cf98e5248603b",
+      "verified_save_commit": "937e7be61f21423ba8c7985517992a91873515e7",
+      "verified_receipt": "progress/receipts/95/9590a4ad-3d39-450d-86b0-b94f4198ced2.json"
+    },
+    "inst_b": {
+      "repository": "khanhpn308/ielts-public-syn-b",
+      "repository_id": 1486078605,
+      "installation_id": "8d0342d4-f1ed-4d9a-8cad-0e3dc243cd6f",
+      "learning_content": "c7095ffa9137ff840bf942c1c920e819196ac9cf",
+      "learning_state": "4e049f99db4eeff3d840d00d5c2cd518a6306c5b",
+      "verified_save_commit": "4e049f99db4eeff3d840d00d5c2cd518a6306c5b",
+      "verified_receipt": "progress/receipts/73/731013a4-8fba-4e58-852a-e4cd51d3da22.json"
+    }
+  },
+  "automated_tests": {
+    "discovered": 113,
+    "executed_with_f10_fixture": 113,
+    "passed_with_f10_fixture": 113,
+    "failed": 0,
+    "expected_skip_standalone": 1
+  },
+  "final_verdict": "CONDITIONAL_GO",
+  "next_action": "Obtain single explicit owner GO to publish khanhpn308/just-ielts-template from frozen candidate fad5b658c53a165c3af3b8326d0d6c3b77490729 using F12_PRODUCTION_CUTOVER_PLAN.md §6.1."
+}
