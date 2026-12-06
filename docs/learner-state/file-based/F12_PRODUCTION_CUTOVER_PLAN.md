@@ -1,331 +1,195 @@
-# F12_PRODUCTION_CUTOVER_PLAN — JUST IELTS
-## Public Repository + Owner-Only Write
+# F12_PRODUCTION_CUTOVER_PLAN — PUBLIC TEMPLATE + PER-USER FORKS
 
 - **Updated:** 2026-12-06 ICT
-- **Status:** **PREPARED — PUBLIC OWNER-ONLY WRITE VARIANT NOT YET QUALIFIED; F12 NOT AUTHORIZED**
-- **Owner visibility decision:** Public learner-state visibility accepted on 2026-12-06. Owner-only write remains mandatory.
+- **Status:** **ARCHITECTURE APPROVED — IMPLEMENTATION / PUBLIC SYNTHETIC QUALIFICATION PENDING; F12 NOT AUTHORIZED**
 - **Development repository:** `khanhpn308/just_ielts_learning`
 - **Development branch:** `feat/file-based-persistence`
-- **Frozen candidate runtime:** `89307c8dfef88e3dce23ae503a6a754212ca3a6a`
-- **Documentation baseline:** `a1aa6fa1cb62aee8839c2966ebf6c88247c92bc4`
-- **Existing private synthetic qualification installation:** `khanhpn308/ielts-file-final-qualification`, installation `0ffbe7f4-31d3-43f2-949d-864ee072c5d4`.
-- **Authorization boundary:** No production repository has been created or mutated. No F12 cutover, production learner-state write, merge to development `main`, Project instruction switch, or legacy service deletion/suspension/migration is authorized by this plan update.
+- **Frozen private-mode candidate:** `89307c8dfef88e3dce23ae503a6a754212ca3a6a`
+- **Documentation baseline:** `2d67dd15e5a3d2189dbea7c027db4338b6f09aa2`
+- **Proposed single public template:** `khanhpn308/just-ielts-template` (**not created**)
+- **Existing private synthetic qualification installation:** `khanhpn308/ielts-file-final-qualification` — retained as private historical evidence only.
+- **Authorization boundary:** This update records the final architecture. It does not create the template, create a learner fork, initialize learner-state, merge development `main`, switch Project instructions, modify F10/F11, or execute F12.
 
 ---
 
-## 1. Owner-Approved Target Decision
+## 1. Final Architecture Decision
 
-### 1.1 Canonical repository visibility
+The owner requires **one public production template repository, forked by each new learner**. The template distributes the complete reviewed tutor/runtime and static learning content. Each learner's fork is that learner's independent production installation and canonical progress store.
 
-The future personal production installation will use a new, independent **public** GitHub repository owned by `khanhpn308`.
+There is no shared multi-user learner-state repository.
 
-The repository will contain:
+### 1.1 Repository roles
 
-- `main`: reviewed runtime and GitHub Actions workflow.
-- `learning-content`: pinned learning materials.
-- `learning-state`: canonical append-only learner ledger, receipts, indexes, overview, profile, checkpoints and session state.
-- GitHub Issues and comments: native request transport and worker results.
-- Git commit history: publication and recovery evidence.
+| Repository | Role | Learner progress |
+|---|---|---|
+| `khanhpn308/just_ielts_learning` | Development and engineering source | No production learner progress |
+| `khanhpn308/just-ielts-template` | One canonical public template, proposed only | **Never** |
+| `<learner>/<fork>` | One learner's public production installation | That learner's records only |
+| Disposable synthetic template/fork | Public-mode acceptance fixture | Synthetic records only |
 
-**Public disclosure is intentional and accepted by the owner.** Anyone may read, clone, index or copy the repository, all branches, learner progress, answers, mistakes, mastery/SRS state, checkpoints, request Issues, comments, receipts and commit history. Making the repository private later cannot guarantee removal of copies, forks, caches or external archives. This installation provides no confidentiality for learner-state.
+The proposed template name is a planning value, not an existing repository. The existing development and synthetic repositories are not user-facing production templates.
 
-### 1.2 Owner-only write definition
+### 1.2 Canonical template — no progress by design
 
-The required guarantee is **owner-only human authorization to change canonical learner-state**, not confidentiality.
+The template has one required default branch, `main`, containing:
 
-- `khanhpn308` is the only human account allowed to have repository write/admin permission.
-- No other human collaborator, team, pending invitation or write-enabled deploy key may be present.
-- Only owner-authorized GitHub integration access may create/read the native request Issues required by the Tutor.
-- The repository's GitHub Actions worker is the authorized automated publisher. It may write to `learning-state` only after validating the owner-authored request and all existing installation, payload, digest, session-lock, CAS, idempotency and receipt rules.
-- A valid write request must bind the repository ID, installation ID, owner login and numeric owner ID, issue/comment author, operation, approved digest and exact payload.
-- Non-owner Issues, comments, branches and other event actors must be skipped or rejected before any learner-state mutation.
-- Public read access does not grant push, merge, branch-write or learner-state publication permission.
+- `agent-runtime/` and `file_learning/`;
+- static learning materials (`knowledge/`, `curriculum/`, `principles/`, approved indexes);
+- the GitHub Actions workflow;
+- onboarding and Project instructions;
+- synthetic-only deterministic test fixtures.
 
-The Actions workflow is an authorized execution identity acting on an owner-approved request. It is not an additional human collaborator.
+The template must not contain:
 
-### 1.3 Minimal security scope
+- a `learning-state` branch or a `learning-content` branch;
+- any `progress/**` paths, observations, receipts, checkpoints, SRS/review records, personal errors, profile or active-session state;
+- per-install `learner-config/source.json`, installation IDs, user-specific Actions variables/secrets or credentials;
+- learner save Issues, retry comments, worker results, learner Actions artifacts or logs;
+- any worker publication path that can write to the template.
 
-Retain the existing integrity controls:
+The workflow must be inert on the canonical template itself. The worker must reject the template repository even if a workflow is manually dispatched or an event is forged. Disable Actions on the template where possible. Synthetic fixtures used by CI must be clearly test-only and must never contain real learner data.
 
-- Exact repository and installation binding.
-- Owner identity validation by login and numeric ID.
-- Owner-authored Issue validation (`author_association=OWNER`).
-- Owner-authored retry-comment validation.
-- Owner-created request-branch validation if branch fallback is enabled.
-- Exact payload SHA-256 and request-envelope binding.
-- Session lock and expected-HEAD CAS.
-- Atomic publication.
-- Idempotent replay suppression.
-- Authoritative SE-07 receipt verification.
-- Least-privilege workflow permissions and secret redaction.
+### 1.3 Each learner's fork is production
 
-Do not add elaborate confidentiality infrastructure, mandatory paid rulesets or unrelated security features. Do not weaken owner authorization, data integrity, CAS, receipt verification or replay protection.
+Each new learner forks the canonical public template. The fork has independent GitHub settings, branches, Issues and Actions. Its repository ID, owner identity and installation ID are bound to that learner.
 
-### 1.4 Existing qualification boundary
+The fork is expected to be:
 
-The frozen candidate at `89307c8dfef88e3dce23ae503a6a754212ca3a6a` is **qualified only for the private synthetic installation**. It is not ready for a public learner-state repository.
+- `fork=true`;
+- `private=false` (public);
+- a direct child of the canonical template (`parent.id` equals the approved template repository ID);
+- owned by the supported GitHub User account;
+- controlled by its owner as the only authorized human requester/writer.
 
-Direct source inspection at that commit found private-only guards in:
+The GitHub Actions worker is the only automated publisher. It writes only to the current fork after owner identity, request author, installation, payload digest, session lock, CAS, idempotency and authoritative receipt checks. It must never write to the template or another learner's fork.
 
-- `file_learning/github_worker.py`: repository metadata validation, publication-time repository revalidation and event repository validation require `private is True`.
-- `file_learning/install.py`: installer documentation and post-bootstrap read-back require a private repository.
-- `file_learning/installation.yml`: request, branch-gate and maintenance jobs require `github.event.repository.private`.
-- `agent-runtime/core.md` RT-06: describes authorized private requests.
-- `agent-runtime/contracts/requests.md`: describes a verified private installation.
+### 1.4 Fork-only first-use initialization
 
-The public deployment model therefore requires implementation changes and a separate public synthetic qualification before production provisioning. Existing private synthetic evidence remains valid for the private candidate only; it does not prove public-mode readiness.
+The template contains only `main`, so a learner may fork the default branch only. The user's fork initially has no learner progress.
 
----
+On the first tracked learning request, the Tutor automatically sends a dedicated owner-authenticated initialization request. The worker verifies the fork and then creates, **inside that fork only**:
 
-## 2. Target Production Installation Specification
+1. `learning-content`: pinned approved static content copied from the template's exact source commit, plus fork-specific `learner-config/source.json`;
+2. `learning-state`: empty initial state with `revision=0`, `sequence=0`, `active=null`, `checkpoint=null`, no observations and no receipts.
 
-| Parameter | Target |
-|---|---|
-| Canonical repository | New empty public repository owned by `khanhpn308`, e.g. `khanhpn308/<PROD_REPO>` |
-| Visibility | Public; GitHub API must report `private=false` |
-| Repository identity | `fork=false`, `owner.login=khanhpn308`, `owner.type=User` |
-| Issues | Enabled; required for native request transport |
-| Branches | `main`, `learning-content`, `learning-state` |
-| Installation ID | Fresh lowercase UUIDv4 generated once by `file_learning.install`, stored in Actions variable `IELTS_FILE_INSTALLATION_ID` and the installed manifest/profile |
-| Runtime | Exact reviewed and frozen development commit, approved by owner after public-mode qualification |
-| Learning content | Exact immutable, reviewed content commit; local uncommitted exports in `just_ielts` are excluded unless separately reviewed, committed and imported |
-| Initial learner-state | `revision=0`, `sequence=0`, `active=null`, `checkpoint=null`, `coverage=complete`, `band_target=7.5`, `timezone=Asia/Bangkok` |
-| Maintenance | Preserve the existing 00:15 Asia/Bangkok schedule, consent, catch-up, CAS and idempotency semantics |
-| Human write access | Owner only |
-| Automated write access | The installed GitHub Actions worker, using narrowly scoped job permissions and owner-validated requests |
-| Data confidentiality | None; all repository content and history are public |
+The worker generates a fresh UUIDv4 installation ID for that fork and binds it in the fork's manifest/source metadata. Initialization must be atomic or safely recoverable and idempotent. It must not create synthetic learner observations or count initialization as an assessment. The Tutor reads back both branch heads and the manifest before continuing with the requested session.
 
-### Single-writer rule
+Read-only requests must not silently initialize or mutate the fork. A progress query before initialization returns a clear NOT_INITIALIZED result. The first tracked learning request may initialize and continue without asking the user to run a local command or create branches manually.
 
-Only the installed workflow may publish learner-state as an automated executor, and only after a request initiated and approved by the owner. Direct human write/admin access remains limited to the owner. No legacy MCP, Supabase or Render service may write to the canonical state.
+### 1.5 GitHub onboarding boundary
+
+GitHub does not run workflows in new forks by default. The fork owner must enable GitHub Actions once in the fork's Actions tab. This is a GitHub platform requirement and cannot be removed by repository code.
+
+The supported onboarding is:
+
+1. Fork the one public template.
+2. Enable GitHub Actions once in the fork.
+3. Ensure Issues are enabled.
+4. Connect the GitHub integration to the fork and use the bundled `agent-runtime/PROJECT.md` in the learner's ChatGPT Project.
+5. Start learning; first-use initialization runs automatically inside the fork.
+
+No local CLI, hand-created branch, manual UUID or Actions variable should be required. If Actions are not enabled, the Tutor reports that the request has not run and preserves the pending request; it must never claim a save.
+
+### 1.6 Public visibility and privacy
+
+A fork of a public repository remains public and cannot independently be made private. Therefore the learner's progress, answers, mistakes, SRS/mastery state, checkpoints, Issues/comments, receipts and commit history are publicly readable.
+
+Owner-only write is an integrity control, not a confidentiality control. The public fork model is intentionally non-confidential. A private create-from-template deployment would be a separate product path and is outside this fork-only default.
 
 ---
 
-## 3. Required Implementation Before Public Cutover
+## 2. Upstream Update and Isolation Rules
 
-Do not run the current installer against a public repository. It will reject public visibility. Complete and qualify the following changes first.
-
-### 3.1 Worker and repository validation
-
-Update `file_learning/github_worker.py`:
-
-1. Replace private-only visibility checks with an explicit public-installation check: repository ID matches the installation, `private is False`, `fork is False`, and owner type is `User`.
-2. Apply the same checks at worker startup, event-payload validation and immediately before publication.
-3. Preserve owner login and numeric-ID checks.
-4. Preserve `issue_request` checks requiring owner login/ID to match the event actor, sender and Issue author, plus `author_association=OWNER`.
-5. Preserve `retry_request` checks requiring the retry commenter, sender and actor to be the owner.
-6. Preserve request-branch checks requiring an owner-created branch at the trusted runtime commit and exact request-envelope digest.
-7. Reject non-owner events before setting a writable request context, posting worker results or calling the publication path.
-
-Do not treat public visibility as authorization.
-
-### 3.2 Installer
-
-Update `file_learning/install.py`:
-
-- Change the installer contract from private-only to public owner-only.
-- Require an empty, non-fork public repository owned by the authenticated owner.
-- Require the authenticated CLI actor to match the repository owner by numeric ID and owner type.
-- Preserve atomic creation of `main`, `learning-content` and `learning-state`.
-- Verify after push that the repository remains public, non-fork and owner-controlled.
-- Verify all three branch heads by read-back.
-- Return explicit visibility and owner metadata in the installer result.
-- Keep the current bootstrap command shape unless the implementation introduces a documented, tested argument. The repository must be created as Public before bootstrap.
-
-### 3.3 GitHub Actions workflow
-
-Update `file_learning/installation.yml`:
-
-- Change the request, branch-gate and maintenance visibility predicates from private to public (`private == false`).
-- Retain repository ID and owner-actor gates.
-- Retain the Issue title gate and exclude pull-request comments from retry handling.
-- Retain the request-branch naming, created/not-deleted and owner-sender gates.
-- Keep top-level workflow permissions empty and grant only the existing job-level permissions required by the worker.
-- Do not add `pull_request` or `pull_request_target` privileged execution paths.
-- Ensure public Issues, comments or branches created by non-owners cannot start a privileged write job.
-- Ensure no untrusted fork code is checked out or executed with write permissions.
-
-### 3.4 Runtime contracts and Project instructions
-
-Update the runtime contract language:
-
-- `agent-runtime/core.md` RT-06: replace private-request wording with owner-authorized request wording.
-- `agent-runtime/contracts/requests.md`: describe a verified public owner-only installation and require owner-authored Issues/retry comments.
-- Update `agent-runtime/PROJECT.md` and any installation instructions that state private visibility is mandatory.
-- State explicitly that public visibility is not write authorization.
-- Preserve explicit payload approval, exact digest, receipt verification, pending-request handling and truthful NOT_SAVED/PENDING reporting.
-
-### 3.5 Required tests
-
-Add or update tests for:
-
-| Scenario | Expected result |
-|---|---|
-| Correct public, non-fork repository owned by authenticated owner | Accepted |
-| Private repository in public-only installation mode | Rejected |
-| Forked repository | Rejected |
-| Wrong repository ID or installation ID | Rejected |
-| Non-owner Issue | Rejected before write; state SHA unchanged |
-| Non-owner retry comment | Rejected before write; state SHA unchanged |
-| Non-owner request branch/push event | Rejected before write; state SHA unchanged |
-| Owner Issue with mismatched sender or Issue author | Rejected |
-| Owner Issue with incorrect digest or payload | Rejected |
-| Owner-approved valid save | One atomic publication and one authoritative receipt |
-| Duplicate/concurrent owner trigger | No duplicate publication |
-| Public read-only progress request | Read succeeds; state SHA unchanged |
-| Pull request or fork event | No privileged worker execution |
-
-The tests must cover both worker-level validation and workflow-level event gates. Do not claim that a unit test alone proves GitHub permissions.
-
-### 3.6 Dedicated public synthetic qualification
-
-Before production:
-
-1. Use a separate disposable **public synthetic repository** containing synthetic data only.
-2. Do not reuse or change the existing private qualification installation.
-3. Do not use real learner answers, personal progress or private records in the public test repository.
-4. Run the complete relevant unit, integration, workflow-contract, negative, concurrency, hosted save, receipt and recovery tests.
-5. Verify the public worker accepts owner requests and rejects non-owner event fixtures with no state mutation.
-6. Verify the repository is public, non-fork and owner-owned.
-7. Verify no human other than the owner has write/admin access; inspect invitations and deploy keys.
-8. Verify installed GitHub Apps and their effective repository permissions. If OAuth cannot enumerate installations, retain the owner visual check.
-9. Verify the public synthetic workflow uses least-privilege permissions and does not execute untrusted pull-request code.
-10. Record actual commits, workflow runs, state SHA before/after, receipts and test evidence.
-
-Only after this gate passes may the public candidate be considered for F12.
+- The single canonical template is the only upstream source for runtime and static learning content.
+- `file_learning/sync.py` must stop using `khanhpn308/just_ielts_learning` as the production upstream and instead use the approved template repository.
+- Runtime updates affect only the fork's `main` through a reviewed runtime update process.
+- Content synchronization affects only the approved data-only allowlist on the fork's `learning-content` branch.
+- `learning-state`, `progress/**`, receipts, Issues/comments, checkpoints and personal configuration are never upstream-synced, merged, pushed or submitted back to the template.
+- A learner must never create a pull request containing their progress or learner-state to the template.
+- Template CI/publication must never read learner forks or use real learner records.
 
 ---
 
-## 4. Step-by-Step Production Cutover (Explicit F12 GO Required)
+## 3. Current Candidate Is Not Fork-Ready
 
-### Step 1 — Review and approve the public candidate
+The frozen candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` is qualified only for the existing private synthetic installation. Direct source inspection confirms:
 
-1. Review the updated `FINAL_PRODUCT_QUALIFICATION.md`, public synthetic acceptance report and this plan.
-2. Review the exact public-qualified source commit and CI result.
-3. Resolve any remaining public-mode security or data-integrity blocker.
-4. Issue explicit written **F12 GO**. Approval of public visibility alone is not F12 GO.
+| Exact path | Current private-only assumption | Required change |
+|---|---|---|
+| `file_learning/github_worker.py` | Requires `private=true` and `fork=false`; reads installation ID from environment | Require public direct fork, exact parent template ID and dynamic fork identity; derive installation identity from fork state |
+| `file_learning/install.py` | Bootstraps an empty independent private repo; creates all branches locally; sets a repo Actions variable | Replace with fork-only first-use bootstrap executed by the fork worker; no template write |
+| `file_learning/installation.yml` | Hardcodes repository ID, requires private repo and `IELTS_FILE_INSTALLATION_ID` variable | Dynamic fork-aware event gates; no privileged jobs on template; owner-only request/retry/push/schedule gates |
+| `file_learning/sync.py` | Production upstream is the development repo | Point to the one approved template; preserve data-only content allowlist |
+| `agent-runtime/core.md` RT-06 | Describes private requests | Describe owner-authorized requests in the learner's fork; forbid template writes |
+| `agent-runtime/router.json` | Assumes state branch already exists | Add bounded first-use initialization route; read-only intents do not initialize |
+| `agent-runtime/contracts/requests.md` | Requires private installation and pre-existing installation ID | Define owner-authenticated `initialize` request and subsequent fork-bound requests |
+| `agent-runtime/PROJECT.md` | Configures one private installation | Explain template/fork roles, onboarding, branch bindings and public-data warning |
 
-### Step 2 — Provision an empty public production repository
-
-Create a new empty repository `khanhpn308/<PROD_REPO>` with:
-
-- Public visibility.
-- `fork=false`.
-- Owner `khanhpn308`.
-- Issues enabled.
-- No README, license or `.gitignore` that would make bootstrap non-empty.
-
-Never reuse `ielts-file-final-qualification` or `ielts-file-integration-synthetic`.
-
-### Step 3 — Atomic bootstrap
-
-Run from a clean `just_ielts_learning` checkout at the exact owner-approved public-qualified commit, using CPython 3.12 and authenticated `gh` CLI:
-
-```bash
-python3 -m file_learning.install khanhpn308/<PROD_REPO> \
-  --source <APPROVED_SHA> \
-  --timezone Asia/Bangkok \
-  --authorize-maintenance
-```
-
-The command must only be run after the installer has been changed and qualified for Public mode.
-
-Verify:
-
-- Repository ID and owner.
-- `private=false`, `fork=false`.
-- Fresh installation UUID.
-- Atomic publication of `main`, `learning-content` and `learning-state`.
-- Exact post-push branch read-back.
-- Actions variable `IELTS_FILE_INSTALLATION_ID`.
-- No personal learner data was copied from synthetic installations.
-
-### Step 4 — Owner-only write verification
-
-Before connecting the Tutor:
-
-1. Verify repository collaborators contain only `khanhpn308`.
-2. Verify pending invitations are empty.
-3. Verify no write-enabled deploy keys exist.
-4. Inspect GitHub Settings → Applications → Installed GitHub Apps. Grant the authorized GitHub Connector access to this repository as required for the native Issue/read workflow; do not grant unrelated apps write access.
-5. Verify Actions default workflow permissions remain read-only and only the required worker jobs receive write permissions.
-6. Verify the installed workflow has no privileged pull-request or fork execution path.
-7. Verify public non-owner event fixtures are skipped/rejected and leave `learning-state` unchanged.
-
-The Installed GitHub Apps visual check is required because the current OAuth CLI route returned HTTP 403 when attempting to enumerate installations. This check confirms the intended integration is connected; it does not make repository data private.
-
-### Step 5 — ChatGPT Project configuration
-
-Only after the public-qualified runtime is installed:
-
-1. Copy the matching `agent-runtime/PROJECT.md` from `<APPROVED_SHA>` into the active ChatGPT Project instructions.
-2. Set the exact production repository, installation ID and three branch bindings.
-3. Ensure all reads and writes use GitHub File-Based Persistence.
-4. Remove legacy IELTS MCP/Supabase tools from the active learning path, without deleting or shutting down those external services.
-5. Keep native `issue_comment` retry as the primary production recovery path. Do not enable request-branch fallback in production unless it has passed the dedicated public synthetic test.
-
-### Step 6 — Production smoke tests
-
-Run in this order:
-
-1. **Read-only startup:** in a fresh ChatGPT chat, request current progress and a short study recommendation. Verify exact pinned SHAs, bounded overview reads, honest empty-state reporting, zero Issues and unchanged `learning-state` SHA.
-2. **Owner read-only worker:** submit an owner-authored `due` or `report` Issue. Verify `READ_ONLY`/`VERIFIED` and unchanged state SHA.
-3. **First real tracked session:** start a session, study a small batch, show an editable summary, obtain explicit approval of the exact payload, save through the native request path, verify SE-07 receipt and closed session, then resume in a fresh chat.
-4. **Post-save verification:** verify revision, sequence, checkpoint, receipt, ledger and active-session state by read-back.
-5. **No synthetic-to-production contamination:** confirm only real owner-approved learning observations were written.
+The existing private hosted Issues, F10/F11 evidence, receipts and 106/106 test result do not qualify this public fork architecture.
 
 ---
 
-## 5. Safe-Stop and Non-Destructive Rollback
+## 4. Required Public Fork Security Model
 
-### Safe-stop triggers
+### 4.1 Repository identity and owner authorization
 
-Stop cutover immediately if:
+At worker startup and immediately before publication, verify:
 
-- The repository is not public (`private != false`), is a fork, or has the wrong owner/repository ID.
-- A human other than the owner has write/admin access.
-- An unauthorized app or deploy key has an unapproved write path.
-- A non-owner event starts a privileged worker or changes `learning-state`.
-- An owner-authored request is rejected unexpectedly.
-- Workflow permissions exceed the approved job-level scope.
-- Workflow code or runtime SHA differs from the approved candidate.
-- Worker returns `INVALID_INSTALLATION_STATE`, `PUBLIC_INSTALLATION_REQUIRED`, `OWNER_ISSUE_REQUIRED`, `OWNER_RETRY_REQUIRED`, `OWNER_BRANCH_REQUIRED`, `PUBLICATION_UNCERTAIN` or `RECEIPT_LEDGER_MISMATCH`.
-- Any duplicate publication, stale-head loop or unintended state write occurs.
+- current repository ID equals the event repository ID;
+- repository is public and `fork=true`;
+- `parent.id` equals the exact canonical template repository ID;
+- owner type/login/numeric ID match the authenticated fork owner;
+- Issue author, retry commenter and actor are that same owner;
+- installation ID matches the fork's own manifest and source metadata;
+- approved digest, operation, exact payload and session lock match;
+- expected-HEAD CAS succeeds;
+- one authoritative publication and matching SE-07 receipt are verified.
 
-### Safe rollback
+Reject non-owner Issues, comments and request-branch events before a write context or state mutation is created. Do not use `pull_request` or `pull_request_target` as privileged persistence triggers. Never execute untrusted fork code with write permissions.
 
-1. Pause writes by disabling the production Actions workflow and/or disconnecting the GitHub Connector from the production repository.
-2. Preserve current evidence and export learner-state using owner credentials.
-3. Do not force-push, reset, delete the learner-state branch, or delete Issues/receipts as a rollback shortcut.
-4. Restore prior Project instructions if needed; do not touch legacy databases or services.
-5. Audit workflow runs, Issues/comments, publication commits and receipts before any re-cutover.
+### 4.2 Dynamic workflow
 
----
+Remove the template-time `__REPOSITORY_ID__` and shared installation variable. The workflow must derive the current repository from GitHub event context, gate on `fork=true` and owner actor, and leave exact parent/template verification to the worker's repository metadata read. Keep top-level permissions empty and grant only the existing job-level permissions needed for Issues and Contents. The template itself must not satisfy the fork gate.
 
-## 6. Residual Risks Accepted by the Owner
+### 4.3 No shared installation identity
 
-- All learner-state, progress, mistakes, answers, receipts, Issues/comments and repository history are publicly readable.
-- Anyone may clone or copy the data. Later changing repository visibility or deleting files cannot guarantee removal of external copies.
-- Public users may create unrelated Issues or comments. Workflow gates must ensure these events do not start privileged jobs or mutate learner-state.
-- GitHub account compromise or compromise of an owner-authorized integration/Actions execution path remains a residual write risk.
-- Public visibility does not protect against disclosure; the required control is integrity of the canonical progress branch.
-- GitHub provider retention and physical deletion limits remain as documented in Q04/BR-135.
-
-No additional confidentiality or backup system is required by this owner decision. Existing data-integrity, owner authorization, CAS, receipt, idempotency and erasure semantics remain in force.
+Every fork receives a fresh UUIDv4. The template has no installation ID. The worker reads the fork's ID from its own manifest/source metadata after initialization; no shared value may be copied from the template or another fork.
 
 ---
 
-## 7. Final Owner Checklist
+## 5. Mandatory Public Synthetic Qualification
 
-- [x] Owner accepted Public visibility for learner-state on 2026-12-06.
-- [x] Owner confirmed that public read access is acceptable and owner-only write is the required control.
-- [ ] Public-mode installer, worker, workflow and runtime contracts implemented.
-- [ ] Dedicated public synthetic qualification passed with synthetic data only.
-- [ ] Owner verified effective collaborator, deploy-key and installed-app access.
-- [ ] Owner reviewed proposed latency budgets and remaining product limitations.
-- [ ] Exact public-qualified source commit approved.
-- [ ] Explicit **F12 GO** issued.
-- [ ] Empty public production repository provisioned.
-- [ ] Atomic bootstrap and production smoke tests passed.
+Use synthetic data only. Do not modify the existing private qualification installation, F10/F11, production records or real learner state.
 
-**Current disposition:** Public visibility decision is resolved. Public owner-only-write implementation and qualification remain pending. F12 has not been authorized or executed.
+A disposable public synthetic template/fork pair must prove:
+
+1. Template has only `main`; no `learning-content` or `learning-state` branch and no `progress/**`, receipts, installation IDs or learner request data.
+2. Template main SHA is unchanged before/after all fork tests; no workflow job can publish to it.
+3. A fresh fork is public, `fork=true`, direct child of the template and has a unique repository ID.
+4. Workflows do not run before the fork owner enables Actions; after enabling, owner requests execute in the fork.
+5. First tracked request creates fork-only `learning-content` and empty `learning-state`, with unique installation ID and zero observations/receipts.
+6. Owner requests and retries pass; non-owner Issue/comment/branch attempts are rejected with unchanged state SHA.
+7. Two synthetic forks have different installation IDs and cannot read or mutate each other's state.
+8. Owner-approved synthetic save creates one atomic publication and one exact receipt; duplicate/concurrent triggers create no duplicate effect.
+9. Recovery retries remain bound to the same fork, Issue, digest and receipt.
+10. Content sync updates only allowlisted files in `learning-content`; no progress or receipt path is changed.
+11. No privileged pull-request/fork execution path exists.
+12. Full regression passes and all existing F10/F11 protected refs remain unchanged.
+
+A private synthetic pass does not substitute for public fork qualification. Unit tests alone do not prove GitHub Actions fork behavior.
+
+---
+
+## 6. F12 Execution Sequence
+
+1. Implement the fork-aware worker, bootstrap, workflow, sync upstream and runtime contracts.
+2. Run local regression, negative, concurrency and security tests.
+3. Assemble one clean public template candidate from the reviewed runtime and static learning content.
+4. Verify template cleanliness: no state branch, progress, receipts, IDs, learner Issues/comments or user-specific settings.
+5. Create a disposable public synthetic template/fork pair and pass the full acceptance suite.
+6. Review the exact template commit, Actions behavior, owner-only-write evidence and public-data warning.
+7. Publish the single public template only after the candidate and acceptance evidence pass.
+8. Obtain explicit F12 GO before initializing any owner-specific real production state.
+9. New users fork the template, enable Actions once, connect ChatGPT and start learning. Their fork is their production store; the template never receives their progress.
+
+**Current disposition:** Final template/fork architecture recorded. Implementation and public synthetic qualification are pending. The proposed template repository has not been created. No real learner progress has been written. F12 remains not authorized.
