@@ -58,7 +58,8 @@ You do **not** need Python, a terminal, GitHub CLI, manual branch creation, manu
 
 1. Open `https://github.com/khanhpn308/just-ielts-template` while signed in to your GitHub account.
 2. Click **Fork** (top right) → keep **Copy the `main` branch only** checked → click **Create fork**.
-3. Confirm you are now viewing `https://github.com/<your-username>/just-ielts-template` (not the original template).
+   *(Note for the template owner: GitHub does not allow a user account to fork its own repository into the same user account; use **Use this template → Create a new repository (Public)** instead—both direct public forks and public template-generated copies are verified against the canonical template repository ID.)*
+3. Confirm you are now viewing your own repository (not the original template).
 
 ---
 

@@ -104,18 +104,29 @@ def validate_repository_metadata(repo_meta, expected_repository, expected_reposi
     require(type(template_id) is int and template_id > 0, "TEMPLATE_IDENTITY_UNCONFIGURED")
     require(
         repo_meta.get("id") != template_id
-        and repo_meta.get("full_name", "").lower() != template_repo.lower(),
+        and repo_meta.get("full_name", "").lower() != template_repo.lower()
+        and repo_meta.get("is_template") is not True,
         "TEMPLATE_WRITE_DENIED",
     )
-    require(repo_meta.get("private") is False and repo_meta.get("fork") is True, "PUBLIC_FORK_REQUIRED")
-    parent = repo_meta.get("parent")
-    require(
-        isinstance(parent, dict)
-        and parent.get("id") == template_id
-        and parent.get("full_name", "").lower() == template_repo.lower()
-        and parent.get("private") is False,
-        "APPROVED_TEMPLATE_PARENT_REQUIRED",
-    )
+    require(repo_meta.get("private") is False, "PUBLIC_FORK_REQUIRED")
+    if repo_meta.get("fork") is True:
+        parent = repo_meta.get("parent")
+        require(
+            isinstance(parent, dict)
+            and parent.get("id") == template_id
+            and parent.get("full_name", "").lower() == template_repo.lower()
+            and parent.get("private") is False,
+            "APPROVED_TEMPLATE_PARENT_REQUIRED",
+        )
+    else:
+        tpl_ref = repo_meta.get("template_repository")
+        require(
+            isinstance(tpl_ref, dict)
+            and tpl_ref.get("id") == template_id
+            and tpl_ref.get("full_name", "").lower() == template_repo.lower()
+            and tpl_ref.get("private") is False,
+            "PUBLIC_FORK_REQUIRED",
+        )
     return repo_meta
 
 
@@ -249,6 +260,14 @@ class GitHub:
         )
         found = self.api_json(f"repos/{template_repo}/commits/{commit}", optional=True)
         require(found is not None and found.get("sha") == commit, "TEMPLATE_SOURCE_COMMIT_INVALID")
+        return found.get("commit", {}).get("tree", {}).get("sha")
+
+    def commit_tree(self, commit):
+        require(isinstance(commit, str) and SHA.fullmatch(commit), "INVALID_COMMIT")
+        found = self.api_json(f"repos/{self.repository}/git/commits/{commit}")
+        tree_sha = found.get("tree", {}).get("sha")
+        require(isinstance(tree_sha, str) and SHA.fullmatch(tree_sha), "INVALID_COMMIT")
+        return tree_sha
 
     def create_initial_branches(self, source_commit, content_extra, state_files,
                                 *, create_content=True, create_state=True):
@@ -481,8 +500,9 @@ def verify_event_repository(event, store):
                 "PRIVATE_INSTALLATION_REQUIRED")
     else:
         template_id = store.template_config["template_repository_id"]
-        require(event_repo.get("id") != template_id, "TEMPLATE_WRITE_DENIED")
-        require(event_repo.get("private") is False and event_repo.get("fork") is True,
+        require(event_repo.get("id") != template_id and event_repo.get("is_template") is not True,
+                "TEMPLATE_WRITE_DENIED")
+        require(event_repo.get("private") is False and event_repo.get("fork") == store.metadata["fork"],
                 "PUBLIC_FORK_REQUIRED")
 
 

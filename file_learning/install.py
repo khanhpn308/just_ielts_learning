@@ -206,8 +206,18 @@ def initialize_fork(store, payload):
 
         # Partial or fresh initialization requires verified template source_commit.
         default_head = store.ref(store.metadata["default_branch"])["object"]["sha"]
-        require(source_commit == default_head, "SOURCE_COMMIT_MISMATCH")
-        store.verify_template_commit(source_commit)
+        if store.metadata.get("fork") is True:
+            require(source_commit == default_head, "SOURCE_COMMIT_MISMATCH")
+            store.verify_template_commit(source_commit)
+            base_commit = source_commit
+        else:
+            template_tree = store.verify_template_commit(source_commit)
+            if source_commit == default_head:
+                base_commit = default_head
+            else:
+                local_tree = store.commit_tree(default_head)
+                require(template_tree is not None and local_tree == template_tree, "SOURCE_COMMIT_MISMATCH")
+                base_commit = default_head
 
         # Case 3: learning-state exists, learning-content missing -> recover preserving state installation_id.
         if state_ref is not None and content_ref is None:
@@ -227,7 +237,7 @@ def initialize_fork(store, payload):
             }
             try:
                 created = store.create_initial_branches(
-                    source_commit, content_extra, None, create_content=True, create_state=False
+                    base_commit, content_extra, None, create_content=True, create_state=False
                 )
             except ValueError as exc:
                 if str(exc) == "BRANCH_EXISTS_RACE" and attempt == 0:
@@ -264,7 +274,7 @@ def initialize_fork(store, payload):
             state_files = init_files(installation_id, timezone, maintenance=maintenance, target=band_target)
             try:
                 created = store.create_initial_branches(
-                    source_commit, None, state_files, create_content=False, create_state=True
+                    base_commit, None, state_files, create_content=False, create_state=True
                 )
             except ValueError as exc:
                 if str(exc) == "BRANCH_EXISTS_RACE" and attempt == 0:
@@ -303,7 +313,7 @@ def initialize_fork(store, payload):
         }
         try:
             created = store.create_initial_branches(
-                source_commit, content_extra, state_files, create_content=True, create_state=True
+                base_commit, content_extra, state_files, create_content=True, create_state=True
             )
         except ValueError as exc:
             if str(exc) == "BRANCH_EXISTS_RACE" and attempt == 0:

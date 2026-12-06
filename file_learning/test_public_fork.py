@@ -194,6 +194,10 @@ class ForkMemoryStore:
     def verify_template_commit(self, commit):
         if commit not in self.template_commits:
             raise ValueError("TEMPLATE_SOURCE_COMMIT_INVALID")
+        return sha1(canonical(sorted(self.template_commits[commit]))).hexdigest()
+
+    def commit_tree(self, commit):
+        return sha1(canonical(sorted(self.snapshots[commit]))).hexdigest()
 
     def create_initial_branches(self, source_commit, content_extra, state_files,
                                 *, create_content=True, create_state=True):
@@ -348,6 +352,29 @@ class PublicForkArchitectureTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "TEMPLATE_IDENTITY_UNCONFIGURED"):
             validate_repository_metadata(self.fork_a_meta, "alice/just-ielts-template", 1001,
                                          mode="public_fork", template_config=make_template_cfg(template_id=None))
+
+        # Approved public template-generated installation (owner self-use path when GitHub forbids self-fork)
+        gen_meta = {
+            **make_repo_meta("khanhpn308/my-ielts-study", 1007, owner_login="khanhpn308", owner_id=239589999,
+                             fork=False, parent_id=None),
+            "is_template": False,
+            "template_repository": {"id": TEMPLATE_ID, "full_name": TEMPLATE_REPO, "private": False},
+        }
+        self.assertEqual(
+            validate_repository_metadata(gen_meta, "khanhpn308/my-ielts-study", 1007,
+                                         mode="public_fork", template_config=self.cfg)["id"],
+            1007,
+        )
+        gen_store = ForkMemoryStore(gen_meta, template_cfg=self.cfg)
+        gen_main = "d" * 40
+        gen_store.branches["main"] = gen_main
+        gen_store.snapshots[gen_main] = dict(gen_store.snapshots[TEMPLATE_SHA])
+        gen_init = initialize_fork(gen_store, make_init_request(1007, source_commit=TEMPLATE_SHA)["payload"])
+        self.assertEqual(gen_init["status"], "INITIALIZED")
+        self.assertEqual(
+            json.loads(gen_store.read(gen_init["content_commit"], SOURCE).decode())["commit"],
+            TEMPLATE_SHA,
+        )
 
         # Historical private mode preserved
         priv = make_repo_meta("alice/private-ielts", 2001, owner_login="alice", owner_id=501,
