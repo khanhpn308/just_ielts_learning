@@ -93,9 +93,11 @@ The proposed template has not been created. The existing `CONDITIONAL_GO` applie
 
 ---
 
-## 6. Owner Decision Amendment — Public Learner-State / Owner-Only Write (2026-12-06 ICT)
+## 6. Historical Owner Decision — Single Public Learner-State Repository (Superseded 2026-12-06 ICT)
 
-The owner has selected **Public GitHub Repository + Owner-Only Write + GitHub Actions Persistence** for the future personal production installation.
+This records the immediately preceding architecture proposal. It is superseded by §7, which defines one progress-free public template and an isolated production fork for each learner.
+
+The owner had selected **Public GitHub Repository + Owner-Only Write + GitHub Actions Persistence** for one future personal production installation.
 
 The owner accepts that all branches and repository content will be publicly readable, including personal progress, answers, mistakes, mastery/SRS state, checkpoints, Issues/comments, receipts and commit history. Public visibility provides no confidentiality and does not guarantee removal of external copies.
 
