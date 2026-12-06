@@ -1,7 +1,7 @@
 # FINAL_PRODUCT_QUALIFICATION — JUST IELTS (File-Based Persistence)
 
 - **Generated:** 2026-12-06T17:25+07:00
-- **Final Verdict:** **`CONDITIONAL_GO` — Personal Pilot Ready (Single-Owner Private Installation)**
+- **Final Verdict:** **`CONDITIONAL_GO` — Personal Pilot Ready only for the qualified single-owner private deployment; the newly selected Public Owner-Only Write deployment is NOT QUALIFIED pending implementation and requalification**
 - **Development Repository:** `khanhpn308/just_ielts_learning`
 - **Branch:** `feat/file-based-persistence`
 - **Frozen Runtime Candidate Commit:** `89307c8dfef88e3dce23ae503a6a754212ca3a6a` (CI run [`47637601619`](https://github.com/khanhpn308/just_ielts_learning/actions/runs/47637601619) `SUCCESS`)
@@ -22,7 +22,7 @@ All release-critical engineering defects (`DEF-01` BR-038 Mastered-entry L3 guar
 
 Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` because:
 1. Owner must visually verify **Installed GitHub Apps** on the target repository (`user/installations` is HTTP 403 via OAuth CLI).
-2. Owner's preference for public visibility remains an unresolved scope conflict — the qualified architecture **requires a private repository** for learner state.
+2. The owner has now accepted Public learner-state visibility with owner-only write. The frozen candidate still requires private visibility in its installer, worker, workflow and request contracts; the public deployment model therefore requires implementation changes and a dedicated public synthetic requalification before F12.
 3. Live multi-turn ChatGPT Web conversational write/adaptive sessions (beyond the previously qualified read-only smoke) must be observed during initial personal pilot usage.
 4. Proposed latency budgets require owner sign-off, and target-size (30k items / 100k rows) performance was measured locally rather than on a live 30k-item hosted repository (`_report` full-ledger scan is fast for personal pilot volumes, monitor as history grows).
 5. Explicitly scoped/waived boundaries remain active: Listening audio (`DEFERRED_OUT_OF_SCOPE`), independent off-provider backup (`WAIVED_BY_OWNER`), native schedule-event delivery blocker (`WAIVED_BY_OWNER`, though 6 real native schedule runs have now been observed with GitHub cron jitter), BR-085 empirical real-IELTS frequency corpus unavailable (`PASS_SCOPED`), and BR-135 physical GitHub history/Issue purge unavailable (`PARTIAL`).
@@ -35,15 +35,15 @@ Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` be
 |---:|---|---|---|
 | 1 | **Development Readiness** | **READY** | Clean `feat/file-based-persistence` (`89307c8d`), CI `47637601619` `SUCCESS`, 106/106 tests PASS, zero legacy dependencies, zero secrets. |
 | 2 | **Synthetic E2E Readiness** | **READY** | 17 live Issues (#7–#23) + isolated D04 longitudinal branch passed with 0 errors and full SE-07 verification. |
-| 3 | **Hosted Execution Readiness** | **READY** | Native `issues`, `issue_comment`, `push` (`ielts-request/**`), and `schedule` workflows all observed succeeding on private repos. |
+| 3 | **Hosted Execution Readiness** | **READY (Private Candidate)** | Native `issues`, `issue_comment`, `push` (`ielts-request/**`), and `schedule` workflows succeeded on the private synthetic installation; public workflow gates have not been qualified. |
 | 4 | **Tutor Integration Readiness** | **CONDITIONAL** | Deterministic router/contracts (`core.md`, `router.json`, 6 contracts) + bounded read-only independent ChatGPT Web smoke (`FINAL_QUALIFICATION_Q02.md` §13) verified; live multi-turn write/adaptive ChatGPT Web UX to be observed in pilot. |
 | 5 | **Save Integrity Readiness** | **READY** | Canonical SHA-256 digest binding, pre-approval editing (BR-125), atomic GraphQL CAS, single authoritative publication, and full SE-07 receipt/ledger verification proven. |
 | 6 | **Recovery Readiness** | **READY (Scoped)** | Native comment write retry (#10), branch write fallback (#12), write replay suppression (`47636582292`), and fresh-process cross-chat recovery (`3.36s`) proven; staged trigger suppression used rather than natural GitHub outage. |
 | 7 | **Adaptive Learning Readiness** | **READY (Scoped)** | Deterministic SRS (all 147 BRs traced, DEF-01/02 fixed), adaptive workload (`workload.py`), persisted BR-104 unmet goal, and persisted BR-105 default workload verified; live conversational coaching quality depends on ChatGPT Web model. |
 | 8 | **Analytics Readiness** | **READY (Pilot)** | Populated hosted `report` (`skill_progress`, score pagination, no-band-inference) + multi-week `trends()` with distinct historical snapshots verified; `_report` scans full ledger (fast for pilot; optimize before 100k rows). |
-| 9 | **Security Readiness** | **CONDITIONAL** | Private non-fork repo, sole collaborator `khanhpn308`, 0 deploy keys, Actions default `read`, strict owner/digest/CAS/key-isolation checks PASS; **requires owner visual check of Installed GitHub Apps & maintaining private visibility**. |
+| 9 | **Security Readiness** | **CONDITIONAL (Private Candidate Only)** | Existing owner/digest/CAS and private-repository checks passed on the private synthetic installation. Public owner-only-write mode is **NOT QUALIFIED** until private-only guards are replaced, public event gates are tested and effective write access is verified. |
 | 10 | **Performance Readiness** | **READY (Pilot)** | Local 30k-item design target optimized (**8.15×** rollover, **7.52×** maintenance, **273 ms** due cold); hosted reads **2.17–2.48s** worker / **17–20s** E2E; hosted writes **19–31s** E2E. Thresholds remain `PROPOSED_NOT_APPROVED`. |
-| 11 | **Personal-Use Pilot Readiness** | **READY (`CONDITIONAL_GO`)** | Meets all technical requirements for single-owner personal pilot on a fresh private repo once owner completes the 4 short pre-F12 actions below. |
+| 11 | **Personal-Use Pilot Readiness** | **READY FOR PRIVATE PILOT ONLY** | The existing `CONDITIONAL_GO` applies only to a fresh single-owner private installation. The owner-selected public deployment remains blocked pending public-mode implementation and qualification. |
 | 12 | **Broad Production Readiness** | **NOT YET (Pilot First)** | Requires live multi-turn ChatGPT Web pilot observation, owner-approved numeric SLOs, hosted target-size testing if ledger exceeds ~5k rows, and explicit resolution of Listening audio / erasure / backup policies if scope expands beyond personal pilot. |
 
 ---
@@ -63,10 +63,13 @@ Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` be
 
 ## 4. Required Owner Actions Before F12 Personal Pilot Cutover
 
-1. **Verify Installed GitHub Apps (Q03):** Open GitHub Settings → Applications → Installed GitHub Apps and confirm only your authorized GitHub Connector app will have access to the new private production repository.
-2. **Confirm Private Visibility:** Acknowledge that personal learner-state remains strictly **private** (keep public visibility limited to shared content/source repositories without personal records).
-3. **Accept Proposed Pilot Conditions & Latency Budgets:** Review `PERFORMANCE_BENCHMARK_REPORT.md` (proposed budgets: ~17–31s hosted Issue E2E) and explicit scope boundaries (Listening audio deferred, no off-provider backup, BR-085 local relevance only, BR-135 GitHub provider retention limits).
-4. **Authorize F12 & Provision Empty Private Repo:** Issue explicit **F12 GO**, create an empty private repo `khanhpn308/<PROD_REPO>`, and run the one-line `python3 -m file_learning.install` bootstrap + ChatGPT Project smoke documented in `F12_PRODUCTION_CUTOVER_PLAN.md`.
+1. **Verify Installed GitHub Apps (Q03):** Before production use, visually verify GitHub Settings → Applications → Installed GitHub Apps and grant the owner-authorized GitHub Connector access to the new public production repository as required. This is a functional integration/access check, not a confidentiality control.
+2. **Public visibility accepted:** On 2026-12-06 the owner accepted public read access to all learner-state data, Issues/comments, receipts and repository history. Public disclosure is intentional; external copies may persist.
+3. **Accept Proposed Pilot Conditions & Latency Budgets:** Review `PERFORMANCE_BENCHMARK_REPORT.md` (proposed budgets: ~17–31s hosted Issue E2E) and scope boundaries (Listening audio deferred, no off-provider backup, BR-085 local relevance only, BR-135 GitHub provider retention limits).
+4. **Complete public-mode qualification before F12:** Update the installer, worker, workflow gates and runtime request contracts; pass the dedicated public synthetic owner-only-write qualification; verify no other human has write/admin access or unauthorized write-enabled app/key.
+5. **Authorize F12 & Provision Empty Public Repo:** Only after public-mode qualification passes, issue explicit **F12 GO**, create an empty public repo `khanhpn308/<PROD_REPO>`, and run the approved bootstrap + ChatGPT Project smoke documented in `F12_PRODUCTION_CUTOVER_PLAN.md`.
+
+The existing `CONDITIONAL_GO` does not authorize public production use. The current candidate remains qualified only for the private deployment profile.
 
 ---
 
@@ -83,3 +86,26 @@ Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` be
 9. [FINAL_RELEASE_GATE_MATRIX.md](FINAL_RELEASE_GATE_MATRIX.md)
 10. [F12_PRODUCTION_CUTOVER_PLAN.md](F12_PRODUCTION_CUTOVER_PLAN.md)
 11. [FINAL_PRODUCT_QUALIFICATION.md](FINAL_PRODUCT_QUALIFICATION.md)
+
+
+---
+
+## 6. Owner Decision Amendment — Public Learner-State / Owner-Only Write (2026-12-06 ICT)
+
+The owner has selected **Public GitHub Repository + Owner-Only Write + GitHub Actions Persistence** for the future personal production installation.
+
+The owner accepts that all branches and repository content will be publicly readable, including personal progress, answers, mistakes, mastery/SRS state, checkpoints, Issues/comments, receipts and commit history. Public visibility provides no confidentiality and does not guarantee removal of external copies.
+
+The owner-only-write requirement remains mandatory:
+
+- `khanhpn308` is the only human with repository write/admin access.
+- The GitHub Actions worker is the authorized automated publisher.
+- Only owner-authored and owner-approved requests may reach the publication path.
+- Non-owner Issues, retry comments and request-branch events must be skipped or rejected before learner-state mutation.
+- Existing repository/installation binding, SHA-256 digest, session-lock, CAS, idempotency and SE-07 receipt checks remain mandatory.
+
+**Public deployment status: NOT QUALIFIED.** At the frozen runtime candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a`, `github_worker.py`, `install.py` and `installation.yml` explicitly require private visibility; `core.md` and `contracts/requests.md` also use private-installation wording. The public mode requires code/contract changes and a dedicated public synthetic qualification with synthetic data only.
+
+The existing 106/106 test result, 17 hosted Issues and private synthetic receipts remain historical evidence for the private candidate. They are not evidence that public mode works. The existing private synthetic installation, F10/F11 records, protected refs and production data remain unchanged.
+
+This amendment records the owner's visibility decision and updates the qualification boundary. It does **not** authorize F12 GO, production repository creation, production data writes, Project instruction changes or legacy service deletion.
