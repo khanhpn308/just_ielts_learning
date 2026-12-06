@@ -24,7 +24,7 @@
 | **Secret & credential redaction** | Zero tokens/keys in code, fixtures, logs, or reports | Regex scan across `file_learning/`, `agent-runtime/`, `docs/learner-state/file-based/` returned `NO_SECRETS_FOUND=TRUE`. `SaveShapeError` diagnostics emit schema paths/rules only, never raw submitted text. | `PASS` |
 | **Untrusted source & answer-key isolation** | Reject path traversal, symlinks, partial-submission key reads, unverified keys | Verified in `test_fa03.py`, `test_fa04_identity.py`, `test_q02_qualification.py`, `test_final_integration_security_invariants.py` (partial Reading submission returns `None` for key route; `QSET-AUTH-RD01` rejects objective scoring before reading key). | `PASS` |
 | **Expanded ruleset / revocation tests** | Waived per minimal Q03 scope | `rulesets=[]`, `protected=false` on branches; residual risk of absent branch protection explicitly acknowledged in `FINAL_QUALIFICATION_SCOPE.md`. | `WAIVED_BY_OWNER` |
-| **Public learner-state visibility** | Owner-approved Public visibility (2026-12-06); owner-only write remains mandatory | Existing private synthetic evidence remains valid only for the private candidate. Current worker, installer and workflow still enforce private visibility; public mode requires implementation and dedicated public synthetic requalification. | **NOT_QUALIFIED_PENDING_REQUALIFICATION** |
+| **Public template / per-learner fork model** | Owner-approved 2026-12-06 | Template must remain free of learner-state; each learner's direct public fork is their independent production store. Current candidate rejects forks and requires private visibility; public fork mode is not qualified. | **NOT_QUALIFIED_PENDING_REQUALIFICATION** |
 
 ---
 
@@ -96,3 +96,18 @@ Before public production, the public variant must prove:
 - successful hosted save, read-only report and recovery on a separate public synthetic repository containing synthetic data only.
 
 The owner decision does not waive owner authorization, data integrity, CAS, idempotency, receipt verification or applicable erasure semantics. No production repository has been created and F12 has not been executed.
+
+
+---
+
+## 5. Public Template / Per-Learner Fork Security Amendment (2026-12-06 ICT)
+
+The approved target is one public template containing runtime and static learning materials only. The template is never a learner-state store. It must have no `learning-state` branch, no `progress/**`, receipts, installation ID, user-specific settings, learner Issues/comments or production workflow results.
+
+Each learner's direct public fork is their production repository. The worker must require `fork=true`, `private=false`, exact `parent.id` of the canonical template, current fork repository ID, and the fork owner's login/numeric ID. The worker must reject the template itself, unrelated forks, forks of another learner's fork, cross-fork requests and non-owner events before any state mutation.
+
+First-use initialization creates a unique installation ID, `learning-content` and an empty `learning-state` branch inside the learner's fork only. The template SHA and all template refs must remain unchanged throughout initialization, learning saves, retries, maintenance and sync.
+
+Existing Q03 evidence in this report was gathered on a private synthetic independent repository. It does not prove public fork operation. The current frozen worker requires `private=true` and `fork=false`; the installer assumes an empty independent repository; the workflow hardcodes a repository ID and a pre-created installation variable. A dedicated public synthetic template/fork pair must qualify all new behavior before production template publication.
+
+GitHub Actions does not run in new forks by default; the fork owner must enable Actions once. Public forks remain publicly readable, including learner progress and Issues/comments. Owner-only write is not confidentiality. The template must never accept or execute a privileged write originating from a learner fork.
