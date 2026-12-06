@@ -28,24 +28,9 @@
 
 ---
 
-## Public Owner-Only Write Amendment (2026-12-06 ICT)
+## Historical Amendment — Single Public Learner-State Repository (Superseded 2026-12-06 ICT)
 
-The owner has accepted a **Public** learner-state repository and requires that only the owner can authorize progress changes. This supersedes the prior unresolved public-visibility preference for the future production target, but it does not change the scope or results of the existing private synthetic qualification.
-
-The private candidate's Q03 evidence remains valid only for that private installation. Public mode is **NOT QUALIFIED** because the frozen candidate still requires `private=true` in the worker, installer and workflow. A separate public synthetic repository with synthetic-only data must pass the owner-only write acceptance suite before F12.
-
-Required public-mode acceptance:
-- public non-fork repository, correct owner and installation binding;
-- only owner human write/admin access and no unauthorized write-enabled app/key;
-- workflow job gates for owner-authored Issues, owner retry comments and owner-created request branches;
-- worker-level owner login/ID and author-association validation;
-- non-owner events rejected before any learner-state mutation;
-- no privileged pull-request or fork execution path;
-- successful owner-approved save, CAS, single publication, SE-07 receipt and recovery;
-- unchanged learner-state SHA after every unauthorized attempt.
-
-**Q06 remains blocked pending public-variant qualification.** The owner’s acceptance of public visibility is not F12 GO. No production repository creation, production data write or Project instruction switch has occurred.
-
+The immediately preceding proposal placed personal learner-state in one independent public repository. It is superseded by the final template/fork architecture below: one public template contains no learner-state, and each learner's direct fork is their own production store. The Q03/Q06 gate statuses in the current matrix apply to the final template/fork architecture.
 
 ---
 
