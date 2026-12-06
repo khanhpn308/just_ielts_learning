@@ -134,9 +134,9 @@ def assess_lexical(prior, event):
         else:
             state.update(verification=None, unresolved_lapse=False)
             if advance and not was_unscheduled:
-                if (state["stage"] == len(rules["ordinary"]) - 1 and not state["phase"]
-                        and outcome == "productive" and day >= old_due
-                        and day not in state["streak"]):
+                if (old_level == 3 and state["stage"] == len(rules["ordinary"]) - 1
+                        and not state["phase"] and outcome == "productive"
+                        and day >= old_due and day not in state["streak"]):
                     state["streak"].append(day)
                 extend(state, day, enter=len(state["streak"]) >= rules["entry_checks"])
     state["cycle"] = cycle_for(state, day, event_id)
@@ -209,6 +209,8 @@ def assess_error(prior, event):
     state = deepcopy(prior)
     day, event_id = event["local_date"], event["observation_id"]
     outcome = event["payload"]["outcome"]
+    if outcome not in ("guided_repair", "assisted", "independent_correct", "failed"):
+        raise ValueError("INVALID_ERROR_OUTCOME")
     if outcome == "guided_repair":
         if state["status"] in ("detected", "reopened"):
             state["status"] = "corrected"

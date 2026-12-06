@@ -121,6 +121,7 @@ def authorize(request, installation_id):
                    else "installation_id as_of period start end skill topic knowledge_kind commit"),
         "sync": "installation_id upstream_commit content_head",
         "sync_preview": "installation_id",
+        "set_workload_default": "installation_id base_revision default_session_minutes",
     }
     require(isinstance(operation, str) and operation in options, "UNSUPPORTED_OPERATION")
     fields(payload, options[operation])
@@ -146,6 +147,11 @@ def authorize(request, installation_id):
         require(payload["score_cursor"] is None or payload["commit"] is not None, "SCORE_CURSOR_REQUIRES_COMMIT")
     if operation == "errors":
         require(payload["group_id"] is None or uuid_string(payload["group_id"]), "INVALID_ERROR_GROUP")
+    if operation == "set_workload_default":
+        require(type(payload["base_revision"]) is int and payload["base_revision"] >= 0,
+                "INVALID_WORKLOAD_REQUEST")
+        mins = payload["default_session_minutes"]
+        require(mins is None or (type(mins) is int and 1 <= mins <= 480), "INVALID_WORKLOAD_DEFAULT")
     return operation, payload
 
 
@@ -199,6 +205,19 @@ def _replay(rows, installation_id):
     clean = [{key: value for key, value in row.items() if key != "sequence"} for row in rows]
     states, _, _ = replay(clean, installation_id, observe=lambda row, old, new: facts.append(fact(row, old, new)))
     return states, facts
+
+
+def _set_workload_default(store, head, manifest, profile, payload):
+    require(payload["base_revision"] == manifest["revision"], "STALE_REVISION")
+    updated = {**profile, "default_session_minutes": payload["default_session_minutes"]}
+    require(STATE_DOCUMENTS["profile"].is_valid(updated), "INVALID_PROFILE")
+    manifest["revision"] += 1
+    files = {MANIFEST: canonical(manifest), PROFILE: canonical(updated)}
+    published = store.publish(head, files, "Update IELTS default session workload")
+    require(record(store, published, PROFILE) == updated
+            and record(store, published, MANIFEST) == manifest, "PUBLICATION_UNCERTAIN")
+    return {"status": "PROFILE_UPDATED", "commit": published, "revision": manifest["revision"],
+            "default_session_minutes": updated["default_session_minutes"]}
 
 
 def _start(store, head, manifest, active, payload, now):
@@ -430,6 +449,8 @@ def process(store, request, installation_id, now):
     profile = record(store, head, PROFILE)
     require(STATE_DOCUMENTS["profile"].is_valid(profile) and profile["installation_id"] == installation_id,
             "INVALID_PROFILE")
+    if operation == "set_workload_default":
+        return _set_workload_default(store, head, manifest, profile, payload)
     return _save(store, head, manifest, active, profile, payload, request, now, empty=operation == "close_empty")
 
 

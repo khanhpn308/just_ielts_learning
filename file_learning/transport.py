@@ -9,9 +9,10 @@ from file_learning.records import digest, parse_object
 RETRY = re.compile(r"[a-f0-9]{64}")
 BOT_ID = 41898282
 BRANCH_REQUEST = re.compile(r"refs/heads/ielts-request/([1-9][0-9]{0,9})/([a-f0-9]{64})/([1-9][0-9]{0,5})")
-RECOVERABLE = frozenset({"start", "save", "close_empty", "errors", "due", "report", "sync_preview"})
+RECOVERABLE = frozenset({"start", "save", "close_empty", "errors", "due", "report", "sync_preview",
+                         "set_workload_default"})
 SUCCESS = frozenset({"SAVED", "CLOSED_EMPTY", "LOCKED", "RESUME_ACTIVE",
-                     "READ_ONLY", "UP_TO_DATE", "PREVIEW", "SYNCED"})
+                     "READ_ONLY", "UP_TO_DATE", "PREVIEW", "SYNCED", "PROFILE_UPDATED"})
 
 
 def is_worker(comment):

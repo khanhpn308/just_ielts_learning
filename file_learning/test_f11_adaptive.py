@@ -125,10 +125,10 @@ class AdaptiveTests(unittest.TestCase):
         error = record_error(None, event(day="2026-12-03", **args))
         corrected = assess_error(error, event("guided_repair", "2026-12-03"))
         self.assertEqual(corrected["status"], "corrected")
-        practice = assess_error(corrected, event("independent_repair", "2026-12-04"))
-        same = assess_error(practice, event("independent_repair", "2026-12-04", identifier="same"))
+        practice = assess_error(corrected, event("independent_correct", "2026-12-04"))
+        same = assess_error(practice, event("independent_correct", "2026-12-04", identifier="same"))
         self.assertEqual(same["status"], "practising")
-        resolved = assess_error(same, event("independent_repair", "2026-12-05", identifier="second"))
+        resolved = assess_error(same, event("independent_correct", "2026-12-05", identifier="second"))
         self.assertEqual(resolved["status"], "resolved")
         reopened = record_error(resolved, event(day="2026-12-06", identifier="repeat", **args))
         self.assertEqual((reopened["knowledge_id"], reopened["status"], reopened["occurrence_count"],

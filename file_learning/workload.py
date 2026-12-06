@@ -156,15 +156,38 @@ def retest(history, *, context_id, forms=("meaning_recall","form_recall","produc
     return {"form":form,"context_id":context_id,"contrast":True,"diagnose":True,"assessment":None}
 
 
-def session_workload(default_minutes, *, requested_minutes=None, change_default=False):
+def persisted_default_minutes(profile):
+    """Read optional persisted default session minutes from pinned profile.json."""
+    value = (profile or {}).get("default_session_minutes")
+    if value is None:
+        return None
+    if type(value) is not int or not 1 <= value <= 480:
+        raise ValueError("INVALID_WORKLOAD_DEFAULT")
+    return value
+
+
+def session_workload(default_minutes, *, requested_minutes=None, change_default=False,
+                     installation_id=None, base_revision=None):
     default = minutes(default_minutes)
     requested = minutes(requested_minutes)
     if default == 0 or requested == 0 or (change_default and requested is None):
         raise ValueError("INVALID_WORKLOAD_CHANGE")
-    return {"session_minutes":requested if requested is not None else default,
-            "default_minutes":default,
-            "proposed_default_minutes":requested if change_default else None,
-            "persisted":False}
+    authorized_request = None
+    if change_default and installation_id is not None and base_revision is not None:
+        if type(requested) is not int or not 1 <= requested <= 480:
+            raise ValueError("INVALID_WORKLOAD_DEFAULT")
+        if type(base_revision) is not int or base_revision < 0:
+            raise ValueError("INVALID_WORKLOAD_REQUEST")
+        from file_learning.records import digest
+        payload = {"installation_id": installation_id, "base_revision": base_revision,
+                   "default_session_minutes": requested}
+        authorized_request = {"operation": "set_workload_default", "payload": payload,
+                              "approved_digest": digest(payload)}
+    return {"session_minutes": requested if requested is not None else default,
+            "default_minutes": default,
+            "proposed_default_minutes": requested if change_default else None,
+            "authorized_request": authorized_request,
+            "persisted": False}
 
 
 def unmet_goal(planned, completed):

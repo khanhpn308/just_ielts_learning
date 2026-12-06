@@ -114,6 +114,7 @@ class MutationStore:
         self.sha = "a" * 40
         self.last_write = {}
         self.receipts = {}
+        self.parents = {}
         self.snapshots = {self.sha: files}
 
     def head(self):
@@ -140,12 +141,19 @@ class MutationStore:
             "added_or_replaced_bytes": sum(map(len, additions.values())),
         }
         self.files = {path: body for path, body in old.items() if path not in remove} | additions
+        self.parents[self.sha] = expected
         self.snapshots[self.sha] = self.files
         self.receipts.update({path: self.sha for path in files if path.startswith("progress/receipts/")})
         return self.sha
 
     def receipt_commit(self, head, path):
         return self.receipts[path]
+
+    def publication_parent(self, commit):
+        return self.parents[commit]
+
+    def read_assessment_source(self, source):
+        raise ValueError("UNVERIFIED_SCORE_EVIDENCE")
 
     def verify_source(self, source):
         if source["repository"] != "example/ielts-synthetic":
