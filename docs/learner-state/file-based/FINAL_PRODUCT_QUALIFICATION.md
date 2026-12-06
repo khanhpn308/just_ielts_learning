@@ -1,7 +1,7 @@
 # FINAL_PRODUCT_QUALIFICATION — JUST IELTS (File-Based Persistence)
 
 - **Generated:** 2026-12-06T17:25+07:00
-- **Final Verdict:** **`CONDITIONAL_GO` — Personal Pilot Ready only for the qualified single-owner private deployment; the newly selected Public Owner-Only Write deployment is NOT QUALIFIED pending implementation and requalification**
+- **Final Verdict:** **`CONDITIONAL_GO` — Historical private personal pilot only; the final Public Template + Per-Learner Fork architecture is NOT QUALIFIED pending implementation and public synthetic acceptance**
 - **Development Repository:** `khanhpn308/just_ielts_learning`
 - **Branch:** `feat/file-based-persistence`
 - **Frozen Runtime Candidate Commit:** `89307c8dfef88e3dce23ae503a6a754212ca3a6a` (CI run [`47637601619`](https://github.com/khanhpn308/just_ielts_learning/actions/runs/47637601619) `SUCCESS`)
@@ -22,7 +22,7 @@ All release-critical engineering defects (`DEF-01` BR-038 Mastered-entry L3 guar
 
 Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` because:
 1. Owner must visually verify **Installed GitHub Apps** on the target repository (`user/installations` is HTTP 403 via OAuth CLI).
-2. The owner has now accepted Public learner-state visibility with owner-only write. The frozen candidate still requires private visibility in its installer, worker, workflow and request contracts; the public deployment model therefore requires implementation changes and a dedicated public synthetic requalification before F12.
+2. The owner has selected one public template with no learner progress; each learner's direct public fork becomes their isolated production store. The frozen candidate requires private independent repositories and rejects forks; fork-aware implementation and a dedicated public synthetic template/fork qualification are required before F12.
 3. Live multi-turn ChatGPT Web conversational write/adaptive sessions (beyond the previously qualified read-only smoke) must be observed during initial personal pilot usage.
 4. Proposed latency budgets require owner sign-off, and target-size (30k items / 100k rows) performance was measured locally rather than on a live 30k-item hosted repository (`_report` full-ledger scan is fast for personal pilot volumes, monitor as history grows).
 5. Explicitly scoped/waived boundaries remain active: Listening audio (`DEFERRED_OUT_OF_SCOPE`), independent off-provider backup (`WAIVED_BY_OWNER`), native schedule-event delivery blocker (`WAIVED_BY_OWNER`, though 6 real native schedule runs have now been observed with GitHub cron jitter), BR-085 empirical real-IELTS frequency corpus unavailable (`PASS_SCOPED`), and BR-135 physical GitHub history/Issue purge unavailable (`PARTIAL`).
@@ -41,9 +41,9 @@ Unconditional `GO` is **intentionally withheld** in favor of `CONDITIONAL_GO` be
 | 6 | **Recovery Readiness** | **READY (Scoped)** | Native comment write retry (#10), branch write fallback (#12), write replay suppression (`47636582292`), and fresh-process cross-chat recovery (`3.36s`) proven; staged trigger suppression used rather than natural GitHub outage. |
 | 7 | **Adaptive Learning Readiness** | **READY (Scoped)** | Deterministic SRS (all 147 BRs traced, DEF-01/02 fixed), adaptive workload (`workload.py`), persisted BR-104 unmet goal, and persisted BR-105 default workload verified; live conversational coaching quality depends on ChatGPT Web model. |
 | 8 | **Analytics Readiness** | **READY (Pilot)** | Populated hosted `report` (`skill_progress`, score pagination, no-band-inference) + multi-week `trends()` with distinct historical snapshots verified; `_report` scans full ledger (fast for pilot; optimize before 100k rows). |
-| 9 | **Security Readiness** | **CONDITIONAL (Private Candidate Only)** | Existing owner/digest/CAS and private-repository checks passed on the private synthetic installation. Public owner-only-write mode is **NOT QUALIFIED** until private-only guards are replaced, public event gates are tested and effective write access is verified. |
+| 9 | **Security Readiness** | **CONDITIONAL (Private Candidate Only)** | Existing owner/digest/CAS checks passed on the private synthetic installation. Public template/fork mode is **NOT QUALIFIED** until the template is proven progress-free and direct forks pass owner-only-write, parent binding and cross-fork isolation tests. |
 | 10 | **Performance Readiness** | **READY (Pilot)** | Local 30k-item design target optimized (**8.15×** rollover, **7.52×** maintenance, **273 ms** due cold); hosted reads **2.17–2.48s** worker / **17–20s** E2E; hosted writes **19–31s** E2E. Thresholds remain `PROPOSED_NOT_APPROVED`. |
-| 11 | **Personal-Use Pilot Readiness** | **READY FOR PRIVATE PILOT ONLY** | The existing `CONDITIONAL_GO` applies only to a fresh single-owner private installation. The owner-selected public deployment remains blocked pending public-mode implementation and qualification. |
+| 11 | **Personal-Use Pilot Readiness** | **READY FOR HISTORICAL PRIVATE PILOT ONLY** | The existing `CONDITIONAL_GO` applies only to a fresh single-owner private installation. The selected template/fork onboarding is not ready until public fork qualification passes. |
 | 12 | **Broad Production Readiness** | **NOT YET (Pilot First)** | Requires live multi-turn ChatGPT Web pilot observation, owner-approved numeric SLOs, hosted target-size testing if ledger exceeds ~5k rows, and explicit resolution of Listening audio / erasure / backup policies if scope expands beyond personal pilot. |
 
 ---
@@ -85,7 +85,8 @@ The existing `CONDITIONAL_GO` does not authorize public production use. The curr
 8. [FINAL_BR_TRACEABILITY_ADDENDUM.md](FINAL_BR_TRACEABILITY_ADDENDUM.md)
 9. [FINAL_RELEASE_GATE_MATRIX.md](FINAL_RELEASE_GATE_MATRIX.md)
 10. [F12_PRODUCTION_CUTOVER_PLAN.md](F12_PRODUCTION_CUTOVER_PLAN.md)
-11. [FINAL_PRODUCT_QUALIFICATION.md](FINAL_PRODUCT_QUALIFICATION.md)
+11. [PUBLIC_TEMPLATE_FORK_CONTRACT.md](PUBLIC_TEMPLATE_FORK_CONTRACT.md)
+12. [FINAL_PRODUCT_QUALIFICATION.md](FINAL_PRODUCT_QUALIFICATION.md)
 
 
 ---
@@ -109,3 +110,20 @@ The owner-only-write requirement remains mandatory:
 The existing 106/106 test result, 17 hosted Issues and private synthetic receipts remain historical evidence for the private candidate. They are not evidence that public mode works. The existing private synthetic installation, F10/F11 records, protected refs and production data remain unchanged.
 
 This amendment records the owner's visibility decision and updates the qualification boundary. It does **not** authorize F12 GO, production repository creation, production data writes, Project instruction changes or legacy service deletion.
+
+
+---
+
+## 6. Final Architecture Amendment — Public Template + Per-Learner Forks (2026-12-06 ICT)
+
+The owner requires exactly one canonical public template repository for new users. It contains the production tutor/runtime, GitHub Actions workflow, static learning content, tests and onboarding instructions. It must never contain learner progress, personal records, installation IDs, save receipts, learner Issues/comments, or a `learning-state` branch.
+
+Each learner forks the template. Their direct public fork is their own production installation and canonical learner-state store. The fork owner is the only authorized human requester/writer; GitHub Actions is the sole automated publisher. The worker verifies `fork=true`, `private=false`, exact parent template ID, current repository ID and owner login/numeric ID before accepting requests.
+
+On the first tracked learning request, the worker generates a unique installation ID and initializes `learning-content` and an empty `learning-state` branch inside that learner's fork only. No progress is ever written back to the template or another fork. Read-only requests do not initialize or mutate state.
+
+GitHub Actions is disabled by default in new forks, so the learner must enable it once. Public forks remain public; all progress, answers, mistakes, Issues/comments, receipts and history are publicly readable. Owner-only write is not confidentiality.
+
+The frozen candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` currently requires private independent repositories, rejects forks, hardcodes repository identity in workflow configuration and reads a pre-created installation variable. It is not qualified for this model. A dedicated public synthetic template/fork pair must pass template cleanliness, no-write-to-template, first-use initialization, owner-only write, cross-fork isolation, receipt/recovery and sync isolation tests.
+
+The proposed template `khanhpn308/just-ielts-template` has not been created. This amendment does not authorize F12, create a learner fork or initialize real learner-state. Existing private synthetic evidence and F10/F11 remain unchanged.
