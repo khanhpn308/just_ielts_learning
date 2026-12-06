@@ -69,18 +69,20 @@ Tested on an isolated offline copy of actual hosted state `3f7b9556d2e03ea8e7226
   - `ielts-file-integration-synthetic` `main`: `595ac9b8bf14213b9f9ea557e78f9756e2f0cd97`
   - `ielts-file-integration-synthetic` F10 pin: `947c9a56c639c5da48e16307fb453afd9c23132e` (verified ancestor of `9320cd0c157e2c0a3eaea0317ebdd70d4627e65a`)
   - `ielts-file-integration-synthetic` F11 pin: `781fa2527763c67fa575ba1a13dee0c6fc34a6ff`
-- **Owner Action Required Before Production Cutover (Q03):**
-  1. Visually inspect **GitHub Settings → Applications → Installed GitHub Apps** and verify the owner-authorized GitHub Connector has the required access to the selected public production repository (cannot be fully enumerated via the current OAuth `gh` token because the GitHub REST API returned HTTP 403).
-  2. Verify only `khanhpn308` has human write/admin access; no other collaborators, pending invitations or write-enabled deploy keys exist.
-  3. Complete public-mode worker, installer, workflow and contract changes, then pass dedicated public synthetic owner-only-write tests before F12.
-  4. Confirm that public visibility is intentional and that all learner-state, Issues/comments, receipts and commit history are publicly readable.
+- **Owner Action Required Before Template/Fork Release (Q03):**
+  1. Inspect **GitHub Settings → Applications → Installed GitHub Apps** and grant the authorized GitHub Connector access to each learner fork that will be used (the current OAuth `gh` token cannot enumerate all installations because GitHub returned HTTP 403).
+  2. Keep each learner fork owner-only for human write/admin access; verify no extra collaborators, pending invitations or write-enabled deploy keys.
+  3. Pass the public synthetic template/fork acceptance before publishing the template.
+  4. Confirm that public progress, answers, Issues/comments, receipts and commit history are intentionally readable in each fork.
 
 
 ---
 
-## 4. Public Owner-Only Write — Scope Amendment (2026-12-06 ICT)
+## 4. Historical Amendment — Single Public Learner-State Repository (Superseded 2026-12-06 ICT)
 
-The owner has approved public visibility for the future personal production learner-state repository and accepts public disclosure of all repository content and history. The required security objective is integrity of learner progress, not confidentiality.
+This section records the immediately preceding architecture proposal. It is superseded by §5, which defines one progress-free public template and a separate production fork for each learner.
+
+The owner had approved public visibility for a single personal production learner-state repository and accepted public disclosure of its content and history. That single-repository target is no longer the selected architecture.
 
 The existing Q03 evidence in this report was collected against the **private** synthetic installation. It proves the private candidate's owner, collaborator, deploy-key, worker identity, digest, CAS and receipt controls only. It does not qualify public operation.
 
