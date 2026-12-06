@@ -31,3 +31,18 @@ This decision supersedes the 2026-12-03 private-only visibility requirement and 
 The frozen candidate `89307c8dfef88e3dce23ae503a6a754212ca3a6a` remains private-only: `file_learning/github_worker.py`, `file_learning/install.py`, `file_learning/installation.yml`, `agent-runtime/core.md` and `agent-runtime/contracts/requests.md` contain private-installation assumptions. Public production is not qualified until those paths are updated and a dedicated public synthetic installation passes owner-only-write, workflow-gate, hosted save, receipt and recovery acceptance using synthetic data only.
 
 This is an owner scope decision and authorization to update the plan. It is **not** explicit F12 GO authorization. No production repository creation, production data write, Project instruction switch, F10/F11 modification, or legacy service deletion/suspension/migration is authorized.
+
+
+## Final owner decision — one clean public template and per-learner production forks (2026-12-06 ICT)
+
+The owner specifies one canonical public production template repository for new users to fork. The template distributes runtime, workflow and static learning content only. **No learner progress, observations, receipts, checkpoints, SRS state, profile, active session, installation ID, learner Issues/comments or per-user Actions settings may ever be written to the template.** The template must not contain a `learning-state` or `learning-content` branch.
+
+Each learner's direct public fork is that learner's independent production installation and canonical progress store. The fork receives its own repository ID and fresh installation UUID. On the first tracked learning request, an owner-authenticated worker initializes `learning-content` and an empty `learning-state` branch inside that fork only. All later learning writes remain inside the same fork. No progress is synchronized, pushed, merged or submitted back to the template or another learner's fork.
+
+The worker must accept only a public direct fork of the exact canonical template, bind the current fork's repository ID and owner login/numeric ID, and reject non-owner requests before state mutation. GitHub Actions is disabled by default in new forks; each fork owner must enable it once. The user-facing setup is therefore Fork → Enable Actions once → connect GitHub to ChatGPT → start learning. The first-use branch/bootstrap work is automatic; no local CLI, manual UUID or manual branch creation is required.
+
+Public forks remain public. All learner progress, answers, mistakes, SRS/mastery state, Issues/comments, receipts and commit history in each fork are publicly readable. Owner-only write protects integrity, not confidentiality. This public disclosure is accepted for the fork-only default. A private create-from-template installation would be a separate product path and is not part of this decision.
+
+This decision supersedes the prior 2026-12-06 decision to place personal learner-state directly in one public independent repository. The canonical template is not a production learner instance; each fork is. The proposed `khanhpn308/just-ielts-template` has not been created. The existing development repository, private synthetic qualification installation, F10/F11 records and protected refs remain unchanged.
+
+Required before F12: fork-aware worker and workflow; automatic in-fork bootstrap; template-upstream sync; updated runtime/router/request/Project contracts; a clean template audit; and full public synthetic template/fork acceptance proving template immutability, cross-fork isolation, owner-only write, receipt integrity and recovery. No production template or learner fork creation, real learner-state initialization, or F12 cutover is authorized by this scope update.
