@@ -31,7 +31,7 @@ The proposed template name is a planning value, not an existing repository. The 
 
 ### 1.2 Canonical template — no progress by design
 
-The template has one required default branch, `main`, containing:
+At release, the template exposes exactly one branch, `main`, containing:
 
 - `agent-runtime/` and `file_learning/`;
 - static learning materials (`knowledge/`, `curriculum/`, `principles/`, approved indexes);
@@ -39,7 +39,7 @@ The template has one required default branch, `main`, containing:
 - onboarding and Project instructions;
 - synthetic-only deterministic test fixtures.
 
-The template must not contain:
+The template must not contain, on any branch, tag, ref, Issue, pull request, Action artifact or log:
 
 - a `learning-state` branch or a `learning-content` branch;
 - any `progress/**` paths, observations, receipts, checkpoints, SRS/review records, personal errors, profile or active-session state;
