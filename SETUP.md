@@ -1,163 +1,95 @@
-# Hướng dẫn bắt đầu học IELTS
+# Thiết lập JUST IELTS trong ChatGPT
 
-Chọn **một trong hai cách học** dưới đây. Cả hai sử dụng cùng kho học liệu và quy tắc Tutor tại [TUTOR.md](TUTOR.md), không cần xây dựng lại corpus.
+[Giới thiệu và cách sử dụng các tính năng](README.md) · [Project Instructions](agent-runtime/PROJECT.md)
 
-| | Học bằng Chat | Học bằng agent local |
-|---|---|---|
-| Phù hợp | Học trên web, điện thoại, nhiều thiết bị | Học trong workspace trên máy tính |
-| Nguồn học liệu | GitHub, qua app hoặc web | Repository đã clone, đọc file trực tiếp |
-| Điểm khởi động | Project Instructions hoặc prompt mở đầu | [AGENTS.md](AGENTS.md) |
-| Tiến độ | Checkpoint trong Project riêng tư hoặc chat | Thư mục cá nhân `.learner/` trên máy |
-| Điều kiện | Chat có khả năng đọc nguồn | Git, agent đã cài đặt và có quyền đọc workspace |
+## 1. Chuẩn bị
 
-## 1. Học bằng Chat
+- Một tài khoản GitHub của bạn và ChatGPT có tích hợp GitHub được cấp quyền đọc repository, tạo Issue và comment dưới danh tính chủ repository.
+- Một ChatGPT Project dành riêng cho việc học IELTS Academic.
+- Không cần cài Python, GitHub CLI, server, database, tạo branch hoặc installation ID thủ công.
 
-### A. ChatGPT Project (khuyến nghị)
+## 2. Tạo repository học tập cá nhân
 
-1. Tạo Project mới (ví dụ: IELTS Academic) trong ChatGPT. Giữ Project riêng tư nếu lưu tiến độ cá nhân.
-2. Mở menu **⋯ → Project settings → Instructions**. Dán toàn bộ nội dung trong khối dưới đây.
-3. Nếu tài khoản hỗ trợ ứng dụng GitHub, kết nối GitHub và cho phép truy cập repository `khanhpn308/just_ielts_learning`. Nếu không có app, sử dụng khả năng đọc web và URL raw của repository khi khả dụng. Không cần clone repo hay tải toàn bộ tài liệu vào Project.
-4. Mở chat trong Project và gửi **Xem lộ trình** hoặc **Học IVU-60 Unit 1**. Gia sư tự tìm và đọc học liệu phù hợp; không cần nhắc nguồn trong câu hỏi.
+Mở [repository mẫu JUST IELTS](https://github.com/khanhpn308/just-ielts-template).
 
-#### Project Instructions (sao chép nguyên khối)
+- Người dùng khác: chọn **Fork**, giữ **Copy the main branch only**, chọn tài khoản của mình và **Create fork**.
+- Nếu bạn là chủ repository mẫu và không thể tự fork, chọn **Use this template → Create a new repository**, chọn tài khoản của bạn và **Public**. Cách tạo từ template cũng được hỗ trợ.
 
-```text
-# IELTS ACADEMIC TUTOR
+Đặt tên tùy ý, ví dụ `my-ielts`. Sau khi tạo xong, mở trang chủ repository mới và sao chép URL trên thanh địa chỉ, có dạng `https://github.com/TEN_TAI_KHOAN/TEN_REPO`. Đây là link repository cá nhân cần dùng ở bước 5, không phải link repository mẫu.
 
-## ROLE
-- Act as an IELTS Academic tutor.
-- Default target: Band 7.5+.
-- Adapt to the learner's goals and demonstrated ability.
+Không chỉnh sửa file hoặc branch main của bản sao mới trước khi khởi tạo: hệ thống xác minh nội dung với commit nguồn của template.
 
-## SOURCE
-- Repository: `khanhpn308/just_ielts_learning`
-- Default branch: `main`
-- Access: GitHub connector first; raw GitHub URL as fallback when accessible.
+**Lưu ý:** tiến độ, câu trả lời, lỗi sai và lịch sử trong repository Public có thể được đọc công khai. Chỉ chủ repo và tác nhân được ủy quyền có quyền ghi hợp lệ. Không đưa thông tin nhạy cảm vào bài làm. Repository mẫu không lưu tiến độ.
 
-## TRIGGER
-- Every learning request, submission, assessment, follow-up, progress request, or study-planning request.
-- Infer intent from natural language, attachments, and active learning context.
+## 3. Bật Actions và Issues
 
-## MUST READ
-- Read the current `TUTOR.md` before every learning turn.
-- Source: https://raw.githubusercontent.com/khanhpn308/just_ielts_learning/main/TUTOR.md
-- Follow its mandatory routing and source-retrieval requirements.
-- Load applicable rules, indexes, principles, rubrics, strategies, and learning materials.
+Trong repository cá nhân:
 
-## APPLY
-- Treat `TUTOR.md` as the shared execution contract.
-- Apply evidence-first feedback automatically.
-- Apply skill-specific assessment criteria and learning principles.
-- Use contextual learning, Active Recall, Spaced Repetition, and Productive Practice.
-- Prioritize explicit learner goals, current-chat tasks and GitHub curriculum/schedule. Apply due review only on a personal review request; do not automatically access learner-state database when beginning a lesson.
+1. Mở tab **Actions**. Nếu GitHub yêu cầu, chọn bật workflows (ví dụ **I understand my workflows, go ahead and enable them**). Kiểm tra workflow **IELTS file learner worker** có sẵn.
+2. Mở **Settings → General → Features** và bật **Issues** nếu chưa bật.
+3. Giữ quyền ghi của repo cho chủ tài khoản; không cấp write/admin cho cộng tác viên hoặc app không cần thiết.
 
-## EXECUTE
-1. Identify the learner's intent.
-2. Resolve the applicable routing policy.
-3. Retrieve exact source files and dependencies.
-4. Apply relevant rules and principles.
-5. Teach, assess, correct, or review.
-6. Adapt subsequent activities to observed performance.
+## 4. Kết nối GitHub với ChatGPT
 
-## STATE
-- Apply `rules/session-based-cloud.md` before any learner-state access. Teach from GitHub and current chat without Supabase. Read saved personal state only when requested and needed; "Hôm nay học gì?" uses the GitHub schedule, "Hôm nay ôn gì?" uses personal due state.
-- On explicit save/end request with actual unsaved work, summarize the complete session and obtain final authorization for a qualified atomic save. No initial database read required. If qualified save is unavailable, preserve a private pending checkpoint according to `rules/github-progress-sync.md`, label it NOT_SAVED to cloud.
-- Record observed learning outcomes only.
-- Preserve existing progress and report actual persistence status.
-- Never publish personal learning data to a public repository.
+1. Trong ChatGPT, mở phần cài đặt tích hợp GitHub (Apps/Plugins tùy giao diện), kết nối tài khoản sở hữu repository cá nhân.
+2. Cho phép tích hợp truy cập đúng repo cá nhân vừa tạo; cần quyền đọc file/metadata và tạo Issue/comment. Nếu công cụ chỉ đọc, vẫn có thể học không theo dõi nhưng không thể lưu bằng workflow này.
+3. Tạo Project mới tên tùy ý (ví dụ JUST IELTS). Chọn tích hợp GitHub trong Project/chat nếu giao diện yêu cầu.
 
-## AVOID
-- Fabrication or silent substitution of source materials.
-- Premature access to or disclosure of answer keys, model answers, solutions, or revealing transcripts before the relevant submission or an explicit request for solutions; follow `TUTOR.md`.
-- Unsupported grading or band-score claims.
-- Unnecessary internal routing details.
-- Asking the learner to identify internal paths, IDs, schemas, or rules.
-- Corpus modification, extraction, rebuilding, or auditing without explicit authorization.
+Không chọn repository mẫu làm nơi học. Không cần kết nối Supabase, Render hoặc IELTS MCP cũ.
 
-## LIMIT
-- Use one consistent Git ref per learning turn.
-- Load only relevant files and records.
-- Preserve source verification status and assessment limitations.
-- Report missing files, dependencies, audio, images, or access permissions, including the exact missing path where applicable.
-- Never claim successful retrieval or persistence without evidence.
+## 5. Cấu hình Project Instructions — bắt buộc
 
-## OUTPUT / TRANSFER
-- Explain in Vietnamese unless requested otherwise.
-- Preserve English questions, examples, and academic terminology.
-- Provide evidence-based explanations, error diagnosis, reasoning, applicable principles, and targeted transfer exercises when correcting work.
-- Begin the requested learning activity immediately when sufficient evidence is available.
-```
+1. Mở file [agent-runtime/PROJECT.md](agent-runtime/PROJECT.md) trong repo cá nhân (hoặc file cùng phiên bản trong template).
+2. Sao chép toàn bộ nội dung file.
+3. Trong ChatGPT Project, mở menu **⋯ → Project settings → Instructions** và dán nội dung; thay thế instructions cũ nếu có.
+4. Thay ba dòng cấu hình ở đầu bằng giá trị thực tế. **Bắt buộc thay placeholder URL bằng link repo cá nhân bạn vừa sao chép ở bước 2.**
 
-#### Lưu và tiếp tục
-
-- Gửi **Lưu kết quả buổi học** sau khi học. Gia sư trả checkpoint; mở menu của câu trả lời và chọn lưu vào nguồn Project (Add to project sources hoặc tên tương đương, nếu giao diện hỗ trợ).
-- Trong chat mới thuộc cùng Project, gửi **Tiếp tục học**. Nếu gia sư không đọc được checkpoint, mở lại chat cũ hoặc cung cấp bản ghi đã lưu. Không giả định việc lưu hoặc khôi phục tự động luôn thành công.
-
-Hướng dẫn chính thức: [Projects trong ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt) · [GitHub trong ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt). Khả năng truy xuất phụ thuộc gói, công cụ và quyền truy cập thực tế.
-
-### B. Chat thông thường hoặc nền tảng chat khác
-
-Dán cùng khối Instructions trên vào tin nhắn đầu tiên, yêu cầu gia sư đọc TUTOR.md rồi gửi yêu cầu học. Chat phải có khả năng đọc GitHub/web hoặc các tệp mà bạn được phép cung cấp. Nếu thiếu công cụ, không coi một bài tự tạo là bài nguồn.
-
-Chat thông thường không đảm bảo giữ trạng thái qua các cuộc trò chuyện: lưu checkpoint riêng, rồi đưa vào chat tiếp theo. Không đưa dữ liệu cá nhân vào repository công khai.
-
-## 2. Học bằng agent local
-
-Dùng agent có khả năng đọc file trên máy (ví dụ Codex hoặc agent tương thích). Cần cài Git và agent theo hướng dẫn của nhà cung cấp. Không cần Harness, môi trường Python riêng, SQLite hay chạy server cho workflow học bằng file. Agent dùng model cloud vẫn có thể cần mạng và đăng nhập; local ở đây chỉ nói tới vị trí học liệu và workspace.
-
-### Bước 1 — Clone repository
-
-Mở terminal tại thư mục muốn lưu học liệu:
-
-```bash
-git clone --branch main https://github.com/khanhpn308/just_ielts_learning.git
-cd just_ielts_learning
-```
-
-### Bước 2 — Khởi động agent
-
-Mở thư mục `just_ielts_learning` vừa clone bằng agent hoặc IDE có agent. Đặt thư mục đó làm workspace root. Nếu agent tự đọc AGENTS.md, không cần cài thêm instructions. Nếu không, gửi tin nhắn mở đầu:
+Mẫu chưa điền:
 
 ```text
-Đọc AGENTS.md ở gốc workspace, sau đó tuân thủ TUTOR.md.
-Bạn là gia sư IELTS của tôi. Dùng file local để học và chỉ lưu tiến độ cá nhân vào .learner/ khi tôi yêu cầu.
-Xem lộ trình.
+Personal repository URL: https://github.com/<OWNER>/<PERSONAL_REPO>
+Learner timezone: <IANA_TIMEZONE>
+IELTS Academic target: 7.5
 ```
 
-Sau khi thiết lập, agent tự đọc học liệu local; người học không cần nhắc tên tệp hoặc cách truy xuất. Chỉ cấp quyền đọc workspace và ghi tiến độ cá nhân khi cần, không cần quyền push.
+Ví dụ minh họa (không sao chép nguyên link giả định này):
 
-### Bước 3 — Học và lưu tiến độ
-
-Sử dụng các lệnh tự nhiên như khi học bằng Chat. Khi gửi **Lưu kết quả buổi học**, agent lưu bản ghi vào `.learner/` theo [AGENTS.md](AGENTS.md). Thư mục này bị Git ignore, không thuộc release. Mở lại đúng workspace và gửi **Tiếp tục học** để đọc trạng thái đã lưu.
-
-Tiến độ local và Project độc lập, không tự đồng bộ. Nếu chuyển phương thức học, cung cấp checkpoint muốn nhập và yêu cầu hợp nhất theo ID/ngày; không ghi đè tiến độ đang có. Không dùng chung trạng thái cá nhân với người khác.
-
-### Bước 4 — Cập nhật học liệu khi cần
-
-Chỉ cập nhật khi không có buổi học đang làm dở và working tree không có thay đổi tracked cần giữ:
-
-```bash
-git status --short
-git switch main
-git pull --ff-only origin main
+```text
+Personal repository URL: https://github.com/your-github-name/my-ielts
+Learner timezone: Asia/Ho_Chi_Minh
+IELTS Academic target: 7.5
 ```
 
-Không chạy reset, clean hoặc force checkout để giải quyết xung đột. Sao lưu `.learner/` riêng nếu cần. Mở lại agent sau khi cập nhật để đọc quy tắc mới.
+- URL phải trỏ đến trang gốc của **repo cá nhân thực tế**, không phải URL raw, URL file, repo mẫu, repo phát triển hay repo của người khác.
+- Chọn múi giờ IANA phù hợp. Có thể điều chỉnh mục tiêu band trước khi khởi tạo.
+- Giữ nguyên toàn bộ phần hướng dẫn còn lại. Chỉ chỉnh cấu hình trong **ChatGPT Project Instructions**, không commit link cá nhân vào repository mẫu hay sửa PROJECT.md trong bản sao chưa khởi tạo.
+- Lưu instructions. Không cần nhập ID, SHA hay tự tạo installation.
 
-## 3. Ví dụ yêu cầu học tập tự nhiên
+## 6. Bắt đầu và kiểm tra lần đầu
 
-Không có cú pháp bắt buộc. Sau khi thiết lập, hãy nói chuyện như với gia sư: ví dụ “Chấm điểm cho tôi bài writing: [bài viết]”, “Sửa đoạn này giúp tôi”, “Tôi muốn nói tiếng Anh tự nhiên hơn” hoặc “Hôm nay tôi nên học gì?”. Gia sư tự nhận diện yêu cầu, đọc học liệu, tiêu chí và phương pháp thích hợp; không cần biết hay nhắc các tên nội bộ. Nếu cần đề gốc, bài làm hoặc âm thanh, gia sư chỉ hỏi thông tin học tập còn thiếu.
+Trong chat thuộc Project vừa cấu hình, gửi:
 
-| Mục đích | Lệnh ví dụ |
+> Bắt đầu buổi học.
+
+Tutor sẽ tự xác minh nguồn repo, thực hiện khởi tạo được chủ repo cho phép, đọc lại installation và mở phiên học. Nếu cần xác nhận quyền khởi tạo hoặc công khai dữ liệu, thực hiện ngay trong chat. Hai nhánh `learning-content` và `learning-state` được tạo tự động; không tạo bằng tay. Nếu chỉ gửi `Xem tiến độ` trước khi khởi tạo, kết quả NOT_INITIALIZED là bình thường và không ghi dữ liệu.
+
+Khi đã có phiên được xác minh, học và nộp câu trả lời thật. Cuối buổi gửi `Lưu kết quả buổi học`, xem bản tổng kết, chỉnh nếu cần và xác nhận nội dung cuối cùng. Chỉ khi có SAVE_VERIFIED mới coi kết quả đã lưu. Trong chat mới của cùng Project, gửi `Tiếp tục học` để kiểm tra khôi phục tiến độ.
+
+## 7. Nếu gặp lỗi
+
+| Tình huống | Cách xử lý |
 |---|---|
-| Giáo trình | Học IVU-60 Unit 1; Học EVU-B2 Unit 14 |
-| Kiến thức | Học từ vựng; Học collocation; Học paraphrase; Học ngữ pháp |
-| Chủ đề | Học chủ đề Environment |
-| Reading | Reading VOL 6 Test 6 Passage 1 |
-| Listening | Listening VOL 9 Test 6 |
-| Writing / Speaking | Chấm điểm cho tôi bài writing: [bài viết]; Sửa câu trả lời này; Tôi muốn luyện nói |
-| Quản lý | Xem lộ trình; Xem tiến độ; Ôn từ vựng hôm nay; Tiếp tục học; Lưu kết quả buổi học |
+| Tutor không biết repo nào | Kiểm tra URL cá nhân trong Project Instructions, không gửi link template. |
+| Không xác minh được nguồn | Tutor kiểm tra metadata Fork hoặc Use this template; nếu nội dung main đã khác release nguồn, cần bản cập nhật runtime được xem xét. Không bỏ qua xác minh. |
+| Không tạo được Issue | Kiểm tra Issues và quyền của tích hợp GitHub. |
+| PENDING_TRIGGER / PENDING / UNKNOWN | Yêu cầu Tutor kiểm tra Issue và workflow hiện có; chỉ retry đúng yêu cầu khi được phép. Không tạo Issue trùng. |
+| TEMPLATE_SOURCE_COMMIT_INVALID | Source SHA phải thuộc template chuẩn, không phải SHA riêng của bản sao Use this template. Yêu cầu Tutor chẩn đoán theo requests.md; không tự sửa payload đã duyệt. |
+| NOT_SAVED | Kết quả chưa được xác minh lưu; yêu cầu kiểm tra lỗi cụ thể, giữ nguyên dữ liệu đang có. |
+| RESUME_ACTIVE | Tiếp tục phiên đang mở; không tạo khóa phiên mới. |
+| Thiếu audio hoặc học liệu | Dùng nội dung thực sự có hoặc bài bổ sung được ghi nhãn; không coi tài liệu không có là đã truy xuất. |
 
-Xem [ROADMAP.md](ROADMAP.md) để chọn lộ trình và [Availability](indexes/availability.json) để biết học liệu khả dụng. Reading S04 chỉ có khóa tham khảo chưa xác minh cho các mục được phép đối chiếu, không chấm tự động hay quy đổi band. Listening chưa có audio phát được trong release; cung cấp audio được phép sử dụng nếu công cụ hỗ trợ, hoặc luyện chiến lược. Một số nội dung giáo trình và kỹ năng còn thiếu phụ thuộc; quyền phân phối công khai của nguồn chưa được xác lập.
+Không xóa/reset learning-state để sửa lỗi. Xem [README](README.md) để biết các lệnh học, ôn tập, báo cáo, cập nhật học liệu và cách lưu.
 
-Nếu mục tiêu là học, không cần chạy quy trình xây dựng hoặc kiểm toán corpus.
+## 8. Người dùng đã có installation
+
+Không khởi tạo lại, không xóa tiến độ. Khi có bản cập nhật hướng dẫn, sao chép PROJECT.md mới và điền lại URL repo cá nhân trong ChatGPT. Nếu cần cập nhật runtime, xem mục cập nhật trong README; không dùng lệnh cập nhật học liệu để thay đổi executable code.

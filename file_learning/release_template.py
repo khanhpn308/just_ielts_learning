@@ -20,6 +20,7 @@ ALLOWED_DIRS = (
 )
 
 ALLOWED_EXACT_FILES = (
+    "SETUP.md",
     "ROADMAP.md",
     "curriculum/language_functions.json",
     "curriculum/topics.json",
@@ -49,7 +50,6 @@ FORBIDDEN_PREFIXES = (
 FORBIDDEN_EXACT_PATHS = frozenset({
     "deployment-paths.txt",
     "manifest.json",
-    "SETUP.md",
     "TUTOR.md",
     "AGENTS.md",
 })
@@ -142,6 +142,7 @@ def audit_tree(root):
     # Verify required distributed artifacts exist.
     for required in (
         "README.md",
+        "SETUP.md",
         "agent-runtime/PROJECT.md",
         "agent-runtime/core.md",
         "agent-runtime/router.json",
@@ -214,7 +215,7 @@ def assemble_template(
 
     # Parameterize runtime template slug for synthetic template testing if non-default.
     if template_repository != "khanhpn308/just-ielts-template":
-        for rel in ("agent-runtime/PROJECT.md", "agent-runtime/core.md",
+        for rel in ("SETUP.md", "agent-runtime/PROJECT.md", "agent-runtime/core.md",
                     "agent-runtime/contracts/requests.md", "agent-runtime/contracts/sync.md"):
             p = target_dir / rel
             p.write_text(

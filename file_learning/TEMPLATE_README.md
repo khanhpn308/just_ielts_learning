@@ -1,202 +1,113 @@
-# JUST IELTS — Academic Tutor (GitHub File-Based Persistence)
+# JUST IELTS — Gia sư IELTS Academic trên ChatGPT
 
-## 1. What JUST IELTS Does
+JUST IELTS là hệ thống gia sư IELTS Academic cá nhân: ChatGPT giảng dạy, đánh giá câu trả lời và điều chỉnh nội dung học; GitHub lưu tiến độ, lịch ôn và checkpoint theo từng người học. Mục tiêu mặc định IELTS 7.5, có thể cấu hình khi thiết lập.
 
-JUST IELTS is an evidence-based **IELTS Academic tutor** that combines **ChatGPT** with **your own GitHub fork** as a transparent, file-based progress store. There is no external database, no server to deploy, no Python CLI to run, and no manual setup scripts.
+**Bắt đầu tại [SETUP.md — Hướng dẫn thiết lập](SETUP.md).** Không cần terminal, Python, máy chủ, database hoặc MCP backend riêng.
 
-This repository is the **canonical public production template**. It contains only the tutor runtime, persistence engine, GitHub Actions workflow, and approved static IELTS learning materials. **Never store personal progress or open learning Issues in this template repository.** Every learner—including the original maintainer—uses an independent public personal installation, either a direct fork or a repository created using Use this template.
+## 1. Kiến trúc
 
----
-
-## 2. Supported Learning Capabilities
-
-- **Vocabulary, Collocations, Paraphrases, and Grammar** by academic topic, with contextual examples, Vietnamese explanations, and active recall exercises.
-- **Reading Academic** passages and question sets with strict answer-key isolation (keys stay hidden until your matching submission).
-- **Writing Task 1 & Task 2** prompts and structured qualitative rubric feedback.
-- **Speaking Part 1, Part 2, and Part 3** prompts and structured text-based qualitative feedback.
-- **Listening** active-listening strategy and prompt/distractor drills *(audio playback and acoustic scoring are intentionally out of scope in this release)*.
-- **Adaptive SRS & Mastery Tracking** with spaced repetition, error lifecycle tracking, mixed priority review, unfinished-goal continuity, adjustable session workload, and longitudinal progress reports.
-- **Manual-Save Approval & Receipt Integrity**: every session summary is shown and editable before saving, bound to an exact SHA-256 digest, committed atomically by GitHub Actions, and verified by an immutable receipt.
-
----
-
-## 3. Architecture Overview
+Repository này là **template production**, không phải nơi lưu tiến độ. Mỗi người (kể cả tác giả) tạo repository cá nhân độc lập bằng Fork hoặc Use this template.
 
 ```text
-khanhpn308/just-ielts-template  (Public canonical template — NO learner progress ever)
-│
-├── <your-github-username>/just-ielts-template  (Your independent public fork)
-│   ├── main              ← Tutor runtime, contracts & GitHub Actions workflow
-│   ├── learning-content  ← Fork-pinned static IELTS learning materials (auto-created)
-│   └── learning-state    ← Your personal progress, SRS, errors & receipts (auto-created)
-│
-└── <another-learner>/just-ielts-template       (Another learner's independent fork)
+JUST IELTS template (main, chỉ runtime và học liệu)
+├── Repo cá nhân A
+│   ├── main             runtime và workflow
+│   ├── learning-content học liệu đã cài đặt
+│   └── learning-state   tiến độ A
+└── Repo cá nhân B
     ├── main
     ├── learning-content
-    └── learning-state
+    └── learning-state   tiến độ B
 ```
 
-- **One fork = one independent installation.** Each fork gets its own GitHub repository ID and a unique UUIDv4 `installation_id` generated automatically inside that fork.
-- **Owner-only write.** Only you (the fork owner) can submit valid learning requests or retries in your fork. GitHub Actions is the sole automated publisher and rejects non-owner Issues, non-owner comments, and cross-fork requests.
-- **No external backend.** No Supabase, Render, external database, or legacy MCP server is used.
+Hai nhánh dữ liệu được tự tạo khi bắt đầu học có theo dõi. Mỗi installation có ID riêng. GitHub Actions ghi dữ liệu theo yêu cầu được chủ repo ủy quyền; không gửi tiến độ lên template hay sang repo khác. Không cần backend tập trung.
 
----
+## 2. Tính năng học tập
 
-## 4. Getting Started (5 Steps — No Terminal Required)
+| Tính năng | Nội dung | Ví dụ yêu cầu |
+|---|---|---|
+| Vocabulary | Từ vựng theo chủ đề, nghĩa, ngữ cảnh, cách dùng, recall và đặt câu | Học từ vựng về giáo dục |
+| Collocations | Cụm từ tự nhiên, ngữ cảnh học thuật và luyện sử dụng | Học collocation về công việc |
+| Paraphrasing | Viết lại câu, bảo toàn nghĩa, đổi cấu trúc và cách diễn đạt | Học paraphrase chủ đề Education |
+| Grammar | Mẫu ngữ pháp, bài tập và sửa lỗi theo bằng chứng | Học ngữ pháp Academic Language |
+| Reading | Đọc đoạn văn và trả lời câu hỏi, đối chiếu bằng chứng trong bài | Luyện Reading |
+| Writing | Task 1/2, nhận đề, nộp bài và phản hồi theo checklist | Cho tôi đề Writing Task 2 |
+| Speaking | Part 1/2/3, luyện trả lời, sửa diễn đạt và phát triển ý | Luyện Speaking Part 2 |
+| Listening | Chiến lược nghe, luyện câu hỏi/giới hạn từ/bẫy khi có tài liệu | Học phương pháp Listening |
 
-1. **Fork** this repository to your own GitHub account.
-2. **Enable GitHub Actions** once in your fork (GitHub disables workflows in new forks by default).
-3. **Ensure Issues are enabled** in your fork.
-4. **Connect GitHub to ChatGPT** (select your fork) and paste the bundled `agent-runtime/PROJECT.md` into your ChatGPT Project instructions.
-5. **Start learning.** Your first tracked learning request automatically initializes `learning-content` and an empty `learning-state` branch inside your fork.
+Tutor giải thích bằng tiếng Việt, giữ nội dung luyện tiếng Anh. Học theo từng nhóm nhỏ, đưa bài tập có mục tiêu và chờ câu trả lời thực tế. Phân biệt luyện có hướng dẫn với tự nhớ và tự vận dụng. Chỉ mở đáp án phù hợp khi đủ điều kiện nộp bài.
 
-You do **not** need Python, a terminal, GitHub CLI, manual branch creation, manual UUIDs, or Actions variables/secrets.
+**Phạm vi học liệu hiện tại:** bản public chỉ chứa học liệu được phép phân phối, chủ yếu là nội dung tự biên soạn; không bao gồm toàn bộ kho sách/bộ đề private. Các bài Reading tự biên soạn dùng phản hồi định tính, không phải đề chuẩn hóa có điểm chính thức. Writing/Speaking dùng checklist định tính, không tự suy ra band số từ checklist. Listening chưa có audio tích hợp hoặc chấm âm học. Khi thiếu tài liệu, Tutor phải nói rõ; bài tự tạo bổ sung phải được ghi nhãn.
 
----
+## 3. Thiết lập nhanh
 
-## 5. Fork Instructions
+1. Tạo [repo cá nhân từ template](https://github.com/khanhpn308/just-ielts-template) (Fork, hoặc Use this template nếu không thể tự fork).
+2. Bật Actions và Issues trong repo cá nhân.
+3. Kết nối GitHub với ChatGPT và cấp quyền đúng repo.
+4. Sao chép [agent-runtime/PROJECT.md](agent-runtime/PROJECT.md) vào Project Instructions. **Thay `https://github.com/<OWNER>/<PERSONAL_REPO>` bằng URL repo cá nhân thực tế**, điền múi giờ và mục tiêu.
+5. Gửi `Bắt đầu buổi học`. Tutor khởi tạo dữ liệu tự động sau khi xác minh quyền và nguồn.
 
-1. Open `https://github.com/khanhpn308/just-ielts-template` while signed in to your GitHub account.
-2. Click **Fork** (top right) → keep **Copy the `main` branch only** checked → click **Create fork**.
-   *(Note for the template owner: GitHub does not allow a user account to fork its own repository into the same user account; use **Use this template → Create a new repository (Public)** instead—both direct public forks and public template-generated copies are verified against the canonical template repository ID.)*
-3. Confirm you are now viewing your own repository (not the original template).
+Xem [SETUP.md](SETUP.md) để biết vị trí các nút, ví dụ điền placeholder và xử lý lỗi. Không sửa PROJECT.md trong repo cá nhân chưa khởi tạo; chỉ sửa cấu hình trong ChatGPT.
 
----
+## 4. Sử dụng hằng ngày
 
-## 6. Enable Actions and Issues
+Có thể yêu cầu bằng tiếng Việt tự nhiên, không cần cú pháp kỹ thuật.
 
-### Enable GitHub Actions (required once per fork)
-1. In **your fork**, click the **Actions** tab.
-2. Click **I understand my workflows, go ahead and enable them**.
-3. Verify the workflow **IELTS file learner worker** appears in the left sidebar and is enabled.
+| Mục đích | Ví dụ lệnh | Hệ thống thực hiện |
+|---|---|---|
+| Bắt đầu | Bắt đầu buổi học | Mở hoặc tiếp tục một phiên có theo dõi |
+| Học theo chủ đề | Học từ vựng về giáo dục | Truy xuất học liệu thích hợp, giảng và luyện |
+| Học theo thời gian | Hôm nay tôi chỉ có 15 phút | Điều chỉnh khối lượng theo thời gian, backlog và bằng chứng thực tế |
+| Nộp bài | Nộp bài: [câu trả lời] | Nhận xét đúng phạm vi, ghi nhận evidence trong phiên |
+| Ôn đến hạn | Hôm nay ôn gì? | Lấy danh sách ưu tiên SRS, ôn hỗn hợp từ vựng/ngữ pháp/lỗi |
+| Ôn chủ đề | Ôn chủ đề Education | Truy xuất các mục thuộc chủ đề đã lưu |
+| Sửa lỗi | Xem lỗi sai; Sửa lỗi sai | Xem nhóm lỗi, luyện lại trong ngữ cảnh mới |
+| Xem tiến độ | Xem tiến độ hướng tới IELTS 7.5 | Tổng quan dựa trên dữ liệu đã lưu, không mở phiên mới |
+| Lịch học | Hôm nay tôi nên học gì? | Đề xuất lịch và phương pháp theo học liệu và tình trạng thực tế |
+| Lộ trình | Xem lộ trình | Đọc curriculum/roadmap hiện có; không tự khẳng định học liệu bị thiếu đã được cài |
+| Báo cáo | Xem tiến độ Writing tuần này; So sánh hai tuần | Lọc lịch sử theo thời gian/kỹ năng khi đủ dữ liệu |
+| Đặt thời lượng mặc định | Đặt thời lượng mặc định mỗi buổi là 30 phút | Đề xuất thay đổi profile; chỉ ghi khi được phê duyệt |
+| Lưu | Lưu kết quả buổi học | Tổng kết có thể chỉnh sửa, xác nhận rồi lưu |
+| Tiếp tục | Tiếp tục học | Khôi phục phiên/checkpoint đã xác minh |
+| Không lưu | Kết thúc không lưu | Giữ phần chưa lưu trong chat; khóa phiên có thể vẫn mở |
+| Cập nhật | Cập nhật học liệu | Xem trước thay đổi, đồng bộ nội dung sau phê duyệt |
 
-### Ensure Issues are enabled
-1. In **your fork**, check that the **Issues** tab is visible in the top navigation bar.
-2. If hidden, go to **Settings → General → Features** and check **Issues**.
+Một số yêu cầu ôn/báo cáo có thể dùng worker chỉ đọc; không làm tăng số bản ghi học tập. Lệnh học 15 phút chỉ áp dụng cho phiên hiện tại, không tự đổi mặc định.
 
-### Verify owner-only write access
-- In **Settings → Collaborators**, confirm no other person has write or admin access to your fork.
-- Never submit a Pull Request from your fork containing `progress/**`, `learning-state`, or `learner-config/**` back to the canonical template.
+## 5. Ôn tập thích ứng và theo dõi tiến độ
 
----
+- Active Recall và Spaced Repetition (SRS): lên lịch theo kết quả thực tế, ưu tiên lỗi sai, mục quá hạn và các mục cần xác minh.
+- Mastery: phân biệt nhận biết có hỗ trợ, nhớ độc lập và vận dụng chính xác trong ngữ cảnh mới. Đọc một từ hoặc làm đúng khi có gợi ý không đồng nghĩa thành thạo.
+- Error lifecycle: lưu lỗi thực tế, theo dõi sửa lỗi, luyện lại và tái phát. Nếu quên lặp lại, thay dạng bài và ngữ cảnh.
+- Adaptive workload: điều chỉnh gợi ý học mới dựa trên thời gian, lượng ôn tồn và bằng chứng ghi nhớ. Không áp đặt quota từ vựng cố định.
+- Báo cáo: xem lượng học, mức độ thành thạo, kết quả luyện, lỗi sai, lịch ôn, xu hướng theo kỳ và mục tiêu IELTS. Không suy ra band IELTS từ số từ, số bài hoặc nhận xét định tính. Điểm thi chính thức do người học cung cấp được tách riêng.
 
-## 7. Connect GitHub to ChatGPT
+## 6. Lưu buổi học và khôi phục giữa các chat
 
-1. Open **ChatGPT** → create or open a **Project** (e.g., `JUST IELTS`).
-2. Connect the **GitHub** integration / connector and grant access to **your fork** (`<your-username>/just-ielts-template`), not the canonical template.
-3. Ensure the connected GitHub account is the **owner of your fork** and has permission to read files and create Issues/comments in your fork.
+1. Học và trả lời thật; trong phiên, Tutor giữ các quan sát trong hội thoại.
+2. Gửi `Lưu kết quả buổi học`. Tutor đưa tổng kết các mục đã học, đánh giá, lỗi, việc chưa hoàn tất và checkpoint.
+3. Chỉnh lại nếu cần, xác nhận đúng nội dung cuối cùng.
+4. Worker kiểm tra yêu cầu và ghi atomically vào learning-state; Tutor kiểm tra receipt và publication theo SE-07.
+5. Chỉ **SAVE_VERIFIED** mới xác nhận lưu thành công. PENDING/UNKNOWN chưa xác minh, NOT_SAVED không phải lưu thành công.
+6. Mở chat mới cùng Project, gửi `Tiếp tục học`. Tutor đọc checkpoint, receipt và trạng thái phiên từ repo cá nhân; không cần nhập lại lịch sử đã lưu.
 
----
+Không tự lưu mọi câu trả lời. Phần việc chưa lưu không thể được đảm bảo khôi phục ở chat khác. Nếu đã có phiên đang mở, tiếp tục phiên đó hoặc xử lý đóng phiên hợp lệ. Chỉ xác nhận đóng rỗng khi thực sự không có công việc cần lưu.
 
-## 8. Configure the Bundled Project Instructions
+## 7. Cập nhật học liệu và runtime
 
-1. Open [`agent-runtime/PROJECT.md`](agent-runtime/PROJECT.md) in **your fork**.
-2. Copy its contents verbatim into your ChatGPT Project's **Instructions**.
-3. Replace `Personal repository: <OWNER>/<PERSONAL_REPO>` with your exact personal repository slug and set the IANA timezone. This binding is required; do not rely on automatic repository discovery. Both Fork and Use this template are supported.
+**Học liệu:** gửi `Cập nhật học liệu`. Tutor so sánh commit nguồn đã cài với template. Nếu không đổi, trả UP_TO_DATE. Nếu có thay đổi, xem trước phạm vi và kiểm tra identity; chỉ sau phê duyệt mới sync các file dữ liệu được phép vào learning-content. Không ghi learning-state, receipt hoặc checkpoint; không kích hoạt code mới.
 
----
+**Runtime:** xem commit/release được duyệt tại template. Với fork, có thể dùng Sync fork → Update branch trên main khi phù hợp và không xung đột. Repo tạo bằng Use this template không có Sync fork; cần cập nhật main theo bản release được xem xét, giữ nguyên nhánh học liệu và tiến độ. Không reset/force-push để cập nhật. Sau khi có thay đổi PROJECT.md, sao chép hướng dẫn mới vào ChatGPT và giữ URL cá nhân của mình. Không coi cập nhật học liệu là cập nhật runtime.
 
-## 9. First-Use Automatic Initialization
+Maintenance được hỗ trợ theo cấu hình đã cho phép, nhưng lịch GitHub Actions có thể chậm hoặc bị vô hiệu hóa; không bảo đảm thông báo ôn tập đúng giờ.
 
-When you send your first tracked learning message (for example, `Bắt đầu buổi học` or `Học từ vựng về giáo dục`):
+## 8. Phạm vi và lưu ý
 
-1. ChatGPT verifies that it is connected to **your fork** (never the template).
-2. Because your fork initially has only `main`, ChatGPT notices `learning-state` does not exist yet, reminds you of public fork visibility, and opens one owner-authorized `initialize` Issue (`IELTS learning request`) in your fork.
-3. GitHub Actions runs **IELTS file learner worker** inside your fork, generates a unique `installation_id`, and atomically creates:
-   - `learning-content` (pinned static materials + `learner-config/source.json`)
-   - `learning-state` (empty initial state: `revision=0`, `sequence=0`, no active session, no observations, no receipts)
-4. ChatGPT reads back both branches and proceeds directly with your learning session. For a template-generated copy, the initialization request uses the canonical template commit SHA, not the independently generated personal commit SHA; the worker verifies equal tree SHAs. A pending request must be reconciled before retrying.
+- Repository template không lưu bất kỳ progress nào. Repository cá nhân public cho phép người khác đọc dữ liệu và lịch sử; quyền ghi hợp lệ thuộc chủ repo và workflow được ủy quyền. Không ghi thông tin nhạy cảm.
+- Luồng khởi tạo, học, lưu và khôi phục liên chat đã được nghiệm thu thực tế trên installation tạo bằng Use this template. Hosted E2E từ tài khoản GitHub khác và non-owner Issue/comment thực tế vẫn chưa nghiệm thu đầy đủ.
+- GitHub integration phải hỗ trợ các thao tác cần thiết. Khi thiếu quyền hoặc công cụ, Tutor báo rõ và có thể học không theo dõi; không tự nhận đã lưu.
+- Listening audio, backup độc lập và đảm bảo lịch chạy đúng giờ không thuộc phạm vi bảo đảm của bản hiện tại.
 
-Read-only queries before initialization (such as `Xem tiến độ`) report `NOT_INITIALIZED` without writing anything.
+## 9. Hỗ trợ
 
----
-
-## 10. Normal Learning Commands
-
-Write naturally in Vietnamese or English. Examples:
-
-- `Bắt đầu buổi học` — open or resume a tracked learning session.
-- `Học từ vựng về giáo dục` — study academic vocabulary by topic with guided practice and recall.
-- `Hôm nay ôn gì?` — get your priority-ranked SRS due review list.
-- `Luyện Writing Task 2` — receive an Academic Writing Task 2 prompt and evidence-based rubric feedback after submission.
-- `Xem tiến độ` — inspect your saved overview, mastery counts, and skill progress.
-- `Lưu kết quả buổi học` — review and edit your session summary, approve the exact payload, and save atomically.
-- `Tiếp tục học` — resume in the current chat or recover your latest verified checkpoint in a new chat.
-- `Cập nhật học liệu` — check the canonical template for approved static learning-material updates.
-
----
-
-## 11. Save Workflow
-
-1. During the session, observations stay in chat (no premature writes).
-2. When you say `Lưu kết quả buổi học`, the tutor presents your actual observed items, errors, unfinished work, and next-action checkpoint as an **editable summary**.
-3. Ask for any edits before approval.
-4. Once you explicitly approve the finalized summary, the tutor freezes the JSON payload, computes its exact SHA-256 digest, and submits an owner Issue titled `IELTS learning request` in your fork.
-5. GitHub Actions validates your owner identity, fork identity, `installation_id`, payload digest, active session lock, and expected-HEAD CAS, then publishes one atomic commit and immutable receipt to `learning-state`.
-6. The tutor verifies the receipt at the authoritative publication commit (`SE-07`) before reporting `SAVE_VERIFIED`.
-
----
-
-## 12. Cross-Chat Recovery
-
-Start a new ChatGPT conversation in the same Project and say:
-
-- `Tiếp tục học`
-
-The tutor pins your fork's `learning-state` HEAD, reads `progress/active-session.json` and `progress/checkpoint.json` (plus the matching receipt when there was a prior save), and continues accurately from your last verified state without inventing unsaved chat history.
-
----
-
-## 13. Updating Learning Materials
-
-Say `Cập nhật học liệu` in chat:
-
-1. The tutor compares your fork's `learning-content` (`learner-config/source.json`) against the canonical template's latest `main` commit directly. If equal, it reports `UP_TO_DATE` without creating an Issue.
-2. If newer materials exist, the tutor runs a read-only `sync_preview` worker to show exact allowlisted data changes and an identity-safety review.
-3. Only after your explicit approval does `sync` update allowlisted static content in your fork's `learning-content` branch.
-4. Your `learning-state`, receipts, checkpoints, SRS schedules, and personal error history are **never modified** by content synchronization, and executable runtime files are never activated by content sync.
-
----
-
-## 14. Updating the Runtime
-
-Runtime files (`agent-runtime/`, `file_learning/`, `.github/workflows/`) are intentionally kept separate from content sync so executable changes are never activated silently.
-
-To adopt a new reviewed runtime release from `khanhpn308/just-ielts-template`:
-
-1. Review the release notes and commit diff on `khanhpn308/just-ielts-template` `main`.
-2. In your fork's GitHub page on branch `main`, click **Sync fork → Update branch**.
-3. Updating `main` updates only the runtime and workflow—it **never touches** your `learning-content` or `learning-state` branches.
-
----
-
-## 15. Public Fork Visibility
-
-Because the canonical template is a **public** GitHub repository, **every fork of it is also public** and cannot independently be made private on GitHub.
-
-- **What is public:** your `learning-state` branch, progress metrics, saved answers, error history, SRS schedules, checkpoints, request Issues, comments, receipts, and commit history are publicly readable by anyone on GitHub.
-- **What is protected:** **write integrity**. Only you (the fork owner) can authorize writes, and the GitHub Actions worker rejects non-owner Issues, non-owner retry comments, cross-fork requests, and forged payloads before any state mutation.
-- **Important:** Do not store sensitive personal information, credentials, or private documents in your learning responses or Issues. Owner-only write is an integrity control, not a confidentiality control.
-
----
-
-## 16. Troubleshooting
-
-> **Never reset or delete your `learning-state` branch as a routine troubleshooting step.** Failed or pending requests preserve your committed history.
-
-| Symptom | Cause & Safe Fix |
-|---|---|
-| **Connected canonical template instead of your fork** | You pointed ChatGPT to `khanhpn308/just-ielts-template`. Fork it first, then reconnect ChatGPT to `<your-username>/just-ielts-template`. The template rejects all learning writes by design. |
-| **Request stays `PENDING_TRIGGER` (Actions disabled)** | Open your fork's **Actions** tab and enable workflows. Then send a single owner retry comment on the existing Issue (do not open a duplicate Issue). |
-| **Cannot open learning request (Issues disabled)** | In your fork, open **Settings → General → Features** and enable **Issues**. |
-| **GitHub Connector missing write or Issue permissions** | Re-check GitHub Settings → Applications → Installed GitHub Apps / ChatGPT GitHub connection and grant access to your fork with Issues and Contents permissions. |
-| **Fork not initialized (`NOT_INITIALIZED`)** | Read-only queries (`Xem tiến độ`) intentionally do not create branches. Send a tracked learning command (`Bắt đầu buổi học`) to trigger automatic first-use initialization. |
-| **Initialization pending** | Inspect the existing `IELTS learning request` Issue and **Actions** tab. Ensure Actions are enabled; wait for the run to finish or retry that same Issue once Actions are enabled. |
-| **Partial initialization (only one branch created)** | Send a retry on the same `initialize` Issue (or a new `initialize` request). The worker detects the existing branch, preserves its original `installation_id`, and creates only the missing branch without overwriting existing state. If a branch manifest is corrupted, the worker fails closed with a diagnostic instead of erasing data. |
-| **Save pending (`PENDING` / `UNKNOWN`)** | Do **not** edit the Issue body or change the payload. Check the original Issue's worker comments, Actions run, and `progress/receipts/<prefix>/<save_id>.json` on `learning-state`. If no run or receipt exists, authorize one exact retry comment `{"operation":"retry","approved_digest":"<digest>"}` on the original Issue. |
-| **Worker failed (`NOT_SAVED`)** | Read the bounded diagnostic code (e.g., `STALE_REVISION`, `INVALID_OBSERVATION`, `FORK_NOT_INITIALIZED`) in the worker's comment. Confirm no receipt was written, fix the invalid field or refresh the pinned revision, use a fresh `save_id` for a changed payload, and re-approve. |
-| **Receipt verification incomplete** | Do not treat a green workflow alone as `SAVE_VERIFIED`. Re-read `learning-state` HEAD, the receipt path commit history, and the new ledger page to complete SE-07 verification. |
-| **Active session already exists (`RESUME_ACTIVE`)** | Resume that open session (`Tiếp tục học`), save its work (`Lưu kết quả buổi học`), or explicitly confirm an empty close (`close_empty`) if it contains zero learning work. |
-| **Content synchronization unavailable** | Verify `learning-content` exists and `learner-config/source.json` points to `khanhpn308/just-ielts-template`. If `KNOWLEDGE_IDENTITY_REVIEW_REQUIRED` appears, wait for a reviewed template update rather than forcing edits. |
-| **Scheduled maintenance delayed** | GitHub Actions cron jobs may experience queue jitter or auto-disable after 60 days of repository inactivity. Re-enable the scheduled workflow in the **Actions** tab if needed; maintenance catch-up automatically processes missed days safely on the next run. |
-| **Accidentally selected the wrong fork** | Switch ChatGPT's GitHub connection back to your own fork. Cross-fork requests are rejected automatically by repository ID, owner identity, and `installation_id` checks. |
+Xem [SETUP.md](SETUP.md#7-nếu-gặp-lỗi) khi không khởi tạo được, chọn nhầm repo, thiếu quyền hoặc save pending. Không tạo Issue trùng, không sửa payload đã phê duyệt, không xóa learner-state. Các Issue yêu cầu học chỉ được tạo trên repo cá nhân, không trên template.
