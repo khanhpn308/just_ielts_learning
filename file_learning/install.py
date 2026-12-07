@@ -211,13 +211,12 @@ def initialize_fork(store, payload):
             store.verify_template_commit(source_commit)
             base_commit = source_commit
         else:
+            # The approved source must be a canonical template commit, not the
+            # independent root commit produced by GitHub's Use this template.
             template_tree = store.verify_template_commit(source_commit)
-            if source_commit == default_head:
-                base_commit = default_head
-            else:
-                local_tree = store.commit_tree(default_head)
-                require(template_tree is not None and local_tree == template_tree, "SOURCE_COMMIT_MISMATCH")
-                base_commit = default_head
+            local_tree = store.commit_tree(default_head)
+            require(template_tree is not None and local_tree == template_tree, "SOURCE_COMMIT_MISMATCH")
+            base_commit = default_head
 
         # Case 3: learning-state exists, learning-content missing -> recover preserving state installation_id.
         if state_ref is not None and content_ref is None:

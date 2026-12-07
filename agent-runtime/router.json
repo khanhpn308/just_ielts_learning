@@ -36,7 +36,7 @@
       "operation": "initialize",
       "optional": "requests",
       "approval": "owner_first_use_initialization",
-      "result": "fork-only learning-content and empty learning-state initialized with unique installation_id"
+      "result": "installation-local learning-content and empty learning-state initialized with unique installation_id"
     },
     "START_LEARNING": {
       "examples": [

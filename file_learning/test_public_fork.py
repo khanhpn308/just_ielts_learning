@@ -3,6 +3,7 @@
 import json
 import subprocess
 import unittest
+from unittest.mock import patch
 from copy import deepcopy
 from datetime import UTC, datetime
 from hashlib import sha1
@@ -12,6 +13,7 @@ from uuid import UUID
 
 from file_learning.github_worker import (
     CONTENT_BRANCH,
+    GitHub,
     REQUEST_TITLE,
     STATE_BRANCH,
     execute_worker_event,
@@ -194,10 +196,10 @@ class ForkMemoryStore:
     def verify_template_commit(self, commit):
         if commit not in self.template_commits:
             raise ValueError("TEMPLATE_SOURCE_COMMIT_INVALID")
-        return sha1(canonical(sorted(self.template_commits[commit]))).hexdigest()
+        return sha1(canonical([[k, v.hex()] for k, v in sorted(self.template_commits[commit].items())])).hexdigest()
 
     def commit_tree(self, commit):
-        return sha1(canonical(sorted(self.snapshots[commit]))).hexdigest()
+        return sha1(canonical([[k, v.hex()] for k, v in sorted(self.snapshots[commit].items())])).hexdigest()
 
     def create_initial_branches(self, source_commit, content_extra, state_files,
                                 *, create_content=True, create_state=True):
@@ -384,6 +386,55 @@ class PublicForkArchitectureTests(unittest.TestCase):
         )
         with self.assertRaisesRegex(ValueError, "PRIVATE_INSTALLATION_REQUIRED"):
             validate_repository_metadata(self.fork_a_meta, "alice/just-ielts-template", 1001, mode="private")
+
+    def test_template_generated_copy_rejects_local_sha_and_preserves_state(self):
+        meta = dict(self.fork_a_meta, fork=False, is_template=False,
+                    template_repository={"id": TEMPLATE_ID, "full_name": TEMPLATE_REPO, "private": False})
+        store = ForkMemoryStore(meta, template_cfg=self.cfg)
+        local_sha = "d" * 40
+        store.branches["main"] = local_sha
+        store.snapshots[local_sha] = dict(store.snapshots[TEMPLATE_SHA])
+        wrong = make_init_request(meta["id"], source_commit=local_sha)
+        with self.assertRaisesRegex(ValueError, "TEMPLATE_SOURCE_COMMIT_INVALID"):
+            initialize_fork(store, wrong["payload"])
+        self.assertEqual(store.branches, {"main": local_sha})
+        correct = make_init_request(meta["id"], source_commit=TEMPLATE_SHA)
+        path = next(iter(store.snapshots[local_sha]))
+        store.snapshots[local_sha][path] = b"changed bytes"
+        with self.assertRaisesRegex(ValueError, "SOURCE_COMMIT_MISMATCH"):
+            initialize_fork(store, correct["payload"])
+        self.assertEqual(store.branches, {"main": local_sha})
+        store.snapshots[local_sha] = dict(store.snapshots[TEMPLATE_SHA])
+        result = initialize_fork(store, correct["payload"])
+        self.assertEqual(result["status"], "INITIALIZED")
+        self.assertEqual(json.loads(store.read(result["content_commit"], SOURCE))["commit"], TEMPLATE_SHA)
+
+    def test_template_commit_http_422_is_definitive_but_mutations_uncertain(self):
+        store = GitHub.__new__(GitHub)
+        store.metrics = {"github_calls": 0}
+        store.template_config = self.cfg
+        response = subprocess.CompletedProcess([], 1, b"", b"gh: No commit found (HTTP 422)")
+        with patch("file_learning.github_worker.command", return_value=response):
+            with self.assertRaisesRegex(ValueError, "GITHUB_READ_UNPROCESSABLE"):
+                store.api("repos/example/template/commits/" + TEMPLATE_SHA)
+            with self.assertRaisesRegex(ValueError, "GITHUB_UNCERTAIN"):
+                store.api("repos/example/personal/issues", "--input", "-", data={})
+        with patch.object(store, "api_json", side_effect=[
+            {"id": TEMPLATE_ID, "full_name": TEMPLATE_REPO, "private": False},
+            ValueError("GITHUB_READ_UNPROCESSABLE"),
+        ]):
+            with self.assertRaisesRegex(ValueError, "TEMPLATE_SOURCE_COMMIT_INVALID"):
+                store.verify_template_commit(TEMPLATE_SHA)
+
+    def test_project_and_request_contracts_support_both_installation_types(self):
+        project = (ROOT / "agent-runtime/PROJECT.md").read_text()
+        requests = (ROOT / "agent-runtime/contracts/requests.md").read_text()
+        session = (ROOT / "agent-runtime/contracts/session.md").read_text()
+        self.assertIn("Personal repository: <OWNER>/<PERSONAL_REPO>", project)
+        self.assertIn("template_repository.id", project)
+        self.assertIn("source_commit", requests)
+        self.assertIn("canonical commit SHA, NOT the personal commit SHA", requests)
+        self.assertIn("template_repository.id", session)
 
     # --- 2. Initialization: fresh, repeated, concurrent, partial, corrupt, read-only before init ---
     def test_first_use_initialization_idempotency_and_read_only_before_init(self):

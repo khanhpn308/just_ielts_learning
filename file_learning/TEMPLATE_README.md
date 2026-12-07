@@ -4,7 +4,7 @@
 
 JUST IELTS is an evidence-based **IELTS Academic tutor** that combines **ChatGPT** with **your own GitHub fork** as a transparent, file-based progress store. There is no external database, no server to deploy, no Python CLI to run, and no manual setup scripts.
 
-This repository is the **canonical public production template**. It contains only the tutor runtime, persistence engine, GitHub Actions workflow, and approved static IELTS learning materials. **Never store personal progress or open learning Issues in this template repository.** Every learner—including the original maintainer—uses an independent personal fork.
+This repository is the **canonical public production template**. It contains only the tutor runtime, persistence engine, GitHub Actions workflow, and approved static IELTS learning materials. **Never store personal progress or open learning Issues in this template repository.** Every learner—including the original maintainer—uses an independent public personal installation, either a direct fork or a repository created using Use this template.
 
 ---
 
@@ -92,7 +92,7 @@ You do **not** need Python, a terminal, GitHub CLI, manual branch creation, manu
 
 1. Open [`agent-runtime/PROJECT.md`](agent-runtime/PROJECT.md) in **your fork**.
 2. Copy its contents verbatim into your ChatGPT Project's **Instructions**.
-3. Optionally add one line at the top noting your fork slug (`Repository: <your-username>/just-ielts-template`) and preferred IANA timezone (e.g., `Asia/Bangkok`) if you want your fork selected immediately.
+3. Replace `Personal repository: <OWNER>/<PERSONAL_REPO>` with your exact personal repository slug and set the IANA timezone. This binding is required; do not rely on automatic repository discovery. Both Fork and Use this template are supported.
 
 ---
 
@@ -105,7 +105,7 @@ When you send your first tracked learning message (for example, `Bắt đầu bu
 3. GitHub Actions runs **IELTS file learner worker** inside your fork, generates a unique `installation_id`, and atomically creates:
    - `learning-content` (pinned static materials + `learner-config/source.json`)
    - `learning-state` (empty initial state: `revision=0`, `sequence=0`, no active session, no observations, no receipts)
-4. ChatGPT reads back both branches and proceeds directly with your learning session.
+4. ChatGPT reads back both branches and proceeds directly with your learning session. For a template-generated copy, the initialization request uses the canonical template commit SHA, not the independently generated personal commit SHA; the worker verifies equal tree SHAs. A pending request must be reconciled before retrying.
 
 Read-only queries before initialization (such as `Xem tiến độ`) report `NOT_INITIALIZED` without writing anything.
 

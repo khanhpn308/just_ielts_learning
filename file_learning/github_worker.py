@@ -160,6 +160,16 @@ class GitHub:
                 return None
             if path == "graphql" and provider_stale(result.stdout):
                 raise ValueError("STALE_HEAD")
+            # Only classify definitive GET failures. Mutating requests may
+            # have published despite an error and retain uncertain semantics.
+            if data is None and not args and path != "graphql":
+                status = re.search(rb"\(HTTP (401|403|404|422)\)", result.stderr)
+                if status:
+                    code = {b"401": "GITHUB_READ_UNAUTHORIZED",
+                            b"403": "GITHUB_READ_FORBIDDEN",
+                            b"404": "GITHUB_READ_NOT_FOUND",
+                            b"422": "GITHUB_READ_UNPROCESSABLE"}[status.group(1)]
+                    raise ValueError(code)
             raise ValueError("GITHUB_UNCERTAIN")
         return result.stdout
 
@@ -258,9 +268,16 @@ class GitHub:
             and template_meta.get("private") is False,
             "APPROVED_TEMPLATE_PARENT_REQUIRED",
         )
-        found = self.api_json(f"repos/{template_repo}/commits/{commit}", optional=True)
+        try:
+            found = self.api_json(f"repos/{template_repo}/commits/{commit}", optional=True)
+        except ValueError as exc:
+            if str(exc) == "GITHUB_READ_UNPROCESSABLE":
+                raise ValueError("TEMPLATE_SOURCE_COMMIT_INVALID") from None
+            raise
         require(found is not None and found.get("sha") == commit, "TEMPLATE_SOURCE_COMMIT_INVALID")
-        return found.get("commit", {}).get("tree", {}).get("sha")
+        tree_sha = found.get("commit", {}).get("tree", {}).get("sha")
+        require(isinstance(tree_sha, str) and SHA.fullmatch(tree_sha), "TEMPLATE_SOURCE_COMMIT_INVALID")
+        return tree_sha
 
     def commit_tree(self, commit):
         require(isinstance(commit, str) and SHA.fullmatch(commit), "INVALID_COMMIT")
