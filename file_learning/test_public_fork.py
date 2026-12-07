@@ -415,13 +415,13 @@ class PublicForkArchitectureTests(unittest.TestCase):
         store.template_config = self.cfg
         response = subprocess.CompletedProcess([], 1, b"", b"gh: No commit found (HTTP 422)")
         with patch("file_learning.github_worker.command", return_value=response):
-            with self.assertRaisesRegex(ValueError, "GITHUB_READ_UNPROCESSABLE"):
+            with self.assertRaisesRegex(ValueError, "GITHUB_READ_UNPROCESSABLE_UNCERTAIN"):
                 store.api("repos/example/template/commits/" + TEMPLATE_SHA)
             with self.assertRaisesRegex(ValueError, "GITHUB_UNCERTAIN"):
                 store.api("repos/example/personal/issues", "--input", "-", data={})
         with patch.object(store, "api_json", side_effect=[
             {"id": TEMPLATE_ID, "full_name": TEMPLATE_REPO, "private": False},
-            ValueError("GITHUB_READ_UNPROCESSABLE"),
+            ValueError("GITHUB_READ_UNPROCESSABLE_UNCERTAIN"),
         ]):
             with self.assertRaisesRegex(ValueError, "TEMPLATE_SOURCE_COMMIT_INVALID"):
                 store.verify_template_commit(TEMPLATE_SHA)

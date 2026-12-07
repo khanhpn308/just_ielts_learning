@@ -160,15 +160,16 @@ class GitHub:
                 return None
             if path == "graphql" and provider_stale(result.stdout):
                 raise ValueError("STALE_HEAD")
-            # Only classify definitive GET failures. Mutating requests may
-            # have published despite an error and retain uncertain semantics.
+            # Distinguish GET failures while retaining uncertainty: a read
+            # may follow a successful publication. Never reclassify an
+            # uncertain mutation as a definitive failure.
             if data is None and not args and path != "graphql":
                 status = re.search(rb"\(HTTP (401|403|404|422)\)", result.stderr)
                 if status:
-                    code = {b"401": "GITHUB_READ_UNAUTHORIZED",
-                            b"403": "GITHUB_READ_FORBIDDEN",
-                            b"404": "GITHUB_READ_NOT_FOUND",
-                            b"422": "GITHUB_READ_UNPROCESSABLE"}[status.group(1)]
+                    code = {b"401": "GITHUB_READ_UNAUTHORIZED_UNCERTAIN",
+                            b"403": "GITHUB_READ_FORBIDDEN_UNCERTAIN",
+                            b"404": "GITHUB_READ_NOT_FOUND_UNCERTAIN",
+                            b"422": "GITHUB_READ_UNPROCESSABLE_UNCERTAIN"}[status.group(1)]
                     raise ValueError(code)
             raise ValueError("GITHUB_UNCERTAIN")
         return result.stdout
@@ -271,7 +272,7 @@ class GitHub:
         try:
             found = self.api_json(f"repos/{template_repo}/commits/{commit}", optional=True)
         except ValueError as exc:
-            if str(exc) == "GITHUB_READ_UNPROCESSABLE":
+            if str(exc) == "GITHUB_READ_UNPROCESSABLE_UNCERTAIN":
                 raise ValueError("TEMPLATE_SOURCE_COMMIT_INVALID") from None
             raise
         require(found is not None and found.get("sha") == commit, "TEMPLATE_SOURCE_COMMIT_INVALID")
